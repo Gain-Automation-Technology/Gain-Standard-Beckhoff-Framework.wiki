@@ -1,51 +1,51 @@
+# F_sCreateMessage (FUNCTION)
+
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/TcpIp/TcpIpResponder/F_sCreateMessage.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/TcpIp/TcpIpResponder/F_sCreateMessage.TcPOU)
 
-# F_sCreateMessage (FUNCTION)
+## Contents
 
-## Description
+- [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [InOuts](#inouts)
+- [Locals](#locals)
 
-Function to create message, returns string
+## Class Diagram
 
-## Declaration
-
-```st
-(* Function to create message, returns string *)
-FUNCTION F_sCreateMessage : STRING(255)
-VAR_INPUT
-	i_sMessageType			: STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize);
-	i_sStartCharacters		: STRING;
-	i_sStopCharacters		: STRING;
-	i_sSeperationCharacters	: STRING;
-END_VAR
-VAR_IN_OUT
-	iq_asMessageSegments	: ARRAY[1..GVL_TcpIpResponder.c_nMaxMessageSeqments-2] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize);
-END_VAR
-VAR
-	t_nIndex			: USINT;
-	t_nMessageLength	: INT;
-END_VAR
+```mermaid
+classDiagram
+    class F_sCreateMessage {
+        +i_sMessageType: STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)
+        +i_sStartCharacters: STRING
+        +i_sStopCharacters: STRING
+        +i_sSeperationCharacters: STRING
+        -t_nIndex: USINT
+        -t_nMessageLength: INT
+    }
 ```
+
 
 ## Inputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_sMessageType` | `STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)` | `` |  |
-| `i_sStartCharacters` | `STRING` | `` |  |
-| `i_sStopCharacters` | `STRING` | `` |  |
-| `i_sSeperationCharacters` | `STRING` | `` |  |
+| `i_sMessageType` |`STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)`| `` |  |
+| `i_sStartCharacters` |`STRING`| `` |  |
+| `i_sStopCharacters` |`STRING`| `` |  |
+| `i_sSeperationCharacters` |`STRING`| `` |  |
 
 ## InOuts
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `iq_asMessageSegments` | `ARRAY[1..GVL_TcpIpResponder.c_nMaxMessageSeqments-2] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)` | `` |  |
+| `iq_asMessageSegments` |`ARRAY[1..GVL_TcpIpResponder.c_nMaxMessageSeqments-2] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)`| `` |  |
 
 ## Locals
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `t_nIndex` | `USINT` | `` |  |
-| `t_nMessageLength` | `INT` | `` |  |
+| `t_nIndex` |`USINT`| `` |  |
+| `t_nMessageLength` |`INT`| `` |  |
+
+

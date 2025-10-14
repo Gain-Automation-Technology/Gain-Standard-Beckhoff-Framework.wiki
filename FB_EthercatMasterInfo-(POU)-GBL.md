@@ -1,39 +1,32 @@
+# FB_EthercatMasterInfo (FUNCTION_BLOCK)
+
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Ethercat/EtherCat_MasterInfo/FB_EthercatMasterInfo.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Ethercat/EtherCat_MasterInfo/FB_EthercatMasterInfo.TcPOU)
 
-# FB_EthercatMasterInfo (FUNCTION_BLOCK)
+## Contents
 
-## Description
+- [Class Diagram](#class-diagram)
+- [Outputs](#outputs)
 
-FB to get information/Diagnostics about an Ethercat master device
-Link the EtherCAT Master Diagnosis inputs to the infodata at the hardware device
+## Class Diagram
 
-## Declaration
-
-```st
-(* FB to get information/Diagnostics about an Ethercat master device
-Link the EtherCAT Master Diagnosis inputs to the infodata at the hardware device  *)
-FUNCTION_BLOCK FB_EthercatMasterInfo
-VAR_INPUT
-END_VAR
-VAR_OUTPUT
-	q_sAmsNetId				: T_AmsNetId;	// AMS net ID of the Ethercat Master
-	q_nDeviceId				: UINT;			// Device ID of the Ethercat Master
-	q_nCfgSlaveCount		: UINT;			// Number of configured slaves at the Ethercat Master
-END_VAR
-VAR
-(*  EtherCAT Master Diagnosis inputs from hardware *)
-	I_sEcMasterAmsNetId AT %I*		: T_AmsNetIdArr;
-	I_nEcMasterDeviceId AT %I*		: UINT;
-	I_nEcMasterCfgSlaveCount AT %I*	: UINT;
-END_VAR
+```mermaid
+classDiagram
+    class FB_EthercatMasterInfo {
+        +q_sAmsNetId: T_AmsNetId
+        +q_nDeviceId: UINT
+        +q_nCfgSlaveCount: UINT
+    }
 ```
+
 
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_sAmsNetId` | `T_AmsNetId` | `` | AMS net ID of the Ethercat Master |
-| `q_nDeviceId` | `UINT` | `` | Device ID of the Ethercat Master |
-| `q_nCfgSlaveCount` | `UINT` | `` | Number of configured slaves at the Ethercat Master |
+| `q_sAmsNetId` |`T_AmsNetId`| `` | AMS net ID of the Ethercat Master |
+| `q_nDeviceId` |`UINT`| `` | Device ID of the Ethercat Master |
+| `q_nCfgSlaveCount` |`UINT`| `` | Number of configured slaves at the Ethercat Master |
+
+

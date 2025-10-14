@@ -1,18 +1,20 @@
+# F_ProgramError_Reset (FUNCTION)
+
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/1_Management_Layer/AlarmManagement/ProgramError/F_ProgramError_Reset.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/1_Management_Layer/AlarmManagement/ProgramError/F_ProgramError_Reset.TcPOU)
 
-# F_ProgramError_Reset (FUNCTION)
+## Contents
 
-## Description
+- [Class Diagram](#class-diagram)
 
-Function to reset all program errors.
+## Class Diagram
 
-## Declaration
-
-```st
-(* Function to reset all program errors. *)
-FUNCTION F_ProgramError_Reset
-VAR_INPUT
-END_VAR
+```mermaid
+classDiagram
+    class F_ProgramError_Reset {
+    }
 ```
+
+
+

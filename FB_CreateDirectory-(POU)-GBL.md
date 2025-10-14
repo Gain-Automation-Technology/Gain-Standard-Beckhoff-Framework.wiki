@@ -1,23 +1,57 @@
+# FB_CreateDirectory (FUNCTION_BLOCK)
+
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/FileHandling/FB_CreateDirectory/FB_CreateDirectory.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/FileHandling/FB_CreateDirectory/FB_CreateDirectory.TcPOU)
 
-# FB_CreateDirectory (FUNCTION_BLOCK)
+## Contents
 
-## Declaration
+- [Class Diagram](#class-diagram)
+- [Methods](#methods)
 
-```st
-FUNCTION_BLOCK FB_CreateDirectory EXTENDS FB_Base
-VAR_INPUT
-END_VAR
-VAR_OUTPUT
-END_VAR
-VAR
-END_VAR
+## Class Diagram
+
+```mermaid
+classDiagram
+    class FB_CreateDirectory {
+        +m_CreateDirectory() BOOL
+        +m_AddHmi(): BOOL
+    }
+
+    class FB_Base {
+    }
+
+    FB_CreateDirectory --|> FB_Base : extends
 ```
+
+## Relationships
+
+### Inheritance/Extension
+
+- Extends: [FB_Base](FB_Base-%28POU%29-GBL)
+### Interfaces/Implements
+
+- Implements: —
+# !
+
 
 ## Methods
 
-| Name | Returns |
-| ---- | ------- |
-| `m_CreateDirectory` | `BOOL` |
+<details>
+<summary><strong>m_CreateDirectory</strong> → BOOL</summary>
+
+Create directory
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_bCmdExecute` | `BOOL` | INPUT |  |
+| `i_sPath` | `STRING` | INPUT |  |
+| `i_tAmsNetId` | `T_AmsNetID` | INPUT |  |
+
+#### Returns
+**BOOL**
+
+</details>
+

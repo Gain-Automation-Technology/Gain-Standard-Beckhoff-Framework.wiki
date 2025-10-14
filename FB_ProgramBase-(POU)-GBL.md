@@ -1,11 +1,35 @@
+# FB_ProgramBase (FUNCTION_BLOCK)
+
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/FB_ProgramBase.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/FB_ProgramBase.TcPOU)
 
-# FB_ProgramBase (FUNCTION_BLOCK)
+## Contents
 
-## Declaration
+- [Class Diagram](#class-diagram)
 
-```st
-FUNCTION_BLOCK FB_ProgramBase EXTENDS FB_Base
+## Class Diagram
+
+```mermaid
+classDiagram
+    class FB_ProgramBase {
+        +m_AddHmi(): BOOL
+    }
+
+    class FB_Base {
+    }
+
+    FB_ProgramBase --|> FB_Base : extends
 ```
+
+## Relationships
+
+### Inheritance/Extension
+
+- Extends: [FB_Base](FB_Base-%28POU%29-GBL)
+### Interfaces/Implements
+
+- Implements: —
+# !
+
+
