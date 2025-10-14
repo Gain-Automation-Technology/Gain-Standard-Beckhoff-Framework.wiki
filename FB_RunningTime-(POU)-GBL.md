@@ -1,78 +1,67 @@
-# FB_RunningTime (FUNCTION_BLOCK)
-
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Statistics/FB_RunningTime.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Statistics/FB_RunningTime.TcPOU)
 
-## Contents
+# FB_RunningTime (FUNCTION_BLOCK)
 
-- [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [Locals](#locals)
-- [Methods](#methods)
+## Description
 
-## Class Diagram
+Counts the total number of seconds, minuts and hours that an object has been running.
+Accuracy in seconds.
+The total number of running hours, minuts and seconds can be reset.
 
-```mermaid
-classDiagram
-    class FB_RunningTime {
-        +i_bCmdReset: BOOL
-        +i_bStaRunning: BOOL
-        +q_nRunningHours: DINT
-        +q_nRunningMinutes: DINT
-        +q_nRunningSeconds: DINT
-        +m_Main()
-        +m_AddHmi(): BOOL
-    }
+## Declaration
 
-    class FB_Base {
-    }
+```st
+(* Counts the total number of seconds, minuts and hours that an object has been running.
+Accuracy in seconds.
+The total number of running hours, minuts and seconds can be reset. *)
+FUNCTION_BLOCK FB_RunningTime EXTENDS FB_Base
+VAR_INPUT
+	i_bCmdReset					: BOOL;   	// Request reset running hours
+	i_bStaRunning				: BOOL;   	// Status running (enable counting)
+END_VAR
 
-    FB_RunningTime --|> FB_Base : extends
+VAR_OUTPUT
+	q_nRunningHours				: DINT;		// Actual running hours
+	q_nRunningMinutes			: DINT;		// Actual running minuts
+	q_nRunningSeconds			: DINT;		// Actual running seconds
+END_VAR
+
+VAR
+	s_nRunningHours				: DINT := 0;
+	s_nSecondCount				: DINT := 0;
+	s_nSystemTime				: DINT := 0;
+	s_nSystemTimeOld			: DINT := 0;
+END_VAR
 ```
-
-## Relationships
-
-### Inheritance/Extension
-
-- Extends: [FB_Base](FB_Base-%28POU%29-GBL)
-### Interfaces/Implements
-
-- Implements: —
-
 
 ## Inputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_bCmdReset` |`BOOL`| `` | Request reset running hours |
-| `i_bStaRunning` |`BOOL`| `` | Status running (enable counting) |
+| `i_bCmdReset` | `BOOL` | `` | Request reset running hours |
+| `i_bStaRunning` | `BOOL` | `` | Status running (enable counting) |
 
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_nRunningHours` |`DINT`| `` | Actual running hours |
-| `q_nRunningMinutes` |`DINT`| `` | Actual running minuts |
-| `q_nRunningSeconds` |`DINT`| `` | Actual running seconds |
+| `q_nRunningHours` | `DINT` | `` | Actual running hours |
+| `q_nRunningMinutes` | `DINT` | `` | Actual running minuts |
+| `q_nRunningSeconds` | `DINT` | `` | Actual running seconds |
 
 ## Locals
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `s_nRunningHours` |`DINT`| `0` |  |
-| `s_nSecondCount` |`DINT`| `0` |  |
-| `s_nSystemTime` |`DINT`| `0` |  |
-| `s_nSystemTimeOld` |`DINT`| `0` |  |
-
+| `s_nRunningHours` | `DINT` | `0` |  |
+| `s_nSecondCount` | `DINT` | `0` |  |
+| `s_nSystemTime` | `DINT` | `0` |  |
+| `s_nSystemTimeOld` | `DINT` | `0` |  |
 
 ## Methods
 
-<details>
-<summary><strong>m_Main</strong></summary>
-
-Main method of the FB
-
-</details>
-
+| Name | Returns |
+| ---- | ------- |
+| `m_Main` | `` |

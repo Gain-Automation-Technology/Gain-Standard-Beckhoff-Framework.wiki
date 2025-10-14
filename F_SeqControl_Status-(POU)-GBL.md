@@ -1,40 +1,39 @@
-# F_SeqControl_Status (FUNCTION)
-
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Sequence/F_SeqControl_Status.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Sequence/F_SeqControl_Status.TcPOU)
 
-## Contents
+# F_SeqControl_Status (FUNCTION)
 
-- [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
+## Description
 
-## Class Diagram
+Function to translate the sequence state to 3 states. These states can be used for PackML or to signal the sequence state to another function.
 
-```mermaid
-classDiagram
-    class F_SeqControl_Status {
-        +i_rnActSeqStep: REFERENCE TO INT
-        +q_bStaFinished: BOOL
-        +q_bStaIdle: BOOL
-        +q_bStaError: BOOL
-    }
+## Declaration
+
+```st
+(* Function to translate the sequence state to 3 states. These states can be used for PackML or to signal the sequence state to another function.*)
+{attribute 'obsolete' := 'F_SeqControl_Status is obsolete use property p_bStaError, p_bStaFinished, p_bStaIdle from FB_SeqControl'}
+FUNCTION F_SeqControl_Status
+VAR_INPUT
+	i_rnActSeqStep 			: REFERENCE TO INT;
+END_VAR
+VAR_OUTPUT
+	q_bStaFinished 			: BOOL;	// Generally connected to PackML state 'State Complete'; Becomes active when ActSeqStep is (or beyond) E_SeqBase.Ready or E_SeqBase.Error
+	q_bStaIdle 				: BOOL;	// Becomes active when ActSeqStep is E_SeqBase.Idle
+	q_bStaError 			: BOOL;	// Becomes active when ActSeqStep is (or beyond) E_SeqBase.Error
+END_VAR
 ```
-
 
 ## Inputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_rnActSeqStep` |`REFERENCE TO INT`| `` |  |
+| `i_rnActSeqStep` | `REFERENCE TO INT` | `` |  |
 
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_bStaFinished` |`BOOL`| `` | Generally connected to PackML state &#39;State Complete&#39;; Becomes active when ActSeqStep is (or beyond) E_SeqBase.Ready or E_SeqBase.Error |
-| `q_bStaIdle` |`BOOL`| `` | Becomes active when ActSeqStep is E_SeqBase.Idle |
-| `q_bStaError` |`BOOL`| `` | Becomes active when ActSeqStep is (or beyond) E_SeqBase.Error |
-
-
+| `q_bStaFinished` | `BOOL` | `` | Generally connected to PackML state 'State Complete'; Becomes active when ActSeqStep is (or beyond) E_SeqBase.Ready or E_SeqBase.Error |
+| `q_bStaIdle` | `BOOL` | `` | Becomes active when ActSeqStep is E_SeqBase.Idle |
+| `q_bStaError` | `BOOL` | `` | Becomes active when ActSeqStep is (or beyond) E_SeqBase.Error |

@@ -1,76 +1,58 @@
-# FB_FlashPulse (FUNCTION_BLOCK)
-
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Timers/FB_FlashPulse.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Timers/FB_FlashPulse.TcPOU)
 
-## Contents
+# FB_FlashPulse (FUNCTION_BLOCK)
 
-- [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [Locals](#locals)
-- [Methods](#methods)
+## Description
 
-## Class Diagram
+Function to create a pulse with an adjustable time ON and OFF.
 
-```mermaid
-classDiagram
-    class FB_FlashPulse {
-        +i_bEnable: BOOL
-        +i_tmON: TIME
-        +i_tmOFF: TIME
-        +q_bStaActive: BOOL
-        +q_bStaActiveOsr: BOOL
-        +m_Main()
-        +m_AddHmi(): BOOL
-    }
+## Declaration
 
-    class FB_Base {
-    }
+```st
+(* Function to create a pulse with an adjustable time ON and OFF. *)
+FUNCTION_BLOCK FB_FlashPulse EXTENDS FB_Base
+VAR_INPUT
+	i_bEnable: 			BOOL;	// Enable
+	i_tmON: 			TIME;	// Time Q = TRUE 
+	i_tmOFF: 			TIME;	// Time Q = FALSE 
+END_VAR
+VAR_OUTPUT
+	q_bStaActive: 		BOOL;	// Output pulse on.
+	q_bStaActiveOsr: 	BOOL;	// One shot rising at pulse on.
 
-    FB_FlashPulse --|> FB_Base : extends
+END_VAR
+VAR
+	s_tonOn: 			TON;
+	s_tonOff: 			TON;
+END_VAR
 ```
-
-## Relationships
-
-### Inheritance/Extension
-
-- Extends: [FB_Base](FB_Base-%28POU%29-GBL)
-### Interfaces/Implements
-
-- Implements: —
-
 
 ## Inputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_bEnable` |`BOOL`| `` | Enable |
-| `i_tmON` |`TIME`| `` | Time Q = TRUE |
-| `i_tmOFF` |`TIME`| `` | Time Q = FALSE |
+| `i_bEnable` | `BOOL` | `` | Enable |
+| `i_tmON` | `TIME` | `` | Time Q = TRUE |
+| `i_tmOFF` | `TIME` | `` | Time Q = FALSE |
 
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_bStaActive` |`BOOL`| `` | Output pulse on. |
-| `q_bStaActiveOsr` |`BOOL`| `` | One shot rising at pulse on. |
+| `q_bStaActive` | `BOOL` | `` | Output pulse on. |
+| `q_bStaActiveOsr` | `BOOL` | `` | One shot rising at pulse on. |
 
 ## Locals
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `s_tonOn` |`TON`| `` |  |
-| `s_tonOff` |`TON`| `` |  |
-
+| `s_tonOn` | `TON` | `` |  |
+| `s_tonOff` | `TON` | `` |  |
 
 ## Methods
 
-<details>
-<summary><strong>m_Main</strong></summary>
-
-Main method of the FB
-
-</details>
-
+| Name | Returns |
+| ---- | ------- |
+| `m_Main` | `` |

@@ -1,28 +1,29 @@
-# F_tmTaskCycleTime (FUNCTION)
-
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/F_tmTaskCycleTime.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/F_tmTaskCycleTime.TcPOU)
 
-## Contents
+# F_tmTaskCycleTime (FUNCTION)
 
-- [Class Diagram](#class-diagram)
-- [Locals](#locals)
+## Description
 
-## Class Diagram
+Reads the task cycle time from TwinCat system info and scales and converts it to time type. 
+Returns the actual cycle time of the current task.
 
-```mermaid
-classDiagram
-    class F_tmTaskCycleTime {
-    }
+## Declaration
+
+```st
+(* Reads the task cycle time from TwinCat system info and scales and converts it to time type. 
+Returns the actual cycle time of the current task. *)
+FUNCTION F_tmTaskCycleTime : TIME
+VAR
+	s_fbCurTaskIndex	: GETCURTASKINDEX;		//Internal variables
+	s_nTaskIndex		: BYTE;					//Task index number (1..4)
+END_VAR
 ```
-
 
 ## Locals
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `s_fbCurTaskIndex` |`GETCURTASKINDEX`| `` | Internal variables |
-| `s_nTaskIndex` |`BYTE`| `` | Task index number (1..4) |
-
-
+| `s_fbCurTaskIndex` | `GETCURTASKINDEX` | `` | Internal variables |
+| `s_nTaskIndex` | `BYTE` | `` | Task index number (1..4) |

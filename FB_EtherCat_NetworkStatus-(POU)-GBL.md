@@ -1,79 +1,61 @@
-# FB_EtherCat_NetworkStatus (FUNCTION_BLOCK)
-
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Ethercat/EtherCat_NetworkStatus/FB_EtherCat_NetworkStatus.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Ethercat/EtherCat_NetworkStatus/FB_EtherCat_NetworkStatus.TcPOU)
 
-## Contents
+# FB_EtherCat_NetworkStatus (FUNCTION_BLOCK)
 
-- [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [Locals](#locals)
-- [Methods](#methods)
+## Declaration
 
-## Class Diagram
+```st
+{attribute 'reflection' := ''}
+FUNCTION_BLOCK FB_EtherCat_NetworkStatus EXTENDS FB_Base
+VAR_INPUT
+	i_bReqEnable					: BOOL;		//	Enable modules and alarms 
+	i_bSimulateEcatMasterState_Ok	: BOOL;
+	i_stConfig						: ST_ECAT_NetworkStatus_Config;
+	i_itfAlarmCollector				: ITF_AlarmCollector_Connector;
+END_VAR
+VAR_OUTPUT
+	q_bStaNetworkOk				: BOOL;		//	Network is Ok 
+END_VAR
+VAR
+	s_bSimulateEcatMasterState	: BOOL; 	// Simulate ethercat master state, set state ok	
 
-```mermaid
-classDiagram
-    class FB_EtherCat_NetworkStatus {
-        +i_bReqEnable: BOOL
-        +i_bSimulateEcatMasterState_Ok: BOOL
-        +i_stConfig: ST_ECAT_NetworkStatus_Config
-        +i_itfAlarmCollector: ITF_AlarmCollector_Connector
-        +q_bStaNetworkOk: BOOL
-        +m_Main()
-        +m_AddHmi(): BOOL
-    }
-
-    class FB_Base {
-    }
-
-    FB_EtherCat_NetworkStatus --|> FB_Base : extends
+	s_bNetworkOk				: BOOL;
+	s_tonNetWorkOk				: TON;
+	
+	s_bEnableEcatMasterDiag 	: ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF BOOL;
+	s_fbEcatMasterDiag 			: ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF FB_EtherCat_Master;
+END_VAR
 ```
-
-## Relationships
-
-### Inheritance/Extension
-
-- Extends: [FB_Base](FB_Base-%28POU%29-GBL)
-### Interfaces/Implements
-
-- Implements: —
-
 
 ## Inputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_bReqEnable` |`BOOL`| `` | Enable modules and alarms |
-| `i_bSimulateEcatMasterState_Ok` |`BOOL`| `` |  |
-| `i_stConfig` |[ST_ECAT_NetworkStatus_Config](ST_ECAT_NetworkStatus_Config-%28DUT%29-GBL)| `` |  |
-| `i_itfAlarmCollector` |`ITF_AlarmCollector_Connector`| `` |  |
+| `i_bReqEnable` | `BOOL` | `` | Enable modules and alarms |
+| `i_bSimulateEcatMasterState_Ok` | `BOOL` | `` |  |
+| `i_stConfig` | [ST_ECAT_NetworkStatus_Config](ST_ECAT_NetworkStatus_Config-%28DUT%29-GBL) | `` |  |
+| `i_itfAlarmCollector` | `ITF_AlarmCollector_Connector` | `` |  |
 
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_bStaNetworkOk` |`BOOL`| `` | Network is Ok |
+| `q_bStaNetworkOk` | `BOOL` | `` | Network is Ok |
 
 ## Locals
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `s_bSimulateEcatMasterState` |`BOOL`| `` | Simulate ethercat master state, set state ok |
-| `s_bNetworkOk` |`BOOL`| `` |  |
-| `s_tonNetWorkOk` |`TON`| `` |  |
-| `s_bEnableEcatMasterDiag` |`ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF BOOL`| `` |  |
-| `s_fbEcatMasterDiag` |`ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF FB_EtherCat_Master`| `` |  |
-
+| `s_bSimulateEcatMasterState` | `BOOL` | `` | Simulate ethercat master state, set state ok |
+| `s_bNetworkOk` | `BOOL` | `` |  |
+| `s_tonNetWorkOk` | `TON` | `` |  |
+| `s_bEnableEcatMasterDiag` | `ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF BOOL` | `` |  |
+| `s_fbEcatMasterDiag` | `ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF FB_EtherCat_Master` | `` |  |
 
 ## Methods
 
-<details>
-<summary><strong>m_Main</strong></summary>
-
-Main method implementation
-
-</details>
-
+| Name | Returns |
+| ---- | ------- |
+| `m_Main` | `` |
