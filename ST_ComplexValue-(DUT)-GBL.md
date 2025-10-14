@@ -1,0 +1,29 @@
+[Home](Home) · [Data Types](Data-Types) · [GBL](GBL-library)
+
+Source: [GBL/POUs/5_Auxiliary/Calc Math/_DUTs/ST_ComplexValue.TcDUT](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Calc Math/_DUTs/ST_ComplexValue.TcDUT)
+
+# ST_ComplexValue (STRUCT)
+
+## Structure
+
+```mermaid
+classDiagram
+    class ST_ComplexValue {
+        LREAL fr
+        LREAL fi
+        BOOL bValid
+    }
+
+    %% Styling
+    classDef structClass fill:#d5e8d4,stroke:#82b366,stroke-width:2px
+    class ST_ComplexValue structClass
+```
+
+## Members
+
+| Name | Type | Init |
+| ---- | ---- | ---- |
+| `fr` |`LREAL`| `` |
+| `fi` |`LREAL`| `` |
+| `bValid` |`BOOL`| `` |
+

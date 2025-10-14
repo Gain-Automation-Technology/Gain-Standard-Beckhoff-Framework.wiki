@@ -1,0 +1,13 @@
+[Home](Home) · [GVLs](GVLs) · [GBL](GBL-library)
+
+Source: [GBL/POUs/5_Auxiliary/TcpIp/TcpIpResponder/GVL_TcpIpResponder.TcGVL](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/TcpIp/TcpIpResponder/GVL_TcpIpResponder.TcGVL)
+
+# GVL_TcpIpResponder (GVL)
+
+## Variables
+
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `c_nMaxMessageSeqments` |`USINT`| `15` |  |
+| `c_nMaxMessageSegmentSize` |`USINT`| `25` |  |
+

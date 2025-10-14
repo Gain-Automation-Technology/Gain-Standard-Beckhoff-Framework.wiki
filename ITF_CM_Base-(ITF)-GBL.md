@@ -1,0 +1,68 @@
+# ITF_CM_Base (INTERFACE)
+
+[Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
+
+Source: [GBL/POUs/4_Control_Modules/Base/_DUTs/ITF_CM_Base.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Base/_DUTs/ITF_CM_Base.TcIO)
+
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Properties](#properties)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class ITF_CM_Base {
+        <<interface>>
+        +p_bAlwManualCtrl : bool
+        +p_bStaEnable : BOOL
+        +p_itfAlarmCollector : ITF_AlarmCollector
+    }
+
+    %% Styling
+    classDef interfaceClass fill:#e1bee7,stroke:#8e24aa,stroke-width:2px,stroke-dasharray: 5 5
+    class ITF_CM_Base interfaceClass
+```
+
+## Properties
+
+<details>
+<summary><strong>p_bAlwManualCtrl</strong></summary>
+
+Get &#39;Allow Manual Control&#39;  status
+
+```st
+PROPERTY p_bAlwManualCtrl : bool
+```
+
+**Access:** Read
+
+</details>
+
+<details>
+<summary><strong>p_bStaEnable</strong></summary>
+
+Get &#39;Enabled&#39;  status
+
+```st
+PROPERTY p_bStaEnable : BOOL
+```
+
+**Access:** Read
+
+</details>
+
+<details>
+<summary><strong>p_itfAlarmCollector</strong></summary>
+
+Status of the Alarm Collector
+
+```st
+PROPERTY p_itfAlarmCollector : ITF_AlarmCollector
+```
+
+**Access:** Read
+
+</details>
+

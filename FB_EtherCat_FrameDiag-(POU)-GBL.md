@@ -1,0 +1,38 @@
+# FB_EtherCat_FrameDiag (FUNCTION_BLOCK)
+
+[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+
+Source: [GBL/POUs/5_Auxiliary/Ethercat/EtherCat_FrameDiag/FB_EtherCat_FrameDiag.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Ethercat/EtherCat_FrameDiag/FB_EtherCat_FrameDiag.TcPOU)
+
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class FB_EtherCat_FrameDiag {
+        +wFrmXWcState: WORD
+        +wReqZeroMask: WORD = 16#FFFF
+        +bFrameWcStateOK: BOOL
+    }
+```
+
+
+## Inputs
+
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `wFrmXWcState` |`WORD`| `` |  |
+| `wReqZeroMask` |`WORD`| `16#FFFF` | / bit TRUE: require wFrmXWcState.bit = FALSE, bit FALSE: ignore wFrmXWcState.bit |
+
+## Outputs
+
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `bFrameWcStateOK` |`BOOL`| `` |  |
+
+

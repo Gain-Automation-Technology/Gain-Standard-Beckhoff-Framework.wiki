@@ -1,0 +1,35 @@
+[Home](Home) · [Data Types](Data-Types) · [GBL](GBL-library)
+
+Source: [GBL/POUs/5_Auxiliary/Ethercat/EtherCat_Diagnostics/DUTs/ST_ECAT_TopologyData.TcDUT](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Ethercat/EtherCat_Diagnostics/DUTs/ST_ECAT_TopologyData.TcDUT)
+
+# ST_ECAT_TopologyData (STRUCT)
+
+## Structure
+
+```mermaid
+classDiagram
+    class ST_ECAT_TopologyData {
+        UINT iOwnPhysicalAddr
+        UINT iOwnAutoIncAddr
+        ST_ECAT_PortAddr stPhysicalAddr
+        ST_ECAT_PortAddr stAutoIncAddr
+        ARRAY[0..2] OF UDINT iPortDelay
+        ARRAY[0..7] OF UDINT iReserved
+    }
+
+    %% Styling
+    classDef structClass fill:#d5e8d4,stroke:#82b366,stroke-width:2px
+    class ST_ECAT_TopologyData structClass
+```
+
+## Members
+
+| Name | Type | Init |
+| ---- | ---- | ---- |
+| `iOwnPhysicalAddr` |`UINT`| `` |
+| `iOwnAutoIncAddr` |`UINT`| `` |
+| `stPhysicalAddr` |[ST_ECAT_PortAddr](ST_ECAT_PortAddr-%28DUT%29-GBL)| `` |
+| `stAutoIncAddr` |[ST_ECAT_PortAddr](ST_ECAT_PortAddr-%28DUT%29-GBL)| `` |
+| `iPortDelay` |`ARRAY[0..2] OF UDINT`| `` |
+| `iReserved` |`ARRAY[0..7] OF UDINT`| `` |
+

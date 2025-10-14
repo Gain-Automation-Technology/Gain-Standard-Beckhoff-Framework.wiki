@@ -1,0 +1,42 @@
+[Home](Home) · [Data Types](Data-Types) · [GBL](GBL-library)
+
+Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD_Lenze_i5xx/_DUTs/E_CM_MotorVFD_Lenze_i5xx_MotorParamList.TcDUT](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD_Lenze_i5xx/_DUTs/E_CM_MotorVFD_Lenze_i5xx_MotorParamList.TcDUT)
+
+# E_CM_MotorVFD_Lenze_i5xx_MotorParamList (ENUM)
+
+## Structure
+
+```mermaid
+classDiagram
+    class E_CM_MotorVFD_Lenze_i5xx_MotorParamList {
+        &lt;&lt;enumeration&gt;&gt;
+        RatedPower = 0
+        RatedMotorSpeed = 1
+        RatedCurrent = 2
+        RatedVoltage = 3
+        RatedFrequency = 4
+        CosinePhi = 5
+        MaxMotorSpeed = 6
+        AccelerationTime = 7
+        DeccelerationTime = 8
+    }
+
+    %% Styling
+    classDef enumClass fill:#fff2cc,stroke:#d6b656,stroke-width:2px
+    class E_CM_MotorVFD_Lenze_i5xx_MotorParamList enumClass
+```
+
+## Members
+
+| Name | Type | Init |
+| ---- | ---- | ---- |
+| `RatedPower` |``| `0` |
+| `RatedMotorSpeed` |``| `1` |
+| `RatedCurrent` |``| `2` |
+| `RatedVoltage` |``| `3` |
+| `RatedFrequency` |``| `4` |
+| `CosinePhi` |``| `5` |
+| `MaxMotorSpeed` |``| `6` |
+| `AccelerationTime` |``| `7` |
+| `DeccelerationTime` |``| `8` |
+

@@ -1,0 +1,31 @@
+[Home](Home) · [Data Types](Data-Types) · [GBL](GBL-library)
+
+Source: [GBL/POUs/1_Management_Layer/AlarmManagement/ProgramError/_DUTs/ST_ProgramError.TcDUT](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/1_Management_Layer/AlarmManagement/ProgramError/_DUTs/ST_ProgramError.TcDUT)
+
+# ST_ProgramError (STRUCT)
+
+## Structure
+
+```mermaid
+classDiagram
+    class ST_ProgramError {
+        T_MaxString sInstancePath
+        T_MaxString sMsgVar1
+        T_MaxString sMsgVar2
+        T_MaxString sMsgVar3
+    }
+
+    %% Styling
+    classDef structClass fill:#d5e8d4,stroke:#82b366,stroke-width:2px
+    class ST_ProgramError structClass
+```
+
+## Members
+
+| Name | Type | Init |
+| ---- | ---- | ---- |
+| `sInstancePath` |`T_MaxString`| `` |
+| `sMsgVar1` |`T_MaxString`| `` |
+| `sMsgVar2` |`T_MaxString`| `` |
+| `sMsgVar3` |`T_MaxString`| `` |
+

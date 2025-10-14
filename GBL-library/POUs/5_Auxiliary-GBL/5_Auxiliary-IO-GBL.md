@@ -1,0 +1,15 @@
+# 5 Auxiliary-GBL / IO-GBL (GBL)
+
+### Subfolders
+- [5 Auxiliary-GBL / IO-GBL / Analog Input (GBL)](5_Auxiliary-IO-AnalogInput-GBL)
+
+- [5 Auxiliary-GBL / IO-GBL / Analog Output (GBL)](5_Auxiliary-IO-AnalogOutput-GBL)
+
+- [5 Auxiliary-GBL / IO-GBL / Digital Input (GBL)](5_Auxiliary-IO-DigitalInput-GBL)
+
+- [5 Auxiliary-GBL / IO-GBL / Digital Output (GBL)](5_Auxiliary-IO-DigitalOutput-GBL)
+
+- [5 Auxiliary-GBL / IO-GBL / Light (GBL)](5_Auxiliary-IO-Light-GBL)
+
+- [5 Auxiliary-GBL / IO-GBL / Push Button Light (GBL)](5_Auxiliary-IO-PushButtonLight-GBL)
+

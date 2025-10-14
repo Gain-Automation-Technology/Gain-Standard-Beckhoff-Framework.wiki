@@ -1,0 +1,7 @@
+# 1. Management Layer-GBL HMI (GBL_HMI)
+
+### Subfolders
+- [1 Management Layer-GBL HMI / Alarm Management (GBL_HMI)](1_Management_Layer-AlarmManagement-GBL_HMI)
+
+- [1 Management Layer-GBL HMI / Machine Controls Management (GBL_HMI)](1_Management_Layer-MachineControlsManagement-GBL_HMI)
+

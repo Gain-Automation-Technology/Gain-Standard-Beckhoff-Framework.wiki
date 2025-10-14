@@ -1,0 +1,69 @@
+# ITF_PackML_Parent (INTERFACE)
+
+[Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
+
+Source: [GBL/POUs/5_Auxiliary/PackML/_DUTs/ITF_PackML_Parent.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/PackML/_DUTs/ITF_PackML_Parent.TcIO)
+
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Methods](#methods)
+- [Properties](#properties)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class ITF_PackML_Parent {
+        <<interface>>
+        +p_bStaEnabled : BOOL
+        +p_itfStatusManager : ITF_PackML_StatusManager
+        +m_AddChild() BOOL
+    }
+
+    %% Styling
+    classDef interfaceClass fill:#e1bee7,stroke:#8e24aa,stroke-width:2px,stroke-dasharray: 5 5
+    class ITF_PackML_Parent interfaceClass
+```
+
+## Methods
+
+<details>
+<summary><strong>m_AddChild</strong> → BOOL</summary>
+
+Add PackML child to list at PackML parent
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_itfChild` | `ITF_PackML_Child` | INPUT |  |
+
+#### Returns
+**BOOL**
+</details>
+
+## Properties
+
+<details>
+<summary><strong>p_bStaEnabled</strong></summary>
+
+```st
+PROPERTY p_bStaEnabled : BOOL
+```
+
+**Access:** Read
+
+</details>
+
+<details>
+<summary><strong>p_itfStatusManager</strong></summary>
+
+```st
+PROPERTY p_itfStatusManager : ITF_PackML_StatusManager
+```
+
+**Access:** Read
+
+</details>
+

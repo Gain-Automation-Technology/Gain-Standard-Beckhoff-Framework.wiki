@@ -1,0 +1,44 @@
+# F_CalcLinearFunctionFrom2Points (FUNCTION)
+
+[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+
+Source: [GBL/POUs/5_Auxiliary/Calc Math/F_CalcLinearFunctionFrom2Points.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Calc Math/F_CalcLinearFunctionFrom2Points.TcPOU)
+
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class F_CalcLinearFunctionFrom2Points {
+        +i_fx1: LREAL
+        +i_fy1: LREAL
+        +i_fx2: LREAL
+        +i_fy2: LREAL
+        +q_fa: LREAL
+        +q_fb: LREAL
+    }
+```
+
+
+## Inputs
+
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `i_fx1` |`LREAL`| `` |  |
+| `i_fy1` |`LREAL`| `` |  |
+| `i_fx2` |`LREAL`| `` |  |
+| `i_fy2` |`LREAL`| `` |  |
+
+## Outputs
+
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `q_fa` |`LREAL`| `` |  |
+| `q_fb` |`LREAL`| `` |  |
+
+

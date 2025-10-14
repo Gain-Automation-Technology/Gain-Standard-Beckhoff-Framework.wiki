@@ -1,0 +1,27 @@
+[Home](Home) · [Data Types](Data-Types) · [GBL](GBL-library)
+
+Source: [GBL/POUs/5_Auxiliary/PackML/_DUTs/ST_PackML_Command.TcDUT](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/PackML/_DUTs/ST_PackML_Command.TcDUT)
+
+# ST_PackML_Command (STRUCT)
+
+## Structure
+
+```mermaid
+classDiagram
+    class ST_PackML_Command {
+        E_PackML_Mode eReqMode
+        E_PackML_CntrlCmd eCntrlCmd
+    }
+
+    %% Styling
+    classDef structClass fill:#d5e8d4,stroke:#82b366,stroke-width:2px
+    class ST_PackML_Command structClass
+```
+
+## Members
+
+| Name | Type | Init |
+| ---- | ---- | ---- |
+| `eReqMode` |[E_PackML_Mode](E_PackML_Mode-%28DUT%29-GBL)| `E_PackML_Mode.Undefined` |
+| `eCntrlCmd` |[E_PackML_CntrlCmd](E_PackML_CntrlCmd-%28DUT%29-GBL)| `E_PackML_CntrlCmd.Undefined` |
+

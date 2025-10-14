@@ -1,0 +1,66 @@
+# FB_CamTableCalcMasterPosition (FUNCTION_BLOCK)
+
+[Home](Home) · [POUs](POUs) · [GBL_Camming](GBL_Camming-library)
+
+Source: [GBL_Camming/POUs/5_Auxiliary/NC functions/FB_CamTableCalcMasterPosition.TcPOU](https://github.com/Gain-Automation-Technology/GBL_Camming/blob/main/GBL_Camming/POUs/5_Auxiliary/NC functions/FB_CamTableCalcMasterPosition.TcPOU)
+
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Methods](#methods)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class FB_CamTableCalcMasterPosition {
+        +m_CalcMasterPosition() BOOL
+        +m_AddHmi(): BOOL
+    }
+
+    class FB_Base {
+    }
+
+    FB_CamTableCalcMasterPosition --|> FB_Base : extends
+```
+
+## Relationships
+
+### Inheritance/Extension
+
+- Extends: `FB_Base`
+### Interfaces/Implements
+
+- Implements: —
+
+
+
+## Methods
+
+<details>
+<summary><strong>m_CalcMasterPosition</strong> → BOOL</summary>
+
+Calculate the master position from the actual slave position and cam table
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_bStartSequence` | `BOOL` | INPUT |  |
+| `i_fSlavePosition` | `LREAL` | INPUT |  |
+| `i_nCamTableIndex` | `UINT` | INPUT |  |
+| `i_fMasterOffset` | `LREAL` | INPUT |  |
+| `i_fSlaveOffset` | `LREAL` | INPUT |  |
+| `i_fMasterScaling` | `LREAL` | INPUT |  |
+| `i_fSlaveScaling` | `LREAL` | INPUT |  |
+| `i_fMasterStartPosition` | `LREAL` | INPUT |  |
+| `i_fMasterAccuracy` | `LREAL` | INPUT |  |
+| `i_fMasterModuloFactor` | `LREAL` | INPUT |  |
+| `q_fMinMasterPosition` | `LREAL` | OUTPUT |  |
+| `q_fMaxMasterPosition` | `LREAL` | OUTPUT |  |
+
+#### Returns
+**BOOL**
+
+</details>
+

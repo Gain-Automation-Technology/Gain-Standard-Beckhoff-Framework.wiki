@@ -1,0 +1,106 @@
+# ITF_MachineControlsManager (INTERFACE)
+
+[Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
+
+Source: [GBL/POUs/1_Management_Layer/MachineControlsManagement/_DUTs/ITF_MachineControlsManager.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/1_Management_Layer/MachineControlsManagement/_DUTs/ITF_MachineControlsManager.TcIO)
+
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Methods](#methods)
+- [Properties](#properties)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class ITF_MachineControlsManager {
+        <<interface>>
+        +p_bReqStart : BOOL
+        +p_bReqStop : BOOL
+        +p_eActMode : E_PackML_Mode
+        +p_eActState : E_PackML_State
+        +p_eReqMode : E_PackML_Mode
+        +m_AddHmi() BOOL
+    }
+
+    %% Styling
+    classDef interfaceClass fill:#e1bee7,stroke:#8e24aa,stroke-width:2px,stroke-dasharray: 5 5
+    class ITF_MachineControlsManager interfaceClass
+```
+
+## Methods
+
+<details>
+<summary><strong>m_AddHmi</strong> → BOOL</summary>
+
+Method to add HMI
+Hmi interface
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_itfHmi` | `ITF_Hmi_Base` | INPUT |  |
+
+#### Returns
+**BOOL**
+</details>
+
+## Properties
+
+<details>
+<summary><strong>p_bReqStart</strong></summary>
+
+```st
+PROPERTY p_bReqStart : BOOL
+```
+
+**Access:** Write
+
+</details>
+
+<details>
+<summary><strong>p_bReqStop</strong></summary>
+
+```st
+PROPERTY p_bReqStop : BOOL
+```
+
+**Access:** Write
+
+</details>
+
+<details>
+<summary><strong>p_eActMode</strong></summary>
+
+```st
+PROPERTY p_eActMode : E_PackML_Mode
+```
+
+**Access:** Read
+
+</details>
+
+<details>
+<summary><strong>p_eActState</strong></summary>
+
+```st
+PROPERTY p_eActState : E_PackML_State
+```
+
+**Access:** Read
+
+</details>
+
+<details>
+<summary><strong>p_eReqMode</strong></summary>
+
+```st
+PROPERTY p_eReqMode : E_PackML_Mode
+```
+
+**Access:** Write
+
+</details>
+

@@ -1,0 +1,32 @@
+[Home](Home) · [Data Types](Data-Types) · [GBL_HMI](GBL_HMI-library)
+
+Source: [GBL_HMI/POUs/5_Auxiliary/HMI/Hmi_Button/DUTs/E_Hmi_ButtonType.TcDUT](https://github.com/Gain-Automation-Technology/GBL_HMI/blob/main/GBL_HMI/POUs/5_Auxiliary/HMI/Hmi_Button/DUTs/E_Hmi_ButtonType.TcDUT)
+
+# E_Hmi_ButtonType (ENUM)
+
+## Structure
+
+```mermaid
+classDiagram
+    class E_Hmi_ButtonType {
+        &lt;&lt;enumeration&gt;&gt;
+        None = 0
+        PushButton = 10
+        ToggleButton = 20
+        Maintained = 30
+    }
+
+    %% Styling
+    classDef enumClass fill:#fff2cc,stroke:#d6b656,stroke-width:2px
+    class E_Hmi_ButtonType enumClass
+```
+
+## Members
+
+| Name | Type | Init |
+| ---- | ---- | ---- |
+| `None` |``| `0` |
+| `PushButton` |``| `10` |
+| `ToggleButton` |``| `20` |
+| `Maintained` |``| `30` |
+

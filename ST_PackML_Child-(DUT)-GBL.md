@@ -1,0 +1,27 @@
+[Home](Home) · [Data Types](Data-Types) · [GBL](GBL-library)
+
+Source: [GBL/POUs/5_Auxiliary/PackML/_DUTs/ST_PackML_Child.TcDUT](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/PackML/_DUTs/ST_PackML_Child.TcDUT)
+
+# ST_PackML_Child (STRUCT)
+
+## Structure
+
+```mermaid
+classDiagram
+    class ST_PackML_Child {
+        T_MaxString sInstanceName
+        ITF_PackML_Child iftChild
+    }
+
+    %% Styling
+    classDef structClass fill:#d5e8d4,stroke:#82b366,stroke-width:2px
+    class ST_PackML_Child structClass
+```
+
+## Members
+
+| Name | Type | Init |
+| ---- | ---- | ---- |
+| `sInstanceName` |`T_MaxString`| `` |
+| `iftChild` |`ITF_PackML_Child`| `` |
+

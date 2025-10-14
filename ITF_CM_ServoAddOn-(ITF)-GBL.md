@@ -1,0 +1,49 @@
+# ITF_CM_ServoAddOn (INTERFACE)
+
+[Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
+
+Source: [GBL/POUs/4_Control_Modules/Motion/CM_Servo_Base/_DUTs/ITF_CM_ServoAddOn.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_Servo_Base/_DUTs/ITF_CM_ServoAddOn.TcIO)
+
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Methods](#methods)
+- [Properties](#properties)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class ITF_CM_ServoAddOn {
+        <<interface>>
+        +p_itfAxis : ITF_CM_Encoder
+        +m_Main()
+    }
+
+    %% Styling
+    classDef interfaceClass fill:#e1bee7,stroke:#8e24aa,stroke-width:2px,stroke-dasharray: 5 5
+    class ITF_CM_ServoAddOn interfaceClass
+```
+
+## Methods
+
+<details>
+<summary><strong>m_Main</strong></summary>
+
+Main method implementation
+
+</details>
+
+## Properties
+
+<details>
+<summary><strong>p_itfAxis</strong></summary>
+
+```st
+PROPERTY p_itfAxis : ITF_CM_Encoder
+```
+
+**Access:** Read/Write
+
+</details>
+

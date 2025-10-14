@@ -1,0 +1,79 @@
+# FB_Scale (FUNCTION_BLOCK)
+
+[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+
+Source: [GBL/POUs/5_Auxiliary/Filters/FB_Scale.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Filters/FB_Scale.TcPOU)
+
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [Locals](#locals)
+- [Methods](#methods)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class FB_Scale {
+        +i_fRawValue: LREAL
+        +i_fRawMinValue: LREAL
+        +i_fRawMaxValue: LREAL
+        +i_fScaledMinValue: LREAL
+        +i_fScaledMaxValue: LREAL
+        +i_bCfgLimitValToMinMax: BOOL = TRUE
+        +q_fOutputValue: LREAL
+        +m_Main()
+        +m_AddHmi(): BOOL
+    }
+
+    class FB_Base {
+    }
+
+    FB_Scale --|> FB_Base : extends
+```
+
+## Relationships
+
+### Inheritance/Extension
+
+- Extends: [FB_Base](FB_Base-%28POU%29-GBL)
+### Interfaces/Implements
+
+- Implements: —
+
+
+## Inputs
+
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `i_fRawValue` |`LREAL`| `` | Raw/Un-scaled value of analogue input in engineering units |
+| `i_fRawMinValue` |`LREAL`| `` | Min value of input |
+| `i_fRawMaxValue` |`LREAL`| `` | Max value of input |
+| `i_fScaledMinValue` |`LREAL`| `` | Min value of output |
+| `i_fScaledMaxValue` |`LREAL`| `` | Max value of output |
+| `i_bCfgLimitValToMinMax` |`BOOL`| `TRUE` | Limit the scaled value to the min max scaled value |
+
+## Outputs
+
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `q_fOutputValue` |`LREAL`| `` | Scaled value output |
+
+## Locals
+
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `s_fScaleFactor` |`LREAL`| `` | local |
+
+
+## Methods
+
+<details>
+<summary><strong>m_Main</strong></summary>
+
+Main method of the FB
+
+</details>
+
