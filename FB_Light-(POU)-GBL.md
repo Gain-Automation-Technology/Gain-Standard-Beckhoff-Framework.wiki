@@ -1,88 +1,71 @@
-# FB_Light (FUNCTION_BLOCK)
-
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/IO/Light/FB_Light.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/IO/Light/FB_Light.TcPOU)
 
-## Contents
+# FB_Light (FUNCTION_BLOCK)
 
-- [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [Locals](#locals)
-- [Methods](#methods)
+## Description
 
-## Class Diagram
+This functionblock controls a light.
+The Function enables the user to turn a light on or off. It also enables to flash the light with the help of ST_Light_Config. 
+The time the light is on and/or off can be set for each.
 
-```mermaid
-classDiagram
-    class FB_Light {
-        +i_bReqLightOn: BOOL
-        +i_bReqFlashLight: BOOL
-        +i_stConfig: ST_Light_Config
-        +q_bStaLightOn: BOOL
-        +m_Main()
-        +m_AddHmi(): BOOL
-    }
+## Declaration
 
-    class FB_Base {
-    }
+```st
+(* This functionblock controls a light.
 
-    FB_Light --|> FB_Base : extends
+The Function enables the user to turn a light on or off. It also enables to flash the light with the help of ST_Light_Config. 
+The time the light is on and/or off can be set for each. *)
+FUNCTION_BLOCK FB_Light EXTENDS FB_Base
+VAR_INPUT
+	i_bReqLightOn		: BOOL;									(* Request light on *)
+	i_bReqFlashLight	: BOOL;									(* Request light on (flashing) *)
+	i_stConfig			: ST_Light_Config;			(* Config Interface *)
+END_VAR
+VAR_OUTPUT
+	q_bStaLightOn		: BOOL;	// status of the Light in button 
+END_VAR
+VAR
+	s_bReqPulseLightOn	: BOOL; // Request Light flashing, this variable is flashing
+	s_bSetLightOn		: BOOL;
+	
+	(* Devices*)
+	s_fbLight			: FB_DigitalOutput;	// Output Light in pushbutton
+
+	(* Timer *)
+	s_tonFbLightOn 		: TON;
+	s_tonFbLightOff 	: TON;
+END_VAR
 ```
-
-## Relationships
-
-### Inheritance/Extension
-
-- Extends: [FB_Base](FB_Base-%28POU%29-GBL)
-### Interfaces/Implements
-
-- Implements: —
-
-
-## Related Components
-
-This POU uses the following components:- `FB_DigitalOutput`- `ST_Light_Config`
 
 ## Inputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_bReqLightOn` |`BOOL`| `` | Request light on |
-| `i_bReqFlashLight` |`BOOL`| `` | Request light on (flashing) |
-| `i_stConfig` |[ST_Light_Config](ST_Light_Config-%28DUT%29-GBL)| `` | Config Interface |
+| `i_bReqLightOn` | `BOOL` | `` | Request light on |
+| `i_bReqFlashLight` | `BOOL` | `` | Request light on (flashing) |
+| `i_stConfig` | [ST_Light_Config](ST_Light_Config-%28DUT%29-GBL) | `` | Config Interface |
 
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_bStaLightOn` |`BOOL`| `` | status of the Light in button |
+| `q_bStaLightOn` | `BOOL` | `` | status of the Light in button |
 
 ## Locals
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `s_bReqPulseLightOn` |`BOOL`| `` | Request Light flashing, this variable is flashing |
-| `s_bSetLightOn` |`BOOL`| `` |  |
-| `s_fbLight` |`FB_DigitalOutput`| `` | Output Light in pushbutton |
-| `s_tonFbLightOn` |`TON`| `` | Timer |
-| `s_tonFbLightOff` |`TON`| `` |  |
-
+| `s_bReqPulseLightOn` | `BOOL` | `` | Request Light flashing, this variable is flashing |
+| `s_bSetLightOn` | `BOOL` | `` |  |
+| `s_fbLight` | `FB_DigitalOutput` | `` | Output Light in pushbutton |
+| `s_tonFbLightOn` | `TON` | `` | Timer |
+| `s_tonFbLightOff` | `TON` | `` |  |
 
 ## Methods
 
-<details>
-<summary><strong>_m_Outputs</strong></summary>
-
-Set hardware and module outputs.
-
-</details>
-
-<details>
-<summary><strong>m_Main</strong></summary>
-
-Main method of the FB
-
-</details>
-
+| Name | Returns |
+| ---- | ------- |
+| `_m_Outputs` | `` |
+| `m_Main` | `` |

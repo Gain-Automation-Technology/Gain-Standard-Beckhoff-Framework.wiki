@@ -1,89 +1,45 @@
-# FB_Base (FUNCTION_BLOCK)
-
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Base/FB_Base.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Base/FB_Base.TcPOU)
 
-## Contents
+# FB_Base (FUNCTION_BLOCK)
 
-- [Class Diagram](#class-diagram)
-- [Locals](#locals)
-- [Methods](#methods)
-- [Properties](#properties)
+## Description
 
-## Class Diagram
+This FB is the Base for other FB's.
 
-```mermaid
-classDiagram
-    class FB_Base {
-        +m_Main()
-        +p_itfSourceInfo
-        +p_sInstancePath
-    }
+## Declaration
 
-    class ITF_InstancePath {
-        <<interface>>
-    }
+```st
+(* This FB is the Base for other FB's. *)
+FUNCTION_BLOCK FB_Base IMPLEMENTS ITF_InstancePath
+VAR
+	s_bInitDone					: BOOL := FALSE;			(* Init is done *)
+	
+	s_fbInstancePath			: FB_ReadInstanceName;		(* Read the name of the instance *)
+	s_fbSourceInfo				: FB_TcSourceInfo;
 
-    FB_Base ..|> ITF_InstancePath : implements
+END_VAR
 ```
-
-## Relationships
-
-### Inheritance/Extension
-
-- Extends: —
-
-### Interfaces/Implements
-
-- Implements: `ITF_InstancePath`
-
-## Related Components
-
-This POU uses the following components:- `FB_ReadInstanceName`- `FB_TcSourceInfo`
 
 ## Locals
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `s_bInitDone` |`BOOL`| `FALSE` | Init is done |
-| `s_fbInstancePath` |`FB_ReadInstanceName`| `` | Read the name of the instance |
-| `s_fbSourceInfo` |`FB_TcSourceInfo`| `` |  |
-
+| `s_bInitDone` | `BOOL` | `FALSE` | Init is done |
+| `s_fbInstancePath` | `FB_ReadInstanceName` | `` | Read the name of the instance |
+| `s_fbSourceInfo` | `FB_TcSourceInfo` | `` |  |
 
 ## Methods
 
-<details>
-<summary><strong>_m_Init</strong></summary>
-
-Initialization, set initial data.
-
-</details>
-
-<details>
-<summary><strong>m_Main</strong></summary>
-
-Main method of the FB
-
-</details>
+| Name | Returns |
+| ---- | ------- |
+| `_m_Init` | `` |
+| `m_Main` | `` |
 
 ## Properties
 
-<details>
-<summary><strong>p_itfSourceInfo</strong></summary>
-
-```st
-PROPERTY p_itfSourceInfo
-```
-
-</details>
-
-<details>
-<summary><strong>p_sInstancePath</strong></summary>
-
-```st
-PROPERTY p_sInstancePath : = &#39;call&#39;}
-```
-
-</details>
-
+| Name | Type |
+| ---- | ---- |
+| `p_itfSourceInfo` | `` |
+| `p_sInstancePath` | `= 'call'}` |
