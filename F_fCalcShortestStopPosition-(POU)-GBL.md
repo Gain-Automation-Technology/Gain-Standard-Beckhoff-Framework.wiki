@@ -1,51 +1,46 @@
+# F_fCalcShortestStopPosition (FUNCTION)
+
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Calc Motion Functions/F_fCalcShortestStopPosition.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Calc Motion Functions/F_fCalcShortestStopPosition.TcPOU)
 
-# F_fCalcShortestStopPosition (FUNCTION)
+## Contents
 
-## Description
+- [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Locals](#locals)
 
-This function calculates the shortest position a servo axis can stop with the given deceleration and jerk.
-The axis must run at constant speed.
-Return value is the calculated closest stop position.
+## Class Diagram
 
-## Declaration
-
-```st
-(* This function calculates the shortest position a servo axis can stop with the given deceleration and jerk.
-The axis must run at constant speed.
-Return value is the calculated closest stop position. *)
-FUNCTION F_fCalcShortestStopPosition : LREAL
-VAR_INPUT
-	i_fActualSpeed 				: LREAL;	// Actual speed, must be constant 
-	i_fActualAcceleration		: LREAL;
-	i_fActualPosition 			: LREAL;	//Actual position
-
-	i_fDeceleration 			: LREAL;	// Deceleration [>0] 
-	i_fJerk 					: LREAL;	// Jerk [>0] 
-	i_fTolerance				: LREAL;	// Extra tolerance to avoid moving backwards
-END_VAR
-VAR
-	s_fCalculatedStopDistance	: LREAL;
-	s_fCalculatedStopTime		: LREAL;
-END_VAR
+```mermaid
+classDiagram
+    class F_fCalcShortestStopPosition {
+        +i_fActualSpeed: LREAL
+        +i_fActualAcceleration: LREAL
+        +i_fActualPosition: LREAL
+        +i_fDeceleration: LREAL
+        +i_fJerk: LREAL
+        +i_fTolerance: LREAL
+    }
 ```
+
 
 ## Inputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_fActualSpeed` | `LREAL` | `` | Actual speed, must be constant |
-| `i_fActualAcceleration` | `LREAL` | `` |  |
-| `i_fActualPosition` | `LREAL` | `` | Actual position |
-| `i_fDeceleration` | `LREAL` | `` | Deceleration [>0] |
-| `i_fJerk` | `LREAL` | `` | Jerk [>0] |
-| `i_fTolerance` | `LREAL` | `` | Extra tolerance to avoid moving backwards |
+| `i_fActualSpeed` |`LREAL`| `` | Actual speed, must be constant |
+| `i_fActualAcceleration` |`LREAL`| `` |  |
+| `i_fActualPosition` |`LREAL`| `` | Actual position |
+| `i_fDeceleration` |`LREAL`| `` | Deceleration [&gt;0] |
+| `i_fJerk` |`LREAL`| `` | Jerk [&gt;0] |
+| `i_fTolerance` |`LREAL`| `` | Extra tolerance to avoid moving backwards |
 
 ## Locals
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `s_fCalculatedStopDistance` | `LREAL` | `` |  |
-| `s_fCalculatedStopTime` | `LREAL` | `` |  |
+| `s_fCalculatedStopDistance` |`LREAL`| `` |  |
+| `s_fCalculatedStopTime` |`LREAL`| `` |  |
+
+

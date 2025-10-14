@@ -1,31 +1,32 @@
+# F_bInRange (FUNCTION)
+
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/F_bInRange.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/F_bInRange.TcPOU)
 
-# F_bInRange (FUNCTION)
+## Contents
 
-## Description
+- [Class Diagram](#class-diagram)
+- [Locals](#locals)
 
-Function that checks whether i_fVar is between (in range of) i_fMin and i_fMax.
-Returns TRUE if in range, FALSE if not or if range invalid.
+## Class Diagram
 
-## Declaration
-
-```st
-(* Function that checks whether i_fVar is between (in range of) i_fMin and i_fMax.
-Returns TRUE if in range, FALSE if not or if range invalid. *)
-FUNCTION F_bInRange : BOOL
-VAR_INPUT
-	i_fMin: LREAL;		// Minimum value
-	i_fMax: LREAL;		// Maximum value
-	i_fVar: LREAL;		// Given value
-END_VAR
+```mermaid
+classDiagram
+    class F_bInRange {
+        -i_fMin: LREAL
+        -i_fMax: LREAL
+        -i_fVar: LREAL
+    }
 ```
+
 
 ## Locals
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_fMin` | `LREAL` | `` | Minimum value |
-| `i_fMax` | `LREAL` | `` | Maximum value |
-| `i_fVar` | `LREAL` | `` | Given value |
+| `i_fMin` |`LREAL`| `` | Minimum value |
+| `i_fMax` |`LREAL`| `` | Maximum value |
+| `i_fVar` |`LREAL`| `` | Given value |
+
+

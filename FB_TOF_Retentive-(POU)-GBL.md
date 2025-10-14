@@ -1,59 +1,76 @@
+# FB_TOF_Retentive (FUNCTION_BLOCK)
+
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Timers/FB_TOF_Retentive.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Timers/FB_TOF_Retentive.TcPOU)
 
-# FB_TOF_Retentive (FUNCTION_BLOCK)
+## Contents
 
-## Description
+- [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [Locals](#locals)
+- [Methods](#methods)
 
-The FunctionBlock FB_TOF_Retentive works as an retentive OFF-delay timer. 
-This means if when i_bIN changes from true to false, the timer stops timing but elapsed time is not reset to zero, in contrast to a normal TOF-timer
+## Class Diagram
 
-## Declaration
+```mermaid
+classDiagram
+    class FB_TOF_Retentive {
+        +i_bIN: BOOL
+        +i_bReset: BOOL
+        +i_tmPT: TIME
+        +q_bQ: BOOL
+        +q_tmET: TIME
+        +m_Main()
+        +m_AddHmi(): BOOL
+    }
 
-```st
-(* The FunctionBlock FB_TOF_Retentive works as an retentive OFF-delay timer. 
-This means if when i_bIN changes from true to false, the timer stops timing but elapsed time is not reset to zero, in contrast to a normal TOF-timer *)
-FUNCTION_BLOCK FB_TOF_Retentive EXTENDS FB_Base
-VAR_INPUT
-	i_bIN			: BOOL;	(* Start Timer *)
-	i_bReset		: BOOL;	(* Reset Timer *)
-	i_tmPT			: TIME;	(* Total delay Time *)
-END_VAR
-VAR_OUTPUT
-	q_bQ			: BOOL;	(* Output *)
-	q_tmET			: TIME;	(* Time count *)
-END_VAR
-VAR
-	s_fbGetCurTaskIdx : GETCURTASKINDEX;
-	s_tmCycletime	: TIME;
-END_VAR
+    class FB_Base {
+    }
+
+    FB_TOF_Retentive --|> FB_Base : extends
 ```
+
+## Relationships
+
+### Inheritance/Extension
+
+- Extends: [FB_Base](FB_Base-%28POU%29-GBL)
+### Interfaces/Implements
+
+- Implements: —
+
 
 ## Inputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_bIN` | `BOOL` | `` | Start Timer |
-| `i_bReset` | `BOOL` | `` | Reset Timer |
-| `i_tmPT` | `TIME` | `` | Total delay Time |
+| `i_bIN` |`BOOL`| `` | Start Timer |
+| `i_bReset` |`BOOL`| `` | Reset Timer |
+| `i_tmPT` |`TIME`| `` | Total delay Time |
 
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_bQ` | `BOOL` | `` | Output |
-| `q_tmET` | `TIME` | `` | Time count |
+| `q_bQ` |`BOOL`| `` | Output |
+| `q_tmET` |`TIME`| `` | Time count |
 
 ## Locals
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `s_fbGetCurTaskIdx` | `GETCURTASKINDEX` | `` |  |
-| `s_tmCycletime` | `TIME` | `` |  |
+| `s_fbGetCurTaskIdx` |`GETCURTASKINDEX`| `` |  |
+| `s_tmCycletime` |`TIME`| `` |  |
+
 
 ## Methods
 
-| Name | Returns |
-| ---- | ------- |
-| `m_Main` | `` |
+<details>
+<summary><strong>m_Main</strong></summary>
+
+Main method of the FB
+
+</details>
+

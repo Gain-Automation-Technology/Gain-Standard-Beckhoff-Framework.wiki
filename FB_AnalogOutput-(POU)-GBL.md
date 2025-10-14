@@ -1,72 +1,147 @@
+# FB_AnalogOutput (FUNCTION_BLOCK)
+
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/IO/AnalogOutput/FB_AnalogOutput.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/IO/AnalogOutput/FB_AnalogOutput.TcPOU)
 
-# FB_AnalogOutput (FUNCTION_BLOCK)
+## Contents
 
-## Description
+- [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Locals](#locals)
+- [Methods](#methods)
+- [Properties](#properties)
 
-This functionblock writes an analog output
-The Function scales engineering value to the raw output value according to the output configuration (ST_AnalogOutput_Config). 
-It also gives the possibility to locally force the analog output.
+## Class Diagram
 
-## Declaration
+```mermaid
+classDiagram
+    class FB_AnalogOutput {
+        +i_stConfig: ST_AnalogOutput_Config
+        +i_fValue: LREAL
+        +m_ForceOff()
+        +m_ForceOn()
+        +m_Main()
+        +m_SimulationOff()
+        +m_SimulationOn()
+        +m_AddHmi(): BOOL
+        +p_fStaValue
+        +p_fStaValueRaw
+        +p_rstConfig
+    }
 
-```st
-(* This functionblock writes an analog output
+    class FB_Base {
+    }
 
-The Function scales engineering value to the raw output value according to the output configuration (ST_AnalogOutput_Config). 
-It also gives the possibility to locally force the analog output. *)
-FUNCTION_BLOCK FB_AnalogOutput EXTENDS FB_Base IMPLEMENTS ITF_IO_AnalogOutput
-VAR_INPUT
-	i_stConfig				: ST_AnalogOutput_Config;			(* Config Interface *)
-	i_fValue				: LREAL;					// Output data value in engineering units
-END_VAR
-VAR
-	Q_nStaValue AT %Q*		: INT;						// IO var 
-	s_fValue				: LREAL;					// Output data value in engineering units
-	s_fbScaleOutput			: FB_Scale;					// FB for scaling Output
+    FB_AnalogOutput --|> FB_Base : extends
 
-// Forcing	
-	s_bStaForce_On			: BOOL;
-	s_fActForce_Value		: LREAL;
+    class ITF_IO_AnalogOutput {
+        <<interface>>
+    }
 
-// Simulation
-	s_bStaSimulation_On		: BOOL;
-END_VAR
+    FB_AnalogOutput ..|> ITF_IO_AnalogOutput : implements
 ```
+
+## Relationships
+
+### Inheritance/Extension
+
+- Extends: [FB_Base](FB_Base-%28POU%29-GBL)
+### Interfaces/Implements
+
+- Implements: `ITF_IO_AnalogOutput`
 
 ## Inputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_stConfig` | [ST_AnalogOutput_Config](ST_AnalogOutput_Config-%28DUT%29-GBL) | `` | Config Interface |
-| `i_fValue` | `LREAL` | `` | Output data value in engineering units |
+| `i_stConfig` |[ST_AnalogOutput_Config](ST_AnalogOutput_Config-%28DUT%29-GBL)| `` | Config Interface |
+| `i_fValue` |`LREAL`| `` | Output data value in engineering units |
 
 ## Locals
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `s_fValue` | `LREAL` | `` | Output data value in engineering units |
-| `s_fbScaleOutput` | `FB_Scale` | `` | FB for scaling Output |
-| `s_bStaForce_On` | `BOOL` | `` | Forcing |
-| `s_fActForce_Value` | `LREAL` | `` |  |
-| `s_bStaSimulation_On` | `BOOL` | `` | Simulation |
+| `s_fValue` |`LREAL`| `` | Output data value in engineering units |
+| `s_fbScaleOutput` |`FB_Scale`| `` | FB for scaling Output |
+| `s_bStaForce_On` |`BOOL`| `` | Forcing |
+| `s_fActForce_Value` |`LREAL`| `` |  |
+| `s_bStaSimulation_On` |`BOOL`| `` | Simulation |
+
 
 ## Methods
 
-| Name | Returns |
-| ---- | ------- |
-| `m_ForceOff` | `` |
-| `m_ForceOn` | `` |
-| `m_Main` | `` |
-| `m_SimulationOff` | `` |
-| `m_SimulationOn` | `` |
+<details>
+<summary><strong>m_ForceOff</strong></summary>
+
+Turn force value off and reset the force value.
+Returns TRUE if forcing is not turned off.
+
+</details>
+
+<details>
+<summary><strong>m_ForceOn</strong></summary>
+
+Turn force value on and set the value with i_fValue.
+Returns TRUE if forcing is turned on.
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_fValue` | `LREAL` | INPUT |  |
+
+</details>
+
+<details>
+<summary><strong>m_Main</strong></summary>
+
+Main method of the FB
+
+</details>
+
+<details>
+<summary><strong>m_SimulationOff</strong></summary>
+
+Method to turn the simulation off.
+Returns TRUE if simulation is turned OFF.
+
+</details>
+
+<details>
+<summary><strong>m_SimulationOn</strong></summary>
+
+Method to turn the simulation on and forces hardware output to FALSE, while the output status is functioning as if the hardware output is NOT forced to false.
+Returns TRUE if simulation is turned ON.
+
+</details>
 
 ## Properties
 
-| Name | Type |
-| ---- | ---- |
-| `p_fStaValue` | `` |
-| `p_fStaValueRaw` | `` |
-| `p_rstConfig` | `` |
+<details>
+<summary><strong>p_fStaValue</strong></summary>
+
+```st
+PROPERTY p_fStaValue
+```
+
+</details>
+
+<details>
+<summary><strong>p_fStaValueRaw</strong></summary>
+
+```st
+PROPERTY p_fStaValueRaw
+```
+
+</details>
+
+<details>
+<summary><strong>p_rstConfig</strong></summary>
+
+```st
+PROPERTY p_rstConfig
+```
+
+</details>
+

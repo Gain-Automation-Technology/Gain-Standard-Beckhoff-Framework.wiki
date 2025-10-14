@@ -35,7 +35,6 @@ classDiagram
 
 
 
-
 ## Methods
 
 <details>

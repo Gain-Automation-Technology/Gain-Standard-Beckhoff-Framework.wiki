@@ -1,88 +1,272 @@
+# FB_LoggerToDB (FUNCTION_BLOCK)
+
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Logging/FB_LoggerToDB.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Logging/FB_LoggerToDB.TcPOU)
 
-# FB_LoggerToDB (FUNCTION_BLOCK)
+## Contents
 
-## Description
+- [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Locals](#locals)
+- [Methods](#methods)
 
-The FunctionBlock FB_LoggerToDB is used to log messages/segments to Databases.
-The FB takes the max buffer interval after which the buffer is flusehd to file as input.
-This FB gives the possibility to create a string containing: instance name, method name, multiple parameters with values etc.
-This string can then be written to a DB.
+## Class Diagram
 
-## Declaration
+```mermaid
+classDiagram
+    class FB_LoggerToDB {
+        +i_nMaxBufferFlushIntervalMs: UINT = 60000
+        +i_sSeperationChars: STRING(5) = ': '
+        +FB_init() BOOL
+        +m_AddBoolParam()
+        +m_AddIntParam()
+        +m_AddRealParam()
+        +m_AddRealParamRound()
+        +m_AddStringParam()
+        +m_AddUIntParam()
+        +m_AddWordParam()
+        +m_InitLogString()
+        +m_LogDirect()
+        +m_Main()
+        +m_WriteStringToDB()
+        +m_AddHmi(): BOOL
+    }
 
-```st
-(* The FunctionBlock FB_LoggerToDB is used to log messages/segments to Databases.
-The FB takes the max buffer interval after which the buffer is flusehd to file as input.
-This FB gives the possibility to create a string containing: instance name, method name, multiple parameters with values etc.
-This string can then be written to a DB.*)
-FUNCTION_BLOCK FB_LoggerToDB EXTENDS FB_Base
-VAR_INPUT
-	i_nMaxBufferFlushIntervalMs	: UINT := 60000; //[ms] Maximum interval after which buffer is flushed to file.
-	i_sSeperationChars			: STRING(5) := ': '; //Select '$t' for tab.
-END_VAR
-VAR
-	s_bFirstParam				: BOOL;		(* used for adding parameters to logstring *)
-	
-	///Date and time related variables
-	s_nCycleCnt					: UDINT;
-	s_tonTimeOutHandShake		: TON;
-	
-	///Texts and pointers
-	s_nBufferPointer			: DWORD;
-	s_bBufferA					: BOOL;
-	s_sLogString				: STRING(500);	(* filled by methods m_Add<type>Param *)
-	s_sSeperationChars			: STRING(1) := '$09';	//TAB
-	
-	//Info to Dataservice
-	s_anToHmiWriteBufferA			: ARRAY[0..20000] OF BYTE;
-	s_anToHmiWriteBufferB			: ARRAY[0..20000] OF BYTE;
-	s_nToHmiBufferToWrite			: INT;	// 0 = Idle, 1 = A, 2=B
-	s_nToHmiWriteSize				: DWORD;
-	s_nFromHmiBufferWriteDone		: INT;	// 0 => Idle, 1 => A done, 2 => B Done
-END_VAR
+    class FB_Base {
+    }
+
+    FB_LoggerToDB --|> FB_Base : extends
 ```
+
+## Relationships
+
+### Inheritance/Extension
+
+- Extends: [FB_Base](FB_Base-%28POU%29-GBL)
+### Interfaces/Implements
+
+- Implements: —
+
 
 ## Inputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_nMaxBufferFlushIntervalMs` | `UINT` | `60000` | [ms] Maximum interval after which buffer is flushed to file. |
-| `i_sSeperationChars` | `STRING(5)` | `': '` | Select '$t' for tab. |
+| `i_nMaxBufferFlushIntervalMs` |`UINT`| `60000` | [ms] Maximum interval after which buffer is flushed to file. |
+| `i_sSeperationChars` |`STRING(5)`| `&#39;: &#39;` | Select &#39;$t&#39; for tab. |
 
 ## Locals
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `s_bFirstParam` | `BOOL` | `` | used for adding parameters to logstring |
-| `s_nCycleCnt` | `UDINT` | `` | /Date and time related variables |
-| `s_tonTimeOutHandShake` | `TON` | `` |  |
-| `s_nBufferPointer` | `DWORD` | `` | /Texts and pointers |
-| `s_bBufferA` | `BOOL` | `` |  |
-| `s_sLogString` | `STRING(500)` | `` | filled by methods m_Add<type>Param |
-| `s_sSeperationChars` | `STRING(1)` | `'$09'` | TAB |
-| `s_anToHmiWriteBufferA` | `ARRAY[0..20000] OF BYTE` | `` | Info to Dataservice |
-| `s_anToHmiWriteBufferB` | `ARRAY[0..20000] OF BYTE` | `` |  |
-| `s_nToHmiBufferToWrite` | `INT` | `` | 0 = Idle, 1 = A, 2=B |
-| `s_nToHmiWriteSize` | `DWORD` | `` |  |
-| `s_nFromHmiBufferWriteDone` | `INT` | `` | 0 => Idle, 1 => A done, 2 => B Done |
+| `s_bFirstParam` |`BOOL`| `` | used for adding parameters to logstring |
+| `s_nCycleCnt` |`UDINT`| `` | /Date and time related variables |
+| `s_tonTimeOutHandShake` |`TON`| `` |  |
+| `s_nBufferPointer` |`DWORD`| `` | /Texts and pointers |
+| `s_bBufferA` |`BOOL`| `` |  |
+| `s_sLogString` |`STRING(500)`| `` | filled by methods m_Add&lt;type&gt;Param |
+| `s_sSeperationChars` |`STRING(1)`| `&#39;$09&#39;` | TAB |
+| `s_anToHmiWriteBufferA` |`ARRAY[0..20000] OF BYTE`| `` | Info to Dataservice |
+| `s_anToHmiWriteBufferB` |`ARRAY[0..20000] OF BYTE`| `` |  |
+| `s_nToHmiBufferToWrite` |`INT`| `` | 0 = Idle, 1 = A, 2=B |
+| `s_nToHmiWriteSize` |`DWORD`| `` |  |
+| `s_nFromHmiBufferWriteDone` |`INT`| `` | 0 =&gt; Idle, 1 =&gt; A done, 2 =&gt; B Done |
+
 
 ## Methods
 
-| Name | Returns |
-| ---- | ------- |
-| `_m_AddParam` | `` |
-| `FB_init` | `BOOL` |
-| `m_AddBoolParam` | `` |
-| `m_AddIntParam` | `` |
-| `m_AddRealParam` | `` |
-| `m_AddRealParamRound` | `` |
-| `m_AddStringParam` | `` |
-| `m_AddUIntParam` | `` |
-| `m_AddWordParam` | `` |
-| `m_InitLogString` | `` |
-| `m_LogDirect` | `` |
-| `m_Main` | `` |
-| `m_WriteStringToDB` | `` |
+<details>
+<summary><strong>_m_AddParam</strong></summary>
+
+Method to add parameters to logger.
+Takes parameters name and value as input.
+Returns TRUE when parameters is added.
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_sParamName` | `STRING(254)` | INPUT |  |
+| `i_sValue` | `STRING(254)` | INPUT |  |
+
+</details>
+
+<details>
+<summary><strong>FB_init</strong> → BOOL</summary>
+
+FB_init is always implicitly available and is generally called in order to perform the standard initialization (implicit call)
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `bInitRetains` | `BOOL` | INPUT |  |
+| `bInCopyCode` | `BOOL` | INPUT |  |
+
+#### Returns
+**BOOL**
+
+</details>
+
+<details>
+<summary><strong>m_AddBoolParam</strong></summary>
+
+Method to add BOOL parameter to logger.
+Takes parameter name and value as input.
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_sParamName` | `STRING` | INPUT |  |
+| `i_bValue` | `BOOL` | INPUT |  |
+
+</details>
+
+<details>
+<summary><strong>m_AddIntParam</strong></summary>
+
+Method to add INT parameter to logger.
+Takes parameter name and value as input.
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_sParamName` | `STRING` | INPUT |  |
+| `i_nValue` | `LINT` | INPUT |  |
+
+</details>
+
+<details>
+<summary><strong>m_AddRealParam</strong></summary>
+
+Method to add REAL parameter to logger.
+Takes parameter name and value as input.
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_sParamName` | `STRING` | INPUT |  |
+| `i_fValue` | `LREAL` | INPUT |  |
+
+</details>
+
+<details>
+<summary><strong>m_AddRealParamRound</strong></summary>
+
+Method to add rounded REAL parameter to logger.
+Takes parameter name, parameters value and number of decimals parameter has to be rounded to as input.
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_sParamName` | `STRING` | INPUT |  |
+| `i_fValue` | `LREAL` | INPUT |  |
+| `i_nNumerOfDecimals` | `INT` | INPUT |  |
+
+</details>
+
+<details>
+<summary><strong>m_AddStringParam</strong></summary>
+
+Method to add STRING parameter to logger.
+Takes parameter name and value as input.
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_sParamName` | `STRING` | INPUT |  |
+| `i_sValue` | `STRING` | INPUT |  |
+
+</details>
+
+<details>
+<summary><strong>m_AddUIntParam</strong></summary>
+
+Method to add UINT parameter to logger.
+Takes parameter name and value as input.
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_sParamName` | `STRING` | INPUT |  |
+| `i_nValue` | `ULINT` | INPUT |  |
+
+</details>
+
+<details>
+<summary><strong>m_AddWordParam</strong></summary>
+
+Method to add WORD parameter to logger.
+Takes parameter name and value as input.
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_sParamName` | `STRING` | INPUT |  |
+| `i_nValue` | `LWORD` | INPUT |  |
+
+</details>
+
+<details>
+<summary><strong>m_InitLogString</strong></summary>
+
+Method to add the header to the logger.
+Takes as input the instance name, the method name, function name and a description.
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_sInstance` | `STRING(255)` | INPUT |  |
+| `i_sMethode` | `STRING(255)` | INPUT |  |
+| `i_sDescription` | `STRING(255)` | INPUT |  |
+
+</details>
+
+<details>
+<summary><strong>m_LogDirect</strong></summary>
+
+Method that logs the message directly, it only writes the header of the logger without parameters.
+As input it takes the severity of the message, the instance name, the method name, function name and a description.
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_eSeverity` | `E_LogSeverity` | INPUT |  |
+| `i_sInstance` | `STRING(255)` | INPUT |  |
+| `i_sMethode` | `STRING(255)` | INPUT |  |
+| `i_sDescription` | `STRING(255)` | INPUT |  |
+
+</details>
+
+<details>
+<summary><strong>m_Main</strong></summary>
+
+Main method of the FB
+
+</details>
+
+<details>
+<summary><strong>m_WriteStringToDB</strong></summary>
+
+Method to write the log string containing the header and possible parameters. 
+Takes the severity as input.
+Returns TRUE if string is written to DB.
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_eSeverity` | `E_LogSeverity` | INPUT |  |
+
+</details>
+

@@ -21,7 +21,6 @@ classDiagram
 
 
 
-
 ## Methods
 
 <details>
