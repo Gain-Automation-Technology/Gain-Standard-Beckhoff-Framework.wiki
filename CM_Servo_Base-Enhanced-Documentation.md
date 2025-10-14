@@ -146,11 +146,11 @@ classDiagram
 
 | Component | Purpose | Documentation |
 |-----------|---------|---------------|
-| `CM_Encoder` | Base encoder functionality | [CM_Encoder Documentation](CM_Encoder-(POU)-GBL.md) |
-| `CM_ServoAX5000` | Beckhoff AX5000 servo drive | [CM_ServoAX5000 Documentation](CM_ServoAX5000-(POU)-GBL.md) |
-| `CM_ServoAX8000` | Beckhoff AX8000 servo drive | [CM_ServoAX8000 Documentation](CM_ServoAX8000-(POU)-GBL.md) |
-| `CM_ServoEL72XX` | EtherCAT servo terminals | [CM_ServoEL72XX Documentation](CM_ServoEL72XX-(POU)-GBL.md) |
-| `FB_AlarmHandler` | Alarm management | [FB_AlarmHandler Documentation](FB_AlarmHandler-(POU)-GBL.md) |
+| `CM_Encoder` | Base encoder functionality | [CM_Encoder Documentation](CM_Encoder-(POU)-GBL) |
+| `CM_ServoAX5000` | Beckhoff AX5000 servo drive | [CM_ServoAX5000 Documentation](CM_ServoAX5000-(POU)-GBL) |
+| `CM_ServoAX8000` | Beckhoff AX8000 servo drive | [CM_ServoAX8000 Documentation](CM_ServoAX8000-(POU)-GBL) |
+| `CM_ServoEL72XX` | EtherCAT servo terminals | [CM_ServoEL72XX Documentation](CM_ServoEL72XX-(POU)-GBL) |
+| `FB_AlarmHandler` | Alarm management | [FB_AlarmHandler Documentation](FB_AlarmHandler-(POU)-GBL) |
 
 ## ⚙️ Configuration & Initialization
 
