@@ -55,6 +55,10 @@ classDiagram
 
 - Implements: `ITF_EM_Base`
 
+## Related Components
+
+This POU uses the following components:- `E_LogSeverity`- `FB_AlarmCollector`- `FB_PackML`- `FB_Simulation`- `ITF_AlarmCollector_Connector`- `ITF_Hmi_Base`- `ITF_PackML_Parent`- `ST_AlarmCollector_Config`
+
 ## Inputs
 
 | Name | Type | Init | Description |

@@ -40,6 +40,10 @@ classDiagram
 - Implements: —
 
 
+## Related Components
+
+This POU uses the following components:- `ITF_AlarmHandler`
+
 ## Inputs
 
 | Name | Type | Init | Description |

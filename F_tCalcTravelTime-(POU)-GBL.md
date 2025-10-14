@@ -23,6 +23,10 @@ classDiagram
 ```
 
 
+## Related Components
+
+This POU uses the following components:- `ST_ComplexValue`
+
 ## Inputs
 
 | Name | Type | Init | Description |

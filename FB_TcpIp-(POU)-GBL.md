@@ -52,6 +52,10 @@ classDiagram
 - Implements: —
 
 
+## Related Components
+
+This POU uses the following components:- `E_TCP_SeqSend`- `FB_ClientServerConnection`- `FB_SocketReceive`- `FB_SocketSend`- `ST_TCP_SendVariables`
+
 ## Inputs
 
 | Name | Type | Init | Description |

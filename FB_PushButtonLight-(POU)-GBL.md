@@ -46,6 +46,10 @@ classDiagram
 - Implements: —
 
 
+## Related Components
+
+This POU uses the following components:- `FB_DigitalInput`- `FB_Light`- `ST_PushButtonLight_Config`
+
 ## Inputs
 
 | Name | Type | Init | Description |

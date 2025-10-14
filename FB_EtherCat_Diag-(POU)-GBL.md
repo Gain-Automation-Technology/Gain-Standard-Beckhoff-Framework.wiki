@@ -40,6 +40,10 @@ classDiagram
 ```
 
 
+## Related Components
+
+This POU uses the following components:- `E_ECAT_SeqResetSlaves`- `FB_EcGetAllSlaveAddr`- `FB_EcGetAllSlaveStates`- `FB_EcGetConfSlaves`- `FB_EcGetScannedSlaves`- `FB_EcGetSlaveIdentity`- `FB_EcSetSlaveState`- `FB_SeqTimer`- `ST_EcSlaveIdentity`
+
 ## Inputs
 
 | Name | Type | Init | Description |

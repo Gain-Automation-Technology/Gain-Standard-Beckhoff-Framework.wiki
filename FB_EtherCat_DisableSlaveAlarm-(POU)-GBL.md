@@ -25,6 +25,10 @@ classDiagram
 ```
 
 
+## Related Components
+
+This POU uses the following components:- `E_ECAT_StateChange`- `FB_EcGetSlaveState`- `FB_EcSetSlaveState`
+
 ## Inputs
 
 | Name | Type | Init | Description |

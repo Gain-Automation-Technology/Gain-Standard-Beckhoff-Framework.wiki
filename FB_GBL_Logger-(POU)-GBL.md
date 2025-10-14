@@ -55,6 +55,10 @@ classDiagram
 - Implements: —
 
 
+## Related Components
+
+This POU uses the following components:- `E_LogSeverity`- `E_LogType`- `FB_LoggerToDB`- `FB_LoggerToFile`- `FB_LoggerToOutput`
+
 ## Inputs
 
 | Name | Type | Init | Description |

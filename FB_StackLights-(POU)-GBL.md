@@ -51,6 +51,10 @@ classDiagram
 - Implements: —
 
 
+## Related Components
+
+This POU uses the following components:- `FB_DigitalOutput`- `ST_StackLightsWithHorn_Config`
+
 ## Inputs
 
 | Name | Type | Init | Description |

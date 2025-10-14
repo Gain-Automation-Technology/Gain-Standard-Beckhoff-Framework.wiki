@@ -52,6 +52,10 @@ classDiagram
 
 - Implements: `ITF_CM_MotorDol_AF`
 
+## Related Components
+
+This POU uses the following components:- `FB_AlarmHandler`- `FB_AnalogInput`- `ST_CM_MotorDol_AF_Config`
+
 ## Inputs
 
 | Name | Type | Init | Description |

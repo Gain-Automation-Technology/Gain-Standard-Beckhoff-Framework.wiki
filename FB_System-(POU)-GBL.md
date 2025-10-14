@@ -39,6 +39,10 @@ classDiagram
 - Implements: —
 
 
+## Related Components
+
+This POU uses the following components:- `FB_FlashPulse`
+
 ## Locals
 
 | Name | Type | Init | Description |

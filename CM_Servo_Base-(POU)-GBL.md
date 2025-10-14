@@ -70,6 +70,10 @@ classDiagram
 
 - Implements: `ITF_CM_ServoBase`
 
+## Related Components
+
+This POU uses the following components:- `FB_AlarmHandler`- `FB_DigitalInput`- `FB_SoEReset`- `ITF_CM_Encoder`- `MC_GearIn`- `MC_GearInDyn`- `MC_GearInMultiMaster`- `MC_GearOut`- `MC_Halt`- `MC_Jog`- `MC_MoveAbsolute`- `MC_MoveRelative`- `MC_MoveSuperImposed`- `MC_MoveVelocity`- `MC_Power`- `MC_Stop`
+
 ## Inputs
 
 | Name | Type | Init | Description |

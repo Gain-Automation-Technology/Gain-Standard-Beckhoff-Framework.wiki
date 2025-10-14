@@ -82,6 +82,10 @@ classDiagram
 
 - Implements: `ITF_PackML_Parent`, `ITF_PackML_Data`, `ITF_PackML_Command`, `ITF_PackML_Child`
 
+## Related Components
+
+This POU uses the following components:- `E_PackML_CntrlCmd`- `E_PackML_Mode`- `FB_SeqControl`- `ITF_PackML_Parent`- `ST_AlarmCollector_ActionStates`- `ST_PackML_CntrlCmdBits`- `ST_PackML_Command`- `ST_PackML_Config`- `ST_PackML_Status`
+
 ## Inputs
 
 | Name | Type | Init | Description |

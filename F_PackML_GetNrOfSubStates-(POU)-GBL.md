@@ -19,6 +19,10 @@ classDiagram
 ```
 
 
+## Related Components
+
+This POU uses the following components:- `E_PackML_State`
+
 ## Inputs
 
 | Name | Type | Init | Description |

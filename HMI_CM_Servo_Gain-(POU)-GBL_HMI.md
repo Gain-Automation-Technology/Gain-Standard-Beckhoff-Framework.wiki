@@ -37,6 +37,10 @@ classDiagram
 - Implements: —
 
 
+## Related Components
+
+This POU uses the following components:- `E_HMI_CM_SERVO_MoveAbsMode_Direction`- `FB_HmiButton`- `ITF_CM_ServoBase`- `ST_AlarmCollectedState`- `ST_HMI_CM_Servo_Parameters`- `ST_HMI_CM_Servo_Values`
+
 ## Inputs
 
 | Name | Type | Init | Description |

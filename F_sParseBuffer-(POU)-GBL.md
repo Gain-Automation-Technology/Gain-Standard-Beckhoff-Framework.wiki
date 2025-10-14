@@ -29,6 +29,10 @@ classDiagram
 ```
 
 
+## Related Components
+
+This POU uses the following components:- `ITF_TcpIp_Responder`
+
 ## Inputs
 
 | Name | Type | Init | Description |

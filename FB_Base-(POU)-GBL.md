@@ -38,6 +38,10 @@ classDiagram
 
 - Implements: `ITF_InstancePath`
 
+## Related Components
+
+This POU uses the following components:- `FB_ReadInstanceName`- `FB_TcSourceInfo`
+
 ## Locals
 
 | Name | Type | Init | Description |

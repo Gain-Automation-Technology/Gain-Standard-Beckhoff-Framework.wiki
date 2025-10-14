@@ -20,6 +20,10 @@ classDiagram
 ```
 
 
+## Related Components
+
+This POU uses the following components:- `E_PackML_State`- `ST_PackML_CntrlCmdBits`
+
 ## Inputs
 
 | Name | Type | Init | Description |

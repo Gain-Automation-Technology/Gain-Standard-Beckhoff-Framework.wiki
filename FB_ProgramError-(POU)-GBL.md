@@ -50,6 +50,10 @@ classDiagram
 
 - Implements: `ITF_ProgramError`
 
+## Related Components
+
+This POU uses the following components:- `ST_ProgramError`
+
 ## Inputs
 
 | Name | Type | Init | Description |

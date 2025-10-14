@@ -56,6 +56,10 @@ classDiagram
 
 - Implements: `ITF_CM_XTS_Mover`, `ITF_CM_XTS_MoverStation`
 
+## Related Components
+
+This POU uses the following components:- `E_CM_XTS_Mover_Status`- `ITF_FB_XTS_Manager`
+
 ## Inputs
 
 | Name | Type | Init | Description |

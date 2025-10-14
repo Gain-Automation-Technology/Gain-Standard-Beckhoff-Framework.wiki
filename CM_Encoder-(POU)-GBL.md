@@ -59,6 +59,10 @@ classDiagram
 
 - Implements: `ITF_CM_Encoder`
 
+## Related Components
+
+This POU uses the following components:- `FB_AlarmHandler`- `MC_Home`- `MC_ReadParameter`- `MC_ReadParameterSet`- `MC_Reset`- `MC_SetPosition`- `MC_WriteBoolParameter`- `MC_WriteParameter`- `ST_AxisParameterSet`- `ST_CM_Servo_Config`
+
 ## Inputs
 
 | Name | Type | Init | Description |

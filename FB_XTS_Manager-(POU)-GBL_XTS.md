@@ -65,6 +65,7 @@ classDiagram
 
 - Implements: `ITF_FB_XTS_Manager`
 
+
 ## Inputs
 
 | Name | Type | Init | Description |

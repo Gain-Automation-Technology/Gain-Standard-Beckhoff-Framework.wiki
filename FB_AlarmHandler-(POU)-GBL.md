@@ -68,6 +68,10 @@ classDiagram
 
 - Implements: `ITF_AlarmHandler`
 
+## Related Components
+
+This POU uses the following components:- `FB_TcAlarm`- `FB_TcSourceInfo`- `ITF_AlarmCollector_Connector`- `ST_AlarmHandler_Config`
+
 ## Inputs
 
 | Name | Type | Init | Description |

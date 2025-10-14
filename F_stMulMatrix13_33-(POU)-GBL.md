@@ -21,6 +21,10 @@ classDiagram
 ```
 
 
+## Related Components
+
+This POU uses the following components:- `ST_3DPoint`
+
 ## Inputs
 
 | Name | Type | Init | Description |

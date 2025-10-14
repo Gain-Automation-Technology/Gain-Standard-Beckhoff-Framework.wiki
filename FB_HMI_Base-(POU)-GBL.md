@@ -43,6 +43,10 @@ classDiagram
 
 - Implements: `ITF_Hmi_Base`
 
+## Related Components
+
+This POU uses the following components:- `ITF_Hmi_ModuleBase`
+
 ## Inputs
 
 | Name | Type | Init | Description |

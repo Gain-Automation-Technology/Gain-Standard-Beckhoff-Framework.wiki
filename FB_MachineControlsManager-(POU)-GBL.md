@@ -54,6 +54,10 @@ classDiagram
 
 - Implements: `ITF_MachineControlsManager`
 
+## Related Components
+
+This POU uses the following components:- `E_MachineControlsManager_Type`- `E_PackML_Mode`- `FB_DigitalOutput`- `FB_StackLights`- `ITF_Hmi_Base`- `ST_MachineControlsManager_Config`- `ST_PackML_Status`
+
 ## Inputs
 
 | Name | Type | Init | Description |

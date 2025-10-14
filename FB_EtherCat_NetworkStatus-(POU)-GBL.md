@@ -42,6 +42,10 @@ classDiagram
 - Implements: —
 
 
+## Related Components
+
+This POU uses the following components:- `ITF_AlarmCollector_Connector`- `ST_ECAT_NetworkStatus_Config`
+
 ## Inputs
 
 | Name | Type | Init | Description |

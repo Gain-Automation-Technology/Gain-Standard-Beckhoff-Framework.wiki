@@ -51,6 +51,10 @@ classDiagram
 
 - Implements: `ITF_IO_AnalogOutput`
 
+## Related Components
+
+This POU uses the following components:- `FB_Scale`- `ST_AnalogOutput_Config`
+
 ## Inputs
 
 | Name | Type | Init | Description |

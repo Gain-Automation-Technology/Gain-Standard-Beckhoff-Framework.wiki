@@ -47,6 +47,10 @@ classDiagram
 - Implements: —
 
 
+## Related Components
+
+This POU uses the following components:- `E_XML_Seq`- `FB_SeqTimer`- `FB_XmlSrvRead`- `FB_XmlSrvReadByName`- `FB_XmlSrvWrite`- `FB_XmlSrvWriteByName`
+
 ## Outputs
 
 | Name | Type | Init | Description |

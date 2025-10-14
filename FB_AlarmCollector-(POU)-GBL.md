@@ -69,6 +69,10 @@ classDiagram
 
 - Implements: `ITF_AlarmCollector_Connector`, `ITF_AlarmCollector`
 
+## Related Components
+
+This POU uses the following components:- `ITF_AlarmCollector_Connector`- `ST_AlarmCollectedState`- `ST_AlarmCollector_Config`
+
 ## Inputs
 
 | Name | Type | Init | Description |

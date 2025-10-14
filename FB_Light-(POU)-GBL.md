@@ -41,6 +41,10 @@ classDiagram
 - Implements: —
 
 
+## Related Components
+
+This POU uses the following components:- `FB_DigitalOutput`- `ST_Light_Config`
+
 ## Inputs
 
 | Name | Type | Init | Description |

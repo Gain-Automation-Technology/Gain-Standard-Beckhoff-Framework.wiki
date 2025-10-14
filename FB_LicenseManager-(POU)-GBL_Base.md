@@ -26,6 +26,10 @@ classDiagram
 ```
 
 
+## Related Components
+
+This POU uses the following components:- `E_LicenseNotValidAction`- `FB_GetLicensesEx`
+
 ## Outputs
 
 | Name | Type | Init | Description |

@@ -56,6 +56,10 @@ classDiagram
 
 - Implements: `ITF_CM_Valve`
 
+## Related Components
+
+This POU uses the following components:- `FB_AlarmHandler`- `FB_DigitalOutput`- `ST_CM_Valve_Config`- `ST_CM_Valve_Statistics`
+
 ## Inputs
 
 | Name | Type | Init | Description |

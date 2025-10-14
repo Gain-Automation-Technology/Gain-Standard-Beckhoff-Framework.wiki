@@ -46,6 +46,10 @@ classDiagram
 - Implements: —
 
 
+## Related Components
+
+This POU uses the following components:- `E_Hmi_ButtonType`- `ST_Hmi_Button`
+
 ## Inputs
 
 | Name | Type | Init | Description |

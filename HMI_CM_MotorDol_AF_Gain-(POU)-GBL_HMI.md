@@ -36,6 +36,10 @@ classDiagram
 - Implements: —
 
 
+## Related Components
+
+This POU uses the following components:- `FB_HmiButton`- `ITF_CM_MotorDol_AF`- `ST_HMI_CM_MotorDol_AF_Parameters`- `ST_HMI_CM_motorDol_AF_Values`
+
 ## Locals
 
 | Name | Type | Init | Description |

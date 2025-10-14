@@ -39,6 +39,10 @@ classDiagram
 - Implements: —
 
 
+## Related Components
+
+This POU uses the following components:- `E_Hmi_Color`- `ST_Hmi_Led`
+
 ## Inputs
 
 | Name | Type | Init | Description |

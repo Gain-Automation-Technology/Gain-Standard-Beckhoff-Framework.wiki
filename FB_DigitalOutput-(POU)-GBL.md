@@ -52,6 +52,10 @@ classDiagram
 
 - Implements: `ITF_IO_DigitalOutput`
 
+## Related Components
+
+This POU uses the following components:- `ST_DigitalOutput_Config`
+
 ## Inputs
 
 | Name | Type | Init | Description |

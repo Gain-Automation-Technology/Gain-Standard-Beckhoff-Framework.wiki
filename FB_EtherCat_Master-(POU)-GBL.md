@@ -29,6 +29,10 @@ classDiagram
 ```
 
 
+## Related Components
+
+This POU uses the following components:- `FB_AlarmHandler`- `FB_EtherCat_Diag`- `ITF_AlarmCollector_Connector`- `ST_ECAT_Master_Config`- `ST_ECAT_MasterDevState`
+
 ## Inputs
 
 | Name | Type | Init | Description |

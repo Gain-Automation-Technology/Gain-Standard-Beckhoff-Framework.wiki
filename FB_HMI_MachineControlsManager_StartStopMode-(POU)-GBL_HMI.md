@@ -37,6 +37,10 @@ classDiagram
 - Implements: —
 
 
+## Related Components
+
+This POU uses the following components:- `FB_HmiButton`- `ITF_MachineControlsManager`
+
 ## Outputs
 
 | Name | Type | Init | Description |

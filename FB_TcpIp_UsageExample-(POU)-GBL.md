@@ -38,6 +38,10 @@ classDiagram
 
 - Implements: `ITF_TcpIp_Responder`
 
+## Related Components
+
+This POU uses the following components:- `FB_TcpIp`
+
 ## Locals
 
 | Name | Type | Init | Description |

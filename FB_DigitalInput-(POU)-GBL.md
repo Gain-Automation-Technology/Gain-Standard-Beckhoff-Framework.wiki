@@ -56,6 +56,10 @@ classDiagram
 
 - Implements: `ITF_IO_DigitalInput`
 
+## Related Components
+
+This POU uses the following components:- `ST_DigitalInput_Config`
+
 ## Inputs
 
 | Name | Type | Init | Description |

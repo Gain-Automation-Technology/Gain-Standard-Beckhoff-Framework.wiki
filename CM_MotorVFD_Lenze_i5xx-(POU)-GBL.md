@@ -59,6 +59,10 @@ classDiagram
 
 - Implements: `ITF_CM_MotorVFD_Lenze_i5xx`
 
+## Related Components
+
+This POU uses the following components:- `FB_AlarmHandler`- `FB_Scale`- `ST_CM_MotorVFD_Lenze_i5xx_Config`- `ST_CM_MotorVFD_Lenze_i5xx_Statistics`- `ST_EcSlaveState`
+
 ## Outputs
 
 | Name | Type | Init | Description |
