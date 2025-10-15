@@ -45,7 +45,17 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: —
-# !
+
+
+## 🔗 Related Components
+
+This component uses the following components:
+
+- `FB_SeqTimer`
+- `FB_XmlSrvRead`
+- `FB_XmlSrvReadByName`
+- `FB_XmlSrvWrite`
+- `FB_XmlSrvWriteByName`
 
 ## Outputs
 

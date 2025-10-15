@@ -68,7 +68,28 @@ classDiagram
 - Extends: [CM_Encoder](CM_Encoder-%28POU%29-GBL)
 ### Interfaces/Implements
 
-- Implements: `ITF_CM_ServoBase`# !
+- Implements: `ITF_CM_ServoBase`
+
+## 🔗 Related Components
+
+This component uses the following components:
+
+- `FB_AlarmHandler`
+- `FB_DigitalInput`
+- `FB_SoEReset`
+- `ITF_CM_Encoder`
+- `MC_GearIn`
+- `MC_GearInDyn`
+- `MC_GearInMultiMaster`
+- `MC_GearOut`
+- `MC_Halt`
+- `MC_Jog`
+- `MC_MoveAbsolute`
+- `MC_MoveRelative`
+- `MC_MoveSuperImposed`
+- `MC_MoveVelocity`
+- `MC_Power`
+- `MC_Stop`
 
 ## Inputs
 

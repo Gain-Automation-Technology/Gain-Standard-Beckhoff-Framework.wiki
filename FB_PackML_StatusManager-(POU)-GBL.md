@@ -44,7 +44,8 @@ classDiagram
 - Extends: [FB_Base](FB_Base-%28POU%29-GBL)
 ### Interfaces/Implements
 
-- Implements: `ITF_PackML_StatusManager`# !
+- Implements: `ITF_PackML_StatusManager`
+
 
 ## Outputs
 

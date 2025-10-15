@@ -63,7 +63,8 @@ classDiagram
 - Extends: `FB_Base`
 ### Interfaces/Implements
 
-- Implements: `ITF_FB_XTS_Manager`# !
+- Implements: `ITF_FB_XTS_Manager`
+
 
 ## Inputs
 

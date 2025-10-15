@@ -50,7 +50,14 @@ classDiagram
 - Extends: [CM_MotorDol](CM_MotorDol-%28POU%29-GBL)
 ### Interfaces/Implements
 
-- Implements: `ITF_CM_MotorDol_AF`# !
+- Implements: `ITF_CM_MotorDol_AF`
+
+## 🔗 Related Components
+
+This component uses the following components:
+
+- `FB_AlarmHandler`
+- `FB_AnalogInput`
 
 ## Inputs
 

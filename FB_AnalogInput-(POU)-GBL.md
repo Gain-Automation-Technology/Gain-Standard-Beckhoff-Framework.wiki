@@ -53,7 +53,13 @@ classDiagram
 - Extends: [FB_Base](FB_Base-%28POU%29-GBL)
 ### Interfaces/Implements
 
-- Implements: `ITF_IO_AnalogInput`# !
+- Implements: `ITF_IO_AnalogInput`
+
+## 🔗 Related Components
+
+This component uses the following components:
+
+- `FB_Scale`
 
 ## Inputs
 

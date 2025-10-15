@@ -25,6 +25,13 @@ classDiagram
 ```
 
 
+## 🔗 Related Components
+
+This component uses the following components:
+
+- `FB_EcGetSlaveState`
+- `FB_EcSetSlaveState`
+
 ## Inputs
 
 | Name | Type | Init | Description |

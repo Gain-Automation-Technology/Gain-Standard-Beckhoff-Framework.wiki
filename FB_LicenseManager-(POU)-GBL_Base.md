@@ -26,6 +26,12 @@ classDiagram
 ```
 
 
+## 🔗 Related Components
+
+This component uses the following components:
+
+- `FB_GetLicensesEx`
+
 ## Outputs
 
 | Name | Type | Init | Description |

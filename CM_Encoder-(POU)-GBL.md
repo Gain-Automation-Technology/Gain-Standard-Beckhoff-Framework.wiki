@@ -57,7 +57,20 @@ classDiagram
 - Extends: [FB_CM_Base](FB_CM_Base-%28POU%29-GBL)
 ### Interfaces/Implements
 
-- Implements: `ITF_CM_Encoder`# !
+- Implements: `ITF_CM_Encoder`
+
+## 🔗 Related Components
+
+This component uses the following components:
+
+- `FB_AlarmHandler`
+- `MC_Home`
+- `MC_ReadParameter`
+- `MC_ReadParameterSet`
+- `MC_Reset`
+- `MC_SetPosition`
+- `MC_WriteBoolParameter`
+- `MC_WriteParameter`
 
 ## Inputs
 

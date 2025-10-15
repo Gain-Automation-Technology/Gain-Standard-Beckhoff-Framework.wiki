@@ -35,7 +35,14 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: —
-# !
+
+
+## 🔗 Related Components
+
+This component uses the following components:
+
+- `FB_HmiButton`
+- `ITF_CM_ServoBase`
 
 ## Inputs
 

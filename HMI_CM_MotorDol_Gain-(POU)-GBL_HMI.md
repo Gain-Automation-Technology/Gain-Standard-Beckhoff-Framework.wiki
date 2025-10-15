@@ -34,7 +34,15 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: —
-# !
+
+
+## 🔗 Related Components
+
+This component uses the following components:
+
+- `FB_HmiButton`
+- `FB_HmiLed`
+- `ITF_CM_MotorDol`
 
 ## Locals
 

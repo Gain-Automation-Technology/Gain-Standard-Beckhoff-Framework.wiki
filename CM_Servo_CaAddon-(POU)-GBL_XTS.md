@@ -53,7 +53,18 @@ classDiagram
 - Extends: `FB_Base`
 ### Interfaces/Implements
 
-- Implements: `ITF_CM_ServoAddOn`, `ITF_CM_Servo_CA_Addon`# !
+- Implements: `ITF_CM_ServoAddOn`, `ITF_CM_Servo_CA_Addon`
+
+## 🔗 Related Components
+
+This component uses the following components:
+
+- `ITF_CM_Encoder`
+- `ITF_CM_ServoBase`
+- `MC_AddAxisToGroup`
+- `MC_GearInPosCA`
+- `MC_HaltCA`
+- `MC_MoveAbsoluteCA`
 
 ## Locals
 

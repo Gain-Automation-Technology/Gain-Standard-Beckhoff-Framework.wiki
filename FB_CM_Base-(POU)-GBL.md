@@ -51,7 +51,16 @@ classDiagram
 - Extends: [FB_Base](FB_Base-%28POU%29-GBL)
 ### Interfaces/Implements
 
-- Implements: `ITF_CM_Base`# !
+- Implements: `ITF_CM_Base`
+
+## 🔗 Related Components
+
+This component uses the following components:
+
+- `FB_AlarmCollector`
+- `FB_Simulation`
+- `ITF_AlarmCollector_Connector`
+- `ITF_Hmi_Base`
 
 ## Inputs
 

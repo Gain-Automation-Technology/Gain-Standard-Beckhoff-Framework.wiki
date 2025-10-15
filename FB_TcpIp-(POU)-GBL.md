@@ -50,7 +50,15 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: —
-# !
+
+
+## 🔗 Related Components
+
+This component uses the following components:
+
+- `FB_ClientServerConnection`
+- `FB_SocketReceive`
+- `FB_SocketSend`
 
 ## Inputs
 

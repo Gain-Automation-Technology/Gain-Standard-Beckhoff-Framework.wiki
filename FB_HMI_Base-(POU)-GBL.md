@@ -41,7 +41,13 @@ classDiagram
 - Extends: [FB_Base](FB_Base-%28POU%29-GBL)
 ### Interfaces/Implements
 
-- Implements: `ITF_Hmi_Base`# !
+- Implements: `ITF_Hmi_Base`
+
+## 🔗 Related Components
+
+This component uses the following components:
+
+- `ITF_Hmi_ModuleBase`
 
 ## Inputs
 

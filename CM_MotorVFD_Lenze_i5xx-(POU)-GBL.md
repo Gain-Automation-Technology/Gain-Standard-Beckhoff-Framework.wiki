@@ -57,7 +57,14 @@ classDiagram
 - Extends: [FB_CM_Base](FB_CM_Base-%28POU%29-GBL)
 ### Interfaces/Implements
 
-- Implements: `ITF_CM_MotorVFD_Lenze_i5xx`# !
+- Implements: `ITF_CM_MotorVFD_Lenze_i5xx`
+
+## 🔗 Related Components
+
+This component uses the following components:
+
+- `FB_AlarmHandler`
+- `FB_Scale`
 
 ## Outputs
 

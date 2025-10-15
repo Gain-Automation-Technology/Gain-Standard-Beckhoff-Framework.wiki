@@ -36,7 +36,14 @@ classDiagram
 
 ### Interfaces/Implements
 
-- Implements: `ITF_InstancePath`# !
+- Implements: `ITF_InstancePath`
+
+## 🔗 Related Components
+
+This component uses the following components:
+
+- `FB_ReadInstanceName`
+- `FB_TcSourceInfo`
 
 ## Locals
 

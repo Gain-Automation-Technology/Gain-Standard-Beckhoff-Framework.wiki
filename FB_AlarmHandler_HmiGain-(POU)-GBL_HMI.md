@@ -38,7 +38,13 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: —
-# !
+
+
+## 🔗 Related Components
+
+This component uses the following components:
+
+- `ITF_AlarmHandler`
 
 ## Inputs
 

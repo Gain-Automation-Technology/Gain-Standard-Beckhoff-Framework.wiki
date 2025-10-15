@@ -80,7 +80,14 @@ classDiagram
 - Extends: [FB_Base](FB_Base-%28POU%29-GBL)
 ### Interfaces/Implements
 
-- Implements: `ITF_PackML_Parent`, `ITF_PackML_Data`, `ITF_PackML_Command`, `ITF_PackML_Child`# !
+- Implements: `ITF_PackML_Parent`, `ITF_PackML_Data`, `ITF_PackML_Command`, `ITF_PackML_Child`
+
+## 🔗 Related Components
+
+This component uses the following components:
+
+- `FB_SeqControl`
+- `ITF_PackML_Parent`
 
 ## Inputs
 

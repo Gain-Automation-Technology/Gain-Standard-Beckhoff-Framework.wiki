@@ -53,7 +53,18 @@ classDiagram
 - Extends: [FB_Base](FB_Base-%28POU%29-GBL)
 ### Interfaces/Implements
 
-- Implements: `ITF_UN_Base`# !
+- Implements: `ITF_UN_Base`
+
+## 🔗 Related Components
+
+This component uses the following components:
+
+- `FB_AlarmCollector`
+- `FB_PackML`
+- `FB_Simulation`
+- `ITF_AlarmCollector_Connector`
+- `ITF_Hmi_Base`
+- `ITF_PackML_StatusManager`
 
 ## Inputs
 

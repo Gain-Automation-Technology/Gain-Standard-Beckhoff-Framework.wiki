@@ -52,7 +52,21 @@ classDiagram
 - Extends: `FB_CM_Base`
 ### Interfaces/Implements
 
-- Implements: `ITF_CM_MotionGroup_Base`# !
+- Implements: `ITF_CM_MotionGroup_Base`
+
+## 🔗 Related Components
+
+This component uses the following components:
+
+- `FB_AlarmHandler`
+- `MC_GroupDisable`
+- `MC_GroupEnable`
+- `MC_GroupHalt`
+- `MC_GroupReadError`
+- `MC_GroupReadStatus`
+- `MC_GroupReset`
+- `MC_GroupStop`
+- `MC_UngroupAllAxes`
 
 ## Inputs
 

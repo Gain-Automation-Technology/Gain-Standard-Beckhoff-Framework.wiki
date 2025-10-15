@@ -54,7 +54,8 @@ classDiagram
 - Extends: [FB_Base](FB_Base-%28POU%29-GBL)
 ### Interfaces/Implements
 
-- Implements: `ITF_IO_DigitalInput`# !
+- Implements: `ITF_IO_DigitalInput`
+
 
 ## Inputs
 

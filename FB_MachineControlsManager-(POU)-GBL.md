@@ -52,7 +52,15 @@ classDiagram
 - Extends: [FB_Base](FB_Base-%28POU%29-GBL)
 ### Interfaces/Implements
 
-- Implements: `ITF_MachineControlsManager`# !
+- Implements: `ITF_MachineControlsManager`
+
+## 🔗 Related Components
+
+This component uses the following components:
+
+- `FB_DigitalOutput`
+- `FB_StackLights`
+- `ITF_Hmi_Base`
 
 ## Inputs
 

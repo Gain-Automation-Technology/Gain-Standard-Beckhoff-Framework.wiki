@@ -52,7 +52,14 @@ classDiagram
 - Extends: `FB_Base`
 ### Interfaces/Implements
 
-- Implements: `ITF_FB_XTS_Station_Base`# !
+- Implements: `ITF_FB_XTS_Station_Base`
+
+## 🔗 Related Components
+
+This component uses the following components:
+
+- `ITF_CM_XTS_MoverStation`
+- `ITF_FB_XTS_Manager`
 
 ## Inputs
 
