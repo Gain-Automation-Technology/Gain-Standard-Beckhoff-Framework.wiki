@@ -59,13 +59,6 @@ classDiagram
 
 - Implements: `ITF_CM_MotorVFD_Lenze_i5xx`
 
-## 🔗 Related Components
-
-This component uses the following components:
-
-- `FB_AlarmHandler`
-- `FB_Scale`
-
 ## Outputs
 
 | Name | Type | Init | Description |

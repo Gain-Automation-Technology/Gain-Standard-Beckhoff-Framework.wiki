@@ -30,14 +30,6 @@ classDiagram
 ```
 
 
-## 🔗 Related Components
-
-This component uses the following components:
-
-- `MC_CAM_ID`
-- `MC_CAM_REF`
-- `MC_ReadMotionFunctionValues`
-
 ## Inputs
 
 | Name | Type | Init | Description |

@@ -68,14 +68,6 @@ classDiagram
 
 - Implements: `ITF_AlarmHandler`
 
-## 🔗 Related Components
-
-This component uses the following components:
-
-- `FB_TcAlarm`
-- `FB_TcSourceInfo`
-- `ITF_AlarmCollector_Connector`
-
 ## Inputs
 
 | Name | Type | Init | Description |

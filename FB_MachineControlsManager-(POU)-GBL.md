@@ -54,14 +54,6 @@ classDiagram
 
 - Implements: `ITF_MachineControlsManager`
 
-## 🔗 Related Components
-
-This component uses the following components:
-
-- `FB_DigitalOutput`
-- `FB_StackLights`
-- `ITF_Hmi_Base`
-
 ## Inputs
 
 | Name | Type | Init | Description |

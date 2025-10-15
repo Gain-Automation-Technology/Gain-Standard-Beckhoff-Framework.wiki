@@ -47,14 +47,6 @@ classDiagram
 
 - Implements: `ITF_CM_ServoAddOn`
 
-## 🔗 Related Components
-
-This component uses the following components:
-
-- `ITF_CM_Encoder`
-- `MC_CamIn_V2`
-- `MC_CamScaling_V2`
-
 ## Outputs
 
 | Name | Type | Init | Description |

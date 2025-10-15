@@ -46,13 +46,6 @@ classDiagram
 - Implements: —
 
 
-## 🔗 Related Components
-
-This component uses the following components:
-
-- `FB_DigitalInput`
-- `FB_Light`
-
 ## Inputs
 
 | Name | Type | Init | Description |

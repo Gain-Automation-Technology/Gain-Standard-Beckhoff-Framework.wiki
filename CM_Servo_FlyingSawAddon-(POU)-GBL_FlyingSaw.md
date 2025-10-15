@@ -45,14 +45,6 @@ classDiagram
 
 - Implements: `ITF_CM_ServoAddOn`
 
-## 🔗 Related Components
-
-This component uses the following components:
-
-- `ITF_CM_Encoder`
-- `MC_GearInPos`
-- `MC_GearInVelo`
-
 ## Locals
 
 | Name | Type | Init | Description |

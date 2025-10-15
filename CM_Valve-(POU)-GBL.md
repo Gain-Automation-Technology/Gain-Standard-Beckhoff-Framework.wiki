@@ -56,13 +56,6 @@ classDiagram
 
 - Implements: `ITF_CM_Valve`
 
-## 🔗 Related Components
-
-This component uses the following components:
-
-- `FB_AlarmHandler`
-- `FB_DigitalOutput`
-
 ## Inputs
 
 | Name | Type | Init | Description |

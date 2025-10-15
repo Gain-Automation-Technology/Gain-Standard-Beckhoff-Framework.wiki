@@ -55,12 +55,6 @@ classDiagram
 
 - Implements: `ITF_IO_AnalogInput`
 
-## 🔗 Related Components
-
-This component uses the following components:
-
-- `FB_Scale`
-
 ## Inputs
 
 | Name | Type | Init | Description |

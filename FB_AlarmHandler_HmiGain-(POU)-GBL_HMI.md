@@ -40,12 +40,6 @@ classDiagram
 - Implements: —
 
 
-## 🔗 Related Components
-
-This component uses the following components:
-
-- `ITF_AlarmHandler`
-
 ## Inputs
 
 | Name | Type | Init | Description |

@@ -49,15 +49,6 @@ classDiagram
 - Implements: —
 
 
-## 🔗 Related Components
-
-This component uses the following components:
-
-- `FB_AlarmCollector`
-- `FB_AlarmHandler`
-- `FB_TcIoXtsEnvironment`
-- `ITF_AlarmCollector_Connector`
-
 ## Inputs
 
 | Name | Type | Init | Description |

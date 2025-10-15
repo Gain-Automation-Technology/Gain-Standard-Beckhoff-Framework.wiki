@@ -55,14 +55,6 @@ classDiagram
 - Implements: —
 
 
-## 🔗 Related Components
-
-This component uses the following components:
-
-- `FB_LoggerToDB`
-- `FB_LoggerToFile`
-- `FB_LoggerToOutput`
-
 ## Inputs
 
 | Name | Type | Init | Description |

@@ -43,12 +43,6 @@ classDiagram
 
 - Implements: `ITF_Hmi_Base`
 
-## 🔗 Related Components
-
-This component uses the following components:
-
-- `ITF_Hmi_ModuleBase`
-
 ## Inputs
 
 | Name | Type | Init | Description |

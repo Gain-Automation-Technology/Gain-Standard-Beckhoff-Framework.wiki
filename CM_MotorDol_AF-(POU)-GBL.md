@@ -52,13 +52,6 @@ classDiagram
 
 - Implements: `ITF_CM_MotorDol_AF`
 
-## 🔗 Related Components
-
-This component uses the following components:
-
-- `FB_AlarmHandler`
-- `FB_AnalogInput`
-
 ## Inputs
 
 | Name | Type | Init | Description |

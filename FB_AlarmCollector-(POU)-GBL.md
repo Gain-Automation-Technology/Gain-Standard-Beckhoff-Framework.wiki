@@ -69,12 +69,6 @@ classDiagram
 
 - Implements: `ITF_AlarmCollector_Connector`, `ITF_AlarmCollector`
 
-## 🔗 Related Components
-
-This component uses the following components:
-
-- `ITF_AlarmCollector_Connector`
-
 ## Inputs
 
 | Name | Type | Init | Description |

@@ -38,12 +38,6 @@ classDiagram
 
 - Implements: `ITF_TcpIp_Responder`
 
-## 🔗 Related Components
-
-This component uses the following components:
-
-- `FB_TcpIp`
-
 ## Locals
 
 | Name | Type | Init | Description |

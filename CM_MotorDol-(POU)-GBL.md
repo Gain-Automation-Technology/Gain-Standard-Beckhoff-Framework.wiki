@@ -55,14 +55,6 @@ classDiagram
 
 - Implements: `ITF_CM_MotorDol`
 
-## 🔗 Related Components
-
-This component uses the following components:
-
-- `FB_AlarmHandler`
-- `FB_DigitalInput`
-- `FB_DigitalOutput`
-
 ## Inputs
 
 | Name | Type | Init | Description |

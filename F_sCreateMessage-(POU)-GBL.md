@@ -26,7 +26,6 @@ classDiagram
 ```
 
 
-
 ## Inputs
 
 | Name | Type | Init | Description |

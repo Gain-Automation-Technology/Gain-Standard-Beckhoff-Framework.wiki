@@ -52,7 +52,6 @@ classDiagram
 
 - Implements: `ITF_IO_DigitalOutput`
 
-
 ## Inputs
 
 | Name | Type | Init | Description |

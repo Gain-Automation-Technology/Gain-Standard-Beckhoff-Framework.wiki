@@ -29,12 +29,6 @@ classDiagram
 ```
 
 
-## 🔗 Related Components
-
-This component uses the following components:
-
-- `ITF_TcpIp_Responder`
-
 ## Inputs
 
 | Name | Type | Init | Description |

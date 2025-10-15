@@ -53,15 +53,6 @@ classDiagram
 
 - Implements: `ITF_CM_Base`
 
-## 🔗 Related Components
-
-This component uses the following components:
-
-- `FB_AlarmCollector`
-- `FB_Simulation`
-- `ITF_AlarmCollector_Connector`
-- `ITF_Hmi_Base`
-
 ## Inputs
 
 | Name | Type | Init | Description |

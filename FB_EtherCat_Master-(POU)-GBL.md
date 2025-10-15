@@ -29,14 +29,6 @@ classDiagram
 ```
 
 
-## 🔗 Related Components
-
-This component uses the following components:
-
-- `FB_AlarmHandler`
-- `FB_EtherCat_Diag`
-- `ITF_AlarmCollector_Connector`
-
 ## Inputs
 
 | Name | Type | Init | Description |

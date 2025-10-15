@@ -51,12 +51,6 @@ classDiagram
 - Implements: —
 
 
-## 🔗 Related Components
-
-This component uses the following components:
-
-- `FB_DigitalOutput`
-
 ## Inputs
 
 | Name | Type | Init | Description |

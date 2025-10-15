@@ -56,12 +56,6 @@ classDiagram
 
 - Implements: `ITF_CM_XTS_Mover`, `ITF_CM_XTS_MoverStation`
 
-## 🔗 Related Components
-
-This component uses the following components:
-
-- `ITF_FB_XTS_Manager`
-
 ## Inputs
 
 | Name | Type | Init | Description |

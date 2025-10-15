@@ -53,12 +53,6 @@ classDiagram
 
 - Implements: `ITF_AlarmCollector_Connector`
 
-## 🔗 Related Components
-
-This component uses the following components:
-
-- `FB_AlarmHandler`
-
 ## Inputs
 
 | Name | Type | Init | Description |

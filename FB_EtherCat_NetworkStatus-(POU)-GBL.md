@@ -42,12 +42,6 @@ classDiagram
 - Implements: —
 
 
-## 🔗 Related Components
-
-This component uses the following components:
-
-- `ITF_AlarmCollector_Connector`
-
 ## Inputs
 
 | Name | Type | Init | Description |

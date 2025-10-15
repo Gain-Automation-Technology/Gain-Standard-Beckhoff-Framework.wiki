@@ -44,7 +44,6 @@ classDiagram
 - Implements: —
 
 
-
 ## Inputs
 
 | Name | Type | Init | Description |

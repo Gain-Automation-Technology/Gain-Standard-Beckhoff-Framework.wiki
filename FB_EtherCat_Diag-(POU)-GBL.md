@@ -40,18 +40,6 @@ classDiagram
 ```
 
 
-## 🔗 Related Components
-
-This component uses the following components:
-
-- `FB_EcGetAllSlaveAddr`
-- `FB_EcGetAllSlaveStates`
-- `FB_EcGetConfSlaves`
-- `FB_EcGetScannedSlaves`
-- `FB_EcGetSlaveIdentity`
-- `FB_EcSetSlaveState`
-- `FB_SeqTimer`
-
 ## Inputs
 
 | Name | Type | Init | Description |

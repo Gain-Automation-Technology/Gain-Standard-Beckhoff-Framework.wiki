@@ -82,13 +82,6 @@ classDiagram
 
 - Implements: `ITF_PackML_Parent`, `ITF_PackML_Data`, `ITF_PackML_Command`, `ITF_PackML_Child`
 
-## 🔗 Related Components
-
-This component uses the following components:
-
-- `FB_SeqControl`
-- `ITF_PackML_Parent`
-
 ## Inputs
 
 | Name | Type | Init | Description |

@@ -54,13 +54,6 @@ classDiagram
 
 - Implements: `ITF_FB_XTS_Station_Base`
 
-## 🔗 Related Components
-
-This component uses the following components:
-
-- `ITF_CM_XTS_MoverStation`
-- `ITF_FB_XTS_Manager`
-
 ## Inputs
 
 | Name | Type | Init | Description |
