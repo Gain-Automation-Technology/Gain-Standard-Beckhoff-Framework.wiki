@@ -1,7 +1,0 @@
-# DUTs (GBL_Base)
-
-### Items
-- [E_FB_License_ShutDown](E_FB_License_ShutDown-(DUT)-GBL_Base)
-- [E_LicenseNotValidAction](E_LicenseNotValidAction-(DUT)-GBL_Base)
-- [ST_FingerPrint](ST_FingerPrint-(DUT)-GBL_Base)
-- [ST_OemLicense](ST_OemLicense-(DUT)-GBL_Base)

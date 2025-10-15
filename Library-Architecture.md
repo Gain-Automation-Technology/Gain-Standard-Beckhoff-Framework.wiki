@@ -9,12 +9,10 @@ The following diagram shows the relationships between libraries:
 ```mermaid
 graph TD
     GBL["GBL"]:::core
-    GBL_Base["GBL_Base"]:::base
     GBL_Camming["GBL_Camming"]:::module
     GBL_FlyingSaw["GBL_FlyingSaw"]:::module
     GBL_HMI["GBL_HMI"]:::module
     GBL_XTS["GBL_XTS"]:::module
-    GBL --> GBL_Base
     GBL_HMI --> GBL
     GBL_FlyingSaw --> GBL
     GBL_Camming --> GBL
@@ -38,19 +36,13 @@ graph TD
 _No description available_
 
 **Dependencies:**
-- [Gain Beckhoff Base Library](GBL_Base-library)
+- Gain Beckhoff Base Library
 
 **Used By:**
 - [GBL_HMI](GBL_HMI-library)
 - [GBL_FlyingSaw](GBL_FlyingSaw-library)
 - [GBL_Camming](GBL_Camming-library)
 - [GBL_XTS](GBL_XTS-library)
-
-### [GBL_Base](GBL_Base-library)
-_No description available_
-
-**Used By:**
-- [GBL](GBL-library)
 
 ### [GBL_Camming](GBL_Camming-library)
 _No description available_

@@ -87,12 +87,6 @@
 - [ST_StackLightsWithHorn_Config](ST_StackLightsWithHorn_Config-(DUT)-GBL)
 - [ST_TCP_SendVariables](ST_TCP_SendVariables-(DUT)-GBL)
 
-## GBL_Base
-- [E_FB_License_ShutDown](E_FB_License_ShutDown-(DUT)-GBL_Base)
-- [E_LicenseNotValidAction](E_LicenseNotValidAction-(DUT)-GBL_Base)
-- [ST_FingerPrint](ST_FingerPrint-(DUT)-GBL_Base)
-- [ST_OemLicense](ST_OemLicense-(DUT)-GBL_Base)
-
 ## GBL_HMI
 - [E_HMI_CM_Servo_MoveAbsMode_Direction](E_HMI_CM_Servo_MoveAbsMode_Direction-(DUT)-GBL_HMI)
 - [E_HMI_CM_Servo_Seq_Buttons](E_HMI_CM_Servo_Seq_Buttons-(DUT)-GBL_HMI)

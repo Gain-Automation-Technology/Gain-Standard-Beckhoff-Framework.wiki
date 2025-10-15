@@ -730,66 +730,6 @@
 
 
 <details>
-<summary>📁 GBL_Base</summary>
-
-  - [📄 GBL_Base Overview](GBL_Base-library)
-
-<details>
-<summary>  📁 POUs</summary>
-
-<details>
-<summary>  📁 <a href="1_Management_Layer-GBL_Base">1_Management_Layer</a></summary>
-
-
-<details>
-<summary>    📁 <a href="1_Management_Layer-LicenseManagement-GBL_Base">LicenseManagement</a></summary>
-
-      - [📄 FB_LicenseManager](FB_LicenseManager-(POU)-GBL_Base)
-
-
-</details>
-
-
-</details>
-
-
-</details>
-
-<details>
-<summary>  📁 Data Types</summary>
-
-<details>
-<summary>  📁 <a href="DUTs">DUTs</a></summary>
-
-    - [📄 E_FB_License_ShutDown](E_FB_License_ShutDown-(DUT)-GBL_Base)
-    - [📄 E_LicenseNotValidAction](E_LicenseNotValidAction-(DUT)-GBL_Base)
-    - [📄 ST_FingerPrint](ST_FingerPrint-(DUT)-GBL_Base)
-    - [📄 ST_OemLicense](ST_OemLicense-(DUT)-GBL_Base)
-
-
-</details>
-
-
-</details>
-
-<details>
-<summary>  📁 Global Variables</summary>
-
-    - [Global Variables (GBL_Base)](GVLs-GBL_Base)
-
-</details>
-
-<details>
-<summary>  📁 Interfaces</summary>
-
-    - [Interfaces (GBL_Base)](Interfaces-GBL_Base)
-
-</details>
-
-</details>
-
-
-<details>
 <summary>📁 GBL_HMI</summary>
 
   - [📄 GBL_HMI Overview](GBL_HMI-library)
@@ -1187,4 +1127,4 @@
 
 
 ---
-*Generated: 15-10-2025 12:06 UTC+02:00*
+*Generated: 15-10-2025 12:24 UTC+02:00*

@@ -89,10 +89,6 @@
 - [F_tCalcTravelTime](F_tCalcTravelTime-(POU)-GBL)
 - [F_tmTaskCycleTime](F_tmTaskCycleTime-(POU)-GBL)
 
-## GBL_Base
-### Function Blocks
-- [FB_LicenseManager](FB_LicenseManager-(POU)-GBL_Base)
-
 ## GBL_HMI
 ### Function Blocks
 - [FB_AlarmHandler_HmiGain](FB_AlarmHandler_HmiGain-(POU)-GBL_HMI)
