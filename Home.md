@@ -31,11 +31,6 @@
   <strong>ReleaseNotes</strong>
 </div>
 </a>
-<a href="Glossary" style="flex:1 1 240px; text-decoration:none;">
-<div style="border:1px solid #ddd; border-radius:8px; padding:16px; text-align:center;">
-  <strong>📖 Glossary</strong>
-</div>
-</a>
 </div>
 
 ---
@@ -54,4 +49,4 @@ This documentation uses standard TwinCAT terminology:
 
 ---
 
-<!-- generated: 16-10-2025 11:55 UTC +02:00 -->
+<!-- generated: 16-10-2025 12:08 UTC +02:00 -->
