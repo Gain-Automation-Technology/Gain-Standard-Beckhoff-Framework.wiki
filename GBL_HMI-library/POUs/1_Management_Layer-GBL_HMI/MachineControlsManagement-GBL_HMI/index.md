@@ -1,3 +1,8 @@
+
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL_HMI Library</a>
+</div>
+
 # 1 Management Layer-GBL HMI / Machine Controls Management-GBL HMI (GBL_HMI)
 
 ## Implementation

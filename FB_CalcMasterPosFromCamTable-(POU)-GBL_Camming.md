@@ -1,3 +1,8 @@
+
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL_Camming Library</a>
+</div>
+
 # FB_CalcMasterPosFromCamTable (FUNCTION_BLOCK)
 
 [Home](Home) · [POUs](POUs) · [GBL_Camming](GBL_Camming-library)

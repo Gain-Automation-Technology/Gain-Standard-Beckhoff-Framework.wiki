@@ -1,3 +1,8 @@
+
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
+
 # FB_CM_ServoEL72xx_Hardware (FUNCTION_BLOCK)
 
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)

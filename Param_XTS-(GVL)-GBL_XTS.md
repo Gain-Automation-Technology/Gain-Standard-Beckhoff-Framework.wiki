@@ -1,3 +1,8 @@
+
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL_XTS Library</a>
+</div>
+
 [Home](Home) · [GVLs](GVLs) · [GBL_XTS](GBL_XTS-library)
 
 Source: [GBL_XTS/PARAMs/Param_XTS.TcGVL](https://github.com/Gain-Automation-Technology/GBL_XTS/blob/main/GBL_XTS/PARAMs/Param_XTS.TcGVL)

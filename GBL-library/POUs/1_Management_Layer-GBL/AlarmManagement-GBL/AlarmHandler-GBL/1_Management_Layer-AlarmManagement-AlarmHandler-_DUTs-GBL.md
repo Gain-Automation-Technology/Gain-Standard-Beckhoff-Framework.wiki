@@ -1,3 +1,8 @@
+
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
+
 # 1 Management Layer-GBL / AlarmManagement-GBL / AlarmHandler-GBL / DUTs-GBL (GBL)
 
 ### Function Blocks

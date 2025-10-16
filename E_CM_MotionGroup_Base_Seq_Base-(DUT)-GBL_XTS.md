@@ -1,3 +1,8 @@
+
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL_XTS Library</a>
+</div>
+
 [Home](Home) · [Data Types](Data-Types) · [GBL_XTS](GBL_XTS-library)
 
 Source: [GBL_XTS/POUs/4_Control_Modules/CM_MotionGroup_Base/_DUTs/E_CM_MotionGroup_Base_Seq_Base.TcDUT](https://github.com/Gain-Automation-Technology/GBL_XTS/blob/main/GBL_XTS/POUs/4_Control_Modules/CM_MotionGroup_Base/_DUTs/E_CM_MotionGroup_Base_Seq_Base.TcDUT)

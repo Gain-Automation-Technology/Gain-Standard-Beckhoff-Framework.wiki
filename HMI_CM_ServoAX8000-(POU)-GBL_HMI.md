@@ -1,3 +1,8 @@
+
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL_HMI Library</a>
+</div>
+
 # HMI_CM_ServoAX8000 (FUNCTION_BLOCK)
 
 [Home](Home) · [POUs](POUs) · [GBL_HMI](GBL_HMI-library)

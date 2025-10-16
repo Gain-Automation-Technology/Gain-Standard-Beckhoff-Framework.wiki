@@ -1,3 +1,8 @@
+
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
+
 [Home](Home) · [GVLs](GVLs) · [GBL](GBL-library)
 
 Source: [GBL/GVLs/GVL_TwinCatChecks.TcGVL](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/GVLs/GVL_TwinCatChecks.TcGVL)

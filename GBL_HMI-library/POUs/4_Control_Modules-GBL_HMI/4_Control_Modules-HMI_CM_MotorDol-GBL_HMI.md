@@ -1,3 +1,8 @@
+
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL_HMI Library</a>
+</div>
+
 # 4 Control Modules-GBL HMI / HMI CM Motor Dol-GBL HMI (GBL_HMI)
 
 ## Implementation

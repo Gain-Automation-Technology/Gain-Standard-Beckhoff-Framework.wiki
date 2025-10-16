@@ -1,3 +1,8 @@
+
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL_XTS Library</a>
+</div>
+
 # FB_XTS_Station_Base (FUNCTION_BLOCK)
 
 [Home](Home) · [POUs](POUs) · [GBL_XTS](GBL_XTS-library)

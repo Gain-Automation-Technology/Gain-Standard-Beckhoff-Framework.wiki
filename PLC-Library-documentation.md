@@ -1,3 +1,8 @@
+
+<div style="margin-bottom: 12px;">
+  <a href="Home" style="text-decoration:none;">⬅️ Back to Home</a>
+</div>
+
 # PLC Library documentation
 
 Below are the available libraries. Click a card to browse its documentation.

@@ -1,3 +1,8 @@
+
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL_HMI Library</a>
+</div>
+
 [Home](Home) · [GVLs](GVLs) · [GBL_HMI](GBL_HMI-library)
 
 Source: [GBL_HMI/PARAMs/Param_GBL_AlarmHmi.TcGVL](https://github.com/Gain-Automation-Technology/GBL_HMI/blob/main/GBL_HMI/PARAMs/Param_GBL_AlarmHmi.TcGVL)

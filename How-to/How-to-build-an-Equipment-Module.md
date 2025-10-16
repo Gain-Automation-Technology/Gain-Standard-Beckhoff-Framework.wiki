@@ -1,3 +1,6 @@
+<div style="margin-bottom: 12px;">
+  <a href="../How-to" style="text-decoration:none;">⬅️ Back to How-to Guides</a>
+</div>
 <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 20px; border-radius: 8px; margin-bottom: 24px; color: white;">
   <h1 style="margin: 0; color: white; font-size: 28px;">📚 build an Equipment Module</h1>
   <p style="margin: 8px 0 0 0; opacity: 0.9; font-size: 16px;">Gain Beckhoff Library - How-to Guide</p>

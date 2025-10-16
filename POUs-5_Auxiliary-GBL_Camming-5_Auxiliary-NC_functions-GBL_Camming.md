@@ -1,3 +1,8 @@
+
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL_Camming Library</a>
+</div>
+
 # 5 Auxiliary-GBL Camming / NC functions-GBL Camming (GBL_Camming)
 
 ### Function Blocks

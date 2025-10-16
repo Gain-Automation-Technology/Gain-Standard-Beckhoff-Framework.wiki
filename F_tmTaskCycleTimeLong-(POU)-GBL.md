@@ -1,3 +1,8 @@
+
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
+
 # F_tmTaskCycleTimeLong (FUNCTION)
 
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)

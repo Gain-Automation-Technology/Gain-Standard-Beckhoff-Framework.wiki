@@ -1,3 +1,8 @@
+
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
+
 # 4 Control Modules-GBL / Valve-GBL / CM Valve Base-GBL / Statistics-GBL (GBL)
 
 ### Function Blocks
