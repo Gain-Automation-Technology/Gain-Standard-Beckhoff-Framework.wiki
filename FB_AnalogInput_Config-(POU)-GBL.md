@@ -7,7 +7,6 @@ Source: [GBL/POUs/5_Auxiliary/IO/AnalogInput/_Config/FB_AnalogInput_Config.TcPOU
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Properties](#properties)
 
 ## Class Diagram
@@ -39,12 +38,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_AnalogInput_Config`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_tmFilterTime` |`TIME`| `T#0MS` | Filtertime in ms |
 
 
 ## Properties

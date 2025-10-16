@@ -7,7 +7,6 @@ Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve_Base/_Config/FB_CM_Valve_Base
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Properties](#properties)
 
 ## Class Diagram
@@ -41,14 +40,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_CM_Valve_Base_Config`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_bCfgBiStable` |`BOOL`| `` |  |
-| `s_tmCfgBiStableDelay` |`TIME`| `` |  |
-| `s_bCfgStateOnError` |[E_CM_Valve_Base_StateOnError_Type](E_CM_Valve_Base_StateOnError_Type-%28DUT%29-GBL)| `` |  |
 
 
 ## Properties

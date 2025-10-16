@@ -9,7 +9,6 @@ Source: [GBL_HMI/POUs/5_Auxiliary/HMI/Hmi_Button/FB_HmiButton.TcPOU](https://git
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [Locals](#locals)
 - [Methods](#methods)
 
 ## Class Diagram
@@ -62,21 +61,6 @@ classDiagram
 | `q_bState` |`BOOL`| `` | The actual status of the button: TRUE = pressed down |
 | `q_bStateOsr` |`BOOL`| `` | Rising edge of the button state |
 | `q_bStateOsf` |`BOOL`| `` | Falling edge of the button state |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_stHmi` |[ST_Hmi_Button](ST_Hmi_Button-%28DUT%29-GBL_HMI)| `` | With HMI |
-| `s_bState` |`BOOL`| `` |  |
-| `s_bStateOsr` |`BOOL`| `` |  |
-| `s_bStateOsf` |`BOOL`| `` |  |
-| `s_bStatePrev` |`BOOL`| `` |  |
-| `s_bStaButtonDown` |`BOOL`| `` |  |
-| `s_bStaButtonDownOsr` |`BOOL`| `` |  |
-| `s_bStaButtonDownOsf` |`BOOL`| `` |  |
-| `s_bStaButtonDownPrev` |`BOOL`| `` |  |
-| `s_nClickCounter` |`ULINT`| `` |  |
 
 
 ## Methods

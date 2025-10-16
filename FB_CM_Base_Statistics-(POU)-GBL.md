@@ -7,7 +7,6 @@ Source: [GBL/POUs/4_Control_Modules/Base/_Statistics/FB_CM_Base_Statistics.TcPOU
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -42,12 +41,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_CM_Base_Statistics`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_nCntFaults` |`ULINT`| `` |  |
 
 
 ## Methods

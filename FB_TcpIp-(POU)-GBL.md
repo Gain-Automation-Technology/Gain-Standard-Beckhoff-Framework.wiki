@@ -10,7 +10,6 @@ Source: [GBL/POUs/5_Auxiliary/TcpIp/FB_TcpIp.TcPOU](https://github.com/Gain-Auto
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 - [InOuts](#inouts)
-- [Locals](#locals)
 - [Methods](#methods)
 
 ## Class Diagram
@@ -77,25 +76,6 @@ classDiagram
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
 | `iq_sReceiveBuffer` |`STRING(255)`| `` | Buffer to which received data is added. Their is no overflow protection, make sure the received message will still fit in the buffer&#39;s available space. |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_fbConnect` |`FB_ClientServerConnection`| `` | Create/release TCP/IP connection |
-| `s_fbReceive` |`FB_SocketReceive`| `` | Receive TCP/IP data |
-| `s_fbSend` |`FB_SocketSend`| `` | Send TCP/IP data |
-| `s_sReceivedData` |`STRING(255)`| `` | Receiving |
-| `s_eSeqTcpSend` |[E_TCP_SeqSend](E_TCP_SeqSend-%28DUT%29-GBL)| `` | Sending |
-| `s_stTcpSendVariables` |[ST_TCP_SendVariables](ST_TCP_SendVariables-%28DUT%29-GBL)| `` |  |
-| `s_nErrorIdConnect` |`UDINT`| `` | https://infosys.beckhoff.com/english.php?content=../content/1033/tcpipserver/html/tcpipserver_errors_overview.htm&amp;id= |
-| `s_osrErrorConnect` |`R_TRIG`| `` |  |
-| `s_bErrorConnect` |`BOOL`| `` |  |
-| `s_nErrorIdReceive` |`UDINT`| `` | https://infosys.beckhoff.com/english.php?content=../content/1033/tcpipserver/html/TcpIpServer_Errors_Overview.htm&amp;id= |
-| `s_osrErrorReceive` |`R_TRIG`| `` |  |
-| `s_bErrorReceive` |`BOOL`| `` |  |
-| `s_nErrorIdSend` |`UDINT`| `` |  |
-| `s_tonDisconnected` |`TON`| `` |  |
 
 
 ## Methods

@@ -7,7 +7,6 @@ Source: [GBL/POUs/5_Auxiliary/IO/DigitalInput/FB_DigitalInput.TcPOU](https://git
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -45,29 +44,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_DigitalInput`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfConfig` |`ITF_DigitalInput_Config`| `s_fbConfig` | Configuration struct as an interface |
-| `s_fbConfig` |`FB_DigitalInput_Config`| `` |  |
-| `s_itfStatistics` |`ITF_BaseExt_Statistics`| `s_fbStatistics` | Statistics |
-| `s_fbStatistics` |`FB_BaseExt_Statistics`| `` |  |
-| `s_bStaInput` |`BOOL`| `` | Processed input value |
-| `s_bStaInputFiltered` |`BOOL`| `` | Filtered input |
-| `s_bStaInputRaw` |`BOOL`| `` | Raw value input (can be inverted), without filtering and delays |
-| `s_bStaInputOsr` |`BOOL`| `` | One shot rising edge value input |
-| `s_bStaInputOsf` |`BOOL`| `` | One shot falling edge value input |
-| `s_bStaInputRawOsr` |`BOOL`| `` | One shot rising edge raw value input |
-| `s_bStaInputRawOsf` |`BOOL`| `` | One shot falling edge raw value input |
-| `s_bStaInputPrev` |`BOOL`| `` |  |
-| `s_tonShiftTime` |`TP`| `` | Shiftondelay |
-| `s_tmShiftDuration` |`TIME`| `` | Shift signal duration |
-| `s_osrStaInputFilt` |`R_TRIG`| `` |  |
-| `s_osfStaInputFilt` |`F_TRIG`| `` |  |
-| `s_bStaSimulation_On` |`BOOL`| `` | Simulation |
-| `s_bActSimulation_Value` |`BOOL`| `` | Value for testing |
 
 
 ## Methods

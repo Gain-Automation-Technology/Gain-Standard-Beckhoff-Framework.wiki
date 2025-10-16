@@ -7,7 +7,6 @@ Source: [GBL/POUs/1_Management_Layer/MachineControlsManagement/_Config/FB_Machin
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Properties](#properties)
 
 ## Class Diagram
@@ -41,17 +40,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_MachineControlsManager_Config`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_aItfDiBtnStart` |`ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStartButtons] OF ITF_DigitalInput_Config`| `` | Digital inputs |
-| `s_aItfDiBtnStop` |`ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStopButtons] OF ITF_DigitalInput_Config`| `` |  |
-| `s_itfDoStartButtonLight` |`ITF_DigitalOutput_Config`| `` | Digital outputs |
-| `s_itfDoStopButtonLight` |`ITF_DigitalOutput_Config`| `` |  |
-| `s_tmStartButtonLight_FlashTime` |`TIME`| `T#500MS` | Duration of a flash of the start button light. |
-| `s_itfStackLight` |`ITF_StackLight_Config`| `` | Configuration of the stacklight |
 
 
 ## Properties

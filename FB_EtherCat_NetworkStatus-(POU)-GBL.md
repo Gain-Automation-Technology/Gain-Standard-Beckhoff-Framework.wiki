@@ -9,7 +9,6 @@ Source: [GBL/POUs/5_Auxiliary/Ethercat/EtherCat_NetworkStatus/FB_EtherCat_Networ
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -56,17 +55,6 @@ classDiagram
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
 | `q_bStaNetworkOk` |`BOOL`| `` | Network is Ok |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_bSimulateEcatMasterState` |`BOOL`| `` | Simulate ethercat master state, set state ok |
-| `s_bNetworkOk` |`BOOL`| `` |  |
-| `s_tonNetWorkOk` |`TON`| `` |  |
-| `s_bEnableEcatMasterDiag` |`ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF BOOL`| `` |  |
-| `s_fbEcatMasterDiag` |`ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF FB_EtherCat_Master`| `` |  |
-| `s_fbConfig` |`FB_EtherCat_NetworkStatus_Config`| `` | Config |
 
 
 ## Methods

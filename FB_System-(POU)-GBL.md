@@ -7,7 +7,6 @@ Source: [GBL/POUs/1_Management_Layer/System/FB_System.TcPOU](https://github.com/
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -38,37 +37,6 @@ classDiagram
 
 - Implements: —
 
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_nIndex` |`INT`| `` |  |
-| `s_fbCurTaskIndex` |`GETCURTASKINDEX`| `` | Beckhoff FB |
-| `s_fbGETSYSTEMTIME` |`GETSYSTEMTIME`| `` | Beckhoff FB |
-| `s_tFileTime` |`T_FileTime`| `` |  |
-| `s_nTaskIndex` |`BYTE`| `` |  |
-| `s_fbFlashPulse500mHz` |`FB_FlashPulse`| `` |  |
-| `s_fbFlashPulse1Hz` |`FB_FlashPulse`| `` |  |
-| `s_fbFlashPulse2Hz` |`FB_FlashPulse`| `` |  |
-| `s_fbFlashPulse4Hz` |`FB_FlashPulse`| `` |  |
-| `s_wLastMinute` |`WORD`| `` |  |
-| `s_nSecondsSinceStart` |`UDINT`| `` | System time |
-| `s_tmTaskCycleTime` |`TIME`| `` |  |
-| `s_dtLocalSystemTime` |`DT`| `` |  |
-| `s_stLocalTime` |`TIMESTRUCT`| `` | year/month/day/hour/minute/second/ms |
-| `s_sLocalDateYYYYMMDD` |`STRING`| `` |  |
-| `s_sLocalTimeHHMMSS` |`STRING`| `` |  |
-| `s_sHmiFormatDateTime` |`STRING`| `` |  |
-| `s_bPulse500mHz` |`BOOL`| `` | Flash pulse at 0.5 Hz |
-| `s_bPulse1Hz` |`BOOL`| `` | Flash pulse at 1 Hz |
-| `s_bPulse2Hz` |`BOOL`| `` | Flash pulse at 2 Hz |
-| `s_bPulse4Hz` |`BOOL`| `` | Flash pulse at 4 Hz |
-| `s_bOsrMinute` |`BOOL`| `` | Trigger one-shot at 1 Minute |
-| `s_bOsr500mHz` |`BOOL`| `` | Trigger one-shot at 0.5 Hz |
-| `s_bOsr1Hz` |`BOOL`| `` | Trigger one-shot at 1 Hz |
-| `s_bOsr2Hz` |`BOOL`| `` | Trigger one-shot at 2 Hz |
-| `s_bOsr4Hz` |`BOOL`| `` | Trigger one-shot at 4 Hz |
 
 
 ## Methods

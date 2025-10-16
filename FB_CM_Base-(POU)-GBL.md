@@ -8,7 +8,6 @@ Source: [GBL/POUs/4_Control_Modules/Base/FB_CM_Base.TcPOU](https://github.com/Ga
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -59,19 +58,6 @@ classDiagram
 | `i_bAlwManualCtrl` |`BOOL`| `FALSE` | Allow manual control from HMI block |
 | `i_bReqSimulation` |`BOOL`| `FALSE` | Request simulation, no hardware used/needed |
 | `i_itfAlarmCollector_Parent` |`ITF_AlarmCollector`| `` | Interface of the parent alarm collector |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_bReqResetAlarms` |`BOOL`| `` |  |
-| `s_bReqSimulation` |`BOOL`| `` |  |
-| `s_itfHmi` |`ITF_Hmi_Base`| `` |  |
-| `s_itfConfig_CmBase` |`ITF_CM_Base_Config`| `s_fbConfig_CmBase` | Config |
-| `s_fbConfig_CmBase` |`FB_CM_Base_Config`| `` |  |
-| `s_itfStatistics_CmBase` |`ITF_CM_Base_Statistics`| `s_fbStatistics_CmBase` | Statistics |
-| `s_fbStatistics_CmBase` |`FB_CM_Base_Statistics`| `` |  |
-| `s_fbAlarmCollector` |`FB_AlarmCollector`| `` | Alarm control |
 
 
 ## Methods

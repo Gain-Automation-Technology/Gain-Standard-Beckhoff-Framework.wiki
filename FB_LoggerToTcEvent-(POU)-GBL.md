@@ -7,7 +7,6 @@ Source: [GBL/POUs/5_Auxiliary/Logging/FB_LoggerToTcEvent.TcPOU](https://github.c
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -46,30 +45,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_FB_LogWriter`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_sLogString` |`STRING(500)`| `` |  |
-| `s_sPosition` |`T_MaxString`| `` |  |
-| `s_sPouName` |`T_MaxString`| `` |  |
-| `s_sInstance` |`T_MaxString`| `` |  |
-| `s_bAddSeperator` |`BOOL`| `` |  |
-| `s_sSeperationChars` |`STRING(5)`| `&#39;, &#39;` | Select &#39;$t&#39; for tab. |
-| `s_eSeverityLevel` |[E_LogSeverity](E_LogSeverity-%28DUT%29-GBL)| `` |  |
-| `s_fbMsgFatal` |`FB_TcMessage`| `` |  |
-| `s_fbMsgError` |`FB_TcMessage`| `` |  |
-| `s_fbMsgWarn` |`FB_TcMessage`| `` |  |
-| `s_fbMsgInfo` |`FB_TcMessage`| `` |  |
-| `s_fbMsgDebug` |`FB_TcMessage`| `` |  |
-| `s_fbMsgTrace` |`FB_TcMessage`| `` |  |
-| `s_stFatalEventEntry` |`TcEventEntry`| `TC_EVENTS.GBL_TcLogger.Event_Fatal` |  |
-| `s_stErrorEventEntry` |`TcEventEntry`| `TC_EVENTS.GBL_TcLogger.Event_Error` |  |
-| `s_stWarningEventEntry` |`TcEventEntry`| `TC_EVENTS.GBL_TcLogger.Event_Warning` |  |
-| `s_stInfoEventEntry` |`TcEventEntry`| `TC_EVENTS.GBL_TcLogger.Event_Info` |  |
-| `s_stDebugEventEntry` |`TcEventEntry`| `TC_EVENTS.GBL_TcLogger.Event_Debug` |  |
-| `s_stTraceEventEntry` |`TcEventEntry`| `TC_EVENTS.GBL_TcLogger.Event_Trace` |  |
 
 
 ## Methods

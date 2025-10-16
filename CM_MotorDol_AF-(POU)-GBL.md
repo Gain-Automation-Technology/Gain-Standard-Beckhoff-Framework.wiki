@@ -9,7 +9,6 @@ Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_AnalogPosition
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -64,23 +63,6 @@ classDiagram
 | ---- | ---- | ---- | ----------- |
 | `q_bStaInPosition` |`BOOL`| `` | Motor is in position (and standing still) |
 | `q_fStaPosition` |`LREAL`| `` | Motor position |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_tonDeltaPosCheck_Interval` |`TON`| `` | timers and timer values |
-| `s_fbAlmNotInPosition` |`FB_AlarmHandler`| `` |  |
-| `s_fbAlmFeedbackPosition` |`FB_AlarmHandler`| `` |  |
-| `s_fbAlmSoftLimitFwd` |`FB_AlarmHandler`| `` |  |
-| `s_fbAlmSoftLimitRev` |`FB_AlarmHandler`| `` |  |
-| `s_fDeltaPos` |`LREAL`| `` | Values |
-| `s_fPrevPosition` |`LREAL`| `` |  |
-| `s_bCmdMoveToPosition` |`BOOL`| `` | Commands |
-| `s_fCmdPosition` |`LREAL`| `` |  |
-| `s_fActPosition` |`LREAL`| `` | Statusses |
-| `s_fbActPosition` |`FB_AnalogInput`| `` | Actual position of the motor |
-| `s_fSimValActPos` |`LREAL`| `` | Simulated actual position |
 
 
 ## Methods

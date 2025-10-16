@@ -7,7 +7,6 @@ Source: [GBL/POUs/5_Auxiliary/IO/DigitalInput/_Config/FB_DigitalInput_Config.TcP
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Properties](#properties)
 
 ## Class Diagram
@@ -41,14 +40,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_DigitalInput_Config`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_bCfgInvert` |`BOOL`| `FALSE` | Configuration: invert the input |
-| `s_tmOnDelay` |`TIME`| `T#0MS` | Ondelay in ms |
-| `s_tmOffDelay` |`TIME`| `T#0MS` | Offdelay in ms |
 
 
 ## Properties

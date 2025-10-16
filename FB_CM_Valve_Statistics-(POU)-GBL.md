@@ -7,7 +7,6 @@ Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve/_Statistics/FB_CM_Valve_Stati
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -44,13 +43,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_CM_Valve_Statistics`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_tmMoveOffTime` |`TIME`| `` | The duration for the cylinder to reach ON position of the last movement |
-| `s_tmMoveOnTime` |`TIME`| `` | The duration for the cylinder to reach OFF position of the last movement |
 
 
 ## Methods

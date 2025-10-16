@@ -8,7 +8,6 @@ Source: [GBL_Camming/POUs/4_Control_Modules/CM_Servo_Camming/CM_Servo_CammingAdd
 
 - [Class Diagram](#class-diagram)
 - [Outputs](#outputs)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -52,19 +51,6 @@ classDiagram
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
 | `q_bCamInSync` |`BOOL`| `` | CAM IN in sync &gt; axis is coupled and cam is queued |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfMaster` |`ITF_CM_Encoder`| `` |  |
-| `s_itfAxis` |`ITF_CM_Encoder`| `` |  |
-| `s_fbCamIn` |`MC_CamIn_V2`| `` |  |
-| `s_stCamInScaling` |`ST_CamScalingData`| `` |  |
-| `s_stCamInOptions` |`ST_CamInOptions_V2`| `` |  |
-| `s_fbCamScale` |`MC_CamScaling_V2`| `` |  |
-| `s_stCamScaleScaling` |`ST_CamScalingData`| `` |  |
-| `s_stCamScaleOptions` |`ST_CamScalingOptions_V2`| `` |  |
 
 
 ## Methods

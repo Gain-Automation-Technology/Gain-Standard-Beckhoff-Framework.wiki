@@ -9,7 +9,6 @@ Source: [GBL_XTS/POUs/5_Auxiliary/XTS/XTS_Environment/FB_XTS_Environment.TcPOU](
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -63,31 +62,6 @@ classDiagram
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
 | `q_stStaAlarms_CollectedAction` |`ST_AlarmCollector_ActionStates`| `` | Collected state of alarm handlers and child alarm collectors |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_fbAlarmCollector` |`FB_AlarmCollector`| `` | Alarm control |
-| `s_fbAlmMoverDetectionFailed` |`FB_AlarmHandler`| `` |  |
-| `s_fbAlmNotAllMoverPositionsValid` |`FB_AlarmHandler`| `` |  |
-| `s_fbAlmExpectedAndDetectedMoversNotEqual` |`FB_AlarmHandler`| `` |  |
-| `s_fbAlmDCLinkVoltageNotOk` |`FB_AlarmHandler`| `` |  |
-| `s_fbAlmDriveStatus` |`FB_AlarmHandler`| `` |  |
-| `s_fbXTSEnvironment` |`FB_TcIoXtsEnvironment`| `` | Needed for XTS Processing Unit - XTS diag and visu |
-| `s_arrDCLinkVoltageModule` |`ARRAY[0..s_nMaxNrOfModules] OF UINT`| `` | actual DC link voltage of XTS module from COE update |
-| `s_arrAux24VoltageModule` |`ARRAY[0..s_nMaxNrOfModules] OF UINT`| `` | actual aux 24 voltage of XTS module from COE update |
-| `s_arrDeviceInfoModule` |`ARRAY[0..s_nMaxNrOfModules] OF UDINT`| `` | device info of XTS module from COE update |
-| `s_arrDiagDataModule` |`ARRAY[0..s_nMaxNrOfModules] OF ST_AT2xxxDiagData`| `` | device info of XTS module from COE update |
-| `s_bStaError` |`BOOL`| `` | Local variables |
-| `s_bEnvironmentReady` |`BOOL`| `` |  |
-| `s_nNrOfModules` |`DINT`| `` |  |
-| `s_fTrackLenght` |`LREAL`| `` |  |
-| `s_nModuleLoop` |`UINT`| `` |  |
-| `s_bPowerOK` |`BOOL`| `` |  |
-| `s_bIsInitialized` |`BOOL`| `` |  |
-| `s_bStaAllPositionsValid` |`BOOL`| `` |  |
-| `s_nMaxNrOfModules` |`DINT`| `100` |  |
 
 
 ## Methods

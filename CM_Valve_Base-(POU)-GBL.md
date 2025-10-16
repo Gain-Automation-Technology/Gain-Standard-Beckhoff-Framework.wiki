@@ -7,7 +7,6 @@ Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve_Base/CM_Valve_Base.TcPOU](htt
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -45,24 +44,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_CM_Valve_Base`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfConfig_Base` |`ITF_CM_Valve_Base_Config`| `s_fbConfig_Base` | Configuration struct as an interface |
-| `s_fbConfig_Base` |`FB_CM_Valve_Base_Config`| `` |  |
-| `s_itfStatistics_Base` |`ITF_CM_Valve_Base_Statistics`| `s_fbStatistics_Base` | Statistics |
-| `s_fbStatistics_Base` |`FB_CM_Valve_Base_Statistics`| `` |  |
-| `s_bStaOn` |`BOOL`| `` | Valve in ON position |
-| `s_bStaOff` |`BOOL`| `` | Valve in OFF position |
-| `s_bStaReleased` |`BOOL`| `` | Valve in released/unknown position |
-| `s_bCmdOn` |`BOOL`| `` | Command to go to ON position |
-| `s_bCmdOff` |`BOOL`| `` | Command to go to OFF position |
-| `s_bCmdOutput_On` |`BOOL`| `` | Command to set the output to ON state |
-| `s_bCmdOutput_Off` |`BOOL`| `` | Command to set the output to OFF state |
-| `s_tonBiStableDelayOn` |`TON`| `` | Timer for bi stable output delay ON |
-| `s_tonBiStableDelayOff` |`TON`| `` | Timer for bi stable output delay OFF |
 
 
 ## Methods

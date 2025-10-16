@@ -7,7 +7,6 @@ Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Base/CM_MotorV
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -47,30 +46,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_CM_MotorVFD_Base`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfConfig_Base` |`ITF_CM_MotorVFD_Base_Config`| `s_fbConfig_Base` | Configuration struct as an interface |
-| `s_fbConfig_Base` |`FB_CM_MotorVFD_Base_Config`| `` | Configuration struct as an interface |
-| `s_bStaMovingFwd` |`BOOL`| `` | Status bit - Motor is running at wanted speed in forward direction |
-| `s_bStaMovingRev` |`BOOL`| `` | Status bit - Motor is running at wanted speed in reverse direction |
-| `s_bStaRunAtVelocity` |`BOOL`| `` | Status bit - Motor is running at wanted speed |
-| `s_bStaStandstill` |`BOOL`| `` | Status bit - Speed is equal to zero |
-| `s_bStaReversedDirection` |`BOOL`| `` | Status bit - Direction reversed |
-| `s_fActSpeed` |`LREAL`| `` |  |
-| `s_fActVelocity` |`LREAL`| `` |  |
-| `s_bCmdQuickStop` |`BOOL`| `` | Command bit - Quick stop |
-| `s_bCmdRun` |`BOOL`| `` | Command bit - Run |
-| `s_bCmdJog` |`BOOL`| `` | Command bit - Jog |
-| `s_bCmdReverseDirection` |`BOOL`| `` | Command bit - Invert direction |
-| `s_fCmdSpeed` |`LREAL`| `` |  |
-| `s_fCmdVelocity` |`LREAL`| `` |  |
-| `s_itfStatistics_Base` |`ITF_CM_MotorVFD_Base_Statistics`| `s_fbStatistics_Base` | Statistics |
-| `s_fbStatistics_Base` |`FB_CM_MotorVFD_Base_Statistics`| `` |  |
-| `s_fbAlmReverseNotAllowed` |`FB_AlarmHandler`| `` | Warning |
-| `s_fbAlmInvalidVelocity` |`FB_AlarmHandler`| `` | Warning |
 
 
 ## Methods

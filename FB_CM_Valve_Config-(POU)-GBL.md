@@ -7,7 +7,6 @@ Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve/_Config/FB_CM_Valve_Config.Tc
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Properties](#properties)
 
 ## Class Diagram
@@ -41,18 +40,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_CM_Valve_Config`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfCfgAlmFeedbackOn` |`ITF_AlarmHandler_Config`| `` |  |
-| `s_itfCfgAlmFeedbackOff` |`ITF_AlarmHandler_Config`| `` |  |
-| `s_itfCfgAlmFeedbackBothOn` |`ITF_AlarmHandler_Config`| `` |  |
-| `s_itfFeedbackOn` |`ITF_DigitalInput_Config`| `` | Number of digital inputs configs for the feedback of the valve when ON |
-| `s_itfFeedbackOff` |`ITF_DigitalInput_Config`| `` | Number of digital inputs configs for the feedback of the valve when OFF |
-| `s_itfVvOn` |`ITF_DigitalOutput_Config`| `` | output control direction ON |
-| `s_itfVvOff` |`ITF_DigitalOutput_Config`| `` | output control direction OFF |
 
 
 ## Properties

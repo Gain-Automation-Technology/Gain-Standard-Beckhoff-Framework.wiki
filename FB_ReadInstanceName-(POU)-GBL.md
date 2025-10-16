@@ -7,7 +7,6 @@ Source: [GBL/POUs/5_Auxiliary/InstancePath/FB_ReadInstanceName.TcPOU](https://gi
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -22,15 +21,6 @@ classDiagram
     }
 ```
 
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_sPathFull` |`T_MaxString`| `` |  |
-| `s_sInstancePath` |`T_MaxString`| `` |  |
-| `c_nDeletePartsBackside` |`UDINT`| `1` | Delete parts to do at backside |
-| `c_nDeletePartsFrontside` |`UDINT`| `2` | Delete parts to do at frontside |
 
 
 ## Methods

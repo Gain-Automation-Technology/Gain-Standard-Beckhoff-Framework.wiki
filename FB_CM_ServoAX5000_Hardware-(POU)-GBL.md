@@ -7,7 +7,6 @@ Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoAX5000/_Hardware/FB_CM_ServoA
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -42,12 +41,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_CM_ServoAX5000_Hardware`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_DtReference` |`FB_DigitalInput`| `` |  |
 
 
 ## Methods

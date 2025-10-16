@@ -8,7 +8,6 @@ Source: [GBL/POUs/5_Auxiliary/Calc Motion Functions/F_fCalcShortestModuloStopPos
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
-- [Locals](#locals)
 
 ## Class Diagram
 
@@ -37,12 +36,5 @@ classDiagram
 | `i_fJerk` |`LREAL`| `` | Jerk [&gt;0] |
 | `i_fModuloFactor` |`LREAL`| `` | Modulo factor of the axis |
 | `i_fTimeDelay` |`LREAL`| `50` | Extra tolerance to avoid moving backwards by timing difference |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_fCalculatedTolerance` |`LREAL`| `` | Calculated tolerance for timing difference (50ms compensation for 5ms task = 1/3 gap) |
-| `s_fCalculatedStopPosition` |`LREAL`| `` |  |
 
 

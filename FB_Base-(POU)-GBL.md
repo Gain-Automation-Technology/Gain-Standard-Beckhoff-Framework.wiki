@@ -7,7 +7,6 @@ Source: [GBL/POUs/5_Auxiliary/Base/FB_Base.TcPOU](https://github.com/Gain-Automa
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -36,13 +35,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_Base`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_bInitDone` |`BOOL`| `FALSE` | Init is done |
-| `s_fbInstancePath` |`FB_ReadInstanceName`| `` | Read the name of the instance |
 
 
 ## Methods

@@ -9,7 +9,6 @@ Source: [GBL/POUs/5_Auxiliary/Calc Motion Functions/F_bCalcDistanceAndTimeToChan
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [Locals](#locals)
 
 ## Class Diagram
 
@@ -45,32 +44,5 @@ classDiagram
 | ---- | ---- | ---- | ----------- |
 | `q_fDistance` |`LREAL`| `` | Calculated distance |
 | `q_tTime` |`LREAL`| `` | Calculated time |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_ft0` |`LREAL`| `` |  |
-| `s_ft1` |`LREAL`| `` |  |
-| `s_ft2` |`LREAL`| `` | Time jerk control start of move |
-| `s_ft3` |`LREAL`| `` | Time constant Acceleration |
-| `s_ft4` |`LREAL`| `` | Time jerk control end of move |
-| `s_fv0` |`LREAL`| `` |  |
-| `s_fv1` |`LREAL`| `` |  |
-| `s_fv2` |`LREAL`| `` | Speed difference start jerk control |
-| `s_fv3` |`LREAL`| `` | Speed difference constant acceleration |
-| `s_fv4` |`LREAL`| `` | Speed difference end jerk control |
-| `s_fp0` |`LREAL`| `` |  |
-| `s_fp1` |`LREAL`| `` |  |
-| `s_fp2` |`LREAL`| `` | Position difference start jerk control |
-| `s_fp3` |`LREAL`| `` | Position difference constant acceleration |
-| `s_fp4` |`LREAL`| `` | Position difference end jerk control |
-| `s_fV` |`LREAL`| `` |  |
-| `s_fA` |`LREAL`| `` |  |
-| `s_fAStart` |`LREAL`| `` |  |
-| `s_fJ` |`LREAL`| `` |  |
-| `s_fCheckV` |`LREAL`| `` |  |
-| `s_fVJerk` |`LREAL`| `` |  |
-| `s_fVTop` |`LREAL`| `` |  |
 
 

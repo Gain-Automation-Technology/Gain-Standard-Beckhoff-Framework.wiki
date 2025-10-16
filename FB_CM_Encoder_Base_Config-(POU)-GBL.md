@@ -7,7 +7,6 @@ Source: [GBL/POUs/4_Control_Modules/Motion/CM_Encoder_Base/_Config/FB_CM_Encoder
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Properties](#properties)
 
 ## Class Diagram
@@ -41,17 +40,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_CM_Encoder_Base_Config`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfAlmServoCommand` |`ITF_AlarmHandler_Config`| `` | Error function commands |
-| `s_itfAlmWriteEncoderOffset` |`ITF_AlarmHandler_Config`| `` | Timeout uploading encoder offset |
-| `s_itfAlmAxis` |`ITF_AlarmHandler_Config`| `` | NC axis has an alarm |
-| `s_eAxisType` |[E_CM_Encoder_AxisType](E_CM_Encoder_AxisType-%28DUT%29-GBL)| `` | Axis type - used for sending the act pos to hmi |
-| `s_bEnableCalibration` |`BOOL`| `` | Enable Calibration button only available with an absolute encoder |
-| `s_fSetReferencePos` |`LREAL`| `` | Reference position |
 
 
 ## Properties

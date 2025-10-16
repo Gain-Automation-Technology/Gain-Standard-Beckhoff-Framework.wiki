@@ -7,7 +7,6 @@ Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_Base/_Config/F
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Properties](#properties)
 
 ## Class Diagram
@@ -41,15 +40,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_CM_MotorDol_Base_Config`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_bCfgEnableReverse` |`BOOL`| `` |  |
-| `s_tmCfgOutputStartDelay` |`TIME`| `` |  |
-| `s_tmCfgReversingDelay` |`TIME`| `` |  |
-| `s_tmCfgStartDelay` |`TIME`| `` |  |
 
 
 ## Properties

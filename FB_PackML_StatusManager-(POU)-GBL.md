@@ -8,7 +8,6 @@ Source: [GBL/POUs/1_Management_Layer/PackMLManagement/PackMLStatusManager/FB_Pac
 
 - [Class Diagram](#class-diagram)
 - [Outputs](#outputs)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -51,12 +50,6 @@ classDiagram
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
 | `q_astPackML_status` |`ARRAY[1..Param_packML.c_nMaxNrOfChildren] OF ST_PackML_Status`| `` | Array with PackML statusses per FB_PackML |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_aitfPackMLinterface_List` |`ARRAY[1..Param_packML.c_nMaxNrOfChildren] OF ITF_PackML_Child`| `` |  |
 
 
 ## Methods

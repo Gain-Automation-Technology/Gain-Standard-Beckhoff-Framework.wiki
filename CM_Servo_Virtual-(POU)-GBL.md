@@ -7,7 +7,6 @@ Source: [GBL/POUs/4_Control_Modules/Motion/CM_Servo_Virtual/CM_Servo_Virtual.TcP
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -42,18 +41,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_CM_Servo_Virtual`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfConfig` |`ITF_CM_Servo_Virtual_Config`| `s_fbConfig` | Configuration struct as an interface |
-| `s_fbConfig` |`FB_CM_Servo_Virtual_Config`| `` |  |
-| `s_itfStatistics` |`ITF_CM_Base_Statistics`| `s_fbStatistics` | Statistics |
-| `s_fbStatistics` |`FB_CM_Base_Statistics`| `` |  |
-| `s_itfAlarms` |`ITF_CM_Servo_Virtual_Alarms`| `s_fbAlarms` |  |
-| `s_fbAlarms` |`FB_CM_Servo_Virtual_Alarms`| `` |  |
-| `s_fbHardware` |`FB_CM_Servo_Virtual_Hardware`| `` |  |
 
 
 ## Methods

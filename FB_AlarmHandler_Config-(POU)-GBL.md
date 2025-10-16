@@ -7,7 +7,6 @@ Source: [GBL/POUs/1_Management_Layer/AlarmManagement/AlarmHandler/_DUTs/FB_Alarm
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Properties](#properties)
 
 ## Class Diagram
@@ -41,17 +40,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_AlarmHandler_Config`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_bCfgEnable` |`BOOL`| `TRUE` | Enable of the alarm |
-| `s_tmCfgDelay` |`TIME`| `T#0MS` | Alarm delay time (T#s) |
-| `s_eCfgSeverity` |[E_Alarm_Severity](E_Alarm_Severity-%28DUT%29-GBL)| `E_Alarm_Severity.None` | Alarm serverity. |
-| `s_bCfgAutoReset` |`BOOL`| `FALSE` | Alarm will reset itself when CmdRaise is inactive |
-| `s_stCfgEventEntry` |`TcEventEntry`| `TC_EVENTS.GBL_TcAlarm.Event` | Optional. Event entry |
-| `s_nCfgId` |`LINT`| `0` | Optional ID for other Hmi&#39;s than Twincat |
 
 
 ## Properties

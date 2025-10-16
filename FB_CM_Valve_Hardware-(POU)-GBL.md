@@ -7,7 +7,6 @@ Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve/_Hardware/FB_CM_Valve_Hardwar
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Properties](#properties)
 
 ## Class Diagram
@@ -41,15 +40,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_CM_Valve_Hardware`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_fbFbOn` |`FB_DigitalInput`| `` |  |
-| `s_fbFbOff` |`FB_DigitalInput`| `` |  |
-| `s_fbVvOn` |`FB_DigitalOutput`| `` |  |
-| `s_fbVvOff` |`FB_DigitalOutput`| `` |  |
 
 
 ## Properties

@@ -7,7 +7,6 @@ Source: [GBL/POUs/5_Auxiliary/Logging/FB_LoggerCore.TcPOU](https://github.com/Ga
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -59,15 +58,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_FB_Logger`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_nMAXLOGGERS` |`UINT`| `10` |  |
-| `s_aitfLoggers` |`ARRAY[0..s_nMAXLOGGERS] OF ITF_FB_LogWriter`| `` |  |
-| `s_nLoggers` |`UINT`| `0` |  |
-| `s_eSeverityLevel` |[E_LogSeverity](E_LogSeverity-%28DUT%29-GBL)| `` | Property variables -  You must not read or write these directly, use the property!!! |
 
 
 ## Methods

@@ -9,7 +9,6 @@ Source: [GBL/POUs/5_Auxiliary/Filters/FB_FilterOnOffDelay.TcPOU](https://github.
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [Locals](#locals)
 
 ## Class Diagram
 
@@ -37,12 +36,5 @@ classDiagram
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
 | `q_bValueFiltered` |`BOOL`| `` | Filtered output value |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_tonOndelay` |`TON`| `` | on delay filter timer |
-| `s_tofOffDelay` |`TOF`| `` | off delay filter timer |
 
 

@@ -7,7 +7,6 @@ Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Hardware/FB_C
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Properties](#properties)
 
 ## Class Diagram
@@ -41,17 +40,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_CM_MotorDol_Hardware`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_fbThThermOk` |`FB_DigitalInput`| `` |  |
-| `s_fbFbForward` |`FB_DigitalInput`| `` |  |
-| `s_fbFbReverse` |`FB_DigitalInput`| `` |  |
-| `s_fbStart` |`FB_DigitalOutput`| `` |  |
-| `s_fbForward` |`FB_DigitalOutput`| `` |  |
-| `s_fbReverse` |`FB_DigitalOutput`| `` |  |
 
 
 ## Properties

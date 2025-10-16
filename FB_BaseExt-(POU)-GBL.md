@@ -7,7 +7,6 @@ Source: [GBL/POUs/5_Auxiliary/Base/FB_BaseExt.TcPOU](https://github.com/Gain-Aut
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Methods](#methods)
 
 ## Class Diagram
@@ -38,16 +37,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_Base`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_bInitInterfacesDone` |`BOOL`| `FALSE` |  |
-| `s_itfStatistics_fbBase` |`ITF_BaseExt_Statistics`| `` | Statistics |
-| `s_fbStatistics_fbBase` |`FB_BaseExt_Statistics`| `` |  |
-| `s_itfConfig_fbBase` |`ITF_BaseExt_Config`| `` | Config |
-| `s_fbConfig_fbBase` |`FB_BaseExt_Config`| `` |  |
 
 
 ## Methods

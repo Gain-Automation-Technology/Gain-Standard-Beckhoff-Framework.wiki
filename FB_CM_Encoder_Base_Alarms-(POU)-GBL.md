@@ -7,7 +7,6 @@ Source: [GBL/POUs/4_Control_Modules/Motion/CM_Encoder_Base/_Alarms/FB_CM_Encoder
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Properties](#properties)
 
 ## Class Diagram
@@ -41,14 +40,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_CM_Encoder_Base_Alarms`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_fbAlmAxis` |`FB_AlarmHandler`| `` | Error message from nc axis. Errorcode in s_stHmi. nErrorCode |
-| `s_fbAlmServoCommand` |`FB_AlarmHandler`| `` | Error function commands |
-| `s_fbAlmWriteEncoderOffset` |`FB_AlarmHandler`| `` | Timeout uploading encoder offset |
 
 
 ## Properties

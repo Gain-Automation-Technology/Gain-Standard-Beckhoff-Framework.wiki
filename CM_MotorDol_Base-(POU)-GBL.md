@@ -7,7 +7,6 @@ Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_Base/CM_MotorD
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -45,29 +44,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_CM_MotorDol_Base`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfConfig_Base` |`ITF_CM_MotorDol_Base_Config`| `` | Configuration struct as an interface |
-| `s_fbConfig_Base` |`FB_CM_MotorDol_Base_Config`| `` |  |
-| `s_itfStatistics_Base` |`ITF_CM_MotorDol_Base_Statistics`| `` | Statistics |
-| `s_fbStatistics_Base` |`FB_CM_MotorDol_Base_Statistics`| `` |  |
-| `s_tofForwardBusy` |`TOF`| `` | Delay before starting Reverse direction |
-| `s_tofReverseBusy` |`TOF`| `` | Delay before starting Forward direction |
-| `s_tonStartDelayFwd` |`TON`| `` | Delay before starting Fwd |
-| `s_tonStartDelayRev` |`TON`| `` | Delay before starting Rev |
-| `s_tonOutputStartDelay` |`TON`| `` | Delay on at output signal &#39;start&#39; |
-| `s_bCmdFwd` |`BOOL`| `` | Commands |
-| `s_bCmdRev` |`BOOL`| `` |  |
-| `s_bCmdOutput_Start` |`BOOL`| `` | Command to set the output &#39;Start&#39; to true |
-| `s_bCmdOutput_Fwd` |`BOOL`| `` | Command to set the output &#39;Forward&#39; to true |
-| `s_bCmdOutput_Rev` |`BOOL`| `` | Command to set the output &#39;Reverse&#39; to true |
-| `s_bStaReady` |`BOOL`| `` | Statusses |
-| `s_bStaRunningFwd` |`BOOL`| `` |  |
-| `s_bStaRunningRev` |`BOOL`| `` |  |
-| `s_bStaStandstill` |`BOOL`| `` |  |
 
 
 ## Methods

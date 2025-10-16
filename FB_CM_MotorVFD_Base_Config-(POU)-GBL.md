@@ -7,7 +7,6 @@ Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Base/_DUTs/FB_
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Properties](#properties)
 
 ## Class Diagram
@@ -36,18 +35,6 @@ classDiagram
 
 - Implements: —
 
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_bCfgAlwReverse` |`BOOL`| `TRUE` |  |
-| `s_bCfgInvertRotation` |`BOOL`| `FALSE` |  |
-| `s_fCfgJogSpeed_Fast` |`LREAL`| `` |  |
-| `s_fCfgJogSpeed_Slow` |`LREAL`| `` |  |
-| `s_fCfgVelocityWindowSize` |`LREAL`| `` |  |
-| `s_stCfgAlmInvalidVelocity` |`ST_AlarmHandler_Config`| `` |  |
-| `s_stCfgAlmReverseNotAllowed` |`ST_AlarmHandler_Config`| `` |  |
 
 
 ## Properties

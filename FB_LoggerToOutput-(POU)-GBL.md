@@ -7,7 +7,6 @@ Source: [GBL/POUs/5_Auxiliary/Logging/FB_LoggerToOutput.TcPOU](https://github.co
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -45,15 +44,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_FB_LogWriter`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_sLogString` |`STRING(500)`| `` |  |
-| `s_bAddSeperator` |`BOOL`| `` |  |
-| `s_sSeperationChars` |`STRING(5)`| `&#39;, &#39;` | Select &#39;$t&#39; for tab. |
-| `s_eSeverityLevel` |[E_LogSeverity](E_LogSeverity-%28DUT%29-GBL)| `` |  |
 
 
 ## Methods

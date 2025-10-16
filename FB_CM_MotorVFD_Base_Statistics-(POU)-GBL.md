@@ -7,7 +7,6 @@ Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Base/_DUTs/FB_
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Properties](#properties)
 
 ## Class Diagram
@@ -36,14 +35,6 @@ classDiagram
 
 - Implements: —
 
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_nCntStartFwd` |`ULINT`| `` |  |
-| `s_nCntStartRev` |`ULINT`| `` |  |
-| `s_nCntStop` |`ULINT`| `` |  |
 
 
 ## Properties

@@ -7,7 +7,6 @@ Source: [GBL/POUs/4_Control_Modules/Motion/CM_Servo_Base/_Alarms/FB_CM_Servo_Bas
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Properties](#properties)
 
 ## Class Diagram
@@ -39,12 +38,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_CM_Servo_Base_Alarms`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_fbAlmNotReady` |`FB_AlarmHandler`| `` | The servo axis is not ready |
 
 
 ## Properties

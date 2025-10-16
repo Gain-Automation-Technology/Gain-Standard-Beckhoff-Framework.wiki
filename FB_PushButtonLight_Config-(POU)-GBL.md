@@ -7,7 +7,6 @@ Source: [GBL/POUs/5_Auxiliary/IO/PushButtonLight/_Config/FB_PushButtonLight_Conf
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Properties](#properties)
 
 ## Class Diagram
@@ -40,13 +39,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_PushButtonLight_Config`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfPushButton` |`ITF_DigitalInput_Config`| `` | Config for digital input push button |
-| `s_itfLIght` |`ITF_Light_Config`| `` | Config for light output |
 
 
 ## Properties

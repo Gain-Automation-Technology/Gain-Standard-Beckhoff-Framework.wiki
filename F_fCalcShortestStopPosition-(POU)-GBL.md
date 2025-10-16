@@ -8,7 +8,6 @@ Source: [GBL/POUs/5_Auxiliary/Calc Motion Functions/F_fCalcShortestStopPosition.
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
-- [Locals](#locals)
 
 ## Class Diagram
 
@@ -35,12 +34,5 @@ classDiagram
 | `i_fDeceleration` |`LREAL`| `` | Deceleration [&gt;0] |
 | `i_fJerk` |`LREAL`| `` | Jerk [&gt;0] |
 | `i_fTolerance` |`LREAL`| `` | Extra tolerance to avoid moving backwards |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_fCalculatedStopDistance` |`LREAL`| `` |  |
-| `s_fCalculatedStopTime` |`LREAL`| `` |  |
 
 

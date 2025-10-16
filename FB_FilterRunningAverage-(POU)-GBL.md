@@ -9,7 +9,6 @@ Source: [GBL/POUs/5_Auxiliary/Filters/FB_FilterRunningAverage.TcPOU](https://git
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [Locals](#locals)
 
 ## Class Diagram
 
@@ -35,12 +34,5 @@ classDiagram
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
 | `q_fValueFiltered` |`LREAL`| `` | Filtered output value |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_fFilterFactor` |`LREAL`| `` | filter factor |
-| `s_fCalcValueF` |`LREAL`| `` | filtered value while calculating |
 
 

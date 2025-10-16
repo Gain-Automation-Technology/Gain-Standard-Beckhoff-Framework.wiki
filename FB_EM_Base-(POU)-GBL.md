@@ -9,7 +9,6 @@ Source: [GBL/POUs/3_Equipment_Modules/Base/FB_EM_Base.TcPOU](https://github.com/
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -71,21 +70,6 @@ classDiagram
 | ---- | ---- | ---- | ----------- |
 | `q_bStaEnabled` |`BOOL`| `` |  |
 | `q_stStaPackML` |[ST_PackML_Status](ST_PackML_Status-%28DUT%29-GBL)| `` | PackML |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_bStaEnable` |`BOOL`| `` |  |
-| `s_itfHmi` |`ITF_Hmi_Base`| `` | Hmi connection |
-| `s_bAlwManualControl` |`BOOL`| `` |  |
-| `s_fbAlarmCollector` |`FB_AlarmCollector`| `` | Alarm control |
-| `s_fbAlarmToPackML` |`FB_AlarmToPackML`| `` | PackML control |
-| `s_fbPackML` |`FB_PackML`| `` |  |
-| `s_bCmdLogging_OverrideDefaultSeverity` |`BOOL`| `` | Want to change logging severity for this EM only? Set this value to TRUE and... |
-| `s_eLogging_SeverityLocal` |[E_LogSeverity](E_LogSeverity-%28DUT%29-GBL)| `` | Set this to the wanted logging level |
-| `s_eLogging_SeverityDefault` |[E_LogSeverity](E_LogSeverity-%28DUT%29-GBL)| `` | Do not write this variable |
-| `s_fbSimulation` |`FB_Simulation`| `` | Simulation statusses |
 
 
 ## Methods

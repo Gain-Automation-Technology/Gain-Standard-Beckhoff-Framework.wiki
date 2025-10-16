@@ -9,7 +9,6 @@ Source: [GBL/POUs/5_Auxiliary/Filters/FB_Scale.TcPOU](https://github.com/Gain-Au
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [Locals](#locals)
 - [Methods](#methods)
 
 ## Class Diagram
@@ -60,12 +59,6 @@ classDiagram
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
 | `q_fOutputValue` |`LREAL`| `` | Scaled value output |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_fScaleFactor` |`LREAL`| `` | local |
 
 
 ## Methods

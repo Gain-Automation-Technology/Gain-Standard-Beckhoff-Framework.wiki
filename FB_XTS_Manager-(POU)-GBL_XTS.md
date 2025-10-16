@@ -8,7 +8,6 @@ Source: [GBL_XTS/POUs/5_Auxiliary/XTS/XTS_Manager/FB_XTS_Manager.TcPOU](https://
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -74,18 +73,6 @@ classDiagram
 | `i_fGapBetweenMovers` |`LREAL`| `` |  |
 | `i_itfXtsEnvironment` |`ITF_XTS_Environment`| `` |  |
 | `i_bXtsTrackReadyForControl` |`BOOL`| `` |  |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_arrStations` |`ARRAY [1..Param_XTS.s_nMaxNrOfStations] OF ITF_XTS_Station_Base`| `` |  |
-| `s_arrMovers` |`ARRAY [1..Param_XTS.s_nMaxNrOfMovers] OF ITF_CM_XTS_Mover`| `` |  |
-| `s_arrMoverBusy` |`ARRAY [1..Param_XTS.s_nMaxNrOfMovers] OF BOOL`| `` |  |
-| `s_nActNumberOfStations` |`INT`| `` |  |
-| `s_nActNumberOfMovers` |`INT`| `` |  |
-| `s_nStationLoop` |`INT`| `` |  |
-| `s_nMoverLoop` |`INT`| `` |  |
 
 
 ## Methods

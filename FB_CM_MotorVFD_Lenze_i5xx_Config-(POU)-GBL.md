@@ -7,7 +7,6 @@ Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/_DU
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Properties](#properties)
 
 ## Class Diagram
@@ -41,25 +40,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_CM_MotorVFD_Lenze_i5xx_Config`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_stCfgAlmDriveError` |`ST_AlarmHandler_Config`| `(nIDnr := 1, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorVFD_Lenze_i5xx_AlmDriveError)` | n.a. |
-| `s_stCfgAlmDriveWarning` |`ST_AlarmHandler_Config`| `(nIDnr := 2, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorVFD_Lenze_i5xx_AlmDriveWarning)` |  |
-| `s_stCfgAlmCommFault` |`ST_AlarmHandler_Config`| `(nIDnr := 3, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorVFD_Lenze_i5xx_AlmCommFault)` |  |
-| `s_stCfgAlmSlaveStateFault` |`ST_AlarmHandler_Config`| `(nIDnr := 4, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorVFD_Lenze_i5xx_AlmSlaveStateFault)` |  |
-| `s_stCfgAlmDriveInitFault` |`ST_AlarmHandler_Config`| `(nIDnr := 5, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorVFD_Lenze_i5xx_AlmDriveInitFault)` |  |
-| `s_stCfgAlmParamReadFault` |`ST_AlarmHandler_Config`| `(nIDnr := 6, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorVFD_Lenze_i5xx_AlmParamReadFault)` |  |
-| `s_stCfgAlmParamWriteFault` |`ST_AlarmHandler_Config`| `(nIDnr := 7, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorVFD_Lenze_i5xx_AlmParamWriteFault)` |  |
-| `s_stCfgAlmParamRangeFault` |`ST_AlarmHandler_Config`| `(nIDnr := 8, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorVFD_Lenze_i5xx_AlmParamRangeFault)` |  |
-| `s_stCfgAlmDriveNotReady` |`ST_AlarmHandler_Config`| `(nIDnr := 9, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorVFD_Lenze_i5xx_AlmDriveNotReady)` |  |
-| `s_fCfgvelocityScaling_RpmMax` |`LREAL`| `1500.0` | Others |
-| `s_fCfgvelocityScaling_RpmMin` |`LREAL`| `0.0` |  |
-| `s_fCfgvelocityScaling_HmiMax` |`LREAL`| `100.0` |  |
-| `s_fCfgvelocityScaling_HmiMin` |`LREAL`| `0.0` |  |
-| `s_tmCfgDriveStartUpTime` |`TIME`| `T#5S` | Startup time for drive (Delay on Com Error) |
 
 
 ## Properties

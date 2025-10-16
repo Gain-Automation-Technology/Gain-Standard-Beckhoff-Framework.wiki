@@ -7,7 +7,6 @@ Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoAX8000/CM_ServoAX8000.TcPOU](
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -46,21 +45,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_CM_ServoAX8000`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfConfig` |`ITF_CM_ServoAX8000_Config`| `s_fbConfig` | Configuration struct as an interface |
-| `s_fbConfig` |`FB_CM_ServoAX8000_Config`| `` |  |
-| `s_itfStatistics` |`ITF_CM_Base_Statistics`| `s_fbStatistics` | Statistics |
-| `s_fbStatistics` |`FB_CM_Base_Statistics`| `` |  |
-| `s_itfAlarms` |`ITF_CM_ServoAX8000_Alarms`| `s_fbAlarms` |  |
-| `s_fbAlarms` |`FB_CM_ServoAX8000_Alarms`| `` |  |
-| `s_fbHardware` |`FB_CM_ServoAX8000_Hardware`| `` |  |
-| `s_bForceLockBrake` |`BOOL`| `` | Brake control |
-| `s_bForceUnLockBrake` |`BOOL`| `` |  |
-| `s_bExecuteBrakeRelease` |`BOOL`| `` |  |
 
 
 ## Methods

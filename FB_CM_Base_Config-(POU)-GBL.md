@@ -7,7 +7,6 @@ Source: [GBL/POUs/4_Control_Modules/Base/_Config/FB_CM_Base_Config.TcPOU](https:
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Properties](#properties)
 
 ## Class Diagram
@@ -40,13 +39,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_CM_Base_Config`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_bCfgEnable` |`BOOL`| `TRUE` |  |
-| `s_stCfgEventEntry` |`TcEventEntry`| `` |  |
 
 
 ## Properties

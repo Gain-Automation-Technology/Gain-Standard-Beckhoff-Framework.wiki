@@ -9,7 +9,6 @@ Source: [GBL/POUs/1_Management_Layer/MachineControlsManagement/FB_MachineControl
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -71,31 +70,6 @@ classDiagram
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
 | `q_stPackML_Command` |[ST_PackML_Command](ST_PackML_Command-%28DUT%29-GBL)| `` |  |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfConfig` |`ITF_MachineControlsManager_Config`| `` | Configuration struct as an interface |
-| `s_fbConfig` |`FB_MachineControlsManager_Config`| `` |  |
-| `s_itfStatistics` |`ITF_BaseExt_Statistics`| `` | Statistics |
-| `s_fbStatistics` |`FB_BaseExt_Statistics`| `` |  |
-| `s_bReqStartFromItf` |`BOOL`| `` | From HMI via interface |
-| `s_bReqStopFromItf` |`BOOL`| `` |  |
-| `s_eReqModeFromItf` |[E_PackML_Mode](E_PackML_Mode-%28DUT%29-GBL)| `E_PackML_Mode.Production` | Request mode |
-| `s_itfHmi` |`ITF_Hmi_Base`| `` | Hmi connection |
-| `s_afbDiBtnStart` |`ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStartButtons] OF FB_DigitalInput`| `` | Buttons |
-| `s_afbDiBtnStop` |`ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStopButtons] OF FB_DigitalInput`| `` |  |
-| `s_fbDoStartButtonLight` |`FB_DigitalOutput`| `` | Light in the start button |
-| `s_fbDoStopButtonLight` |`FB_DigitalOutput`| `` | Light in the stop button |
-| `s_fbStackLight` |`FB_StackLights`| `` | Stack light |
-| `s_bReqStart` |`BOOL`| `` |  |
-| `s_bReqStop` |`BOOL`| `` |  |
-| `s_nIndex` |`INT`| `` |  |
-| `s_osrReqStart` |`R_TRIG`| `` |  |
-| `s_osrReqStop` |`R_TRIG`| `` |  |
-| `s_eReqModeFromHmiPrev` |[E_PackML_Mode](E_PackML_Mode-%28DUT%29-GBL)| `` | Request mode |
-| `s_nCfgNrOfUsedUnits` |`INT`| `` |  |
 
 
 ## Methods

@@ -7,7 +7,6 @@ Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoAX5000/_Alarms/FB_CM_ServoAX5
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Properties](#properties)
 
 ## Class Diagram
@@ -41,15 +40,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_CM_ServoAX5000_Alarms`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_fbAlmServoDrive` |`FB_AlarmHandler`| `` | Error message from servo drive. Errorcode in s_stHmi. nErrorCode |
-| `s_fbAlmRefToLong` |`FB_AlarmHandler`| `` | The traveling distance is too long at a reference run |
-| `s_fbAlmRefRunning` |`FB_AlarmHandler`| `` | Reference run is active |
-| `s_fbAlmNotRef` |`FB_AlarmHandler`| `` | The drive must be referenced |
 
 
 ## Properties

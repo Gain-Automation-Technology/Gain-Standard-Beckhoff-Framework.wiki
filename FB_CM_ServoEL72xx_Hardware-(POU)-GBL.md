@@ -7,7 +7,6 @@ Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoEL72xx/_Hardware/FB_CM_ServoE
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -42,12 +41,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_CM_ServoEL72xx_Hardware`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_DtReference` |`FB_DigitalInput`| `` |  |
 
 
 ## Methods

@@ -8,7 +8,6 @@ Source: [GBL/POUs/5_Auxiliary/Calc Math Matrix/F_afMulMatrix33_33.TcPOU](https:/
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
-- [Locals](#locals)
 
 ## Class Diagram
 
@@ -27,14 +26,5 @@ classDiagram
 | ---- | ---- | ---- | ----------- |
 | `i_afMatrix1` |`ARRAY[1..3] OF ARRAY[1..3] OF LREAL`| `` |  |
 | `i_afMatrix2` |`ARRAY[1..3] OF ARRAY[1..3] OF LREAL`| `` |  |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_afTempOut` |`ARRAY[1..3] OF ARRAY[1..3] OF LREAL`| `` |  |
-| `s_nLoop1` |`INT`| `` |  |
-| `s_nLoop2` |`INT`| `` |  |
-| `s_nLoop3` |`INT`| `` |  |
 
 

@@ -9,7 +9,6 @@ Source: [GBL/POUs/1_Management_Layer/AlarmManagement/AlarmCollector/FB_AlarmColl
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -72,21 +71,6 @@ classDiagram
 | `q_bReqReset` |`BOOL`| `` |  |
 | `q_bOsrReset` |`BOOL`| `` |  |
 | `q_bOsfReset` |`BOOL`| `` |  |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_bStaRaised` |`BOOL`| `` |  |
-| `s_eAlarmState` |[E_Alarm_Severity](E_Alarm_Severity-%28DUT%29-GBL)| `` |  |
-| `s_OsrCmdReset` |`R_TRIG`| `` |  |
-| `s_OsfCmdReset` |`F_TRIG`| `` |  |
-| `s_tpReset` |`TP`| `` |  |
-| `s_aitfAlarmHandlerList` |`ARRAY[1..Param_Alarms.c_nMaxHandlersPerCollector] OF ITF_AlarmHandler`| `` | List of AlarmHandlers |
-| `s_nAlarmHandlerList_Nr` |`UINT`| `0` |  |
-| `s_aitfAlarmCollectorList` |`ARRAY[1..Param_Alarms.c_nMaxChildCollectorsPerCollector] OF ITF_AlarmCollector`| `` | List of AlarmCollectors |
-| `s_nAlarmCollectorList_Nr` |`UINT`| `0` |  |
-| `s_stCfgEventEntry` |`TcEventEntry`| `` |  |
 
 
 ## Methods

@@ -8,7 +8,6 @@ Source: [GBL_XTS/POUs/4_Control_Modules/CM_XTS_Mover/CM_XTS_Mover.TcPOU](https:/
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -63,17 +62,6 @@ classDiagram
 | ---- | ---- | ---- | ----------- |
 | `i_nMoverNr` |`INT`| `` |  |
 | `i_itfTransportManager` |`ITF_XTS_Manager`| `` |  |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_nDestination` |`INT`| `` |  |
-| `s_nActiveStation` |`INT`| `` |  |
-| `s_bStaAtStation` |`BOOL`| `` |  |
-| `s_eStationStatus` |[E_CM_XTS_Mover_Status](E_CM_XTS_Mover_Status-%28DUT%29-GBL_XTS)| `` |  |
-| `s_bStaHasJob` |`BOOL`| `` |  |
-| `s_bStaTrackReady` |`BOOL`| `` |  |
 
 
 ## Methods

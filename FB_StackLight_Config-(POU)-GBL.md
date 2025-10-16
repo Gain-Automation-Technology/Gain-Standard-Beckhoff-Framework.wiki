@@ -7,7 +7,6 @@ Source: [GBL/POUs/5_Auxiliary/StackLight/_Config/FB_StackLight_Config.TcPOU](htt
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Properties](#properties)
 
 ## Class Diagram
@@ -41,18 +40,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_StackLight_Config`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfDoStackLight_Red` |`ITF_DigitalOutput_Config`| `` | Digital outputs |
-| `s_itfDoStackLight_Orange` |`ITF_DigitalOutput_Config`| `` |  |
-| `s_itfDoStackLight_Blue` |`ITF_DigitalOutput_Config`| `` |  |
-| `s_itfDoStackLight_Green` |`ITF_DigitalOutput_Config`| `` |  |
-| `s_itfDoStackLight_White` |`ITF_DigitalOutput_Config`| `` |  |
-| `s_itfDoHorn` |`ITF_DigitalOutput_Config`| `` |  |
-| `s_tmStackLight_FlashTime` |`TIME`| `T#500MS` | Duration of a flash of the stacklights. |
 
 
 ## Properties

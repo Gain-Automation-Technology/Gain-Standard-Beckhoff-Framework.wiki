@@ -8,7 +8,6 @@ Source: [GBL/POUs/1_Management_Layer/AlarmManagement/AlarmHandler/FB_AlarmHandle
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -59,23 +58,6 @@ classDiagram
 | `i_bCmdRaise` |`BOOL`| `` | True: Raise message after delay time |
 | `i_sMessage` |`STRING(Param_Alarms.c_nMaxMessageLength)`| `` | Aditional alarm variable/text |
 | `i_itfAlarmCollector` |`ITF_AlarmCollector`| `` | Connection to alarm collector |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_fbConfig` |`FB_AlarmHandler_Config`| `` | Configuration struct as an function block |
-| `s_itfConfig` |`ITF_AlarmHandler_Config`| `s_fbConfig` |  |
-| `s_aistExtensions` |`ARRAY[1..Param_Alarms.c_nMaxNumberHandlerExtentions] OF ITF_AlarmHandlerExtension`| `` |  |
-| `s_nNrOfExtensions` |`UINT`| `` | Actual number of extensions |
-| `s_fbTcAlarm` |`FB_TcAlarm`| `` |  |
-| `s_stEventEntry` |`TcEventEntry`| `` |  |
-| `s_itfAlarmCollector` |`ITF_AlarmCollector`| `` |  |
-| `s_sEventText` |`STRING(Param_Alarms.c_nMaxMessageLength)`| `` | 1th aditional alarm variable/text |
-| `s_tonRaiseDelay` |`TON`| `` |  |
-| `s_bStaRaising` |`BOOL`| `` | To identify if this alarm can be cleared. |
-| `s_bStaClearing` |`BOOL`| `` | to identify is the alarm is being cleared. |
-| `s_bInitAlarmDone` |`BOOL`| `` |  |
 
 
 ## Methods

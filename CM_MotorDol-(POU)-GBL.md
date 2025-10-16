@@ -7,7 +7,6 @@ Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/CM_MotorDol.Tc
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -42,17 +41,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_CM_MotorDol`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfConfig` |`ITF_CM_MotorDol_Config`| `s_fbConfig` | Configuration struct as an interface |
-| `s_fbConfig` |`FB_CM_MotorDol_Config`| `` |  |
-| `s_itfStatistics` |`ITF_CM_MotorDol_Base_Statistics`| `s_fbStatistics` | Statistics |
-| `s_fbStatistics` |`FB_CM_MotorDol_Base_Statistics`| `` |  |
-| `s_fbAlarms` |`FB_CM_MotorDol_Alarms`| `` |  |
-| `s_fbHardware` |`FB_CM_MotorDol_Hardware`| `` |  |
 
 
 ## Methods

@@ -9,7 +9,6 @@ Source: [GBL/POUs/5_Auxiliary/Timers/FB_FlashPulse.TcPOU](https://github.com/Gai
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [Locals](#locals)
 - [Methods](#methods)
 
 ## Class Diagram
@@ -56,13 +55,6 @@ classDiagram
 | ---- | ---- | ---- | ----------- |
 | `q_bStaActive` |`BOOL`| `` | Output pulse on. |
 | `q_bStaActiveOsr` |`BOOL`| `` | One shot rising at pulse on. |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_tonOn` |`TON`| `` |  |
-| `s_tonOff` |`TON`| `` |  |
 
 
 ## Methods

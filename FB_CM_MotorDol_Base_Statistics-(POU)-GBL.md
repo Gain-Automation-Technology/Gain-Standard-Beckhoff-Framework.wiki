@@ -7,7 +7,6 @@ Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_Base/_Statisti
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -47,15 +46,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_CM_MotorDol_Base_Statistics`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_nCntStartFwd` |`ULINT`| `` |  |
-| `s_nCntStartRev` |`ULINT`| `` |  |
-| `s_tmRunTimeFwd` |`LTIME`| `` |  |
-| `s_tmRunTimeRev` |`LTIME`| `` |  |
 
 
 ## Methods

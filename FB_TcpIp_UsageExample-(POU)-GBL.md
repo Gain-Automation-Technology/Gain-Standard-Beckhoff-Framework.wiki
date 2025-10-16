@@ -7,7 +7,6 @@ Source: [GBL/POUs/5_Auxiliary/TcpIp/FB_TcpIp_UsageExample.TcPOU](https://github.
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Methods](#methods)
 
 ## Class Diagram
@@ -42,25 +41,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_TcpIp_Responder`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `c_sStartCharacters` |`STRING`| `&#39;&amp;&#39;` |  |
-| `c_sStopCharacters` |`STRING`| `&#39;*&#39;` |  |
-| `c_sSeperationCharacters` |`STRING`| `&#39;` |  |
-| `s_fbTcpIp` |`FB_TcpIp`| `` | TcpIp |
-| `s_sBuffer` |`STRING(255)`| `` | Required memory for storing message info |
-| `s_asReceivedMessageSegments` |`ARRAY[1..GVL_TcpIpResponder.c_nMaxMessageSeqments] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)`| `` |  |
-| `s_asToSendMessageSegments` |`ARRAY[1..GVL_TcpIpResponder.c_nMaxMessageSeqments-2] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)`| `` |  |
-| `s_bReqTcpIpEnable` |`BOOL`| `` | Control bits |
-| `s_bReqSend` |`BOOL`| `` |  |
-| `s_bRequireSendAck` |`BOOL`| `` |  |
-| `s_bReqQuerySendAck` |`BOOL`| `` |  |
-| `s_bReqSendReset` |`BOOL`| `` |  |
-| `s_sReceivedMessage` |`STRING(255)`| `` | For testing and demonstration |
-| `s_sMessageToSend` |`STRING(255)`| `` |  |
 
 
 ## Methods

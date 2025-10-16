@@ -9,7 +9,6 @@ Source: [GBL/POUs/5_Auxiliary/IO/Light/FB_Light.TcPOU](https://github.com/Gain-A
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -59,20 +58,6 @@ classDiagram
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
 | `q_bStaLightOn` |`BOOL`| `` | Status of the Light in button |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfConfig` |`ITF_Light_Config`| `s_fbConfig` | Configuration struct as an interface |
-| `s_fbConfig` |`FB_Light_Config`| `` |  |
-| `s_itfStatistics` |`ITF_BaseExt_Statistics`| `s_fbStatistics` | Statistics |
-| `s_fbStatistics` |`FB_BaseExt_Statistics`| `` |  |
-| `s_bReqPulseLightOn` |`BOOL`| `` | Request Light flashing, this variable is flashing |
-| `s_bSetLightOn` |`BOOL`| `` |  |
-| `s_fbLight` |`FB_DigitalOutput`| `` | Output Light in pushbutton |
-| `s_tonFbLightOn` |`TON`| `` | Timers |
-| `s_tonFbLightOff` |`TON`| `` |  |
 
 
 ## Methods

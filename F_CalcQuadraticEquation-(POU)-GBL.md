@@ -9,7 +9,6 @@ Source: [GBL/POUs/5_Auxiliary/Calc Math/F_CalcQuadraticEquation.TcPOU](https://g
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [Locals](#locals)
 
 ## Class Diagram
 
@@ -39,14 +38,5 @@ classDiagram
 | ---- | ---- | ---- | ----------- |
 | `q_stx` |[ST_ComplexValue](ST_ComplexValue-%28DUT%29-GBL)| `` |  |
 | `q_stx2` |[ST_ComplexValue](ST_ComplexValue-%28DUT%29-GBL)| `` |  |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_fa` |`LREAL`| `` |  |
-| `s_fb` |`LREAL`| `` |  |
-| `s_fc` |`LREAL`| `` |  |
-| `s_fdisc` |`LREAL`| `` |  |
 
 

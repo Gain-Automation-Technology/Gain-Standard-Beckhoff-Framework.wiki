@@ -8,7 +8,6 @@ Source: [GBL/POUs/4_Control_Modules/Motion/CM_Servo_Base/CM_Servo_Base.TcPOU](ht
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -79,41 +78,6 @@ classDiagram
 | `i_bDisableReverse` |`BOOL`| `FALSE` | Reverse disabled |
 | `i_bDisableAxis` |`BOOL`| `` | Used for external disableling of axis |
 | `i_bExtReferenceSignal` |`BOOL`| `` | External reference signal for custom reference methodes |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfMaster1` |`ITF_CM_Encoder_Base`| `` | Interfaces to master axis |
-| `s_itfMaster2` |`ITF_CM_Encoder_Base`| `` |  |
-| `s_itfMaster3` |`ITF_CM_Encoder_Base`| `` |  |
-| `s_itfMaster4` |`ITF_CM_Encoder_Base`| `` |  |
-| `s_bPowerAxisEnable` |`BOOL`| `` | Input bit |
-| `s_bAxisPowerOn` |`BOOL`| `` | auxiliary bit: Axis enable cmd |
-| `s_fReqPosition` |`LREAL`| `` | Requested position at the start of a command |
-| `s_fbPowerAxis` |`MC_Power`| `` |  |
-| `s_fbMoveAbs1` |`MC_MoveAbsolute`| `` |  |
-| `s_fbMoveAbs2` |`MC_MoveAbsolute`| `` |  |
-| `s_fbMoveRelative1` |`MC_MoveRelative`| `` |  |
-| `s_fbMoveRelative2` |`MC_MoveRelative`| `` |  |
-| `s_fbMoveVelocity1` |`MC_MoveVelocity`| `` |  |
-| `s_fbMoveVelocity2` |`MC_MoveVelocity`| `` |  |
-| `s_fbMoveSuperImposed` |`MC_MoveSuperImposed`| `` |  |
-| `s_fbJog` |`MC_Jog`| `` |  |
-| `s_fbHaltAxis` |`MC_Halt`| `` |  |
-| `s_fbStopAxis` |`MC_Stop`| `` |  |
-| `s_fbGearIn` |`MC_GearIn`| `` |  |
-| `s_fbGearInDyn` |`MC_GearInDyn`| `` |  |
-| `s_fbGearInMultiMaster` |`MC_GearInMultiMaster`| `` |  |
-| `s_fbGearOut` |`MC_GearOut`| `` |  |
-| `s_fbSoEResetDrive` |`FB_SoEReset`| `` |  |
-| `s_itfConfigServo_Base` |`ITF_CM_Servo_Base_Config`| `s_fbConfigServo_Base` | Configuration struct as an interface |
-| `s_fbConfigServo_Base` |`FB_CM_Servo_Base_Config`| `` |  |
-| `s_itfStatisticsServo_Base` |`ITF_CM_Base_Statistics`| `s_fbStatisticsServo_Base` | Statistics |
-| `s_fbStatisticsServo_Base` |`FB_CM_Base_Statistics`| `` |  |
-| `s_itfAlarmsServo_Base` |`ITF_CM_Servo_Base_Alarms`| `s_fbAlarmsServo_Base` |  |
-| `s_fbAlarmsServo_Base` |`FB_CM_Servo_Base_Alarms`| `` |  |
-| `s_bIgnoreAtPos` |`BOOL`| `` |  |
 
 
 ## Methods

@@ -8,7 +8,6 @@ Source: [GBL_HMI/POUs/5_Auxiliary/HMI/Hmi_Led/FB_HmiLed.TcPOU](https://github.co
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
-- [Locals](#locals)
 - [Methods](#methods)
 
 ## Class Diagram
@@ -46,12 +45,6 @@ classDiagram
 | `i_bEnable` |`BOOL`| `TRUE` | enable the state of the LED	(grayed-out) |
 | `i_bInvisible` |`BOOL`| `` | make the led invisible on the HMI |
 | `i_eLedColor` |[E_Hmi_Color](E_Hmi_Color-%28DUT%29-GBL_HMI)| `` | Color to be displayed on the HMI |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_stHmi` |[ST_Hmi_Led](ST_Hmi_Led-%28DUT%29-GBL_HMI)| `` | With HMI |
 
 
 ## Methods

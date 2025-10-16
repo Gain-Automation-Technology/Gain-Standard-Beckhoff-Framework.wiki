@@ -7,7 +7,6 @@ Source: [GBL/POUs/4_Control_Modules/Motion/CM_Servo_Base/_Config/FB_CM_Servo_Bas
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Properties](#properties)
 
 ## Class Diagram
@@ -41,14 +40,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_CM_Servo_Base_Config`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfAlmNotReady` |`ITF_AlarmHandler_Config`| `` | The drive has no power |
-| `s_bEnableManualForward` |`BOOL`| `` | Manual forward enabled |
-| `s_bEnableManualReverse` |`BOOL`| `` | Manual Reverse enabled |
 
 
 ## Properties

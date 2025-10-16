@@ -7,7 +7,6 @@ Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve/_Alarms/FB_CM_Valve_Alarms.Tc
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Properties](#properties)
 
 ## Class Diagram
@@ -41,14 +40,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_CM_Valve_Alarms`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_fbAlmFeedbackOn` |`FB_AlarmHandler`| `` |  |
-| `s_fbAlmFeedbackOff` |`FB_AlarmHandler`| `` |  |
-| `s_fbAlmFeedbackBothOn` |`FB_AlarmHandler`| `` |  |
 
 
 ## Properties

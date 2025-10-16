@@ -9,7 +9,6 @@ Source: [GBL/POUs/5_Auxiliary/PID/FB_PidController.TcPOU](https://github.com/Gai
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [Locals](#locals)
 - [Methods](#methods)
 
 ## Class Diagram
@@ -72,22 +71,6 @@ classDiagram
 | ---- | ---- | ---- | ----------- |
 | `q_fStaOutput` |`LREAL`| `` | Output value |
 | `q_fErrorValue` |`LREAL`| `` | Error value |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_osrTrigger` |`R_TRIG`| `` | One Shot |
-| `s_fErrorValue` |`LREAL`| `` |  |
-| `s_fErrorValuePrev` |`LREAL`| `` |  |
-| `s_fPartKP` |`LREAL`| `` | Calculated |
-| `s_fPartKI` |`LREAL`| `` |  |
-| `s_fPartKD` |`LREAL`| `` |  |
-| `s_tmDt` |`TIME`| `` |  |
-| `s_fDt` |`LREAL`| `` |  |
-| `s_tonTrigger` |`TON`| `` |  |
-| `s_fCv` |`LREAL`| `` |  |
-| `s_fStaOutput` |`LREAL`| `` |  |
 
 
 ## Methods

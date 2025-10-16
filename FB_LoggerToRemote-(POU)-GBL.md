@@ -7,7 +7,6 @@ Source: [GBL/POUs/5_Auxiliary/Logging/FB_LoggerToRemote.TcPOU](https://github.co
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -46,21 +45,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_FB_LogWriter`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_bAddSeperator` |`BOOL`| `` | used for adding parameters to logstring |
-| `s_astBuffer` |`ARRAY[0..99] OF ST_FB_LoggerToRemote`| `` |  |
-| `s_stLogInfo` |[ST_FB_LoggerToRemote](ST_FB_LoggerToRemote-%28DUT%29-GBL)| `` |  |
-| `s_nReadIndex` |`UINT`| `` |  |
-| `s_nWriteIndex` |`UINT`| `` |  |
-| `s_nId` |`UDINT`| `0` |  |
-| `s_sSeperationChars` |`STRING(5)`| `&#39;, &#39;` | Select &#39;$t&#39; for tab. |
-| `s_stLogData` |[ST_FB_LoggerToRemote](ST_FB_LoggerToRemote-%28DUT%29-GBL)| `` |  |
-| `s_nIdReaded` |`UDINT`| `` |  |
-| `s_eSeverityLevel` |[E_LogSeverity](E_LogSeverity-%28DUT%29-GBL)| `` |  |
 
 
 ## Methods

@@ -10,7 +10,6 @@ Source: [GBL/POUs/5_Auxiliary/Ethercat/EtherCat_Master/FB_EtherCat_Master.TcPOU]
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 - [InOuts](#inouts)
-- [Locals](#locals)
 - [Methods](#methods)
 
 ## Class Diagram
@@ -47,39 +46,6 @@ classDiagram
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
 | `iq_astExcludedSlaveAddresses` |`ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_ExcludeSlaveAlarm`| `` |  |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_bInit` |`BOOL`| `TRUE` | init block |
-| `s_nResetStep` |`INT`| `0` | reset step ECatMaster |
-| `s_bNetworkOk` |`BOOL`| `` |  |
-| `s_tonNetWorkOk` |`TON`| `` |  |
-| `s_nIndex` |`INT`| `` |  |
-| `s_fbECatMasterReset` |`IOF_DeviceReset`| `` | Devices |
-| `s_fbAlmECatMaster` |`FB_AlarmHandler`| `` | Ethercat master error |
-| `s_afbAlmECatSlaveDiag` |`ARRAY[0..3] OF FB_AlarmHandler`| `` | Ethercat slave error |
-| `s_tofDisableAlarms` |`TOF`| `` |  |
-| `s_fbEtherCATFrameDiag` |`ARRAY[0..GVL_Network.g_nLASTETHERCATFRAMESTATE] OF FB_EtherCat_FrameDiag`| `` | / ******************* EtherCAT Frame ***************************** |
-| `s_bFrameWcStateOK` |`ARRAY[0..GVL_Network.g_nLASTETHERCATFRAMESTATE] OF BOOL`| `` |  |
-| `s_wReqZeroMask` |`ARRAY[0..GVL_Network.g_nLASTETHERCATFRAMESTATE] OF WORD`| `` | clear bit to ignore datagram error |
-| `s_nFrameIndex` |`INT`| `` |  |
-| `s_bAllFrameWcStatesOK` |`BOOL`| `` |  |
-| `s_fbEtherCATDiag` |`FB_EtherCat_Diag`| `` | ******************* EtherCAT Diag ***************************** |
-| `s_bEtherCATOK` |`BOOL`| `` |  |
-| `s_bFrameWcStateError` |`BOOL`| `` |  |
-| `s_bSlaveCountError` |`BOOL`| `` |  |
-| `s_bMasterDevStateError` |`BOOL`| `` |  |
-| `s_stMasterDevState` |[ST_ECAT_MasterDevState](ST_ECAT_MasterDevState-%28DUT%29-GBL)| `` |  |
-| `s_bBusy` |`BOOL`| `` |  |
-| `s_bError` |`BOOL`| `` |  |
-| `s_nErrorID` |`UDINT`| `` |  |
-| `s_sEcMasterNetId` |`T_AmsNetId`| `` |  |
-| `s_arrExcludedSlaveAddresses` |`ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_ExcludeSlaveAlarm`| `` | general variables |
-| `s_arrDiagSlaveInfo` |`ARRAY[0..3] OF ST_ECAT_SlaveStateInfo`| `` |  |
-| `s_arrDiagSlaveInfoScanned` |`ARRAY[0..3] OF ST_ECAT_SlaveStateInfoScanned`| `` |  |
-| `s_nEtherCatResetErrors` |`UDINT`| `` |  |
 
 
 ## Methods

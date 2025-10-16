@@ -9,7 +9,6 @@ Source: [GBL/POUs/5_Auxiliary/Statistics/FB_RunningTime.TcPOU](https://github.co
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [Locals](#locals)
 - [Methods](#methods)
 
 ## Class Diagram
@@ -56,15 +55,6 @@ classDiagram
 | `q_nRunningHours` |`DINT`| `` | Actual running hours |
 | `q_nRunningMinutes` |`DINT`| `` | Actual running minuts |
 | `q_nRunningSeconds` |`DINT`| `` | Actual running seconds |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_nRunningHours` |`DINT`| `0` |  |
-| `s_nSecondCount` |`DINT`| `0` |  |
-| `s_nSystemTime` |`DINT`| `0` |  |
-| `s_nSystemTimeOld` |`DINT`| `0` |  |
 
 
 ## Methods

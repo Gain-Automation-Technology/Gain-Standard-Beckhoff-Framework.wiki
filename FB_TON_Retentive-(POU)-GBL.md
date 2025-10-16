@@ -9,7 +9,6 @@ Source: [GBL/POUs/5_Auxiliary/Timers/FB_TON_Retentive.TcPOU](https://github.com/
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [Locals](#locals)
 - [Methods](#methods)
 
 ## Class Diagram
@@ -56,13 +55,6 @@ classDiagram
 | ---- | ---- | ---- | ----------- |
 | `q_bQ` |`BOOL`| `` | Output |
 | `q_tmET` |`TIME`| `` | Time count |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_fbGetCurTaskIdx` |`GETCURTASKINDEX`| `` |  |
-| `s_tmCycletime` |`TIME`| `` |  |
 
 
 ## Methods

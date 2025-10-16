@@ -7,7 +7,6 @@ Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoStepper/_Config/FB_CM_ServoSt
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Properties](#properties)
 
 ## Class Diagram
@@ -41,22 +40,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_CM_ServoStepper_Config`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfDtReference` |`ITF_DigitalInput_Config`| `` |  |
-| `s_itfAlmServoDrive` |`ITF_AlarmHandler_Config`| `` | Error message from servo drive. Errorcode in s_stHmi. nErrorCode |
-| `s_itfAlmRefToLong` |`ITF_AlarmHandler_Config`| `` | The traveling distance is too long at a reference run |
-| `s_itfAlmRefRunning` |`ITF_AlarmHandler_Config`| `` |  |
-| `s_itfAlmNotRef` |`ITF_AlarmHandler_Config`| `` |  |
-| `s_fSetMaxRefDistance` |`LREAL`| `` | Maximum traveling distance at reference run 0 is alarm disabled |
-| `s_tmReferenceTimeOut` |`TIME`| `` | Maximum reference time at reference run t#0s is alarm disabled |
-| `s_bReqPosAfterReference` |`BOOL`| `` | Enable requested position after manual reference run |
-| `s_fReqPosAfterReference` |`LREAL`| `` | Requested position after manual reference run |
-| `s_eSetReferencetype` |[E_CM_Servo_ReferenceSwitchType](E_CM_Servo_ReferenceSwitchType-%28DUT%29-GBL)| `` |  |
-| `s_bEnableManualReference` |`BOOL`| `` | Enable button for manual homing |
 
 
 ## Properties

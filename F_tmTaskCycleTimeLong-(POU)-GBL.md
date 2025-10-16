@@ -7,7 +7,6 @@ Source: [GBL/POUs/5_Auxiliary/F_tmTaskCycleTimeLong.TcPOU](https://github.com/Ga
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 
 ## Class Diagram
 
@@ -17,12 +16,5 @@ classDiagram
     }
 ```
 
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_fbCurTaskIndex` |`GETCURTASKINDEX`| `` | Internal variables |
-| `s_nTaskIndex` |`BYTE`| `` | Task index number (1..4) |
 
 

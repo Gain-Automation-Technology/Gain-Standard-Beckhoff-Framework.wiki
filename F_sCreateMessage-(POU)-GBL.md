@@ -9,7 +9,6 @@ Source: [GBL/POUs/5_Auxiliary/TcpIp/TcpIpResponder/F_sCreateMessage.TcPOU](https
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [InOuts](#inouts)
-- [Locals](#locals)
 
 ## Class Diagram
 
@@ -40,12 +39,5 @@ classDiagram
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
 | `iq_asMessageSegments` |`ARRAY[1..GVL_TcpIpResponder.c_nMaxMessageSeqments-2] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)`| `` |  |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `t_nIndex` |`USINT`| `` |  |
-| `t_nMessageLength` |`INT`| `` |  |
 
 

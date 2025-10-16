@@ -7,7 +7,6 @@ Source: [GBL/POUs/5_Auxiliary/F_bInRange.TcPOU](https://github.com/Gain-Automati
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 
 ## Class Diagram
 
@@ -20,13 +19,5 @@ classDiagram
     }
 ```
 
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_fMin` |`LREAL`| `` | Minimum value |
-| `i_fMax` |`LREAL`| `` | Maximum value |
-| `i_fVar` |`LREAL`| `` | Given value |
 
 

@@ -9,7 +9,6 @@ Source: [GBL/POUs/1_Management_Layer/AlarmManagement/ProgramError/FB_ProgramErro
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -62,13 +61,6 @@ classDiagram
 | ---- | ---- | ---- | ----------- |
 | `q_bStaError` |`BOOL`| `` | One or more program errors are active |
 | `q_bStaArrayFull` |`BOOL`| `` | Maximum number of program errors has been exceeded, no more errors are logged |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_stLastErrorData` |[ST_ProgramError](ST_ProgramError-%28DUT%29-GBL)| `` |  |
-| `s_astErrorData` |`ARRAY[0..Param_System.c_nMaxNrOfProgramErrors-1] OF ST_ProgramError`| `` |  |
 
 
 ## Methods

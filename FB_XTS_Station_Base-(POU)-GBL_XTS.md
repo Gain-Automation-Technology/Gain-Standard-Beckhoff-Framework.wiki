@@ -8,7 +8,6 @@ Source: [GBL_XTS/POUs/5_Auxiliary/XTS/XTS_Station/FB_XTS_Station_Base.TcPOU](htt
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -63,18 +62,6 @@ classDiagram
 | `i_bEnableStation` |`BOOL`| `` |  |
 | `i_itfXtsManager` |`ITF_XTS_Manager`| `` |  |
 | `i_bStaMotionAllowed` |`BOOL`| `` |  |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfMover` |`ITF_CM_XTS_MoverStation`| `` |  |
-| `s_arrMoversOnTheGo` |`ARRAY [1..Param_XTS.s_nMaxNrOfMovers] OF ITF_CM_XTS_MoverStation`| `` | Movers on the way to this station. |
-| `s_arrMoverNumbersOnTheGo` |`ARRAY [1..Param_XTS.s_nMaxNrOfMovers] OF INT`| `` |  |
-| `s_nNumberOfMoversOnTheWay` |`INT`| `0` |  |
-| `s_nMoverLoop` |`INT`| `` |  |
-| `s_fCmdMoverPosition` |`LREAL`| `` |  |
-| `s_bStaTrackReady` |`BOOL`| `` |  |
 
 
 ## Methods

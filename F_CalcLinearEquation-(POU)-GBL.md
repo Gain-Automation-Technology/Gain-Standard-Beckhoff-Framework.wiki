@@ -9,7 +9,6 @@ Source: [GBL/POUs/5_Auxiliary/Calc Math/F_CalcLinearEquation.TcPOU](https://gith
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [Locals](#locals)
 
 ## Class Diagram
 
@@ -35,12 +34,5 @@ classDiagram
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
 | `q_stx` |[ST_ComplexValue](ST_ComplexValue-%28DUT%29-GBL)| `` |  |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_fa` |`LREAL`| `` |  |
-| `s_fb` |`LREAL`| `` |  |
 
 

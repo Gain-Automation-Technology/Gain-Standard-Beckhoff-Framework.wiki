@@ -8,7 +8,6 @@ Source: [GBL_HMI/POUs/1_Management_Layer/MachineControlsManagement/FB_HMI_Machin
 
 - [Class Diagram](#class-diagram)
 - [Outputs](#outputs)
-- [Locals](#locals)
 - [Methods](#methods)
 
 ## Class Diagram
@@ -42,17 +41,6 @@ classDiagram
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
 | `q_bReqReset` |`BOOL`| `` |  |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfUnMachine` |`ITF_MachineControlsManager`| `` | Upgraded Interface |
-| `s_fbBtnReqStart` |`FB_HmiButton`| `` |  |
-| `s_fbBtnReqStop` |`FB_HmiButton`| `` |  |
-| `s_fbBtnReqReset` |`FB_HmiButton`| `` |  |
-| `s_fbBtnReqManual` |`FB_HmiButton`| `` |  |
-| `s_fbBtnReqProduction` |`FB_HmiButton`| `` |  |
 
 
 ## Methods

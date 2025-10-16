@@ -7,7 +7,6 @@ Source: [GBL/POUs/5_Auxiliary/IO/_DUTs/FB_Analog_Config.TcPOU](https://github.co
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Properties](#properties)
 
 ## Class Diagram
@@ -41,16 +40,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_Analog_Config`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_fInMin` |`LREAL`| `0` | Min value of analogue input in int |
-| `s_fInMax` |`LREAL`| `32767` | Max value of analogue input in int |
-| `s_fOutMin` |`LREAL`| `0` | Min value of analogue input in int |
-| `s_fOutMax` |`LREAL`| `32767` | Max value of analogue input in int |
-| `s_bLimitValToMinMax` |`BOOL`| `TRUE` | Limit the scaled value to the min max scaled value |
 
 
 ## Properties

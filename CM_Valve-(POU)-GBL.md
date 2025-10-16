@@ -7,7 +7,6 @@ Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve/CM_Valve.TcPOU](https://githu
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -42,17 +41,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_CM_Valve`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfConfig` |`ITF_CM_Valve_Config`| `s_fbConfig` | Configuration struct as an interface |
-| `s_fbConfig` |`FB_CM_Valve_Config`| `` |  |
-| `s_itfStatistics` |`ITF_CM_Valve_Statistics`| `s_fbStatistics` | Statistics |
-| `s_fbStatistics` |`FB_CM_Valve_Statistics`| `` |  |
-| `s_fbAlarms` |`FB_CM_Valve_Alarms`| `` |  |
-| `s_fbHardware` |`FB_CM_Valve_Hardware`| `` |  |
 
 
 ## Methods

@@ -7,7 +7,6 @@ Source: [GBL/POUs/5_Auxiliary/IO/DigitalOutput/FB_DigitalOutput.TcPOU](https://g
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -44,18 +43,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_DigitalOutput`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfConfig` |`ITF_DigitalOutput_Config`| `s_fbConfig` | Configuration struct as an interface |
-| `s_fbConfig` |`FB_DigitalOutput_Config`| `` |  |
-| `s_itfStatistics` |`ITF_BaseExt_Statistics`| `s_fbStatistics` | Statistics |
-| `s_fbStatistics` |`FB_BaseExt_Statistics`| `` |  |
-| `s_bStaForce_On` |`BOOL`| `` | Forcing |
-| `s_bActForce_Value` |`BOOL`| `` |  |
-| `s_bReqOutput` |`BOOL`| `` | requested value for output (can be inverted) |
 
 
 ## Methods

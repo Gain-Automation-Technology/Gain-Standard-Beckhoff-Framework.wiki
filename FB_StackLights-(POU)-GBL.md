@@ -8,7 +8,6 @@ Source: [GBL/POUs/5_Auxiliary/StackLight/FB_StackLights.TcPOU](https://github.co
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -71,21 +70,6 @@ classDiagram
 | `i_bCmdBlueLightOn_Flashing` |`BOOL`| `` |  |
 | `i_bCmdGreenLightOn_Flashing` |`BOOL`| `` |  |
 | `i_bCmdWhiteLightOn_Flashing` |`BOOL`| `` |  |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfConfig` |`ITF_StackLight_Config`| `` | Configuration struct as an interface |
-| `s_fbConfig` |`FB_StackLight_Config`| `` |  |
-| `s_itfStatistics` |`ITF_BaseExt_Statistics`| `` | Statistics |
-| `s_fbStatistics` |`FB_BaseExt_Statistics`| `` |  |
-| `s_fbDoHorn` |`FB_DigitalOutput`| `` | Horn |
-| `s_fbDoStackLight_Red` |`FB_DigitalOutput`| `` | Stacklight; Red light |
-| `s_fbDoStackLight_Orange` |`FB_DigitalOutput`| `` | Stacklight; Orange/Yellow/Amber light |
-| `s_fbDoStackLight_Blue` |`FB_DigitalOutput`| `` | Stacklight; Blue light |
-| `s_fbDoStackLight_Green` |`FB_DigitalOutput`| `` | Stacklight; Green light |
-| `s_fbDoStackLight_White` |`FB_DigitalOutput`| `` | Stacklight; White light |
 
 
 ## Methods

@@ -8,7 +8,6 @@ Source: [GBL/POUs/5_Auxiliary/HMI/HMI_Base/FB_HMI_Base.TcPOU](https://github.com
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
-- [Locals](#locals)
 - [Methods](#methods)
 
 ## Class Diagram
@@ -48,12 +47,6 @@ classDiagram
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
 | `i_itfModule` |`ITF_Hmi_ModuleBase`| `` | Interface of the linked CM, EM, unit or other function which has ITF_Hmi_ModuleBase implemented |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_nIndex` |`UINT`| `` |  |
 
 
 ## Methods

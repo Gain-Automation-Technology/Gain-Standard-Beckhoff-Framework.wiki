@@ -9,7 +9,6 @@ Source: [GBL/POUs/5_Auxiliary/Sequence/FB_SeqLogger.TcPOU](https://github.com/Ga
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [Locals](#locals)
 - [Methods](#methods)
 
 ## Class Diagram
@@ -54,14 +53,6 @@ classDiagram
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
 | `q_bEntry` |`BOOL`| `` | 1st time step active (Entry) |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_sTextTmp1` |`STRING`| `` |  |
-| `s_sTextTmp2` |`STRING(255)`| `` |  |
-| `s_nOldSeq` |`INT`| `-1` |  |
 
 
 ## Methods

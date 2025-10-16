@@ -7,7 +7,6 @@ Source: [GBL/POUs/5_Auxiliary/Logging/FB_LoggerToDB.TcPOU](https://github.com/Ga
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -46,25 +45,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_FB_LogWriter`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_bAddSeperator` |`BOOL`| `` | used for adding parameters to logstring |
-| `s_nCycleCnt` |`UDINT`| `` | /Date and time related variables |
-| `s_tonTimeOutHandShake` |`TON`| `` |  |
-| `s_nBufferPointer` |`DWORD`| `0` | /Texts and pointers |
-| `s_bBufferA` |`BOOL`| `TRUE` |  |
-| `s_sLogString` |`STRING(999)`| `` | filled by methods m_Add&lt;type&gt;Param |
-| `s_anToHmiWriteBufferA` |`ARRAY[0..20000] OF BYTE`| `` | Info to Dataservice |
-| `s_anToHmiWriteBufferB` |`ARRAY[0..20000] OF BYTE`| `` |  |
-| `s_nToHmiBufferToWrite` |`INT`| `` | 0 = Idle, 1 = A, 2=B |
-| `s_nToHmiWriteSize` |`DWORD`| `` |  |
-| `s_nFromHmiBufferWriteDone` |`INT`| `` | 0 =&gt; Idle, 1 =&gt; A done, 2 =&gt; B Done |
-| `s_sSeperationChars` |`STRING(5)`| `&#39;, &#39;` | Select &#39;$t&#39; for tab. |
-| `s_nMaxBufferFlushIntervalMs` |`UINT`| `1000` | [ms] Maximum interval after which buffer is flushed to file. |
-| `s_eSeverityLevel` |[E_LogSeverity](E_LogSeverity-%28DUT%29-GBL)| `` |  |
 
 
 ## Methods

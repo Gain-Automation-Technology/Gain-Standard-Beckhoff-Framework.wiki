@@ -9,7 +9,6 @@ Source: [GBL/POUs/5_Auxiliary/Filters/FB_FilterShifting_SinglePulse.TcPOU](https
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [Locals](#locals)
 
 ## Class Diagram
 
@@ -35,14 +34,5 @@ classDiagram
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
 | `q_bValueFiltered` |`BOOL`| `` | Filtered output value |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_bValueShiftPrev` |`BOOL`| `` |  |
-| `s_nActTime` |`ULINT`| `` |  |
-| `s_nShiftTimeStart` |`ULINT`| `` |  |
-| `s_nShiftTimeEnd` |`ULINT`| `` |  |
 
 

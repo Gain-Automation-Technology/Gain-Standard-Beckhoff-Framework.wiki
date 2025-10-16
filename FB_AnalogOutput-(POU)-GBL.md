@@ -7,7 +7,6 @@ Source: [GBL/POUs/5_Auxiliary/IO/AnalogOutput/FB_AnalogOutput.TcPOU](https://git
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -45,19 +44,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_AnalogOutput`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfConfig` |`ITF_AnalogOutput_config`| `s_fbConfig` | Configuration struct as an interface |
-| `s_fbConfig` |`FB_AnalogOutput_Config`| `` |  |
-| `s_itfStatistics` |`ITF_BaseExt_Statistics`| `s_fbStatistics` | Statistics |
-| `s_fbStatistics` |`FB_BaseExt_Statistics`| `` |  |
-| `s_fValue` |`LREAL`| `` | Output data value in engineering units |
-| `s_fbScaleOutput` |`FB_Scale`| `` | FB for scaling Output |
-| `s_bStaForce_On` |`BOOL`| `` | Forcing |
-| `s_fActForce_Value` |`LREAL`| `` |  |
 
 
 ## Methods

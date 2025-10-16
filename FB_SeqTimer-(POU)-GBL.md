@@ -9,7 +9,6 @@ Source: [GBL/POUs/5_Auxiliary/Sequence/FB_SeqTimer.TcPOU](https://github.com/Gai
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [Locals](#locals)
 - [Methods](#methods)
 
 ## Class Diagram
@@ -52,13 +51,6 @@ classDiagram
 | ---- | ---- | ---- | ----------- |
 | `q_tmStepTime` |`TIME`| `` | Step active time |
 | `q_bEntry` |`BOOL`| `` | 1st time step active (Entry) |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_nOldSeq` |`INT`| `-1` |  |
-| `s_tonSeq` |`TON`| `` |  |
 
 
 ## Methods

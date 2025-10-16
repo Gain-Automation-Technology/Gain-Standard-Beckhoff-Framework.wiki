@@ -8,7 +8,6 @@ Source: [GBL/POUs/5_Auxiliary/Sequence/FB_SeqControl.TcPOU](https://github.com/G
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -59,24 +58,6 @@ classDiagram
 | `i_bReqStart` |`BOOL`| `` | Request go to start step at rising edge |
 | `i_rnActSeqStep` |`REFERENCE TO INT`| `` |  |
 | `i_sActSeqStep` |`STRING`| `` | String value of requested step, only used for stephistory. Use {attribute &#39;to_string&#39;} by ENUM of sequencesteps |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_nPrevSeqStep` |`INT`| `` |  |
-| `s_bReqStart_Done` |`BOOL`| `` |  |
-| `s_bStaEntry` |`BOOL`| `` |  |
-| `s_sActLogStep` |`T_MaxString`| `` |  |
-| `s_sPrevLogStep` |`T_MaxString`| `` |  |
-| `s_nPrevLogStep` |`INT`| `` |  |
-| `s_tmPrevLogStepTime` |`TIME`| `` |  |
-| `s_nActLogStep` |`INT`| `` |  |
-| `s_bForceLogging` |`BOOL`| `` |  |
-| `s_bRestart` |`BOOL`| `` |  |
-| `s_tonSeqTimer` |`TON`| `` |  |
-| `s_asSeqStepHistory` |`ARRAY[1..c_nSizeOfStepHistory_Index] OF T_MaxString`| `` | Step history; Index 1 is most current step, Index 10 is oldest step. |
-| `c_nSizeOfStepHistory_Index` |`INT`| `10` |  |
 
 
 ## Methods

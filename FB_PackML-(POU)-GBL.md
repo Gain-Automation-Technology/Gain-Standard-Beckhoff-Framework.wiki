@@ -9,7 +9,6 @@ Source: [GBL/POUs/5_Auxiliary/PackML/FB_PackML.TcPOU](https://github.com/Gain-Au
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -93,24 +92,6 @@ classDiagram
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
 | `q_stStatus` |[ST_PackML_Status](ST_PackML_Status-%28DUT%29-GBL)| `` |  |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_eParentReqMode` |[E_PackML_Mode](E_PackML_Mode-%28DUT%29-GBL)| `` | Use the variables in _m_SetActCntrlCmd for debugging purposes |
-| `s_stParentCntrlBits` |[ST_PackML_CntrlCmdBits](ST_PackML_CntrlCmdBits-%28DUT%29-GBL)| `` |  |
-| `s_eExtReqMode` |[E_PackML_Mode](E_PackML_Mode-%28DUT%29-GBL)| `` |  |
-| `s_eExtCntrlCmd` |[E_PackML_CntrlCmd](E_PackML_CntrlCmd-%28DUT%29-GBL)| `` |  |
-| `s_stExtCntrlBits` |[ST_PackML_CntrlCmdBits](ST_PackML_CntrlCmdBits-%28DUT%29-GBL)| `` |  |
-| `s_stConfig` |[ST_PackML_Config](ST_PackML_Config-%28DUT%29-GBL)| `` | PackML control |
-| `s_stStatus` |[ST_PackML_Status](ST_PackML_Status-%28DUT%29-GBL)| `` |  |
-| `s_astPackML_ChildrenList` |`ARRAY[1..Param_PackML.c_nMaxNrOfChildrenPerParent] OF ST_PackML_Child`| `` |  |
-| `s_bStaEnabled` |`BOOL`| `` |  |
-| `s_bCfgParentless` |`BOOL`| `` |  |
-| `s_nCfgNrOfChildren` |`INT`| `` |  |
-| `s_fbStateCtrl` |`FB_SeqControl`| `` |  |
-| `s_fbSubStateCtrl` |`FB_SeqControl`| `` |  |
 
 
 ## Methods

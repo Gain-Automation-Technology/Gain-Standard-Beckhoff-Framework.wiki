@@ -7,7 +7,6 @@ Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Alarms/FB_CM_
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Properties](#properties)
 
 ## Class Diagram
@@ -41,14 +40,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_CM_MotorDol_Alarms`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_fbAlmThermal` |`FB_AlarmHandler`| `` |  |
-| `s_fbAlmFeedbackFwd` |`FB_AlarmHandler`| `` |  |
-| `s_fbAlmFeedbackRev` |`FB_AlarmHandler`| `` |  |
 
 
 ## Properties

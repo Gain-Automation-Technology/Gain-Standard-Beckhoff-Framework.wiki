@@ -9,7 +9,6 @@ Source: [GBL/POUs/5_Auxiliary/Ethercat/EtherCat_DisableSlaveAlarm/FB_EtherCat_Di
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [InOuts](#inouts)
-- [Locals](#locals)
 - [Methods](#methods)
 
 ## Class Diagram
@@ -39,18 +38,6 @@ classDiagram
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
 | `iq_astExcludedSlaveAddresses` |`ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_ExcludeSlaveAlarm`| `` |  |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_fbGetSlaveState` |`FB_EcGetSlaveState`| `` |  |
-| `s_fbSetSlaveState` |`FB_EcSetSlaveState`| `` |  |
-| `s_bDisableAlarmOld` |`BOOL`| `` | Previous state of i_bDisableAlarm |
-| `s_bDisableAlarmOsf` |`BOOL`| `` | One Shot Falling of i_bDisableAlarm |
-| `s_bEnableAlarm` |`BOOL`| `` |  |
-| `s_nIndex` |`DINT`| `` | index |
-| `s_eStatechange` |[E_ECAT_StateChange](E_ECAT_StateChange-%28DUT%29-GBL)| `` |  |
 
 
 ## Methods

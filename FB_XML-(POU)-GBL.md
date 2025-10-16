@@ -8,7 +8,6 @@ Source: [GBL/POUs/5_Auxiliary/XML/FB_XML.TcPOU](https://github.com/Gain-Automati
 
 - [Class Diagram](#class-diagram)
 - [Outputs](#outputs)
-- [Locals](#locals)
 - [Methods](#methods)
 
 ## Class Diagram
@@ -55,26 +54,6 @@ classDiagram
 | `q_bStaWriting` |`BOOL`| `` | Busy writing XML |
 | `q_bStaError` |`BOOL`| `` | Error status |
 | `q_nErrorCode` |`UDINT`| `` | TC3 XML error code |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_sCfgAmsNetID` |`T_AmsNetID`| `&#39;&#39;` | AmsNetID of XML Server (&#39;&#39; = localhost) |
-| `i_tmCfgTimeOut` |`TIME`| `T#2S` | Timeout for reading/writing |
-| `s_fbSeqTimer` |`FB_SeqTimer`| `` | / -- Sequencer |
-| `s_eSeqXML` |[E_XML_Seq](E_XML_Seq-%28DUT%29-GBL)| `E_XML_Seq.Init` |  |
-| `s_fbRead` |`FB_XmlSrvRead`| `` | / -- tc2_xmldatasrv |
-| `s_fbWrite` |`FB_XmlSrvWrite`| `` |  |
-| `s_fbReadByName` |`FB_XmlSrvReadByName`| `` |  |
-| `s_fbWriteByName` |`FB_XmlSrvWriteByName`| `` |  |
-| `s_bExeRead` |`BOOL`| `` | / -- Variables |
-| `s_bExeReadByName` |`BOOL`| `` |  |
-| `s_bExeWrite` |`BOOL`| `` |  |
-| `s_bExeWriteByName` |`BOOL`| `` |  |
-| `s_nCounterError` |`LINT`| `` | / -- Statistics |
-| `s_nCounterRead` |`LINT`| `` |  |
-| `s_nCounterWrite` |`LINT`| `` |  |
 
 
 ## Methods

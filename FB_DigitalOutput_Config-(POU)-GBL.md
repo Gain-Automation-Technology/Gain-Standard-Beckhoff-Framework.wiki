@@ -7,7 +7,6 @@ Source: [GBL/POUs/5_Auxiliary/IO/DigitalOutput/_Config/FB_DigitalOutput_Config.T
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Properties](#properties)
 
 ## Class Diagram
@@ -39,12 +38,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_DigitalOutput_Config`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_bCfgInvert` |`BOOL`| `FALSE` | configuration: invert the input |
 
 
 ## Properties

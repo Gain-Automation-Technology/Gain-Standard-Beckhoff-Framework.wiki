@@ -7,7 +7,6 @@ Source: [GBL_FlyingSaw/POUs/4_Control_Modules/CM_Servo_FlyingSaw/CM_Servo_Flying
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -44,15 +43,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_CM_ServoAddOn`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfMaster` |`ITF_CM_Encoder`| `` |  |
-| `s_itfAxis` |`ITF_CM_Encoder`| `` |  |
-| `s_fbGearInPos` |`MC_GearInPos`| `` |  |
-| `s_fbGearInVelo` |`MC_GearInVelo`| `` |  |
 
 
 ## Methods

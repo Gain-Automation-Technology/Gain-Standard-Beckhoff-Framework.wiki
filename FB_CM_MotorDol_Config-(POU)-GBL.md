@@ -7,7 +7,6 @@ Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Config/FB_CM_
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Properties](#properties)
 
 ## Class Diagram
@@ -41,20 +40,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_CM_MotorDol_Config`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfThThermOk` |`ITF_DigitalInput_Config`| `` |  |
-| `s_itfFbForward` |`ITF_DigitalInput_Config`| `` |  |
-| `s_itfFbReverse` |`ITF_DigitalInput_Config`| `` |  |
-| `s_itfStart` |`ITF_DigitalOutput_Config`| `` |  |
-| `s_itfForward` |`ITF_DigitalOutput_Config`| `` |  |
-| `s_itfReverse` |`ITF_DigitalOutput_Config`| `` |  |
-| `s_itfAlmThermal` |`ITF_AlarmHandler_Config`| `` |  |
-| `s_itfAlmFeedbackFwd` |`ITF_AlarmHandler_Config`| `` |  |
-| `s_itfAlmFeedbackRev` |`ITF_AlarmHandler_Config`| `` |  |
 
 
 ## Properties

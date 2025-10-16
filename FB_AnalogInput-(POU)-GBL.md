@@ -7,7 +7,6 @@ Source: [GBL/POUs/5_Auxiliary/IO/AnalogInput/FB_AnalogInput.TcPOU](https://githu
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -45,25 +44,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_AnalogInput`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfConfig` |`ITF_AnalogInput_Config`| `s_fbConfig` | Configuration struct as an interface |
-| `s_fbConfig` |`FB_AnalogInput_Config`| `` |  |
-| `s_itfStatistics` |`ITF_BaseExt_Statistics`| `s_fbStatistics` | Statistics |
-| `s_fbStatistics` |`FB_BaseExt_Statistics`| `` |  |
-| `s_fStaValue` |`LREAL`| `` | Scaled and filtered value of analogue input |
-| `s_fStaValueRaw` |`LREAL`| `` | Raw value of analogue input |
-| `s_bStaOverrange` |`BOOL`| `` | Input value at overrange |
-| `s_bStaUnderrange` |`BOOL`| `` | Input value at underrange |
-| `s_bStaError` |`BOOL`| `` | Input value has an error |
-| `s_fbScaleInput` |`FB_Scale`| `` | FB for scaling input |
-| `s_fStaValueScaled` |`LREAL`| `` | Scaled value |
-| `s_fStaValueFiltered` |`LREAL`| `` | Filtered (and scaled) value |
-| `s_bStaSimulation_On` |`BOOL`| `` | Simulation |
-| `s_fActSimulation_Value` |`LREAL`| `` | value for testing |
 
 
 ## Methods

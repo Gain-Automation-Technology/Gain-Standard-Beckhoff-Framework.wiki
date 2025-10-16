@@ -7,7 +7,6 @@ Source: [GBL/POUs/5_Auxiliary/IO/Light/_Config/FB_Light_Config.TcPOU](https://gi
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Properties](#properties)
 
 ## Class Diagram
@@ -41,14 +40,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_Light_Config`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfLight` |`ITF_DigitalOutput_Config`| `` | Config for digital output light |
-| `s_tmCfgFlashTimeOn` |`TIME`| `T#500MS` | Time flash on |
-| `s_tmCfgFlashTimeOff` |`TIME`| `T#500MS` | Time flash off |
 
 
 ## Properties

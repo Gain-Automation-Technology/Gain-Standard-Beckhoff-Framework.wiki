@@ -7,7 +7,6 @@ Source: [GBL/POUs/4_Control_Modules/Motion/CM_Encoder_Base/CM_Encoder_Base.TcPOU
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -56,32 +55,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_CM_Encoder_Base`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `IQ_Axis` |`AXIS_REF`| `` | Axis data |
-| `s_stParameterSet` |`ST_AxisParameterSet`| `` |  |
-| `s_bHomed` |`BOOL`| `` | Axis homed |
-| `s_fSetReferencePosPrev` |`LREAL`| `` | Previous reference position |
-| `s_nNCError` |`UDINT`| `` | Actual error of NC |
-| `s_aitfAddOn` |`ARRAY[1..10] OF ITF_CM_ServoAddOn`| `` | Coupled addons |
-| `s_nNrOffAddons` |`INT`| `` |  |
-| `s_itfConfigEncoder_Base` |`ITF_CM_Encoder_Base_Config`| `s_fbConfigEncoder_Base` | Configuration struct as an interface |
-| `s_fbConfigEncoder_Base` |`FB_CM_Encoder_Base_Config`| `` |  |
-| `s_itfStatisticsEncoder_Base` |`ITF_CM_Base_Statistics`| `s_fbStatisticsEncoder_Base` | Statistics |
-| `s_fbStatisticsEncoder_Base` |`FB_CM_Base_Statistics`| `` |  |
-| `s_itfAlarmsEncoder_Base` |`ITF_CM_Encoder_Base_Alarms`| `s_fbAlarmsEncoder_Base` |  |
-| `s_fbAlarmsEncoder_Base` |`FB_CM_Encoder_Base_Alarms`| `` |  |
-| `s_fbReset` |`MC_Reset`| `` |  |
-| `s_fbSetPosition` |`MC_SetPosition`| `` |  |
-| `s_fbHome` |`MC_Home`| `` |  |
-| `s_fbReadParam` |`MC_ReadParameter`| `` |  |
-| `s_fbReadParamSet` |`MC_ReadParameterSet`| `` |  |
-| `s_fbWriteParam` |`MC_WriteParameter`| `` |  |
-| `s_fbWriteBoolParam` |`MC_WriteBoolParameter`| `` |  |
-| `s_stAxisParam` |`ST_AxisParameterSet`| `` |  |
 
 
 ## Methods

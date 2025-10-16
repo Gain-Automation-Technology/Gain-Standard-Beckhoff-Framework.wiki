@@ -7,7 +7,6 @@ Source: [GBL/POUs/5_Auxiliary/Logging/FB_LoggerToFile.TcPOU](https://github.com/
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -47,39 +46,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_FB_LogWriter`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_bBufferA` |`BOOL`| `` |  |
-| `s_sLogString` |`STRING(999)`| `` | filled by methods m_Add&lt;type&gt;Param |
-| `s_nBufferPointer` |`DWORD`| `` |  |
-| `s_anWriteBufferA` |`ARRAY[0..20000] OF BYTE`| `` |  |
-| `s_anWriteBufferB` |`ARRAY[0..20000] OF BYTE`| `` |  |
-| `s_sActFileNameDate` |`STRING[10]`| `` | Day and time |
-| `s_sPrevFileNameDate` |`STRING[10]`| `` |  |
-| `s_sFullPathAndFileName` |`T_MaxString`| `` | Path &amp; filename from file to open |
-| `s_sHeader` |`STRING(2000)`| `` |  |
-| `s_asHeaderParamNames` |`ARRAY[1..20] OF T_MaxString`| `` |  |
-| `s_sFileName_Full` |`T_MaxString`| `` |  |
-| `s_bCmdCheckForOldFiles` |`BOOL`| `` |  |
-| `s_nIndex` |`UINT`| `` |  |
-| `s_fbGetLocalTime` |`NT_GetTime`| `` |  |
-| `s_stLocalTimeStruct` |`TIMESTRUCT`| `` |  |
-| `s_bCfgAddColumn_Instance` |`BOOL`| `TRUE` | Property variables -  You must not read or write these directly, use the property!!! |
-| `s_bCfgAddColumn_Position` |`BOOL`| `TRUE` |  |
-| `s_bCfgAddColumn_PouName` |`BOOL`| `TRUE` |  |
-| `s_bCfgAddColumn_Description` |`BOOL`| `TRUE` |  |
-| `s_sCfgFileName` |`T_MaxString`| `` |  |
-| `s_sCfgFileExtension` |`STRING(3)`| `` |  |
-| `s_sCfgDirectory` |`T_MaxString`| `` |  |
-| `s_sCfgSeperationChars` |`STRING(5)`| `&#39;, &#39;` | Select &#39;$t&#39; for tab. |
-| `s_nCfgMaxBufferFlushIntervalMs` |`UINT`| `1000` | [ms] Maximum interval after which buffer is flushed to file. |
-| `s_nIsErrorCode` |`UDINT`| `` |  |
-| `s_nCfgFileLifeTime` |`UDINT`| `` |  |
-| `s_eFileInterval` |[E_LogToFile_FileInterval](E_LogToFile_FileInterval-%28DUT%29-GBL)| `` |  |
-| `s_eSeverityLevel` |[E_LogSeverity](E_LogSeverity-%28DUT%29-GBL)| `` |  |
 
 
 ## Methods

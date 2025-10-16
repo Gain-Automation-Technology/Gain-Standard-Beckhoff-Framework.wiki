@@ -9,7 +9,6 @@ Source: [GBL/POUs/5_Auxiliary/TcpIp/TcpIpResponder/F_sParseMessage.TcPOU](https:
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [InOuts](#inouts)
-- [Locals](#locals)
 
 ## Class Diagram
 
@@ -43,16 +42,5 @@ classDiagram
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
 | `iq_asMessageSegments` |`ARRAY[1..GVL_TcpIpResponder.c_nMaxMessageSeqments] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)`| `` |  |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `t_bMaxSegmentSizeExceeded` |`BOOL`| `` |  |
-| `t_sTooLargeMessageSegment` |`STRING(255)`| `` |  |
-| `t_nMessageLength` |`INT`| `` |  |
-| `t_sUnparsedMessagePart` |`STRING(255)`| `` |  |
-| `t_nSeparationCharPos` |`INT`| `` |  |
-| `t_nIndex` |`USINT`| `` |  |
 
 

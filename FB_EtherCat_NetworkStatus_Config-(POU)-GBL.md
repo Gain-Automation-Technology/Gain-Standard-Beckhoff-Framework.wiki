@@ -7,7 +7,6 @@ Source: [GBL/POUs/5_Auxiliary/Ethercat/EtherCat_NetworkStatus/DUTs/FB_EtherCat_N
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Properties](#properties)
 
 ## Class Diagram
@@ -35,13 +34,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_EtherCat_NetworkStatus_Config`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_aitfCfgAlmECatSlaveDiag` |`ARRAY[0..3] OF ITF_AlarmHandler_Config`| `` |  |
-| `s_itfCfgAlmECatMaster` |`ITF_AlarmHandler_Config`| `` |  |
 
 
 ## Properties

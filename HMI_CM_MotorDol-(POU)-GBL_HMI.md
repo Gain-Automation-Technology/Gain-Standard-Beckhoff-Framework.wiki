@@ -7,7 +7,6 @@ Source: [GBL_HMI/POUs/4_Control_Modules/HMI_CM_MotorDol/HMI_CM_MotorDol.TcPOU](h
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Methods](#methods)
 
 ## Class Diagram
@@ -35,17 +34,6 @@ classDiagram
 
 - Implements: —
 
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfCM_MotorDol` |`ITF_CM_MotorDol`| `` | Upgraded Interface from Control module |
-| `s_fbBtnStartFwd` |`FB_HmiButton`| `` | HMI button to start the motor in forward direction. |
-| `s_fbBtnStartRev` |`FB_HmiButton`| `` | HMI button to start the motor in reverse direction. |
-| `s_fbBtnStop` |`FB_HmiButton`| `` | HMI button to stop the motor |
-| `s_fbBtnStatisticsReset` |`FB_HmiButton`| `` | HMI button to reset all statistic data |
-| `s_fbLedRun` |`FB_HmiLed`| `` | HMI Led run |
 
 
 ## Methods

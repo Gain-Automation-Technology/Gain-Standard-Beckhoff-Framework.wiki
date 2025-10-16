@@ -7,7 +7,6 @@ Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoStepper/_Hardware/FB_CM_Servo
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -41,12 +40,6 @@ classDiagram
 ### Interfaces/Implements
 
 - Implements: `ITF_CM_ServoStepper_Hardware`
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_DtReference` |`FB_DigitalInput`| `` |  |
 
 
 ## Methods

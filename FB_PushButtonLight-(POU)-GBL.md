@@ -9,7 +9,6 @@ Source: [GBL/POUs/5_Auxiliary/IO/PushButtonLight/FB_PushButtonLight.TcPOU](https
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
 
@@ -69,17 +68,6 @@ classDiagram
 | `q_bStaInputOsf` |`BOOL`| `` | one shot falling edge value input |
 | `q_bStaInputRawOsr` |`BOOL`| `` | one shot rising edge raw value input, without filtering |
 | `q_bStaInputRawOsf` |`BOOL`| `` | one shot falling edge raw value input, without filtering |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfConfig` |`ITF_PushButtonLight_Config`| `s_fbConfig` | Configuration struct as an interface |
-| `s_fbConfig` |`FB_PushButtonLight_Config`| `` |  |
-| `s_itfStatistics` |`ITF_CM_Base_Statistics`| `s_fbStatistics` | Statistics |
-| `s_fbStatistics` |`FB_CM_Base_Statistics`| `` |  |
-| `s_fbPushButton` |`FB_DigitalInput`| `` | Input Pushbutton |
-| `s_fbLight` |`FB_Light`| `` | Output light |
 
 
 ## Methods

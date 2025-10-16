@@ -7,7 +7,6 @@ Source: [GBL_HMI/POUs/4_Control_Modules/HMI_CM_MotorDol_AF/HMI_CM_MotorDol_AF.Tc
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Locals](#locals)
 - [Methods](#methods)
 
 ## Class Diagram
@@ -35,15 +34,6 @@ classDiagram
 
 - Implements: —
 
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfCM_MotorDol_AF` |`ITF_CM_MotorDol_AF`| `` |  |
-| `s_fbBtnMoveToPos` |`FB_HmiButton`| `` | HMI button move to position |
-| `s_stHmiParametersAF` |[ST_HMI_CM_MotorDol_AF_Parameters](ST_HMI_CM_MotorDol_AF_Parameters-%28DUT%29-GBL_HMI)| `` | HMI parameters analog position feedback |
-| `s_stHmiValuesAF` |`ST_HMI_CM_motorDol_AF_Values`| `` | HMI values analog position feedback |
 
 
 ## Methods
