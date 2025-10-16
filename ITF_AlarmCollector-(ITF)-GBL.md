@@ -16,11 +16,16 @@ Source: [GBL/POUs/1_Management_Layer/AlarmManagement/AlarmCollector/_DUTs/ITF_Al
 classDiagram
     class ITF_AlarmCollector {
         <<interface>>
-        +p_itfAlarmHandlers : REFERENCE TO ARRAY[1..c_nMaxHandlersPerCollector] OF ITF_AlarmHandler
+        +p_bStaDisabled : bool
+        +p_bStaRaised : BOOL
+        +p_eAlarmState : E_Alarm_Severity
         +p_nStaNrOfAlarmHandlers : UINT
-        +p_rstConfig : REFERENCE TO ST_AlarmCollector_Config
-        +p_stStaAlarmCollectedState : ST_AlarmCollectedState
-        +m_CmdReset()
+        +p_raitfAlarmHandlers : REFERENCE TO ARRAY[1..Param_Alarms.c_nMaxHandlersPerCollector] OF ITF_AlarmHandler
+        +m_AddAlarmCollector() BOOL
+        +m_AddAlarmHandler() BOOL
+        +m_CmdClear()
+        +m_GetActiveAlarms() UINT
+        +m_GetCfgEventEntries() ARRAY[1..10] OF TcEventEntry
     }
 
     %% Styling
@@ -31,21 +36,103 @@ classDiagram
 ## Methods
 
 <details>
-<summary><strong>m_CmdReset</strong></summary>
+<summary><strong>m_AddAlarmCollector</strong> → BOOL</summary>
 
-Methode to reset the alarm
+Method to assign a child alarm collector to the list of child alarm collectors at the alarm collector
 
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_itfAlarmCollector` | `ITF_AlarmCollector` | INPUT |  |
+
+#### Returns
+**BOOL**
+</details>
+
+<details>
+<summary><strong>m_AddAlarmHandler</strong> → BOOL</summary>
+
+Method to assign an alarm handler to the list of alarm handlers at the alarm collector
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_itfAlarmHandler` | `ITF_AlarmHandler` | INPUT |  |
+
+#### Returns
+**BOOL**
+</details>
+
+<details>
+<summary><strong>m_CmdClear</strong></summary>
+
+Methode to clear all the raised alarms
+
+</details>
+
+<details>
+<summary><strong>m_GetActiveAlarms</strong> → UINT</summary>
+
+Get all alarms with a higher or same severity level as i_eMinSeverity
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_eMinSeverity` | `E_Alarm_Severity` | INPUT |  |
+| `i_eMaxSeverity` | `E_Alarm_Severity` | INPUT |  |
+| `q_aitfAlarms` | `ARRAY[1..Param_Alarms.c_nMaxNrOfListEntries] OF ITF_AlarmHandler` | OUTPUT |  |
+
+#### Returns
+**UINT**
+</details>
+
+<details>
+<summary><strong>m_GetCfgEventEntries</strong> → ARRAY[1..10] OF TcEventEntry</summary>
+
+Get cfg event entries
+
+#### Returns
+**ARRAY[1..10] OF TcEventEntry**
 </details>
 
 ## Properties
 
 <details>
-<summary><strong>p_itfAlarmHandlers</strong></summary>
+<summary><strong>p_bStaDisabled</strong></summary>
 
-Reference to list of interfaces of alarm handlers
+If true, the alarmcollector is disabled.
 
 ```st
-PROPERTY p_itfAlarmHandlers : REFERENCE TO ARRAY[1..c_nMaxHandlersPerCollector] OF ITF_AlarmHandler
+PROPERTY p_bStaDisabled : bool
+```
+
+**Access:** Read
+
+</details>
+
+<details>
+<summary><strong>p_bStaRaised</strong></summary>
+
+An alarm is raised
+
+```st
+PROPERTY p_bStaRaised : BOOL
+```
+
+**Access:** Read
+
+</details>
+
+<details>
+<summary><strong>p_eAlarmState</strong></summary>
+
+Highest active alarm state
+
+```st
+PROPERTY p_eAlarmState : E_Alarm_Severity
 ```
 
 **Access:** Read
@@ -66,25 +153,12 @@ PROPERTY p_nStaNrOfAlarmHandlers : UINT
 </details>
 
 <details>
-<summary><strong>p_rstConfig</strong></summary>
+<summary><strong>p_raitfAlarmHandlers</strong></summary>
 
-Get i_stConfig
-
-```st
-PROPERTY p_rstConfig : REFERENCE TO ST_AlarmCollector_Config
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_stStaAlarmCollectedState</strong></summary>
-
-Actual action statusses of the alarm collector
+Reference to list of interfaces of alarm handlers
 
 ```st
-PROPERTY p_stStaAlarmCollectedState : ST_AlarmCollectedState
+PROPERTY p_raitfAlarmHandlers : REFERENCE TO ARRAY[1..Param_Alarms.c_nMaxHandlersPerCollector] OF ITF_AlarmHandler
 ```
 
 **Access:** Read

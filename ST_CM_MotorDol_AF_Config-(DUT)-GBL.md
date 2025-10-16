@@ -1,6 +1,6 @@
 [Home](Home) · [Data Types](Data-Types) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol_AnalogPositionFeedback/_DUTs/ST_CM_MotorDol_AF_Config.TcDUT](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorDol_AnalogPositionFeedback/_DUTs/ST_CM_MotorDol_AF_Config.TcDUT)
+Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_AnalogPositionFeedback/_DUTs/ST_CM_MotorDol_AF_Config.TcDUT](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_AnalogPositionFeedback/_DUTs/ST_CM_MotorDol_AF_Config.TcDUT)
 
 # ST_CM_MotorDol_AF_Config (STRUCT)
 
@@ -35,12 +35,12 @@ classDiagram
 
 | Name | Type | Init |
 | ---- | ---- | ---- |
-| `stCmMotorDol` |[ST_CM_MotorDol_Config](ST_CM_MotorDol_Config-%28DUT%29-GBL)| `` |
-| `stFbPosition` |[ST_AnalogInput_Config](ST_AnalogInput_Config-%28DUT%29-GBL)| `` |
-| `stAlmNotInPosition` |[ST_AlarmHandler_Config](ST_AlarmHandler_Config-%28DUT%29-GBL)| `(nIDnr := 10, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorDol_AF_AlmNotInPosition)` |
-| `stAlmFeedbackPosition` |[ST_AlarmHandler_Config](ST_AlarmHandler_Config-%28DUT%29-GBL)| `(nIDnr := 11, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorDol_AF_AlmFeedbackPosition)` |
-| `stAlmSoftLimitFwd` |[ST_AlarmHandler_Config](ST_AlarmHandler_Config-%28DUT%29-GBL)| `(nIDnr := 12, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorDol_AF_AlmSoftLimitFwd)` |
-| `stAlmSoftLimitRev` |[ST_AlarmHandler_Config](ST_AlarmHandler_Config-%28DUT%29-GBL)| `(nIDnr := 13, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorDol_AF_AlmSoftLimitRev)` |
+| `stCmMotorDol` |`ST_CM_MotorDol_Config`| `` |
+| `stFbPosition` |`ST_AnalogInput_Config`| `` |
+| `stAlmNotInPosition` |`ST_AlarmHandler_Config`| `(nIDnr := 10, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorDol_AF_AlmNotInPosition)` |
+| `stAlmFeedbackPosition` |`ST_AlarmHandler_Config`| `(nIDnr := 11, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorDol_AF_AlmFeedbackPosition)` |
+| `stAlmSoftLimitFwd` |`ST_AlarmHandler_Config`| `(nIDnr := 12, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorDol_AF_AlmSoftLimitFwd)` |
+| `stAlmSoftLimitRev` |`ST_AlarmHandler_Config`| `(nIDnr := 13, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorDol_AF_AlmSoftLimitRev)` |
 | `fPositionOffset` |`LREAL`| `0.0` |
 | `fPositionLimitMax` |`LREAL`| `999999.0` |
 | `fPositionLimitMin` |`LREAL`| `-999999.0` |

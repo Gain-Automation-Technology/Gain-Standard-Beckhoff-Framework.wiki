@@ -11,6 +11,7 @@ classDiagram
     class Param_System {
         &amp;lt;&amp;lt;GVL Parameters&amp;gt;&amp;gt;
         UINT c_nMaxNrOfProgramErrors = 10
+        UINT c_nMaxNrOfChilds = 100
     }
 
     %% Styling
@@ -23,4 +24,5 @@ classDiagram
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
 | `c_nMaxNrOfProgramErrors` |`UINT`| `10` | Maximum number of program errors written to the log-file |
+| `c_nMaxNrOfChilds` |`UINT`| `100` | Maximum number of child each function block can have |
 

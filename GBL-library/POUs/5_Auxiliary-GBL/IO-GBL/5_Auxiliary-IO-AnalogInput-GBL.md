@@ -83,3 +83,6 @@ END_IF
 Turn off simulation. Example of method implementation is available at [m_Simulation_On](#m_Simulation_On).### Function Blocks
 - [FB_AnalogInput](FB_AnalogInput-(POU)-GBL)
 
+### Subfolders
+- [5 Auxiliary-GBL / IO-GBL / AnalogInput-GBL / Config (GBL)](5_Auxiliary-IO-AnalogInput-_Config-GBL)
+

@@ -1,7 +1,7 @@
 # 4 Control Modules-GBL HMI / HMI CM Servo-GBL HMI (GBL_HMI)
 
 ## Implementation
-📖 **Related POU:** [HMI_CM_Servo_Gain](HMI_CM_Servo_Gain-(POU)-GBL_HMI)
+📖 **Related POU:** [HMI_CM_ServoAX8000](HMI_CM_ServoAX8000-(POU)-GBL_HMI)
 ___
 # Introduction #
 The HMI servo is used to show the controls, status and alarms of a [CM_Servo](4_Control_Modules-CM_Servo-GBL) on a HMI. This function is an &#39;AddOn&#39; and therefor must be linked by an interface to the &#39;main&#39; function.
@@ -35,5 +35,5 @@ s_hmiCmAxis1(
 
 ## Use of methods ##
 Methods of this function are being called by the [CM_Servo](4_Control_Modules-CM_Servo-GBL).### Function Blocks
-- [HMI_CM_Servo_Gain](HMI_CM_Servo_Gain-(POU)-GBL_HMI)
+- [HMI_CM_ServoAX8000](HMI_CM_ServoAX8000-(POU)-GBL_HMI)
 

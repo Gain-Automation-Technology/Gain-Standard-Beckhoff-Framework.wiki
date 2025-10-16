@@ -2,12 +2,11 @@
 
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD_Lenze_i5xx/CM_MotorVFD_Lenze_i5xx.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD_Lenze_i5xx/CM_MotorVFD_Lenze_i5xx.TcPOU)
+Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/CM_MotorVFD_Lenze_i5xx.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/CM_MotorVFD_Lenze_i5xx.TcPOU)
 
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Outputs](#outputs)
 - [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
@@ -17,31 +16,21 @@ Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD_Lenze_i5xx/CM_MotorVFD_Len
 ```mermaid
 classDiagram
     class CM_MotorVFD_Lenze_i5xx {
-        +q_bStaReady: BOOL
-        +q_bStaMovingFwd: BOOL
-        +q_bStaMovingRev: BOOL
-        +q_bStaStandstill: BOOL
-        +q_bStaRunAtVelocity: BOOL
-        +q_fActVelo: LREAL
-        -i_stConfig: ST_CM_MotorVFD_Lenze_i5xx_Config
         +m_Jog()
-        +m_Main()
         +m_ReadParameters()
         +m_StartFwd()
         +m_StartRev()
-        +m_StatisticsReset()
-        +m_Stop()
         +m_WriteParameters()
         +m_AddHmi(): BOOL
-        +p_bStaEnable
-        +p_bStaMovingFwd
-        +p_bStaMovingRev
+        +p_bStaReady
+        +p_itfConfig
+        +p_itfStatistics
     }
 
-    class FB_CM_Base {
+    class CM_MotorVFD_Base {
     }
 
-    CM_MotorVFD_Lenze_i5xx --|> FB_CM_Base : extends
+    CM_MotorVFD_Lenze_i5xx --|> CM_MotorVFD_Base : extends
 
     class ITF_CM_MotorVFD_Lenze_i5xx {
         <<interface>>
@@ -54,56 +43,36 @@ classDiagram
 
 ### Inheritance/Extension
 
-- Extends: [FB_CM_Base](FB_CM_Base-%28POU%29-GBL)
+- Extends: [CM_MotorVFD_Base](CM_MotorVFD_Base-%28POU%29-GBL)
 ### Interfaces/Implements
 
 - Implements: `ITF_CM_MotorVFD_Lenze_i5xx`
-
-## Outputs
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `q_bStaReady` |`BOOL`| `` | Motor is ready to move |
-| `q_bStaMovingFwd` |`BOOL`| `` | Motor is moving forward |
-| `q_bStaMovingRev` |`BOOL`| `` | Motor is moving reverse |
-| `q_bStaStandstill` |`BOOL`| `` | Motor is not moving |
-| `q_bStaRunAtVelocity` |`BOOL`| `` | Motor is moving at commanded speed |
-| `q_fActVelo` |`LREAL`| `` | Motor speed (Absolute number) |
 
 ## Locals
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_stConfig` |[ST_CM_MotorVFD_Lenze_i5xx_Config](ST_CM_MotorVFD_Lenze_i5xx_Config-%28DUT%29-GBL)| `` | Reference to configuration of ST_CM_MotorVFD_Lenze_i5x_Config |
-| `s_stDeviceState` |`ST_EcSlaveState`| `` |  |
+| `s_itfConfig` |`ITF_CM_MotorVFD_Lenze_i5xx_Config`| `s_fbConfig` | Config |
+| `s_fbConfig` |`FB_CM_MotorVFD_Lenze_i5xx_Config`| `` | Configuration struct as an function block |
+| `s_stDeviceState` |`ST_EcSlaveState`| `` | Communication with drive |
 | `s_tonCommTimeout` |`TON`| `` |  |
 | `s_bStaCommOk` |`BOOL`| `FALSE` |  |
 | `s_bStaDriveInitDone` |`BOOL`| `FALSE` |  |
 | `s_bStaSlaveStateFault` |`BOOL`| `` |  |
 | `s_nActSlaveStateFault_ID` |`UDINT`| `` |  |
 | `s_nIndex` |`INT`| `` |  |
-| `s_fActVelo_Absolute` |`LREAL`| `` |  |
-| `s_fActVelo_Directional` |`LREAL`| `` |  |
-| `s_fCmdVelo_Absolute` |`LREAL`| `` |  |
-| `s_fCmdVelo_Directional` |`LREAL`| `` |  |
 | `s_fbVelocityScaling` |`FB_Scale`| `` |  |
-| `s_bStaRunAtVelocity` |`BOOL`| `` | Status motor is running at wanted speed |
+| `s_bStaReady` |`BOOL`| `` | Status bit - Ready (drive ready and (drive)init done); |
 | `s_bStaDriveError` |`BOOL`| `` | Status bit - Error |
 | `s_bStaDriveWarning` |`BOOL`| `` | Status bit - Warning |
-| `s_bStaDriveReady` |`BOOL`| `` | Status bit - Ready |
+| `s_bStaDriveReady` |`BOOL`| `` | Status bit - DriveReady |
 | `s_bStaDriveEnabled` |`BOOL`| `` | Status bit - Enabled |
 | `s_bStaQuickStopActive` |`BOOL`| `` | Status bit - Quick Stop Active |
-| `s_bStaStandstill` |`BOOL`| `` | Status bit - Speed is equal to zero |
-| `s_bStaReversedDirection` |`BOOL`| `` | Status bit - Direction reversed |
 | `s_bStaSafeTorqueOff` |`BOOL`| `` | Status bit - Safe torque off (TRUE is inverter disabled) |
 | `s_bCmdEnableDrive` |`BOOL`| `` | Control bit - Enable drive |
-| `s_bCmdQuickStop` |`BOOL`| `` | Control bit - Quick stop |
-| `s_bCmdRun` |`BOOL`| `` | Control bit - Run |
-| `s_bCmdJog` |`BOOL`| `` | Control bit - Jog |
 | `s_bCmdResetDrive` |`BOOL`| `` | Control bit - Reset |
-| `s_bCmdReverseDirection` |`BOOL`| `` | Control bit - invert direction |
-| `s_tCfgDriveStartUpTime` |`TIME`| `T#5S` | Startup time for drive (Delay on Com Error) |
-| `s_stStatistics` |[ST_CM_MotorVFD_Lenze_i5xx_Statistics](ST_CM_MotorVFD_Lenze_i5xx_Statistics-%28DUT%29-GBL)| `` | Statistics |
+| `s_itfStatistics` |`ITF_CM_MotorVFD_Lenze_i5xx_Statistics`| `s_fbStatistics` | Statistics |
+| `s_fbStatistics` |`FB_CM_MotorVFD_Lenze_i5xx_Statistics`| `` |  |
 | `s_fbAlmDriveError` |`FB_AlarmHandler`| `` |  |
 | `s_fbAlmDriveWarning` |`FB_AlarmHandler`| `` |  |
 | `s_fbAlmCommFault` |`FB_AlarmHandler`| `` |  |
@@ -113,8 +82,6 @@ classDiagram
 | `s_fbAlmParamWriteFault` |`FB_AlarmHandler`| `` |  |
 | `s_fbAlmParamRangeFault` |`FB_AlarmHandler`| `` | Warning |
 | `s_fbAlmDriveNotReady` |`FB_AlarmHandler`| `` |  |
-| `s_fbAlmReverseNotAllowed` |`FB_AlarmHandler`| `` | Warning |
-| `s_fbAlmInvalidVelocity` |`FB_AlarmHandler`| `` | Warning |
 
 
 ## Methods
@@ -167,6 +134,23 @@ Returns TRUE if link status of EhterCAT slave device is OK and master is in oper
 <summary><strong>_m_Init</strong></summary>
 
 Module initialization, set initial data.
+
+</details>
+
+<details>
+<summary><strong>_m_InitInterfaces</strong> → BOOL;</summary>
+
+Module initialization, set config interface.
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_itfConfig` | `ITF_Base_Config` | INPUT |  |
+| `i_itfStatistics` | `ITF_Base_Statistics` | INPUT |  |
+
+#### Returns
+**BOOL;**
 
 </details>
 
@@ -229,9 +213,9 @@ Returns TRUE when writing is done.
 </details>
 
 <details>
-<summary><strong>_m_Statistics</strong></summary>
+<summary><strong>_m_States</strong></summary>
 
-Update statistical data.
+Set statusses of the control module.
 
 </details>
 
@@ -248,13 +232,6 @@ Returns TRUE if motor is running at wanted speed AND in the wanted direction
 |------|------|-----------|-------------|
 | `i_bCmdFast` | `BOOL` | INPUT |  |
 | `i_bCmdReverse` | `BOOL` | INPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_Main</strong></summary>
-
-Main method of the FB
 
 </details>
 
@@ -277,7 +254,7 @@ Returns TRUE if motor is running at wanted speed AND in the wanted direction (Fo
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_fCfgVelocity` | `LREAL` | INPUT |  |
+| `i_fCfgSpeed` | `LREAL` | INPUT |  |
 
 </details>
 
@@ -291,29 +268,7 @@ Returns TRUE if motor is running AT wanted speed AND in the wanted direction (Re
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_fCfgVelocity` | `LREAL` | INPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_StatisticsReset</strong></summary>
-
-Reset all statistics
-Returns TRUE when reset is executed and done
-
-</details>
-
-<details>
-<summary><strong>m_Stop</strong></summary>
-
-Method to halt the motor, enables brake and returns true when velocity is zero.
-Returns TRUE if motorspeed is equal to zero.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_bCfgQuickStop` | `BOOL` | INPUT |  |
+| `i_fCfgSpeed` | `LREAL` | INPUT |  |
 
 </details>
 
@@ -329,33 +284,6 @@ Returns TRUE if parameters are written or has failed to write all parameters.
 ## Properties
 
 <details>
-<summary><strong>p_bStaEnable</strong></summary>
-
-```st
-PROPERTY p_bStaEnable
-```
-
-</details>
-
-<details>
-<summary><strong>p_bStaMovingFwd</strong></summary>
-
-```st
-PROPERTY p_bStaMovingFwd
-```
-
-</details>
-
-<details>
-<summary><strong>p_bStaMovingRev</strong></summary>
-
-```st
-PROPERTY p_bStaMovingRev
-```
-
-</details>
-
-<details>
 <summary><strong>p_bStaReady</strong></summary>
 
 ```st
@@ -365,46 +293,19 @@ PROPERTY p_bStaReady
 </details>
 
 <details>
-<summary><strong>p_bStaRunAtVelocity</strong></summary>
+<summary><strong>p_itfConfig</strong></summary>
 
 ```st
-PROPERTY p_bStaRunAtVelocity
+PROPERTY p_itfConfig
 ```
 
 </details>
 
 <details>
-<summary><strong>p_bStaStandstill</strong></summary>
+<summary><strong>p_itfStatistics</strong></summary>
 
 ```st
-PROPERTY p_bStaStandstill
-```
-
-</details>
-
-<details>
-<summary><strong>p_fStaActVelo</strong></summary>
-
-```st
-PROPERTY p_fStaActVelo
-```
-
-</details>
-
-<details>
-<summary><strong>p_rstConfig</strong></summary>
-
-```st
-PROPERTY p_rstConfig
-```
-
-</details>
-
-<details>
-<summary><strong>p_rstStatistics</strong></summary>
-
-```st
-PROPERTY p_rstStatistics
+PROPERTY p_itfStatistics
 ```
 
 </details>

@@ -23,8 +23,6 @@ classDiagram
         +i_bDisableReverse: BOOL = FALSE
         +i_bDisableAxis: BOOL
         +i_bExtReferenceSignal: BOOL
-        +m_BrakeLock()
-        +m_BrakeUnLock()
         +m_EmrStop()
         +m_FastTask()
         +m_GearIn()
@@ -43,32 +41,33 @@ classDiagram
         +m_PowerOff()
         +m_PowerOn()
         +m_Stop()
+        +m_UpdateAxisState()
         +m_AddHmi(): BOOL
         +p_anActiveCamTables
         +p_astCamtableState
         +p_bStaAxisPowerOn
     }
 
-    class CM_Encoder {
+    class CM_Encoder_Base {
     }
 
-    CM_Servo_Base --|> CM_Encoder : extends
+    CM_Servo_Base --|> CM_Encoder_Base : extends
 
-    class ITF_CM_ServoBase {
+    class ITF_CM_Servo_Base {
         <<interface>>
     }
 
-    CM_Servo_Base ..|> ITF_CM_ServoBase : implements
+    CM_Servo_Base ..|> ITF_CM_Servo_Base : implements
 ```
 
 ## Relationships
 
 ### Inheritance/Extension
 
-- Extends: [CM_Encoder](CM_Encoder-%28POU%29-GBL)
+- Extends: [CM_Encoder_Base](CM_Encoder_Base-%28POU%29-GBL)
 ### Interfaces/Implements
 
-- Implements: `ITF_CM_ServoBase`
+- Implements: `ITF_CM_Servo_Base`
 
 ## Inputs
 
@@ -85,14 +84,10 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `s_iMaster1` |`ITF_CM_Encoder`| `` | Interfaces to master axis |
-| `s_iMaster2` |`ITF_CM_Encoder`| `` |  |
-| `s_iMaster3` |`ITF_CM_Encoder`| `` |  |
-| `s_iMaster4` |`ITF_CM_Encoder`| `` |  |
-| `s_DtReference` |`FB_DigitalInput`| `` | Reference switch |
-| `s_bForceLockBrake` |`BOOL`| `` | Brake control |
-| `s_bForceUnLockBrake` |`BOOL`| `` |  |
-| `s_bExecuteBrakeRelease` |`BOOL`| `` |  |
+| `s_itfMaster1` |`ITF_CM_Encoder_Base`| `` | Interfaces to master axis |
+| `s_itfMaster2` |`ITF_CM_Encoder_Base`| `` |  |
+| `s_itfMaster3` |`ITF_CM_Encoder_Base`| `` |  |
+| `s_itfMaster4` |`ITF_CM_Encoder_Base`| `` |  |
 | `s_bPowerAxisEnable` |`BOOL`| `` | Input bit |
 | `s_bAxisPowerOn` |`BOOL`| `` | auxiliary bit: Axis enable cmd |
 | `s_fReqPosition` |`LREAL`| `` | Requested position at the start of a command |
@@ -112,11 +107,12 @@ classDiagram
 | `s_fbGearInMultiMaster` |`MC_GearInMultiMaster`| `` |  |
 | `s_fbGearOut` |`MC_GearOut`| `` |  |
 | `s_fbSoEResetDrive` |`FB_SoEReset`| `` |  |
-| `s_fbAlmServoDrive` |`FB_AlarmHandler`| `` | Error message from servo drive. Errorcode in s_stHmi. nErrorCode |
-| `s_fbAlmRefToLong` |`FB_AlarmHandler`| `` | The traveling distance is too long at a reference run |
-| `s_fbAlmPower` |`FB_AlarmHandler`| `` | The drive has no power |
-| `s_fbAlmRefRunning` |`FB_AlarmHandler`| `` | Reference run is active |
-| `s_fbAlmNotRef` |`FB_AlarmHandler`| `` | The drive must be referenced |
+| `s_itfConfigServo_Base` |`ITF_CM_Servo_Base_Config`| `s_fbConfigServo_Base` | Configuration struct as an interface |
+| `s_fbConfigServo_Base` |`FB_CM_Servo_Base_Config`| `` |  |
+| `s_itfStatisticsServo_Base` |`ITF_CM_Base_Statistics`| `s_fbStatisticsServo_Base` | Statistics |
+| `s_fbStatisticsServo_Base` |`FB_CM_Base_Statistics`| `` |  |
+| `s_itfAlarmsServo_Base` |`ITF_CM_Servo_Base_Alarms`| `s_fbAlarmsServo_Base` |  |
+| `s_fbAlarmsServo_Base` |`FB_CM_Servo_Base_Alarms`| `` |  |
 | `s_bIgnoreAtPos` |`BOOL`| `` |  |
 
 
@@ -126,21 +122,6 @@ classDiagram
 <summary><strong>_m_Alarms</strong></summary>
 
 Monitor alarm conditions.
-
-</details>
-
-<details>
-<summary><strong>_m_BrakeControl</strong></summary>
-
-Control of the brake, request to lock or unlock.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_bExecute` | `BOOL` | INPUT |  |
-| `i_bReqLock` | `BOOL` | INPUT |  |
-| `i_bReqUnlock` | `BOOL` | INPUT |  |
 
 </details>
 
@@ -167,9 +148,19 @@ Module initialization, set initial data.
 </details>
 
 <details>
-<summary><strong>_m_Inputs</strong></summary>
+<summary><strong>_m_InitInterfaces</strong> → BOOL;</summary>
 
-Read hardware and module inputs. If applicable, apply filtering, scaling and/or conversion to local variables.
+Module initialization, set config interface.
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_itfConfig` | `ITF_BaseExt_Config` | INPUT |  |
+| `i_itfStatistics` | `ITF_BaseExt_Statistics` | INPUT |  |
+
+#### Returns
+**BOOL;**
 
 </details>
 
@@ -184,20 +175,6 @@ Returns current step of reset sequencer
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_bCmdReset` | `BOOL` | INPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_BrakeLock</strong></summary>
-
-Locks the brake of the servo.
-
-</details>
-
-<details>
-<summary><strong>m_BrakeUnLock</strong></summary>
-
-Unlocks the brake of the servo.
 
 </details>
 
@@ -241,7 +218,7 @@ Returns TRUE if coupling was succesful
 | `i_fJerk` | `LREAL` | INPUT |  |
 | `i_fSlaveScale` | `LREAL` | INPUT |  |
 | `i_fMasterScale` | `LREAL` | INPUT |  |
-| `i_itfMaster` | `ITF_CM_Encoder` | INPUT |  |
+| `i_itfMaster` | `ITF_CM_Encoder_Base` | INPUT |  |
 
 </details>
 
@@ -261,7 +238,7 @@ Returns TRUE if coupling was succesful
 | `i_fDeceleration` | `LREAL` | INPUT |  |
 | `i_fJerk` | `LREAL` | INPUT |  |
 | `i_fGearRatio` | `LREAL` | INPUT |  |
-| `i_itfMaster` | `ITF_CM_Encoder` | INPUT |  |
+| `i_itfMaster` | `ITF_CM_Encoder_Base` | INPUT |  |
 
 </details>
 
@@ -299,10 +276,10 @@ Returns TRUE if coupling was succesful
 | `i_fGearRatio2` | `LREAL` | INPUT |  |
 | `i_fGearRatio3` | `LREAL` | INPUT |  |
 | `i_fGearRatio4` | `LREAL` | INPUT |  |
-| `i_itfMaster1` | `ITF_CM_Encoder` | INPUT |  |
-| `i_itfMaster2` | `ITF_CM_Encoder` | INPUT |  |
-| `i_itfMaster3` | `ITF_CM_Encoder` | INPUT |  |
-| `i_itfMaster4` | `ITF_CM_Encoder` | INPUT |  |
+| `i_itfMaster1` | `ITF_CM_Encoder_Base` | INPUT |  |
+| `i_itfMaster2` | `ITF_CM_Encoder_Base` | INPUT |  |
+| `i_itfMaster3` | `ITF_CM_Encoder_Base` | INPUT |  |
+| `i_itfMaster4` | `ITF_CM_Encoder_Base` | INPUT |  |
 
 </details>
 
@@ -556,15 +533,6 @@ PROPERTY p_bStaAxisPowerOn
 </details>
 
 <details>
-<summary><strong>p_bStaBrakeUnlocked</strong></summary>
-
-```st
-PROPERTY p_bStaBrakeUnlocked
-```
-
-</details>
-
-<details>
 <summary><strong>p_bStaInPos</strong></summary>
 
 ```st
@@ -677,15 +645,6 @@ PROPERTY p_fStaSetPos
 
 ```st
 PROPERTY p_fStaSetVelo
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfStaReferenceSensor</strong></summary>
-
-```st
-PROPERTY p_itfStaReferenceSensor
 ```
 
 </details>

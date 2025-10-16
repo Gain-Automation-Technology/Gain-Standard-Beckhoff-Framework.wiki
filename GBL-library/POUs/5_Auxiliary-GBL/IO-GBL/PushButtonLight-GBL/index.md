@@ -44,3 +44,6 @@ _i_stConfig_ is the link to the configuration data of this push-button-light. Th
 There are no methods which should be called outside the function itself.### Function Blocks
 - [FB_PushButtonLight](FB_PushButtonLight-(POU)-GBL)
 
+### Subfolders
+- [5 Auxiliary-GBL / IO-GBL / PushButtonLight-GBL / Config (GBL)](5_Auxiliary-IO-PushButtonLight-_Config-GBL)
+

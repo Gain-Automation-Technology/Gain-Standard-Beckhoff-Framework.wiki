@@ -5,8 +5,6 @@
 - [E_HMI_CM_Servo_MoveAbsMode_Direction](E_HMI_CM_Servo_MoveAbsMode_Direction-(DUT)-GBL_HMI)
 - [E_HMI_CM_Servo_Seq_Buttons](E_HMI_CM_Servo_Seq_Buttons-(DUT)-GBL_HMI)
 - [E_Hmi_Color](E_Hmi_Color-(DUT)-GBL_HMI)
-- [ST_AddVal_Alarm](ST_AddVal_Alarm-(DUT)-GBL_HMI)
-- [ST_Cfg_Alarm](ST_Cfg_Alarm-(DUT)-GBL_HMI)
 - [ST_FromHmi](ST_FromHmi-(DUT)-GBL_HMI)
 - [ST_Hmi_Button](ST_Hmi_Button-(DUT)-GBL_HMI)
 - [ST_HMI_CM_MotorDol_AF_Parameters](ST_HMI_CM_MotorDol_AF_Parameters-(DUT)-GBL_HMI)

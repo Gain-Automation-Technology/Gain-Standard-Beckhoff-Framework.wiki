@@ -21,6 +21,7 @@ classDiagram
         +p_eActMode : E_PackML_Mode
         +p_eActState : E_PackML_State
         +p_eReqMode : E_PackML_Mode
+        +p_itfConfig : ITF_MachineControlsManager_Config
         +m_AddHmi() BOOL
     }
 
@@ -101,6 +102,19 @@ PROPERTY p_eReqMode : E_PackML_Mode
 ```
 
 **Access:** Write
+
+</details>
+
+<details>
+<summary><strong>p_itfConfig</strong></summary>
+
+Gets the interface to the configuration
+
+```st
+PROPERTY p_itfConfig : ITF_MachineControlsManager_Config
+```
+
+**Access:** Read
 
 </details>
 

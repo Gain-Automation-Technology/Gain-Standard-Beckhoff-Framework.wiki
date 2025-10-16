@@ -72,6 +72,13 @@ _No description available_
 
 The following external libraries (primarily from Beckhoff) are used across the Gain library ecosystem:
 
+- **System_VisuElemMeter** (`VisuElemMeter`) - System
+- **System_VisuElemTextEditor** (`VisuElemTextEditor`) - System
+- **System_VisuElems** (`VisuElems`) - System
+- **System_VisuElemsSpecialControls** (`VisuElemsSpecialControls`) - System
+- **System_VisuElemsWinControls** (`VisuElemsWinControls`) - System
+- **System_VisuInputs** (`VisuInputs`) - System
+- **System_VisuNativeControl** (`VisuNativeControl`) - System
 - **Tc2_EtherCAT** (`Tc2_EtherCAT`) - Beckhoff Automation GmbH
 - **Tc2_IoFunctions** (`Tc2_IoFunctions`) - Beckhoff Automation GmbH
 - **Tc2_MC2** (`Tc2_MC2`) - Beckhoff Automation GmbH

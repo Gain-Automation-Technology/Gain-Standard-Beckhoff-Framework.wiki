@@ -1,0 +1,23 @@
+# ITF_CM_Servo_Virtual_Config (INTERFACE)
+
+[Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
+
+Source: [GBL/POUs/4_Control_Modules/Motion/CM_Servo_Virtual/_Config/ITF_CM_Servo_Virtual_Config.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_Servo_Virtual/_Config/ITF_CM_Servo_Virtual_Config.TcIO)
+
+## Contents
+
+- [Class Diagram](#class-diagram)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class ITF_CM_Servo_Virtual_Config {
+        <<interface>>
+    }
+
+    %% Styling
+    classDef interfaceClass fill:#e1bee7,stroke:#8e24aa,stroke-width:2px,stroke-dasharray: 5 5
+    class ITF_CM_Servo_Virtual_Config interfaceClass
+```
+

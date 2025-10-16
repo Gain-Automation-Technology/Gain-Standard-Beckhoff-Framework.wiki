@@ -1,6 +1,6 @@
 # GBL_FlyingSaw Library
 
-**Version:** 1.3.2.1
+**Version:** 1.3.4.1
 
 
 ---

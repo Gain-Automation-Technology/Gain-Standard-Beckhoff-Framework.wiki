@@ -13,9 +13,8 @@
 
 ## GBL_HMI
 
-- [GVL_GBL_AlarmHmi](GVL_GBL_AlarmHmi-%28GVL%29-GBL_HMI)
 - [Param_GBL_AlarmHmi](Param_GBL_AlarmHmi-%28GVL%29-GBL_HMI)
 
 ## GBL_XTS
 
-- [XTS_Param](XTS_Param-%28GVL%29-GBL_XTS)
+- [Param_XTS](Param_XTS-%28GVL%29-GBL_XTS)

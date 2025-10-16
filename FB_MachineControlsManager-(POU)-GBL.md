@@ -33,10 +33,10 @@ classDiagram
         +p_eActMode
     }
 
-    class FB_Base {
+    class FB_BaseExt {
     }
 
-    FB_MachineControlsManager --|> FB_Base : extends
+    FB_MachineControlsManager --|> FB_BaseExt : extends
 
     class ITF_MachineControlsManager {
         <<interface>>
@@ -49,7 +49,7 @@ classDiagram
 
 ### Inheritance/Extension
 
-- Extends: [FB_Base](FB_Base-%28POU%29-GBL)
+- Extends: [FB_BaseExt](FB_BaseExt-%28POU%29-GBL)
 ### Interfaces/Implements
 
 - Implements: `ITF_MachineControlsManager`
@@ -76,14 +76,16 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
+| `s_itfConfig` |`ITF_MachineControlsManager_Config`| `` | Configuration struct as an interface |
+| `s_fbConfig` |`FB_MachineControlsManager_Config`| `` |  |
+| `s_itfStatistics` |`ITF_BaseExt_Statistics`| `` | Statistics |
+| `s_fbStatistics` |`FB_BaseExt_Statistics`| `` |  |
 | `s_bReqStartFromItf` |`BOOL`| `` | From HMI via interface |
 | `s_bReqStopFromItf` |`BOOL`| `` |  |
 | `s_eReqModeFromItf` |[E_PackML_Mode](E_PackML_Mode-%28DUT%29-GBL)| `E_PackML_Mode.Production` | Request mode |
-| `s_stConfig` |[ST_MachineControlsManager_Config](ST_MachineControlsManager_Config-%28DUT%29-GBL)| `` | Config Struct |
-| `s_nCfgNrOfUsedUnits` |`INT`| `` |  |
 | `s_itfHmi` |`ITF_Hmi_Base`| `` | Hmi connection |
-| `s_fbDiBtnStart` |`ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStartButtons] OF FB_DigitalInput`| `` | Start buttons |
-| `s_fbDiBtnStop` |`ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStopButtons] OF FB_DigitalInput`| `` | Stop buttons |
+| `s_afbDiBtnStart` |`ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStartButtons] OF FB_DigitalInput`| `` | Buttons |
+| `s_afbDiBtnStop` |`ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStopButtons] OF FB_DigitalInput`| `` |  |
 | `s_fbDoStartButtonLight` |`FB_DigitalOutput`| `` | Light in the start button |
 | `s_fbDoStopButtonLight` |`FB_DigitalOutput`| `` | Light in the stop button |
 | `s_fbStackLight` |`FB_StackLights`| `` | Stack light |
@@ -93,6 +95,7 @@ classDiagram
 | `s_osrReqStart` |`R_TRIG`| `` |  |
 | `s_osrReqStop` |`R_TRIG`| `` |  |
 | `s_eReqModeFromHmiPrev` |[E_PackML_Mode](E_PackML_Mode-%28DUT%29-GBL)| `` | Request mode |
+| `s_nCfgNrOfUsedUnits` |`INT`| `` |  |
 
 
 ## Methods
@@ -147,6 +150,23 @@ Control user defined
 
 #### Returns
 **BOOL**
+
+</details>
+
+<details>
+<summary><strong>_m_InitInterfaces</strong> → BOOL;</summary>
+
+Module initialization, set config interface.
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_itfConfig` | `ITF_BaseExt_Config` | INPUT |  |
+| `i_itfStatistics` | `ITF_BaseExt_Statistics` | INPUT |  |
+
+#### Returns
+**BOOL;**
 
 </details>
 
@@ -245,10 +265,10 @@ PROPERTY p_eReqMode : = &#39;call&#39;}
 </details>
 
 <details>
-<summary><strong>p_rstConfig</strong></summary>
+<summary><strong>p_itfConfig</strong></summary>
 
 ```st
-PROPERTY p_rstConfig : REFERENCE TO ST_MachineControlsManager_Config
+PROPERTY p_itfConfig
 ```
 
 </details>

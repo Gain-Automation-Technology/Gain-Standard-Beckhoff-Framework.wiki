@@ -11,6 +11,7 @@ Source: [GBL/POUs/5_Auxiliary/Ethercat/EtherCat_NetworkStatus/FB_EtherCat_Networ
 - [Outputs](#outputs)
 - [Locals](#locals)
 - [Methods](#methods)
+- [Properties](#properties)
 
 ## Class Diagram
 
@@ -19,11 +20,11 @@ classDiagram
     class FB_EtherCat_NetworkStatus {
         +i_bReqEnable: BOOL
         +i_bSimulateEcatMasterState_Ok: BOOL
-        +i_stConfig: ST_ECAT_NetworkStatus_Config
         +i_itfAlarmCollector: ITF_AlarmCollector_Connector
         +q_bStaNetworkOk: BOOL
         +m_Main()
         +m_AddHmi(): BOOL
+        +p_itfConfig
     }
 
     class FB_Base {
@@ -48,7 +49,6 @@ classDiagram
 | ---- | ---- | ---- | ----------- |
 | `i_bReqEnable` |`BOOL`| `` | Enable modules and alarms |
 | `i_bSimulateEcatMasterState_Ok` |`BOOL`| `` |  |
-| `i_stConfig` |[ST_ECAT_NetworkStatus_Config](ST_ECAT_NetworkStatus_Config-%28DUT%29-GBL)| `` |  |
 | `i_itfAlarmCollector` |`ITF_AlarmCollector_Connector`| `` |  |
 
 ## Outputs
@@ -66,6 +66,7 @@ classDiagram
 | `s_tonNetWorkOk` |`TON`| `` |  |
 | `s_bEnableEcatMasterDiag` |`ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF BOOL`| `` |  |
 | `s_fbEcatMasterDiag` |`ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF FB_EtherCat_Master`| `` |  |
+| `s_fbConfig` |`FB_EtherCat_NetworkStatus_Config`| `` | Config |
 
 
 ## Methods
@@ -74,6 +75,17 @@ classDiagram
 <summary><strong>m_Main</strong></summary>
 
 Main method implementation
+
+</details>
+
+## Properties
+
+<details>
+<summary><strong>p_itfConfig</strong></summary>
+
+```st
+PROPERTY p_itfConfig
+```
 
 </details>
 

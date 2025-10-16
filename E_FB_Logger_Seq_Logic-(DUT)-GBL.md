@@ -12,6 +12,7 @@ classDiagram
         &lt;&lt;enumeration&gt;&gt;
         Idle = c_nSeqIdle,		// Idle step, do nothing
         Start = c_nSeqStart,		// First step executed after a start osr of the sequence
+        Init
         OpenFile
         WriteToFile
         WriteHeader
@@ -19,7 +20,6 @@ classDiagram
         WriteData
         WaitWriteData
         ClosingFile
-        Ready = c_nSeqReady,		// Sequence is ready.
     }
 
     %% Styling
@@ -33,6 +33,7 @@ classDiagram
 | ---- | ---- | ---- |
 | `Idle` |``| `c_nSeqIdle,		// Idle step, do nothing` |
 | `Start` |``| `c_nSeqStart,		// First step executed after a start osr of the sequence` |
+| `Init` |``| `` |
 | `OpenFile` |``| `` |
 | `WriteToFile` |``| `` |
 | `WriteHeader` |``| `` |

@@ -7,7 +7,6 @@ Source: [GBL/POUs/5_Auxiliary/IO/AnalogOutput/FB_AnalogOutput.TcPOU](https://git
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
 - [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
@@ -17,59 +16,68 @@ Source: [GBL/POUs/5_Auxiliary/IO/AnalogOutput/FB_AnalogOutput.TcPOU](https://git
 ```mermaid
 classDiagram
     class FB_AnalogOutput {
-        +i_stConfig: ST_AnalogOutput_Config
-        +i_fValue: LREAL
         +m_ForceOff()
         +m_ForceOn()
         +m_Main()
-        +m_SimulationOff()
-        +m_SimulationOn()
         +m_AddHmi(): BOOL
-        +p_fStaValue
         +p_fStaValueRaw
-        +p_rstConfig
+        +p_fValue
+        +p_itfConfig
     }
 
-    class FB_Base {
+    class FB_BaseExt {
     }
 
-    FB_AnalogOutput --|> FB_Base : extends
+    FB_AnalogOutput --|> FB_BaseExt : extends
 
-    class ITF_IO_AnalogOutput {
+    class ITF_AnalogOutput {
         <<interface>>
     }
 
-    FB_AnalogOutput ..|> ITF_IO_AnalogOutput : implements
+    FB_AnalogOutput ..|> ITF_AnalogOutput : implements
 ```
 
 ## Relationships
 
 ### Inheritance/Extension
 
-- Extends: [FB_Base](FB_Base-%28POU%29-GBL)
+- Extends: [FB_BaseExt](FB_BaseExt-%28POU%29-GBL)
 ### Interfaces/Implements
 
-- Implements: `ITF_IO_AnalogOutput`
-
-## Inputs
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_stConfig` |[ST_AnalogOutput_Config](ST_AnalogOutput_Config-%28DUT%29-GBL)| `` | Config Interface |
-| `i_fValue` |`LREAL`| `` | Output data value in engineering units |
+- Implements: `ITF_AnalogOutput`
 
 ## Locals
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
+| `s_itfConfig` |`ITF_AnalogOutput_config`| `s_fbConfig` | Configuration struct as an interface |
+| `s_fbConfig` |`FB_AnalogOutput_Config`| `` |  |
+| `s_itfStatistics` |`ITF_BaseExt_Statistics`| `s_fbStatistics` | Statistics |
+| `s_fbStatistics` |`FB_BaseExt_Statistics`| `` |  |
 | `s_fValue` |`LREAL`| `` | Output data value in engineering units |
 | `s_fbScaleOutput` |`FB_Scale`| `` | FB for scaling Output |
 | `s_bStaForce_On` |`BOOL`| `` | Forcing |
 | `s_fActForce_Value` |`LREAL`| `` |  |
-| `s_bStaSimulation_On` |`BOOL`| `` | Simulation |
 
 
 ## Methods
+
+<details>
+<summary><strong>_m_InitInterfaces</strong> → BOOL;</summary>
+
+Module initialization, set config interface.
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_itfConfig` | `ITF_BaseExt_Config` | INPUT |  |
+| `i_itfStatistics` | `ITF_BaseExt_Statistics` | INPUT |  |
+
+#### Returns
+**BOOL;**
+
+</details>
 
 <details>
 <summary><strong>m_ForceOff</strong></summary>
@@ -100,32 +108,7 @@ Main method of the FB
 
 </details>
 
-<details>
-<summary><strong>m_SimulationOff</strong></summary>
-
-Method to turn the simulation off.
-Returns TRUE if simulation is turned OFF.
-
-</details>
-
-<details>
-<summary><strong>m_SimulationOn</strong></summary>
-
-Method to turn the simulation on and forces hardware output to FALSE, while the output status is functioning as if the hardware output is NOT forced to false.
-Returns TRUE if simulation is turned ON.
-
-</details>
-
 ## Properties
-
-<details>
-<summary><strong>p_fStaValue</strong></summary>
-
-```st
-PROPERTY p_fStaValue
-```
-
-</details>
 
 <details>
 <summary><strong>p_fStaValueRaw</strong></summary>
@@ -137,10 +120,19 @@ PROPERTY p_fStaValueRaw
 </details>
 
 <details>
-<summary><strong>p_rstConfig</strong></summary>
+<summary><strong>p_fValue</strong></summary>
 
 ```st
-PROPERTY p_rstConfig
+PROPERTY p_fValue
+```
+
+</details>
+
+<details>
+<summary><strong>p_itfConfig</strong></summary>
+
+```st
+PROPERTY p_itfConfig
 ```
 
 </details>

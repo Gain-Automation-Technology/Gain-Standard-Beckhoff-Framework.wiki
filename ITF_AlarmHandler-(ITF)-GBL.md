@@ -16,19 +16,20 @@ Source: [GBL/POUs/1_Management_Layer/AlarmManagement/AlarmHandler/_DUTs/ITF_Alar
 classDiagram
     class ITF_AlarmHandler {
         <<interface>>
-        +p_bStaActive : BOOL
-        +p_bStaCmdSet : BOOL
-        +p_itfActMsgVar1 : REFERENCE TO fb_TcSourceInfo;
-        +p_itfActMsgVar2 : REFERENCE TO FB_TcSourceInfo;
-        +p_itfActMsgVar3 : REFERENCE TO FB_TcSourceInfo;
-        +p_itfSourceInfo : reference to fb_TcSourceInfo;
-        +p_nActActivationTime : T_DCTIME64
-        +p_nActID : UDINT
-        +p_rstConfig : REFERENCE TO ST_AlarmHandler_Config
-        +p_sActMsgVar1 : STRING(c_nMaxMessegeLength)
-        +m_CmdActivate()
-        +m_CmdReset()
-        +m_CmdSet()
+        +p_bStaClearable : BOOL
+        +p_bStaEnabled : BOOL
+        +p_bStaRaised : BOOL
+        +p_eAlarmState : E_Alarm_Severity
+        +p_itfAlarmCollector : ITF_AlarmCollector
+        +p_itfConfig : ITF_AlarmHandler_Config
+        +p_sEventText : STRING(255)
+        +p_stIpSourceInfo : I_TcSourceInfo
+        +p_tmTimeCleared : LTIME
+        +p_tmTimeRaised : LTIME
+        +m_AddExtension() BOOL
+        +m_CmdClear()
+        +m_CmdRaise()
+        +m_Update()
     }
 
     %% Styling
@@ -39,29 +40,29 @@ classDiagram
 ## Methods
 
 <details>
-<summary><strong>m_CmdActivate</strong></summary>
+<summary><strong>m_AddExtension</strong> → BOOL</summary>
 
-Methode to set the alarm with optional message texts, without delay time
+Add extension
 
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sMsgVar1` | `STRING(c_nMaxMessegeLength)` | INPUT |  |
-| `i_sMsgVar2` | `STRING(c_nMaxMessegeLength)` | INPUT |  |
-| `i_sMsgVar3` | `STRING(c_nMaxMessegeLength)` | INPUT |  |
+| `i_ItfExtension` | `ITF_AlarmHandlerExtension` | INPUT |  |
 
+#### Returns
+**BOOL**
 </details>
 
 <details>
-<summary><strong>m_CmdReset</strong></summary>
+<summary><strong>m_CmdClear</strong></summary>
 
 Methode to reset the alarm
 
 </details>
 
 <details>
-<summary><strong>m_CmdSet</strong></summary>
+<summary><strong>m_CmdRaise</strong></summary>
 
 Methode to set the alarm with optional message texts, with adjustable delay time
 
@@ -69,21 +70,33 @@ Methode to set the alarm with optional message texts, with adjustable delay time
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sMsgVar1` | `STRING(c_nMaxMessegeLength)` | INPUT |  |
-| `i_sMsgVar2` | `STRING(c_nMaxMessegeLength)` | INPUT |  |
-| `i_sMsgVar3` | `STRING(c_nMaxMessegeLength)` | INPUT |  |
+| `i_sMessage` | `STRING(Param_Alarms.c_nMaxMessageLength)` | INPUT |  |
+
+</details>
+
+<details>
+<summary><strong>m_Update</strong></summary>
+
+Set value
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_bCmdRaise` | `BOOL` | INPUT |  |
+| `i_sMessage` | `STRING(Param_Alarms.c_nMaxMessageLength)` | INPUT |  |
 
 </details>
 
 ## Properties
 
 <details>
-<summary><strong>p_bStaActive</strong></summary>
+<summary><strong>p_bStaClearable</strong></summary>
 
-If true, the alarm is active.
+Alarm can be cleared
 
 ```st
-PROPERTY p_bStaActive : BOOL
+PROPERTY p_bStaClearable : BOOL
 ```
 
 **Access:** Read
@@ -91,12 +104,12 @@ PROPERTY p_bStaActive : BOOL
 </details>
 
 <details>
-<summary><strong>p_bStaCmdSet</strong></summary>
+<summary><strong>p_bStaEnabled</strong></summary>
 
-If true, the alarm is set (it may not yet be active, because of the delay time)
+Alarm is enabled
 
 ```st
-PROPERTY p_bStaCmdSet : BOOL
+PROPERTY p_bStaEnabled : BOOL
 ```
 
 **Access:** Read
@@ -104,12 +117,12 @@ PROPERTY p_bStaCmdSet : BOOL
 </details>
 
 <details>
-<summary><strong>p_itfActMsgVar1</strong></summary>
+<summary><strong>p_bStaRaised</strong></summary>
 
-Actual first message text
+If true, the alarm is raised/active.
 
 ```st
-PROPERTY p_itfActMsgVar1 : REFERENCE TO fb_TcSourceInfo;
+PROPERTY p_bStaRaised : BOOL
 ```
 
 **Access:** Read
@@ -117,12 +130,12 @@ PROPERTY p_itfActMsgVar1 : REFERENCE TO fb_TcSourceInfo;
 </details>
 
 <details>
-<summary><strong>p_itfActMsgVar2</strong></summary>
+<summary><strong>p_eAlarmState</strong></summary>
 
-Actual first message text
+Active alarm state
 
 ```st
-PROPERTY p_itfActMsgVar2 : REFERENCE TO FB_TcSourceInfo;
+PROPERTY p_eAlarmState : E_Alarm_Severity
 ```
 
 **Access:** Read
@@ -130,12 +143,25 @@ PROPERTY p_itfActMsgVar2 : REFERENCE TO FB_TcSourceInfo;
 </details>
 
 <details>
-<summary><strong>p_itfActMsgVar3</strong></summary>
+<summary><strong>p_itfAlarmCollector</strong></summary>
 
-Actual first message text
+Gets the interface to the configuration
 
 ```st
-PROPERTY p_itfActMsgVar3 : REFERENCE TO FB_TcSourceInfo;
+PROPERTY p_itfAlarmCollector : ITF_AlarmCollector
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_itfConfig</strong></summary>
+
+Gets the interface to the configuration
+
+```st
+PROPERTY p_itfConfig : ITF_AlarmHandler_Config
 ```
 
 **Access:** Read
@@ -143,12 +169,12 @@ PROPERTY p_itfActMsgVar3 : REFERENCE TO FB_TcSourceInfo;
 </details>
 
 <details>
-<summary><strong>p_itfSourceInfo</strong></summary>
+<summary><strong>p_sEventText</strong></summary>
 
-Location specification
+Additional event text of the alarm
 
 ```st
-PROPERTY p_itfSourceInfo : reference to fb_TcSourceInfo;
+PROPERTY p_sEventText : STRING(255)
 ```
 
 **Access:** Read
@@ -156,12 +182,12 @@ PROPERTY p_itfSourceInfo : reference to fb_TcSourceInfo;
 </details>
 
 <details>
-<summary><strong>p_nActActivationTime</strong></summary>
+<summary><strong>p_stIpSourceInfo</strong></summary>
 
-Actual time at activation of alarm
+Interface to the alarm source
 
 ```st
-PROPERTY p_nActActivationTime : T_DCTIME64
+PROPERTY p_stIpSourceInfo : I_TcSourceInfo
 ```
 
 **Access:** Read
@@ -169,12 +195,12 @@ PROPERTY p_nActActivationTime : T_DCTIME64
 </details>
 
 <details>
-<summary><strong>p_nActID</strong></summary>
+<summary><strong>p_tmTimeCleared</strong></summary>
 
-Identification number of the AlarmHandler. Unique number within an AlarmCollector
+Tiime when alarm is cleared
 
 ```st
-PROPERTY p_nActID : UDINT
+PROPERTY p_tmTimeCleared : LTIME
 ```
 
 **Access:** Read
@@ -182,62 +208,12 @@ PROPERTY p_nActID : UDINT
 </details>
 
 <details>
-<summary><strong>p_rstConfig</strong></summary>
+<summary><strong>p_tmTimeRaised</strong></summary>
 
-Reference to the configuration struct of the alarm handler
-
-```st
-PROPERTY p_rstConfig : REFERENCE TO ST_AlarmHandler_Config
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_sActMsgVar1</strong></summary>
-
-Actual first message text
+Time when alarm is raised
 
 ```st
-PROPERTY p_sActMsgVar1 : STRING(c_nMaxMessegeLength)
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_sActMsgVar2</strong></summary>
-
-Actual second message text
-
-```st
-PROPERTY p_sActMsgVar2 : STRING(c_nMaxMessegeLength)
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_sActMsgVar3</strong></summary>
-
-Actual third message text
-
-```st
-PROPERTY p_sActMsgVar3 : STRING(c_nMaxMessegeLength)
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_sStaAlarmTextTranslated</strong></summary>
-
-```st
-PROPERTY p_sStaAlarmTextTranslated : STRING
+PROPERTY p_tmTimeRaised : LTIME
 ```
 
 **Access:** Read

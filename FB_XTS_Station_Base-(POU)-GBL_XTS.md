@@ -17,20 +17,21 @@ Source: [GBL_XTS/POUs/5_Auxiliary/XTS/XTS_Station/FB_XTS_Station_Base.TcPOU](htt
 ```mermaid
 classDiagram
     class FB_XTS_Station_Base {
-        +i_rstConfig: REFERENCE TO ST_FB_XTS_Station_Base_Config
-        +i_itfTransportManager: ITF_FB_XTS_Manager
+        +i_stConfig: ST_FB_XTS_Station_Base_Config
+        +i_bEnableStation: BOOL
+        +i_itfXtsManager: ITF_XTS_Manager
         +i_bStaMotionAllowed: BOOL
         +m_AddMoverOnTheWay() BOOL
         +m_AddMoverToStation() BOOL
-        +m_ClearMoverFromStationDestination() BOOL
-        +m_GetMoversOnTheGo() ARRAY [1..XTS_Param.s_nMaxNrOfMovers] OF ITF_CM_XTS_MoverStation;
+        +m_ClearMoverFromStation() BOOL
+        +m_GetMoversOnTheGo() ARRAY [1..Param_XTS.s_nMaxNrOfMovers] OF ITF_CM_XTS_MoverStation;
         +m_Main()
         +m_SetStationBusy() BOOL
         +m_SetStationDone() BOOL
         +m_AddHmi(): BOOL
+        +p_arrMoversNumberOnTheGo
         +p_bMoverAtStation
         +p_bStaMotionAllowed
-        +p_eMoverStatus
     }
 
     class FB_Base {
@@ -38,11 +39,11 @@ classDiagram
 
     FB_XTS_Station_Base --|> FB_Base : extends
 
-    class ITF_FB_XTS_Station_Base {
+    class ITF_XTS_Station_Base {
         <<interface>>
     }
 
-    FB_XTS_Station_Base ..|> ITF_FB_XTS_Station_Base : implements
+    FB_XTS_Station_Base ..|> ITF_XTS_Station_Base : implements
 ```
 
 ## Relationships
@@ -52,14 +53,15 @@ classDiagram
 - Extends: `FB_Base`
 ### Interfaces/Implements
 
-- Implements: `ITF_FB_XTS_Station_Base`
+- Implements: `ITF_XTS_Station_Base`
 
 ## Inputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_rstConfig` |`REFERENCE TO ST_FB_XTS_Station_Base_Config`| `` | / Reference to configuration of ST_CM_MotionGroup_Base_Config |
-| `i_itfTransportManager` |`ITF_FB_XTS_Manager`| `` |  |
+| `i_stConfig` |[ST_FB_XTS_Station_Base_Config](ST_FB_XTS_Station_Base_Config-%28DUT%29-GBL_XTS)| `` | / Reference to configuration of ST_CM_MotionGroup_Base_Config |
+| `i_bEnableStation` |`BOOL`| `` |  |
+| `i_itfXtsManager` |`ITF_XTS_Manager`| `` |  |
 | `i_bStaMotionAllowed` |`BOOL`| `` |  |
 
 ## Locals
@@ -67,9 +69,12 @@ classDiagram
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
 | `s_itfMover` |`ITF_CM_XTS_MoverStation`| `` |  |
-| `s_arrMoversOnTheGo` |`ARRAY [1..XTS_Param.s_nMaxNrOfMovers] OF ITF_CM_XTS_MoverStation`| `` | Movers on the way to this station |
+| `s_arrMoversOnTheGo` |`ARRAY [1..Param_XTS.s_nMaxNrOfMovers] OF ITF_CM_XTS_MoverStation`| `` | Movers on the way to this station. |
+| `s_arrMoverNumbersOnTheGo` |`ARRAY [1..Param_XTS.s_nMaxNrOfMovers] OF INT`| `` |  |
 | `s_nNumberOfMoversOnTheWay` |`INT`| `0` |  |
 | `s_nMoverLoop` |`INT`| `` |  |
+| `s_fCmdMoverPosition` |`LREAL`| `` |  |
+| `s_bStaTrackReady` |`BOOL`| `` |  |
 
 
 ## Methods
@@ -114,9 +119,9 @@ Add mover to station
 </details>
 
 <details>
-<summary><strong>m_ClearMoverFromStationDestination</strong> → BOOL</summary>
+<summary><strong>m_ClearMoverFromStation</strong> → BOOL</summary>
 
-Reset mover from station destination
+Reset mover from station
 
 #### Parameters
 
@@ -130,7 +135,7 @@ Reset mover from station destination
 </details>
 
 <details>
-<summary><strong>m_GetMoversOnTheGo</strong> → ARRAY [1..XTS_Param.s_nMaxNrOfMovers] OF ITF_CM_XTS_MoverStation;</summary>
+<summary><strong>m_GetMoversOnTheGo</strong> → ARRAY [1..Param_XTS.s_nMaxNrOfMovers] OF ITF_CM_XTS_MoverStation;</summary>
 
 Get movers on the go
 
@@ -141,7 +146,7 @@ Get movers on the go
 | `q_nNumberOfMoversOnTheGo` | `INT` | OUTPUT |  |
 
 #### Returns
-**ARRAY [1..XTS_Param.s_nMaxNrOfMovers] OF ITF_CM_XTS_MoverStation;**
+**ARRAY [1..Param_XTS.s_nMaxNrOfMovers] OF ITF_CM_XTS_MoverStation;**
 
 </details>
 
@@ -175,6 +180,15 @@ Set station done
 ## Properties
 
 <details>
+<summary><strong>p_arrMoversNumberOnTheGo</strong></summary>
+
+```st
+PROPERTY p_arrMoversNumberOnTheGo : ARRAY [1..Param_XTS.s_nMaxNrOfMovers] OF INT;
+```
+
+</details>
+
+<details>
 <summary><strong>p_bMoverAtStation</strong></summary>
 
 ```st
@@ -193,10 +207,46 @@ PROPERTY p_bStaMotionAllowed : = &#39;call&#39;}
 </details>
 
 <details>
+<summary><strong>p_bStaStationEnabled</strong></summary>
+
+```st
+PROPERTY p_bStaStationEnabled : = &#39;call&#39;}
+```
+
+</details>
+
+<details>
+<summary><strong>p_bStaTrackReady</strong></summary>
+
+```st
+PROPERTY p_bStaTrackReady : = &#39;call&#39;}
+```
+
+</details>
+
+<details>
 <summary><strong>p_eMoverStatus</strong></summary>
 
 ```st
 PROPERTY p_eMoverStatus : = &#39;call&#39;}
+```
+
+</details>
+
+<details>
+<summary><strong>p_eStationStatus</strong></summary>
+
+```st
+PROPERTY p_eStationStatus : = &#39;call&#39;}
+```
+
+</details>
+
+<details>
+<summary><strong>p_fCmdPositionMover</strong></summary>
+
+```st
+PROPERTY p_fCmdPositionMover : LREAL
 ```
 
 </details>

@@ -12,7 +12,6 @@ Source: [GBL/POUs/5_Auxiliary/Ethercat/EtherCat_Master/FB_EtherCat_Master.TcPOU]
 - [InOuts](#inouts)
 - [Locals](#locals)
 - [Methods](#methods)
-- [Properties](#properties)
 
 ## Class Diagram
 
@@ -20,11 +19,10 @@ Source: [GBL/POUs/5_Auxiliary/Ethercat/EtherCat_Master/FB_EtherCat_Master.TcPOU]
 classDiagram
     class FB_EtherCat_Master {
         +i_bReqEnable: BOOL
-        +i_stConfig: ST_ECAT_Master_Config
+        +i_itfConfig: ITF_EtherCat_NetworkStatus_Config
         +i_itfAlarmCollector: ITF_AlarmCollector_Connector
         +q_bStaNetworkOk: BOOL
         +q_sEcMasterNetId: T_AmsNetId
-        +p_itfSourceInfo
     }
 ```
 
@@ -34,7 +32,7 @@ classDiagram
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
 | `i_bReqEnable` |`BOOL`| `` | Enable modules and alarms |
-| `i_stConfig` |[ST_ECAT_Master_Config](ST_ECAT_Master_Config-%28DUT%29-GBL)| `` |  |
+| `i_itfConfig` |`ITF_EtherCat_NetworkStatus_Config`| `` |  |
 | `i_itfAlarmCollector` |`ITF_AlarmCollector_Connector`| `` |  |
 
 ## Outputs
@@ -59,10 +57,9 @@ classDiagram
 | `s_bNetworkOk` |`BOOL`| `` |  |
 | `s_tonNetWorkOk` |`TON`| `` |  |
 | `s_nIndex` |`INT`| `` |  |
-| `s_fbSourceInfo` |`fb_TcSourceInfo`| `` |  |
 | `s_fbECatMasterReset` |`IOF_DeviceReset`| `` | Devices |
 | `s_fbAlmECatMaster` |`FB_AlarmHandler`| `` | Ethercat master error |
-| `s_fbAlmECatSlaveDiag` |`ARRAY[0..3] OF FB_AlarmHandler`| `` | Ethercat slave error |
+| `s_afbAlmECatSlaveDiag` |`ARRAY[0..3] OF FB_AlarmHandler`| `` | Ethercat slave error |
 | `s_tofDisableAlarms` |`TOF`| `` |  |
 | `s_fbEtherCATFrameDiag` |`ARRAY[0..GVL_Network.g_nLASTETHERCATFRAMESTATE] OF FB_EtherCat_FrameDiag`| `` | / ******************* EtherCAT Frame ***************************** |
 | `s_bFrameWcStateOK` |`ARRAY[0..GVL_Network.g_nLASTETHERCATFRAMESTATE] OF BOOL`| `` |  |
@@ -111,17 +108,6 @@ Monitor alarm conditions
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `iq_astExcludedSlaveAddresses` | `ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_ExcludeSlaveAlarm` | INOUT |  |
-
-</details>
-
-## Properties
-
-<details>
-<summary><strong>p_itfSourceInfo</strong></summary>
-
-```st
-PROPERTY p_itfSourceInfo
-```
 
 </details>
 

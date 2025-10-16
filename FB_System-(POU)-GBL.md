@@ -53,7 +53,6 @@ classDiagram
 | `s_fbFlashPulse2Hz` |`FB_FlashPulse`| `` |  |
 | `s_fbFlashPulse4Hz` |`FB_FlashPulse`| `` |  |
 | `s_wLastMinute` |`WORD`| `` |  |
-| `s_fbEthercatMasterInfo` |`ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF FB_EthercatMasterInfo`| `` | EtherCAT Master Diagnosis |
 | `s_nSecondsSinceStart` |`UDINT`| `` | System time |
 | `s_tmTaskCycleTime` |`TIME`| `` |  |
 | `s_dtLocalSystemTime` |`DT`| `` |  |

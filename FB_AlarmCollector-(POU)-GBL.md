@@ -18,40 +18,28 @@ Source: [GBL/POUs/1_Management_Layer/AlarmManagement/AlarmCollector/FB_AlarmColl
 ```mermaid
 classDiagram
     class FB_AlarmCollector {
-        +i_bReqEnable: BOOL
+        +i_bReqEnable: BOOL = TRUE
         +i_bReqReset: BOOL
-        +i_itfAlarmCollector_Parent: ITF_AlarmCollector_Connector
-        +i_stConfig: ST_AlarmCollector_Config
-        +q_stStaAlarms_CollectedAction: ST_AlarmCollector_ActionStates
-        +q_stStaAlarms_CollectedActionSubstituted: ST_AlarmCollector_ActionStates
-        +q_stStaAlarms_CollectedActionToPackML: ST_AlarmCollector_ActionStates
-        +q_astList: ARRAY[1..Param_Alarms.c_nMaxNrOfListEntries] OF ST_AlarmManager_ListEntry
-        +q_bStaAlarmActive: BOOL
+        +i_itfAlarmCollector_Parent: ITF_AlarmCollector
         +q_bReqReset: BOOL
         +q_bOsrReset: BOOL
         +q_bOsfReset: BOOL
         +m_AddAlarmCollector() BOOL
         +m_AddAlarmHandler() BOOL
-        +m_CmdReset()
+        +m_CmdClear()
+        +m_GetActiveAlarms() UINT
+        +m_GetCfgEventEntries() ARRAY[1..10] OF TcEventEntry
         +m_Main()
-        +m_UpdateStateByAlarmHandler() BOOL
-        +m_UpdateStateByChildAlarmCollector() BOOL
         +m_AddHmi(): BOOL
         +p_bStaDisabled
-        +p_itfAlarmHandlers
-        +p_nStaNrOfAlarmHandlers
+        +p_bStaRaised
+        +p_eAlarmState
     }
 
-    class FB_Base {
+    class FB_BaseExt {
     }
 
-    FB_AlarmCollector --|> FB_Base : extends
-
-    class ITF_AlarmCollector_Connector {
-        <<interface>>
-    }
-
-    FB_AlarmCollector ..|> ITF_AlarmCollector_Connector : implements
+    FB_AlarmCollector --|> FB_BaseExt : extends
 
     class ITF_AlarmCollector {
         <<interface>>
@@ -64,29 +52,23 @@ classDiagram
 
 ### Inheritance/Extension
 
-- Extends: [FB_Base](FB_Base-%28POU%29-GBL)
+- Extends: [FB_BaseExt](FB_BaseExt-%28POU%29-GBL)
 ### Interfaces/Implements
 
-- Implements: `ITF_AlarmCollector_Connector`, `ITF_AlarmCollector`
+- Implements: `ITF_AlarmCollector`
 
 ## Inputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_bReqEnable` |`BOOL`| `` | Enable (1 = enabled) |
+| `i_bReqEnable` |`BOOL`| `TRUE` | Enable (1 = enabled) |
 | `i_bReqReset` |`BOOL`| `` | Reset message (1 = reset) |
-| `i_itfAlarmCollector_Parent` |`ITF_AlarmCollector_Connector`| `` | Interface to parent alarm collector |
-| `i_stConfig` |[ST_AlarmCollector_Config](ST_AlarmCollector_Config-%28DUT%29-GBL)| `` |  |
+| `i_itfAlarmCollector_Parent` |`ITF_AlarmCollector`| `` | Interface to parent alarm collector |
 
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_stStaAlarms_CollectedAction` |[ST_AlarmCollector_ActionStates](ST_AlarmCollector_ActionStates-%28DUT%29-GBL)| `` |  |
-| `q_stStaAlarms_CollectedActionSubstituted` |[ST_AlarmCollector_ActionStates](ST_AlarmCollector_ActionStates-%28DUT%29-GBL)| `` |  |
-| `q_stStaAlarms_CollectedActionToPackML` |[ST_AlarmCollector_ActionStates](ST_AlarmCollector_ActionStates-%28DUT%29-GBL)| `` |  |
-| `q_astList` |`ARRAY[1..Param_Alarms.c_nMaxNrOfListEntries] OF ST_AlarmManager_ListEntry`| `` |  |
-| `q_bStaAlarmActive` |`BOOL`| `` |  |
 | `q_bReqReset` |`BOOL`| `` |  |
 | `q_bOsrReset` |`BOOL`| `` |  |
 | `q_bOsfReset` |`BOOL`| `` |  |
@@ -95,47 +77,19 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `s_bReqReset` |`BOOL`| `` |  |
-| `s_nIndex` |`UINT`| `` |  |
-| `s_bStaAlarmActive` |`BOOL`| `` |  |
-| `s_nIndexList` |`UINT`| `` |  |
-| `s_astList_Build` |`ARRAY[1..Param_Alarms.c_nMaxNrOfListEntries] OF ST_AlarmManager_ListEntry`| `` |  |
+| `s_bStaRaised` |`BOOL`| `` |  |
+| `s_eAlarmState` |[E_Alarm_Severity](E_Alarm_Severity-%28DUT%29-GBL)| `` |  |
 | `s_OsrCmdReset` |`R_TRIG`| `` |  |
 | `s_OsfCmdReset` |`F_TRIG`| `` |  |
-| `s_stStaAlarmCollected` |[ST_AlarmCollectedState](ST_AlarmCollectedState-%28DUT%29-GBL)| `` | Statusses of collected alarms |
-| `s_aitfAlarmHandlerList` |`ARRAY[1..c_nMaxHandlersPerCollector] OF ITF_AlarmHandler`| `` | List of AlarmHandlers |
+| `s_tpReset` |`TP`| `` |  |
+| `s_aitfAlarmHandlerList` |`ARRAY[1..Param_Alarms.c_nMaxHandlersPerCollector] OF ITF_AlarmHandler`| `` | List of AlarmHandlers |
 | `s_nAlarmHandlerList_Nr` |`UINT`| `0` |  |
-| `s_aitfAlarmCollectorList` |`ARRAY[1..c_nMaxChildCollectorsPerCollector] OF ITF_AlarmCollector`| `` | List of AlarmCollectors |
+| `s_aitfAlarmCollectorList` |`ARRAY[1..Param_Alarms.c_nMaxChildCollectorsPerCollector] OF ITF_AlarmCollector`| `` | List of AlarmCollectors |
 | `s_nAlarmCollectorList_Nr` |`UINT`| `0` |  |
+| `s_stCfgEventEntry` |`TcEventEntry`| `` |  |
 
 
 ## Methods
-
-<details>
-<summary><strong>_m_AddAlarmToList</strong> → BOOL</summary>
-
-Method to raise the status alarm active state in the alarm collector by an alarm handler
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_itfAlarmHandler` | `ITF_AlarmHandler` | INPUT |  |
-
-#### Returns
-**BOOL**
-
-</details>
-
-<details>
-<summary><strong>_m_CmdResetAlarmCollectors</strong> → BOOL</summary>
-
-Send reset command to all child alarm collectors
-
-#### Returns
-**BOOL**
-
-</details>
 
 <details>
 <summary><strong>_m_CmdResetAlarmHandlers</strong> → BOOL</summary>
@@ -151,32 +105,6 @@ Send reset command to all connected alarm handlers
 <summary><strong>_m_Init</strong></summary>
 
 Initialize component
-
-</details>
-
-<details>
-<summary><strong>_m_SubstituteAction</strong></summary>
-
-Substitute Alarm action for parent PackML
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_eActionName` | `E_Alarm_Actions` | INPUT |  |
-| `i_rbStaAction` | `REFERENCE TO BOOL` | INPUT |  |
-| `i_eConfigSubstituteActionForPackML` | `E_Alarm_Actions` | INPUT |  |
-| `i_rstStaAlarmCollected_CombinedSubstituted_Actions` | `REFERENCE TO ST_AlarmCollector_ActionStates` | INPUT |  |
-
-</details>
-
-<details>
-<summary><strong>_m_SubstituteActions</strong> → BOOL</summary>
-
-Substitute Alarm actions for parent PackML
-
-#### Returns
-**BOOL**
 
 </details>
 
@@ -213,9 +141,37 @@ Method to assign an alarm handler to the list of alarm handlers at the alarm col
 </details>
 
 <details>
-<summary><strong>m_CmdReset</strong></summary>
+<summary><strong>m_CmdClear</strong></summary>
 
-Methode to reset the alarm
+Methode to clear all the raised alarms
+
+</details>
+
+<details>
+<summary><strong>m_GetActiveAlarms</strong> → UINT</summary>
+
+Get all alarms with a higher or same severity level as i_eMinSeverity
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_eMinSeverity` | `E_Alarm_Severity` | INPUT |  |
+| `i_eMaxSeverity` | `E_Alarm_Severity` | INPUT |  |
+| `q_aitfAlarms` | `ARRAY[1..Param_Alarms.c_nMaxNrOfListEntries] OF ITF_AlarmHandler` | OUTPUT |  |
+
+#### Returns
+**UINT**
+
+</details>
+
+<details>
+<summary><strong>m_GetCfgEventEntries</strong> → ARRAY[1..10] OF TcEventEntry</summary>
+
+Get cfg event entries
+
+#### Returns
+**ARRAY[1..10] OF TcEventEntry**
 
 </details>
 
@@ -223,38 +179,6 @@ Methode to reset the alarm
 <summary><strong>m_Main</strong></summary>
 
 Main method of the Alarm collector
-
-</details>
-
-<details>
-<summary><strong>m_UpdateStateByAlarmHandler</strong> → BOOL</summary>
-
-Method to raise the status alarm active state in the alarm collector by an alarm handler
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_itfAlarmHandler` | `ITF_AlarmHandler` | INPUT |  |
-
-#### Returns
-**BOOL**
-
-</details>
-
-<details>
-<summary><strong>m_UpdateStateByChildAlarmCollector</strong> → BOOL</summary>
-
-Method to raise the status alarm active state in the alarm collector by a child alarm collector
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_itfChildAlarmCollector` | `ITF_AlarmCollector` | INPUT |  |
-
-#### Returns
-**BOOL**
 
 </details>
 
@@ -270,10 +194,19 @@ PROPERTY p_bStaDisabled
 </details>
 
 <details>
-<summary><strong>p_itfAlarmHandlers</strong></summary>
+<summary><strong>p_bStaRaised</strong></summary>
 
 ```st
-PROPERTY p_itfAlarmHandlers
+PROPERTY p_bStaRaised
+```
+
+</details>
+
+<details>
+<summary><strong>p_eAlarmState</strong></summary>
+
+```st
+PROPERTY p_eAlarmState
 ```
 
 </details>
@@ -288,19 +221,19 @@ PROPERTY p_nStaNrOfAlarmHandlers
 </details>
 
 <details>
-<summary><strong>p_rstConfig</strong></summary>
+<summary><strong>p_raitfAlarmHandlers</strong></summary>
 
 ```st
-PROPERTY p_rstConfig
+PROPERTY p_raitfAlarmHandlers
 ```
 
 </details>
 
 <details>
-<summary><strong>p_stStaAlarmCollectedState</strong></summary>
+<summary><strong>p_stCfgEventEntry</strong></summary>
 
 ```st
-PROPERTY p_stStaAlarmCollectedState
+PROPERTY p_stCfgEventEntry
 ```
 
 </details>

@@ -89,3 +89,12 @@ E_MOD_LogicExample1_Seq_AutoExecute.Step3:
 ```### Function Blocks
 - [CM_Valve](CM_Valve-(POU)-GBL)
 
+### Subfolders
+- [4 Control Modules-GBL / Valve-GBL / CM Valve-GBL / Alarms (GBL)](4_Control_Modules-Valve-CM_Valve-_Alarms-GBL)
+
+- [4 Control Modules-GBL / Valve-GBL / CM Valve-GBL / Config (GBL)](4_Control_Modules-Valve-CM_Valve-_Config-GBL)
+
+- [4 Control Modules-GBL / Valve-GBL / CM Valve-GBL / Hardware (GBL)](4_Control_Modules-Valve-CM_Valve-_Hardware-GBL)
+
+- [4 Control Modules-GBL / Valve-GBL / CM Valve-GBL / Statistics (GBL)](4_Control_Modules-Valve-CM_Valve-_Statistics-GBL)
+

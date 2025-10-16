@@ -1,6 +1,8 @@
 # 5 Auxiliary-GBL / IO-GBL (GBL)
 
 ### Subfolders
+- [5 Auxiliary-GBL / IO-GBL / DUTs (GBL)](5_Auxiliary-IO-_DUTs-GBL)
+
 - [5 Auxiliary-GBL / IO-GBL / Analog Input (GBL)](5_Auxiliary-IO-AnalogInput-GBL)
 
 - [5 Auxiliary-GBL / IO-GBL / Analog Output (GBL)](5_Auxiliary-IO-AnalogOutput-GBL)

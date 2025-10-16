@@ -143,7 +143,7 @@ Main method of the AddOn Control Module
 <summary><strong>p_itfAxis</strong></summary>
 
 ```st
-PROPERTY p_itfAxis : GBL.ITF_CM_Encoder
+PROPERTY p_itfAxis : GBL.ITF_CM_Encoder_Base
 ```
 
 </details>

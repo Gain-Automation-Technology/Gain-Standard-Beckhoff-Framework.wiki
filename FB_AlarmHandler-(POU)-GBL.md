@@ -8,7 +8,6 @@ Source: [GBL/POUs/1_Management_Layer/AlarmManagement/AlarmHandler/FB_AlarmHandle
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
-- [Outputs](#outputs)
 - [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
@@ -18,39 +17,24 @@ Source: [GBL/POUs/1_Management_Layer/AlarmManagement/AlarmHandler/FB_AlarmHandle
 ```mermaid
 classDiagram
     class FB_AlarmHandler {
-        +i_bCmdSet: BOOL
-        +i_stConfig: ST_AlarmHandler_Config
-        +i_sMsgVar1: STRING(c_nMaxMessegeLength)
-        +i_sMsgVar2: STRING(c_nMaxMessegeLength)
-        +i_sMsgVar3: STRING(c_nMaxMessegeLength)
-        +i_itfAlarmCollector: ITF_AlarmCollector_Connector
-        +q_bStaActive: BOOL
-        +q_bOsrStaActive: BOOL
-        +q_bStaAbortActive: BOOL
-        +q_bStaStopActive: BOOL
-        +q_bStaHoldActive: BOOL
-        +q_bStaSuspendActive: BOOL
-        +q_bStaNoActionActive: BOOL
-        +q_bOsrReset: BOOL
-        +q_bOsfReset: BOOL
-        +m_CmdActivate()
-        +m_CmdReset()
-        +m_CmdSet()
+        +i_bCmdRaise: BOOL
+        +i_sMessage: STRING(Param_Alarms.c_nMaxMessageLength)
+        +i_itfAlarmCollector: ITF_AlarmCollector
+        +m_AddExtension() BOOL
+        +m_CmdClear()
+        +m_CmdRaise()
         +m_Main()
-        +m_tcClear() HRESULT
-        +m_tcCreate() HRESULT
-        +m_tcCreateEx() HRESULT
-        +m_tcRaise() HRESULT
+        +m_Update()
         +m_AddHmi(): BOOL
-        +p_bStaActive
-        +p_bStaCmdSet
-        +p_itfActMsgVar1
+        +p_bStaClearable
+        +p_bStaEnabled
+        +p_bStaRaised
     }
 
-    class FB_Base {
+    class FB_BaseExt {
     }
 
-    FB_AlarmHandler --|> FB_Base : extends
+    FB_AlarmHandler --|> FB_BaseExt : extends
 
     class ITF_AlarmHandler {
         <<interface>>
@@ -63,7 +47,7 @@ classDiagram
 
 ### Inheritance/Extension
 
-- Extends: [FB_Base](FB_Base-%28POU%29-GBL)
+- Extends: [FB_BaseExt](FB_BaseExt-%28POU%29-GBL)
 ### Interfaces/Implements
 
 - Implements: `ITF_AlarmHandler`
@@ -72,81 +56,52 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_bCmdSet` |`BOOL`| `` | Activate message (1 = activate) |
-| `i_stConfig` |[ST_AlarmHandler_Config](ST_AlarmHandler_Config-%28DUT%29-GBL)| `` |  |
-| `i_sMsgVar1` |`STRING(c_nMaxMessegeLength)`| `` | 1th aditional alarm variable/text |
-| `i_sMsgVar2` |`STRING(c_nMaxMessegeLength)`| `` | 2nd aditional alarm variable/text |
-| `i_sMsgVar3` |`STRING(c_nMaxMessegeLength)`| `` | 3rd aditional alarm variable/text |
-| `i_itfAlarmCollector` |`ITF_AlarmCollector_Connector`| `` |  |
-
-## Outputs
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `q_bStaActive` |`BOOL`| `` | Alarm is active (1 = active) |
-| `q_bOsrStaActive` |`BOOL`| `` |  |
-| `q_bStaAbortActive` |`BOOL`| `` |  |
-| `q_bStaStopActive` |`BOOL`| `` |  |
-| `q_bStaHoldActive` |`BOOL`| `` |  |
-| `q_bStaSuspendActive` |`BOOL`| `` |  |
-| `q_bStaNoActionActive` |`BOOL`| `` |  |
-| `q_bOsrReset` |`BOOL`| `` |  |
-| `q_bOsfReset` |`BOOL`| `` |  |
+| `i_bCmdRaise` |`BOOL`| `` | True: Raise message after delay time |
+| `i_sMessage` |`STRING(Param_Alarms.c_nMaxMessageLength)`| `` | Aditional alarm variable/text |
+| `i_itfAlarmCollector` |`ITF_AlarmCollector`| `` | Connection to alarm collector |
 
 ## Locals
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `s_bAlmActive` |`BOOL`| `` |  |
-| `s_nAlmActivationTime` |`T_DCTIME64`| `` | ULINT; |
-| `s_bCmdSet` |`BOOL`| `` |  |
-| `s_bCmdSetUndelayed` |`BOOL`| `` |  |
-| `s_bCmdReset` |`BOOL`| `` | Reset message (1 = reset) |
-| `s_tonAlarmDelay` |`TON`| `` |  |
-| `s_OsrCmdReset` |`R_TRIG`| `` |  |
-| `s_OsfCmdReset` |`F_TRIG`| `` |  |
-| `s_sMsgVar1` |`STRING(c_nMaxMessegeLength)`| `` | 1th aditional alarm variable/text |
-| `s_sMsgVar2` |`STRING(c_nMaxMessegeLength)`| `` | 2nd aditional alarm variable/text |
-| `s_sMsgVar3` |`STRING(c_nMaxMessegeLength)`| `` | 3rd aditional alarm variable/text |
-| `s_bStaCmdSet` |`BOOL`| `` |  |
-| `s_bStaDisabled` |`BOOL`| `` |  |
-| `s_fbTcAlarm` |`FB_TcAlarm`| `` | TC alarm handler |
-| `s_fbAlarmInfo` |`FB_TcSourceInfo`| `` | Store alarm info |
-| `s_fbTcSourceInfo` |`FB_TcSourceInfo`| `(guid := TC_EVENT_CLASSES.ecLocation, nId := 0)` | Store location |
-| `s_arrTcEvent_InfoMsgVar` |`ARRAY[1..3] OF FB_TcSourceInfo`| `` | Aditional alarm variable/text |
-| `s_sAlarmTextTranslated` |`STRING`| `` |  |
-| `s_bInitTCAlarmDone` |`BOOL`| `` |  |
+| `s_fbConfig` |`FB_AlarmHandler_Config`| `` | Configuration struct as an function block |
+| `s_itfConfig` |`ITF_AlarmHandler_Config`| `s_fbConfig` |  |
+| `s_aistExtensions` |`ARRAY[1..Param_Alarms.c_nMaxNumberHandlerExtentions] OF ITF_AlarmHandlerExtension`| `` |  |
+| `s_nNrOfExtensions` |`UINT`| `` | Actual number of extensions |
+| `s_fbTcAlarm` |`FB_TcAlarm`| `` |  |
+| `s_stEventEntry` |`TcEventEntry`| `` |  |
+| `s_itfAlarmCollector` |`ITF_AlarmCollector`| `` |  |
+| `s_sEventText` |`STRING(Param_Alarms.c_nMaxMessageLength)`| `` | 1th aditional alarm variable/text |
+| `s_tonRaiseDelay` |`TON`| `` |  |
+| `s_bStaRaising` |`BOOL`| `` | To identify if this alarm can be cleared. |
+| `s_bStaClearing` |`BOOL`| `` | to identify is the alarm is being cleared. |
+| `s_bInitAlarmDone` |`BOOL`| `` |  |
 
 
 ## Methods
 
 <details>
-<summary><strong>_m_eAlarmSeverity_To_TcEventSeverity</strong> → TcEventSeverity</summary>
+<summary><strong>_m_InitAlarm</strong> → BOOL;</summary>
 
-E alarm severity to tc event severity
+Initialize alarm
+
+#### Returns
+**BOOL;**
+
+</details>
+
+<details>
+<summary><strong>m_AddExtension</strong> → BOOL</summary>
+
+Add a extension to the alarm handler
+Returns TRUE when extension is added or is already added
+Returns FALSE when extension buffer is full
 
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_eAlarmSeverity` | `E_Alarm_Severity` | INPUT |  |
-
-#### Returns
-**TcEventSeverity**
-
-</details>
-
-<details>
-<summary><strong>_m_Init</strong></summary>
-
-Initialize component
-
-</details>
-
-<details>
-<summary><strong>_m_tcInit</strong> → BOOL</summary>
-
-Tc init
+| `i_ItfExtension` | `ITF_AlarmHandlerExtension` | INPUT |  |
 
 #### Returns
 **BOOL**
@@ -154,46 +109,22 @@ Tc init
 </details>
 
 <details>
-<summary><strong>_m_tcMain</strong></summary>
-
-Tc main
-
-</details>
-
-<details>
-<summary><strong>m_CmdActivate</strong></summary>
-
-Methode to set the alarm with optional message texts, without delay time
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_sMsgVar1` | `STRING(c_nMaxMessegeLength)` | INPUT |  |
-| `i_sMsgVar2` | `STRING(c_nMaxMessegeLength)` | INPUT |  |
-| `i_sMsgVar3` | `STRING(c_nMaxMessegeLength)` | INPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_CmdReset</strong></summary>
+<summary><strong>m_CmdClear</strong></summary>
 
 Methode to reset the alarm
 
 </details>
 
 <details>
-<summary><strong>m_CmdSet</strong></summary>
+<summary><strong>m_CmdRaise</strong></summary>
 
-Methode to set the alarm with optional message texts
+Methode to set the alarm with optional message texts, with adjustable delay time
 
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sMsgVar1` | `STRING(c_nMaxMessegeLength)` | INPUT |  |
-| `i_sMsgVar2` | `STRING(c_nMaxMessegeLength)` | INPUT |  |
-| `i_sMsgVar3` | `STRING(c_nMaxMessegeLength)` | INPUT |  |
+| `i_sMessage` | `STRING(Param_Alarms.c_nMaxMessageLength)` | INPUT |  |
 
 </details>
 
@@ -205,183 +136,107 @@ Main method of the Alarm handler
 </details>
 
 <details>
-<summary><strong>m_tcClear</strong> → HRESULT</summary>
+<summary><strong>m_Update</strong></summary>
 
-This method sets the alarm state to Not Raised.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_bResetConfirmation` | `BOOL` | INPUT |  |
-
-#### Returns
-**HRESULT**
-
-</details>
-
-<details>
-<summary><strong>m_tcCreate</strong> → HRESULT</summary>
-
-This method creates an alarm instance in the EventLogger for the conventional alarm handler
+Set value
 
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_fbAlarmInfo` | `FB_TcSourceInfo` | INPUT |  |
-| `i_fbSourceInfo` | `FB_TcSourceInfo` | INPUT |  |
-| `i_eSeverity` | `TcEventSeverity` | INPUT |  |
-| `i_bWithConfirmation` | `BOOL` | INPUT |  |
-
-#### Returns
-**HRESULT**
-
-</details>
-
-<details>
-<summary><strong>m_tcCreateEx</strong> → HRESULT</summary>
-
-Tc create ex
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_stAlarmEntry` | `Tc3_EventLogger.TcEventEntry` | INPUT |  |
-| `i_fbSourceInfo` | `FB_TcSourceInfo` | INPUT |  |
-| `i_bWithConfirmation` | `BOOL` | INPUT |  |
-
-#### Returns
-**HRESULT**
-
-</details>
-
-<details>
-<summary><strong>m_tcRaise</strong> → HRESULT</summary>
-
-Tc raise
-
-#### Returns
-**HRESULT**
+| `i_bCmdRaise` | `BOOL` | INPUT |  |
+| `i_sMessage` | `STRING(Param_Alarms.c_nMaxMessageLength)` | INPUT |  |
 
 </details>
 
 ## Properties
 
 <details>
-<summary><strong>p_bStaActive</strong></summary>
+<summary><strong>p_bStaClearable</strong></summary>
 
 ```st
-PROPERTY p_bStaActive
+PROPERTY p_bStaClearable
 ```
 
 </details>
 
 <details>
-<summary><strong>p_bStaCmdSet</strong></summary>
+<summary><strong>p_bStaEnabled</strong></summary>
 
 ```st
-PROPERTY p_bStaCmdSet
+PROPERTY p_bStaEnabled
 ```
 
 </details>
 
 <details>
-<summary><strong>p_itfActMsgVar1</strong></summary>
+<summary><strong>p_bStaRaised</strong></summary>
 
 ```st
-PROPERTY p_itfActMsgVar1
+PROPERTY p_bStaRaised
 ```
 
 </details>
 
 <details>
-<summary><strong>p_itfActMsgVar2</strong></summary>
+<summary><strong>p_eAlarmState</strong></summary>
 
 ```st
-PROPERTY p_itfActMsgVar2
+PROPERTY p_eAlarmState
 ```
 
 </details>
 
 <details>
-<summary><strong>p_itfActMsgVar3</strong></summary>
+<summary><strong>p_itfAlarmCollector</strong></summary>
 
 ```st
-PROPERTY p_itfActMsgVar3
+PROPERTY p_itfAlarmCollector
 ```
 
 </details>
 
 <details>
-<summary><strong>p_itfSourceInfo</strong></summary>
+<summary><strong>p_itfConfig</strong></summary>
 
 ```st
-PROPERTY p_itfSourceInfo
+PROPERTY p_itfConfig
 ```
 
 </details>
 
 <details>
-<summary><strong>p_nActActivationTime</strong></summary>
+<summary><strong>p_sEventText</strong></summary>
 
 ```st
-PROPERTY p_nActActivationTime
+PROPERTY p_sEventText
 ```
 
 </details>
 
 <details>
-<summary><strong>p_nActID</strong></summary>
+<summary><strong>p_stIpSourceInfo</strong></summary>
 
 ```st
-PROPERTY p_nActID
+PROPERTY p_stIpSourceInfo
 ```
 
 </details>
 
 <details>
-<summary><strong>p_rstConfig</strong></summary>
+<summary><strong>p_tmTimeCleared</strong></summary>
 
 ```st
-PROPERTY p_rstConfig
+PROPERTY p_tmTimeCleared
 ```
 
 </details>
 
 <details>
-<summary><strong>p_sActMsgVar1</strong></summary>
+<summary><strong>p_tmTimeRaised</strong></summary>
 
 ```st
-PROPERTY p_sActMsgVar1
-```
-
-</details>
-
-<details>
-<summary><strong>p_sActMsgVar2</strong></summary>
-
-```st
-PROPERTY p_sActMsgVar2
-```
-
-</details>
-
-<details>
-<summary><strong>p_sActMsgVar3</strong></summary>
-
-```st
-PROPERTY p_sActMsgVar3
-```
-
-</details>
-
-<details>
-<summary><strong>p_sStaAlarmTextTranslated</strong></summary>
-
-```st
-PROPERTY p_sStaAlarmTextTranslated : STRING
+PROPERTY p_tmTimeRaised
 ```
 
 </details>

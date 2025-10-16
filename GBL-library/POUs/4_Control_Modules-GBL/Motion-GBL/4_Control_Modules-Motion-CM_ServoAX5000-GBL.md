@@ -3,3 +3,10 @@
 ### Function Blocks
 - [CM_ServoAX5000](CM_ServoAX5000-(POU)-GBL)
 
+### Subfolders
+- [4 Control Modules-GBL / Motion-GBL / CM ServoAX5000-GBL / Alarms (GBL)](4_Control_Modules-Motion-CM_ServoAX5000-_Alarms-GBL)
+
+- [4 Control Modules-GBL / Motion-GBL / CM ServoAX5000-GBL / Config (GBL)](4_Control_Modules-Motion-CM_ServoAX5000-_Config-GBL)
+
+- [4 Control Modules-GBL / Motion-GBL / CM ServoAX5000-GBL / Hardware (GBL)](4_Control_Modules-Motion-CM_ServoAX5000-_Hardware-GBL)
+

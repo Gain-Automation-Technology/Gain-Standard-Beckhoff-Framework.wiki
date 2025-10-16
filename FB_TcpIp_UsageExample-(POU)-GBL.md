@@ -19,7 +19,13 @@ classDiagram
         -c_sStopCharacters: STRING
         -c_sSeperationCharacters: STRING
         +m_TcpIp_Responder()
+        +m_AddHmi(): BOOL
     }
+
+    class FB_Base {
+    }
+
+    FB_TcpIp_UsageExample --|> FB_Base : extends
 
     class ITF_TcpIp_Responder {
         <<interface>>
@@ -32,8 +38,7 @@ classDiagram
 
 ### Inheritance/Extension
 
-- Extends: —
-
+- Extends: [FB_Base](FB_Base-%28POU%29-GBL)
 ### Interfaces/Implements
 
 - Implements: `ITF_TcpIp_Responder`

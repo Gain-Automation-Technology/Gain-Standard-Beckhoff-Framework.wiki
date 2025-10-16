@@ -24,6 +24,6 @@ classDiagram
 | Name | Type | Init |
 | ---- | ---- | ---- |
 | `stAlarmCollector` |`ST_AlarmCollector_Config`| `` |
-| `stAlmGroupError` |`ST_AlarmHandler_Config`| `(nIDnr := 1)` |
-| `stAlmGroupCommand` |`ST_AlarmHandler_Config`| `(nIDnr := 2)` |
+| `stAlmGroupError` |`ST_AlarmHandler_Config`| `(nIDnr := 1, stEventEntry := TC_EVENTS.ec_GBL_XTS_Alarms.CM_MotionGroup_AlmGroupError)` |
+| `stAlmGroupCommand` |`ST_AlarmHandler_Config`| `(nIDnr := 2, stEventEntry := TC_EVENTS.ec_GBL_XTS_Alarms.CM_MotionGroup_AlmGroupError)` |
 

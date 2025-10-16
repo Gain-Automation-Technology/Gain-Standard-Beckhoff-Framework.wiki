@@ -18,7 +18,8 @@ Source: [GBL_XTS/POUs/4_Control_Modules/CM_XTS_Mover/CM_XTS_Mover.TcPOU](https:/
 classDiagram
     class CM_XTS_Mover {
         +i_nMoverNr: INT
-        +i_itfTransportManager: ITF_FB_XTS_Manager
+        +i_itfTransportManager: ITF_XTS_Manager
+        +m_ClearStationFromMover() BOOL
         +m_SetArrivedAtStation() BOOL
         +m_SetBusyAtStation() BOOL
         +m_SetDoneAtStation() BOOL
@@ -26,7 +27,7 @@ classDiagram
         +m_AddHmi(): BOOL
         +p_bStaAtStation
         +p_bStaHasJob
-        +p_eStatus
+        +p_bStaTrackReady
     }
 
     class CM_Servo_CaAddon {
@@ -61,7 +62,7 @@ classDiagram
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
 | `i_nMoverNr` |`INT`| `` |  |
-| `i_itfTransportManager` |`ITF_FB_XTS_Manager`| `` |  |
+| `i_itfTransportManager` |`ITF_XTS_Manager`| `` |  |
 
 ## Locals
 
@@ -72,6 +73,7 @@ classDiagram
 | `s_bStaAtStation` |`BOOL`| `` |  |
 | `s_eStationStatus` |[E_CM_XTS_Mover_Status](E_CM_XTS_Mover_Status-%28DUT%29-GBL_XTS)| `` |  |
 | `s_bStaHasJob` |`BOOL`| `` |  |
+| `s_bStaTrackReady` |`BOOL`| `` |  |
 
 
 ## Methods
@@ -80,6 +82,16 @@ classDiagram
 <summary><strong>_m_Init</strong></summary>
 
 Initialization, set initial data.
+
+</details>
+
+<details>
+<summary><strong>m_ClearStationFromMover</strong> → BOOL</summary>
+
+Reset station from mover
+
+#### Returns
+**BOOL**
 
 </details>
 
@@ -151,6 +163,15 @@ PROPERTY p_bStaAtStation : = &#39;call&#39;}
 
 ```st
 PROPERTY p_bStaHasJob : = &#39;call&#39;}
+```
+
+</details>
+
+<details>
+<summary><strong>p_bStaTrackReady</strong></summary>
+
+```st
+PROPERTY p_bStaTrackReady : = &#39;call&#39;}
 ```
 
 </details>

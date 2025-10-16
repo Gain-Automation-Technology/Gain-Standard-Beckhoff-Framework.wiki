@@ -21,11 +21,10 @@ classDiagram
         +i_bReqEnable: BOOL
         +i_bReqReset: BOOL
         +i_bReqSimulationOn: BOOL = FALSE
-        +i_itfAlarmManager: ITF_AlarmCollector_Connector
+        +i_itfAlarmManager: ITF_AlarmCollector
         +i_stPackML_Command: ST_PackML_Command
         +i_itfPackML_StatusManager: ITF_PackML_StatusManager
         +q_bStaEnabled: BOOL
-        +q_stStaAlarms_CollectedAction: ST_AlarmCollector_ActionStates
         +q_stStaPackML: ST_PackML_Status
         +m_AddHmi()
         +m_Main()
@@ -34,10 +33,10 @@ classDiagram
         +p_itfAlarmCollector
     }
 
-    class FB_Base {
+    class FB_BaseExt {
     }
 
-    FB_UN_Base --|> FB_Base : extends
+    FB_UN_Base --|> FB_BaseExt : extends
 
     class ITF_UN_Base {
         <<interface>>
@@ -50,7 +49,7 @@ classDiagram
 
 ### Inheritance/Extension
 
-- Extends: [FB_Base](FB_Base-%28POU%29-GBL)
+- Extends: [FB_BaseExt](FB_BaseExt-%28POU%29-GBL)
 ### Interfaces/Implements
 
 - Implements: `ITF_UN_Base`
@@ -62,7 +61,7 @@ classDiagram
 | `i_bReqEnable` |`BOOL`| `` |  |
 | `i_bReqReset` |`BOOL`| `` | Reset command, for example, from the FB_AlarmManager |
 | `i_bReqSimulationOn` |`BOOL`| `FALSE` | Request simulation, no hardware used/needed |
-| `i_itfAlarmManager` |`ITF_AlarmCollector_Connector`| `` | Interface of the alarm list manager |
+| `i_itfAlarmManager` |`ITF_AlarmCollector`| `` | Interface of the alarm list manager |
 | `i_stPackML_Command` |[ST_PackML_Command](ST_PackML_Command-%28DUT%29-GBL)| `` |  |
 | `i_itfPackML_StatusManager` |`ITF_PackML_StatusManager`| `` |  |
 
@@ -71,7 +70,6 @@ classDiagram
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
 | `q_bStaEnabled` |`BOOL`| `` |  |
-| `q_stStaAlarms_CollectedAction` |[ST_AlarmCollector_ActionStates](ST_AlarmCollector_ActionStates-%28DUT%29-GBL)| `` | Alarm control |
 | `q_stStaPackML` |[ST_PackML_Status](ST_PackML_Status-%28DUT%29-GBL)| `` | PackML |
 
 ## Locals
@@ -82,9 +80,8 @@ classDiagram
 | `s_itfHmi` |`ITF_Hmi_Base`| `` | Hmi connection |
 | `s_bAlwManualControl` |`BOOL`| `` |  |
 | `s_fbAlarmCollector` |`FB_AlarmCollector`| `` | Alarm control |
-| `s_stAlarmCollector_Config` |[ST_AlarmCollector_Config](ST_AlarmCollector_Config-%28DUT%29-GBL)| `` |  |
-| `s_bReqAlarmCollector_Enable` |`BOOL`| `TRUE` |  |
-| `s_fbPackML` |`FB_PackML`| `` | PackML control |
+| `s_fbAlarmToPackML` |`FB_AlarmToPackML`| `` | PackML control |
+| `s_fbPackML` |`FB_PackML`| `` |  |
 | `s_bCmdLogging_OverrideDefaultSeverity` |`BOOL`| `` | Want to change logging severity for this EM only? Set this value to TRUE and... |
 | `s_eLogging_SeverityLocal` |[E_LogSeverity](E_LogSeverity-%28DUT%29-GBL)| `` | Set this to the wanted logging level |
 | `s_eLogging_SeverityDefault` |[E_LogSeverity](E_LogSeverity-%28DUT%29-GBL)| `` | Do not write this variable |

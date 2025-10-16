@@ -17,15 +17,14 @@ Source: [GBL/POUs/5_Auxiliary/Base/FB_Base.TcPOU](https://github.com/Gain-Automa
 classDiagram
     class FB_Base {
         +m_Main()
-        +p_itfSourceInfo
         +p_sInstancePath
     }
 
-    class ITF_InstancePath {
+    class ITF_Base {
         <<interface>>
     }
 
-    FB_Base ..|> ITF_InstancePath : implements
+    FB_Base ..|> ITF_Base : implements
 ```
 
 ## Relationships
@@ -36,7 +35,7 @@ classDiagram
 
 ### Interfaces/Implements
 
-- Implements: `ITF_InstancePath`
+- Implements: `ITF_Base`
 
 ## Locals
 
@@ -44,10 +43,16 @@ classDiagram
 | ---- | ---- | ---- | ----------- |
 | `s_bInitDone` |`BOOL`| `FALSE` | Init is done |
 | `s_fbInstancePath` |`FB_ReadInstanceName`| `` | Read the name of the instance |
-| `s_fbSourceInfo` |`FB_TcSourceInfo`| `` |  |
 
 
 ## Methods
+
+<details>
+<summary><strong>_m_CheckInitialization</strong></summary>
+
+Check initialization
+
+</details>
 
 <details>
 <summary><strong>_m_Init</strong></summary>
@@ -64,15 +69,6 @@ Main method of the FB
 </details>
 
 ## Properties
-
-<details>
-<summary><strong>p_itfSourceInfo</strong></summary>
-
-```st
-PROPERTY p_itfSourceInfo
-```
-
-</details>
 
 <details>
 <summary><strong>p_sInstancePath</strong></summary>

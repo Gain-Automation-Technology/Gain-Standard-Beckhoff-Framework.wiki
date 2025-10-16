@@ -33,7 +33,7 @@ s_fbXtsEnvironment(
 	i_bReqEnable					:= i_bReqEnable, 
 	i_bReqReset						:= i_bReqReset, 
 	i_itfAlarmCollector_Parent		:= s_fbAlarmCollector, 
-	i_rstConfig						:= s_stConfig.stXTS_Environment, 
+	i_stConfig						:= s_stConfig.stXTS_Environment, 
 	q_stStaAlarms_CollectedAction	=&gt; );
 ```
 

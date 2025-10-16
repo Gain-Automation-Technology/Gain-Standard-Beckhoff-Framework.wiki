@@ -1,7 +1,7 @@
 # 4 Control Modules-GBL HMI / HMI CM Motor Dol AF-GBL HMI (GBL_HMI)
 
 ## Implementation
-📖 **Related POU:** [HMI_CM_MotorDol_AF_Gain](HMI_CM_MotorDol_AF_Gain-(POU)-GBL_HMI)
+📖 **Related POU:** [HMI_CM_MotorDol_AF](HMI_CM_MotorDol_AF-(POU)-GBL_HMI)
 ___
 # Introduction #
 The HMI motor Direct-OnLine with analog position feedback is used to show the controls, status and alarms of a [CM_MotorDol_AnalogPositionFeedback](4_Control_Modules-CM_MotorDol_AnalogPositionFeedback-GBL) on a HMI. This function is an &#39;AddOn&#39; and therefor must be linked by an interface to the &#39;main&#39; function.
@@ -31,5 +31,5 @@ Call example:
 
 ## Use of methods ##
 Methods of this function are being called by the [CM_MotorDol_AnalogPositionFeedback](4_Control_Modules-CM_MotorDol_AnalogPositionFeedback-GBL).### Function Blocks
-- [HMI_CM_MotorDol_AF_Gain](HMI_CM_MotorDol_AF_Gain-(POU)-GBL_HMI)
+- [HMI_CM_MotorDol_AF](HMI_CM_MotorDol_AF-(POU)-GBL_HMI)
 

@@ -18,3 +18,10 @@ Set in MOTION -&gt; NC-Task 1 SAF -&gt; Axes -&gt; Your axis -&gt; Drive, Settin
 See [CM_Servo_Base](4_Control_Modules-CM_Servo-CM_Servo_Base-GBL) for information.### Function Blocks
 - [CM_ServoStepper](CM_ServoStepper-(POU)-GBL)
 
+### Subfolders
+- [4 Control Modules-GBL / Motion-GBL / CM ServoStepper-GBL / Alarms (GBL)](4_Control_Modules-Motion-CM_ServoStepper-_Alarms-GBL)
+
+- [4 Control Modules-GBL / Motion-GBL / CM ServoStepper-GBL / Config (GBL)](4_Control_Modules-Motion-CM_ServoStepper-_Config-GBL)
+
+- [4 Control Modules-GBL / Motion-GBL / CM ServoStepper-GBL / Hardware (GBL)](4_Control_Modules-Motion-CM_ServoStepper-_Hardware-GBL)
+

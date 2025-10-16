@@ -18,6 +18,7 @@ classDiagram
         <<interface>>
         +p_bStaAtStation : BOOL
         +p_bStaHasJob : BOOL
+        +p_bStaTrackReady : BOOL
         +p_eStatus : E_CM_XTS_Mover_Status
         +p_itfMoverStation : ITF_CM_XTS_MoverStation
         +p_itfServo : ITF_CM_ServoBase
@@ -25,6 +26,7 @@ classDiagram
         +p_nActiveStation : INT
         +p_nMoverNr : INT
         +p_nNextDestination : INT
+        +m_ClearStationFromMover() BOOL
         +m_SetArrivedAtStation() BOOL
         +m_SetNewDestination() BOOL
     }
@@ -35,6 +37,15 @@ classDiagram
 ```
 
 ## Methods
+
+<details>
+<summary><strong>m_ClearStationFromMover</strong> → BOOL</summary>
+
+Reset station from mover
+
+#### Returns
+**BOOL**
+</details>
 
 <details>
 <summary><strong>m_SetArrivedAtStation</strong> → BOOL</summary>
@@ -84,6 +95,17 @@ PROPERTY p_bStaAtStation : BOOL
 
 ```st
 PROPERTY p_bStaHasJob : BOOL
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_bStaTrackReady</strong></summary>
+
+```st
+PROPERTY p_bStaTrackReady : BOOL
 ```
 
 **Access:** Read/Write

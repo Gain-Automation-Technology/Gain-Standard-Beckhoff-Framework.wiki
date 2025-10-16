@@ -11,6 +11,7 @@ Source: [GBL/POUs/5_Auxiliary/IO/PushButtonLight/FB_PushButtonLight.TcPOU](https
 - [Outputs](#outputs)
 - [Locals](#locals)
 - [Methods](#methods)
+- [Properties](#properties)
 
 ## Class Diagram
 
@@ -19,7 +20,6 @@ classDiagram
     class FB_PushButtonLight {
         +i_bReqLightOn: BOOL
         +i_bReqFlashLight: BOOL
-        +i_stConfig: ST_PushButtonLight_Config
         +q_bStaInput: BOOL
         +q_bStaInputRaw: BOOL
         +q_bStaInputOsr: BOOL
@@ -28,23 +28,29 @@ classDiagram
         +q_bStaInputRawOsf: BOOL
         +m_Main()
         +m_AddHmi(): BOOL
+        +p_itfConfig
     }
 
-    class FB_Base {
+    class FB_BaseExt {
     }
 
-    FB_PushButtonLight --|> FB_Base : extends
+    FB_PushButtonLight --|> FB_BaseExt : extends
+
+    class ITF_PushButtonLight {
+        <<interface>>
+    }
+
+    FB_PushButtonLight ..|> ITF_PushButtonLight : implements
 ```
 
 ## Relationships
 
 ### Inheritance/Extension
 
-- Extends: [FB_Base](FB_Base-%28POU%29-GBL)
+- Extends: [FB_BaseExt](FB_BaseExt-%28POU%29-GBL)
 ### Interfaces/Implements
 
-- Implements: —
-
+- Implements: `ITF_PushButtonLight`
 
 ## Inputs
 
@@ -52,7 +58,6 @@ classDiagram
 | ---- | ---- | ---- | ----------- |
 | `i_bReqLightOn` |`BOOL`| `` | Request light on |
 | `i_bReqFlashLight` |`BOOL`| `` | Request to flash light |
-| `i_stConfig` |[ST_PushButtonLight_Config](ST_PushButtonLight_Config-%28DUT%29-GBL)| `` | Config Interface |
 
 ## Outputs
 
@@ -69,11 +74,32 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
+| `s_itfConfig` |`ITF_PushButtonLight_Config`| `s_fbConfig` | Configuration struct as an interface |
+| `s_fbConfig` |`FB_PushButtonLight_Config`| `` |  |
+| `s_itfStatistics` |`ITF_CM_Base_Statistics`| `s_fbStatistics` | Statistics |
+| `s_fbStatistics` |`FB_CM_Base_Statistics`| `` |  |
 | `s_fbPushButton` |`FB_DigitalInput`| `` | Input Pushbutton |
 | `s_fbLight` |`FB_Light`| `` | Output light |
 
 
 ## Methods
+
+<details>
+<summary><strong>_m_InitInterfaces</strong> → BOOL;</summary>
+
+Module initialization, set config interface.
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_itfConfig` | `ITF_BaseExt_Config` | INPUT |  |
+| `i_itfStatistics` | `ITF_BaseExt_Statistics` | INPUT |  |
+
+#### Returns
+**BOOL;**
+
+</details>
 
 <details>
 <summary><strong>_m_Inputs</strong></summary>
@@ -86,6 +112,17 @@ Read hardware and module inputs. If applicable, apply filtering, scaling and/or 
 <summary><strong>m_Main</strong></summary>
 
 Main method of the FB
+
+</details>
+
+## Properties
+
+<details>
+<summary><strong>p_itfConfig</strong></summary>
+
+```st
+PROPERTY p_itfConfig
+```
 
 </details>
 

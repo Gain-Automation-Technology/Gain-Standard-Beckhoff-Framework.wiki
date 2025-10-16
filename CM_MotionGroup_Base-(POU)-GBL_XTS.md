@@ -17,7 +17,7 @@ Source: [GBL_XTS/POUs/4_Control_Modules/CM_MotionGroup_Base/CM_MotionGroup_Base.
 ```mermaid
 classDiagram
     class CM_MotionGroup_Base {
-        +i_rstConfig: REFERENCE TO ST_CM_MotionGroup_Base_Config
+        +i_stConfig: ST_CM_MotionGroup_Base_Config
         -IQ_AxisGroup: AXES_GROUP_REF
         +m_GroupDisable() BOOL
         +m_GroupEnable() BOOL
@@ -58,7 +58,7 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_rstConfig` |`REFERENCE TO ST_CM_MotionGroup_Base_Config`| `` | / Reference to configuration of ST_CM_MotionGroup_Base_Config |
+| `i_stConfig` |[ST_CM_MotionGroup_Base_Config](ST_CM_MotionGroup_Base_Config-%28DUT%29-GBL_XTS)| `` | / Reference to configuration of ST_CM_MotionGroup_Base_Config |
 
 ## Locals
 

@@ -7,8 +7,6 @@ Source: [GBL/POUs/5_Auxiliary/IO/AnalogInput/FB_AnalogInput.TcPOU](https://githu
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
 - [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
@@ -18,63 +16,49 @@ Source: [GBL/POUs/5_Auxiliary/IO/AnalogInput/FB_AnalogInput.TcPOU](https://githu
 ```mermaid
 classDiagram
     class FB_AnalogInput {
-        +i_stConfig: ST_AnalogInput_Config
-        +q_fStaValue: LREAL
-        +q_fStaValueRaw: LREAL
-        +q_bStaOverrange: BOOL
-        +q_bStaUnderrange: BOOL
-        +q_bStaError: BOOL
         +m_Filter() LREAL // Filtered value used at q_fStaValue and p_fStaValue
         +m_Main()
-        +m_SimulationOff() BOOL
-        +m_SimulationOn() BOOL
+        +m_Simulation() BOOL
         +m_AddHmi(): BOOL
         +p_bStaError
         +p_bStaOverrange
         +p_bStaUnderrange
     }
 
-    class FB_Base {
+    class FB_BaseExt {
     }
 
-    FB_AnalogInput --|> FB_Base : extends
+    FB_AnalogInput --|> FB_BaseExt : extends
 
-    class ITF_IO_AnalogInput {
+    class ITF_AnalogInput {
         <<interface>>
     }
 
-    FB_AnalogInput ..|> ITF_IO_AnalogInput : implements
+    FB_AnalogInput ..|> ITF_AnalogInput : implements
 ```
 
 ## Relationships
 
 ### Inheritance/Extension
 
-- Extends: [FB_Base](FB_Base-%28POU%29-GBL)
+- Extends: [FB_BaseExt](FB_BaseExt-%28POU%29-GBL)
 ### Interfaces/Implements
 
-- Implements: `ITF_IO_AnalogInput`
-
-## Inputs
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_stConfig` |[ST_AnalogInput_Config](ST_AnalogInput_Config-%28DUT%29-GBL)| `` | Config Interface |
-
-## Outputs
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `q_fStaValue` |`LREAL`| `` | Scaled and filtered value of analogue input |
-| `q_fStaValueRaw` |`LREAL`| `` | Raw value of analogue input |
-| `q_bStaOverrange` |`BOOL`| `` | Input value at overrange |
-| `q_bStaUnderrange` |`BOOL`| `` | Input value at underrange |
-| `q_bStaError` |`BOOL`| `` | Input value has an error |
+- Implements: `ITF_AnalogInput`
 
 ## Locals
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
+| `s_itfConfig` |`ITF_AnalogInput_Config`| `s_fbConfig` | Configuration struct as an interface |
+| `s_fbConfig` |`FB_AnalogInput_Config`| `` |  |
+| `s_itfStatistics` |`ITF_BaseExt_Statistics`| `s_fbStatistics` | Statistics |
+| `s_fbStatistics` |`FB_BaseExt_Statistics`| `` |  |
+| `s_fStaValue` |`LREAL`| `` | Scaled and filtered value of analogue input |
+| `s_fStaValueRaw` |`LREAL`| `` | Raw value of analogue input |
+| `s_bStaOverrange` |`BOOL`| `` | Input value at overrange |
+| `s_bStaUnderrange` |`BOOL`| `` | Input value at underrange |
+| `s_bStaError` |`BOOL`| `` | Input value has an error |
 | `s_fbScaleInput` |`FB_Scale`| `` | FB for scaling input |
 | `s_fStaValueScaled` |`LREAL`| `` | Scaled value |
 | `s_fStaValueFiltered` |`LREAL`| `` | Filtered (and scaled) value |
@@ -83,6 +67,23 @@ classDiagram
 
 
 ## Methods
+
+<details>
+<summary><strong>_m_InitInterfaces</strong> → BOOL;</summary>
+
+Module initialization, set config interface.
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_itfConfig` | `ITF_BaseExt_Config` | INPUT |  |
+| `i_itfStatistics` | `ITF_BaseExt_Statistics` | INPUT |  |
+
+#### Returns
+**BOOL;**
+
+</details>
 
 <details>
 <summary><strong>m_Filter</strong> → LREAL // Filtered value used at q_fStaValue and p_fStaValue</summary>
@@ -108,17 +109,7 @@ Main method of the FB
 </details>
 
 <details>
-<summary><strong>m_SimulationOff</strong> → BOOL</summary>
-
-Method to turn the simulation off and reset simulation value.
-
-#### Returns
-**BOOL**
-
-</details>
-
-<details>
-<summary><strong>m_SimulationOn</strong> → BOOL</summary>
+<summary><strong>m_Simulation</strong> → BOOL</summary>
 
 Method to turn the simulation on and set simulation value with i_fValue.
 
@@ -126,6 +117,7 @@ Method to turn the simulation on and set simulation value with i_fValue.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
+| `i_bSimulate` | `BOOL` | INPUT |  |
 | `i_fValue` | `LREAL` | INPUT |  |
 
 #### Returns
@@ -181,10 +173,10 @@ PROPERTY p_fStaValueRaw
 </details>
 
 <details>
-<summary><strong>p_rstConfig</strong></summary>
+<summary><strong>p_itfConfig</strong></summary>
 
 ```st
-PROPERTY p_rstConfig
+PROPERTY p_itfConfig
 ```
 
 </details>

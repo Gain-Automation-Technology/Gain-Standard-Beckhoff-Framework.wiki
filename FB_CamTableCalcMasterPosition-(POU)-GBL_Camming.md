@@ -40,7 +40,7 @@ classDiagram
 <details>
 <summary><strong>m_CalcMasterPosition</strong> → BOOL</summary>
 
-Calculate the master position from the actual slave position and cam table
+Calculate the master position from the actual slave position and cam table.
 
 #### Parameters
 

@@ -3,3 +3,6 @@
 ### Function Blocks
 - [FB_AlarmHandler](FB_AlarmHandler-(POU)-GBL)
 
+### Subfolders
+- [1 Management Layer-GBL / AlarmManagement-GBL / AlarmHandler-GBL / DUTs (GBL)](1_Management_Layer-AlarmManagement-AlarmHandler-_DUTs-GBL)
+

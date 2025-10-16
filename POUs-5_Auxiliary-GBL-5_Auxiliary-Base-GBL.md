@@ -21,4 +21,10 @@ ___
 # Block IO
 No IO available.### Function Blocks
 - [FB_Base](FB_Base-(POU)-GBL)
+- [FB_BaseExt](FB_BaseExt-(POU)-GBL)
+
+### Subfolders
+- [5 Auxiliary-GBL / Base-GBL / Config (GBL)](5_Auxiliary-Base-_Config-GBL)
+
+- [5 Auxiliary-GBL / Base-GBL / Statistics (GBL)](5_Auxiliary-Base-_Statistics-GBL)
 

@@ -16,7 +16,7 @@ Source: [GBL/POUs/4_Control_Modules/Motion/CM_Servo_Base/_DUTs/ITF_CM_ServoAddOn
 classDiagram
     class ITF_CM_ServoAddOn {
         <<interface>>
-        +p_itfAxis : ITF_CM_Encoder
+        +p_itfAxis : ITF_CM_Encoder_Base
         +m_Main()
     }
 
@@ -40,7 +40,7 @@ Main method implementation
 <summary><strong>p_itfAxis</strong></summary>
 
 ```st
-PROPERTY p_itfAxis : ITF_CM_Encoder
+PROPERTY p_itfAxis : ITF_CM_Encoder_Base
 ```
 
 **Access:** Read/Write

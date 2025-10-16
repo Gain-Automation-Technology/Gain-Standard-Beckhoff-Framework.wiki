@@ -16,6 +16,7 @@ Source: [GBL_XTS/POUs/4_Control_Modules/CM_XTS_Mover/DUTs/ITF_CM_XTS_MoverStatio
 classDiagram
     class ITF_CM_XTS_MoverStation {
         <<interface>>
+        +p_bStaTrackReady : BOOL
         +p_eStatus : E_CM_XTS_Mover_Status
         +p_itfServo : ITF_CM_ServoBase
         +p_itfServo_CA_Addon : ITF_CM_Servo_CA_Addon
@@ -66,6 +67,17 @@ Set new destination
 </details>
 
 ## Properties
+
+<details>
+<summary><strong>p_bStaTrackReady</strong></summary>
+
+```st
+PROPERTY p_bStaTrackReady : BOOL
+```
+
+**Access:** Read/Write
+
+</details>
 
 <details>
 <summary><strong>p_eStatus</strong></summary>

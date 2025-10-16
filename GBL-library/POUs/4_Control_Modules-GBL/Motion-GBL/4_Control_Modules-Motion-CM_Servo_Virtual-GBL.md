@@ -14,3 +14,10 @@ Link the axis to the hardware and to the software at MOTION -&gt; NC-Task 1 SAF 
 See [CM_Servo_Base](4_Control_Modules-CM_Servo-CM_Servo_Base-GBL) for information.### Function Blocks
 - [CM_Servo_Virtual](CM_Servo_Virtual-(POU)-GBL)
 
+### Subfolders
+- [4 Control Modules-GBL / Motion-GBL / CM Servo Virtual-GBL / Alarms (GBL)](4_Control_Modules-Motion-CM_Servo_Virtual-_Alarms-GBL)
+
+- [4 Control Modules-GBL / Motion-GBL / CM Servo Virtual-GBL / Config (GBL)](4_Control_Modules-Motion-CM_Servo_Virtual-_Config-GBL)
+
+- [4 Control Modules-GBL / Motion-GBL / CM Servo Virtual-GBL / Hardware (GBL)](4_Control_Modules-Motion-CM_Servo_Virtual-_Hardware-GBL)
+

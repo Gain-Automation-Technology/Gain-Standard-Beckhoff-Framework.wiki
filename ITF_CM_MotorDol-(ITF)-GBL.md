@@ -2,12 +2,11 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/_DUTs/ITF_CM_MotorDol.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/_DUTs/ITF_CM_MotorDol.TcIO)
+Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_DUTs/ITF_CM_MotorDol.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_DUTs/ITF_CM_MotorDol.TcIO)
 
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Methods](#methods)
 - [Properties](#properties)
 
 ## Class Diagram
@@ -16,16 +15,10 @@ Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/_DUTs/ITF_CM_MotorDol.TcIO
 classDiagram
     class ITF_CM_MotorDol {
         <<interface>>
-        +p_bStaMovingFwd : BOOL
-        +p_bStaMovingRev : BOOL
-        +p_bStaReady : BOOL
-        +p_bStaStandstill : BOOL
-        +p_rstConfig : REFERENCE TO ST_CM_MotorDol_Config
-        +p_rstStatistics : REFERENCE TO ST_CM_MotorDol_Statistics
-        +m_StartFwd() BOOL
-        +m_StartRev() BOOL
-        +m_StatisticsReset() BOOL
-        +m_Stop() BOOL
+        +p_itfAlarms : ITF_CM_MotorDol_Alarms;
+        +p_itfConfig : ITF_CM_MotorDol_Config;
+        +p_itfHardware : ITF_CM_MotorDol_Hardware;
+        +p_itfStatistics : ITF_CM_MotorDol_Base_Statistics;
     }
 
     %% Styling
@@ -33,53 +26,15 @@ classDiagram
     class ITF_CM_MotorDol interfaceClass
 ```
 
-## Methods
-
-<details>
-<summary><strong>m_StartFwd</strong> → BOOL</summary>
-
-Start moving the motor forward
-
-#### Returns
-**BOOL**
-</details>
-
-<details>
-<summary><strong>m_StartRev</strong> → BOOL</summary>
-
-Start moving the motor in reverse
-
-#### Returns
-**BOOL**
-</details>
-
-<details>
-<summary><strong>m_StatisticsReset</strong> → BOOL</summary>
-
-Statistics reset
-
-#### Returns
-**BOOL**
-</details>
-
-<details>
-<summary><strong>m_Stop</strong> → BOOL</summary>
-
-Stop the motor
-
-#### Returns
-**BOOL**
-</details>
-
 ## Properties
 
 <details>
-<summary><strong>p_bStaMovingFwd</strong></summary>
+<summary><strong>p_itfAlarms</strong></summary>
 
-Get a BOOLEAN indicating whether the motor is moving forward or not
+Gets the interface to the alarms
 
 ```st
-PROPERTY p_bStaMovingFwd : BOOL
+PROPERTY p_itfAlarms : ITF_CM_MotorDol_Alarms;
 ```
 
 **Access:** Read
@@ -87,12 +42,12 @@ PROPERTY p_bStaMovingFwd : BOOL
 </details>
 
 <details>
-<summary><strong>p_bStaMovingRev</strong></summary>
+<summary><strong>p_itfConfig</strong></summary>
 
-Get a BOOLEAN indicating whether the motor is moving in reverse or not
+Gets the interface to the configuration
 
 ```st
-PROPERTY p_bStaMovingRev : BOOL
+PROPERTY p_itfConfig : ITF_CM_MotorDol_Config;
 ```
 
 **Access:** Read
@@ -100,12 +55,12 @@ PROPERTY p_bStaMovingRev : BOOL
 </details>
 
 <details>
-<summary><strong>p_bStaReady</strong></summary>
+<summary><strong>p_itfHardware</strong></summary>
 
-Get a BOOLEAN indicating whether the motor is ready or not
+Gets the interface to the hardware
 
 ```st
-PROPERTY p_bStaReady : BOOL
+PROPERTY p_itfHardware : ITF_CM_MotorDol_Hardware;
 ```
 
 **Access:** Read
@@ -113,38 +68,12 @@ PROPERTY p_bStaReady : BOOL
 </details>
 
 <details>
-<summary><strong>p_bStaStandstill</strong></summary>
+<summary><strong>p_itfStatistics</strong></summary>
 
-Get a BOOLEAN indicating whether the motor is in standstill or not
-
-```st
-PROPERTY p_bStaStandstill : BOOL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_rstConfig</strong></summary>
-
-Get i_stConfig
+Gets the interface to the Statistics
 
 ```st
-PROPERTY p_rstConfig : REFERENCE TO ST_CM_MotorDol_Config
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_rstStatistics</strong></summary>
-
-Get s_stStatistics
-
-```st
-PROPERTY p_rstStatistics : REFERENCE TO ST_CM_MotorDol_Statistics
+PROPERTY p_itfStatistics : ITF_CM_MotorDol_Base_Statistics;
 ```
 
 **Access:** Read

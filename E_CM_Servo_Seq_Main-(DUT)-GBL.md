@@ -12,8 +12,9 @@ classDiagram
         &lt;&lt;enumeration&gt;&gt;
         Idle = c_nSeqIdle,		// Idle step, do nothing
         Start = c_nSeqStart,		// First step executed after a reset of the sequence
-        Busy
+        EnableReset
         Enable
+        Busy
         Disable
         Reset
         Ready = c_nSeqReady,	// Module is ready, ready step is only executed once
@@ -31,8 +32,9 @@ classDiagram
 | ---- | ---- | ---- |
 | `Idle` |``| `c_nSeqIdle,		// Idle step, do nothing` |
 | `Start` |``| `c_nSeqStart,		// First step executed after a reset of the sequence` |
-| `Busy` |``| `` |
+| `EnableReset` |``| `` |
 | `Enable` |``| `` |
+| `Busy` |``| `` |
 | `Disable` |``| `` |
 | `Reset` |``| `` |
 | `Ready` |``| `c_nSeqReady,	// Module is ready, ready step is only executed once` |

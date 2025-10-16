@@ -17,27 +17,29 @@ Source: [GBL_XTS/POUs/5_Auxiliary/XTS/XTS_Manager/FB_XTS_Manager.TcPOU](https://
 ```mermaid
 classDiagram
     class FB_XTS_Manager {
-        +i_fTrackLenght: LREAL
         +i_fGapBetweenMovers: LREAL
+        +i_itfXtsEnvironment: ITF_XTS_Environment
+        +i_bXtsTrackReadyForControl: BOOL
         +m_AddMover() BOOL
         +m_AddStation() BOOL
         +m_CheckMoverPassStation() BOOL
+        +m_ClearMoverFromStation() BOOL
         +m_GetMoverDestination() INT
         +m_GetMoverHasJob() BOOL
         +m_GetMoverITF() ITF_CM_XTS_Mover
         +m_GetMoversOnTheGo() BOOL
         +m_GetMoverStationNumber() INT
         +m_GetMoverStatus() E_CM_XTS_Mover_Status
-        +m_GetStation() ITF_FB_XTS_Station_Base
         +m_GetStationArrayIndex() BOOL
         +m_GetStationBasePosition() LREAL
-        +m_GetStationDone() BOOL
-        +m_GetStationMotionAllowed() BOOL
+        +m_GetStationEnabled() BOOL
+        +m_GetStationItf() ITF_XTS_Station_Base
         +m_GetStationMoverNr() INT
         +m_GetStationNoMovers() BOOL
+        +m_GetStationNumber() INT
+        +m_GetStationStatus() E_XTS_StationStatus
+        +m_Main()
         +m_SetMoverArrivedAtStation()
-        +m_SetMoverAtStationToNextDestination() BOOL
-        +m_SetMoverNewDestination() BOOL
         +m_AddHmi(): BOOL
         +p_fGapBetweenMovers
         +p_fTrackLenght
@@ -49,11 +51,11 @@ classDiagram
 
     FB_XTS_Manager --|> FB_Base : extends
 
-    class ITF_FB_XTS_Manager {
+    class ITF_XTS_Manager {
         <<interface>>
     }
 
-    FB_XTS_Manager ..|> ITF_FB_XTS_Manager : implements
+    FB_XTS_Manager ..|> ITF_XTS_Manager : implements
 ```
 
 ## Relationships
@@ -63,22 +65,23 @@ classDiagram
 - Extends: `FB_Base`
 ### Interfaces/Implements
 
-- Implements: `ITF_FB_XTS_Manager`
+- Implements: `ITF_XTS_Manager`
 
 ## Inputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_fTrackLenght` |`LREAL`| `` |  |
 | `i_fGapBetweenMovers` |`LREAL`| `` |  |
+| `i_itfXtsEnvironment` |`ITF_XTS_Environment`| `` |  |
+| `i_bXtsTrackReadyForControl` |`BOOL`| `` |  |
 
 ## Locals
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `s_arrStations` |`ARRAY [1..XTS_Param.s_nMaxNrOfStations] OF ITF_FB_XTS_Station_Base`| `` |  |
-| `s_arrMovers` |`ARRAY [1..XTS_Param.s_nMaxNrOfMovers] OF ITF_CM_XTS_Mover`| `` |  |
-| `s_arrMoverBusy` |`ARRAY [1..XTS_Param.s_nMaxNrOfMovers] OF BOOL`| `` |  |
+| `s_arrStations` |`ARRAY [1..Param_XTS.s_nMaxNrOfStations] OF ITF_XTS_Station_Base`| `` |  |
+| `s_arrMovers` |`ARRAY [1..Param_XTS.s_nMaxNrOfMovers] OF ITF_CM_XTS_Mover`| `` |  |
+| `s_arrMoverBusy` |`ARRAY [1..Param_XTS.s_nMaxNrOfMovers] OF BOOL`| `` |  |
 | `s_nActNumberOfStations` |`INT`| `` |  |
 | `s_nActNumberOfMovers` |`INT`| `` |  |
 | `s_nStationLoop` |`INT`| `` |  |
@@ -112,7 +115,7 @@ Add station
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfStation` | `ITF_FB_XTS_Station_Base` | INPUT |  |
+| `i_itfStation` | `ITF_XTS_Station_Base` | INPUT |  |
 
 #### Returns
 **BOOL**
@@ -132,6 +135,22 @@ Check mover pass station
 | `i_fTargetPos` | `LREAL` | INPUT |  |
 | `i_nStationIndex` | `INT` | INPUT |  |
 | `q_fPositionMoverHitsTheStation` | `LREAL` | OUTPUT |  |
+
+#### Returns
+**BOOL**
+
+</details>
+
+<details>
+<summary><strong>m_ClearMoverFromStation</strong> → BOOL</summary>
+
+Reset mover from station
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_nStationNr` | `INT` | INPUT |  |
 
 #### Returns
 **BOOL**
@@ -235,22 +254,6 @@ Get mover status
 </details>
 
 <details>
-<summary><strong>m_GetStation</strong> → ITF_FB_XTS_Station_Base</summary>
-
-Get station
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_nStationNr` | `INT` | INPUT |  |
-
-#### Returns
-**ITF_FB_XTS_Station_Base**
-
-</details>
-
-<details>
 <summary><strong>m_GetStationArrayIndex</strong> → BOOL</summary>
 
 Get station array index
@@ -284,9 +287,9 @@ Get station base position
 </details>
 
 <details>
-<summary><strong>m_GetStationDone</strong> → BOOL</summary>
+<summary><strong>m_GetStationEnabled</strong> → BOOL</summary>
 
-Get station done
+Get station enabled
 
 #### Parameters
 
@@ -300,18 +303,18 @@ Get station done
 </details>
 
 <details>
-<summary><strong>m_GetStationMotionAllowed</strong> → BOOL</summary>
+<summary><strong>m_GetStationItf</strong> → ITF_XTS_Station_Base</summary>
 
-Get station motion allowed
+Get station itf
 
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_nStationIndex` | `INT` | INPUT |  |
+| `i_nStationNr` | `INT` | INPUT |  |
 
 #### Returns
-**BOOL**
+**ITF_XTS_Station_Base**
 
 </details>
 
@@ -344,6 +347,45 @@ Get station no movers
 
 #### Returns
 **BOOL**
+
+</details>
+
+<details>
+<summary><strong>m_GetStationNumber</strong> → INT</summary>
+
+Get station number
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_nStationIndex` | `INT` | INPUT |  |
+
+#### Returns
+**INT**
+
+</details>
+
+<details>
+<summary><strong>m_GetStationStatus</strong> → E_XTS_StationStatus</summary>
+
+Get station status
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_nStationNr` | `INT` | INPUT |  |
+
+#### Returns
+**E_XTS_StationStatus**
+
+</details>
+
+<details>
+<summary><strong>m_Main</strong></summary>
+
+Main method of the FB
 
 </details>
 

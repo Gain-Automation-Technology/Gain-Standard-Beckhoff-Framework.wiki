@@ -2,13 +2,11 @@
 
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol.TcPOU)
+Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/CM_MotorDol.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/CM_MotorDol.TcPOU)
 
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
 - [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
@@ -18,26 +16,16 @@ Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol.TcPOU](https:/
 ```mermaid
 classDiagram
     class CM_MotorDol {
-        +i_stConfig: ST_CM_MotorDol_Config
-        +q_bStaReady: BOOL
-        +q_bStaRunningFwd: BOOL
-        +q_bStaRunningRev: BOOL
-        +q_bStaStandstill: BOOL
-        +m_Main()
-        +m_StartFwd()
-        +m_StartRev()
-        +m_StatisticsReset()
-        +m_Stop()
         +m_AddHmi(): BOOL
-        +p_bStaEnable
-        +p_bStaMovingFwd
-        +p_bStaMovingRev
+        +p_itfAlarms
+        +p_itfConfig
+        +p_itfHardware
     }
 
-    class FB_CM_Base {
+    class CM_MotorDol_Base {
     }
 
-    CM_MotorDol --|> FB_CM_Base : extends
+    CM_MotorDol --|> CM_MotorDol_Base : extends
 
     class ITF_CM_MotorDol {
         <<interface>>
@@ -50,58 +38,21 @@ classDiagram
 
 ### Inheritance/Extension
 
-- Extends: [FB_CM_Base](FB_CM_Base-%28POU%29-GBL)
+- Extends: [CM_MotorDol_Base](CM_MotorDol_Base-%28POU%29-GBL)
 ### Interfaces/Implements
 
 - Implements: `ITF_CM_MotorDol`
-
-## Inputs
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_stConfig` |[ST_CM_MotorDol_Config](ST_CM_MotorDol_Config-%28DUT%29-GBL)| `` | Reference to configuration of CM_MotorDol |
-
-## Outputs
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `q_bStaReady` |`BOOL`| `` | Motor is ready to move |
-| `q_bStaRunningFwd` |`BOOL`| `` | Motor is moving forward |
-| `q_bStaRunningRev` |`BOOL`| `` | Motor is moving reverse |
-| `q_bStaStandstill` |`BOOL`| `` | Motor is not moving |
 
 ## Locals
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `s_tonFbMotorTimeOutFeedback` |`TON`| `` | timers and timer values |
-| `s_tonFbMotorReadyDelay` |`TON`| `` |  |
-| `s_tofForwardBusy` |`TOF`| `` | delay before starting Reverse direction |
-| `s_tofReverseBusy` |`TOF`| `` | delay before starting Forward direction |
-| `s_tonStartDelayFwd` |`TON`| `` | delay before starting Fwd |
-| `s_tonStartDelayRev` |`TON`| `` | delay before starting Rev |
-| `s_tonOutputStartDelay` |`TON`| `` | delay on at output signal &#39;start&#39; |
-| `s_fbAlmThermal` |`FB_AlarmHandler`| `` | The digital input Thermal Ok is inactive and the CM is enabled and the configuration bThermalContactAvailable is active. |
-| `s_fbAlmFeedback` |`FB_AlarmHandler`| `` | The digital input Feedback Forward is not active in time while the motor is commanded to run in forward direction or the digital input Feedback Reverse is not active in time while the motor is commanded to run in reverse direction and the CM is enabled and the configuration bFeedbackContactAvailable is active. |
-| `s_fbAlmEndSwitchFwd` |`FB_AlarmHandler`| `` | The digital input End Switch Forward is active while the motor is commanded to run in forward direction and the CM is enabled. |
-| `s_fbAlmEndSwitchRev` |`FB_AlarmHandler`| `` | The digital input End Switch Reverse is active while the motor is commanded to run in reverse direction and the CM is enabled. |
-| `s_bCmdFwd` |`BOOL`| `` | Commands |
-| `s_bCmdRev` |`BOOL`| `` |  |
-| `s_bStaReady` |`BOOL`| `` | Statusses |
-| `s_bStaRunningFwd` |`BOOL`| `` |  |
-| `s_bStaRunningRev` |`BOOL`| `` |  |
-| `s_bStaStandstill` |`BOOL`| `` |  |
-| `s_bAlwRunFwd` |`BOOL`| `` |  |
-| `s_bAlwRunRev` |`BOOL`| `` |  |
-| `s_stStatistics` |[ST_CM_MotorDol_Statistics](ST_CM_MotorDol_Statistics-%28DUT%29-GBL)| `` | Statistics |
-| `s_fbThThermOk` |`FB_DigitalInput`| `` | Input feedback motor thermal ok |
-| `s_fbFbForward` |`FB_DigitalInput`| `` | Input feedback direction motor forward |
-| `s_fbFbReverse` |`FB_DigitalInput`| `` | Input feedback direction motor reverse |
-| `s_fbEndSwitchFwd` |`FB_DigitalInput`| `` | Input end switch motor running forward |
-| `s_fbEndSwitchRev` |`FB_DigitalInput`| `` | Input end switch motor running reverse |
-| `s_fbStart` |`FB_DigitalOutput`| `` | Output control motor start |
-| `s_fbForward` |`FB_DigitalOutput`| `` | Output control direction motor forward |
-| `s_fbReverse` |`FB_DigitalOutput`| `` | Output control direction motor reverse |
+| `s_itfConfig` |`ITF_CM_MotorDol_Config`| `s_fbConfig` | Configuration struct as an interface |
+| `s_fbConfig` |`FB_CM_MotorDol_Config`| `` |  |
+| `s_itfStatistics` |`ITF_CM_MotorDol_Base_Statistics`| `s_fbStatistics` | Statistics |
+| `s_fbStatistics` |`FB_CM_MotorDol_Base_Statistics`| `` |  |
+| `s_fbAlarms` |`FB_CM_MotorDol_Alarms`| `` |  |
+| `s_fbHardware` |`FB_CM_MotorDol_Hardware`| `` |  |
 
 
 ## Methods
@@ -121,16 +72,26 @@ Module initialization, set initial data.
 </details>
 
 <details>
-<summary><strong>_m_Inputs</strong></summary>
+<summary><strong>_m_InitInterfaces</strong> → BOOL;</summary>
 
-Read hardware and module inputs. If applicable, apply filtering, scaling and/or conversion to local variables.
+Module initialization, set config interface.
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_itfConfig` | `ITF_BaseExt_Config` | INPUT |  |
+| `i_itfStatistics` | `ITF_BaseExt_Statistics` | INPUT |  |
+
+#### Returns
+**BOOL;**
 
 </details>
 
 <details>
-<summary><strong>_m_Logic</strong></summary>
+<summary><strong>_m_Inputs</strong></summary>
 
-Handle the internal logic of the control module.
+Read hardware and module inputs. If applicable, apply filtering, scaling and/or conversion to local variables.
 
 </details>
 
@@ -142,112 +103,46 @@ Set hardware and module outputs.
 </details>
 
 <details>
-<summary><strong>_m_Statistics</strong></summary>
+<summary><strong>_m_States</strong></summary>
 
-Update statistical data.
-
-</details>
-
-<details>
-<summary><strong>m_Main</strong></summary>
-
-Main method of the Control Module
-
-</details>
-
-<details>
-<summary><strong>m_StartFwd</strong></summary>
-
-Start moving the motor forward.
-Returns TRUE when motor is running forward
-
-</details>
-
-<details>
-<summary><strong>m_StartRev</strong></summary>
-
-Start moving the motor in reverse
-Returns TRUE if motor is running in reverse
-
-</details>
-
-<details>
-<summary><strong>m_StatisticsReset</strong></summary>
-
-Reset all statistics.
-Returns TRUE when reset is executed.
-
-</details>
-
-<details>
-<summary><strong>m_Stop</strong></summary>
-
-Stop the motor. 
-Returns TRUE if motor has stopped.
+Set statusses of the control module.
 
 </details>
 
 ## Properties
 
 <details>
-<summary><strong>p_bStaEnable</strong></summary>
+<summary><strong>p_itfAlarms</strong></summary>
 
 ```st
-PROPERTY p_bStaEnable
+PROPERTY p_itfAlarms
 ```
 
 </details>
 
 <details>
-<summary><strong>p_bStaMovingFwd</strong></summary>
+<summary><strong>p_itfConfig</strong></summary>
 
 ```st
-PROPERTY p_bStaMovingFwd
+PROPERTY p_itfConfig
 ```
 
 </details>
 
 <details>
-<summary><strong>p_bStaMovingRev</strong></summary>
+<summary><strong>p_itfHardware</strong></summary>
 
 ```st
-PROPERTY p_bStaMovingRev
+PROPERTY p_itfHardware
 ```
 
 </details>
 
 <details>
-<summary><strong>p_bStaReady</strong></summary>
+<summary><strong>p_itfStatistics</strong></summary>
 
 ```st
-PROPERTY p_bStaReady
-```
-
-</details>
-
-<details>
-<summary><strong>p_bStaStandstill</strong></summary>
-
-```st
-PROPERTY p_bStaStandstill
-```
-
-</details>
-
-<details>
-<summary><strong>p_rstConfig</strong></summary>
-
-```st
-PROPERTY p_rstConfig
-```
-
-</details>
-
-<details>
-<summary><strong>p_rstStatistics</strong></summary>
-
-```st
-PROPERTY p_rstStatistics
+PROPERTY p_itfStatistics
 ```
 
 </details>

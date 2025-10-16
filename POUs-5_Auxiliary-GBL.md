@@ -3,7 +3,9 @@
 ### Functions
 - [F_bInRange](F_bInRange-(POU)-GBL)
 - [F_bInWindow](F_bInWindow-(POU)-GBL)
+- [F_sAnyToString](F_sAnyToString-(POU)-GBL)
 - [F_tmTaskCycleTime](F_tmTaskCycleTime-(POU)-GBL)
+- [F_tmTaskCycleTimeLong](F_tmTaskCycleTimeLong-(POU)-GBL)
 
 ### Subfolders
 - [5 Auxiliary-GBL / Base (GBL)](5_Auxiliary-Base-GBL)

@@ -82,3 +82,6 @@ END_IF
 Turn off simulation. Example of method implementation is available at [m_Simulation_On](#m_Simulation_On).### Function Blocks
 - [FB_DigitalOutput](FB_DigitalOutput-(POU)-GBL)
 
+### Subfolders
+- [5 Auxiliary-GBL / IO-GBL / DigitalOutput-GBL / Config (GBL)](5_Auxiliary-IO-DigitalOutput-_Config-GBL)
+

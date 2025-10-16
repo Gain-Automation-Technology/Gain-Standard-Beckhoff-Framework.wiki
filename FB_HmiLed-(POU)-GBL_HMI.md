@@ -44,7 +44,7 @@ classDiagram
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
 | `i_bEnable` |`BOOL`| `TRUE` | enable the state of the LED	(grayed-out) |
-| `i_bInvisible` |`BOOL`| `` | make the led invisible on the HMI. |
+| `i_bInvisible` |`BOOL`| `` | make the led invisible on the HMI |
 | `i_eLedColor` |[E_Hmi_Color](E_Hmi_Color-%28DUT%29-GBL_HMI)| `` | Color to be displayed on the HMI |
 
 ## Locals

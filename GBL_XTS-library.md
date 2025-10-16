@@ -18,6 +18,7 @@
 - **Tc2_MC2** (`Tc2_MC2`)
 - **Tc2_Standard** (`Tc2_Standard`)
 - **Tc2_System** (`Tc2_System`)
+- **Tc3_EventLogger** (`Tc3_EventLogger`)
 - **Tc3_McCollisionAvoidance** (`Tc3_McCollisionAvoidance`)
 - **Tc3_McCoordinatedMotion** (`Tc3_McCoordinatedMotion`)
 - **Tc3_Module** (`Tc3_Module`)
@@ -47,12 +48,12 @@ GBL_XTS/
 │   ├── 📄 E_FB_XTS_Environment_Seq_Base
 │   ├── 📄 E_FB_XTS_Environment_Seq_Main
 │   ├── 📄 E_XTS_MoverToPosition_Seq
-│   ├── 📄 E_XTS_Station_Base_Seq_Main
+│   ├── 📄 E_XTS_StationStatus
 │   ├── 📄 ST_CM_MotionGroup_Base_Config
 │   ├── 📄 ST_FB_XTS_Environment_Config
 │   ├── 📄 ST_FB_XTS_Station_Base_Config
 └── GVLs/
-    ├── 📄 XTS_Param
+    ├── 📄 Param_XTS
 ```
 
 ---
@@ -87,7 +88,7 @@ _No other POUs found._
 - [E_FB_XTS_Environment_Seq_Base](E_FB_XTS_Environment_Seq_Base-(DUT)-GBL_XTS)
 - [E_FB_XTS_Environment_Seq_Main](E_FB_XTS_Environment_Seq_Main-(DUT)-GBL_XTS)
 - [E_XTS_MoverToPosition_Seq](E_XTS_MoverToPosition_Seq-(DUT)-GBL_XTS)
-- [E_XTS_Station_Base_Seq_Main](E_XTS_Station_Base_Seq_Main-(DUT)-GBL_XTS)
+- [E_XTS_StationStatus](E_XTS_StationStatus-(DUT)-GBL_XTS)
 
 ### Structures (STRUCT)
 - [ST_CM_MotionGroup_Base_Config](ST_CM_MotionGroup_Base_Config-(DUT)-GBL_XTS)
@@ -105,10 +106,14 @@ _No other Data Types found._
 
 ## 🌐 Global Variable Lists (GVLs)
 
-- [XTS_Param](XTS_Param-(GVL)-GBL_XTS)
+- [Param_XTS](Param_XTS-(GVL)-GBL_XTS)
 
 
 ---
+
+## ⚙️ Parameter Lists
+
+- [Param_XTS](Param_XTS-(GVL)-GBL_XTS)
 
 
 ---

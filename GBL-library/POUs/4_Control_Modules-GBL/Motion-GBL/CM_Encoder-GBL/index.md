@@ -3,3 +3,10 @@
 ### Function Blocks
 - [CM_Encoder](CM_Encoder-(POU)-GBL)
 
+### Subfolders
+- [4 Control Modules-GBL / Motion-GBL / CM Encoder-GBL / Alarms (GBL)](4_Control_Modules-Motion-CM_Encoder-_Alarms-GBL)
+
+- [4 Control Modules-GBL / Motion-GBL / CM Encoder-GBL / Config (GBL)](4_Control_Modules-Motion-CM_Encoder-_Config-GBL)
+
+- [4 Control Modules-GBL / Motion-GBL / CM Encoder-GBL / Hardware (GBL)](4_Control_Modules-Motion-CM_Encoder-_Hardware-GBL)
+

@@ -59,6 +59,12 @@
 
 ## HMI
 
+### [How the Wiki Generation Works (Internal)](How-the-Wiki-Generation-Works-(Internal))
+
+4.0 KB
+
+---
+
 ### [How to build a HMI Equipment module](How-to-build-a-HMI-Equipment-module)
 
 1.9 KB
@@ -96,7 +102,7 @@
 
 <div style="margin-top: 48px; padding-top: 24px; border-top: 2px solid #e1e5e9; text-align: center; color: #8b949e;">
   <p style="margin: 0; font-size: 14px;">
-    <em>Generated: 15-10-2025 13:58 UTC +02:00</em> • 
+    <em>Generated: 16-10-2025 08:48 UTC +02:00</em> • 
     <a href="https://github.com/Gain-Automation-Technology/Gain-Beckhoff-Library-V2" style="color: #0969da; text-decoration: none;">View Repository</a>
   </p>
 </div>

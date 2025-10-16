@@ -17,6 +17,7 @@ classDiagram
         <<interface>>
         +p_bAlwManualCtrl : bool
         +p_bStaEnable : BOOL
+        +p_eAlarmState : E_Alarm_Severity
         +p_itfAlarmCollector : ITF_AlarmCollector
     }
 
@@ -54,9 +55,22 @@ PROPERTY p_bStaEnable : BOOL
 </details>
 
 <details>
+<summary><strong>p_eAlarmState</strong></summary>
+
+Highest active alarm state
+
+```st
+PROPERTY p_eAlarmState : E_Alarm_Severity
+```
+
+**Access:** Read
+
+</details>
+
+<details>
 <summary><strong>p_itfAlarmCollector</strong></summary>
 
-Status of the Alarm Collector
+Get/Set configuration
 
 ```st
 PROPERTY p_itfAlarmCollector : ITF_AlarmCollector

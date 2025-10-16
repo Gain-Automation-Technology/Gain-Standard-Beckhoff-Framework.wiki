@@ -17,7 +17,6 @@ Source: [GBL/POUs/5_Auxiliary/StackLight/FB_StackLights.TcPOU](https://github.co
 ```mermaid
 classDiagram
     class FB_StackLights {
-        +i_stConfig: ST_StackLightsWithHorn_Config
         +i_bCmdHornOn_Continuous: BOOL
         +i_bCmdHornOn_Flashing: BOOL
         +i_bCmdRedLightOn_Continuous: BOOL
@@ -32,30 +31,34 @@ classDiagram
         +i_bCmdWhiteLightOn_Flashing: BOOL
         +m_Main()
         +m_AddHmi(): BOOL
-        +p_rstConfig
+        +p_itfConfig
     }
 
-    class FB_Base {
+    class FB_BaseExt {
     }
 
-    FB_StackLights --|> FB_Base : extends
+    FB_StackLights --|> FB_BaseExt : extends
+
+    class ITF_StackLights {
+        <<interface>>
+    }
+
+    FB_StackLights ..|> ITF_StackLights : implements
 ```
 
 ## Relationships
 
 ### Inheritance/Extension
 
-- Extends: [FB_Base](FB_Base-%28POU%29-GBL)
+- Extends: [FB_BaseExt](FB_BaseExt-%28POU%29-GBL)
 ### Interfaces/Implements
 
-- Implements: —
-
+- Implements: `ITF_StackLights`
 
 ## Inputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_stConfig` |[ST_StackLightsWithHorn_Config](ST_StackLightsWithHorn_Config-%28DUT%29-GBL)| `` |  |
 | `i_bCmdHornOn_Continuous` |`BOOL`| `` |  |
 | `i_bCmdHornOn_Flashing` |`BOOL`| `` |  |
 | `i_bCmdRedLightOn_Continuous` |`BOOL`| `` |  |
@@ -73,6 +76,10 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
+| `s_itfConfig` |`ITF_StackLight_Config`| `` | Configuration struct as an interface |
+| `s_fbConfig` |`FB_StackLight_Config`| `` |  |
+| `s_itfStatistics` |`ITF_BaseExt_Statistics`| `` | Statistics |
+| `s_fbStatistics` |`FB_BaseExt_Statistics`| `` |  |
 | `s_fbDoHorn` |`FB_DigitalOutput`| `` | Horn |
 | `s_fbDoStackLight_Red` |`FB_DigitalOutput`| `` | Stacklight; Red light |
 | `s_fbDoStackLight_Orange` |`FB_DigitalOutput`| `` | Stacklight; Orange/Yellow/Amber light |
@@ -82,6 +89,23 @@ classDiagram
 
 
 ## Methods
+
+<details>
+<summary><strong>_m_InitInterfaces</strong> → BOOL;</summary>
+
+Module initialization, set config interface.
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_itfConfig` | `ITF_BaseExt_Config` | INPUT |  |
+| `i_itfStatistics` | `ITF_BaseExt_Statistics` | INPUT |  |
+
+#### Returns
+**BOOL;**
+
+</details>
 
 <details>
 <summary><strong>_m_Logic</strong></summary>
@@ -108,10 +132,10 @@ Main method of the FB
 ## Properties
 
 <details>
-<summary><strong>p_rstConfig</strong></summary>
+<summary><strong>p_itfConfig</strong></summary>
 
 ```st
-PROPERTY p_rstConfig : REFERENCE TO ST_StackLightsWithHorn_Config
+PROPERTY p_itfConfig
 ```
 
 </details>

@@ -7,8 +7,6 @@ Source: [GBL/POUs/5_Auxiliary/IO/DigitalOutput/FB_DigitalOutput.TcPOU](https://g
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
 - [Locals](#locals)
 - [Methods](#methods)
 - [Properties](#properties)
@@ -18,64 +16,66 @@ Source: [GBL/POUs/5_Auxiliary/IO/DigitalOutput/FB_DigitalOutput.TcPOU](https://g
 ```mermaid
 classDiagram
     class FB_DigitalOutput {
-        +i_stConfig: ST_DigitalOutput_Config
-        +i_bReqOutput: BOOL
-        +q_bStaOutput: BOOL
         +m_ForceOff()
         +m_ForceOn()
         +m_Main()
-        +m_SimulationOff()
-        +m_SimulationOn()
         +m_AddHmi(): BOOL
-        +p_bStaValue
-        +p_rstConfig
+        +p_bValue
+        +p_itfConfig
     }
 
-    class FB_Base {
+    class FB_BaseExt {
     }
 
-    FB_DigitalOutput --|> FB_Base : extends
+    FB_DigitalOutput --|> FB_BaseExt : extends
 
-    class ITF_IO_DigitalOutput {
+    class ITF_DigitalOutput {
         <<interface>>
     }
 
-    FB_DigitalOutput ..|> ITF_IO_DigitalOutput : implements
+    FB_DigitalOutput ..|> ITF_DigitalOutput : implements
 ```
 
 ## Relationships
 
 ### Inheritance/Extension
 
-- Extends: [FB_Base](FB_Base-%28POU%29-GBL)
+- Extends: [FB_BaseExt](FB_BaseExt-%28POU%29-GBL)
 ### Interfaces/Implements
 
-- Implements: `ITF_IO_DigitalOutput`
-
-## Inputs
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_stConfig` |[ST_DigitalOutput_Config](ST_DigitalOutput_Config-%28DUT%29-GBL)| `` | Config Interface |
-| `i_bReqOutput` |`BOOL`| `` | requested value for output (can be inverted) |
-
-## Outputs
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `q_bStaOutput` |`BOOL`| `` |  |
+- Implements: `ITF_DigitalOutput`
 
 ## Locals
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `s_bReqOutput` |`BOOL`| `` | requested value for output (can be inverted) |
+| `s_itfConfig` |`ITF_DigitalOutput_Config`| `s_fbConfig` | Configuration struct as an interface |
+| `s_fbConfig` |`FB_DigitalOutput_Config`| `` |  |
+| `s_itfStatistics` |`ITF_BaseExt_Statistics`| `s_fbStatistics` | Statistics |
+| `s_fbStatistics` |`FB_BaseExt_Statistics`| `` |  |
 | `s_bStaForce_On` |`BOOL`| `` | Forcing |
 | `s_bActForce_Value` |`BOOL`| `` |  |
-| `s_bStaSimulation_On` |`BOOL`| `` | Simulation |
+| `s_bReqOutput` |`BOOL`| `` | requested value for output (can be inverted) |
 
 
 ## Methods
+
+<details>
+<summary><strong>_m_InitInterfaces</strong> → BOOL;</summary>
+
+Module initialization, set config interface.
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_itfConfig` | `ITF_BaseExt_Config` | INPUT |  |
+| `i_itfStatistics` | `ITF_BaseExt_Statistics` | INPUT |  |
+
+#### Returns
+**BOOL;**
+
+</details>
 
 <details>
 <summary><strong>m_ForceOff</strong></summary>
@@ -106,38 +106,22 @@ Main method of the FB
 
 </details>
 
-<details>
-<summary><strong>m_SimulationOff</strong></summary>
-
-Method to turn the simulation off.
-Returns TRUE if simulation is turned OFF.
-
-</details>
-
-<details>
-<summary><strong>m_SimulationOn</strong></summary>
-
-Method to turn the simulation on and forces hardware output to FALSE, while the output status is functioning as if the hardware output is NOT forced to false.
-Returns TRUE if simulation is turned ON.
-
-</details>
-
 ## Properties
 
 <details>
-<summary><strong>p_bStaValue</strong></summary>
+<summary><strong>p_bValue</strong></summary>
 
 ```st
-PROPERTY p_bStaValue
+PROPERTY p_bValue
 ```
 
 </details>
 
 <details>
-<summary><strong>p_rstConfig</strong></summary>
+<summary><strong>p_itfConfig</strong></summary>
 
 ```st
-PROPERTY p_rstConfig
+PROPERTY p_itfConfig
 ```
 
 </details>

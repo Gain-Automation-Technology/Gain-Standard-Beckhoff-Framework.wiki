@@ -3,6 +3,8 @@
 ### Subfolders
 - [4 Control Modules-GBL / Motion-GBL / CM Encoder (GBL)](4_Control_Modules-Motion-CM_Encoder-GBL)
 
+- [4 Control Modules-GBL / Motion-GBL / CM Encoder Base (GBL)](4_Control_Modules-Motion-CM_Encoder_Base-GBL)
+
 - [4 Control Modules-GBL / Motion-GBL / CM Servo Base (GBL)](4_Control_Modules-Motion-CM_Servo_Base-GBL)
 
 - [4 Control Modules-GBL / Motion-GBL / CM Servo Virtual (GBL)](4_Control_Modules-Motion-CM_Servo_Virtual-GBL)

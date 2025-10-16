@@ -19,7 +19,6 @@ Source: [GBL/POUs/5_Auxiliary/PackML/FB_PackML.TcPOU](https://github.com/Gain-Au
 classDiagram
     class FB_PackML {
         +i_itfPackML_Parent: ITF_PackML_Parent
-        +i_stAlarmStates: ST_AlarmCollector_ActionStates
         +i_stPackML_Command: ST_PackML_Command
         +q_stStatus: ST_PackML_Status
         +m_AddChild() BOOL
@@ -87,7 +86,6 @@ classDiagram
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
 | `i_itfPackML_Parent` |`ITF_PackML_Parent`| `` | Interface to the parent Omac PackML |
-| `i_stAlarmStates` |[ST_AlarmCollector_ActionStates](ST_AlarmCollector_ActionStates-%28DUT%29-GBL)| `` | Actual collected ActionStates from the AlarmCollector |
 | `i_stPackML_Command` |[ST_PackML_Command](ST_PackML_Command-%28DUT%29-GBL)| `` | Commands from a manager (Unit only) |
 
 ## Outputs
@@ -105,7 +103,7 @@ classDiagram
 | `s_eExtReqMode` |[E_PackML_Mode](E_PackML_Mode-%28DUT%29-GBL)| `` |  |
 | `s_eExtCntrlCmd` |[E_PackML_CntrlCmd](E_PackML_CntrlCmd-%28DUT%29-GBL)| `` |  |
 | `s_stExtCntrlBits` |[ST_PackML_CntrlCmdBits](ST_PackML_CntrlCmdBits-%28DUT%29-GBL)| `` |  |
-| `s_stConfig` |[ST_PackML_Config](ST_PackML_Config-%28DUT%29-GBL)| `` | s_itfStatusManager				: ITF_PackML_StatusManager; |
+| `s_stConfig` |[ST_PackML_Config](ST_PackML_Config-%28DUT%29-GBL)| `` | PackML control |
 | `s_stStatus` |[ST_PackML_Status](ST_PackML_Status-%28DUT%29-GBL)| `` |  |
 | `s_astPackML_ChildrenList` |`ARRAY[1..Param_PackML.c_nMaxNrOfChildrenPerParent] OF ST_PackML_Child`| `` |  |
 | `s_bStaEnabled` |`BOOL`| `` |  |

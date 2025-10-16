@@ -47,3 +47,8 @@ _q_bStaEnabled_ is to indicate that the module is enabled.
 _q_stStaAlarms_CollectedAction_ is the collected state of alarm handlers and child alarm collectors### Function Blocks
 - [FB_CM_Base](FB_CM_Base-(POU)-GBL)
 
+### Subfolders
+- [4 Control Modules-GBL / Base-GBL / Config (GBL)](4_Control_Modules-Base-_Config-GBL)
+
+- [4 Control Modules-GBL / Base-GBL / Statistics (GBL)](4_Control_Modules-Base-_Statistics-GBL)
+

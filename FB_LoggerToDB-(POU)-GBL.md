@@ -7,36 +7,35 @@ Source: [GBL/POUs/5_Auxiliary/Logging/FB_LoggerToDB.TcPOU](https://github.com/Ga
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
 - [Locals](#locals)
 - [Methods](#methods)
+- [Properties](#properties)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class FB_LoggerToDB {
-        +i_nMaxBufferFlushIntervalMs: UINT = 60000
-        +i_sSeperationChars: STRING(5) = ': '
-        +FB_init() BOOL
-        +m_AddBoolParam()
-        +m_AddIntParam()
-        +m_AddRealParam()
-        +m_AddRealParamRound()
-        +m_AddStringParam()
-        +m_AddUIntParam()
-        +m_AddWordParam()
-        +m_InitLogString()
-        +m_LogDirect()
+        +m_AddParam()
+        +m_Finish()
+        +m_InitLog()
         +m_Main()
-        +m_WriteStringToDB()
         +m_AddHmi(): BOOL
+        +p_eSeverityLevel
+        +p_nCfgMaxBufferFlushIntervalMs
+        +p_sCfgSeperationChars
     }
 
     class FB_Base {
     }
 
     FB_LoggerToDB --|> FB_Base : extends
+
+    class ITF_FB_LogWriter {
+        <<interface>>
+    }
+
+    FB_LoggerToDB ..|> ITF_FB_LogWriter : implements
 ```
 
 ## Relationships
@@ -46,38 +45,32 @@ classDiagram
 - Extends: [FB_Base](FB_Base-%28POU%29-GBL)
 ### Interfaces/Implements
 
-- Implements: —
-
-
-## Inputs
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_nMaxBufferFlushIntervalMs` |`UINT`| `60000` | [ms] Maximum interval after which buffer is flushed to file. |
-| `i_sSeperationChars` |`STRING(5)`| `&#39;: &#39;` | Select &#39;$t&#39; for tab. |
+- Implements: `ITF_FB_LogWriter`
 
 ## Locals
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `s_bFirstParam` |`BOOL`| `` | used for adding parameters to logstring |
+| `s_bAddSeperator` |`BOOL`| `` | used for adding parameters to logstring |
 | `s_nCycleCnt` |`UDINT`| `` | /Date and time related variables |
 | `s_tonTimeOutHandShake` |`TON`| `` |  |
-| `s_nBufferPointer` |`DWORD`| `` | /Texts and pointers |
-| `s_bBufferA` |`BOOL`| `` |  |
-| `s_sLogString` |`STRING(500)`| `` | filled by methods m_Add&lt;type&gt;Param |
-| `s_sSeperationChars` |`STRING(1)`| `&#39;$09&#39;` | TAB |
+| `s_nBufferPointer` |`DWORD`| `0` | /Texts and pointers |
+| `s_bBufferA` |`BOOL`| `TRUE` |  |
+| `s_sLogString` |`STRING(999)`| `` | filled by methods m_Add&lt;type&gt;Param |
 | `s_anToHmiWriteBufferA` |`ARRAY[0..20000] OF BYTE`| `` | Info to Dataservice |
 | `s_anToHmiWriteBufferB` |`ARRAY[0..20000] OF BYTE`| `` |  |
 | `s_nToHmiBufferToWrite` |`INT`| `` | 0 = Idle, 1 = A, 2=B |
 | `s_nToHmiWriteSize` |`DWORD`| `` |  |
 | `s_nFromHmiBufferWriteDone` |`INT`| `` | 0 =&gt; Idle, 1 =&gt; A done, 2 =&gt; B Done |
+| `s_sSeperationChars` |`STRING(5)`| `&#39;, &#39;` | Select &#39;$t&#39; for tab. |
+| `s_nMaxBufferFlushIntervalMs` |`UINT`| `1000` | [ms] Maximum interval after which buffer is flushed to file. |
+| `s_eSeverityLevel` |[E_LogSeverity](E_LogSeverity-%28DUT%29-GBL)| `` |  |
 
 
 ## Methods
 
 <details>
-<summary><strong>_m_AddParam</strong></summary>
+<summary><strong>m_AddParam</strong></summary>
 
 Method to add parameters to logger.
 Takes parameters name and value as input.
@@ -87,176 +80,13 @@ Returns TRUE when parameters is added.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sParamName` | `STRING(254)` | INPUT |  |
-| `i_sValue` | `STRING(254)` | INPUT |  |
+| `i_sParamName` | `T_MaxString` | INPUT |  |
+| `i_sValue` | `T_MaxString` | INPUT |  |
 
 </details>
 
 <details>
-<summary><strong>FB_init</strong> → BOOL</summary>
-
-FB_init is always implicitly available and is generally called in order to perform the standard initialization (implicit call)
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `bInitRetains` | `BOOL` | INPUT |  |
-| `bInCopyCode` | `BOOL` | INPUT |  |
-
-#### Returns
-**BOOL**
-
-</details>
-
-<details>
-<summary><strong>m_AddBoolParam</strong></summary>
-
-Method to add BOOL parameter to logger.
-Takes parameter name and value as input.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_sParamName` | `STRING` | INPUT |  |
-| `i_bValue` | `BOOL` | INPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_AddIntParam</strong></summary>
-
-Method to add INT parameter to logger.
-Takes parameter name and value as input.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_sParamName` | `STRING` | INPUT |  |
-| `i_nValue` | `LINT` | INPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_AddRealParam</strong></summary>
-
-Method to add REAL parameter to logger.
-Takes parameter name and value as input.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_sParamName` | `STRING` | INPUT |  |
-| `i_fValue` | `LREAL` | INPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_AddRealParamRound</strong></summary>
-
-Method to add rounded REAL parameter to logger.
-Takes parameter name, parameters value and number of decimals parameter has to be rounded to as input.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_sParamName` | `STRING` | INPUT |  |
-| `i_fValue` | `LREAL` | INPUT |  |
-| `i_nNumerOfDecimals` | `INT` | INPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_AddStringParam</strong></summary>
-
-Method to add STRING parameter to logger.
-Takes parameter name and value as input.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_sParamName` | `STRING` | INPUT |  |
-| `i_sValue` | `STRING` | INPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_AddUIntParam</strong></summary>
-
-Method to add UINT parameter to logger.
-Takes parameter name and value as input.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_sParamName` | `STRING` | INPUT |  |
-| `i_nValue` | `ULINT` | INPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_AddWordParam</strong></summary>
-
-Method to add WORD parameter to logger.
-Takes parameter name and value as input.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_sParamName` | `STRING` | INPUT |  |
-| `i_nValue` | `LWORD` | INPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_InitLogString</strong></summary>
-
-Method to add the header to the logger.
-Takes as input the instance name, the method name, function name and a description.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_sInstance` | `STRING(255)` | INPUT |  |
-| `i_sMethode` | `STRING(255)` | INPUT |  |
-| `i_sDescription` | `STRING(255)` | INPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_LogDirect</strong></summary>
-
-Method that logs the message directly, it only writes the header of the logger without parameters.
-As input it takes the severity of the message, the instance name, the method name, function name and a description.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_eSeverity` | `E_LogSeverity` | INPUT |  |
-| `i_sInstance` | `STRING(255)` | INPUT |  |
-| `i_sMethode` | `STRING(255)` | INPUT |  |
-| `i_sDescription` | `STRING(255)` | INPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_Main</strong></summary>
-
-Main method of the FB
-
-</details>
-
-<details>
-<summary><strong>m_WriteStringToDB</strong></summary>
+<summary><strong>m_Finish</strong></summary>
 
 Method to write the log string containing the header and possible parameters. 
 Takes the severity as input.
@@ -267,6 +97,59 @@ Returns TRUE if string is written to DB.
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_eSeverity` | `E_LogSeverity` | INPUT |  |
+
+</details>
+
+<details>
+<summary><strong>m_InitLog</strong></summary>
+
+Method to add the header to the logger.
+Takes as input the instance name, the method name, function name and a description.
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_sPosition` | `T_MaxString` | INPUT |  |
+| `i_sPouName` | `T_MaxString` | INPUT |  |
+| `i_sInstance` | `T_MaxString` | INPUT |  |
+| `i_sDescription` | `T_MaxString` | INPUT |  |
+
+</details>
+
+<details>
+<summary><strong>m_Main</strong></summary>
+
+Main method of the FB
+
+</details>
+
+## Properties
+
+<details>
+<summary><strong>p_eSeverityLevel</strong></summary>
+
+```st
+PROPERTY p_eSeverityLevel
+```
+
+</details>
+
+<details>
+<summary><strong>p_nCfgMaxBufferFlushIntervalMs</strong></summary>
+
+```st
+PROPERTY p_nCfgMaxBufferFlushIntervalMs
+```
+
+</details>
+
+<details>
+<summary><strong>p_sCfgSeperationChars</strong></summary>
+
+```st
+PROPERTY p_sCfgSeperationChars
+```
 
 </details>
 

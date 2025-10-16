@@ -43,3 +43,6 @@ _i_stConfig_ is the link to the configuration data of this light. This data is d
 There are no methods which should be called outside the function itself.### Function Blocks
 - [FB_Light](FB_Light-(POU)-GBL)
 
+### Subfolders
+- [5 Auxiliary-GBL / IO-GBL / Light-GBL / Config (GBL)](5_Auxiliary-IO-Light-_Config-GBL)
+

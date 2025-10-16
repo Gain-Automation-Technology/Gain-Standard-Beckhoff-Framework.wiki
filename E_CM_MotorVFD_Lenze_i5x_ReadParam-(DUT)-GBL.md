@@ -1,6 +1,6 @@
 [Home](Home) · [Data Types](Data-Types) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD_Lenze_i5xx/_DUTs/Sequencers/E_CM_MotorVFD_Lenze_i5x_ReadParam.TcDUT](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD_Lenze_i5xx/_DUTs/Sequencers/E_CM_MotorVFD_Lenze_i5x_ReadParam.TcDUT)
+Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/_DUTs/Sequencers/E_CM_MotorVFD_Lenze_i5x_ReadParam.TcDUT](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/_DUTs/Sequencers/E_CM_MotorVFD_Lenze_i5x_ReadParam.TcDUT)
 
 # E_CM_MotorVFD_Lenze_i5x_ReadParam (ENUM)
 

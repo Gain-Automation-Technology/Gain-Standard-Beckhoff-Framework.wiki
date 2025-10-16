@@ -1,6 +1,6 @@
 [Home](Home) · [Data Types](Data-Types) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol_AnalogPositionFeedback/_DUTs/Sequencers/E_CM_MotorDol_AF_Seq_MoveToPos.TcDUT](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorDol_AnalogPositionFeedback/_DUTs/Sequencers/E_CM_MotorDol_AF_Seq_MoveToPos.TcDUT)
+Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_AnalogPositionFeedback/_DUTs/Sequencers/E_CM_MotorDol_AF_Seq_MoveToPos.TcDUT](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_AnalogPositionFeedback/_DUTs/Sequencers/E_CM_MotorDol_AF_Seq_MoveToPos.TcDUT)
 
 # E_CM_MotorDol_AF_Seq_MoveToPos (ENUM)
 

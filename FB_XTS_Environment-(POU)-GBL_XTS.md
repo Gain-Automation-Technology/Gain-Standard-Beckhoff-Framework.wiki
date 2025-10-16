@@ -21,7 +21,7 @@ classDiagram
         +i_bReqEnable: BOOL = FALSE
         +i_bReqReset: BOOL
         +i_itfAlarmCollector_Parent: ITF_AlarmCollector_Connector
-        +i_rstConfig: REFERENCE TO ST_FB_XTS_Environment_Config
+        +i_stConfig: ST_FB_XTS_Environment_Config
         +q_stStaAlarms_CollectedAction: ST_AlarmCollector_ActionStates
         +m_DetectAllPositionsMovers() BOOL
         +m_Main()
@@ -56,7 +56,7 @@ classDiagram
 | `i_bReqEnable` |`BOOL`| `FALSE` | Request to enable the module. When not enabled then all actions and alarms are disabled. |
 | `i_bReqReset` |`BOOL`| `` | Request reset of all alarms. |
 | `i_itfAlarmCollector_Parent` |`ITF_AlarmCollector_Connector`| `` | Interface of the parent alarm collector |
-| `i_rstConfig` |`REFERENCE TO ST_FB_XTS_Environment_Config`| `` | Reference to configuration/settings of CM_Encoder |
+| `i_stConfig` |[ST_FB_XTS_Environment_Config](ST_FB_XTS_Environment_Config-%28DUT%29-GBL_XTS)| `` | Reference to configuration/settings of CM_Encoder |
 
 ## Outputs
 
@@ -80,6 +80,7 @@ classDiagram
 | `s_arrDeviceInfoModule` |`ARRAY[0..s_nMaxNrOfModules] OF UDINT`| `` | device info of XTS module from COE update |
 | `s_arrDiagDataModule` |`ARRAY[0..s_nMaxNrOfModules] OF ST_AT2xxxDiagData`| `` | device info of XTS module from COE update |
 | `s_bStaError` |`BOOL`| `` | Local variables |
+| `s_bEnvironmentReady` |`BOOL`| `` |  |
 | `s_nNrOfModules` |`DINT`| `` |  |
 | `s_fTrackLenght` |`LREAL`| `` |  |
 | `s_nModuleLoop` |`UINT`| `` |  |
@@ -176,6 +177,15 @@ PROPERTY p_bStaIsInitialized
 
 ```st
 PROPERTY p_fStaTrackLenght : = &#39;call&#39;}
+```
+
+</details>
+
+<details>
+<summary><strong>p_itfSourceInfo</strong></summary>
+
+```st
+PROPERTY p_itfSourceInfo
 ```
 
 </details>
