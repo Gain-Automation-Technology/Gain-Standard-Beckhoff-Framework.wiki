@@ -25,21 +25,6 @@ _No libraries depend on this library._
 
 ---
 
-## �📂 File Structure
-
-```
-GBL_Camming/
-├── POUs/
-│   ├── 📄 CM_Servo_CammingAddon
-│   ├── 📄 FB_CalcMasterPosFromCamTable
-│   ├── 📄 FB_CamTableCalcMasterPosition
-├── DUTs/
-│   ├── 📄 E_CalcMasterPos
-└── GVLs/
-```
-
----
-
 ## 🔧 POUs (Program Organization Units)
 
 ### Function Blocks (FB)

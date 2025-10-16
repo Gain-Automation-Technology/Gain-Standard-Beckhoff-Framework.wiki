@@ -31,33 +31,6 @@ _No libraries depend on this library._
 
 ---
 
-## �📂 File Structure
-
-```
-GBL_XTS/
-├── POUs/
-│   ├── 📄 CM_MotionGroup_Base
-│   ├── 📄 CM_Servo_CaAddon
-│   ├── 📄 CM_XTS_Mover
-│   ├── 📄 FB_XTS_Environment
-│   ├── 📄 FB_XTS_Manager
-│   ├── 📄 FB_XTS_Station_Base
-├── DUTs/
-│   ├── 📄 E_CM_MotionGroup_Base_Seq_Base
-│   ├── 📄 E_CM_XTS_Mover_Status
-│   ├── 📄 E_FB_XTS_Environment_Seq_Base
-│   ├── 📄 E_FB_XTS_Environment_Seq_Main
-│   ├── 📄 E_XTS_MoverToPosition_Seq
-│   ├── 📄 E_XTS_StationStatus
-│   ├── 📄 ST_CM_MotionGroup_Base_Config
-│   ├── 📄 ST_FB_XTS_Environment_Config
-│   ├── 📄 ST_FB_XTS_Station_Base_Config
-└── GVLs/
-    ├── 📄 Param_XTS
-```
-
----
-
 ## 🔧 POUs (Program Organization Units)
 
 ### Function Blocks (FB)

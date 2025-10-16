@@ -34,43 +34,6 @@ _No libraries depend on this library._
 
 ---
 
-## �📂 File Structure
-
-```
-GBL_HMI/
-├── POUs/
-│   ├── 📄 FB_HMI_MachineControlsManager_StartStopMode
-│   ├── 📄 FB_HmiButton
-│   ├── 📄 FB_HmiLed
-│   ├── 📄 HMI_CM_MotorDol
-│   ├── 📄 HMI_CM_MotorDol_AF
-│   ├── 📄 HMI_CM_ServoAX8000
-│   ├── 📄 HMI_CM_Valve
-├── DUTs/
-│   ├── 📄 E_Hmi_ButtonType
-│   ├── 📄 E_HMI_CM_Servo_MoveAbsMode_Direction
-│   ├── 📄 E_HMI_CM_Servo_Seq_Buttons
-│   ├── 📄 E_Hmi_Color
-│   ├── 📄 ST_FromHmi
-│   ├── 📄 ST_Hmi_Button
-│   ├── 📄 ST_HMI_CM_MotorDol_AF_Parameters
-│   ├── 📄 ST_HMI_CM_MotorDol_AF_Values
-│   ├── 📄 ST_HMI_CM_Servo_Parameters
-│   ├── 📄 ST_HMI_CM_Servo_Values
-│   ├── 📄 ST_Hmi_Led
-│   ├── 📄 ST_HmiLedStatus
-│   ├── 📄 ST_Parameter_DINT_Hmi
-│   ├── 📄 ST_Parameter_INT_Hmi
-│   ├── 📄 ST_Parameter_LREAL_Hmi
-│   ├── 📄 ST_Parameter_REAL_Hmi
-│   ├── 📄 ST_Parameter_UDINT_Hmi
-│   ├── 📄 ST_ToHmi
-└── GVLs/
-    ├── 📄 Param_GBL_AlarmHmi
-```
-
----
-
 ## 🔧 POUs (Program Organization Units)
 
 ### Function Blocks (FB)

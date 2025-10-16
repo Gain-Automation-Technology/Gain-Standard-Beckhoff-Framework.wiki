@@ -24,18 +24,6 @@ _No libraries depend on this library._
 
 ---
 
-## �📂 File Structure
-
-```
-GBL_FlyingSaw/
-├── POUs/
-│   ├── 📄 CM_Servo_FlyingSawAddon
-├── DUTs/
-└── GVLs/
-```
-
----
-
 ## 🔧 POUs (Program Organization Units)
 
 ### Function Blocks (FB)
