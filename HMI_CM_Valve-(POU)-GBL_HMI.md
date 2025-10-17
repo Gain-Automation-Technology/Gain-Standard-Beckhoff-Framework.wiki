@@ -1,74 +1,42 @@
-
-<div style="margin-bottom: 12px;">
-	<a href="../" style="text-decoration:none;">⬅️ Back to GBL_HMI Library</a>
-</div>
-
-# HMI_CM_Valve (FUNCTION_BLOCK)
-
 [Home](Home) · [POUs](POUs) · [GBL_HMI](GBL_HMI-library)
 
 Source: [GBL_HMI/POUs/4_Control_Modules/HMI_CM_Valve/HMI_CM_Valve.TcPOU](https://github.com/Gain-Automation-Technology/GBL_HMI/blob/main/GBL_HMI/POUs/4_Control_Modules/HMI_CM_Valve/HMI_CM_Valve.TcPOU)
 
+# HMI_CM_Valve (FUNCTION_BLOCK)
 
-## Contents
+## Declaration
 
-- [Class Diagram](#class-diagram)
-- [Total Members Overview](#total-members-overview)
-- [Methods](#methods)
-
-## Class Diagram
-
-```mermaid
-classDiagram
-    class HMI_CM_Valve {
-        +m_HmiControl()
-        +m_HmiUpdateStates()
-    }
-
-    class FB_HMI_Base {
-    }
-
-    HMI_CM_Valve --|> FB_HMI_Base : extends
+```st
+FUNCTION_BLOCK HMI_CM_Valve EXTENDS FB_HMI_Base
+VAR_INPUT
+END_VAR
+VAR_OUTPUT
+END_VAR
+VAR
+	s_itfCM_Valve			: ITF_CM_Valve; // Upgraded Interface from Control module
+// Hmi objects 
+	// Hmi buttons
+	s_fbBtnOn				: FB_HmiButton;		// HMI button ON
+	s_fbBtnOff				: FB_HmiButton;		// HMI button OFF
+	// Hmi leds
+	s_fbLedOn				: FB_HmiLed;		// HMI Led ON
+	s_fbLedOff				: FB_HmiLed;		// HMI Led OFF
+END_VAR
 ```
 
+## Locals
 
-## Total Members Overview
-
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| HMI_CM_Valve | m_HmiControl | Method | Hmi control |
-| HMI_CM_Valve | m_HmiUpdateStates | Method | Hmi update states |
-
-## Relationships
-
-### Inheritance/Extension
-
-- Extends: `FB_HMI_Base`
-### Interfaces/Implements
-
-- Implements: —
-
-
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `s_itfCM_Valve` | `ITF_CM_Valve` | `` | Upgraded Interface from Control module |
+| `s_fbBtnOn` | `FB_HmiButton` | `` | HMI button ON |
+| `s_fbBtnOff` | `FB_HmiButton` | `` | HMI button OFF |
+| `s_fbLedOn` | `FB_HmiLed` | `` | HMI Led ON |
+| `s_fbLedOff` | `FB_HmiLed` | `` | HMI Led OFF |
 
 ## Methods
 
-<details>
-<summary><strong>m_HmiControl</strong></summary>
-
-Hmi control
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_bAlwControl` | `BOOL` | INPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_HmiUpdateStates</strong></summary>
-
-Hmi update states
-
-</details>
-
+| Name | Returns |
+| ---- | ------- |
+| `m_HmiControl` | `` |
+| `m_HmiUpdateStates` | `` |

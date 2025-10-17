@@ -1,77 +1,46 @@
-
-<div style="margin-bottom: 12px;">
-	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
-</div>
-
-# FB_AlarmHandler_Config (FUNCTION_BLOCK)
-
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/1_Management_Layer/AlarmManagement/AlarmHandler/_DUTs/FB_AlarmHandler_Config.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/1_Management_Layer/AlarmManagement/AlarmHandler/_DUTs/FB_AlarmHandler_Config.TcPOU)
 
+# FB_AlarmHandler_Config (FUNCTION_BLOCK)
 
-## Contents
+## Description
 
-- [Class Diagram](#class-diagram)
-- [Total Members Overview](#total-members-overview)
+Configuration for an alarm handler
 
-## Class Diagram
+## Declaration
 
-```mermaid
-classDiagram
-    class FB_AlarmHandler_Config {
-        +m_Main() : FB_Base
-        +p_bCfgAutoReset
-        +p_bCfgEnable
-        +p_eCfgSeverity
-        +p_nCfgId
-        +p_stCfgEventEntry
-        +p_tmCfgDelay
-        +p_sInstancePath : FB_Base
-    }
-
-    class FB_Base {
-    }
-
-    FB_AlarmHandler_Config --|> FB_Base : extends
-
-    class ITF_AlarmHandler_Config {
-        <<interface>>
-    }
-
-    FB_AlarmHandler_Config ..|> ITF_AlarmHandler_Config : implements
+```st
+(* Configuration for an alarm handler *)
+FUNCTION_BLOCK FB_AlarmHandler_Config EXTENDS FB_Base  IMPLEMENTS ITF_AlarmHandler_Config
+VAR
+	s_bCfgEnable			: BOOL := TRUE;		// Enable of the alarm
+	s_tmCfgDelay			: TIME := T#0MS;	// Alarm delay time (T#s)
+	s_eCfgSeverity			: E_Alarm_Severity := E_Alarm_Severity.None;	// Alarm serverity.
+	s_bCfgAutoReset			: BOOL := FALSE;	// Alarm will reset itself when CmdRaise is inactive
+	s_stCfgEventEntry		: TcEventEntry := TC_EVENTS.GBL_TcAlarm.Event;		// Optional. Event entry
+	s_nCfgId				: LINT := 0;		// Optional ID for other Hmi's than Twincat
+END_VAR
 ```
 
+## Locals
 
-## Total Members Overview
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `s_bCfgEnable` | `BOOL` | `TRUE` | Enable of the alarm |
+| `s_tmCfgDelay` | `TIME` | `T#0MS` | Alarm delay time (T#s) |
+| `s_eCfgSeverity` | [E_Alarm_Severity](E_Alarm_Severity-%28DUT%29-GBL) | `E_Alarm_Severity.None` | Alarm serverity. |
+| `s_bCfgAutoReset` | `BOOL` | `FALSE` | Alarm will reset itself when CmdRaise is inactive |
+| `s_stCfgEventEntry` | `TcEventEntry` | `TC_EVENTS.GBL_TcAlarm.Event` | Optional. Event entry |
+| `s_nCfgId` | `LINT` | `0` | Optional ID for other Hmi's than Twincat |
 
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| FB_AlarmHandler_Config | p_bCfgAutoReset | Property |  |
-| FB_AlarmHandler_Config | p_bCfgEnable | Property |  |
-| FB_AlarmHandler_Config | p_eCfgSeverity | Property |  |
-| FB_AlarmHandler_Config | p_nCfgId | Property |  |
-| FB_AlarmHandler_Config | p_stCfgEventEntry | Property |  |
-| FB_AlarmHandler_Config | p_tmCfgDelay | Property |  |
-| FB_Base | m_Main | Method | Main method of the FB |
-| FB_Base | p_sInstancePath | Property |  |
+## Properties
 
-## Relationships
-
-### Inheritance/Extension
-
-- Extends: [FB_Base](FB_Base-%28POU%29-GBL)
-### Interfaces/Implements
-
-- Implements: `ITF_AlarmHandler_Config`
-
-
-## Methods
-
-<details>
-<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
-
-Main method of the FB
-
-</details>
-
+| Name | Type |
+| ---- | ---- |
+| `p_bCfgAutoReset` | `` |
+| `p_bCfgEnable` | `` |
+| `p_eCfgSeverity` | `= 'call'}` |
+| `p_nCfgId` | `` |
+| `p_stCfgEventEntry` | `` |
+| `p_tmCfgDelay` | `` |

@@ -1,52 +1,29 @@
-
-<div style="margin-bottom: 12px;">
-	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
-</div>
-
-# FB_EtherCat_NetworkStatus_Config (FUNCTION_BLOCK)
-
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Ethercat/EtherCat_NetworkStatus/DUTs/FB_EtherCat_NetworkStatus_Config.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Ethercat/EtherCat_NetworkStatus/DUTs/FB_EtherCat_NetworkStatus_Config.TcPOU)
 
+# FB_EtherCat_NetworkStatus_Config (FUNCTION_BLOCK)
 
-## Contents
+## Declaration
 
-- [Class Diagram](#class-diagram)
-- [Total Members Overview](#total-members-overview)
-
-## Class Diagram
-
-```mermaid
-classDiagram
-    class FB_EtherCat_NetworkStatus_Config {
-        +p_aitfCfgAlmECatSlaveDiag
-        +p_itfCfgAlmECatMaster
-    }
-
-    class ITF_EtherCat_NetworkStatus_Config {
-        <<interface>>
-    }
-
-    FB_EtherCat_NetworkStatus_Config ..|> ITF_EtherCat_NetworkStatus_Config : implements
+```st
+FUNCTION_BLOCK FB_EtherCat_NetworkStatus_Config IMPLEMENTS ITF_EtherCat_NetworkStatus_Config
+VAR
+	s_aitfCfgAlmECatSlaveDiag	: ARRAY[0..3] OF ITF_AlarmHandler_Config;
+	s_itfCfgAlmECatMaster		: ITF_AlarmHandler_Config;
+END_VAR
 ```
 
+## Locals
 
-## Total Members Overview
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `s_aitfCfgAlmECatSlaveDiag` | `ARRAY[0..3] OF ITF_AlarmHandler_Config` | `` |  |
+| `s_itfCfgAlmECatMaster` | `ITF_AlarmHandler_Config` | `` |  |
 
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| FB_EtherCat_NetworkStatus_Config | p_aitfCfgAlmECatSlaveDiag | Property |  |
-| FB_EtherCat_NetworkStatus_Config | p_itfCfgAlmECatMaster | Property |  |
+## Properties
 
-## Relationships
-
-### Inheritance/Extension
-
-- Extends: —
-
-### Interfaces/Implements
-
-- Implements: `ITF_EtherCat_NetworkStatus_Config`
-
-
+| Name | Type |
+| ---- | ---- |
+| `p_aitfCfgAlmECatSlaveDiag` | `ARRAY[0..3] OF ITF_AlarmHandler_Config` |
+| `p_itfCfgAlmECatMaster` | `ITF_AlarmHandler_Config` |

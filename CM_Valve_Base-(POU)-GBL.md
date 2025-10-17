@@ -1,126 +1,93 @@
-
-<div style="margin-bottom: 12px;">
-	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
-</div>
-
-# CM_Valve_Base (FUNCTION_BLOCK)
-
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve_Base/CM_Valve_Base.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Valve/CM_Valve_Base/CM_Valve_Base.TcPOU)
 
+# CM_Valve_Base (FUNCTION_BLOCK)
 
-## Contents
+## Description
 
-- [Class Diagram](#class-diagram)
-- [Total Members Overview](#total-members-overview)
-- [Methods](#methods)
+CM_Valve is used for controlling a Valve. This can be a single valve as wel as bistable valve.
+Several config bits are used to configure the valve and the 2 feedbacksignals.
+If the feedbacksignals are configured as FALSE, feedbacksignals are simulated trough a timer.
+2 corresponding inputs and 2 corresponding outputs are defined in the code.
+These 2 inputs and 2 outputs has to be linked to be able to use them.
 
-## Class Diagram
+## Declaration
 
-```mermaid
-classDiagram
-    class CM_Valve_Base {
-        +m_Off()
-        +m_On()
-        +m_Release()
-        +m_AddHmi() : FB_CM_Base
-        +m_Main() : FB_CM_Base
-        +p_bStaPosOff
-        +p_bStaPosOn
-        +p_bStaPosReleased
-        +p_bAlwManualCtrl : FB_CM_Base
-        +p_bStaEnable : FB_CM_Base
-        +p_eAlarmState : FB_CM_Base
-        +p_itfAlarmCollector : FB_CM_Base
-        +p_sInstancePath : FB_Base
-    }
+```st
+(* 
+CM_Valve is used for controlling a Valve. This can be a single valve as wel as bistable valve.
+Several config bits are used to configure the valve and the 2 feedbacksignals.
+If the feedbacksignals are configured as FALSE, feedbacksignals are simulated trough a timer.
 
-    class FB_CM_Base {
-    }
+2 corresponding inputs and 2 corresponding outputs are defined in the code.
+These 2 inputs and 2 outputs has to be linked to be able to use them.
+*)
+FUNCTION_BLOCK ABSTRACT CM_Valve_Base EXTENDS FB_CM_Base IMPLEMENTS ITF_CM_Valve_Base
+VAR
+// Config
+	s_itfConfig_Base				: ITF_CM_Valve_Base_Config := s_fbConfig_Base;	// Configuration struct as an interface
+	{attribute 'hide'}
+	s_fbConfig_Base					: FB_CM_Valve_Base_Config; 
 
-    CM_Valve_Base --|> FB_CM_Base : extends
-
-    class ITF_CM_Valve_Base {
-        <<interface>>
-    }
-
-    CM_Valve_Base ..|> ITF_CM_Valve_Base : implements
+// Statistics
+	s_itfStatistics_Base			: ITF_CM_Valve_Base_Statistics := s_fbStatistics_Base;
+	{attribute 'hide'}
+	s_fbStatistics_Base				: FB_CM_Valve_Base_Statistics; 
+	
+// Statuses
+	s_bStaOn						: BOOL;	// Valve in ON position
+	s_bStaOff						: BOOL;	// Valve in OFF position
+	s_bStaReleased					: BOOL;	// Valve in released/unknown position
+	
+// Commands
+	s_bCmdOn						: BOOL;	// Command to go to ON position
+	s_bCmdOff						: BOOL;	// Command to go to OFF position
+	
+	s_bCmdOutput_On					: BOOL; // Command to set the output to ON state
+	s_bCmdOutput_Off				: BOOL; // Command to set the output to OFF state
+	
+// Timers
+	s_tonBiStableDelayOn			: TON; // Timer for bi stable output delay ON
+	s_tonBiStableDelayOff			: TON; // Timer for bi stable output delay OFF
+END_VAR
 ```
 
+## Locals
 
-## Total Members Overview
-
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| CM_Valve_Base | m_Off | Method | Switch the valve off.  Returns TRUE if Valvue is in OFF position |
-| CM_Valve_Base | m_On | Method | Switch the valve on.  Returns TRUE IF Valvue is in ON position. |
-| CM_Valve_Base | m_Release | Method | Release the valve, the commands s_bCmdOn and s_bCmdOff will both be set to FALSE.   Returns TRUE if valve is in released or unknown position |
-| CM_Valve_Base | p_bStaPosOff | Property |  |
-| CM_Valve_Base | p_bStaPosOn | Property |  |
-| CM_Valve_Base | p_bStaPosReleased | Property |  |
-| FB_CM_Base | m_AddHmi | Method | Method to add HMI. Returns TRUE if HMI is added. |
-| FB_CM_Base | m_Main | Method | Main method of the FB |
-| FB_CM_Base | p_bAlwManualCtrl | Property |  |
-| FB_CM_Base | p_bStaEnable | Property |  |
-| FB_CM_Base | p_eAlarmState | Property |  |
-| FB_CM_Base | p_itfAlarmCollector | Property |  |
-| FB_Base | p_sInstancePath | Property |  |
-
-## Relationships
-
-### Inheritance/Extension
-
-- Extends: [FB_CM_Base](FB_CM_Base-%28POU%29-GBL)
-### Interfaces/Implements
-
-- Implements: `ITF_CM_Valve_Base`
-
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `s_itfConfig_Base` | `ITF_CM_Valve_Base_Config` | `s_fbConfig_Base` | Configuration struct as an interface |
+| `s_fbConfig_Base` | `FB_CM_Valve_Base_Config` | `` |  |
+| `s_itfStatistics_Base` | `ITF_CM_Valve_Base_Statistics` | `s_fbStatistics_Base` | Statistics |
+| `s_fbStatistics_Base` | `FB_CM_Valve_Base_Statistics` | `` |  |
+| `s_bStaOn` | `BOOL` | `` | Valve in ON position |
+| `s_bStaOff` | `BOOL` | `` | Valve in OFF position |
+| `s_bStaReleased` | `BOOL` | `` | Valve in released/unknown position |
+| `s_bCmdOn` | `BOOL` | `` | Command to go to ON position |
+| `s_bCmdOff` | `BOOL` | `` | Command to go to OFF position |
+| `s_bCmdOutput_On` | `BOOL` | `` | Command to set the output to ON state |
+| `s_bCmdOutput_Off` | `BOOL` | `` | Command to set the output to OFF state |
+| `s_tonBiStableDelayOn` | `TON` | `` | Timer for bi stable output delay ON |
+| `s_tonBiStableDelayOff` | `TON` | `` | Timer for bi stable output delay OFF |
 
 ## Methods
 
-<details>
-<summary><strong>m_Off</strong></summary>
+| Name | Returns |
+| ---- | ------- |
+| `_m_Init` | `` |
+| `_m_InitInterfaces` | `BOOL;` |
+| `_m_Logic` | `` |
+| `_m_States` | `` |
+| `_m_Statistics` | `` |
+| `m_Off` | `` |
+| `m_On` | `` |
+| `m_Release` | `` |
 
-Switch the valve off. 
-Returns TRUE if Valvue is in OFF position
+## Properties
 
-</details>
-
-<details>
-<summary><strong>m_On</strong></summary>
-
-Switch the valve on. 
-Returns TRUE IF Valvue is in ON position.
-
-</details>
-
-<details>
-<summary><strong>m_Release</strong></summary>
-
-Release the valve, the commands s_bCmdOn and s_bCmdOff will both be set to FALSE. 
- Returns TRUE if valve is in released or unknown position
-
-</details>
-
-<details>
-<summary><strong>m_AddHmi <em>(inherited from FB_CM_Base)</em></strong></summary>
-
-Method to add HMI.
-Returns TRUE if HMI is added.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_itfHmi` | `ITF_Hmi_Base` | INPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_Main <em>(inherited from FB_CM_Base)</em></strong></summary>
-
-Main method of the FB
-
-</details>
-
+| Name | Type |
+| ---- | ---- |
+| `p_bStaPosOff` | `` |
+| `p_bStaPosOn` | `` |
+| `p_bStaPosReleased` | `` |

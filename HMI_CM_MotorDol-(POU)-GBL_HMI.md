@@ -1,74 +1,50 @@
-
-<div style="margin-bottom: 12px;">
-	<a href="../" style="text-decoration:none;">⬅️ Back to GBL_HMI Library</a>
-</div>
-
-# HMI_CM_MotorDol (FUNCTION_BLOCK)
-
 [Home](Home) · [POUs](POUs) · [GBL_HMI](GBL_HMI-library)
 
 Source: [GBL_HMI/POUs/4_Control_Modules/HMI_CM_MotorDol/HMI_CM_MotorDol.TcPOU](https://github.com/Gain-Automation-Technology/GBL_HMI/blob/main/GBL_HMI/POUs/4_Control_Modules/HMI_CM_MotorDol/HMI_CM_MotorDol.TcPOU)
 
+# HMI_CM_MotorDol (FUNCTION_BLOCK)
 
-## Contents
+## Description
 
-- [Class Diagram](#class-diagram)
-- [Total Members Overview](#total-members-overview)
-- [Methods](#methods)
+This function is used to send HMI requests from the HMI to CM_MotorDol (located in GBL)
 
-## Class Diagram
+## Declaration
 
-```mermaid
-classDiagram
-    class HMI_CM_MotorDol {
-        +m_HmiControl()
-        +m_HmiUpdateStates()
-    }
-
-    class FB_HMI_Base {
-    }
-
-    HMI_CM_MotorDol --|> FB_HMI_Base : extends
+```st
+(* This function is used to send HMI requests from the HMI to CM_MotorDol (located in GBL)
+*)
+FUNCTION_BLOCK HMI_CM_MotorDol EXTENDS FB_HMI_Base
+VAR_INPUT
+END_VAR
+VAR_OUTPUT
+END_VAR
+VAR
+	s_itfCM_MotorDol		: ITF_CM_MotorDol; // Upgraded Interface from Control module
+// Hmi objects 
+	// Hmi buttons
+	s_fbBtnStartFwd			: FB_HmiButton;		// HMI button to start the motor in forward direction.
+	s_fbBtnStartRev			: FB_HmiButton;		// HMI button to start the motor in reverse direction.
+	s_fbBtnStop				: FB_HmiButton;		// HMI button to stop the motor	
+	s_fbBtnStatisticsReset	: FB_HmiButton;		// HMI button to reset all statistic data	
+	// Hmi leds
+	s_fbLedRun				: FB_HmiLed;		// HMI Led run
+END_VAR
 ```
 
+## Locals
 
-## Total Members Overview
-
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| HMI_CM_MotorDol | m_HmiControl | Method | Hmi control |
-| HMI_CM_MotorDol | m_HmiUpdateStates | Method | Hmi update states |
-
-## Relationships
-
-### Inheritance/Extension
-
-- Extends: `FB_HMI_Base`
-### Interfaces/Implements
-
-- Implements: —
-
-
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `s_itfCM_MotorDol` | `ITF_CM_MotorDol` | `` | Upgraded Interface from Control module |
+| `s_fbBtnStartFwd` | `FB_HmiButton` | `` | HMI button to start the motor in forward direction. |
+| `s_fbBtnStartRev` | `FB_HmiButton` | `` | HMI button to start the motor in reverse direction. |
+| `s_fbBtnStop` | `FB_HmiButton` | `` | HMI button to stop the motor |
+| `s_fbBtnStatisticsReset` | `FB_HmiButton` | `` | HMI button to reset all statistic data |
+| `s_fbLedRun` | `FB_HmiLed` | `` | HMI Led run |
 
 ## Methods
 
-<details>
-<summary><strong>m_HmiControl</strong></summary>
-
-Hmi control
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_bAlwControl` | `BOOL` | INPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_HmiUpdateStates</strong></summary>
-
-Hmi update states
-
-</details>
-
+| Name | Returns |
+| ---- | ------- |
+| `m_HmiControl` | `` |
+| `m_HmiUpdateStates` | `` |

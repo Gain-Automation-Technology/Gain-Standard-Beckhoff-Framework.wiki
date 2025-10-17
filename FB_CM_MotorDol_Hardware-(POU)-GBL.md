@@ -1,77 +1,42 @@
-
-<div style="margin-bottom: 12px;">
-	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
-</div>
-
-# FB_CM_MotorDol_Hardware (FUNCTION_BLOCK)
-
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Hardware/FB_CM_MotorDol_Hardware.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Hardware/FB_CM_MotorDol_Hardware.TcPOU)
 
+# FB_CM_MotorDol_Hardware (FUNCTION_BLOCK)
 
-## Contents
+## Declaration
 
-- [Class Diagram](#class-diagram)
-- [Total Members Overview](#total-members-overview)
-
-## Class Diagram
-
-```mermaid
-classDiagram
-    class FB_CM_MotorDol_Hardware {
-        +m_Main() : FB_Base
-        +p_itfFbForward
-        +p_itfFbReverse
-        +p_itfForward
-        +p_itfReverse
-        +p_itfStart
-        +p_itfThThermOk
-        +p_sInstancePath : FB_Base
-    }
-
-    class FB_Base {
-    }
-
-    FB_CM_MotorDol_Hardware --|> FB_Base : extends
-
-    class ITF_CM_MotorDol_Hardware {
-        <<interface>>
-    }
-
-    FB_CM_MotorDol_Hardware ..|> ITF_CM_MotorDol_Hardware : implements
+```st
+FUNCTION_BLOCK FB_CM_MotorDol_Hardware EXTENDS FB_Base IMPLEMENTS ITF_CM_MotorDol_Hardware
+VAR
+    s_fbThThermOk 						: FB_DigitalInput;
+    s_fbFbForward 						: FB_DigitalInput;
+    s_fbFbReverse 						: FB_DigitalInput;
+                                                          
+    s_fbStart 							: FB_DigitalOutput;
+    s_fbForward 						: FB_DigitalOutput;
+    s_fbReverse 						: FB_DigitalOutput;
+END_VAR
 ```
 
+## Locals
 
-## Total Members Overview
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `s_fbThThermOk` | `FB_DigitalInput` | `` |  |
+| `s_fbFbForward` | `FB_DigitalInput` | `` |  |
+| `s_fbFbReverse` | `FB_DigitalInput` | `` |  |
+| `s_fbStart` | `FB_DigitalOutput` | `` |  |
+| `s_fbForward` | `FB_DigitalOutput` | `` |  |
+| `s_fbReverse` | `FB_DigitalOutput` | `` |  |
 
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| FB_CM_MotorDol_Hardware | p_itfFbForward | Property |  |
-| FB_CM_MotorDol_Hardware | p_itfFbReverse | Property |  |
-| FB_CM_MotorDol_Hardware | p_itfForward | Property |  |
-| FB_CM_MotorDol_Hardware | p_itfReverse | Property |  |
-| FB_CM_MotorDol_Hardware | p_itfStart | Property |  |
-| FB_CM_MotorDol_Hardware | p_itfThThermOk | Property |  |
-| FB_Base | m_Main | Method | Main method of the FB |
-| FB_Base | p_sInstancePath | Property |  |
+## Properties
 
-## Relationships
-
-### Inheritance/Extension
-
-- Extends: [FB_Base](FB_Base-%28POU%29-GBL)
-### Interfaces/Implements
-
-- Implements: `ITF_CM_MotorDol_Hardware`
-
-
-## Methods
-
-<details>
-<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
-
-Main method of the FB
-
-</details>
-
+| Name | Type |
+| ---- | ---- |
+| `p_itfFbForward` | `` |
+| `p_itfFbReverse` | `` |
+| `p_itfForward` | `` |
+| `p_itfReverse` | `` |
+| `p_itfStart` | `` |
+| `p_itfThThermOk` | `` |

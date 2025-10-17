@@ -1,98 +1,73 @@
-
-<div style="margin-bottom: 12px;">
-	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
-</div>
-
-# FB_AnalogOutput (FUNCTION_BLOCK)
-
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/IO/AnalogOutput/FB_AnalogOutput.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/IO/AnalogOutput/FB_AnalogOutput.TcPOU)
 
+# FB_AnalogOutput (FUNCTION_BLOCK)
 
-## Contents
+## Description
 
-- [Class Diagram](#class-diagram)
-- [Total Members Overview](#total-members-overview)
-- [Methods](#methods)
+This functionblock writes an analog output
+The Function scales engineering value to the raw output value according to the output configuration (ST_AnalogOutput_Config). 
+It also gives the possibility to locally force the analog output.
 
-## Class Diagram
+## Declaration
 
-```mermaid
-classDiagram
-    class FB_AnalogOutput {
-        +m_ForceOff()
-        +m_ForceOn()
-        +m_Main()
-        +p_fStaValueRaw
-        +p_fValue
-        +p_itfConfig
-        +p_sInstancePath : FB_Base
-    }
+```st
+(* This functionblock writes an analog output
 
-    class FB_BaseExt {
-    }
+The Function scales engineering value to the raw output value according to the output configuration (ST_AnalogOutput_Config). 
+It also gives the possibility to locally force the analog output. *)
+FUNCTION_BLOCK FB_AnalogOutput EXTENDS FB_BaseExt IMPLEMENTS ITF_AnalogOutput
+VAR
+// Config
+	s_itfConfig							: ITF_AnalogOutput_config := s_fbConfig;		// Configuration struct as an interface
+	{attribute 'hide'}
+	s_fbConfig							: FB_AnalogOutput_Config;
 
-    FB_AnalogOutput --|> FB_BaseExt : extends
-
-    class ITF_AnalogOutput {
-        <<interface>>
-    }
-
-    FB_AnalogOutput ..|> ITF_AnalogOutput : implements
+// Statistics
+	s_itfStatistics						: ITF_BaseExt_Statistics := s_fbStatistics;
+	{attribute 'hide'}
+	s_fbStatistics						: FB_BaseExt_Statistics;
+	
+// Local var
+	s_fValue							: LREAL;						// Output data value in engineering units
+	s_fbScaleOutput						: FB_Scale;						// FB for scaling Output
+                        				
+// Forcing	            				
+	s_bStaForce_On						: BOOL;
+	s_fActForce_Value					: LREAL;
+                        				
+// IO                   	
+	Q_nStaValue 				AT %Q*	: INT;							// IO var 
+END_VAR
 ```
 
+## Locals
 
-## Total Members Overview
-
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| FB_AnalogOutput | m_ForceOff | Method | Turn force value off and reset the force value. Returns TRUE if forcing is not turned off. |
-| FB_AnalogOutput | m_ForceOn | Method | Turn force value on and set the value with i_fValue. Returns TRUE if forcing is turned on. |
-| FB_AnalogOutput | m_Main | Method | Main method of the FB |
-| FB_AnalogOutput | p_fStaValueRaw | Property |  |
-| FB_AnalogOutput | p_fValue | Property |  |
-| FB_AnalogOutput | p_itfConfig | Property |  |
-| FB_Base | p_sInstancePath | Property |  |
-
-## Relationships
-
-### Inheritance/Extension
-
-- Extends: [FB_BaseExt](FB_BaseExt-%28POU%29-GBL)
-### Interfaces/Implements
-
-- Implements: `ITF_AnalogOutput`
-
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `s_itfConfig` | `ITF_AnalogOutput_config` | `s_fbConfig` | Configuration struct as an interface |
+| `s_fbConfig` | `FB_AnalogOutput_Config` | `` |  |
+| `s_itfStatistics` | `ITF_BaseExt_Statistics` | `s_fbStatistics` | Statistics |
+| `s_fbStatistics` | `FB_BaseExt_Statistics` | `` |  |
+| `s_fValue` | `LREAL` | `` | Output data value in engineering units |
+| `s_fbScaleOutput` | `FB_Scale` | `` | FB for scaling Output |
+| `s_bStaForce_On` | `BOOL` | `` | Forcing |
+| `s_fActForce_Value` | `LREAL` | `` |  |
 
 ## Methods
 
-<details>
-<summary><strong>m_ForceOff</strong></summary>
+| Name | Returns |
+| ---- | ------- |
+| `_m_InitInterfaces` | `BOOL;` |
+| `m_ForceOff` | `` |
+| `m_ForceOn` | `` |
+| `m_Main` | `` |
 
-Turn force value off and reset the force value.
-Returns TRUE if forcing is not turned off.
+## Properties
 
-</details>
-
-<details>
-<summary><strong>m_ForceOn</strong></summary>
-
-Turn force value on and set the value with i_fValue.
-Returns TRUE if forcing is turned on.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_fValue` | `LREAL` | INPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_Main</strong></summary>
-
-Main method of the FB
-
-</details>
-
+| Name | Type |
+| ---- | ---- |
+| `p_fStaValueRaw` | `` |
+| `p_fValue` | `` |
+| `p_itfConfig` | `` |

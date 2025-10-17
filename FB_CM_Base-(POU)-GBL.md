@@ -1,101 +1,92 @@
-
-<div style="margin-bottom: 12px;">
-	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
-</div>
-
-# FB_CM_Base (FUNCTION_BLOCK)
-
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/4_Control_Modules/Base/FB_CM_Base.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Base/FB_CM_Base.TcPOU)
 
+# FB_CM_Base (FUNCTION_BLOCK)
 
-## Contents
+## Description
 
-- [Class Diagram](#class-diagram)
-- [Total Members Overview](#total-members-overview)
-- [Inputs](#inputs)
-- [Methods](#methods)
+This functionblock is the base for the Control Modules (CM). 
+With this functionblock, the modules and alarms can be enabled. 
+It also gives the possibility to reset the alarms and to allow manual control from a HMI Block. 
+Also, the requested mode of operation for the Control Module is taken as an input. 
+Finally, the function indicates whether the Module is enabled or disabled.
 
-## Class Diagram
+## Declaration
 
-```mermaid
-classDiagram
-    class FB_CM_Base {
-        +m_AddHmi()
-        +m_Main()
-        +p_bAlwManualCtrl
-        +p_bStaEnable
-        +p_eAlarmState
-        +p_itfAlarmCollector
-        +p_sInstancePath : FB_Base
-    }
-
-    class FB_BaseExt {
-    }
-
-    FB_CM_Base --|> FB_BaseExt : extends
-
-    class ITF_CM_Base {
-        <<interface>>
-    }
-
-    FB_CM_Base ..|> ITF_CM_Base : implements
+```st
+(* This functionblock is the base for the Control Modules (CM). 
+With this functionblock, the modules and alarms can be enabled. 
+It also gives the possibility to reset the alarms and to allow manual control from a HMI Block. 
+Also, the requested mode of operation for the Control Module is taken as an input. 
+Finally, the function indicates whether the Module is enabled or disabled. *)
+FUNCTION_BLOCK ABSTRACT FB_CM_Base EXTENDS FB_BaseExt IMPLEMENTS ITF_CM_Base
+VAR_INPUT
+	i_bReqEnable			: BOOL := FALSE;			// Request to enable the module. When not enabled then all actions and alarms are disabled.
+	i_bReqReset				: BOOL;						// Request reset of all alarms.
+	i_bAlwManualCtrl		: BOOL := FALSE;			// Allow manual control from HMI block
+	i_bReqSimulation		: BOOL := FALSE;			// Request simulation, no hardware used/needed
+	i_itfAlarmCollector_Parent		: ITF_AlarmCollector;	// Interface of the parent alarm collector
+END_VAR
+VAR
+	s_bReqResetAlarms		: BOOL;
+	s_bReqSimulation		: BOOL;
+	s_itfHmi				: ITF_Hmi_Base;
+// Config
+	s_itfConfig_CmBase		: ITF_CM_Base_Config := s_fbConfig_CmBase;
+	{attribute 'hide'}
+	s_fbConfig_CmBase		: FB_CM_Base_Config;
+// Statistics
+	s_itfStatistics_CmBase	: ITF_CM_Base_Statistics := s_fbStatistics_CmBase;
+	{attribute 'hide'}
+	s_fbStatistics_CmBase	: FB_CM_Base_Statistics;
+// Alarm control
+	s_fbAlarmCollector		: FB_AlarmCollector;
+END_VAR
 ```
-
-
-## Total Members Overview
-
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| FB_CM_Base | m_AddHmi | Method | Method to add HMI. Returns TRUE if HMI is added. |
-| FB_CM_Base | m_Main | Method | Main method of the FB |
-| FB_CM_Base | p_bAlwManualCtrl | Property |  |
-| FB_CM_Base | p_bStaEnable | Property |  |
-| FB_CM_Base | p_eAlarmState | Property |  |
-| FB_CM_Base | p_itfAlarmCollector | Property |  |
-| FB_Base | p_sInstancePath | Property |  |
-
-## Relationships
-
-### Inheritance/Extension
-
-- Extends: [FB_BaseExt](FB_BaseExt-%28POU%29-GBL)
-### Interfaces/Implements
-
-- Implements: `ITF_CM_Base`
 
 ## Inputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_bReqEnable` |`BOOL`| `FALSE` | Request to enable the module. When not enabled then all actions and alarms are disabled. |
-| `i_bReqReset` |`BOOL`| `` | Request reset of all alarms. |
-| `i_bAlwManualCtrl` |`BOOL`| `FALSE` | Allow manual control from HMI block |
-| `i_bReqSimulation` |`BOOL`| `FALSE` | Request simulation, no hardware used/needed |
-| `i_itfAlarmCollector_Parent` |`ITF_AlarmCollector`| `` | Interface of the parent alarm collector |
+| `i_bReqEnable` | `BOOL` | `FALSE` | Request to enable the module. When not enabled then all actions and alarms are disabled. |
+| `i_bReqReset` | `BOOL` | `` | Request reset of all alarms. |
+| `i_bAlwManualCtrl` | `BOOL` | `FALSE` | Allow manual control from HMI block |
+| `i_bReqSimulation` | `BOOL` | `FALSE` | Request simulation, no hardware used/needed |
+| `i_itfAlarmCollector_Parent` | `ITF_AlarmCollector` | `` | Interface of the parent alarm collector |
 
+## Locals
+
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `s_bReqResetAlarms` | `BOOL` | `` |  |
+| `s_bReqSimulation` | `BOOL` | `` |  |
+| `s_itfHmi` | `ITF_Hmi_Base` | `` |  |
+| `s_itfConfig_CmBase` | `ITF_CM_Base_Config` | `s_fbConfig_CmBase` | Config |
+| `s_fbConfig_CmBase` | `FB_CM_Base_Config` | `` |  |
+| `s_itfStatistics_CmBase` | `ITF_CM_Base_Statistics` | `s_fbStatistics_CmBase` | Statistics |
+| `s_fbStatistics_CmBase` | `FB_CM_Base_Statistics` | `` |  |
+| `s_fbAlarmCollector` | `FB_AlarmCollector` | `` | Alarm control |
 
 ## Methods
 
-<details>
-<summary><strong>m_AddHmi</strong></summary>
+| Name | Returns |
+| ---- | ------- |
+| `_m_Alarms` | `` |
+| `_m_InitInterfaces` | `BOOL;` |
+| `_m_Inputs` | `` |
+| `_m_Logic` | `` |
+| `_m_Outputs` | `` |
+| `_m_States` | `` |
+| `_m_Statistics` | `` |
+| `m_AddHmi` | `` |
+| `m_Main` | `` |
 
-Method to add HMI.
-Returns TRUE if HMI is added.
+## Properties
 
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_itfHmi` | `ITF_Hmi_Base` | INPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_Main</strong></summary>
-
-Main method of the FB
-
-</details>
-
+| Name | Type |
+| ---- | ---- |
+| `p_bAlwManualCtrl` | `` |
+| `p_bStaEnable` | `` |
+| `p_eAlarmState` | `` |
+| `p_itfAlarmCollector` | `` |

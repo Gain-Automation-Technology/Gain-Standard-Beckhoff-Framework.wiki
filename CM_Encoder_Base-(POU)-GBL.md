@@ -1,320 +1,133 @@
-
-<div style="margin-bottom: 12px;">
-	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
-</div>
-
-# CM_Encoder_Base (FUNCTION_BLOCK)
-
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/4_Control_Modules/Motion/CM_Encoder_Base/CM_Encoder_Base.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_Encoder_Base/CM_Encoder_Base.TcPOU)
 
+# CM_Encoder_Base (FUNCTION_BLOCK)
 
-## Contents
+## Description
 
-- [Class Diagram](#class-diagram)
-- [Total Members Overview](#total-members-overview)
-- [Methods](#methods)
+This control module can be used for encoders.
+ The control module takes i_stConfig (REFERENCE TO ST_CM_Servo_Config) as input.
+Here the configuration of the encoder can be set (Reference, alarms, axis type, whether the motor has a broke or not, etc)
+As output it gives the status of the servo (ready or not ready), the actual position, actual speed, actual acceleration, etc.
+This control module also gives the possibility to Read/Write certain parameters, to set or reset the reference, to calibrate the axis, etc.
 
-## Class Diagram
+## Declaration
 
-```mermaid
-classDiagram
-    class CM_Encoder_Base {
-        +m_AddAddOn()
-        +m_CalculateBiasOffset()
-        +m_FastTask()
-        +m_Main()
-        +m_NCReadParam()
-        +m_NCWriteBoolParam()
-        +m_NCWriteParam()
-        +m_ResetCalibration()
-        +m_SetHomed()
-        +m_SetPosition()
-        +m_SetServoCommandError()
-        +m_UpdateAxisState()
-        +m_WritePositionBias()
-        +m_AddHmi() : FB_CM_Base
-        +p_anActiveCamTables
-        +p_astCamtableState
-        +p_bStaHomed
-        +p_bStaReady
-        +p_fStaActAcc
-        +p_fStaActPos
-        +p_fStaActSpeed
-        +p_fStaActTorque
-        +p_fStaModuloActPos
-        +p_nStaModuloActTurns
-        +p_nStaNCErrorCode
-        +p_pIQAxis
-        +p_rstAxisParameterSet
-        +p_rstAxisRef
-        +p_rstAxisStatus
-        +p_stNcToPlc
-        +p_bAlwManualCtrl : FB_CM_Base
-        +p_bStaEnable : FB_CM_Base
-        +p_eAlarmState : FB_CM_Base
-        +p_itfAlarmCollector : FB_CM_Base
-        +p_sInstancePath : FB_Base
-    }
+```st
+(* This control module can be used for encoders.
+ The control module takes i_stConfig (REFERENCE TO ST_CM_Servo_Config) as input.
+Here the configuration of the encoder can be set (Reference, alarms, axis type, whether the motor has a broke or not, etc)
+As output it gives the status of the servo (ready or not ready), the actual position, actual speed, actual acceleration, etc.
+This control module also gives the possibility to Read/Write certain parameters, to set or reset the reference, to calibrate the axis, etc.
+*)
+FUNCTION_BLOCK ABSTRACT CM_Encoder_Base EXTENDS FB_CM_Base IMPLEMENTS ITF_CM_Encoder_Base
+VAR
+	//Axis data
+	IQ_Axis								: AXIS_REF;
+	s_stParameterSet					: ST_AxisParameterSet;
 
-    class FB_CM_Base {
-    }
+	s_bHomed							: BOOL;												//Axis homed 
+	s_fSetReferencePosPrev				: LREAL;											//Previous reference position
+	s_nNCError							: UDINT;											//Actual error of NC
+	
+	//Addons
+	s_aitfAddOn							: ARRAY[1..10] OF ITF_CM_ServoAddOn;				//Coupled addons
+	s_nNrOffAddons						: INT;
+	
+	// Config
+	s_itfConfigEncoder_Base				: ITF_CM_Encoder_Base_Config := s_fbConfigEncoder_Base;	// Configuration struct as an interface
+	{attribute 'hide'}
+	s_fbConfigEncoder_Base				: FB_CM_Encoder_Base_Config;
+	// Statistics
+	s_itfStatisticsEncoder_Base			: ITF_CM_Base_Statistics := s_fbStatisticsEncoder_Base;
+	{attribute 'hide'}
+	s_fbStatisticsEncoder_Base			: FB_CM_Base_Statistics;
 
-    CM_Encoder_Base --|> FB_CM_Base : extends
+// Alarms
+	s_itfAlarmsEncoder_Base			: ITF_CM_Encoder_Base_Alarms := s_fbAlarmsEncoder_Base;
+	{attribute 'hide'}
+	s_fbAlarmsEncoder_Base			: FB_CM_Encoder_Base_Alarms;
 
-    class ITF_CM_Encoder_Base {
-        <<interface>>
-    }
-
-    CM_Encoder_Base ..|> ITF_CM_Encoder_Base : implements
+	//MC functions
+	s_fbReset							: MC_Reset;
+	s_fbSetPosition						: MC_SetPosition;
+	s_fbHome							: MC_Home;
+	s_fbReadParam						: MC_ReadParameter;
+	s_fbReadParamSet					: MC_ReadParameterSet;
+	s_fbWriteParam						: MC_WriteParameter;
+	s_fbWriteBoolParam					: MC_WriteBoolParameter;
+	s_stAxisParam						: ST_AxisParameterSet;
+END_VAR
 ```
 
+## Locals
 
-## Total Members Overview
-
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| CM_Encoder_Base | m_AddAddOn | Method | Add AddOn (I_CM_ServoAddOn) |
-| CM_Encoder_Base | m_CalculateBiasOffset | Method | Calibrate the axis  Returns TRUE when calculation is ready. |
-| CM_Encoder_Base | m_FastTask | Method | Call all the fast task function blocks inside this method.  Returns TRUE when method is called |
-| CM_Encoder_Base | m_Main | Method | Main method of the Control Module |
-| CM_Encoder_Base | m_NCReadParam | Method | Reads the parameter indicated by the parameter number. Uses the Beckhoff library function MC_ReadParameter Returns TRUE when parameter is read. |
-| CM_Encoder_Base | m_NCWriteBoolParam | Method | Writes the value given as input to the BOOL-parameter indicated by the parameter number. Uses the Beckhoff library function MC_WriteBoolParameter Returns TRUE when BOOL parameter is written. |
-| CM_Encoder_Base | m_NCWriteParam | Method | Writes the value given as input to the parameter indicated by the parameter number. Uses the Beckhoff library function MC_WriteParameter Returns TRUE when parameter is written. |
-| CM_Encoder_Base | m_ResetCalibration | Method | Reset the reference without performing any motion or changing the position. Uses the Beckhoff library function MC_Home Returns TRUE when calibration/reference is reset. |
-| CM_Encoder_Base | m_SetHomed | Method | Set the reference without performing any motion or changing position. Uses the Beckhoff library function MC_Home  Returns TRUE if reference is set. |
-| CM_Encoder_Base | m_SetPosition | Method | Set the actual Position with i_fPosition. Uses the Beckhoff library function MC_SetPosition Returns TRUE if actual position is set with i_fPosition |
-| CM_Encoder_Base | m_SetServoCommandError | Method | Set Servo Command Error with i_sValue as Error value |
-| CM_Encoder_Base | m_UpdateAxisState | Method | Update the axis state. |
-| CM_Encoder_Base | m_WritePositionBias | Method | Write position bias.  Uses the Beckhoff library function MC_Home. Write the bias (&#39;AxisEncoderOffset&#39;) from &#39;i_stConfig.fSetReferencePos)&#39; to the axis.  Returns TRUE if servo is referenced AND ready to move. |
-| CM_Encoder_Base | p_anActiveCamTables | Property |  |
-| CM_Encoder_Base | p_astCamtableState | Property |  |
-| CM_Encoder_Base | p_bStaHomed | Property |  |
-| CM_Encoder_Base | p_bStaReady | Property |  |
-| CM_Encoder_Base | p_fStaActAcc | Property |  |
-| CM_Encoder_Base | p_fStaActPos | Property |  |
-| CM_Encoder_Base | p_fStaActSpeed | Property |  |
-| CM_Encoder_Base | p_fStaActTorque | Property |  |
-| CM_Encoder_Base | p_fStaModuloActPos | Property |  |
-| CM_Encoder_Base | p_nStaModuloActTurns | Property |  |
-| CM_Encoder_Base | p_nStaNCErrorCode | Property |  |
-| CM_Encoder_Base | p_pIQAxis | Property |  |
-| CM_Encoder_Base | p_rstAxisParameterSet | Property |  |
-| CM_Encoder_Base | p_rstAxisRef | Property |  |
-| CM_Encoder_Base | p_rstAxisStatus | Property |  |
-| CM_Encoder_Base | p_stNcToPlc | Property |  |
-| FB_CM_Base | m_AddHmi | Method | Method to add HMI. Returns TRUE if HMI is added. |
-| FB_CM_Base | p_bAlwManualCtrl | Property |  |
-| FB_CM_Base | p_bStaEnable | Property |  |
-| FB_CM_Base | p_eAlarmState | Property |  |
-| FB_CM_Base | p_itfAlarmCollector | Property |  |
-| FB_Base | p_sInstancePath | Property |  |
-
-## Relationships
-
-### Inheritance/Extension
-
-- Extends: [FB_CM_Base](FB_CM_Base-%28POU%29-GBL)
-### Interfaces/Implements
-
-- Implements: `ITF_CM_Encoder_Base`
-
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `IQ_Axis` | `AXIS_REF` | `` | Axis data |
+| `s_stParameterSet` | `ST_AxisParameterSet` | `` |  |
+| `s_bHomed` | `BOOL` | `` | Axis homed |
+| `s_fSetReferencePosPrev` | `LREAL` | `` | Previous reference position |
+| `s_nNCError` | `UDINT` | `` | Actual error of NC |
+| `s_aitfAddOn` | `ARRAY[1..10] OF ITF_CM_ServoAddOn` | `` | Coupled addons |
+| `s_nNrOffAddons` | `INT` | `` |  |
+| `s_itfConfigEncoder_Base` | `ITF_CM_Encoder_Base_Config` | `s_fbConfigEncoder_Base` | Configuration struct as an interface |
+| `s_fbConfigEncoder_Base` | `FB_CM_Encoder_Base_Config` | `` |  |
+| `s_itfStatisticsEncoder_Base` | `ITF_CM_Base_Statistics` | `s_fbStatisticsEncoder_Base` | Statistics |
+| `s_fbStatisticsEncoder_Base` | `FB_CM_Base_Statistics` | `` |  |
+| `s_itfAlarmsEncoder_Base` | `ITF_CM_Encoder_Base_Alarms` | `s_fbAlarmsEncoder_Base` |  |
+| `s_fbAlarmsEncoder_Base` | `FB_CM_Encoder_Base_Alarms` | `` |  |
+| `s_fbReset` | `MC_Reset` | `` |  |
+| `s_fbSetPosition` | `MC_SetPosition` | `` |  |
+| `s_fbHome` | `MC_Home` | `` |  |
+| `s_fbReadParam` | `MC_ReadParameter` | `` |  |
+| `s_fbReadParamSet` | `MC_ReadParameterSet` | `` |  |
+| `s_fbWriteParam` | `MC_WriteParameter` | `` |  |
+| `s_fbWriteBoolParam` | `MC_WriteBoolParameter` | `` |  |
+| `s_stAxisParam` | `ST_AxisParameterSet` | `` |  |
 
 ## Methods
 
-<details>
-<summary><strong>m_AddAddOn</strong></summary>
-
-Add AddOn (I_CM_ServoAddOn)
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_itfAddOn` | `ITF_CM_ServoAddOn` | INPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_CalculateBiasOffset</strong></summary>
-
-Calibrate the axis 
-Returns TRUE when calculation is ready.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `q_fStaBiasOffset` | `LREAL` | OUTPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_FastTask</strong></summary>
-
-Call all the fast task function blocks inside this method. 
-Returns TRUE when method is called
-
-</details>
-
-<details>
-<summary><strong>m_Main</strong></summary>
-
-Main method of the Control Module
-
-</details>
-
-<details>
-<summary><strong>m_NCReadParam</strong></summary>
-
-Reads the parameter indicated by the parameter number.
-Uses the Beckhoff library function MC_ReadParameter
-Returns TRUE when parameter is read.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_bCmdExecute` | `BOOL` | INPUT |  |
-| `i_nParameterNumber` | `INT` | INPUT |  |
-| `q_fValue` | `LREAL` | OUTPUT |  |
-| `q_bError` | `BOOL` | OUTPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_NCWriteBoolParam</strong></summary>
-
-Writes the value given as input to the BOOL-parameter indicated by the parameter number.
-Uses the Beckhoff library function MC_WriteBoolParameter
-Returns TRUE when BOOL parameter is written.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_bCmdExecute` | `BOOL` | INPUT |  |
-| `i_nParameterNumber` | `INT` | INPUT |  |
-| `i_bParaBoolValue` | `BOOL` | INPUT |  |
-| `q_bError` | `BOOL` | OUTPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_NCWriteParam</strong></summary>
-
-Writes the value given as input to the parameter indicated by the parameter number.
-Uses the Beckhoff library function MC_WriteParameter
-Returns TRUE when parameter is written.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_bCmdExecute` | `BOOL` | INPUT |  |
-| `i_nParameterNumber` | `INT` | INPUT |  |
-| `i_nParaLRealValue` | `LREAL` | INPUT |  |
-| `q_bError` | `BOOL` | OUTPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_ResetCalibration</strong></summary>
-
-Reset the reference without performing any motion or changing the position.
-Uses the Beckhoff library function MC_Home
-Returns TRUE when calibration/reference is reset.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_bCmdExecute` | `BOOL` | INPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_SetHomed</strong></summary>
-
-Set the reference without performing any motion or changing position.
-Uses the Beckhoff library function MC_Home
- Returns TRUE if reference is set.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_bCmdExecute` | `BOOL` | INPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_SetPosition</strong></summary>
-
-Set the actual Position with i_fPosition.
-Uses the Beckhoff library function MC_SetPosition
-Returns TRUE if actual position is set with i_fPosition
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_bCmdExecute` | `BOOL` | INPUT |  |
-| `i_fPosition` | `LREAL` | INPUT |  |
-| `i_bMode` | `BOOL` | INPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_SetServoCommandError</strong></summary>
-
-Set Servo Command Error with i_sValue as Error value
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_sValue` | `STRING` | INPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_UpdateAxisState</strong></summary>
-
-Update the axis state.
-
-</details>
-
-<details>
-<summary><strong>m_WritePositionBias</strong></summary>
-
-Write position bias. 
-Uses the Beckhoff library function MC_Home.
-Write the bias (&#39;AxisEncoderOffset&#39;) from &#39;i_stConfig.fSetReferencePos)&#39; to the axis.
-
-Returns TRUE if servo is referenced AND ready to move.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_bCmdExecute` | `BOOL` | INPUT |  |
-| `i_bForceReference` | `BOOL` | INPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_AddHmi <em>(inherited from FB_CM_Base)</em></strong></summary>
-
-Method to add HMI.
-Returns TRUE if HMI is added.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_itfHmi` | `ITF_Hmi_Base` | INPUT |  |
-
-</details>
-
+| Name | Returns |
+| ---- | ------- |
+| `_m_Alarms` | `` |
+| `_m_CallMCFunctions` | `` |
+| `_m_Init` | `` |
+| `_m_InitInterfaces` | `BOOL;` |
+| `_m_ReadAllParameters` | `` |
+| `_m_Reset` | `` |
+| `m_AddAddOn` | `` |
+| `m_CalculateBiasOffset` | `` |
+| `m_FastTask` | `` |
+| `m_Main` | `` |
+| `m_NCReadParam` | `` |
+| `m_NCWriteBoolParam` | `` |
+| `m_NCWriteParam` | `` |
+| `m_ResetCalibration` | `` |
+| `m_SetHomed` | `` |
+| `m_SetPosition` | `` |
+| `m_SetServoCommandError` | `` |
+| `m_UpdateAxisState` | `` |
+| `m_WritePositionBias` | `` |
+
+## Properties
+
+| Name | Type |
+| ---- | ---- |
+| `p_anActiveCamTables` | `` |
+| `p_astCamtableState` | `` |
+| `p_bStaHomed` | `` |
+| `p_bStaReady` | `` |
+| `p_fStaActAcc` | `` |
+| `p_fStaActPos` | `` |
+| `p_fStaActSpeed` | `` |
+| `p_fStaActTorque` | `` |
+| `p_fStaModuloActPos` | `` |
+| `p_nStaModuloActTurns` | `` |
+| `p_nStaNCErrorCode` | `` |
+| `p_pIQAxis` | `POINTER TO AXIS_REF` |
+| `p_rstAxisParameterSet` | `` |
+| `p_rstAxisRef` | `` |
+| `p_rstAxisStatus` | `` |
+| `p_stNcToPlc` | `` |

@@ -1,83 +1,91 @@
-
-<div style="margin-bottom: 12px;">
-	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
-</div>
-
-# FB_Light (FUNCTION_BLOCK)
-
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/IO/Light/FB_Light.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/IO/Light/FB_Light.TcPOU)
 
+# FB_Light (FUNCTION_BLOCK)
 
-## Contents
+## Description
 
-- [Class Diagram](#class-diagram)
-- [Total Members Overview](#total-members-overview)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [Methods](#methods)
+This functionblock controls a light.
+The Function enables the user to turn a light on or off. It also enables to flash the light with the help of ST_Light_Config. 
+The time the light is on and/or off can be set for each.
 
-## Class Diagram
+## Declaration
 
-```mermaid
-classDiagram
-    class FB_Light {
-        +m_Main()
-        +p_itfConfig
-        +p_sInstancePath : FB_Base
-    }
+```st
+(* This functionblock controls a light.
 
-    class FB_BaseExt {
-    }
+The Function enables the user to turn a light on or off. It also enables to flash the light with the help of ST_Light_Config. 
+The time the light is on and/or off can be set for each. *)
+FUNCTION_BLOCK FB_Light EXTENDS FB_BaseExt IMPLEMENTS ITF_Light
+VAR_INPUT
+	i_bReqLightOn						: BOOL;							// Request light on 
+	i_bReqFlashLight					: BOOL;							// Request light on (flashing) 
+END_VAR
+VAR_OUTPUT
+	q_bStaLightOn						: BOOL;							// Status of the Light in button 
+END_VAR
+VAR
+// Config
+	s_itfConfig							: ITF_Light_Config := s_fbConfig;				// Configuration struct as an interface
+	{attribute 'hide'}
+	s_fbConfig							: FB_Light_Config;
 
-    FB_Light --|> FB_BaseExt : extends
+// Statistics
+	s_itfStatistics						: ITF_BaseExt_Statistics := s_fbStatistics;
+	{attribute 'hide'}
+	s_fbStatistics						: FB_BaseExt_Statistics;
+	
+// Local var
+	s_bReqPulseLightOn					: BOOL; 						// Request Light flashing, this variable is flashing
+	s_bSetLightOn						: BOOL;
+	
+// Devices
+	s_fbLight							: FB_DigitalOutput;				// Output Light in pushbutton
 
-    class ITF_Light {
-        <<interface>>
-    }
-
-    FB_Light ..|> ITF_Light : implements
+// Timers
+	s_tonFbLightOn 						: TON;
+	s_tonFbLightOff 					: TON;
+END_VAR
 ```
-
-
-## Total Members Overview
-
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| FB_Light | m_Main | Method | Main method of the FB |
-| FB_Light | p_itfConfig | Property |  |
-| FB_Base | p_sInstancePath | Property |  |
-
-## Relationships
-
-### Inheritance/Extension
-
-- Extends: [FB_BaseExt](FB_BaseExt-%28POU%29-GBL)
-### Interfaces/Implements
-
-- Implements: `ITF_Light`
 
 ## Inputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_bReqLightOn` |`BOOL`| `` | Request light on |
-| `i_bReqFlashLight` |`BOOL`| `` | Request light on (flashing) |
+| `i_bReqLightOn` | `BOOL` | `` | Request light on |
+| `i_bReqFlashLight` | `BOOL` | `` | Request light on (flashing) |
 
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_bStaLightOn` |`BOOL`| `` | Status of the Light in button |
+| `q_bStaLightOn` | `BOOL` | `` | Status of the Light in button |
 
+## Locals
+
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `s_itfConfig` | `ITF_Light_Config` | `s_fbConfig` | Configuration struct as an interface |
+| `s_fbConfig` | `FB_Light_Config` | `` |  |
+| `s_itfStatistics` | `ITF_BaseExt_Statistics` | `s_fbStatistics` | Statistics |
+| `s_fbStatistics` | `FB_BaseExt_Statistics` | `` |  |
+| `s_bReqPulseLightOn` | `BOOL` | `` | Request Light flashing, this variable is flashing |
+| `s_bSetLightOn` | `BOOL` | `` |  |
+| `s_fbLight` | `FB_DigitalOutput` | `` | Output Light in pushbutton |
+| `s_tonFbLightOn` | `TON` | `` | Timers |
+| `s_tonFbLightOff` | `TON` | `` |  |
 
 ## Methods
 
-<details>
-<summary><strong>m_Main</strong></summary>
+| Name | Returns |
+| ---- | ------- |
+| `_m_InitInterfaces` | `BOOL;` |
+| `_m_Outputs` | `` |
+| `m_Main` | `` |
 
-Main method of the FB
+## Properties
 
-</details>
-
+| Name | Type |
+| ---- | ---- |
+| `p_itfConfig` | `` |

@@ -1,62 +1,41 @@
-
-<div style="margin-bottom: 12px;">
-	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
-</div>
-
-# FB_Base (FUNCTION_BLOCK)
-
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Base/FB_Base.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Base/FB_Base.TcPOU)
 
+# FB_Base (FUNCTION_BLOCK)
 
-## Contents
+## Description
 
-- [Class Diagram](#class-diagram)
-- [Total Members Overview](#total-members-overview)
-- [Methods](#methods)
+This FB is the Base for other FB's.
 
-## Class Diagram
+## Declaration
 
-```mermaid
-classDiagram
-    class FB_Base {
-        +m_Main()
-        +p_sInstancePath
-    }
-
-    class ITF_Base {
-        <<interface>>
-    }
-
-    FB_Base ..|> ITF_Base : implements
+```st
+(* This FB is the Base for other FB's. *)
+FUNCTION_BLOCK FB_Base IMPLEMENTS ITF_Base
+VAR
+	s_bInitDone					: BOOL := FALSE;			(* Init is done *)
+	s_fbInstancePath			: FB_ReadInstanceName;		(* Read the name of the instance *)
+END_VAR
 ```
 
+## Locals
 
-## Total Members Overview
-
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| FB_Base | m_Main | Method | Main method of the FB |
-| FB_Base | p_sInstancePath | Property |  |
-
-## Relationships
-
-### Inheritance/Extension
-
-- Extends: —
-
-### Interfaces/Implements
-
-- Implements: `ITF_Base`
-
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `s_bInitDone` | `BOOL` | `FALSE` | Init is done |
+| `s_fbInstancePath` | `FB_ReadInstanceName` | `` | Read the name of the instance |
 
 ## Methods
 
-<details>
-<summary><strong>m_Main</strong></summary>
+| Name | Returns |
+| ---- | ------- |
+| `_m_CheckInitialization` | `` |
+| `_m_Init` | `` |
+| `m_Main` | `` |
 
-Main method of the FB
+## Properties
 
-</details>
-
+| Name | Type |
+| ---- | ---- |
+| `p_sInstancePath` | `= 'call'}` |

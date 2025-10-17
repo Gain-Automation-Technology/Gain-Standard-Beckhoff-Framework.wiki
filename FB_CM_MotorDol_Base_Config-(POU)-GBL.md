@@ -1,77 +1,35 @@
-
-<div style="margin-bottom: 12px;">
-	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
-</div>
-
-# FB_CM_MotorDol_Base_Config (FUNCTION_BLOCK)
-
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_Base/_Config/FB_CM_MotorDol_Base_Config.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_Base/_Config/FB_CM_MotorDol_Base_Config.TcPOU)
 
+# FB_CM_MotorDol_Base_Config (FUNCTION_BLOCK)
 
-## Contents
+## Declaration
 
-- [Class Diagram](#class-diagram)
-- [Total Members Overview](#total-members-overview)
-
-## Class Diagram
-
-```mermaid
-classDiagram
-    class FB_CM_MotorDol_Base_Config {
-        +m_Main() : FB_Base
-        +p_bCfgEnableReverse
-        +p_tmCfgOutputStartDelay
-        +p_tmCfgReversingDelay
-        +p_tmCfgStartDelay
-        +p_bCfgEnable : FB_CM_Base_Config
-        +p_stCfgEventEntry : FB_CM_Base_Config
-        +p_sInstancePath : FB_Base
-    }
-
-    class FB_CM_Base_Config {
-    }
-
-    FB_CM_MotorDol_Base_Config --|> FB_CM_Base_Config : extends
-
-    class ITF_CM_MotorDol_Base_Config {
-        <<interface>>
-    }
-
-    FB_CM_MotorDol_Base_Config ..|> ITF_CM_MotorDol_Base_Config : implements
+```st
+FUNCTION_BLOCK FB_CM_MotorDol_Base_Config EXTENDS FB_CM_Base_Config IMPLEMENTS ITF_CM_MotorDol_Base_Config 
+VAR
+	s_bCfgEnableReverse		: BOOL;
+	s_tmCfgOutputStartDelay	: TIME;
+	s_tmCfgReversingDelay	: TIME;
+	s_tmCfgStartDelay		: TIME;
+END_VAR
 ```
 
+## Locals
 
-## Total Members Overview
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `s_bCfgEnableReverse` | `BOOL` | `` |  |
+| `s_tmCfgOutputStartDelay` | `TIME` | `` |  |
+| `s_tmCfgReversingDelay` | `TIME` | `` |  |
+| `s_tmCfgStartDelay` | `TIME` | `` |  |
 
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| FB_CM_MotorDol_Base_Config | p_bCfgEnableReverse | Property |  |
-| FB_CM_MotorDol_Base_Config | p_tmCfgOutputStartDelay | Property |  |
-| FB_CM_MotorDol_Base_Config | p_tmCfgReversingDelay | Property |  |
-| FB_CM_MotorDol_Base_Config | p_tmCfgStartDelay | Property |  |
-| FB_Base | m_Main | Method | Main method of the FB |
-| FB_CM_Base_Config | p_bCfgEnable | Property |  |
-| FB_CM_Base_Config | p_stCfgEventEntry | Property |  |
-| FB_Base | p_sInstancePath | Property |  |
+## Properties
 
-## Relationships
-
-### Inheritance/Extension
-
-- Extends: [FB_CM_Base_Config](FB_CM_Base_Config-%28POU%29-GBL)
-### Interfaces/Implements
-
-- Implements: `ITF_CM_MotorDol_Base_Config`
-
-
-## Methods
-
-<details>
-<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
-
-Main method of the FB
-
-</details>
-
+| Name | Type |
+| ---- | ---- |
+| `p_bCfgEnableReverse` | `` |
+| `p_tmCfgOutputStartDelay` | `` |
+| `p_tmCfgReversingDelay` | `` |
+| `p_tmCfgStartDelay` | `` |

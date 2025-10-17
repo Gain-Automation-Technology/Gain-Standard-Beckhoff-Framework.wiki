@@ -1,130 +1,70 @@
-
-<div style="margin-bottom: 12px;">
-	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
-</div>
-
-# FB_LoggerToRemote (FUNCTION_BLOCK)
-
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Logging/FB_LoggerToRemote.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Logging/FB_LoggerToRemote.TcPOU)
 
+# FB_LoggerToRemote (FUNCTION_BLOCK)
 
-## Contents
+## Description
 
-- [Class Diagram](#class-diagram)
-- [Total Members Overview](#total-members-overview)
-- [Methods](#methods)
+The FunctionBlock FB_LoggerToDB is used to log messages/segments to Databases.
+The FB takes the max buffer interval after which the buffer is flusehd to file as input.
+This FB gives the possibility to create a string containing: instance name, method name, multiple parameters with values etc.
+This string can then be written to a DB.
 
-## Class Diagram
+## Declaration
 
-```mermaid
-classDiagram
-    class FB_LoggerToRemote {
-        +m_AddParam()
-        +m_Finish()
-        +m_InitLog()
-        +m_Main()
-        +p_eSeverityLevel
-        +p_nId
-        +p_nIdReaded
-        +p_sCfgSeperationChars
-        +p_stLogData
-        +p_sInstancePath : FB_Base
-    }
-
-    class FB_Base {
-    }
-
-    FB_LoggerToRemote --|> FB_Base : extends
-
-    class ITF_FB_LogWriter {
-        <<interface>>
-    }
-
-    FB_LoggerToRemote ..|> ITF_FB_LogWriter : implements
+```st
+(* The FunctionBlock FB_LoggerToDB is used to log messages/segments to Databases.
+The FB takes the max buffer interval after which the buffer is flusehd to file as input.
+This FB gives the possibility to create a string containing: instance name, method name, multiple parameters with values etc.
+This string can then be written to a DB.*)
+FUNCTION_BLOCK FB_LoggerToRemote EXTENDS FB_Base IMPLEMENTS ITF_FB_LogWriter
+VAR
+	s_bAddSeperator				: BOOL;		(* used for adding parameters to logstring *)
+	s_astBuffer					: ARRAY[0..99] OF ST_FB_LoggerToRemote;
+	s_stLogInfo					: ST_FB_LoggerToRemote;
+	s_nReadIndex				: UINT;
+	s_nWriteIndex				: UINT;
+	s_nId						: UDINT := 0;
+	
+	// Property variables -  You must not read or write these directly, use the property!!!
+	s_sSeperationChars			: STRING(5) := ', '; //Select '$t' for tab.
+	s_stLogData					: ST_FB_LoggerToRemote;
+	s_nIdReaded					: UDINT;
+	s_eSeverityLevel			: E_LogSeverity;
+END_VAR
 ```
 
+## Locals
 
-## Total Members Overview
-
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| FB_LoggerToRemote | m_AddParam | Method | Method to add parameters to logger. Takes parameters name and value as input. Returns TRUE when parameters is added. |
-| FB_LoggerToRemote | m_Finish | Method | Method to write the log string containing the header and possible parameters.  Takes the severity as input. Returns TRUE if string is written to DB. |
-| FB_LoggerToRemote | m_InitLog | Method | Method to add the header to the logger. Takes as input the instance name, the method name, function name and a description. |
-| FB_LoggerToRemote | m_Main | Method | Main method of the FB |
-| FB_LoggerToRemote | p_eSeverityLevel | Property |  |
-| FB_LoggerToRemote | p_nId | Property |  |
-| FB_LoggerToRemote | p_nIdReaded | Property |  |
-| FB_LoggerToRemote | p_sCfgSeperationChars | Property |  |
-| FB_LoggerToRemote | p_stLogData | Property |  |
-| FB_Base | p_sInstancePath | Property |  |
-
-## Relationships
-
-### Inheritance/Extension
-
-- Extends: [FB_Base](FB_Base-%28POU%29-GBL)
-### Interfaces/Implements
-
-- Implements: `ITF_FB_LogWriter`
-
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `s_bAddSeperator` | `BOOL` | `` | used for adding parameters to logstring |
+| `s_astBuffer` | `ARRAY[0..99] OF ST_FB_LoggerToRemote` | `` |  |
+| `s_stLogInfo` | [ST_FB_LoggerToRemote](ST_FB_LoggerToRemote-%28DUT%29-GBL) | `` |  |
+| `s_nReadIndex` | `UINT` | `` |  |
+| `s_nWriteIndex` | `UINT` | `` |  |
+| `s_nId` | `UDINT` | `0` |  |
+| `s_sSeperationChars` | `STRING(5)` | `', '` | Select '$t' for tab. |
+| `s_stLogData` | [ST_FB_LoggerToRemote](ST_FB_LoggerToRemote-%28DUT%29-GBL) | `` |  |
+| `s_nIdReaded` | `UDINT` | `` |  |
+| `s_eSeverityLevel` | [E_LogSeverity](E_LogSeverity-%28DUT%29-GBL) | `` |  |
 
 ## Methods
 
-<details>
-<summary><strong>m_AddParam</strong></summary>
+| Name | Returns |
+| ---- | ------- |
+| `m_AddParam` | `` |
+| `m_Finish` | `` |
+| `m_InitLog` | `` |
+| `m_Main` | `` |
 
-Method to add parameters to logger.
-Takes parameters name and value as input.
-Returns TRUE when parameters is added.
+## Properties
 
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_sParamName` | `T_MaxString` | INPUT |  |
-| `i_sValue` | `T_MaxString` | INPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_Finish</strong></summary>
-
-Method to write the log string containing the header and possible parameters. 
-Takes the severity as input.
-Returns TRUE if string is written to DB.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_eSeverity` | `E_LogSeverity` | INPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_InitLog</strong></summary>
-
-Method to add the header to the logger.
-Takes as input the instance name, the method name, function name and a description.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_sPosition` | `T_MaxString` | INPUT |  |
-| `i_sPouName` | `T_MaxString` | INPUT |  |
-| `i_sInstance` | `T_MaxString` | INPUT |  |
-| `i_sDescription` | `T_MaxString` | INPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_Main</strong></summary>
-
-Main method of the FB
-
-</details>
-
+| Name | Type |
+| ---- | ---- |
+| `p_eSeverityLevel` | `` |
+| `p_nId` | `` |
+| `p_nIdReaded` | `` |
+| `p_sCfgSeperationChars` | `` |
+| `p_stLogData` | `` |

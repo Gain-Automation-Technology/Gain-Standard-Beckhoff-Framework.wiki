@@ -1,124 +1,55 @@
-
-<div style="margin-bottom: 12px;">
-	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
-</div>
-
-# FB_LoggerToOutput (FUNCTION_BLOCK)
-
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Logging/FB_LoggerToOutput.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Logging/FB_LoggerToOutput.TcPOU)
 
+# FB_LoggerToOutput (FUNCTION_BLOCK)
 
-## Contents
+## Description
 
-- [Class Diagram](#class-diagram)
-- [Total Members Overview](#total-members-overview)
-- [Methods](#methods)
+The FunctionBlock FB_LoggerToOutput is used to log messages/segments to the systems output.
+The FB takes the seperation characters as input.
+This FB gives the possibility to create a string containing: instance name, method name, multiple parameters with values etc.
+This string can then be written to the systems output.
 
-## Class Diagram
+## Declaration
 
-```mermaid
-classDiagram
-    class FB_LoggerToOutput {
-        +m_AddParam()
-        +m_Finish()
-        +m_InitLog()
-        +m_Main()
-        +p_eSeverityLevel
-        +p_sCfgSeperationChars
-        +p_sInstancePath : FB_Base
-    }
+```st
+(* The FunctionBlock FB_LoggerToOutput is used to log messages/segments to the systems output.
+The FB takes the seperation characters as input.
+This FB gives the possibility to create a string containing: instance name, method name, multiple parameters with values etc.
+This string can then be written to the systems output.*)
+FUNCTION_BLOCK FB_LoggerToOutput EXTENDS FB_Base IMPLEMENTS ITF_FB_LogWriter
+VAR
+	s_sLogString: STRING(500);
+	s_bAddSeperator: BOOL;
 
-    class FB_Base {
-    }
-
-    FB_LoggerToOutput --|> FB_Base : extends
-
-    class ITF_FB_LogWriter {
-        <<interface>>
-    }
-
-    FB_LoggerToOutput ..|> ITF_FB_LogWriter : implements
+// Property variables -  You must not read or write these directly, use the property!!!
+	s_sSeperationChars			: STRING(5) := ', '; //Select '$t' for tab.
+	s_eSeverityLevel			: E_LogSeverity;
+END_VAR
 ```
 
+## Locals
 
-## Total Members Overview
-
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| FB_LoggerToOutput | m_AddParam | Method | Method to add parameters to logger. Takes parameters name and value as input. Returns TRUE when parameters is added. |
-| FB_LoggerToOutput | m_Finish | Method | Method to write the log string containing the header and possible parameters.  Takes the severity as input. Returns TRUE if string is written to systems output. |
-| FB_LoggerToOutput | m_InitLog | Method | Method to add the header to the logger. Takes as input the instance name, the method name, function name and a description. |
-| FB_LoggerToOutput | m_Main | Method | Main method of the FB |
-| FB_LoggerToOutput | p_eSeverityLevel | Property |  |
-| FB_LoggerToOutput | p_sCfgSeperationChars | Property |  |
-| FB_Base | p_sInstancePath | Property |  |
-
-## Relationships
-
-### Inheritance/Extension
-
-- Extends: [FB_Base](FB_Base-%28POU%29-GBL)
-### Interfaces/Implements
-
-- Implements: `ITF_FB_LogWriter`
-
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `s_sLogString` | `STRING(500)` | `` |  |
+| `s_bAddSeperator` | `BOOL` | `` |  |
+| `s_sSeperationChars` | `STRING(5)` | `', '` | Select '$t' for tab. |
+| `s_eSeverityLevel` | [E_LogSeverity](E_LogSeverity-%28DUT%29-GBL) | `` |  |
 
 ## Methods
 
-<details>
-<summary><strong>m_AddParam</strong></summary>
+| Name | Returns |
+| ---- | ------- |
+| `m_AddParam` | `` |
+| `m_Finish` | `` |
+| `m_InitLog` | `` |
+| `m_Main` | `` |
 
-Method to add parameters to logger.
-Takes parameters name and value as input.
-Returns TRUE when parameters is added.
+## Properties
 
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_sParamName` | `T_MaxString` | INPUT |  |
-| `i_sValue` | `T_MaxString` | INPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_Finish</strong></summary>
-
-Method to write the log string containing the header and possible parameters. 
-Takes the severity as input.
-Returns TRUE if string is written to systems output.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_eSeverity` | `E_LogSeverity` | INPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_InitLog</strong></summary>
-
-Method to add the header to the logger.
-Takes as input the instance name, the method name, function name and a description.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_sPosition` | `T_MaxString` | INPUT |  |
-| `i_sPouName` | `T_MaxString` | INPUT |  |
-| `i_sInstance` | `T_MaxString` | INPUT |  |
-| `i_sDescription` | `T_MaxString` | INPUT |  |
-
-</details>
-
-<details>
-<summary><strong>m_Main</strong></summary>
-
-Main method of the FB
-
-</details>
-
+| Name | Type |
+| ---- | ---- |
+| `p_eSeverityLevel` | `` |
+| `p_sCfgSeperationChars` | `` |
