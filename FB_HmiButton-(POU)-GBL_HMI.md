@@ -9,9 +9,11 @@
 
 Source: [GBL_HMI/POUs/5_Auxiliary/HMI/Hmi_Button/FB_HmiButton.TcPOU](https://github.com/Gain-Automation-Technology/GBL_HMI/blob/main/GBL_HMI/POUs/5_Auxiliary/HMI/Hmi_Button/FB_HmiButton.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 - [Methods](#methods)
@@ -21,17 +23,9 @@ Source: [GBL_HMI/POUs/5_Auxiliary/HMI/Hmi_Button/FB_HmiButton.TcPOU](https://git
 ```mermaid
 classDiagram
     class FB_HmiButton {
-        +i_bEnable: BOOL = TRUE
-        +i_bProcessState: BOOL
-        +i_bInvisible: BOOL = FALSE
-        +i_eCfgButtonType: E_Hmi_ButtonType = E_Hmi_ButtonType.PushButton
-        +q_bState: BOOL
-        +q_bStateOsr: BOOL
-        +q_bStateOsf: BOOL
         +m_Main()
         +m_Reset()
         +m_Set()
-        +m_AddHmi(): BOOL
     }
 
     class FB_Base {
@@ -39,6 +33,15 @@ classDiagram
 
     FB_HmiButton --|> FB_Base : extends
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_HmiButton | m_Main | Method | Main method of the FB |
+| FB_HmiButton | m_Reset | Method | Reset state |
+| FB_HmiButton | m_Set | Method | Method to set the state of the button to TRUE, out from the software. |
 
 ## Relationships
 

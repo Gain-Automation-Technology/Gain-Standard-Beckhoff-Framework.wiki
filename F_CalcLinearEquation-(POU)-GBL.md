@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/Calc Math/F_CalcLinearEquation.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Calc Math/F_CalcLinearEquation.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 
@@ -20,9 +22,6 @@ Source: [GBL/POUs/5_Auxiliary/Calc Math/F_CalcLinearEquation.TcPOU](https://gith
 ```mermaid
 classDiagram
     class F_CalcLinearEquation {
-        +i_fa: LREAL
-        +i_fb: LREAL
-        +q_stx: ST_ComplexValue
     }
 ```
 

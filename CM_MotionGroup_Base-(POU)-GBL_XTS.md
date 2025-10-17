@@ -9,32 +9,33 @@
 
 Source: [GBL_XTS/POUs/4_Control_Modules/CM_MotionGroup_Base/CM_MotionGroup_Base.TcPOU](https://github.com/Gain-Automation-Technology/GBL_XTS/blob/main/GBL_XTS/POUs/4_Control_Modules/CM_MotionGroup_Base/CM_MotionGroup_Base.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Methods](#methods)
-- [Properties](#properties)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class CM_MotionGroup_Base {
-        +i_stConfig: ST_CM_MotionGroup_Base_Config
-        -IQ_AxisGroup: AXES_GROUP_REF
-        +m_GroupDisable() BOOL
-        +m_GroupEnable() BOOL
-        +m_GroupHalt() BOOL
+        +m_GroupDisable()
+        +m_GroupEnable()
+        +m_GroupHalt()
         +m_GroupReset()
-        +m_GroupStop() BOOL
+        +m_GroupStop()
         +m_Main()
-        +m_UngroupAllAxes() BOOL
+        +m_UngroupAllAxes()
         +m_UpdateGroupState()
-        +m_AddHmi(): BOOL
         +p_bStaAllAxesStanding
         +p_bStaEnable
         +p_bStaGroupDisabled
+        +p_bStaGroupErrorStop
+        +p_rstAxesGroupRef
+        +p_rstConfig
     }
 
     class FB_CM_Base {
@@ -48,6 +49,26 @@ classDiagram
 
     CM_MotionGroup_Base ..|> ITF_CM_MotionGroup_Base : implements
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| CM_MotionGroup_Base | m_GroupDisable | Method | Group disable |
+| CM_MotionGroup_Base | m_GroupEnable | Method | Group enable |
+| CM_MotionGroup_Base | m_GroupHalt | Method | Group halt |
+| CM_MotionGroup_Base | m_GroupReset | Method | Reset possible alarms - NC reset  Uses the Beckhoff library function MC_Reset Returns current step of reset sequencer |
+| CM_MotionGroup_Base | m_GroupStop | Method | Group stop |
+| CM_MotionGroup_Base | m_Main | Method | Main method implementation |
+| CM_MotionGroup_Base | m_UngroupAllAxes | Method | Ungroup all axes |
+| CM_MotionGroup_Base | m_UpdateGroupState | Method | Set group state |
+| CM_MotionGroup_Base | p_bStaAllAxesStanding | Property |  |
+| CM_MotionGroup_Base | p_bStaEnable | Property |  |
+| CM_MotionGroup_Base | p_bStaGroupDisabled | Property |  |
+| CM_MotionGroup_Base | p_bStaGroupErrorStop | Property |  |
+| CM_MotionGroup_Base | p_rstAxesGroupRef | Property |  |
+| CM_MotionGroup_Base | p_rstConfig | Property |  |
 
 ## Relationships
 
@@ -66,20 +87,6 @@ classDiagram
 
 
 ## Methods
-
-<details>
-<summary><strong>_m_Alarms</strong></summary>
-
-Handle alarms
-
-</details>
-
-<details>
-<summary><strong>_m_CallMCFunctions</strong></summary>
-
-Call mc functions
-
-</details>
 
 <details>
 <summary><strong>m_GroupDisable</strong> → BOOL</summary>
@@ -191,62 +198,6 @@ Ungroup all axes
 <summary><strong>m_UpdateGroupState</strong></summary>
 
 Set group state
-
-</details>
-
-## Properties
-
-<details>
-<summary><strong>p_bStaAllAxesStanding</strong></summary>
-
-```st
-PROPERTY p_bStaAllAxesStanding : BOOL
-```
-
-</details>
-
-<details>
-<summary><strong>p_bStaEnable</strong></summary>
-
-```st
-PROPERTY p_bStaEnable : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_bStaGroupDisabled</strong></summary>
-
-```st
-PROPERTY p_bStaGroupDisabled : BOOL
-```
-
-</details>
-
-<details>
-<summary><strong>p_bStaGroupErrorStop</strong></summary>
-
-```st
-PROPERTY p_bStaGroupErrorStop : BOOL
-```
-
-</details>
-
-<details>
-<summary><strong>p_rstAxesGroupRef</strong></summary>
-
-```st
-PROPERTY p_rstAxesGroupRef : REFERENCE TO AXES_GROUP_REF
-```
-
-</details>
-
-<details>
-<summary><strong>p_rstConfig</strong></summary>
-
-```st
-PROPERTY p_rstConfig
-```
 
 </details>
 

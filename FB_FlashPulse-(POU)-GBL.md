@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/Timers/FB_FlashPulse.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Timers/FB_FlashPulse.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 - [Methods](#methods)
@@ -21,13 +23,8 @@ Source: [GBL/POUs/5_Auxiliary/Timers/FB_FlashPulse.TcPOU](https://github.com/Gai
 ```mermaid
 classDiagram
     class FB_FlashPulse {
-        +i_bEnable: BOOL
-        +i_tmON: TIME
-        +i_tmOFF: TIME
-        +q_bStaActive: BOOL
-        +q_bStaActiveOsr: BOOL
         +m_Main()
-        +m_AddHmi(): BOOL
+        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -35,6 +32,14 @@ classDiagram
 
     FB_FlashPulse --|> FB_Base : extends
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_FlashPulse | m_Main | Method | Main method of the FB |
+| FB_Base | p_sInstancePath | Property |  |
 
 ## Relationships
 

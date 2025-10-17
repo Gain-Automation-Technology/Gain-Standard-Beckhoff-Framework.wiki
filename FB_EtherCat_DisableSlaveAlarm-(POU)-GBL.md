@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/Ethercat/EtherCat_DisableSlaveAlarm/FB_EtherCat_DisableSlaveAlarm.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Ethercat/EtherCat_DisableSlaveAlarm/FB_EtherCat_DisableSlaveAlarm.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [InOuts](#inouts)
 - [Methods](#methods)
@@ -21,10 +23,6 @@ Source: [GBL/POUs/5_Auxiliary/Ethercat/EtherCat_DisableSlaveAlarm/FB_EtherCat_Di
 ```mermaid
 classDiagram
     class FB_EtherCat_DisableSlaveAlarm {
-        +i_bReqReset: BOOL
-        +i_sEcMasterNetID: T_AmsNetId
-        +i_nECAddr: UINT
-        +i_bDisableAlarm: BOOL
     }
 ```
 
@@ -44,38 +42,4 @@ classDiagram
 | ---- | ---- | ---- | ----------- |
 | `iq_astExcludedSlaveAddresses` |`ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_ExcludeSlaveAlarm`| `` |  |
 
-
-## Methods
-
-<details>
-<summary><strong>_m_DisableAlarm</strong> → BOOL</summary>
-
-Disable alarm
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `iq_arrExcludedSlaveAddresses` | `ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_ExcludeSlaveAlarm` | INOUT |  |
-
-#### Returns
-**BOOL**
-
-</details>
-
-<details>
-<summary><strong>_m_EnableAlarm</strong> → BOOL</summary>
-
-Enable alarm
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `iq_arrExcludedSlaveAddresses` | `ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_ExcludeSlaveAlarm` | INOUT |  |
-
-#### Returns
-**BOOL**
-
-</details>
 

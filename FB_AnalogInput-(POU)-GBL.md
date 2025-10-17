@@ -9,24 +9,28 @@
 
 Source: [GBL/POUs/5_Auxiliary/IO/AnalogInput/FB_AnalogInput.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/IO/AnalogInput/FB_AnalogInput.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
-- [Properties](#properties)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class FB_AnalogInput {
-        +m_Filter() LREAL // Filtered value used at q_fStaValue and p_fStaValue
+        +m_Filter()
         +m_Main()
-        +m_Simulation() BOOL
-        +m_AddHmi(): BOOL
+        +m_Simulation()
         +p_bStaError
         +p_bStaOverrange
         +p_bStaUnderrange
+        +p_fStaValue
+        +p_fStaValueRaw
+        +p_itfConfig
+        +p_sInstancePath : FB_Base
     }
 
     class FB_BaseExt {
@@ -41,6 +45,22 @@ classDiagram
     FB_AnalogInput ..|> ITF_AnalogInput : implements
 ```
 
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_AnalogInput | m_Filter | Method | Filter the scaled value by as filtertime |
+| FB_AnalogInput | m_Main | Method | Main method of the FB |
+| FB_AnalogInput | m_Simulation | Method | Method to turn the simulation on and set simulation value with i_fValue. |
+| FB_AnalogInput | p_bStaError | Property |  |
+| FB_AnalogInput | p_bStaOverrange | Property |  |
+| FB_AnalogInput | p_bStaUnderrange | Property |  |
+| FB_AnalogInput | p_fStaValue | Property |  |
+| FB_AnalogInput | p_fStaValueRaw | Property |  |
+| FB_AnalogInput | p_itfConfig | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
+
 ## Relationships
 
 ### Inheritance/Extension
@@ -52,23 +72,6 @@ classDiagram
 
 
 ## Methods
-
-<details>
-<summary><strong>_m_InitInterfaces</strong> → BOOL;</summary>
-
-Module initialization, set config interface.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_itfConfig` | `ITF_BaseExt_Config` | INPUT |  |
-| `i_itfStatistics` | `ITF_BaseExt_Statistics` | INPUT |  |
-
-#### Returns
-**BOOL;**
-
-</details>
 
 <details>
 <summary><strong>m_Filter</strong> → LREAL // Filtered value used at q_fStaValue and p_fStaValue</summary>
@@ -107,62 +110,6 @@ Method to turn the simulation on and set simulation value with i_fValue.
 
 #### Returns
 **BOOL**
-
-</details>
-
-## Properties
-
-<details>
-<summary><strong>p_bStaError</strong></summary>
-
-```st
-PROPERTY p_bStaError
-```
-
-</details>
-
-<details>
-<summary><strong>p_bStaOverrange</strong></summary>
-
-```st
-PROPERTY p_bStaOverrange
-```
-
-</details>
-
-<details>
-<summary><strong>p_bStaUnderrange</strong></summary>
-
-```st
-PROPERTY p_bStaUnderrange
-```
-
-</details>
-
-<details>
-<summary><strong>p_fStaValue</strong></summary>
-
-```st
-PROPERTY p_fStaValue
-```
-
-</details>
-
-<details>
-<summary><strong>p_fStaValueRaw</strong></summary>
-
-```st
-PROPERTY p_fStaValueRaw
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfConfig</strong></summary>
-
-```st
-PROPERTY p_itfConfig
-```
 
 </details>
 

@@ -9,30 +9,43 @@
 
 Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_AnalogPositionFeedback/CM_MotorDol_AF.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_AnalogPositionFeedback/CM_MotorDol_AF.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 - [Methods](#methods)
-- [Properties](#properties)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class CM_MotorDol_AF {
-        +i_stConfig_AF: ST_CM_MotorDol_AF_Config
-        +q_bStaInPosition: BOOL
-        +q_fStaPosition: LREAL
         +m_Main()
         +m_MoveToPosition()
         +m_SetPosition()
         +m_Stop()
-        +m_AddHmi(): BOOL
+        +m_StartFwd() : CM_MotorDol_Base
+        +m_StartRev() : CM_MotorDol_Base
+        +m_AddHmi() : FB_CM_Base
         +p_bStaInPosition
         +p_fStaPosition
         +p_rstConfigAF
+        +p_itfAlarms : CM_MotorDol
+        +p_itfConfig : CM_MotorDol
+        +p_itfHardware : CM_MotorDol
+        +p_itfStatistics : CM_MotorDol
+        +p_bStaReady : CM_MotorDol_Base
+        +p_bStaRunningFwd : CM_MotorDol_Base
+        +p_bStaRunningRev : CM_MotorDol_Base
+        +p_bStaStandstill : CM_MotorDol_Base
+        +p_bAlwManualCtrl : FB_CM_Base
+        +p_bStaEnable : FB_CM_Base
+        +p_eAlarmState : FB_CM_Base
+        +p_itfAlarmCollector : FB_CM_Base
+        +p_sInstancePath : FB_Base
     }
 
     class CM_MotorDol {
@@ -46,6 +59,35 @@ classDiagram
 
     CM_MotorDol_AF ..|> ITF_CM_MotorDol_AF : implements
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| CM_MotorDol_AF | m_Main | Method | Main method of the Control Module |
+| CM_MotorDol_AF | m_MoveToPosition | Method | Move the motor to a specific position  Returns TRUE if motor is in requested position |
+| CM_MotorDol_AF | m_SetPosition | Method | Set the actual position of the motor. Formula: fOffset = Actual hardware position - i_fActPosition  Returns TRUE if offset is written to the configuration struct. |
+| CM_MotorDol_AF | m_Stop | Method | Stop the motor. Returns TRUE if motor has stopped. |
+| CM_MotorDol_AF | p_bStaInPosition | Property |  |
+| CM_MotorDol_AF | p_fStaPosition | Property |  |
+| CM_MotorDol_AF | p_rstConfigAF | Property |  |
+| CM_MotorDol_Base | m_StartFwd | Method | Start moving the motor forward. Returns TRUE when motor is running forward |
+| CM_MotorDol_Base | m_StartRev | Method | Start moving the motor in reverse Returns TRUE if motor is running in reverse |
+| FB_CM_Base | m_AddHmi | Method | Method to add HMI. Returns TRUE if HMI is added. |
+| CM_MotorDol | p_itfAlarms | Property |  |
+| CM_MotorDol | p_itfConfig | Property |  |
+| CM_MotorDol | p_itfHardware | Property |  |
+| CM_MotorDol | p_itfStatistics | Property |  |
+| CM_MotorDol_Base | p_bStaReady | Property |  |
+| CM_MotorDol_Base | p_bStaRunningFwd | Property |  |
+| CM_MotorDol_Base | p_bStaRunningRev | Property |  |
+| CM_MotorDol_Base | p_bStaStandstill | Property |  |
+| FB_CM_Base | p_bAlwManualCtrl | Property |  |
+| FB_CM_Base | p_bStaEnable | Property |  |
+| FB_CM_Base | p_eAlarmState | Property |  |
+| FB_CM_Base | p_itfAlarmCollector | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
 
 ## Relationships
 
@@ -71,41 +113,6 @@ classDiagram
 
 
 ## Methods
-
-<details>
-<summary><strong>_m_Alarms</strong></summary>
-
-Monitor alarm conditions
-
-</details>
-
-<details>
-<summary><strong>_m_Inputs</strong></summary>
-
-Read hardware and module inputs. If applicable, apply filtering, scaling and/or conversion to local variables.
-
-</details>
-
-<details>
-<summary><strong>_m_Logic</strong></summary>
-
-Handle the internal logic of the control module.
-
-</details>
-
-<details>
-<summary><strong>_m_MoveToPos</strong></summary>
-
-Move the motor to a specific position
-
-</details>
-
-<details>
-<summary><strong>_m_Outputs</strong></summary>
-
-Set hardware and module outputs.
-
-</details>
 
 <details>
 <summary><strong>m_Main</strong></summary>
@@ -151,32 +158,33 @@ Returns TRUE if motor has stopped.
 
 </details>
 
-## Properties
-
 <details>
-<summary><strong>p_bStaInPosition</strong></summary>
+<summary><strong>m_StartFwd <em>(inherited from CM_MotorDol_Base)</em></strong></summary>
 
-```st
-PROPERTY p_bStaInPosition
-```
+Start moving the motor forward.
+Returns TRUE when motor is running forward
 
 </details>
 
 <details>
-<summary><strong>p_fStaPosition</strong></summary>
+<summary><strong>m_StartRev <em>(inherited from CM_MotorDol_Base)</em></strong></summary>
 
-```st
-PROPERTY p_fStaPosition
-```
+Start moving the motor in reverse
+Returns TRUE if motor is running in reverse
 
 </details>
 
 <details>
-<summary><strong>p_rstConfigAF</strong></summary>
+<summary><strong>m_AddHmi <em>(inherited from FB_CM_Base)</em></strong></summary>
 
-```st
-PROPERTY p_rstConfigAF
-```
+Method to add HMI.
+Returns TRUE if HMI is added.
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_itfHmi` | `ITF_Hmi_Base` | INPUT |  |
 
 </details>
 

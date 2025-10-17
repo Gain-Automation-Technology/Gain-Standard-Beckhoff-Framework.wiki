@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/TcpIp/FB_TcpIp_UsageExample.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/TcpIp/FB_TcpIp_UsageExample.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
 
 ## Class Diagram
@@ -19,11 +21,9 @@ Source: [GBL/POUs/5_Auxiliary/TcpIp/FB_TcpIp_UsageExample.TcPOU](https://github.
 ```mermaid
 classDiagram
     class FB_TcpIp_UsageExample {
-        -c_sStartCharacters: STRING
-        -c_sStopCharacters: STRING
-        -c_sSeperationCharacters: STRING
         +m_TcpIp_Responder()
-        +m_AddHmi(): BOOL
+        +m_Main() : FB_Base
+        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -37,6 +37,15 @@ classDiagram
 
     FB_TcpIp_UsageExample ..|> ITF_TcpIp_Responder : implements
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_TcpIp_UsageExample | m_TcpIp_Responder | Method | Method for processing a message of type AC1, reconstruct the message and writes it a local variable of the responding function block. Method returns TRUE when method is called and FALSE when the message type is not &#39;AC1&#39;. |
+| FB_Base | m_Main | Method | Main method of the FB |
+| FB_Base | p_sInstancePath | Property |  |
 
 ## Relationships
 
@@ -61,6 +70,13 @@ Method returns TRUE when method is called and FALSE when the message type is not
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `iq_asMessageSegments` | `ARRAY [1..GVL_TcpIpResponder.c_nMaxMessageSeqments] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)` | INOUT |  |
+
+</details>
+
+<details>
+<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
+
+Main method of the FB
 
 </details>
 

@@ -9,24 +9,24 @@
 
 Source: [GBL/POUs/1_Management_Layer/PackMLManagement/PackMLStatusManager/FB_PackML_StatusManager.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/1_Management_Layer/PackMLManagement/PackMLStatusManager/FB_PackML_StatusManager.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Outputs](#outputs)
 - [Methods](#methods)
-- [Properties](#properties)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class FB_PackML_StatusManager {
-        +q_astPackML_status: ARRAY[1..Param_packML.c_nMaxNrOfChildren] OF ST_PackML_Status
-        +m_AddChild() BOOL
+        +m_AddChild()
         +m_Main()
-        +m_AddHmi(): BOOL
         +p_bStaEnabled
         +p_itfStatusManager
+        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -40,6 +40,17 @@ classDiagram
 
     FB_PackML_StatusManager ..|> ITF_PackML_StatusManager : implements
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_PackML_StatusManager | m_AddChild | Method | Add child |
+| FB_PackML_StatusManager | m_Main | Method | Main method of the FB |
+| FB_PackML_StatusManager | p_bStaEnabled | Property |  |
+| FB_PackML_StatusManager | p_itfStatusManager | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
 
 ## Relationships
 
@@ -79,26 +90,6 @@ Add child
 <summary><strong>m_Main</strong></summary>
 
 Main method of the FB
-
-</details>
-
-## Properties
-
-<details>
-<summary><strong>p_bStaEnabled</strong></summary>
-
-```st
-PROPERTY p_bStaEnabled : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfStatusManager</strong></summary>
-
-```st
-PROPERTY p_itfStatusManager : ITF_PackML_StatusManager
-```
 
 </details>
 

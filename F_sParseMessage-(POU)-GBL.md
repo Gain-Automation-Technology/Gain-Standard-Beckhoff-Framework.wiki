@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/TcpIp/TcpIpResponder/F_sParseMessage.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/TcpIp/TcpIpResponder/F_sParseMessage.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [InOuts](#inouts)
 
@@ -20,14 +22,6 @@ Source: [GBL/POUs/5_Auxiliary/TcpIp/TcpIpResponder/F_sParseMessage.TcPOU](https:
 ```mermaid
 classDiagram
     class F_sParseMessage {
-        +i_sMessage: STRING(255)
-        +i_sSeparationCharacters: STRING
-        +i_bEnableCheckMessageLength: BOOL = FALSE
-        +i_bEnableLogging: BOOL = FALSE
-        +i_itfResponder: ITF_TcpIp_Responder
-        -t_bMaxSegmentSizeExceeded: BOOL
-        -t_sTooLargeMessageSegment: STRING(255)
-        -t_nMessageLength: INT
     }
 ```
 

@@ -9,10 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/Ethercat/EtherCat_NetworkStatus/DUTs/FB_EtherCat_NetworkStatus_Config.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Ethercat/EtherCat_NetworkStatus/DUTs/FB_EtherCat_NetworkStatus_Config.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Properties](#properties)
+- [Total Members Overview](#total-members-overview)
 
 ## Class Diagram
 
@@ -30,6 +31,14 @@ classDiagram
     FB_EtherCat_NetworkStatus_Config ..|> ITF_EtherCat_NetworkStatus_Config : implements
 ```
 
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_EtherCat_NetworkStatus_Config | p_aitfCfgAlmECatSlaveDiag | Property |  |
+| FB_EtherCat_NetworkStatus_Config | p_itfCfgAlmECatMaster | Property |  |
+
 ## Relationships
 
 ### Inheritance/Extension
@@ -40,24 +49,4 @@ classDiagram
 
 - Implements: `ITF_EtherCat_NetworkStatus_Config`
 
-
-## Properties
-
-<details>
-<summary><strong>p_aitfCfgAlmECatSlaveDiag</strong></summary>
-
-```st
-PROPERTY p_aitfCfgAlmECatSlaveDiag : ARRAY[0..3] OF ITF_AlarmHandler_Config
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfCfgAlmECatMaster</strong></summary>
-
-```st
-PROPERTY p_itfCfgAlmECatMaster : ITF_AlarmHandler_Config
-```
-
-</details>
 

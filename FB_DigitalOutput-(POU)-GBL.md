@@ -9,11 +9,12 @@
 
 Source: [GBL/POUs/5_Auxiliary/IO/DigitalOutput/FB_DigitalOutput.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/IO/DigitalOutput/FB_DigitalOutput.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
-- [Properties](#properties)
 
 ## Class Diagram
 
@@ -23,9 +24,9 @@ classDiagram
         +m_ForceOff()
         +m_ForceOn()
         +m_Main()
-        +m_AddHmi(): BOOL
         +p_bValue
         +p_itfConfig
+        +p_sInstancePath : FB_Base
     }
 
     class FB_BaseExt {
@@ -40,6 +41,18 @@ classDiagram
     FB_DigitalOutput ..|> ITF_DigitalOutput : implements
 ```
 
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_DigitalOutput | m_ForceOff | Method | Turn force value off and reset the force value. Returns TRUE if forcing is not turned off. |
+| FB_DigitalOutput | m_ForceOn | Method | Turn force value on and set the value with i_bValue. Returns TRUE if forcing is turned on. |
+| FB_DigitalOutput | m_Main | Method | Main method of the FB |
+| FB_DigitalOutput | p_bValue | Property |  |
+| FB_DigitalOutput | p_itfConfig | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
+
 ## Relationships
 
 ### Inheritance/Extension
@@ -51,23 +64,6 @@ classDiagram
 
 
 ## Methods
-
-<details>
-<summary><strong>_m_InitInterfaces</strong> → BOOL;</summary>
-
-Module initialization, set config interface.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_itfConfig` | `ITF_BaseExt_Config` | INPUT |  |
-| `i_itfStatistics` | `ITF_BaseExt_Statistics` | INPUT |  |
-
-#### Returns
-**BOOL;**
-
-</details>
 
 <details>
 <summary><strong>m_ForceOff</strong></summary>
@@ -95,26 +91,6 @@ Returns TRUE if forcing is turned on.
 <summary><strong>m_Main</strong></summary>
 
 Main method of the FB
-
-</details>
-
-## Properties
-
-<details>
-<summary><strong>p_bValue</strong></summary>
-
-```st
-PROPERTY p_bValue
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfConfig</strong></summary>
-
-```st
-PROPERTY p_itfConfig
-```
 
 </details>
 

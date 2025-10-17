@@ -1,5 +1,20 @@
+<div style="margin-bottom: 12px;">
+  <a href="How-to" style="text-decoration:none;">⬅️ Back to How-to Guides</a>
+</div>
+<div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 20px; border-radius: 8px; margin-bottom: 24px; color: white;">
+  <h1 style="margin: 0; color: white; font-size: 28px;">📚 build a standard sequencer</h1>
+  <p style="margin: 8px 0 0 0; opacity: 0.9; font-size: 16px;">Gain Beckhoff Library - How-to Guide</p>
+</div>
+
+<div style="background: #f8f9fa; border-left: 4px solid #28a745; padding: 16px; margin-bottom: 24px;">
+  <strong>💡 Quick Navigation</strong><br>
+  Use your browser's table of contents (Ctrl+F to search) or the section headers below to quickly jump to specific parts of this guide.
+</div>
+
+<div style="max-width: 900px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;">
+
 ___
-[[_TOC_]]
+
 ___
 # Introduction
 To create a standardized sequence, the following blocks are needed:
@@ -37,7 +52,7 @@ VAR_INST
 	s_fbSeqControl	: FB_SeqControl;
 	s_eSeq		: E_SeqBase;
 END_VAR
-```
+```structured-text
 
 ## Example of sequence exceptions
 ```Pascal
@@ -56,7 +71,7 @@ IF s_eSeq = E_SeqBase.Step2
 THEN
 	s_fbSeqControl.m_ReqStep(E_SeqBase.Step1);
 END_IF
-```
+```structured-text
 
 ## Example of a call of the Sequence control (in a none PackML method)
 ```Pascal
@@ -65,7 +80,7 @@ s_fbSeqControl(
 	i_bReqStart	:= i_bReqRestartSequence,
 	i_rnActSeqStep	:= s_eSeq,
 	i_sActSeqStep	:= TO_STRING(s_eSeq));
-```
+```structured-text
 
 ## Example of a call of the Sequence control (in a PackML method)
 ```Pascal
@@ -74,7 +89,7 @@ s_fbSeqControl(
 	i_bReqStart	:= s_fbPackML.p_bStateEntry,
 	i_rnActSeqStep	:= s_eSeq,
 	i_sActSeqStep	:= TO_STRING(s_eSeq));
-```
+```structured-text
 
 ## Example of a sequence
 ```Pascal
@@ -98,7 +113,7 @@ CASE s_eSeq OF
 		;
 
 END_CASE
-```
+```structured-text
 
 ## Example of sequence state to local state
 ```Pascal
@@ -107,9 +122,23 @@ F_SeqControl_Status(
 	q_bStaFinished	=> _m_DriveReset,
 	q_bStaIdle	=> ,
 	q_bStaError	=> );
-```
+```structured-text
 ## Example of sequence state to PackML state complete
 ```Pascal
 s_fbPackML.p_bStateComplete	:= F_bSeqControl_StaFinished(s_eSeq);
-```
+```structured-text
 
+
+
+</div>
+
+---
+
+<div style="background: #f1f8ff; border: 1px solid #c5d6e8; border-radius: 6px; padding: 16px; margin-top: 32px;">
+  <strong>📖 Need more help?</strong><br>
+  <ul style="margin: 8px 0 0 0; padding-left: 20px;">
+    <li>Check other <a href="../How-to.md">How-to guides</a></li>
+    <li>Browse the <a href="../Home.md">library documentation</a></li>
+    <li>Review the <a href="../Gain-PLC-Standard.md">PLC standards</a></li>
+  </ul>
+</div>

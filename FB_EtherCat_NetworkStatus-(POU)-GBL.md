@@ -9,26 +9,23 @@
 
 Source: [GBL/POUs/5_Auxiliary/Ethercat/EtherCat_NetworkStatus/FB_EtherCat_NetworkStatus.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Ethercat/EtherCat_NetworkStatus/FB_EtherCat_NetworkStatus.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 - [Methods](#methods)
-- [Properties](#properties)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class FB_EtherCat_NetworkStatus {
-        +i_bReqEnable: BOOL
-        +i_bSimulateEcatMasterState_Ok: BOOL
-        +i_itfAlarmCollector: ITF_AlarmCollector_Connector
-        +q_bStaNetworkOk: BOOL
         +m_Main()
-        +m_AddHmi(): BOOL
         +p_itfConfig
+        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -36,6 +33,15 @@ classDiagram
 
     FB_EtherCat_NetworkStatus --|> FB_Base : extends
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_EtherCat_NetworkStatus | m_Main | Method | Main method implementation |
+| FB_EtherCat_NetworkStatus | p_itfConfig | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
 
 ## Relationships
 
@@ -68,17 +74,6 @@ classDiagram
 <summary><strong>m_Main</strong></summary>
 
 Main method implementation
-
-</details>
-
-## Properties
-
-<details>
-<summary><strong>p_itfConfig</strong></summary>
-
-```st
-PROPERTY p_itfConfig
-```
 
 </details>
 

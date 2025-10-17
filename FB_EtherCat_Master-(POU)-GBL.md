@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/Ethercat/EtherCat_Master/FB_EtherCat_Master.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Ethercat/EtherCat_Master/FB_EtherCat_Master.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 - [InOuts](#inouts)
@@ -22,11 +24,6 @@ Source: [GBL/POUs/5_Auxiliary/Ethercat/EtherCat_Master/FB_EtherCat_Master.TcPOU]
 ```mermaid
 classDiagram
     class FB_EtherCat_Master {
-        +i_bReqEnable: BOOL
-        +i_itfConfig: ITF_EtherCat_NetworkStatus_Config
-        +i_itfAlarmCollector: ITF_AlarmCollector_Connector
-        +q_bStaNetworkOk: BOOL
-        +q_sEcMasterNetId: T_AmsNetId
     }
 ```
 
@@ -52,33 +49,4 @@ classDiagram
 | ---- | ---- | ---- | ----------- |
 | `iq_astExcludedSlaveAddresses` |`ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_ExcludeSlaveAlarm`| `` |  |
 
-
-## Methods
-
-<details>
-<summary><strong>_m_Alarms</strong></summary>
-
-Monitor alarm conditions
-
-</details>
-
-<details>
-<summary><strong>_m_Init</strong></summary>
-
-Module initialization, set initial data.
-
-</details>
-
-<details>
-<summary><strong>_m_MainDiag</strong></summary>
-
-Monitor alarm conditions
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `iq_astExcludedSlaveAddresses` | `ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_ExcludeSlaveAlarm` | INOUT |  |
-
-</details>
 

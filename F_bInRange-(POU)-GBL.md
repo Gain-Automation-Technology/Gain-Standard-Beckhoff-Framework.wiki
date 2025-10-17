@@ -9,18 +9,17 @@
 
 Source: [GBL/POUs/5_Auxiliary/F_bInRange.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/F_bInRange.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class F_bInRange {
-        -i_fMin: LREAL
-        -i_fMax: LREAL
-        -i_fVar: LREAL
     }
 ```
 

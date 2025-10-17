@@ -9,30 +9,23 @@
 
 Source: [GBL/POUs/5_Auxiliary/IO/PushButtonLight/FB_PushButtonLight.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/IO/PushButtonLight/FB_PushButtonLight.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 - [Methods](#methods)
-- [Properties](#properties)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class FB_PushButtonLight {
-        +i_bReqLightOn: BOOL
-        +i_bReqFlashLight: BOOL
-        +q_bStaInput: BOOL
-        +q_bStaInputRaw: BOOL
-        +q_bStaInputOsr: BOOL
-        +q_bStaInputOsf: BOOL
-        +q_bStaInputRawOsr: BOOL
-        +q_bStaInputRawOsf: BOOL
         +m_Main()
-        +m_AddHmi(): BOOL
         +p_itfConfig
+        +p_sInstancePath : FB_Base
     }
 
     class FB_BaseExt {
@@ -46,6 +39,15 @@ classDiagram
 
     FB_PushButtonLight ..|> ITF_PushButtonLight : implements
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_PushButtonLight | m_Main | Method | Main method of the FB |
+| FB_PushButtonLight | p_itfConfig | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
 
 ## Relationships
 
@@ -78,44 +80,9 @@ classDiagram
 ## Methods
 
 <details>
-<summary><strong>_m_InitInterfaces</strong> → BOOL;</summary>
-
-Module initialization, set config interface.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_itfConfig` | `ITF_BaseExt_Config` | INPUT |  |
-| `i_itfStatistics` | `ITF_BaseExt_Statistics` | INPUT |  |
-
-#### Returns
-**BOOL;**
-
-</details>
-
-<details>
-<summary><strong>_m_Inputs</strong></summary>
-
-Read hardware and module inputs. If applicable, apply filtering, scaling and/or conversion to local variables.
-
-</details>
-
-<details>
 <summary><strong>m_Main</strong></summary>
 
 Main method of the FB
-
-</details>
-
-## Properties
-
-<details>
-<summary><strong>p_itfConfig</strong></summary>
-
-```st
-PROPERTY p_itfConfig
-```
 
 </details>
 

@@ -9,9 +9,11 @@
 
 Source: [GBL_HMI/POUs/4_Control_Modules/HMI_CM_Servo/HMI_CM_ServoAX8000.TcPOU](https://github.com/Gain-Automation-Technology/GBL_HMI/blob/main/GBL_HMI/POUs/4_Control_Modules/HMI_CM_Servo/HMI_CM_ServoAX8000.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Methods](#methods)
 
@@ -20,9 +22,7 @@ Source: [GBL_HMI/POUs/4_Control_Modules/HMI_CM_Servo/HMI_CM_ServoAX8000.TcPOU](h
 ```mermaid
 classDiagram
     class HMI_CM_ServoAX8000 {
-        +i_eCfgMoveAbs: E_HMI_CM_SERVO_MoveAbsMode_Direction = E_HMI_CM_SERVO_MoveAbsMode_Direction.MoveToModuloPosShortestWay
         +m_HmiUpdateStates()
-        +m_AddHmi(): BOOL
     }
 
     class FB_HMI_Base {
@@ -30,6 +30,13 @@ classDiagram
 
     HMI_CM_ServoAX8000 --|> FB_HMI_Base : extends
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| HMI_CM_ServoAX8000 | m_HmiUpdateStates | Method | Hmi update states |
 
 ## Relationships
 
@@ -49,19 +56,6 @@ classDiagram
 
 
 ## Methods
-
-<details>
-<summary><strong>_m_HmiControl</strong></summary>
-
-Hmi control
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_bAlwControl` | `BOOL` | INPUT |  |
-
-</details>
 
 <details>
 <summary><strong>m_HmiUpdateStates</strong></summary>

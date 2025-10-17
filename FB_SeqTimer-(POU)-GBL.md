@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/Sequence/FB_SeqTimer.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Sequence/FB_SeqTimer.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 - [Methods](#methods)
@@ -21,11 +23,8 @@ Source: [GBL/POUs/5_Auxiliary/Sequence/FB_SeqTimer.TcPOU](https://github.com/Gai
 ```mermaid
 classDiagram
     class FB_SeqTimer {
-        +i_nSeq: INT
-        +q_tmStepTime: TIME
-        +q_bEntry: BOOL
         +m_Main()
-        +m_AddHmi(): BOOL
+        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -33,6 +32,14 @@ classDiagram
 
     FB_SeqTimer --|> FB_Base : extends
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_SeqTimer | m_Main | Method | Main method of the FB. |
+| FB_Base | p_sInstancePath | Property |  |
 
 ## Relationships
 

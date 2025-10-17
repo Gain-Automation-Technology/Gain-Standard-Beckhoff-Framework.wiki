@@ -9,24 +9,23 @@
 
 Source: [GBL_Camming/POUs/4_Control_Modules/CM_Servo_Camming/CM_Servo_CammingAddon.TcPOU](https://github.com/Gain-Automation-Technology/GBL_Camming/blob/main/GBL_Camming/POUs/4_Control_Modules/CM_Servo_Camming/CM_Servo_CammingAddon.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Outputs](#outputs)
 - [Methods](#methods)
-- [Properties](#properties)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class CM_Servo_CammingAddon {
-        +q_bCamInSync: BOOL
-        +FB_init() BOOL
+        +FB_init()
         +m_CamIn()
         +m_CamScale()
         +m_Main()
-        +m_AddHmi(): BOOL
         +p_itfAxis
     }
 
@@ -41,6 +40,17 @@ classDiagram
 
     CM_Servo_CammingAddon ..|> ITF_CM_ServoAddOn : implements
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| CM_Servo_CammingAddon | FB_init | Method | Module initialization, set initial data, set interface connection to base CM. |
+| CM_Servo_CammingAddon | m_CamIn | Method | Activates a master-slave coupling (by a cam-table coupling). Uses the Beckhoff library function MC_CamIn_V2  Returns TRUE if cam-coupling was succesful |
+| CM_Servo_CammingAddon | m_CamScale | Method | Set new scale and/or offset for an active coupling by cam-table. Uses the Beckhoff library function MC_CamScaling_V2  Returns TRUE if scale adjustment was succesful |
+| CM_Servo_CammingAddon | m_Main | Method | Main method of the AddOn Control Module |
+| CM_Servo_CammingAddon | p_itfAxis | Property |  |
 
 ## Relationships
 
@@ -59,13 +69,6 @@ classDiagram
 
 
 ## Methods
-
-<details>
-<summary><strong>_m_CallMCFunctions</strong></summary>
-
-Call mc functions
-
-</details>
 
 <details>
 <summary><strong>FB_init</strong> → BOOL</summary>
@@ -145,17 +148,6 @@ Returns TRUE if scale adjustment was succesful
 <summary><strong>m_Main</strong></summary>
 
 Main method of the AddOn Control Module
-
-</details>
-
-## Properties
-
-<details>
-<summary><strong>p_itfAxis</strong></summary>
-
-```st
-PROPERTY p_itfAxis : GBL.ITF_CM_Encoder_Base
-```
 
 </details>
 

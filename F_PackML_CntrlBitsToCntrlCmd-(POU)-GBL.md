@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/PackML/F_PackML_CntrlBitsToCntrlCmd.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/PackML/F_PackML_CntrlBitsToCntrlCmd.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 
 ## Class Diagram
@@ -19,8 +21,6 @@ Source: [GBL/POUs/5_Auxiliary/PackML/F_PackML_CntrlBitsToCntrlCmd.TcPOU](https:/
 ```mermaid
 classDiagram
     class F_PackML_CntrlBitsToCntrlCmd {
-        +i_stCntrlBits: ST_PackML_CntrlCmdBits
-        +i_eActState: E_PackML_State
     }
 ```
 

@@ -9,20 +9,41 @@
 
 Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoStepper/_Config/FB_CM_ServoStepper_Config.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_ServoStepper/_Config/FB_CM_ServoStepper_Config.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Properties](#properties)
+- [Total Members Overview](#total-members-overview)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class FB_CM_ServoStepper_Config {
-        +m_AddHmi(): BOOL
+        +m_Main() : FB_Base
         +p_bEnableManualReference
         +p_bReqPosAfterReference
         +p_eSetReferencetype
+        +p_fReqPosAfterReference
+        +p_fSetMaxRefDistance
+        +p_itfAlmNotRef
+        +p_itfAlmRefRunning
+        +p_itfAlmRefToLong
+        +p_itfAlmServoDrive
+        +p_itfDtReference
+        +p_tmReferenceTimeOut
+        +p_bEnableManualForward : FB_CM_Servo_Base_Config
+        +p_bEnableManualReverse : FB_CM_Servo_Base_Config
+        +p_itfAlmNotReady : FB_CM_Servo_Base_Config
+        +p_bEnableCalibration : FB_CM_Encoder_Base_Config
+        +p_eAxisType : FB_CM_Encoder_Base_Config
+        +p_fSetReferencePos : FB_CM_Encoder_Base_Config
+        +p_itfAlmAxis : FB_CM_Encoder_Base_Config
+        +p_itfAlmServoCommand : FB_CM_Encoder_Base_Config
+        +p_itfAlmWriteEncoderOffset : FB_CM_Encoder_Base_Config
+        +p_bCfgEnable : FB_CM_Base_Config
+        +p_stCfgEventEntry : FB_CM_Base_Config
+        +p_sInstancePath : FB_Base
     }
 
     class FB_CM_Servo_Base_Config {
@@ -37,6 +58,36 @@ classDiagram
     FB_CM_ServoStepper_Config ..|> ITF_CM_ServoStepper_Config : implements
 ```
 
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_CM_ServoStepper_Config | p_bEnableManualReference | Property |  |
+| FB_CM_ServoStepper_Config | p_bReqPosAfterReference | Property |  |
+| FB_CM_ServoStepper_Config | p_eSetReferencetype | Property |  |
+| FB_CM_ServoStepper_Config | p_fReqPosAfterReference | Property |  |
+| FB_CM_ServoStepper_Config | p_fSetMaxRefDistance | Property |  |
+| FB_CM_ServoStepper_Config | p_itfAlmNotRef | Property |  |
+| FB_CM_ServoStepper_Config | p_itfAlmRefRunning | Property |  |
+| FB_CM_ServoStepper_Config | p_itfAlmRefToLong | Property |  |
+| FB_CM_ServoStepper_Config | p_itfAlmServoDrive | Property |  |
+| FB_CM_ServoStepper_Config | p_itfDtReference | Property |  |
+| FB_CM_ServoStepper_Config | p_tmReferenceTimeOut | Property |  |
+| FB_Base | m_Main | Method | Main method of the FB |
+| FB_CM_Servo_Base_Config | p_bEnableManualForward | Property |  |
+| FB_CM_Servo_Base_Config | p_bEnableManualReverse | Property |  |
+| FB_CM_Servo_Base_Config | p_itfAlmNotReady | Property |  |
+| FB_CM_Encoder_Base_Config | p_bEnableCalibration | Property |  |
+| FB_CM_Encoder_Base_Config | p_eAxisType | Property |  |
+| FB_CM_Encoder_Base_Config | p_fSetReferencePos | Property |  |
+| FB_CM_Encoder_Base_Config | p_itfAlmAxis | Property |  |
+| FB_CM_Encoder_Base_Config | p_itfAlmServoCommand | Property |  |
+| FB_CM_Encoder_Base_Config | p_itfAlmWriteEncoderOffset | Property |  |
+| FB_CM_Base_Config | p_bCfgEnable | Property |  |
+| FB_CM_Base_Config | p_stCfgEventEntry | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
+
 ## Relationships
 
 ### Inheritance/Extension
@@ -47,104 +98,12 @@ classDiagram
 - Implements: `ITF_CM_ServoStepper_Config`
 
 
-## Properties
+## Methods
 
 <details>
-<summary><strong>p_bEnableManualReference</strong></summary>
+<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
 
-```st
-PROPERTY p_bEnableManualReference
-```
-
-</details>
-
-<details>
-<summary><strong>p_bReqPosAfterReference</strong></summary>
-
-```st
-PROPERTY p_bReqPosAfterReference
-```
-
-</details>
-
-<details>
-<summary><strong>p_eSetReferencetype</strong></summary>
-
-```st
-PROPERTY p_eSetReferencetype
-```
-
-</details>
-
-<details>
-<summary><strong>p_fReqPosAfterReference</strong></summary>
-
-```st
-PROPERTY p_fReqPosAfterReference
-```
-
-</details>
-
-<details>
-<summary><strong>p_fSetMaxRefDistance</strong></summary>
-
-```st
-PROPERTY p_fSetMaxRefDistance
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfAlmNotRef</strong></summary>
-
-```st
-PROPERTY p_itfAlmNotRef
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfAlmRefRunning</strong></summary>
-
-```st
-PROPERTY p_itfAlmRefRunning
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfAlmRefToLong</strong></summary>
-
-```st
-PROPERTY p_itfAlmRefToLong
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfAlmServoDrive</strong></summary>
-
-```st
-PROPERTY p_itfAlmServoDrive
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfDtReference</strong></summary>
-
-```st
-PROPERTY p_itfDtReference
-```
-
-</details>
-
-<details>
-<summary><strong>p_tmReferenceTimeOut</strong></summary>
-
-```st
-PROPERTY p_tmReferenceTimeOut
-```
+Main method of the FB
 
 </details>
 

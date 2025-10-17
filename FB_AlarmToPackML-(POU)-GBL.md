@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/PackML/FB_AlarmToPackML.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/PackML/FB_AlarmToPackML.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 
 ## Class Diagram
@@ -19,9 +21,6 @@ Source: [GBL/POUs/5_Auxiliary/PackML/FB_AlarmToPackML.TcPOU](https://github.com/
 ```mermaid
 classDiagram
     class FB_AlarmToPackML {
-        +i_eAlarmState: E_Alarm_Severity
-        +i_itfPackML_Command: ITF_PackML_Command
-        +m_AddHmi(): BOOL
     }
 
     class fb_base {
@@ -29,6 +28,12 @@ classDiagram
 
     FB_AlarmToPackML --|> fb_base : extends
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
 
 ## Relationships
 

@@ -9,11 +9,12 @@
 
 Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve_Base/_Statistics/FB_CM_Valve_Base_Statistics.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Valve/CM_Valve_Base/_Statistics/FB_CM_Valve_Base_Statistics.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
-- [Properties](#properties)
 
 ## Class Diagram
 
@@ -24,10 +25,13 @@ classDiagram
         +m_IncOn()
         +m_IncRelease()
         +m_Reset()
-        +m_AddHmi(): BOOL
+        +m_IncCntFaults() : FB_CM_Base_Statistics
+        +m_Main() : FB_Base
         +p_nCntOff
         +p_nCntOn
         +p_nCntRelease
+        +p_nCntFaults : FB_CM_Base_Statistics
+        +p_sInstancePath : FB_Base
     }
 
     class FB_CM_Base_Statistics {
@@ -41,6 +45,23 @@ classDiagram
 
     FB_CM_Valve_Base_Statistics ..|> ITF_CM_Valve_Base_Statistics : implements
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_CM_Valve_Base_Statistics | m_IncOff | Method | Inc off |
+| FB_CM_Valve_Base_Statistics | m_IncOn | Method | Inc on |
+| FB_CM_Valve_Base_Statistics | m_IncRelease | Method | Inc release |
+| FB_CM_Valve_Base_Statistics | m_Reset | Method | Reset state |
+| FB_CM_Valve_Base_Statistics | p_nCntOff | Property |  |
+| FB_CM_Valve_Base_Statistics | p_nCntOn | Property |  |
+| FB_CM_Valve_Base_Statistics | p_nCntRelease | Property |  |
+| FB_CM_Base_Statistics | m_IncCntFaults | Method | Inc cnt faults |
+| FB_Base | m_Main | Method | Main method of the FB |
+| FB_CM_Base_Statistics | p_nCntFaults | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
 
 ## Relationships
 
@@ -82,32 +103,17 @@ Reset state
 
 </details>
 
-## Properties
-
 <details>
-<summary><strong>p_nCntOff</strong></summary>
+<summary><strong>m_IncCntFaults <em>(inherited from FB_CM_Base_Statistics)</em></strong></summary>
 
-```st
-PROPERTY p_nCntOff : = &#39;call&#39;}
-```
+Inc cnt faults
 
 </details>
 
 <details>
-<summary><strong>p_nCntOn</strong></summary>
+<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
 
-```st
-PROPERTY p_nCntOn : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_nCntRelease</strong></summary>
-
-```st
-PROPERTY p_nCntRelease : = &#39;call&#39;}
-```
+Main method of the FB
 
 </details>
 

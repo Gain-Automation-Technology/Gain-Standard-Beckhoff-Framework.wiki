@@ -9,20 +9,23 @@
 
 Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve/_Hardware/FB_CM_Valve_Hardware.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Valve/CM_Valve/_Hardware/FB_CM_Valve_Hardware.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Properties](#properties)
+- [Total Members Overview](#total-members-overview)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class FB_CM_Valve_Hardware {
-        +m_AddHmi(): BOOL
+        +m_Main() : FB_Base
         +p_ItfFbOff
         +p_ItfFbOn
         +p_itfVvOff
+        +p_itfVvOn
+        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -37,6 +40,18 @@ classDiagram
     FB_CM_Valve_Hardware ..|> ITF_CM_Valve_Hardware : implements
 ```
 
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_CM_Valve_Hardware | p_ItfFbOff | Property |  |
+| FB_CM_Valve_Hardware | p_ItfFbOn | Property |  |
+| FB_CM_Valve_Hardware | p_itfVvOff | Property |  |
+| FB_CM_Valve_Hardware | p_itfVvOn | Property |  |
+| FB_Base | m_Main | Method | Main method of the FB |
+| FB_Base | p_sInstancePath | Property |  |
+
 ## Relationships
 
 ### Inheritance/Extension
@@ -47,41 +62,12 @@ classDiagram
 - Implements: `ITF_CM_Valve_Hardware`
 
 
-## Properties
+## Methods
 
 <details>
-<summary><strong>p_ItfFbOff</strong></summary>
+<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
 
-```st
-PROPERTY p_ItfFbOff
-```
-
-</details>
-
-<details>
-<summary><strong>p_ItfFbOn</strong></summary>
-
-```st
-PROPERTY p_ItfFbOn
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfVvOff</strong></summary>
-
-```st
-PROPERTY p_itfVvOff
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfVvOn</strong></summary>
-
-```st
-PROPERTY p_itfVvOn
-```
+Main method of the FB
 
 </details>
 

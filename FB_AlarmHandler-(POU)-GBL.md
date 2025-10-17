@@ -9,30 +9,35 @@
 
 Source: [GBL/POUs/1_Management_Layer/AlarmManagement/AlarmHandler/FB_AlarmHandler.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/1_Management_Layer/AlarmManagement/AlarmHandler/FB_AlarmHandler.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Methods](#methods)
-- [Properties](#properties)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class FB_AlarmHandler {
-        +i_bCmdRaise: BOOL
-        +i_sMessage: STRING(Param_Alarms.c_nMaxMessageLength)
-        +i_itfAlarmCollector: ITF_AlarmCollector
-        +m_AddExtension() BOOL
+        +m_AddExtension()
         +m_CmdClear()
         +m_CmdRaise()
         +m_Main()
         +m_Update()
-        +m_AddHmi(): BOOL
         +p_bStaClearable
         +p_bStaEnabled
         +p_bStaRaised
+        +p_eAlarmState
+        +p_itfAlarmCollector
+        +p_itfConfig
+        +p_sEventText
+        +p_stIpSourceInfo
+        +p_tmTimeCleared
+        +p_tmTimeRaised
+        +p_sInstancePath : FB_Base
     }
 
     class FB_BaseExt {
@@ -46,6 +51,28 @@ classDiagram
 
     FB_AlarmHandler ..|> ITF_AlarmHandler : implements
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_AlarmHandler | m_AddExtension | Method | Add a extension to the alarm handler Returns TRUE when extension is added or is already added Returns FALSE when extension buffer is full |
+| FB_AlarmHandler | m_CmdClear | Method | Methode to reset the alarm |
+| FB_AlarmHandler | m_CmdRaise | Method | Methode to set the alarm with optional message texts, with adjustable delay time |
+| FB_AlarmHandler | m_Main | Method | Main method of the Alarm handler |
+| FB_AlarmHandler | m_Update | Method | Set value |
+| FB_AlarmHandler | p_bStaClearable | Property |  |
+| FB_AlarmHandler | p_bStaEnabled | Property |  |
+| FB_AlarmHandler | p_bStaRaised | Property |  |
+| FB_AlarmHandler | p_eAlarmState | Property |  |
+| FB_AlarmHandler | p_itfAlarmCollector | Property |  |
+| FB_AlarmHandler | p_itfConfig | Property |  |
+| FB_AlarmHandler | p_sEventText | Property |  |
+| FB_AlarmHandler | p_stIpSourceInfo | Property |  |
+| FB_AlarmHandler | p_tmTimeCleared | Property |  |
+| FB_AlarmHandler | p_tmTimeRaised | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
 
 ## Relationships
 
@@ -66,16 +93,6 @@ classDiagram
 
 
 ## Methods
-
-<details>
-<summary><strong>_m_InitAlarm</strong> → BOOL;</summary>
-
-Initialize alarm
-
-#### Returns
-**BOOL;**
-
-</details>
 
 <details>
 <summary><strong>m_AddExtension</strong> → BOOL</summary>
@@ -133,98 +150,6 @@ Set value
 |------|------|-----------|-------------|
 | `i_bCmdRaise` | `BOOL` | INPUT |  |
 | `i_sMessage` | `STRING(Param_Alarms.c_nMaxMessageLength)` | INPUT |  |
-
-</details>
-
-## Properties
-
-<details>
-<summary><strong>p_bStaClearable</strong></summary>
-
-```st
-PROPERTY p_bStaClearable
-```
-
-</details>
-
-<details>
-<summary><strong>p_bStaEnabled</strong></summary>
-
-```st
-PROPERTY p_bStaEnabled
-```
-
-</details>
-
-<details>
-<summary><strong>p_bStaRaised</strong></summary>
-
-```st
-PROPERTY p_bStaRaised
-```
-
-</details>
-
-<details>
-<summary><strong>p_eAlarmState</strong></summary>
-
-```st
-PROPERTY p_eAlarmState
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfAlarmCollector</strong></summary>
-
-```st
-PROPERTY p_itfAlarmCollector
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfConfig</strong></summary>
-
-```st
-PROPERTY p_itfConfig
-```
-
-</details>
-
-<details>
-<summary><strong>p_sEventText</strong></summary>
-
-```st
-PROPERTY p_sEventText
-```
-
-</details>
-
-<details>
-<summary><strong>p_stIpSourceInfo</strong></summary>
-
-```st
-PROPERTY p_stIpSourceInfo
-```
-
-</details>
-
-<details>
-<summary><strong>p_tmTimeCleared</strong></summary>
-
-```st
-PROPERTY p_tmTimeCleared
-```
-
-</details>
-
-<details>
-<summary><strong>p_tmTimeRaised</strong></summary>
-
-```st
-PROPERTY p_tmTimeRaised
-```
 
 </details>
 

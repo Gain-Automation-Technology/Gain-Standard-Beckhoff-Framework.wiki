@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/TcpIp/FB_TcpIp.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/TcpIp/FB_TcpIp.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 - [InOuts](#inouts)
@@ -22,22 +24,12 @@ Source: [GBL/POUs/5_Auxiliary/TcpIp/FB_TcpIp.TcPOU](https://github.com/Gain-Auto
 ```mermaid
 classDiagram
     class FB_TcpIp {
-        +i_sSrvNetId: T_AmsNetID = ''
-        +i_sRemoteHost: T_IPv4Addr = '127.0.0.1'
-        +i_nRemotePort: UDINT = 260
-        +i_bEnable: BOOL = FALSE
-        +i_tmReconnect: TIME = T#45S
-        +i_tmReceiveTimeout: TIME = T#1S
-        +i_tmSendTimeout: TIME = T#1S
-        +q_eState: E_SocketConnectionState = eSOCKET_DISCONNECTED
-        +q_nSocketHandle: t_HSOCKET
-        +q_bNewDataInBuffer: BOOL
         +m_AcknowledgeNewDataInBuffer()
         +m_Main()
         +m_Send()
         +m_SendAcknowledgeReceived()
         +m_SendReset()
-        +m_AddHmi(): BOOL
+        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -45,6 +37,18 @@ classDiagram
 
     FB_TcpIp --|> FB_Base : extends
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_TcpIp | m_AcknowledgeNewDataInBuffer | Method | This method resets the &#39;new data in buffer&#39; flag. The method should be called each time the buffer is evaluated since then the the &#39;new data in buffer&#39; flag can be used to know when the buffer should again be re-evaluated. Returns TRUE when acknowledged that the method completed succesfully. |
+| FB_TcpIp | m_Main | Method | Main method of the FB |
+| FB_TcpIp | m_Send | Method | This method is used to send a message. When it returns true the sending of the message is initiated. Actual sending and delivering can take longer. If a delivery acknowledgment is required, set input &#39;i_bRequireAcknowledgement&#39; to TRUE and query the acknowledgement using method &#39;m_SendAcknowledgeReceived&#39;. The acknowledgment must be queried until detected or else the acknowledgement flag will not be reset. 	 If the method returns false, another sending request is in progress. This method must must be called until it returns true. Then the sending of this message is initiated. |
+| FB_TcpIp | m_SendAcknowledgeReceived | Method | This method queries if an acknowledgement of the send message is already received. If so, this acknowledgement flag is automatically reset and this method returns TRUE. Note, for the acknowledgement flag to be set, the send command must be initiated with the parameter &#39;i_bRequireAcknowledgement&#39; set to TRUE. |
+| FB_TcpIp | m_SendReset | Method | This method resets the send sequencer. Typically call THIS METHOD in e.g. &#39;starting_auto&#39; TO ensure a clean start. Method returns TRUE when the send sequencer is reset. |
+| FB_Base | p_sInstancePath | Property |  |
 
 ## Relationships
 
@@ -84,20 +88,6 @@ classDiagram
 
 
 ## Methods
-
-<details>
-<summary><strong>_m_Receive</strong></summary>
-
-Receive
-
-</details>
-
-<details>
-<summary><strong>_m_Send</strong></summary>
-
-Send
-
-</details>
 
 <details>
 <summary><strong>m_AcknowledgeNewDataInBuffer</strong></summary>

@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/Calc Math/F_CalcQuadraticEquation.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Calc Math/F_CalcQuadraticEquation.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 
@@ -20,11 +22,6 @@ Source: [GBL/POUs/5_Auxiliary/Calc Math/F_CalcQuadraticEquation.TcPOU](https://g
 ```mermaid
 classDiagram
     class F_CalcQuadraticEquation {
-        +i_fa: LREAL
-        +i_fb: LREAL
-        +i_fc: LREAL
-        +q_stx: ST_ComplexValue
-        +q_stx2: ST_ComplexValue
     }
 ```
 

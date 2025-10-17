@@ -9,20 +9,44 @@
 
 Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/_DUTs/FB_CM_MotorVFD_Lenze_i5xx_Config.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/_DUTs/FB_CM_MotorVFD_Lenze_i5xx_Config.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Properties](#properties)
+- [Total Members Overview](#total-members-overview)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class FB_CM_MotorVFD_Lenze_i5xx_Config {
-        +m_AddHmi(): BOOL
+        +m_Main() : FB_Base
         +p_fCfgvelocityScaling_HmiMax
         +p_fCfgvelocityScaling_HmiMin
         +p_fCfgvelocityScaling_RpmMax
+        +p_fCfgvelocityScaling_RpmMin
+        +p_rastCfgDriveParameters
+        +p_rastCfgMotorParameter
+        +p_rstCfgAlmCommFault
+        +p_rstCfgAlmDriveError
+        +p_rstCfgAlmDriveInitFault
+        +p_rstCfgAlmDriveNotReady
+        +p_rstCfgAlmDriveWarning
+        +p_rstCfgAlmParamRangeFault
+        +p_rstCfgAlmParamReadFault
+        +p_rstCfgAlmParamWriteFault
+        +p_rstCfgAlmSlaveStateFault
+        +p_tmCfgDriveStartUpTime
+        +p_bCfgAlwReverse : FB_CM_MotorVFD_Base_Config
+        +p_bCfgInvertRotation : FB_CM_MotorVFD_Base_Config
+        +p_fCfgJogSpeed_Fast : FB_CM_MotorVFD_Base_Config
+        +p_fCfgJogSpeed_Slow : FB_CM_MotorVFD_Base_Config
+        +p_fCfgVelocityWindowSize : FB_CM_MotorVFD_Base_Config
+        +p_rstCfgAlmInvalidVelocity : FB_CM_MotorVFD_Base_Config
+        +p_rstCfgAlmReverseNotAllowed : FB_CM_MotorVFD_Base_Config
+        +p_bCfgEnable : FB_CM_Base_Config
+        +p_stCfgEventEntry : FB_CM_Base_Config
+        +p_sInstancePath : FB_Base
     }
 
     class FB_CM_MotorVFD_Base_Config {
@@ -37,6 +61,39 @@ classDiagram
     FB_CM_MotorVFD_Lenze_i5xx_Config ..|> ITF_CM_MotorVFD_Lenze_i5xx_Config : implements
 ```
 
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_CM_MotorVFD_Lenze_i5xx_Config | p_fCfgvelocityScaling_HmiMax | Property |  |
+| FB_CM_MotorVFD_Lenze_i5xx_Config | p_fCfgvelocityScaling_HmiMin | Property |  |
+| FB_CM_MotorVFD_Lenze_i5xx_Config | p_fCfgvelocityScaling_RpmMax | Property |  |
+| FB_CM_MotorVFD_Lenze_i5xx_Config | p_fCfgvelocityScaling_RpmMin | Property |  |
+| FB_CM_MotorVFD_Lenze_i5xx_Config | p_rastCfgDriveParameters | Property |  |
+| FB_CM_MotorVFD_Lenze_i5xx_Config | p_rastCfgMotorParameter | Property |  |
+| FB_CM_MotorVFD_Lenze_i5xx_Config | p_rstCfgAlmCommFault | Property |  |
+| FB_CM_MotorVFD_Lenze_i5xx_Config | p_rstCfgAlmDriveError | Property |  |
+| FB_CM_MotorVFD_Lenze_i5xx_Config | p_rstCfgAlmDriveInitFault | Property |  |
+| FB_CM_MotorVFD_Lenze_i5xx_Config | p_rstCfgAlmDriveNotReady | Property |  |
+| FB_CM_MotorVFD_Lenze_i5xx_Config | p_rstCfgAlmDriveWarning | Property |  |
+| FB_CM_MotorVFD_Lenze_i5xx_Config | p_rstCfgAlmParamRangeFault | Property |  |
+| FB_CM_MotorVFD_Lenze_i5xx_Config | p_rstCfgAlmParamReadFault | Property |  |
+| FB_CM_MotorVFD_Lenze_i5xx_Config | p_rstCfgAlmParamWriteFault | Property |  |
+| FB_CM_MotorVFD_Lenze_i5xx_Config | p_rstCfgAlmSlaveStateFault | Property |  |
+| FB_CM_MotorVFD_Lenze_i5xx_Config | p_tmCfgDriveStartUpTime | Property |  |
+| FB_Base | m_Main | Method | Main method of the FB |
+| FB_CM_MotorVFD_Base_Config | p_bCfgAlwReverse | Property |  |
+| FB_CM_MotorVFD_Base_Config | p_bCfgInvertRotation | Property |  |
+| FB_CM_MotorVFD_Base_Config | p_fCfgJogSpeed_Fast | Property |  |
+| FB_CM_MotorVFD_Base_Config | p_fCfgJogSpeed_Slow | Property |  |
+| FB_CM_MotorVFD_Base_Config | p_fCfgVelocityWindowSize | Property |  |
+| FB_CM_MotorVFD_Base_Config | p_rstCfgAlmInvalidVelocity | Property |  |
+| FB_CM_MotorVFD_Base_Config | p_rstCfgAlmReverseNotAllowed | Property |  |
+| FB_CM_Base_Config | p_bCfgEnable | Property |  |
+| FB_CM_Base_Config | p_stCfgEventEntry | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
+
 ## Relationships
 
 ### Inheritance/Extension
@@ -47,149 +104,12 @@ classDiagram
 - Implements: `ITF_CM_MotorVFD_Lenze_i5xx_Config`
 
 
-## Properties
+## Methods
 
 <details>
-<summary><strong>p_fCfgvelocityScaling_HmiMax</strong></summary>
+<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
 
-```st
-PROPERTY p_fCfgvelocityScaling_HmiMax : LREAL
-```
-
-</details>
-
-<details>
-<summary><strong>p_fCfgvelocityScaling_HmiMin</strong></summary>
-
-```st
-PROPERTY p_fCfgvelocityScaling_HmiMin : LREAL
-```
-
-</details>
-
-<details>
-<summary><strong>p_fCfgvelocityScaling_RpmMax</strong></summary>
-
-```st
-PROPERTY p_fCfgvelocityScaling_RpmMax : LREAL
-```
-
-</details>
-
-<details>
-<summary><strong>p_fCfgvelocityScaling_RpmMin</strong></summary>
-
-```st
-PROPERTY p_fCfgvelocityScaling_RpmMin : LREAL
-```
-
-</details>
-
-<details>
-<summary><strong>p_rastCfgDriveParameters</strong></summary>
-
-```st
-PROPERTY p_rastCfgDriveParameters : REFERENCE TO ARRAY[0..Param_Machine.c_nCmMotorVfdLenzeI5xx_NrOfDriveParams - 1] OF ST_CM_MotorVFD_Lenze_i5xx_CoE_ServiceDataObject
-```
-
-</details>
-
-<details>
-<summary><strong>p_rastCfgMotorParameter</strong></summary>
-
-```st
-PROPERTY p_rastCfgMotorParameter : REFERENCE TO ARRAY[0..Param_Machine.c_nCmMotorVfdLenzeI5xx_NrOfMotorParams - 1] OF ST_CM_MotorVFD_Lenze_i5xx_Parameter
-```
-
-</details>
-
-<details>
-<summary><strong>p_rstCfgAlmCommFault</strong></summary>
-
-```st
-PROPERTY p_rstCfgAlmCommFault : REFERENCE TO ST_AlarmHandler_Config
-```
-
-</details>
-
-<details>
-<summary><strong>p_rstCfgAlmDriveError</strong></summary>
-
-```st
-PROPERTY p_rstCfgAlmDriveError : REFERENCE TO ST_AlarmHandler_Config
-```
-
-</details>
-
-<details>
-<summary><strong>p_rstCfgAlmDriveInitFault</strong></summary>
-
-```st
-PROPERTY p_rstCfgAlmDriveInitFault : REFERENCE TO ST_AlarmHandler_Config
-```
-
-</details>
-
-<details>
-<summary><strong>p_rstCfgAlmDriveNotReady</strong></summary>
-
-```st
-PROPERTY p_rstCfgAlmDriveNotReady : REFERENCE TO ST_AlarmHandler_Config
-```
-
-</details>
-
-<details>
-<summary><strong>p_rstCfgAlmDriveWarning</strong></summary>
-
-```st
-PROPERTY p_rstCfgAlmDriveWarning : REFERENCE TO ST_AlarmHandler_Config
-```
-
-</details>
-
-<details>
-<summary><strong>p_rstCfgAlmParamRangeFault</strong></summary>
-
-```st
-PROPERTY p_rstCfgAlmParamRangeFault : REFERENCE TO ST_AlarmHandler_Config
-```
-
-</details>
-
-<details>
-<summary><strong>p_rstCfgAlmParamReadFault</strong></summary>
-
-```st
-PROPERTY p_rstCfgAlmParamReadFault : REFERENCE TO ST_AlarmHandler_Config
-```
-
-</details>
-
-<details>
-<summary><strong>p_rstCfgAlmParamWriteFault</strong></summary>
-
-```st
-PROPERTY p_rstCfgAlmParamWriteFault : REFERENCE TO ST_AlarmHandler_Config
-```
-
-</details>
-
-<details>
-<summary><strong>p_rstCfgAlmSlaveStateFault</strong></summary>
-
-```st
-PROPERTY p_rstCfgAlmSlaveStateFault : REFERENCE TO ST_AlarmHandler_Config
-```
-
-</details>
-
-<details>
-<summary><strong>p_tmCfgDriveStartUpTime</strong></summary>
-
-```st
-PROPERTY p_tmCfgDriveStartUpTime : TIME
-```
+Main method of the FB
 
 </details>
 

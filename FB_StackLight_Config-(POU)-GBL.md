@@ -9,20 +9,26 @@
 
 Source: [GBL/POUs/5_Auxiliary/StackLight/_Config/FB_StackLight_Config.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/StackLight/_Config/FB_StackLight_Config.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Properties](#properties)
+- [Total Members Overview](#total-members-overview)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class FB_StackLight_Config {
-        +m_AddHmi(): BOOL
+        +m_Main() : FB_Base
         +p_itfDoHorn
         +p_itfDoStackLight_Blue
         +p_itfDoStackLight_Green
+        +p_itfDoStackLight_Orange
+        +p_itfDoStackLight_Red
+        +p_itfDoStackLight_White
+        +p_tmStackLight_FlashTime
+        +p_sInstancePath : FB_Base
     }
 
     class FB_BaseExt_Config {
@@ -37,6 +43,21 @@ classDiagram
     FB_StackLight_Config ..|> ITF_StackLight_Config : implements
 ```
 
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_StackLight_Config | p_itfDoHorn | Property |  |
+| FB_StackLight_Config | p_itfDoStackLight_Blue | Property |  |
+| FB_StackLight_Config | p_itfDoStackLight_Green | Property |  |
+| FB_StackLight_Config | p_itfDoStackLight_Orange | Property |  |
+| FB_StackLight_Config | p_itfDoStackLight_Red | Property |  |
+| FB_StackLight_Config | p_itfDoStackLight_White | Property |  |
+| FB_StackLight_Config | p_tmStackLight_FlashTime | Property |  |
+| FB_Base | m_Main | Method | Main method of the FB |
+| FB_Base | p_sInstancePath | Property |  |
+
 ## Relationships
 
 ### Inheritance/Extension
@@ -47,68 +68,12 @@ classDiagram
 - Implements: `ITF_StackLight_Config`
 
 
-## Properties
+## Methods
 
 <details>
-<summary><strong>p_itfDoHorn</strong></summary>
+<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
 
-```st
-PROPERTY p_itfDoHorn
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfDoStackLight_Blue</strong></summary>
-
-```st
-PROPERTY p_itfDoStackLight_Blue
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfDoStackLight_Green</strong></summary>
-
-```st
-PROPERTY p_itfDoStackLight_Green
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfDoStackLight_Orange</strong></summary>
-
-```st
-PROPERTY p_itfDoStackLight_Orange
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfDoStackLight_Red</strong></summary>
-
-```st
-PROPERTY p_itfDoStackLight_Red
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfDoStackLight_White</strong></summary>
-
-```st
-PROPERTY p_itfDoStackLight_White
-```
-
-</details>
-
-<details>
-<summary><strong>p_tmStackLight_FlashTime</strong></summary>
-
-```st
-PROPERTY p_tmStackLight_FlashTime
-```
+Main method of the FB
 
 </details>
 

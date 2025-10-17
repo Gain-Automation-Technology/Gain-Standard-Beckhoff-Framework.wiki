@@ -9,9 +9,11 @@
 
 Source: [GBL_HMI/POUs/5_Auxiliary/HMI/Hmi_Led/FB_HmiLed.TcPOU](https://github.com/Gain-Automation-Technology/GBL_HMI/blob/main/GBL_HMI/POUs/5_Auxiliary/HMI/Hmi_Led/FB_HmiLed.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Methods](#methods)
 
@@ -20,11 +22,7 @@ Source: [GBL_HMI/POUs/5_Auxiliary/HMI/Hmi_Led/FB_HmiLed.TcPOU](https://github.co
 ```mermaid
 classDiagram
     class FB_HmiLed {
-        +i_bEnable: BOOL = TRUE
-        +i_bInvisible: BOOL
-        +i_eLedColor: E_Hmi_Color
         +m_Main()
-        +m_AddHmi(): BOOL
     }
 
     class FB_Base {
@@ -32,6 +30,13 @@ classDiagram
 
     FB_HmiLed --|> FB_Base : extends
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_HmiLed | m_Main | Method | Main method of the FB. |
 
 ## Relationships
 

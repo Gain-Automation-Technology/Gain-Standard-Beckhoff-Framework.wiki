@@ -9,11 +9,12 @@
 
 Source: [GBL/POUs/5_Auxiliary/Logging/FB_LoggerToRemote.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Logging/FB_LoggerToRemote.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
-- [Properties](#properties)
 
 ## Class Diagram
 
@@ -24,10 +25,12 @@ classDiagram
         +m_Finish()
         +m_InitLog()
         +m_Main()
-        +m_AddHmi(): BOOL
         +p_eSeverityLevel
         +p_nId
         +p_nIdReaded
+        +p_sCfgSeperationChars
+        +p_stLogData
+        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -41,6 +44,22 @@ classDiagram
 
     FB_LoggerToRemote ..|> ITF_FB_LogWriter : implements
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_LoggerToRemote | m_AddParam | Method | Method to add parameters to logger. Takes parameters name and value as input. Returns TRUE when parameters is added. |
+| FB_LoggerToRemote | m_Finish | Method | Method to write the log string containing the header and possible parameters.  Takes the severity as input. Returns TRUE if string is written to DB. |
+| FB_LoggerToRemote | m_InitLog | Method | Method to add the header to the logger. Takes as input the instance name, the method name, function name and a description. |
+| FB_LoggerToRemote | m_Main | Method | Main method of the FB |
+| FB_LoggerToRemote | p_eSeverityLevel | Property |  |
+| FB_LoggerToRemote | p_nId | Property |  |
+| FB_LoggerToRemote | p_nIdReaded | Property |  |
+| FB_LoggerToRemote | p_sCfgSeperationChars | Property |  |
+| FB_LoggerToRemote | p_stLogData | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
 
 ## Relationships
 
@@ -106,53 +125,6 @@ Takes as input the instance name, the method name, function name and a descripti
 <summary><strong>m_Main</strong></summary>
 
 Main method of the FB
-
-</details>
-
-## Properties
-
-<details>
-<summary><strong>p_eSeverityLevel</strong></summary>
-
-```st
-PROPERTY p_eSeverityLevel
-```
-
-</details>
-
-<details>
-<summary><strong>p_nId</strong></summary>
-
-```st
-PROPERTY p_nId
-```
-
-</details>
-
-<details>
-<summary><strong>p_nIdReaded</strong></summary>
-
-```st
-PROPERTY p_nIdReaded
-```
-
-</details>
-
-<details>
-<summary><strong>p_sCfgSeperationChars</strong></summary>
-
-```st
-PROPERTY p_sCfgSeperationChars
-```
-
-</details>
-
-<details>
-<summary><strong>p_stLogData</strong></summary>
-
-```st
-PROPERTY p_stLogData
-```
 
 </details>
 

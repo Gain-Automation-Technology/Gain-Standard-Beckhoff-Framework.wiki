@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/Ethercat/EtherCat_Diagnostics/FB_EtherCat_Diag.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Ethercat/EtherCat_Diagnostics/FB_EtherCat_Diag.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 - [InOuts](#inouts)
@@ -22,24 +24,6 @@ Source: [GBL/POUs/5_Auxiliary/Ethercat/EtherCat_Diagnostics/FB_EtherCat_Diag.TcP
 ```mermaid
 classDiagram
     class FB_EtherCat_Diag {
-        +i_bExtDiagReq: BOOL
-        +i_sIPCNetID: T_AmsNetId
-        +i_sMasterNetID: T_AmsNetId
-        +i_nMasterDevID: UINT
-        +i_nSlaveCount: UINT
-        +i_nSlaveCountCfg: UINT
-        +i_nMasterDevState: WORD
-        +i_nChangeCount: UINT
-        +i_bAllFrameWcStatesOK: BOOL
-        +i_tmTimeout: TIME = TIME#5S0MS
-        +q_bEtherCATOK: BOOL
-        +q_bFrameWcStateError: BOOL
-        +q_bSlaveCountError: BOOL
-        +q_bMasterDevStateError: BOOL
-        +q_stMasterDevState: ST_ECAT_MasterDevState
-        +q_bBusy: BOOL
-        +q_bError: BOOL
-        +q_nErrorID: UDINT
     }
 ```
 
@@ -80,144 +64,4 @@ classDiagram
 | `iq_astDiagSlaveInfoScanned` |`ARRAY[0..3] OF ST_ECAT_SlaveStateInfoScanned`| `` |  |
 | `iq_arrExcludedSlaveAddresses` |`ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_ExcludeSlaveAlarm`| `` | -- Alarm Excluded Slave Addresses |
 
-
-## Methods
-
-<details>
-<summary><strong>_m_CheckMasterDevState</strong> → BOOL</summary>
-
-Check master dev state
-
-#### Returns
-**BOOL**
-
-</details>
-
-<details>
-<summary><strong>_m_GetConfSlaves</strong> → BOOL</summary>
-
-Get conf slaves
-
-#### Returns
-**BOOL**
-
-</details>
-
-<details>
-<summary><strong>_m_GetScannedSlaveName</strong> → BOOL</summary>
-
-Get scanned slave name
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `iq_astExcludedSlaveAddresses` | `ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_ExcludeSlaveAlarm` | INOUT |  |
-| `iq_astDiagSlaveInfoScanned` | `ARRAY[0..3] OF ST_ECAT_SlaveStateInfoScanned` | INOUT |  |
-| `iq_astDiagSlaveInfo` | `ARRAY[0..3] OF ST_ECAT_SlaveStateInfo` | INOUT |  |
-
-#### Returns
-**BOOL**
-
-</details>
-
-<details>
-<summary><strong>_m_GetSlaveAdresses</strong> → BOOL</summary>
-
-Get slave adresses
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `iq_astExcludedSlaveAddresses` | `ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_ExcludeSlaveAlarm` | INOUT |  |
-
-#### Returns
-**BOOL**
-
-</details>
-
-<details>
-<summary><strong>_m_GetSlaveIdentity</strong> → BOOL</summary>
-
-Get slave identity
-
-#### Returns
-**BOOL**
-
-</details>
-
-<details>
-<summary><strong>_m_GetSlaveName</strong> → BOOL</summary>
-
-Get slave name
-
-#### Returns
-**BOOL**
-
-</details>
-
-<details>
-<summary><strong>_m_GetSlaveStates</strong> → BOOL</summary>
-
-Get slave states
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `iq_astExcludedSlaveAddresses` | `ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_ExcludeSlaveAlarm` | INOUT |  |
-| `iq_astDiagSlaveInfoScanned` | `ARRAY[0..3] OF ST_ECAT_SlaveStateInfoScanned` | INOUT |  |
-| `iq_astDiagSlaveInfo` | `ARRAY[0..3] OF ST_ECAT_SlaveStateInfo` | INOUT |  |
-
-#### Returns
-**BOOL**
-
-</details>
-
-<details>
-<summary><strong>_m_GetTopoData</strong> → BOOL</summary>
-
-Get topo data
-
-#### Returns
-**BOOL**
-
-</details>
-
-<details>
-<summary><strong>_m_GetTopoDataLen</strong> → BOOL</summary>
-
-Get topo data len
-
-#### Returns
-**BOOL**
-
-</details>
-
-<details>
-<summary><strong>_m_ResetSlave</strong> → BOOL</summary>
-
-Reset slave
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `iq_astExcludedSlaveAddresses` | `ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_ExcludeSlaveAlarm` | INOUT |  |
-
-#### Returns
-**BOOL**
-
-</details>
-
-<details>
-<summary><strong>_m_ScanSlaves</strong> → BOOL</summary>
-
-Scan slaves
-
-#### Returns
-**BOOL**
-
-</details>
 

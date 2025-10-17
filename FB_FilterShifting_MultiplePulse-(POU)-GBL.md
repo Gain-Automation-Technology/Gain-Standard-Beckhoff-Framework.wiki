@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/Filters/FB_FilterShifting_MultiplePulse.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Filters/FB_FilterShifting_MultiplePulse.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 
@@ -20,12 +22,6 @@ Source: [GBL/POUs/5_Auxiliary/Filters/FB_FilterShifting_MultiplePulse.TcPOU](htt
 ```mermaid
 classDiagram
     class FB_FilterShifting_MultiplePulse {
-        +i_bValue: BOOL
-        +i_tmShift: TIME
-        +i_bCmdResetError: BOOL
-        +q_bValueFiltered: BOOL
-        +q_bErrTooManyPulses: BOOL
-        -c_nArraySize: INT
     }
 ```
 

@@ -9,26 +9,37 @@
 
 Source: [GBL/POUs/5_Auxiliary/Logging/FB_LoggerToFile.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Logging/FB_LoggerToFile.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
-- [Properties](#properties)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class FB_LoggerToFile {
-        +FB_Init() BOOL
+        +FB_Init()
         +m_AddParam()
         +m_Finish()
         +m_InitLog()
         +m_Main()
-        +m_AddHmi(): BOOL
         +p_bCfgAddColumn_Instance
         +p_bCfgAddColumn_Position
         +p_bCfgAddColumn_PouName
+        +p_eCfgFileInterval
+        +p_eSeverityLevel
+        +p_nCfgFileLifeTime
+        +p_nCfgMaxBufferFlushIntervalMs
+        +p_nIsErrorCode
+        +p_rasCfgHeaderParamNames
+        +p_sCfgDirectory
+        +p_sCfgFileExtension
+        +p_sCfgFileName
+        +p_sCfgSeperationChars
+        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -43,6 +54,31 @@ classDiagram
     FB_LoggerToFile ..|> ITF_FB_LogWriter : implements
 ```
 
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_LoggerToFile | FB_Init | Method | FB_Init is always available implicitly and it is used primarily for initialization. The return value is not evaluated. For a specific influence, you can also declare the methods explicitly and provide additional code there with the standard initialization code. You can evaluate the return value. |
+| FB_LoggerToFile | m_AddParam | Method | Method to add parameters to logger. Takes parameters name and value as input. Returns TRUE when parameters is added. |
+| FB_LoggerToFile | m_Finish | Method | Method to write the log string containing the header and possible parameters.  Takes the severity as input. Returns TRUE if string is written to DB. |
+| FB_LoggerToFile | m_InitLog | Method | Method to add the header to the logger. Takes as input the instance name, the method name, function name and a description. |
+| FB_LoggerToFile | m_Main | Method | Main method of the FB |
+| FB_LoggerToFile | p_bCfgAddColumn_Instance | Property |  |
+| FB_LoggerToFile | p_bCfgAddColumn_Position | Property |  |
+| FB_LoggerToFile | p_bCfgAddColumn_PouName | Property |  |
+| FB_LoggerToFile | p_eCfgFileInterval | Property |  |
+| FB_LoggerToFile | p_eSeverityLevel | Property |  |
+| FB_LoggerToFile | p_nCfgFileLifeTime | Property |  |
+| FB_LoggerToFile | p_nCfgMaxBufferFlushIntervalMs | Property |  |
+| FB_LoggerToFile | p_nIsErrorCode | Property |  |
+| FB_LoggerToFile | p_rasCfgHeaderParamNames | Property |  |
+| FB_LoggerToFile | p_sCfgDirectory | Property |  |
+| FB_LoggerToFile | p_sCfgFileExtension | Property |  |
+| FB_LoggerToFile | p_sCfgFileName | Property |  |
+| FB_LoggerToFile | p_sCfgSeperationChars | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
+
 ## Relationships
 
 ### Inheritance/Extension
@@ -54,41 +90,6 @@ classDiagram
 
 
 ## Methods
-
-<details>
-<summary><strong>_m_BufferToFile</strong> → BOOL</summary>
-
-Method to write the buffer to a file.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_bExecute` | `BOOL` | INPUT |  |
-| `i_bCmdNewFile` | `BOOL` | INPUT |  |
-| `i_pAdr` | `PVOID` | INPUT |  |
-| `i_nSize` | `UDINT` | INPUT |  |
-
-#### Returns
-**BOOL**
-
-</details>
-
-<details>
-<summary><strong>_m_DeleteFiles</strong> → BOOL</summary>
-
-Delete files
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_bReqStart` | `BOOL` | INPUT |  |
-
-#### Returns
-**BOOL**
-
-</details>
 
 <details>
 <summary><strong>FB_Init</strong> → BOOL</summary>
@@ -162,125 +163,6 @@ Takes as input the instance name, the method name, function name and a descripti
 <summary><strong>m_Main</strong></summary>
 
 Main method of the FB
-
-</details>
-
-## Properties
-
-<details>
-<summary><strong>p_bCfgAddColumn_Instance</strong></summary>
-
-```st
-PROPERTY p_bCfgAddColumn_Instance : Add column to logfile *)
-```
-
-</details>
-
-<details>
-<summary><strong>p_bCfgAddColumn_Position</strong></summary>
-
-```st
-PROPERTY p_bCfgAddColumn_Position : Add column to logfile *)
-```
-
-</details>
-
-<details>
-<summary><strong>p_bCfgAddColumn_PouName</strong></summary>
-
-```st
-PROPERTY p_bCfgAddColumn_PouName : Add column to logfile *)
-```
-
-</details>
-
-<details>
-<summary><strong>p_eCfgFileInterval</strong></summary>
-
-```st
-PROPERTY p_eCfgFileInterval
-```
-
-</details>
-
-<details>
-<summary><strong>p_eSeverityLevel</strong></summary>
-
-```st
-PROPERTY p_eSeverityLevel
-```
-
-</details>
-
-<details>
-<summary><strong>p_nCfgFileLifeTime</strong></summary>
-
-```st
-PROPERTY p_nCfgFileLifeTime
-```
-
-</details>
-
-<details>
-<summary><strong>p_nCfgMaxBufferFlushIntervalMs</strong></summary>
-
-```st
-PROPERTY p_nCfgMaxBufferFlushIntervalMs
-```
-
-</details>
-
-<details>
-<summary><strong>p_nIsErrorCode</strong></summary>
-
-```st
-PROPERTY p_nIsErrorCode
-```
-
-</details>
-
-<details>
-<summary><strong>p_rasCfgHeaderParamNames</strong></summary>
-
-```st
-PROPERTY p_rasCfgHeaderParamNames
-```
-
-</details>
-
-<details>
-<summary><strong>p_sCfgDirectory</strong></summary>
-
-```st
-PROPERTY p_sCfgDirectory : \Log\&#39; *)
-```
-
-</details>
-
-<details>
-<summary><strong>p_sCfgFileExtension</strong></summary>
-
-```st
-PROPERTY p_sCfgFileExtension
-```
-
-</details>
-
-<details>
-<summary><strong>p_sCfgFileName</strong></summary>
-
-```st
-PROPERTY p_sCfgFileName
-```
-
-</details>
-
-<details>
-<summary><strong>p_sCfgSeperationChars</strong></summary>
-
-```st
-PROPERTY p_sCfgSeperationChars
-```
 
 </details>
 

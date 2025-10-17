@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/Ethercat/EtherCat_FrameDiag/FB_EtherCat_FrameDiag.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Ethercat/EtherCat_FrameDiag/FB_EtherCat_FrameDiag.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 
@@ -20,9 +22,6 @@ Source: [GBL/POUs/5_Auxiliary/Ethercat/EtherCat_FrameDiag/FB_EtherCat_FrameDiag.
 ```mermaid
 classDiagram
     class FB_EtherCat_FrameDiag {
-        +wFrmXWcState: WORD
-        +wReqZeroMask: WORD = 16#FFFF
-        +bFrameWcStateOK: BOOL
     }
 ```
 

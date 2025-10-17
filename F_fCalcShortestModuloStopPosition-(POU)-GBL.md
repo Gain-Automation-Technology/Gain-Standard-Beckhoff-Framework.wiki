@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/Calc Motion Functions/F_fCalcShortestModuloStopPosition.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Calc Motion Functions/F_fCalcShortestModuloStopPosition.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 
 ## Class Diagram
@@ -19,13 +21,6 @@ Source: [GBL/POUs/5_Auxiliary/Calc Motion Functions/F_fCalcShortestModuloStopPos
 ```mermaid
 classDiagram
     class F_fCalcShortestModuloStopPosition {
-        +i_fActualSpeed: LREAL
-        +i_fActualAcceleration: LREAL
-        +i_fActualPosition: LREAL
-        +i_fDeceleration: LREAL
-        +i_fJerk: LREAL
-        +i_fModuloFactor: LREAL
-        +i_fTimeDelay: LREAL = 50
     }
 ```
 

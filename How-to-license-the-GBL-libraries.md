@@ -1,4 +1,19 @@
-[[_TOC_]]
+<div style="margin-bottom: 12px;">
+  <a href="How-to" style="text-decoration:none;">⬅️ Back to How-to Guides</a>
+</div>
+<div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 20px; border-radius: 8px; margin-bottom: 24px; color: white;">
+  <h1 style="margin: 0; color: white; font-size: 28px;">📚 license the GBL libraries</h1>
+  <p style="margin: 8px 0 0 0; opacity: 0.9; font-size: 16px;">Gain Beckhoff Library - How-to Guide</p>
+</div>
+
+<div style="background: #f8f9fa; border-left: 4px solid #28a745; padding: 16px; margin-bottom: 24px;">
+  <strong>💡 Quick Navigation</strong><br>
+  Use your browser's table of contents (Ctrl+F to search) or the section headers below to quickly jump to specific parts of this guide.
+</div>
+
+<div style="max-width: 900px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;">
+
+
 ___
 # Introduction
 To be able to use the GBL libraries in runtime, a license key is needed. In order to get a license key, a Beckhoff OEM certificate is needed.
@@ -62,5 +77,18 @@ It is possible to use the GBL libraries at a running machine for a limited time.
 For example at the _MAIN_:
 ```Pascal
 GVL_GBL_License.g_sFingerPrintGUID := '12345678-ABCD-EF12-1234-123456789ABC'; // Your company fingerprint
-```
+```structured-text
 Note that the GUID format must be according the example code.
+
+</div>
+
+---
+
+<div style="background: #f1f8ff; border: 1px solid #c5d6e8; border-radius: 6px; padding: 16px; margin-top: 32px;">
+  <strong>📖 Need more help?</strong><br>
+  <ul style="margin: 8px 0 0 0; padding-left: 20px;">
+    <li>Check other <a href="../How-to.md">How-to guides</a></li>
+    <li>Browse the <a href="../Home.md">library documentation</a></li>
+    <li>Review the <a href="../Gain-PLC-Standard.md">PLC standards</a></li>
+  </ul>
+</div>

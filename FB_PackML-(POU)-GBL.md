@@ -9,23 +9,21 @@
 
 Source: [GBL/POUs/5_Auxiliary/PackML/FB_PackML.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/PackML/FB_PackML.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 - [Methods](#methods)
-- [Properties](#properties)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class FB_PackML {
-        +i_itfPackML_Parent: ITF_PackML_Parent
-        +i_stPackML_Command: ST_PackML_Command
-        +q_stStatus: ST_PackML_Status
-        +m_AddChild() BOOL
+        +m_AddChild()
         +m_Main()
         +m_ReqAbort()
         +m_ReqClear()
@@ -38,12 +36,25 @@ classDiagram
         +m_ReqSuspend()
         +m_ReqUnhold()
         +m_ReqUnsuspend()
-        +m_SetChildCommand() BOOL
+        +m_SetChildCommand()
         +m_UpdateStatus()
-        +m_AddHmi(): BOOL
         +p_bAlwStateChange
         +p_bCfgEnable
         +p_bStaEnabled
+        +p_bStateComplete
+        +p_bStateEntry
+        +p_bSubStateEntry
+        +p_eActCntrlCmd
+        +p_eActMode
+        +p_eActReqMode
+        +p_eActReqState
+        +p_eActState
+        +p_eReqMode
+        +p_itfStatusManager
+        +p_nActReqSubState
+        +p_nActSubState
+        +p_tmStateTime
+        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -76,6 +87,44 @@ classDiagram
     FB_PackML ..|> ITF_PackML_Child : implements
 ```
 
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_PackML | m_AddChild | Method | Add child |
+| FB_PackML | m_Main | Method | PackML control and handling. Handles - External commands - mode requests,  - state control,  - alarm actions to PackML commands - and PackML commands of the child EMs |
+| FB_PackML | m_ReqAbort | Method | Method to request abort state. Returns TRUE if actual state is Aborting or Aborted. |
+| FB_PackML | m_ReqClear | Method | Method to request clear state. Returns TRUE if actual state is NOT Aborting and NOT Aborted. |
+| FB_PackML | m_ReqComplete | Method | Method to request complete state. Returns TRUE if actual state is Completing or Completed. |
+| FB_PackML | m_ReqHold | Method | Method to request hold state. Returns TRUE if actual state is Holding or Held. |
+| FB_PackML | m_ReqMode | Method | Method to request a PackML mode. Returns TRUE if actual mode is equal to requested mode. |
+| FB_PackML | m_ReqReset | Method | Method to request reset state. Returns TRUE if actual state is Resetting or IDLE. |
+| FB_PackML | m_ReqStart | Method | Method to request execute state. Returns TRUE if actual state is Starting or Execute. |
+| FB_PackML | m_ReqStop | Method | Method to request stop state from the modules logic. Returns TRUE if actual state is Stopping or Stopped. |
+| FB_PackML | m_ReqSuspend | Method | Method to request suspend state. Returns TRUE if actual state is Suspending or Suspended. |
+| FB_PackML | m_ReqUnhold | Method | Method to request unhold state. Returns TRUE if actual state is NOT Holding and NOT Held. |
+| FB_PackML | m_ReqUnsuspend | Method | Method to request unsuspend state. Returns TRUE if actual state is NOT Suspending and NOT Suspended. |
+| FB_PackML | m_SetChildCommand | Method | Set child command |
+| FB_PackML | m_UpdateStatus | Method | PackML status for an EM or unit.  Gets the PackML status of the child EMs |
+| FB_PackML | p_bAlwStateChange | Property |  |
+| FB_PackML | p_bCfgEnable | Property |  |
+| FB_PackML | p_bStaEnabled | Property |  |
+| FB_PackML | p_bStateComplete | Property |  |
+| FB_PackML | p_bStateEntry | Property |  |
+| FB_PackML | p_bSubStateEntry | Property |  |
+| FB_PackML | p_eActCntrlCmd | Property |  |
+| FB_PackML | p_eActMode | Property |  |
+| FB_PackML | p_eActReqMode | Property |  |
+| FB_PackML | p_eActReqState | Property |  |
+| FB_PackML | p_eActState | Property |  |
+| FB_PackML | p_eReqMode | Property |  |
+| FB_PackML | p_itfStatusManager | Property |  |
+| FB_PackML | p_nActReqSubState | Property |  |
+| FB_PackML | p_nActSubState | Property |  |
+| FB_PackML | p_tmStateTime | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
+
 ## Relationships
 
 ### Inheritance/Extension
@@ -100,105 +149,6 @@ classDiagram
 
 
 ## Methods
-
-<details>
-<summary><strong>_m_CheckChildAtFurtherState</strong> → BOOL</summary>
-
-Check child at further state
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_eActChildState` | `E_PackML_State` | INPUT |  |
-| `i_eActState` | `E_PackML_State` | INPUT |  |
-
-#### Returns
-**BOOL**
-
-</details>
-
-<details>
-<summary><strong>_m_CheckChildAtNextState</strong> → BOOL</summary>
-
-Check child at next state
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_eActChildState` | `E_PackML_State` | INPUT |  |
-| `i_eActState` | `E_PackML_State` | INPUT |  |
-
-#### Returns
-**BOOL**
-
-</details>
-
-<details>
-<summary><strong>_m_GetChildrenStatus</strong></summary>
-
-Get children status
-
-</details>
-
-<details>
-<summary><strong>_m_Init</strong></summary>
-
-Module initialization, set initial data.
-
-</details>
-
-<details>
-<summary><strong>_m_ModeControl</strong></summary>
-
-Mode control
-
-</details>
-
-<details>
-<summary><strong>_m_SetActCntrlCmd</strong></summary>
-
-Set act cntrl cmd
-
-</details>
-
-<details>
-<summary><strong>_m_SetChildrenCommands</strong></summary>
-
-Set children commands
-
-</details>
-
-<details>
-<summary><strong>_m_SetReqMode</strong></summary>
-
-Set req mode
-
-</details>
-
-<details>
-<summary><strong>_m_StateModel</strong></summary>
-
-State model
-
-</details>
-
-<details>
-<summary><strong>_m_SubStates</strong> → BOOL</summary>
-
-Sub states
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_eActualState` | `E_PackML_State` | INPUT |  |
-
-#### Returns
-**BOOL**
-
-</details>
 
 <details>
 <summary><strong>m_AddChild</strong> → BOOL</summary>
@@ -346,152 +296,6 @@ Set child command
 
 PackML status for an EM or unit. 
 Gets the PackML status of the child EMs
-
-</details>
-
-## Properties
-
-<details>
-<summary><strong>p_bAlwStateChange</strong></summary>
-
-```st
-PROPERTY p_bAlwStateChange : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_bCfgEnable</strong></summary>
-
-```st
-PROPERTY p_bCfgEnable : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_bStaEnabled</strong></summary>
-
-```st
-PROPERTY p_bStaEnabled : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_bStateComplete</strong></summary>
-
-```st
-PROPERTY p_bStateComplete : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_bStateEntry</strong></summary>
-
-```st
-PROPERTY p_bStateEntry : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_bSubStateEntry</strong></summary>
-
-```st
-PROPERTY p_bSubStateEntry : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_eActCntrlCmd</strong></summary>
-
-```st
-PROPERTY p_eActCntrlCmd : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_eActMode</strong></summary>
-
-```st
-PROPERTY p_eActMode : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_eActReqMode</strong></summary>
-
-```st
-PROPERTY p_eActReqMode : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_eActReqState</strong></summary>
-
-```st
-PROPERTY p_eActReqState : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_eActState</strong></summary>
-
-```st
-PROPERTY p_eActState : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_eReqMode</strong></summary>
-
-```st
-PROPERTY p_eReqMode : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfStatusManager</strong></summary>
-
-```st
-PROPERTY p_itfStatusManager : ITF_PackML_StatusManager
-```
-
-</details>
-
-<details>
-<summary><strong>p_nActReqSubState</strong></summary>
-
-```st
-PROPERTY p_nActReqSubState : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_nActSubState</strong></summary>
-
-```st
-PROPERTY p_nActSubState : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_tmStateTime</strong></summary>
-
-```st
-PROPERTY p_tmStateTime : = &#39;call&#39;}
-```
 
 </details>
 

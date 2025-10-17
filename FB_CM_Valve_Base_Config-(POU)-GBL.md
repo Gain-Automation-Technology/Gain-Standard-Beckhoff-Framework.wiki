@@ -9,20 +9,24 @@
 
 Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve_Base/_Config/FB_CM_Valve_Base_Config.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Valve/CM_Valve_Base/_Config/FB_CM_Valve_Base_Config.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Properties](#properties)
+- [Total Members Overview](#total-members-overview)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class FB_CM_Valve_Base_Config {
-        +m_AddHmi(): BOOL
+        +m_Main() : FB_Base
         +p_bCfgBiStable
         +p_bCfgStateOnError
         +p_tmCfgBiStableDelay
+        +p_bCfgEnable : FB_CM_Base_Config
+        +p_stCfgEventEntry : FB_CM_Base_Config
+        +p_sInstancePath : FB_Base
     }
 
     class FB_CM_Base_Config {
@@ -37,6 +41,19 @@ classDiagram
     FB_CM_Valve_Base_Config ..|> ITF_CM_Valve_Base_Config : implements
 ```
 
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_CM_Valve_Base_Config | p_bCfgBiStable | Property |  |
+| FB_CM_Valve_Base_Config | p_bCfgStateOnError | Property |  |
+| FB_CM_Valve_Base_Config | p_tmCfgBiStableDelay | Property |  |
+| FB_Base | m_Main | Method | Main method of the FB |
+| FB_CM_Base_Config | p_bCfgEnable | Property |  |
+| FB_CM_Base_Config | p_stCfgEventEntry | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
+
 ## Relationships
 
 ### Inheritance/Extension
@@ -47,32 +64,12 @@ classDiagram
 - Implements: `ITF_CM_Valve_Base_Config`
 
 
-## Properties
+## Methods
 
 <details>
-<summary><strong>p_bCfgBiStable</strong></summary>
+<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
 
-```st
-PROPERTY p_bCfgBiStable
-```
-
-</details>
-
-<details>
-<summary><strong>p_bCfgStateOnError</strong></summary>
-
-```st
-PROPERTY p_bCfgStateOnError
-```
-
-</details>
-
-<details>
-<summary><strong>p_tmCfgBiStableDelay</strong></summary>
-
-```st
-PROPERTY p_tmCfgBiStableDelay
-```
+Main method of the FB
 
 </details>
 

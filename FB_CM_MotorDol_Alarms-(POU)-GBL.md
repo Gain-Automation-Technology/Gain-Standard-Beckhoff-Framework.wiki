@@ -9,20 +9,22 @@
 
 Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Alarms/FB_CM_MotorDol_Alarms.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Alarms/FB_CM_MotorDol_Alarms.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Properties](#properties)
+- [Total Members Overview](#total-members-overview)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class FB_CM_MotorDol_Alarms {
-        +m_AddHmi(): BOOL
+        +m_Main() : FB_Base
         +p_itfAlmFeedbackFwd
         +p_itfAlmFeedbackRev
         +p_itfAlmThermal
+        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -37,6 +39,17 @@ classDiagram
     FB_CM_MotorDol_Alarms ..|> ITF_CM_MotorDol_Alarms : implements
 ```
 
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_CM_MotorDol_Alarms | p_itfAlmFeedbackFwd | Property |  |
+| FB_CM_MotorDol_Alarms | p_itfAlmFeedbackRev | Property |  |
+| FB_CM_MotorDol_Alarms | p_itfAlmThermal | Property |  |
+| FB_Base | m_Main | Method | Main method of the FB |
+| FB_Base | p_sInstancePath | Property |  |
+
 ## Relationships
 
 ### Inheritance/Extension
@@ -47,32 +60,12 @@ classDiagram
 - Implements: `ITF_CM_MotorDol_Alarms`
 
 
-## Properties
+## Methods
 
 <details>
-<summary><strong>p_itfAlmFeedbackFwd</strong></summary>
+<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
 
-```st
-PROPERTY p_itfAlmFeedbackFwd
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfAlmFeedbackRev</strong></summary>
-
-```st
-PROPERTY p_itfAlmFeedbackRev
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfAlmThermal</strong></summary>
-
-```st
-PROPERTY p_itfAlmThermal
-```
+Main method of the FB
 
 </details>
 

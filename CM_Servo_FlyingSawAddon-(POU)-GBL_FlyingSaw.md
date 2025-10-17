@@ -9,22 +9,22 @@
 
 Source: [GBL_FlyingSaw/POUs/4_Control_Modules/CM_Servo_FlyingSaw/CM_Servo_FlyingSawAddon.TcPOU](https://github.com/Gain-Automation-Technology/GBL_FlyingSaw/blob/main/GBL_FlyingSaw/POUs/4_Control_Modules/CM_Servo_FlyingSaw/CM_Servo_FlyingSawAddon.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
-- [Properties](#properties)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class CM_Servo_FlyingSawAddon {
-        +FB_init() BOOL
+        +FB_init()
         +m_GearInPos()
         +m_GearInSpeed()
         +m_Main()
-        +m_AddHmi(): BOOL
         +p_itfAxis
     }
 
@@ -40,6 +40,17 @@ classDiagram
     CM_Servo_FlyingSawAddon ..|> ITF_CM_ServoAddOn : implements
 ```
 
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| CM_Servo_FlyingSawAddon | FB_init | Method | Module initialization, set initial data, set interface connection to base CM. |
+| CM_Servo_FlyingSawAddon | m_GearInPos | Method | Couples the slave (at a set position) to the master (at a set position). Uses the Beckhoff library function MC_GearInPos  Returns TRUE if coupling was succesful |
+| CM_Servo_FlyingSawAddon | m_GearInSpeed | Method | Couples the slave (at a set speed) to the master (at a set speed). Uses the Beckhoff library function MC_GearInVelo  Returns TRUE if coupling was succesful |
+| CM_Servo_FlyingSawAddon | m_Main | Method | Main method of the AddOn Control Module |
+| CM_Servo_FlyingSawAddon | p_itfAxis | Property |  |
+
 ## Relationships
 
 ### Inheritance/Extension
@@ -51,13 +62,6 @@ classDiagram
 
 
 ## Methods
-
-<details>
-<summary><strong>_m_CallMCFunctions</strong></summary>
-
-Call mc functions
-
-</details>
 
 <details>
 <summary><strong>FB_init</strong> → BOOL</summary>
@@ -129,17 +133,6 @@ Returns TRUE if coupling was succesful
 <summary><strong>m_Main</strong></summary>
 
 Main method of the AddOn Control Module
-
-</details>
-
-## Properties
-
-<details>
-<summary><strong>p_itfAxis</strong></summary>
-
-```st
-PROPERTY p_itfAxis : GBL.ITF_CM_Encoder_Base
-```
 
 </details>
 

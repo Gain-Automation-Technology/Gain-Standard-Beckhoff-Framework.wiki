@@ -9,11 +9,12 @@
 
 Source: [GBL/POUs/5_Auxiliary/Logging/FB_LoggerCore.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Logging/FB_LoggerCore.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
-- [Properties](#properties)
 
 ## Class Diagram
 
@@ -22,7 +23,7 @@ classDiagram
     class FB_LoggerCore {
         +m_AddBoolParam()
         +m_AddIntParam()
-        +m_AddLogger() BOOL
+        +m_AddLogger()
         +m_AddParam()
         +m_AddRealParam()
         +m_AddRealParamRound()
@@ -39,8 +40,8 @@ classDiagram
         +m_FinishWarn()
         +m_InitLog()
         +m_Main()
-        +m_AddHmi(): BOOL
         +p_eSeverityLevel
+        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -54,6 +55,33 @@ classDiagram
 
     FB_LoggerCore ..|> ITF_FB_Logger : implements
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_LoggerCore | m_AddBoolParam | Method | Method to add BOOL parameter to logger. Takes parameter name and value as input. |
+| FB_LoggerCore | m_AddIntParam | Method | Method to add INT parameter to logger. Takes parameter name and value as input. |
+| FB_LoggerCore | m_AddLogger | Method | Add logger |
+| FB_LoggerCore | m_AddParam | Method | Method to add parameters to logger. Takes parameters name and value as input. Returns TRUE when parameters is added. |
+| FB_LoggerCore | m_AddRealParam | Method | Method to add REAL parameter to logger. Takes parameter name and value as input. |
+| FB_LoggerCore | m_AddRealParamRound | Method | Method to add rounded REAL parameter to logger. Takes parameter name, parameters value and number of decimals parameter has to be rounded to as input. |
+| FB_LoggerCore | m_AddStringParam | Method | Method to add STRING parameter to logger. Takes parameter name and value as input. |
+| FB_LoggerCore | m_AddUIntParam | Method | Method to add UINT parameter to logger. Takes parameter name and value as input. |
+| FB_LoggerCore | m_AddWordParam | Method | Method to add WORD parameter to logger. Takes parameter name and value as input. |
+| FB_LoggerCore | m_Direct | Method | Method that logs the message directly, it only writes the header of the logger without parameters. As input it takes the severity of the message, the instance name, the method name, function name and a description. |
+| FB_LoggerCore | m_Finish | Method | Method to write the log string containing the header and possible parameters.  Takes the severity as input. |
+| FB_LoggerCore | m_FinishDebug | Method | Method to write the log string containing the header and possible parameters. |
+| FB_LoggerCore | m_FinishError | Method | Method to write the log string containing the header and possible parameters. |
+| FB_LoggerCore | m_FinishFatal | Method | Method to write the log string containing the header and possible parameters. |
+| FB_LoggerCore | m_FinishInfo | Method | Method to write the log string containing the header and possible parameters. |
+| FB_LoggerCore | m_FinishTrace | Method | Method to write the log string containing the header and possible parameters. |
+| FB_LoggerCore | m_FinishWarn | Method | Method to write the log string containing the header and possible parameters. |
+| FB_LoggerCore | m_InitLog | Method | Method to add the header to the logger. Takes as input the instance name, the method name, function name and a description. |
+| FB_LoggerCore | m_Main | Method | Main method of the FB. |
+| FB_LoggerCore | p_eSeverityLevel | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
 
 ## Relationships
 
@@ -300,17 +328,6 @@ Takes as input the instance name, the method name, function name and a descripti
 <summary><strong>m_Main</strong></summary>
 
 Main method of the FB.
-
-</details>
-
-## Properties
-
-<details>
-<summary><strong>p_eSeverityLevel</strong></summary>
-
-```st
-PROPERTY p_eSeverityLevel
-```
 
 </details>
 

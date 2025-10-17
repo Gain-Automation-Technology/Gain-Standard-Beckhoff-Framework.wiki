@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/PID/FB_PidController.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/PID/FB_PidController.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 - [Methods](#methods)
@@ -21,21 +23,8 @@ Source: [GBL/POUs/5_Auxiliary/PID/FB_PidController.TcPOU](https://github.com/Gai
 ```mermaid
 classDiagram
     class FB_PidController {
-        +i_bEnable: BOOL
-        +i_fMinOutputValue: LREAL
-        +i_fMaxOutputValue: LREAL
-        +i_fOutputOffsetValue: LREAL
-        +i_fSetpoint: LREAL
-        +i_fProcesValue: LREAL
-        +i_fDeadbandWidthSetpointRatio: LREAL
-        +i_fKp: LREAL
-        +i_fKi: LREAL
-        +i_fKd: LREAL
-        +i_tmDt: TIME
-        +q_fStaOutput: LREAL
-        +q_fErrorValue: LREAL
         +m_Main()
-        +m_AddHmi(): BOOL
+        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -43,6 +32,14 @@ classDiagram
 
     FB_PidController --|> FB_Base : extends
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_PidController | m_Main | Method | Main method of the FB |
+| FB_Base | p_sInstancePath | Property |  |
 
 ## Relationships
 

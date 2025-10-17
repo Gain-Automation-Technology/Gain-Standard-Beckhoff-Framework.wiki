@@ -9,28 +9,26 @@
 
 Source: [GBL/POUs/4_Control_Modules/Base/FB_CM_Base.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Base/FB_CM_Base.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Methods](#methods)
-- [Properties](#properties)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class FB_CM_Base {
-        +i_bReqEnable: BOOL = FALSE
-        +i_bReqReset: BOOL
-        +i_bAlwManualCtrl: BOOL = FALSE
-        +i_bReqSimulation: BOOL = FALSE
-        +i_itfAlarmCollector_Parent: ITF_AlarmCollector
         +m_AddHmi()
         +m_Main()
         +p_bAlwManualCtrl
         +p_bStaEnable
         +p_eAlarmState
+        +p_itfAlarmCollector
+        +p_sInstancePath : FB_Base
     }
 
     class FB_BaseExt {
@@ -44,6 +42,19 @@ classDiagram
 
     FB_CM_Base ..|> ITF_CM_Base : implements
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_CM_Base | m_AddHmi | Method | Method to add HMI. Returns TRUE if HMI is added. |
+| FB_CM_Base | m_Main | Method | Main method of the FB |
+| FB_CM_Base | p_bAlwManualCtrl | Property |  |
+| FB_CM_Base | p_bStaEnable | Property |  |
+| FB_CM_Base | p_eAlarmState | Property |  |
+| FB_CM_Base | p_itfAlarmCollector | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
 
 ## Relationships
 
@@ -68,65 +79,6 @@ classDiagram
 ## Methods
 
 <details>
-<summary><strong>_m_Alarms</strong></summary>
-
-Monitor alarm conditions.
-
-</details>
-
-<details>
-<summary><strong>_m_InitInterfaces</strong> → BOOL;</summary>
-
-Module initialization, set config interface.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_itfConfig` | `ITF_BaseExt_Config` | INPUT |  |
-| `i_itfStatistics` | `ITF_BaseExt_Statistics` | INPUT |  |
-
-#### Returns
-**BOOL;**
-
-</details>
-
-<details>
-<summary><strong>_m_Inputs</strong></summary>
-
-Read hardware and module inputs. If applicable, apply filtering, scaling and/or conversion to local variables.
-
-</details>
-
-<details>
-<summary><strong>_m_Logic</strong></summary>
-
-Handle the internal logic of the control module.
-
-</details>
-
-<details>
-<summary><strong>_m_Outputs</strong></summary>
-
-Set hardware and module outputs.
-
-</details>
-
-<details>
-<summary><strong>_m_States</strong></summary>
-
-Handle the internal logic of the control module.
-
-</details>
-
-<details>
-<summary><strong>_m_Statistics</strong></summary>
-
-Update statistical data.
-
-</details>
-
-<details>
 <summary><strong>m_AddHmi</strong></summary>
 
 Method to add HMI.
@@ -144,44 +96,6 @@ Returns TRUE if HMI is added.
 <summary><strong>m_Main</strong></summary>
 
 Main method of the FB
-
-</details>
-
-## Properties
-
-<details>
-<summary><strong>p_bAlwManualCtrl</strong></summary>
-
-```st
-PROPERTY p_bAlwManualCtrl
-```
-
-</details>
-
-<details>
-<summary><strong>p_bStaEnable</strong></summary>
-
-```st
-PROPERTY p_bStaEnable
-```
-
-</details>
-
-<details>
-<summary><strong>p_eAlarmState</strong></summary>
-
-```st
-PROPERTY p_eAlarmState
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfAlarmCollector</strong></summary>
-
-```st
-PROPERTY p_itfAlarmCollector
-```
 
 </details>
 

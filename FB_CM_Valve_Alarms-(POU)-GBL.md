@@ -9,20 +9,22 @@
 
 Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve/_Alarms/FB_CM_Valve_Alarms.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Valve/CM_Valve/_Alarms/FB_CM_Valve_Alarms.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Properties](#properties)
+- [Total Members Overview](#total-members-overview)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class FB_CM_Valve_Alarms {
-        +m_AddHmi(): BOOL
+        +m_Main() : FB_Base
         +p_itfAlmFeedbackBothOn
         +p_itfAlmFeedbackOff
         +p_itfAlmFeedbackOn
+        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -37,6 +39,17 @@ classDiagram
     FB_CM_Valve_Alarms ..|> ITF_CM_Valve_Alarms : implements
 ```
 
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_CM_Valve_Alarms | p_itfAlmFeedbackBothOn | Property |  |
+| FB_CM_Valve_Alarms | p_itfAlmFeedbackOff | Property |  |
+| FB_CM_Valve_Alarms | p_itfAlmFeedbackOn | Property |  |
+| FB_Base | m_Main | Method | Main method of the FB |
+| FB_Base | p_sInstancePath | Property |  |
+
 ## Relationships
 
 ### Inheritance/Extension
@@ -47,32 +60,12 @@ classDiagram
 - Implements: `ITF_CM_Valve_Alarms`
 
 
-## Properties
+## Methods
 
 <details>
-<summary><strong>p_itfAlmFeedbackBothOn</strong></summary>
+<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
 
-```st
-PROPERTY p_itfAlmFeedbackBothOn
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfAlmFeedbackOff</strong></summary>
-
-```st
-PROPERTY p_itfAlmFeedbackOff
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfAlmFeedbackOn</strong></summary>
-
-```st
-PROPERTY p_itfAlmFeedbackOn
-```
+Main method of the FB
 
 </details>
 

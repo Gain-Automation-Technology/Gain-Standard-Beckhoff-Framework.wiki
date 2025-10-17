@@ -9,32 +9,28 @@
 
 Source: [GBL_XTS/POUs/5_Auxiliary/XTS/XTS_Environment/FB_XTS_Environment.TcPOU](https://github.com/Gain-Automation-Technology/GBL_XTS/blob/main/GBL_XTS/POUs/5_Auxiliary/XTS/XTS_Environment/FB_XTS_Environment.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 - [Methods](#methods)
-- [Properties](#properties)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class FB_XTS_Environment {
-        +i_bReqEnable: BOOL = FALSE
-        +i_bReqReset: BOOL
-        +i_itfAlarmCollector_Parent: ITF_AlarmCollector_Connector
-        +i_stConfig: ST_FB_XTS_Environment_Config
-        +q_stStaAlarms_CollectedAction: ST_AlarmCollector_ActionStates
-        +m_DetectAllPositionsMovers() BOOL
+        +m_DetectAllPositionsMovers()
         +m_Main()
-        +m_MoverIdDetection() BOOL
+        +m_MoverIdDetection()
         +m_Utilities()
-        +m_AddHmi(): BOOL
         +p_bEnvironmentReady
         +p_bStaIsInitialized
         +p_fStaTrackLenght
+        +p_itfSourceInfo
     }
 
     class FB_Base {
@@ -42,6 +38,20 @@ classDiagram
 
     FB_XTS_Environment --|> FB_Base : extends
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_XTS_Environment | m_DetectAllPositionsMovers | Method | When not all movers valid trigger redetection do search all movers again |
+| FB_XTS_Environment | m_Main | Method | Main method of the FB |
+| FB_XTS_Environment | m_MoverIdDetection | Method | Mover id detection |
+| FB_XTS_Environment | m_Utilities | Method | Utilities |
+| FB_XTS_Environment | p_bEnvironmentReady | Property |  |
+| FB_XTS_Environment | p_bStaIsInitialized | Property |  |
+| FB_XTS_Environment | p_fStaTrackLenght | Property |  |
+| FB_XTS_Environment | p_itfSourceInfo | Property |  |
 
 ## Relationships
 
@@ -70,20 +80,6 @@ classDiagram
 
 
 ## Methods
-
-<details>
-<summary><strong>_m_Alarms</strong></summary>
-
-Handle alarms
-
-</details>
-
-<details>
-<summary><strong>_m_Init</strong></summary>
-
-Initialization, set initial data.
-
-</details>
 
 <details>
 <summary><strong>m_DetectAllPositionsMovers</strong> → BOOL</summary>
@@ -128,44 +124,6 @@ Mover id detection
 <summary><strong>m_Utilities</strong></summary>
 
 Utilities
-
-</details>
-
-## Properties
-
-<details>
-<summary><strong>p_bEnvironmentReady</strong></summary>
-
-```st
-PROPERTY p_bEnvironmentReady : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_bStaIsInitialized</strong></summary>
-
-```st
-PROPERTY p_bStaIsInitialized
-```
-
-</details>
-
-<details>
-<summary><strong>p_fStaTrackLenght</strong></summary>
-
-```st
-PROPERTY p_fStaTrackLenght : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfSourceInfo</strong></summary>
-
-```st
-PROPERTY p_itfSourceInfo
-```
 
 </details>
 

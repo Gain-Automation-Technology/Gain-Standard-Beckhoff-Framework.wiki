@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/PackML/F_PackML_GetNrOfSubStates.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/PackML/F_PackML_GetNrOfSubStates.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 
 ## Class Diagram
@@ -19,7 +21,6 @@ Source: [GBL/POUs/5_Auxiliary/PackML/F_PackML_GetNrOfSubStates.TcPOU](https://gi
 ```mermaid
 classDiagram
     class F_PackML_GetNrOfSubStates {
-        +i_eState: E_PackML_State
     }
 ```
 

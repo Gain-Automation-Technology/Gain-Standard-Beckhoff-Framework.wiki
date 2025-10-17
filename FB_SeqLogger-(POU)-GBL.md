@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/Sequence/FB_SeqLogger.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Sequence/FB_SeqLogger.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 - [Methods](#methods)
@@ -21,12 +23,8 @@ Source: [GBL/POUs/5_Auxiliary/Sequence/FB_SeqLogger.TcPOU](https://github.com/Ga
 ```mermaid
 classDiagram
     class FB_SeqLogger {
-        +i_nSeq: INT
-        +i_sTextSeqName: STRING(50)
-        +i_sTextSeqStep: STRING(100)
-        +q_bEntry: BOOL
         +m_Main()
-        +m_AddHmi(): BOOL
+        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -34,6 +32,14 @@ classDiagram
 
     FB_SeqLogger --|> FB_Base : extends
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_SeqLogger | m_Main | Method | Main method implementation |
+| FB_Base | p_sInstancePath | Property |  |
 
 ## Relationships
 

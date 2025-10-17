@@ -9,25 +9,23 @@
 
 Source: [GBL/POUs/5_Auxiliary/IO/Light/FB_Light.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/IO/Light/FB_Light.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 - [Methods](#methods)
-- [Properties](#properties)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class FB_Light {
-        +i_bReqLightOn: BOOL
-        +i_bReqFlashLight: BOOL
-        +q_bStaLightOn: BOOL
         +m_Main()
-        +m_AddHmi(): BOOL
         +p_itfConfig
+        +p_sInstancePath : FB_Base
     }
 
     class FB_BaseExt {
@@ -41,6 +39,15 @@ classDiagram
 
     FB_Light ..|> ITF_Light : implements
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_Light | m_Main | Method | Main method of the FB |
+| FB_Light | p_itfConfig | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
 
 ## Relationships
 
@@ -68,44 +75,9 @@ classDiagram
 ## Methods
 
 <details>
-<summary><strong>_m_InitInterfaces</strong> → BOOL;</summary>
-
-Module initialization, set config interface.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_itfConfig` | `ITF_BaseExt_Config` | INPUT |  |
-| `i_itfStatistics` | `ITF_BaseExt_Statistics` | INPUT |  |
-
-#### Returns
-**BOOL;**
-
-</details>
-
-<details>
-<summary><strong>_m_Outputs</strong></summary>
-
-Set hardware and module outputs.
-
-</details>
-
-<details>
 <summary><strong>m_Main</strong></summary>
 
 Main method of the FB
-
-</details>
-
-## Properties
-
-<details>
-<summary><strong>p_itfConfig</strong></summary>
-
-```st
-PROPERTY p_itfConfig
-```
 
 </details>
 

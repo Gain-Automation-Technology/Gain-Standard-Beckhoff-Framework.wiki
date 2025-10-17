@@ -9,11 +9,12 @@
 
 Source: [GBL/POUs/5_Auxiliary/Logging/FB_LoggerToDB.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Logging/FB_LoggerToDB.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
-- [Properties](#properties)
 
 ## Class Diagram
 
@@ -24,10 +25,10 @@ classDiagram
         +m_Finish()
         +m_InitLog()
         +m_Main()
-        +m_AddHmi(): BOOL
         +p_eSeverityLevel
         +p_nCfgMaxBufferFlushIntervalMs
         +p_sCfgSeperationChars
+        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -41,6 +42,20 @@ classDiagram
 
     FB_LoggerToDB ..|> ITF_FB_LogWriter : implements
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_LoggerToDB | m_AddParam | Method | Method to add parameters to logger. Takes parameters name and value as input. Returns TRUE when parameters is added. |
+| FB_LoggerToDB | m_Finish | Method | Method to write the log string containing the header and possible parameters.  Takes the severity as input. Returns TRUE if string is written to DB. |
+| FB_LoggerToDB | m_InitLog | Method | Method to add the header to the logger. Takes as input the instance name, the method name, function name and a description. |
+| FB_LoggerToDB | m_Main | Method | Main method of the FB |
+| FB_LoggerToDB | p_eSeverityLevel | Property |  |
+| FB_LoggerToDB | p_nCfgMaxBufferFlushIntervalMs | Property |  |
+| FB_LoggerToDB | p_sCfgSeperationChars | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
 
 ## Relationships
 
@@ -106,35 +121,6 @@ Takes as input the instance name, the method name, function name and a descripti
 <summary><strong>m_Main</strong></summary>
 
 Main method of the FB
-
-</details>
-
-## Properties
-
-<details>
-<summary><strong>p_eSeverityLevel</strong></summary>
-
-```st
-PROPERTY p_eSeverityLevel
-```
-
-</details>
-
-<details>
-<summary><strong>p_nCfgMaxBufferFlushIntervalMs</strong></summary>
-
-```st
-PROPERTY p_nCfgMaxBufferFlushIntervalMs
-```
-
-</details>
-
-<details>
-<summary><strong>p_sCfgSeperationChars</strong></summary>
-
-```st
-PROPERTY p_sCfgSeperationChars
-```
 
 </details>
 

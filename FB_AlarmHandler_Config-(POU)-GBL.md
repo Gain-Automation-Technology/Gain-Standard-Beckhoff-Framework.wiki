@@ -9,20 +9,25 @@
 
 Source: [GBL/POUs/1_Management_Layer/AlarmManagement/AlarmHandler/_DUTs/FB_AlarmHandler_Config.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/1_Management_Layer/AlarmManagement/AlarmHandler/_DUTs/FB_AlarmHandler_Config.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Properties](#properties)
+- [Total Members Overview](#total-members-overview)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class FB_AlarmHandler_Config {
-        +m_AddHmi(): BOOL
+        +m_Main() : FB_Base
         +p_bCfgAutoReset
         +p_bCfgEnable
         +p_eCfgSeverity
+        +p_nCfgId
+        +p_stCfgEventEntry
+        +p_tmCfgDelay
+        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -37,6 +42,20 @@ classDiagram
     FB_AlarmHandler_Config ..|> ITF_AlarmHandler_Config : implements
 ```
 
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_AlarmHandler_Config | p_bCfgAutoReset | Property |  |
+| FB_AlarmHandler_Config | p_bCfgEnable | Property |  |
+| FB_AlarmHandler_Config | p_eCfgSeverity | Property |  |
+| FB_AlarmHandler_Config | p_nCfgId | Property |  |
+| FB_AlarmHandler_Config | p_stCfgEventEntry | Property |  |
+| FB_AlarmHandler_Config | p_tmCfgDelay | Property |  |
+| FB_Base | m_Main | Method | Main method of the FB |
+| FB_Base | p_sInstancePath | Property |  |
+
 ## Relationships
 
 ### Inheritance/Extension
@@ -47,59 +66,12 @@ classDiagram
 - Implements: `ITF_AlarmHandler_Config`
 
 
-## Properties
+## Methods
 
 <details>
-<summary><strong>p_bCfgAutoReset</strong></summary>
+<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
 
-```st
-PROPERTY p_bCfgAutoReset
-```
-
-</details>
-
-<details>
-<summary><strong>p_bCfgEnable</strong></summary>
-
-```st
-PROPERTY p_bCfgEnable
-```
-
-</details>
-
-<details>
-<summary><strong>p_eCfgSeverity</strong></summary>
-
-```st
-PROPERTY p_eCfgSeverity : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_nCfgId</strong></summary>
-
-```st
-PROPERTY p_nCfgId
-```
-
-</details>
-
-<details>
-<summary><strong>p_stCfgEventEntry</strong></summary>
-
-```st
-PROPERTY p_stCfgEventEntry
-```
-
-</details>
-
-<details>
-<summary><strong>p_tmCfgDelay</strong></summary>
-
-```st
-PROPERTY p_tmCfgDelay
-```
+Main method of the FB
 
 </details>
 

@@ -9,32 +9,29 @@
 
 Source: [GBL/POUs/1_Management_Layer/MachineControlsManagement/FB_MachineControlsManager.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/1_Management_Layer/MachineControlsManagement/FB_MachineControlsManager.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 - [Methods](#methods)
-- [Properties](#properties)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class FB_MachineControlsManager {
-        +i_eCfgCtrlType: E_MachineControlsManager_Type
-        +i_astPackML_Status: ARRAY[1..Param_Machine.c_nMaxNrOfUnits] OF ST_PackML_Status
-        +i_nCfgNrOfUsedUnits: INT
-        +i_stStackLightPackML_Status: ST_PackML_Status
-        +i_bStaDownStream_NotRunning: BOOL
-        +i_bStaUpStream_NotRunning: BOOL
-        +i_bStaLowOnMaterials: BOOL
-        +q_stPackML_Command: ST_PackML_Command
-        +m_AddHmi() BOOL
+        +m_AddHmi()
         +m_Main()
         +p_bReqStart
         +p_bReqStop
         +p_eActMode
+        +p_eActState
+        +p_eReqMode
+        +p_itfConfig
+        +p_sInstancePath : FB_Base
     }
 
     class FB_BaseExt {
@@ -48,6 +45,21 @@ classDiagram
 
     FB_MachineControlsManager ..|> ITF_MachineControlsManager : implements
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_MachineControlsManager | m_AddHmi | Method | Method to add HMI |
+| FB_MachineControlsManager | m_Main | Method | Main method of the Manager. |
+| FB_MachineControlsManager | p_bReqStart | Property |  |
+| FB_MachineControlsManager | p_bReqStop | Property |  |
+| FB_MachineControlsManager | p_eActMode | Property |  |
+| FB_MachineControlsManager | p_eActState | Property |  |
+| FB_MachineControlsManager | p_eReqMode | Property |  |
+| FB_MachineControlsManager | p_itfConfig | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
 
 ## Relationships
 
@@ -80,100 +92,6 @@ classDiagram
 ## Methods
 
 <details>
-<summary><strong>_m_ControlByStartStop</strong> → BOOL</summary>
-
-Control by start stop
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_bReqStart` | `BOOL` | INPUT |  |
-| `i_bReqStop` | `BOOL` | INPUT |  |
-
-#### Returns
-**BOOL**
-
-</details>
-
-<details>
-<summary><strong>_m_ControlByStartStopMode</strong> → BOOL</summary>
-
-Control by start stop mode
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_bReqStart` | `BOOL` | INPUT |  |
-| `i_bReqStop` | `BOOL` | INPUT |  |
-| `i_eReqMode` | `E_PackML_Mode` | INPUT |  |
-
-#### Returns
-**BOOL**
-
-</details>
-
-<details>
-<summary><strong>_m_ControlUserDefined</strong> → BOOL</summary>
-
-Control user defined
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_bReqStart` | `BOOL` | INPUT |  |
-| `i_bReqStop` | `BOOL` | INPUT |  |
-| `i_eReqMode` | `E_PackML_Mode` | INPUT |  |
-
-#### Returns
-**BOOL**
-
-</details>
-
-<details>
-<summary><strong>_m_InitInterfaces</strong> → BOOL;</summary>
-
-Module initialization, set config interface.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_itfConfig` | `ITF_BaseExt_Config` | INPUT |  |
-| `i_itfStatistics` | `ITF_BaseExt_Statistics` | INPUT |  |
-
-#### Returns
-**BOOL;**
-
-</details>
-
-<details>
-<summary><strong>_m_Inputs</strong></summary>
-
-Read hardware and module inputs. If applicable, apply filtering, scaling and/or conversion to local variables.
-
-</details>
-
-<details>
-<summary><strong>_m_Logic_ButtonLights</strong></summary>
-
-Set button-lights outputs. s_fbDoStartButtonLight is active when actual PackML state is idle. s_fbDoStopButtonLight is always off.
-Overwrite this method te create another logic for s_fbDoStartButtonLight and s_fbDoStopButtonLight
-
-</details>
-
-<details>
-<summary><strong>_m_Logic_StackLight</strong></summary>
-
-Method to control the machine/line main stack light according to PackML.
-Stack lights are turned on and off according to PackML
-Overwrite this method te create another logic for s_fbDoStartButtonLight and s_fbDoStopButtonLight
-
-</details>
-
-<details>
 <summary><strong>m_AddHmi</strong> → BOOL</summary>
 
 Method to add HMI
@@ -193,62 +111,6 @@ Method to add HMI
 <summary><strong>m_Main</strong></summary>
 
 Main method of the Manager.
-
-</details>
-
-## Properties
-
-<details>
-<summary><strong>p_bReqStart</strong></summary>
-
-```st
-PROPERTY p_bReqStart : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_bReqStop</strong></summary>
-
-```st
-PROPERTY p_bReqStop : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_eActMode</strong></summary>
-
-```st
-PROPERTY p_eActMode : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_eActState</strong></summary>
-
-```st
-PROPERTY p_eActState : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_eReqMode</strong></summary>
-
-```st
-PROPERTY p_eReqMode : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfConfig</strong></summary>
-
-```st
-PROPERTY p_itfConfig
-```
 
 </details>
 

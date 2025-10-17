@@ -9,45 +9,45 @@
 
 Source: [GBL_XTS/POUs/5_Auxiliary/XTS/XTS_Manager/FB_XTS_Manager.TcPOU](https://github.com/Gain-Automation-Technology/GBL_XTS/blob/main/GBL_XTS/POUs/5_Auxiliary/XTS/XTS_Manager/FB_XTS_Manager.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Methods](#methods)
-- [Properties](#properties)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class FB_XTS_Manager {
-        +i_fGapBetweenMovers: LREAL
-        +i_itfXtsEnvironment: ITF_XTS_Environment
-        +i_bXtsTrackReadyForControl: BOOL
-        +m_AddMover() BOOL
-        +m_AddStation() BOOL
-        +m_CheckMoverPassStation() BOOL
-        +m_ClearMoverFromStation() BOOL
-        +m_GetMoverDestination() INT
-        +m_GetMoverHasJob() BOOL
-        +m_GetMoverITF() ITF_CM_XTS_Mover
-        +m_GetMoversOnTheGo() BOOL
-        +m_GetMoverStationNumber() INT
-        +m_GetMoverStatus() E_CM_XTS_Mover_Status
-        +m_GetStationArrayIndex() BOOL
-        +m_GetStationBasePosition() LREAL
-        +m_GetStationEnabled() BOOL
-        +m_GetStationItf() ITF_XTS_Station_Base
-        +m_GetStationMoverNr() INT
-        +m_GetStationNoMovers() BOOL
-        +m_GetStationNumber() INT
-        +m_GetStationStatus() E_XTS_StationStatus
+        +m_AddMover()
+        +m_AddStation()
+        +m_CheckMoverPassStation()
+        +m_ClearMoverFromStation()
+        +m_GetMoverDestination()
+        +m_GetMoverHasJob()
+        +m_GetMoverITF()
+        +m_GetMoversOnTheGo()
+        +m_GetMoverStationNumber()
+        +m_GetMoverStatus()
+        +m_GetStationArrayIndex()
+        +m_GetStationBasePosition()
+        +m_GetStationEnabled()
+        +m_GetStationItf()
+        +m_GetStationMoverNr()
+        +m_GetStationNoMovers()
+        +m_GetStationNumber()
+        +m_GetStationStatus()
         +m_Main()
         +m_SetMoverArrivedAtStation()
-        +m_AddHmi(): BOOL
+        +m_SetMoverAtStationToNextDestination()
+        +m_SetMoverNewDestination()
         +p_fGapBetweenMovers
         +p_fTrackLenght
         +p_nStaNumberOfMovers
+        +p_nStaNumberOfStations
     }
 
     class FB_Base {
@@ -61,6 +61,38 @@ classDiagram
 
     FB_XTS_Manager ..|> ITF_XTS_Manager : implements
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_XTS_Manager | m_AddMover | Method | Add mover |
+| FB_XTS_Manager | m_AddStation | Method | Add station |
+| FB_XTS_Manager | m_CheckMoverPassStation | Method | Check mover pass station |
+| FB_XTS_Manager | m_ClearMoverFromStation | Method | Reset mover from station |
+| FB_XTS_Manager | m_GetMoverDestination | Method | Get mover destination |
+| FB_XTS_Manager | m_GetMoverHasJob | Method | Get mover has job |
+| FB_XTS_Manager | m_GetMoverITF | Method | Get mover itf |
+| FB_XTS_Manager | m_GetMoversOnTheGo | Method | Get movers on the go |
+| FB_XTS_Manager | m_GetMoverStationNumber | Method | Get mover station number |
+| FB_XTS_Manager | m_GetMoverStatus | Method | Get mover status |
+| FB_XTS_Manager | m_GetStationArrayIndex | Method | Get station array index |
+| FB_XTS_Manager | m_GetStationBasePosition | Method | Get station base position |
+| FB_XTS_Manager | m_GetStationEnabled | Method | Get station enabled |
+| FB_XTS_Manager | m_GetStationItf | Method | Get station itf |
+| FB_XTS_Manager | m_GetStationMoverNr | Method | Get station mover nr |
+| FB_XTS_Manager | m_GetStationNoMovers | Method | Get station no movers |
+| FB_XTS_Manager | m_GetStationNumber | Method | Get station number |
+| FB_XTS_Manager | m_GetStationStatus | Method | Get station status |
+| FB_XTS_Manager | m_Main | Method | Main method of the FB |
+| FB_XTS_Manager | m_SetMoverArrivedAtStation | Method | Set mover arrived at station |
+| FB_XTS_Manager | m_SetMoverAtStationToNextDestination | Method | Set mover at station to next destination |
+| FB_XTS_Manager | m_SetMoverNewDestination | Method | Set mover new destination |
+| FB_XTS_Manager | p_fGapBetweenMovers | Property |  |
+| FB_XTS_Manager | p_fTrackLenght | Property |  |
+| FB_XTS_Manager | p_nStaNumberOfMovers | Property |  |
+| FB_XTS_Manager | p_nStaNumberOfStations | Property |  |
 
 ## Relationships
 
@@ -426,44 +458,6 @@ Set mover new destination
 
 #### Returns
 **BOOL**
-
-</details>
-
-## Properties
-
-<details>
-<summary><strong>p_fGapBetweenMovers</strong></summary>
-
-```st
-PROPERTY p_fGapBetweenMovers : LREAL
-```
-
-</details>
-
-<details>
-<summary><strong>p_fTrackLenght</strong></summary>
-
-```st
-PROPERTY p_fTrackLenght : LREAL
-```
-
-</details>
-
-<details>
-<summary><strong>p_nStaNumberOfMovers</strong></summary>
-
-```st
-PROPERTY p_nStaNumberOfMovers : INT
-```
-
-</details>
-
-<details>
-<summary><strong>p_nStaNumberOfStations</strong></summary>
-
-```st
-PROPERTY p_nStaNumberOfStations : INT
-```
 
 </details>
 

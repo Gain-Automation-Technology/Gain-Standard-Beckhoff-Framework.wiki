@@ -9,11 +9,12 @@
 
 Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Base/CM_MotorVFD_Base.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Base/CM_MotorVFD_Base.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
-- [Properties](#properties)
 
 ## Class Diagram
 
@@ -25,10 +26,11 @@ classDiagram
         +m_StartFwd()
         +m_StartRev()
         +m_Stop()
-        +m_AddHmi(): BOOL
         +p_bStaMovingFwd
         +p_bStaMovingRev
         +p_bStaRunAtVelocity
+        +p_bStaStandstill
+        +p_fStaActSpeed
     }
 
     class FB_CM_MotorDOL_Base {
@@ -43,6 +45,22 @@ classDiagram
     CM_MotorVFD_Base ..|> ITF_CM_MotorVFD_Base : implements
 ```
 
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| CM_MotorVFD_Base | m_Jog | Method | Method to jog the motor, should be actively called to keep jogging. Stops immediately when no longer called.  Returns TRUE if motor is running at wanted speed AND in the wanted direction |
+| CM_MotorVFD_Base | m_Main | Method | Main method of the FB |
+| CM_MotorVFD_Base | m_StartFwd | Method | Method to move the motor. Call once to start, use m_Stop to stop. Returns TRUE if motor is running at wanted speed AND in the wanted direction (Forward). |
+| CM_MotorVFD_Base | m_StartRev | Method | Method to, if allowed, reverse the motor. Call once to start, use m_Stop to stop. Returns TRUE if motor is running AT wanted speed AND in the wanted direction (Reverse). |
+| CM_MotorVFD_Base | m_Stop | Method | Method to stop the motor, enables brake and returns true when velocity is zero. Returns TRUE if motorspeed is equal to zero. |
+| CM_MotorVFD_Base | p_bStaMovingFwd | Property |  |
+| CM_MotorVFD_Base | p_bStaMovingRev | Property |  |
+| CM_MotorVFD_Base | p_bStaRunAtVelocity | Property |  |
+| CM_MotorVFD_Base | p_bStaStandstill | Property |  |
+| CM_MotorVFD_Base | p_fStaActSpeed | Property |  |
+
 ## Relationships
 
 ### Inheritance/Extension
@@ -54,51 +72,6 @@ classDiagram
 
 
 ## Methods
-
-<details>
-<summary><strong>_m_Alarms</strong></summary>
-
-Monitor alarm conditions
-
-</details>
-
-<details>
-<summary><strong>_m_Init</strong></summary>
-
-Module initialization, set initial data.
-
-</details>
-
-<details>
-<summary><strong>_m_InitInterfaces</strong> → BOOL;</summary>
-
-Module initialization, set config interface.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_itfConfig` | `ITF_FB_Base_Config` | INPUT |  |
-| `i_itfStatistics` | `ITF_FB_Base_Statistics` | INPUT |  |
-
-#### Returns
-**BOOL;**
-
-</details>
-
-<details>
-<summary><strong>_m_States</strong></summary>
-
-Set statusses of the control module.
-
-</details>
-
-<details>
-<summary><strong>_m_Statistics</strong></summary>
-
-Update statistical data.
-
-</details>
 
 <details>
 <summary><strong>m_Jog</strong></summary>
@@ -162,53 +135,6 @@ Returns TRUE if motorspeed is equal to zero.
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_bCfgQuickStop` | `BOOL` | INPUT |  |
-
-</details>
-
-## Properties
-
-<details>
-<summary><strong>p_bStaMovingFwd</strong></summary>
-
-```st
-PROPERTY p_bStaMovingFwd
-```
-
-</details>
-
-<details>
-<summary><strong>p_bStaMovingRev</strong></summary>
-
-```st
-PROPERTY p_bStaMovingRev
-```
-
-</details>
-
-<details>
-<summary><strong>p_bStaRunAtVelocity</strong></summary>
-
-```st
-PROPERTY p_bStaRunAtVelocity
-```
-
-</details>
-
-<details>
-<summary><strong>p_bStaStandstill</strong></summary>
-
-```st
-PROPERTY p_bStaStandstill
-```
-
-</details>
-
-<details>
-<summary><strong>p_fStaActSpeed</strong></summary>
-
-```st
-PROPERTY p_fStaActSpeed
-```
 
 </details>
 

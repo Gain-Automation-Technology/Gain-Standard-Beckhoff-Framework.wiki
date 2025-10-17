@@ -9,9 +9,11 @@
 
 Source: [GBL_HMI/POUs/4_Control_Modules/HMI_CM_MotorDol/HMI_CM_MotorDol.TcPOU](https://github.com/Gain-Automation-Technology/GBL_HMI/blob/main/GBL_HMI/POUs/4_Control_Modules/HMI_CM_MotorDol/HMI_CM_MotorDol.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
 
 ## Class Diagram
@@ -21,7 +23,6 @@ classDiagram
     class HMI_CM_MotorDol {
         +m_HmiControl()
         +m_HmiUpdateStates()
-        +m_AddHmi(): BOOL
     }
 
     class FB_HMI_Base {
@@ -29,6 +30,14 @@ classDiagram
 
     HMI_CM_MotorDol --|> FB_HMI_Base : extends
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| HMI_CM_MotorDol | m_HmiControl | Method | Hmi control |
+| HMI_CM_MotorDol | m_HmiUpdateStates | Method | Hmi update states |
 
 ## Relationships
 

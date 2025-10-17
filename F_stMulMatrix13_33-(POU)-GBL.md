@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/Calc Math Matrix/F_stMulMatrix13_33.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Calc Math Matrix/F_stMulMatrix13_33.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 
 ## Class Diagram
@@ -19,8 +21,6 @@ Source: [GBL/POUs/5_Auxiliary/Calc Math Matrix/F_stMulMatrix13_33.TcPOU](https:/
 ```mermaid
 classDiagram
     class F_stMulMatrix13_33 {
-        +i_stMatrix13: ST_3DPoint
-        +i_afMatrix33: ARRAY[1..3] OF ARRAY[1..3] OF LREAL
     }
 ```
 

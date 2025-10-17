@@ -9,11 +9,12 @@
 
 Source: [GBL/POUs/1_Management_Layer/System/FB_System.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/1_Management_Layer/System/FB_System.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
-- [Properties](#properties)
 
 ## Class Diagram
 
@@ -21,10 +22,27 @@ Source: [GBL/POUs/1_Management_Layer/System/FB_System.TcPOU](https://github.com/
 classDiagram
     class FB_System {
         +m_Main()
-        +m_AddHmi(): BOOL
         +p_anEcMasterCfgSlaveCount
         +p_anEcMasterDeviceId
         +p_asEcMasterAmsNetId
+        +p_bLicense_Valid
+        +p_bPulse1Hz
+        +p_bPulse2Hz
+        +p_bPulse4Hz
+        +p_bPulse500mHz
+        +p_bTriggerOsr1Hz
+        +p_bTriggerOsr2Hz
+        +p_bTriggerOsr4Hz
+        +p_bTriggerOsr500mHz
+        +p_bTriggerOsrMinute
+        +p_dtLocalSystemTime
+        +p_sHmiFormatDateTime
+        +p_sLocalDateYYYYMMDD
+        +p_sLocalTimeHHMMSS
+        +p_stLocalTime
+        +p_tmLicense_TimeTillShutDown
+        +p_tmTaskCycleTime
+        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -32,6 +50,34 @@ classDiagram
 
     FB_System --|> FB_Base : extends
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_System | m_Main | Method | Main method of the FB |
+| FB_System | p_anEcMasterCfgSlaveCount | Property |  |
+| FB_System | p_anEcMasterDeviceId | Property |  |
+| FB_System | p_asEcMasterAmsNetId | Property |  |
+| FB_System | p_bLicense_Valid | Property |  |
+| FB_System | p_bPulse1Hz | Property |  |
+| FB_System | p_bPulse2Hz | Property |  |
+| FB_System | p_bPulse4Hz | Property |  |
+| FB_System | p_bPulse500mHz | Property |  |
+| FB_System | p_bTriggerOsr1Hz | Property |  |
+| FB_System | p_bTriggerOsr2Hz | Property |  |
+| FB_System | p_bTriggerOsr4Hz | Property |  |
+| FB_System | p_bTriggerOsr500mHz | Property |  |
+| FB_System | p_bTriggerOsrMinute | Property |  |
+| FB_System | p_dtLocalSystemTime | Property |  |
+| FB_System | p_sHmiFormatDateTime | Property |  |
+| FB_System | p_sLocalDateYYYYMMDD | Property |  |
+| FB_System | p_sLocalTimeHHMMSS | Property |  |
+| FB_System | p_stLocalTime | Property |  |
+| FB_System | p_tmLicense_TimeTillShutDown | Property |  |
+| FB_System | p_tmTaskCycleTime | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
 
 ## Relationships
 
@@ -50,188 +96,6 @@ classDiagram
 <summary><strong>m_Main</strong></summary>
 
 Main method of the FB
-
-</details>
-
-## Properties
-
-<details>
-<summary><strong>p_anEcMasterCfgSlaveCount</strong></summary>
-
-```st
-PROPERTY p_anEcMasterCfgSlaveCount
-```
-
-</details>
-
-<details>
-<summary><strong>p_anEcMasterDeviceId</strong></summary>
-
-```st
-PROPERTY p_anEcMasterDeviceId
-```
-
-</details>
-
-<details>
-<summary><strong>p_asEcMasterAmsNetId</strong></summary>
-
-```st
-PROPERTY p_asEcMasterAmsNetId
-```
-
-</details>
-
-<details>
-<summary><strong>p_bLicense_Valid</strong></summary>
-
-```st
-PROPERTY p_bLicense_Valid
-```
-
-</details>
-
-<details>
-<summary><strong>p_bPulse1Hz</strong></summary>
-
-```st
-PROPERTY p_bPulse1Hz
-```
-
-</details>
-
-<details>
-<summary><strong>p_bPulse2Hz</strong></summary>
-
-```st
-PROPERTY p_bPulse2Hz
-```
-
-</details>
-
-<details>
-<summary><strong>p_bPulse4Hz</strong></summary>
-
-```st
-PROPERTY p_bPulse4Hz
-```
-
-</details>
-
-<details>
-<summary><strong>p_bPulse500mHz</strong></summary>
-
-```st
-PROPERTY p_bPulse500mHz
-```
-
-</details>
-
-<details>
-<summary><strong>p_bTriggerOsr1Hz</strong></summary>
-
-```st
-PROPERTY p_bTriggerOsr1Hz
-```
-
-</details>
-
-<details>
-<summary><strong>p_bTriggerOsr2Hz</strong></summary>
-
-```st
-PROPERTY p_bTriggerOsr2Hz
-```
-
-</details>
-
-<details>
-<summary><strong>p_bTriggerOsr4Hz</strong></summary>
-
-```st
-PROPERTY p_bTriggerOsr4Hz
-```
-
-</details>
-
-<details>
-<summary><strong>p_bTriggerOsr500mHz</strong></summary>
-
-```st
-PROPERTY p_bTriggerOsr500mHz
-```
-
-</details>
-
-<details>
-<summary><strong>p_bTriggerOsrMinute</strong></summary>
-
-```st
-PROPERTY p_bTriggerOsrMinute
-```
-
-</details>
-
-<details>
-<summary><strong>p_dtLocalSystemTime</strong></summary>
-
-```st
-PROPERTY p_dtLocalSystemTime
-```
-
-</details>
-
-<details>
-<summary><strong>p_sHmiFormatDateTime</strong></summary>
-
-```st
-PROPERTY p_sHmiFormatDateTime
-```
-
-</details>
-
-<details>
-<summary><strong>p_sLocalDateYYYYMMDD</strong></summary>
-
-```st
-PROPERTY p_sLocalDateYYYYMMDD
-```
-
-</details>
-
-<details>
-<summary><strong>p_sLocalTimeHHMMSS</strong></summary>
-
-```st
-PROPERTY p_sLocalTimeHHMMSS
-```
-
-</details>
-
-<details>
-<summary><strong>p_stLocalTime</strong></summary>
-
-```st
-PROPERTY p_stLocalTime
-```
-
-</details>
-
-<details>
-<summary><strong>p_tmLicense_TimeTillShutDown</strong></summary>
-
-```st
-PROPERTY p_tmLicense_TimeTillShutDown
-```
-
-</details>
-
-<details>
-<summary><strong>p_tmTaskCycleTime</strong></summary>
-
-```st
-PROPERTY p_tmTaskCycleTime
-```
 
 </details>
 

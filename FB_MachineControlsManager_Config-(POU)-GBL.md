@@ -9,20 +9,25 @@
 
 Source: [GBL/POUs/1_Management_Layer/MachineControlsManagement/_Config/FB_MachineControlsManager_Config.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/1_Management_Layer/MachineControlsManagement/_Config/FB_MachineControlsManager_Config.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Properties](#properties)
+- [Total Members Overview](#total-members-overview)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class FB_MachineControlsManager_Config {
-        +m_AddHmi(): BOOL
+        +m_Main() : FB_Base
         +p_aItfDiBtnStart
         +p_aItfDiBtnStop
         +p_itfDoStartButtonLight
+        +p_itfDoStopButtonLight
+        +p_itfStackLight
+        +p_tmStartButtonLight_FlashTime
+        +p_sInstancePath : FB_Base
     }
 
     class FB_BaseExt_Config {
@@ -37,6 +42,20 @@ classDiagram
     FB_MachineControlsManager_Config ..|> ITF_MachineControlsManager_Config : implements
 ```
 
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_MachineControlsManager_Config | p_aItfDiBtnStart | Property |  |
+| FB_MachineControlsManager_Config | p_aItfDiBtnStop | Property |  |
+| FB_MachineControlsManager_Config | p_itfDoStartButtonLight | Property |  |
+| FB_MachineControlsManager_Config | p_itfDoStopButtonLight | Property |  |
+| FB_MachineControlsManager_Config | p_itfStackLight | Property |  |
+| FB_MachineControlsManager_Config | p_tmStartButtonLight_FlashTime | Property |  |
+| FB_Base | m_Main | Method | Main method of the FB |
+| FB_Base | p_sInstancePath | Property |  |
+
 ## Relationships
 
 ### Inheritance/Extension
@@ -47,59 +66,12 @@ classDiagram
 - Implements: `ITF_MachineControlsManager_Config`
 
 
-## Properties
+## Methods
 
 <details>
-<summary><strong>p_aItfDiBtnStart</strong></summary>
+<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
 
-```st
-PROPERTY p_aItfDiBtnStart
-```
-
-</details>
-
-<details>
-<summary><strong>p_aItfDiBtnStop</strong></summary>
-
-```st
-PROPERTY p_aItfDiBtnStop
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfDoStartButtonLight</strong></summary>
-
-```st
-PROPERTY p_itfDoStartButtonLight
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfDoStopButtonLight</strong></summary>
-
-```st
-PROPERTY p_itfDoStopButtonLight
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfStackLight</strong></summary>
-
-```st
-PROPERTY p_itfStackLight
-```
-
-</details>
-
-<details>
-<summary><strong>p_tmStartButtonLight_FlashTime</strong></summary>
-
-```st
-PROPERTY p_tmStartButtonLight_FlashTime
-```
+Main method of the FB
 
 </details>
 

@@ -9,20 +9,27 @@
 
 Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoEL72xx/_Alarms/FB_CM_ServoEL72xx_Alarms.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_ServoEL72xx/_Alarms/FB_CM_ServoEL72xx_Alarms.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Properties](#properties)
+- [Total Members Overview](#total-members-overview)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class FB_CM_ServoEL72xx_Alarms {
-        +m_AddHmi(): BOOL
+        +m_Main() : FB_Base
         +p_itfAlmNotRef
         +p_itfAlmRefRunning
         +p_itfAlmRefToLong
+        +p_itfAlmServoDrive
+        +p_itfAlmNotReady : FB_CM_Servo_Base_Alarms
+        +p_itfAlmAxis : FB_CM_Encoder_Base_Alarms
+        +p_itfAlmServoCommand : FB_CM_Encoder_Base_Alarms
+        +p_itfAlmWriteEncoderOffset : FB_CM_Encoder_Base_Alarms
+        +p_sInstancePath : FB_Base
     }
 
     class FB_CM_Servo_Base_Alarms {
@@ -37,6 +44,22 @@ classDiagram
     FB_CM_ServoEL72xx_Alarms ..|> ITF_CM_ServoEL72xx_Alarms : implements
 ```
 
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_CM_ServoEL72xx_Alarms | p_itfAlmNotRef | Property |  |
+| FB_CM_ServoEL72xx_Alarms | p_itfAlmRefRunning | Property |  |
+| FB_CM_ServoEL72xx_Alarms | p_itfAlmRefToLong | Property |  |
+| FB_CM_ServoEL72xx_Alarms | p_itfAlmServoDrive | Property |  |
+| FB_Base | m_Main | Method | Main method of the FB |
+| FB_CM_Servo_Base_Alarms | p_itfAlmNotReady | Property |  |
+| FB_CM_Encoder_Base_Alarms | p_itfAlmAxis | Property |  |
+| FB_CM_Encoder_Base_Alarms | p_itfAlmServoCommand | Property |  |
+| FB_CM_Encoder_Base_Alarms | p_itfAlmWriteEncoderOffset | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
+
 ## Relationships
 
 ### Inheritance/Extension
@@ -47,41 +70,12 @@ classDiagram
 - Implements: `ITF_CM_ServoEL72xx_Alarms`
 
 
-## Properties
+## Methods
 
 <details>
-<summary><strong>p_itfAlmNotRef</strong></summary>
+<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
 
-```st
-PROPERTY p_itfAlmNotRef
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfAlmRefRunning</strong></summary>
-
-```st
-PROPERTY p_itfAlmRefRunning
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfAlmRefToLong</strong></summary>
-
-```st
-PROPERTY p_itfAlmRefToLong
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfAlmServoDrive</strong></summary>
-
-```st
-PROPERTY p_itfAlmServoDrive
-```
+Main method of the FB
 
 </details>
 

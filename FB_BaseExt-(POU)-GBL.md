@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/Base/FB_BaseExt.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Base/FB_BaseExt.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
 
 ## Class Diagram
@@ -19,7 +21,8 @@ Source: [GBL/POUs/5_Auxiliary/Base/FB_BaseExt.TcPOU](https://github.com/Gain-Aut
 ```mermaid
 classDiagram
     class FB_BaseExt {
-        +m_AddHmi(): BOOL
+        +m_Main() : FB_Base
+        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -34,6 +37,14 @@ classDiagram
     FB_BaseExt ..|> ITF_Base : implements
 ```
 
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_Base | m_Main | Method | Main method of the FB |
+| FB_Base | p_sInstancePath | Property |  |
+
 ## Relationships
 
 ### Inheritance/Extension
@@ -47,26 +58,9 @@ classDiagram
 ## Methods
 
 <details>
-<summary><strong>_m_CheckInitialization</strong></summary>
+<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
 
-Check initialization
-
-</details>
-
-<details>
-<summary><strong>_m_InitInterfaces</strong> → BOOL;</summary>
-
-Module initialization, set config interface.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_itfConfig` | `ITF_BaseExt_Config` | INPUT |  |
-| `i_itfStatistics` | `ITF_BaseExt_Statistics` | INPUT |  |
-
-#### Returns
-**BOOL;**
+Main method of the FB
 
 </details>
 

@@ -9,18 +9,18 @@
 
 Source: [GBL/POUs/4_Control_Modules/Motion/CM_Encoder_Base/CM_Encoder_Base.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_Encoder_Base/CM_Encoder_Base.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
-- [Properties](#properties)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class CM_Encoder_Base {
-        -IQ_Axis: AXIS_REF
         +m_AddAddOn()
         +m_CalculateBiasOffset()
         +m_FastTask()
@@ -34,10 +34,28 @@ classDiagram
         +m_SetServoCommandError()
         +m_UpdateAxisState()
         +m_WritePositionBias()
-        +m_AddHmi(): BOOL
+        +m_AddHmi() : FB_CM_Base
         +p_anActiveCamTables
         +p_astCamtableState
         +p_bStaHomed
+        +p_bStaReady
+        +p_fStaActAcc
+        +p_fStaActPos
+        +p_fStaActSpeed
+        +p_fStaActTorque
+        +p_fStaModuloActPos
+        +p_nStaModuloActTurns
+        +p_nStaNCErrorCode
+        +p_pIQAxis
+        +p_rstAxisParameterSet
+        +p_rstAxisRef
+        +p_rstAxisStatus
+        +p_stNcToPlc
+        +p_bAlwManualCtrl : FB_CM_Base
+        +p_bStaEnable : FB_CM_Base
+        +p_eAlarmState : FB_CM_Base
+        +p_itfAlarmCollector : FB_CM_Base
+        +p_sInstancePath : FB_Base
     }
 
     class FB_CM_Base {
@@ -52,6 +70,47 @@ classDiagram
     CM_Encoder_Base ..|> ITF_CM_Encoder_Base : implements
 ```
 
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| CM_Encoder_Base | m_AddAddOn | Method | Add AddOn (I_CM_ServoAddOn) |
+| CM_Encoder_Base | m_CalculateBiasOffset | Method | Calibrate the axis  Returns TRUE when calculation is ready. |
+| CM_Encoder_Base | m_FastTask | Method | Call all the fast task function blocks inside this method.  Returns TRUE when method is called |
+| CM_Encoder_Base | m_Main | Method | Main method of the Control Module |
+| CM_Encoder_Base | m_NCReadParam | Method | Reads the parameter indicated by the parameter number. Uses the Beckhoff library function MC_ReadParameter Returns TRUE when parameter is read. |
+| CM_Encoder_Base | m_NCWriteBoolParam | Method | Writes the value given as input to the BOOL-parameter indicated by the parameter number. Uses the Beckhoff library function MC_WriteBoolParameter Returns TRUE when BOOL parameter is written. |
+| CM_Encoder_Base | m_NCWriteParam | Method | Writes the value given as input to the parameter indicated by the parameter number. Uses the Beckhoff library function MC_WriteParameter Returns TRUE when parameter is written. |
+| CM_Encoder_Base | m_ResetCalibration | Method | Reset the reference without performing any motion or changing the position. Uses the Beckhoff library function MC_Home Returns TRUE when calibration/reference is reset. |
+| CM_Encoder_Base | m_SetHomed | Method | Set the reference without performing any motion or changing position. Uses the Beckhoff library function MC_Home  Returns TRUE if reference is set. |
+| CM_Encoder_Base | m_SetPosition | Method | Set the actual Position with i_fPosition. Uses the Beckhoff library function MC_SetPosition Returns TRUE if actual position is set with i_fPosition |
+| CM_Encoder_Base | m_SetServoCommandError | Method | Set Servo Command Error with i_sValue as Error value |
+| CM_Encoder_Base | m_UpdateAxisState | Method | Update the axis state. |
+| CM_Encoder_Base | m_WritePositionBias | Method | Write position bias.  Uses the Beckhoff library function MC_Home. Write the bias (&#39;AxisEncoderOffset&#39;) from &#39;i_stConfig.fSetReferencePos)&#39; to the axis.  Returns TRUE if servo is referenced AND ready to move. |
+| CM_Encoder_Base | p_anActiveCamTables | Property |  |
+| CM_Encoder_Base | p_astCamtableState | Property |  |
+| CM_Encoder_Base | p_bStaHomed | Property |  |
+| CM_Encoder_Base | p_bStaReady | Property |  |
+| CM_Encoder_Base | p_fStaActAcc | Property |  |
+| CM_Encoder_Base | p_fStaActPos | Property |  |
+| CM_Encoder_Base | p_fStaActSpeed | Property |  |
+| CM_Encoder_Base | p_fStaActTorque | Property |  |
+| CM_Encoder_Base | p_fStaModuloActPos | Property |  |
+| CM_Encoder_Base | p_nStaModuloActTurns | Property |  |
+| CM_Encoder_Base | p_nStaNCErrorCode | Property |  |
+| CM_Encoder_Base | p_pIQAxis | Property |  |
+| CM_Encoder_Base | p_rstAxisParameterSet | Property |  |
+| CM_Encoder_Base | p_rstAxisRef | Property |  |
+| CM_Encoder_Base | p_rstAxisStatus | Property |  |
+| CM_Encoder_Base | p_stNcToPlc | Property |  |
+| FB_CM_Base | m_AddHmi | Method | Method to add HMI. Returns TRUE if HMI is added. |
+| FB_CM_Base | p_bAlwManualCtrl | Property |  |
+| FB_CM_Base | p_bStaEnable | Property |  |
+| FB_CM_Base | p_eAlarmState | Property |  |
+| FB_CM_Base | p_itfAlarmCollector | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
+
 ## Relationships
 
 ### Inheritance/Extension
@@ -63,67 +122,6 @@ classDiagram
 
 
 ## Methods
-
-<details>
-<summary><strong>_m_Alarms</strong></summary>
-
-Monitor alarm conditions (based on input conditions).
-
-</details>
-
-<details>
-<summary><strong>_m_CallMCFunctions</strong></summary>
-
-Call MC Functions like MC_Home, MC_Reset, MC_Read/WriteParameter
-
-</details>
-
-<details>
-<summary><strong>_m_Init</strong></summary>
-
-Module initialization, set initial data.
-
-</details>
-
-<details>
-<summary><strong>_m_InitInterfaces</strong> → BOOL;</summary>
-
-Module initialization, set config interface.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_itfConfig` | `ITF_BaseExt_Config` | INPUT |  |
-| `i_itfStatistics` | `ITF_BaseExt_Statistics` | INPUT |  |
-
-#### Returns
-**BOOL;**
-
-</details>
-
-<details>
-<summary><strong>_m_ReadAllParameters</strong></summary>
-
-Read entire parameters set of an axis. 
-Returns TRUE when parameters were read succesfully.
-
-</details>
-
-<details>
-<summary><strong>_m_Reset</strong></summary>
-
-Reset possible alarms - NC reset 
-Uses the Beckhoff library function MC_Reset
-Returns current step of reset sequencer
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_bCmdReset` | `BOOL` | INPUT |  |
-
-</details>
 
 <details>
 <summary><strong>m_AddAddOn</strong></summary>
@@ -306,149 +304,17 @@ Returns TRUE if servo is referenced AND ready to move.
 
 </details>
 
-## Properties
-
 <details>
-<summary><strong>p_anActiveCamTables</strong></summary>
+<summary><strong>m_AddHmi <em>(inherited from FB_CM_Base)</em></strong></summary>
 
-```st
-PROPERTY p_anActiveCamTables
-```
+Method to add HMI.
+Returns TRUE if HMI is added.
 
-</details>
+#### Parameters
 
-<details>
-<summary><strong>p_astCamtableState</strong></summary>
-
-```st
-PROPERTY p_astCamtableState
-```
-
-</details>
-
-<details>
-<summary><strong>p_bStaHomed</strong></summary>
-
-```st
-PROPERTY p_bStaHomed
-```
-
-</details>
-
-<details>
-<summary><strong>p_bStaReady</strong></summary>
-
-```st
-PROPERTY p_bStaReady
-```
-
-</details>
-
-<details>
-<summary><strong>p_fStaActAcc</strong></summary>
-
-```st
-PROPERTY p_fStaActAcc
-```
-
-</details>
-
-<details>
-<summary><strong>p_fStaActPos</strong></summary>
-
-```st
-PROPERTY p_fStaActPos
-```
-
-</details>
-
-<details>
-<summary><strong>p_fStaActSpeed</strong></summary>
-
-```st
-PROPERTY p_fStaActSpeed
-```
-
-</details>
-
-<details>
-<summary><strong>p_fStaActTorque</strong></summary>
-
-```st
-PROPERTY p_fStaActTorque
-```
-
-</details>
-
-<details>
-<summary><strong>p_fStaModuloActPos</strong></summary>
-
-```st
-PROPERTY p_fStaModuloActPos
-```
-
-</details>
-
-<details>
-<summary><strong>p_nStaModuloActTurns</strong></summary>
-
-```st
-PROPERTY p_nStaModuloActTurns
-```
-
-</details>
-
-<details>
-<summary><strong>p_nStaNCErrorCode</strong></summary>
-
-```st
-PROPERTY p_nStaNCErrorCode
-```
-
-</details>
-
-<details>
-<summary><strong>p_pIQAxis</strong></summary>
-
-```st
-PROPERTY p_pIQAxis : POINTER TO AXIS_REF
-```
-
-</details>
-
-<details>
-<summary><strong>p_rstAxisParameterSet</strong></summary>
-
-```st
-PROPERTY p_rstAxisParameterSet
-```
-
-</details>
-
-<details>
-<summary><strong>p_rstAxisRef</strong></summary>
-
-```st
-PROPERTY p_rstAxisRef
-```
-
-</details>
-
-<details>
-<summary><strong>p_rstAxisStatus</strong></summary>
-
-```st
-PROPERTY p_rstAxisStatus
-```
-
-</details>
-
-<details>
-<summary><strong>p_stNcToPlc</strong></summary>
-
-```st
-PROPERTY p_stNcToPlc
-```
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_itfHmi` | `ITF_Hmi_Base` | INPUT |  |
 
 </details>
 

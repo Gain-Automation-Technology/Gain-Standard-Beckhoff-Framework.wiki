@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/HMI/HMI_Base/FB_HMI_Base.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/HMI/HMI_Base/FB_HMI_Base.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Methods](#methods)
 
@@ -20,10 +22,10 @@ Source: [GBL/POUs/5_Auxiliary/HMI/HMI_Base/FB_HMI_Base.TcPOU](https://github.com
 ```mermaid
 classDiagram
     class FB_HMI_Base {
-        +i_itfModule: ITF_Hmi_ModuleBase
         +m_HmiControl()
         +m_HmiUpdateStates()
-        +m_AddHmi(): BOOL
+        +m_Main() : FB_Base
+        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -37,6 +39,16 @@ classDiagram
 
     FB_HMI_Base ..|> ITF_Hmi_Base : implements
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_HMI_Base | m_HmiControl | Method | Process inputs from HMI (e.g., buttons). If applicable, apply limitations and conversion to local variables. |
+| FB_HMI_Base | m_HmiUpdateStates | Method | Write relevant status/data towards HMI. |
+| FB_Base | m_Main | Method | Main method of the FB |
+| FB_Base | p_sInstancePath | Property |  |
 
 ## Relationships
 
@@ -67,6 +79,13 @@ Process inputs from HMI (e.g., buttons). If applicable, apply limitations and co
 <summary><strong>m_HmiUpdateStates</strong></summary>
 
 Write relevant status/data towards HMI.
+
+</details>
+
+<details>
+<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
+
+Main method of the FB
 
 </details>
 

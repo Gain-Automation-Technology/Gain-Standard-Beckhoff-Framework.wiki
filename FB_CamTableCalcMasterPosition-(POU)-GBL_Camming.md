@@ -9,9 +9,11 @@
 
 Source: [GBL_Camming/POUs/5_Auxiliary/NC functions/FB_CamTableCalcMasterPosition.TcPOU](https://github.com/Gain-Automation-Technology/GBL_Camming/blob/main/GBL_Camming/POUs/5_Auxiliary/NC functions/FB_CamTableCalcMasterPosition.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
 
 ## Class Diagram
@@ -19,8 +21,7 @@ Source: [GBL_Camming/POUs/5_Auxiliary/NC functions/FB_CamTableCalcMasterPosition
 ```mermaid
 classDiagram
     class FB_CamTableCalcMasterPosition {
-        +m_CalcMasterPosition() BOOL
-        +m_AddHmi(): BOOL
+        +m_CalcMasterPosition()
     }
 
     class FB_Base {
@@ -28,6 +29,13 @@ classDiagram
 
     FB_CamTableCalcMasterPosition --|> FB_Base : extends
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_CamTableCalcMasterPosition | m_CalcMasterPosition | Method | Calculate the master position from the actual slave position and cam table. |
 
 ## Relationships
 

@@ -9,20 +9,22 @@
 
 Source: [GBL/POUs/4_Control_Modules/Motion/CM_Encoder_Base/_Alarms/FB_CM_Encoder_Base_Alarms.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_Encoder_Base/_Alarms/FB_CM_Encoder_Base_Alarms.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Properties](#properties)
+- [Total Members Overview](#total-members-overview)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class FB_CM_Encoder_Base_Alarms {
-        +m_AddHmi(): BOOL
+        +m_Main() : FB_Base
         +p_itfAlmAxis
         +p_itfAlmServoCommand
         +p_itfAlmWriteEncoderOffset
+        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -37,6 +39,17 @@ classDiagram
     FB_CM_Encoder_Base_Alarms ..|> ITF_CM_Encoder_Base_Alarms : implements
 ```
 
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_CM_Encoder_Base_Alarms | p_itfAlmAxis | Property |  |
+| FB_CM_Encoder_Base_Alarms | p_itfAlmServoCommand | Property |  |
+| FB_CM_Encoder_Base_Alarms | p_itfAlmWriteEncoderOffset | Property |  |
+| FB_Base | m_Main | Method | Main method of the FB |
+| FB_Base | p_sInstancePath | Property |  |
+
 ## Relationships
 
 ### Inheritance/Extension
@@ -47,32 +60,12 @@ classDiagram
 - Implements: `ITF_CM_Encoder_Base_Alarms`
 
 
-## Properties
+## Methods
 
 <details>
-<summary><strong>p_itfAlmAxis</strong></summary>
+<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
 
-```st
-PROPERTY p_itfAlmAxis
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfAlmServoCommand</strong></summary>
-
-```st
-PROPERTY p_itfAlmServoCommand
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfAlmWriteEncoderOffset</strong></summary>
-
-```st
-PROPERTY p_itfAlmWriteEncoderOffset
-```
+Main method of the FB
 
 </details>
 

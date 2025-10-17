@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/Filters/FB_FilterRunningAverage.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Filters/FB_FilterRunningAverage.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 
@@ -20,9 +22,6 @@ Source: [GBL/POUs/5_Auxiliary/Filters/FB_FilterRunningAverage.TcPOU](https://git
 ```mermaid
 classDiagram
     class FB_FilterRunningAverage {
-        +i_fValue: LREAL
-        +i_tmFilterTime: TIME
-        +q_fValueFiltered: LREAL
     }
 ```
 

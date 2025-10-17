@@ -9,16 +9,17 @@
 
 Source: [GBL/POUs/5_Auxiliary/Convertors/AMSNETID_TO_T_AmsNetID.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Convertors/AMSNETID_TO_T_AmsNetID.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class AMSNETID_TO_T_AmsNetID {
-        -i_stAmsNetID: AMSNETID
     }
 ```
 

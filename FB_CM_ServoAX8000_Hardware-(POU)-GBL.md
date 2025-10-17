@@ -9,21 +9,23 @@
 
 Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoAX8000/_Hardware/FB_CM_ServoAX8000_Hardware.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_ServoAX8000/_Hardware/FB_CM_ServoAX8000_Hardware.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
-- [Properties](#properties)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class FB_CM_ServoAX8000_Hardware {
-        +m_AddHmi(): BOOL
+        +m_Main() : FB_Base
         +p_itfDtReference
         +p_nDriveDiagCode
         +p_nSetTorque
+        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -38,6 +40,17 @@ classDiagram
     FB_CM_ServoAX8000_Hardware ..|> ITF_CM_ServoAX8000_Hardware : implements
 ```
 
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_CM_ServoAX8000_Hardware | p_itfDtReference | Property |  |
+| FB_CM_ServoAX8000_Hardware | p_nDriveDiagCode | Property |  |
+| FB_CM_ServoAX8000_Hardware | p_nSetTorque | Property |  |
+| FB_Base | m_Main | Method | Main method of the FB |
+| FB_Base | p_sInstancePath | Property |  |
+
 ## Relationships
 
 ### Inheritance/Extension
@@ -51,38 +64,9 @@ classDiagram
 ## Methods
 
 <details>
-<summary><strong>_m_Init</strong></summary>
+<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
 
-Initialization, set initial data.
-
-</details>
-
-## Properties
-
-<details>
-<summary><strong>p_itfDtReference</strong></summary>
-
-```st
-PROPERTY p_itfDtReference
-```
-
-</details>
-
-<details>
-<summary><strong>p_nDriveDiagCode</strong></summary>
-
-```st
-PROPERTY p_nDriveDiagCode
-```
-
-</details>
-
-<details>
-<summary><strong>p_nSetTorque</strong></summary>
-
-```st
-PROPERTY p_nSetTorque
-```
+Main method of the FB
 
 </details>
 

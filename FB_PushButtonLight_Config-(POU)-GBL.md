@@ -9,19 +9,21 @@
 
 Source: [GBL/POUs/5_Auxiliary/IO/PushButtonLight/_Config/FB_PushButtonLight_Config.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/IO/PushButtonLight/_Config/FB_PushButtonLight_Config.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Properties](#properties)
+- [Total Members Overview](#total-members-overview)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class FB_PushButtonLight_Config {
-        +m_AddHmi(): BOOL
+        +m_Main() : FB_Base
         +p_itfLight
         +p_itfPushButton
+        +p_sInstancePath : FB_Base
     }
 
     class FB_BaseExt_Config {
@@ -36,6 +38,16 @@ classDiagram
     FB_PushButtonLight_Config ..|> ITF_PushButtonLight_Config : implements
 ```
 
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_PushButtonLight_Config | p_itfLight | Property |  |
+| FB_PushButtonLight_Config | p_itfPushButton | Property |  |
+| FB_Base | m_Main | Method | Main method of the FB |
+| FB_Base | p_sInstancePath | Property |  |
+
 ## Relationships
 
 ### Inheritance/Extension
@@ -46,23 +58,12 @@ classDiagram
 - Implements: `ITF_PushButtonLight_Config`
 
 
-## Properties
+## Methods
 
 <details>
-<summary><strong>p_itfLight</strong></summary>
+<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
 
-```st
-PROPERTY p_itfLight
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfPushButton</strong></summary>
-
-```st
-PROPERTY p_itfPushButton
-```
+Main method of the FB
 
 </details>
 

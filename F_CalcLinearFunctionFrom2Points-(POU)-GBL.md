@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/Calc Math/F_CalcLinearFunctionFrom2Points.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Calc Math/F_CalcLinearFunctionFrom2Points.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 
@@ -20,12 +22,6 @@ Source: [GBL/POUs/5_Auxiliary/Calc Math/F_CalcLinearFunctionFrom2Points.TcPOU](h
 ```mermaid
 classDiagram
     class F_CalcLinearFunctionFrom2Points {
-        +i_fx1: LREAL
-        +i_fy1: LREAL
-        +i_fx2: LREAL
-        +i_fy2: LREAL
-        +q_fa: LREAL
-        +q_fb: LREAL
     }
 ```
 

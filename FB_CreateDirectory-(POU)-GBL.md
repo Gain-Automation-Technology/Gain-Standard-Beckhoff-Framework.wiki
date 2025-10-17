@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/FileHandling/FB_CreateDirectory/FB_CreateDirectory.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/FileHandling/FB_CreateDirectory/FB_CreateDirectory.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
 
 ## Class Diagram
@@ -19,8 +21,9 @@ Source: [GBL/POUs/5_Auxiliary/FileHandling/FB_CreateDirectory/FB_CreateDirectory
 ```mermaid
 classDiagram
     class FB_CreateDirectory {
-        +m_CreateDirectory() BOOL
-        +m_AddHmi(): BOOL
+        +m_CreateDirectory()
+        +m_Main() : FB_Base
+        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -28,6 +31,15 @@ classDiagram
 
     FB_CreateDirectory --|> FB_Base : extends
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_CreateDirectory | m_CreateDirectory | Method | Create directory |
+| FB_Base | m_Main | Method | Main method of the FB |
+| FB_Base | p_sInstancePath | Property |  |
 
 ## Relationships
 
@@ -57,6 +69,13 @@ Create directory
 
 #### Returns
 **BOOL**
+
+</details>
+
+<details>
+<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
+
+Main method of the FB
 
 </details>
 

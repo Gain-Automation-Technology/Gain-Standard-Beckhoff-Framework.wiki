@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/Filters/FB_FilterOnOffDelay.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Filters/FB_FilterOnOffDelay.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 
@@ -20,10 +22,6 @@ Source: [GBL/POUs/5_Auxiliary/Filters/FB_FilterOnOffDelay.TcPOU](https://github.
 ```mermaid
 classDiagram
     class FB_FilterOnOffDelay {
-        +i_bValue: BOOL
-        +i_tmOnDelay: TIME
-        +i_tmOffDelay: TIME
-        +q_bValueFiltered: BOOL
     }
 ```
 

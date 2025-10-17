@@ -9,11 +9,12 @@
 
 Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve/_Statistics/FB_CM_Valve_Statistics.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Valve/CM_Valve/_Statistics/FB_CM_Valve_Statistics.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
-- [Properties](#properties)
 
 ## Class Diagram
 
@@ -23,9 +24,18 @@ classDiagram
         +m_Reset()
         +m_SetMoveOffTime()
         +m_SetMoveOnTime()
-        +m_AddHmi(): BOOL
+        +m_IncOff() : FB_CM_Valve_Base_Statistics
+        +m_IncOn() : FB_CM_Valve_Base_Statistics
+        +m_IncRelease() : FB_CM_Valve_Base_Statistics
+        +m_IncCntFaults() : FB_CM_Base_Statistics
+        +m_Main() : FB_Base
         +p_tmMoveOffTime
         +p_tmMoveOnTime
+        +p_nCntOff : FB_CM_Valve_Base_Statistics
+        +p_nCntOn : FB_CM_Valve_Base_Statistics
+        +p_nCntRelease : FB_CM_Valve_Base_Statistics
+        +p_nCntFaults : FB_CM_Base_Statistics
+        +p_sInstancePath : FB_Base
     }
 
     class FB_CM_Valve_Base_Statistics {
@@ -39,6 +49,27 @@ classDiagram
 
     FB_CM_Valve_Statistics ..|> ITF_CM_Valve_Statistics : implements
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_CM_Valve_Statistics | m_Reset | Method | Reset state |
+| FB_CM_Valve_Statistics | m_SetMoveOffTime | Method | Set move off time |
+| FB_CM_Valve_Statistics | m_SetMoveOnTime | Method | Set move on time |
+| FB_CM_Valve_Statistics | p_tmMoveOffTime | Property |  |
+| FB_CM_Valve_Statistics | p_tmMoveOnTime | Property |  |
+| FB_CM_Valve_Base_Statistics | m_IncOff | Method | Inc off |
+| FB_CM_Valve_Base_Statistics | m_IncOn | Method | Inc on |
+| FB_CM_Valve_Base_Statistics | m_IncRelease | Method | Inc release |
+| FB_CM_Base_Statistics | m_IncCntFaults | Method | Inc cnt faults |
+| FB_Base | m_Main | Method | Main method of the FB |
+| FB_CM_Valve_Base_Statistics | p_nCntOff | Property |  |
+| FB_CM_Valve_Base_Statistics | p_nCntOn | Property |  |
+| FB_CM_Valve_Base_Statistics | p_nCntRelease | Property |  |
+| FB_CM_Base_Statistics | p_nCntFaults | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
 
 ## Relationships
 
@@ -85,23 +116,38 @@ Set move on time
 
 </details>
 
-## Properties
-
 <details>
-<summary><strong>p_tmMoveOffTime</strong></summary>
+<summary><strong>m_IncOff <em>(inherited from FB_CM_Valve_Base_Statistics)</em></strong></summary>
 
-```st
-PROPERTY p_tmMoveOffTime : = &#39;call&#39;}
-```
+Inc off
 
 </details>
 
 <details>
-<summary><strong>p_tmMoveOnTime</strong></summary>
+<summary><strong>m_IncOn <em>(inherited from FB_CM_Valve_Base_Statistics)</em></strong></summary>
 
-```st
-PROPERTY p_tmMoveOnTime : = &#39;call&#39;}
-```
+Inc on
+
+</details>
+
+<details>
+<summary><strong>m_IncRelease <em>(inherited from FB_CM_Valve_Base_Statistics)</em></strong></summary>
+
+Inc release
+
+</details>
+
+<details>
+<summary><strong>m_IncCntFaults <em>(inherited from FB_CM_Base_Statistics)</em></strong></summary>
+
+Inc cnt faults
+
+</details>
+
+<details>
+<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
+
+Main method of the FB
 
 </details>
 

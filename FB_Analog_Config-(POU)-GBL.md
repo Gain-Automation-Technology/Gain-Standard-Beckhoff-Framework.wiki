@@ -9,20 +9,24 @@
 
 Source: [GBL/POUs/5_Auxiliary/IO/_DUTs/FB_Analog_Config.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/IO/_DUTs/FB_Analog_Config.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Properties](#properties)
+- [Total Members Overview](#total-members-overview)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class FB_Analog_Config {
-        +m_AddHmi(): BOOL
+        +m_Main() : FB_Base
         +p_bLimitValToMinMax
         +p_fInMax
         +p_fInMin
+        +p_fOutMax
+        +p_fOutMin
+        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -37,6 +41,19 @@ classDiagram
     FB_Analog_Config ..|> ITF_Analog_Config : implements
 ```
 
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_Analog_Config | p_bLimitValToMinMax | Property |  |
+| FB_Analog_Config | p_fInMax | Property |  |
+| FB_Analog_Config | p_fInMin | Property |  |
+| FB_Analog_Config | p_fOutMax | Property |  |
+| FB_Analog_Config | p_fOutMin | Property |  |
+| FB_Base | m_Main | Method | Main method of the FB |
+| FB_Base | p_sInstancePath | Property |  |
+
 ## Relationships
 
 ### Inheritance/Extension
@@ -47,50 +64,12 @@ classDiagram
 - Implements: `ITF_Analog_Config`
 
 
-## Properties
+## Methods
 
 <details>
-<summary><strong>p_bLimitValToMinMax</strong></summary>
+<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
 
-```st
-PROPERTY p_bLimitValToMinMax
-```
-
-</details>
-
-<details>
-<summary><strong>p_fInMax</strong></summary>
-
-```st
-PROPERTY p_fInMax
-```
-
-</details>
-
-<details>
-<summary><strong>p_fInMin</strong></summary>
-
-```st
-PROPERTY p_fInMin
-```
-
-</details>
-
-<details>
-<summary><strong>p_fOutMax</strong></summary>
-
-```st
-PROPERTY p_fOutMax
-```
-
-</details>
-
-<details>
-<summary><strong>p_fOutMin</strong></summary>
-
-```st
-PROPERTY p_fOutMin
-```
+Main method of the FB
 
 </details>
 

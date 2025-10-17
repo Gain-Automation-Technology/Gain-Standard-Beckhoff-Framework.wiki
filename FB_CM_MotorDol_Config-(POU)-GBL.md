@@ -9,20 +9,34 @@
 
 Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Config/FB_CM_MotorDol_Config.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Config/FB_CM_MotorDol_Config.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Properties](#properties)
+- [Total Members Overview](#total-members-overview)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class FB_CM_MotorDol_Config {
-        +m_AddHmi(): BOOL
+        +m_Main() : FB_Base
         +p_itfAlmFeedbackFwd
         +p_itfAlmFeedbackRev
         +p_itfAlmThermal
+        +p_itfFbForward
+        +p_itfFbReverse
+        +p_itfForward
+        +p_itfReverse
+        +p_itfStart
+        +p_itfThThermOk
+        +p_bCfgEnableReverse : FB_CM_MotorDol_Base_Config
+        +p_tmCfgOutputStartDelay : FB_CM_MotorDol_Base_Config
+        +p_tmCfgReversingDelay : FB_CM_MotorDol_Base_Config
+        +p_tmCfgStartDelay : FB_CM_MotorDol_Base_Config
+        +p_bCfgEnable : FB_CM_Base_Config
+        +p_stCfgEventEntry : FB_CM_Base_Config
+        +p_sInstancePath : FB_Base
     }
 
     class FB_CM_MotorDol_Base_Config {
@@ -37,6 +51,29 @@ classDiagram
     FB_CM_MotorDol_Config ..|> ITF_CM_MotorDol_Config : implements
 ```
 
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_CM_MotorDol_Config | p_itfAlmFeedbackFwd | Property |  |
+| FB_CM_MotorDol_Config | p_itfAlmFeedbackRev | Property |  |
+| FB_CM_MotorDol_Config | p_itfAlmThermal | Property |  |
+| FB_CM_MotorDol_Config | p_itfFbForward | Property |  |
+| FB_CM_MotorDol_Config | p_itfFbReverse | Property |  |
+| FB_CM_MotorDol_Config | p_itfForward | Property |  |
+| FB_CM_MotorDol_Config | p_itfReverse | Property |  |
+| FB_CM_MotorDol_Config | p_itfStart | Property |  |
+| FB_CM_MotorDol_Config | p_itfThThermOk | Property |  |
+| FB_Base | m_Main | Method | Main method of the FB |
+| FB_CM_MotorDol_Base_Config | p_bCfgEnableReverse | Property |  |
+| FB_CM_MotorDol_Base_Config | p_tmCfgOutputStartDelay | Property |  |
+| FB_CM_MotorDol_Base_Config | p_tmCfgReversingDelay | Property |  |
+| FB_CM_MotorDol_Base_Config | p_tmCfgStartDelay | Property |  |
+| FB_CM_Base_Config | p_bCfgEnable | Property |  |
+| FB_CM_Base_Config | p_stCfgEventEntry | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
+
 ## Relationships
 
 ### Inheritance/Extension
@@ -47,86 +84,12 @@ classDiagram
 - Implements: `ITF_CM_MotorDol_Config`
 
 
-## Properties
+## Methods
 
 <details>
-<summary><strong>p_itfAlmFeedbackFwd</strong></summary>
+<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
 
-```st
-PROPERTY p_itfAlmFeedbackFwd
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfAlmFeedbackRev</strong></summary>
-
-```st
-PROPERTY p_itfAlmFeedbackRev
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfAlmThermal</strong></summary>
-
-```st
-PROPERTY p_itfAlmThermal
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfFbForward</strong></summary>
-
-```st
-PROPERTY p_itfFbForward
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfFbReverse</strong></summary>
-
-```st
-PROPERTY p_itfFbReverse
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfForward</strong></summary>
-
-```st
-PROPERTY p_itfForward
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfReverse</strong></summary>
-
-```st
-PROPERTY p_itfReverse
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfStart</strong></summary>
-
-```st
-PROPERTY p_itfStart
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfThThermOk</strong></summary>
-
-```st
-PROPERTY p_itfThThermOk
-```
+Main method of the FB
 
 </details>
 

@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/Calc Motion Functions/F_bCalcDistanceAndTimeToChangeSpeed.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Calc Motion Functions/F_bCalcDistanceAndTimeToChangeSpeed.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 
@@ -20,14 +22,6 @@ Source: [GBL/POUs/5_Auxiliary/Calc Motion Functions/F_bCalcDistanceAndTimeToChan
 ```mermaid
 classDiagram
     class F_bCalcDistanceAndTimeToChangeSpeed {
-        +i_fV1: LREAL
-        +i_fA1: LREAL
-        +i_fV2: LREAL
-        +i_fAcc: LREAL
-        +i_fDec: LREAL
-        +i_fJerk: LREAL
-        +q_fDistance: LREAL
-        +q_tTime: LREAL
     }
 ```
 

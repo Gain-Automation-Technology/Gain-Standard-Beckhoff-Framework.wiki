@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/Statistics/FB_RunningTime.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Statistics/FB_RunningTime.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 - [Methods](#methods)
@@ -21,13 +23,8 @@ Source: [GBL/POUs/5_Auxiliary/Statistics/FB_RunningTime.TcPOU](https://github.co
 ```mermaid
 classDiagram
     class FB_RunningTime {
-        +i_bCmdReset: BOOL
-        +i_bStaRunning: BOOL
-        +q_nRunningHours: DINT
-        +q_nRunningMinutes: DINT
-        +q_nRunningSeconds: DINT
         +m_Main()
-        +m_AddHmi(): BOOL
+        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -35,6 +32,14 @@ classDiagram
 
     FB_RunningTime --|> FB_Base : extends
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_RunningTime | m_Main | Method | Main method of the FB |
+| FB_Base | p_sInstancePath | Property |  |
 
 ## Relationships
 

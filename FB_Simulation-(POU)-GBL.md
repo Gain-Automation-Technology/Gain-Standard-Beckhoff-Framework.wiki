@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/Simulation/FB_Simulation.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Simulation/FB_Simulation.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 
@@ -20,12 +22,6 @@ Source: [GBL/POUs/5_Auxiliary/Simulation/FB_Simulation.TcPOU](https://github.com
 ```mermaid
 classDiagram
     class FB_Simulation {
-        +i_bReqSimulationOn: BOOL = FALSE
-        +q_bStaOn: BOOL
-        +q_bStaOff: BOOL
-        +q_bStaOsr: BOOL
-        +q_bStaOsf: BOOL
-        +m_AddHmi(): BOOL
     }
 
     class fb_base {
@@ -33,6 +29,12 @@ classDiagram
 
     FB_Simulation --|> fb_base : extends
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
 
 ## Relationships
 

@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/TcpIp/TcpIpResponder/F_sCreateMessage.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/TcpIp/TcpIpResponder/F_sCreateMessage.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [InOuts](#inouts)
 
@@ -20,12 +22,6 @@ Source: [GBL/POUs/5_Auxiliary/TcpIp/TcpIpResponder/F_sCreateMessage.TcPOU](https
 ```mermaid
 classDiagram
     class F_sCreateMessage {
-        +i_sMessageType: STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)
-        +i_sStartCharacters: STRING
-        +i_sStopCharacters: STRING
-        +i_sSeperationCharacters: STRING
-        -t_nIndex: USINT
-        -t_nMessageLength: INT
     }
 ```
 

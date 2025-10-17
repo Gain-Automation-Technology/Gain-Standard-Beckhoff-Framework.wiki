@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/XML/FB_XML.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/XML/FB_XML.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Outputs](#outputs)
 - [Methods](#methods)
 
@@ -20,19 +22,13 @@ Source: [GBL/POUs/5_Auxiliary/XML/FB_XML.TcPOU](https://github.com/Gain-Automati
 ```mermaid
 classDiagram
     class FB_XML {
-        +q_bStaReading: BOOL
-        +q_bStaWriting: BOOL
-        +q_bStaError: BOOL
-        +q_nErrorCode: UDINT
-        -i_sCfgAmsNetID: T_AmsNetID
-        -i_tmCfgTimeOut: TIME
         +m_Main()
         +m_Read()
         +m_ReadByName()
         +m_ResetError()
         +m_Write()
         +m_WriteByName()
-        +m_AddHmi(): BOOL
+        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -40,6 +36,19 @@ classDiagram
 
     FB_XML --|> FB_Base : extends
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_XML | m_Main | Method | Main method of the FB |
+| FB_XML | m_Read | Method | Method to read data from a XML-file and initialise the PLC variable (identified by address and size) with this data.  Returns TRUE when XML is successfully read |
+| FB_XML | m_ReadByName | Method | Method to read data from an XML-file and initialise the PLC variable (identified by symbolic name) with this data.  Returns TRUE when XML is successfully read |
+| FB_XML | m_ResetError | Method | Method to reset the error status (error is also automaticly resetted on new read/write command).  Returns TRUE when an error is resetted |
+| FB_XML | m_Write | Method | Method to write the value of a PLC variable (identified by address and size) to a XML-file.  Returns TRUE when XML is successfully written |
+| FB_XML | m_WriteByName | Method | Method to write the value of a PLC variable (identified by symbolic name) to a XML-file.  Returns TRUE when XML is successfully written |
+| FB_Base | p_sInstancePath | Property |  |
 
 ## Relationships
 
@@ -62,20 +71,6 @@ classDiagram
 
 
 ## Methods
-
-<details>
-<summary><strong>_m_SetErrorCode</strong></summary>
-
-Set error code
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_bStaError` | `BOOL` | INPUT |  |
-| `i_nErrorCode` | `UDINT` | INPUT |  |
-
-</details>
 
 <details>
 <summary><strong>m_Main</strong></summary>

@@ -9,9 +9,11 @@
 
 Source: [GBL_HMI/POUs/1_Management_Layer/MachineControlsManagement/FB_HMI_MachineControlsManager_StartStopMode.TcPOU](https://github.com/Gain-Automation-Technology/GBL_HMI/blob/main/GBL_HMI/POUs/1_Management_Layer/MachineControlsManagement/FB_HMI_MachineControlsManager_StartStopMode.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Outputs](#outputs)
 - [Methods](#methods)
 
@@ -20,9 +22,7 @@ Source: [GBL_HMI/POUs/1_Management_Layer/MachineControlsManagement/FB_HMI_Machin
 ```mermaid
 classDiagram
     class FB_HMI_MachineControlsManager_StartStopMode {
-        +q_bReqReset: BOOL
         +m_HmiControl()
-        +m_AddHmi(): BOOL
     }
 
     class FB_HMI_Base {
@@ -30,6 +30,13 @@ classDiagram
 
     FB_HMI_MachineControlsManager_StartStopMode --|> FB_HMI_Base : extends
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_HMI_MachineControlsManager_StartStopMode | m_HmiControl | Method | Process inputs from HMI (e.g., buttons). If applicable, apply limitations and conversion to local variables. |
 
 ## Relationships
 

@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/Base/_Statistics/FB_BaseExt_Statistics.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Base/_Statistics/FB_BaseExt_Statistics.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
 
 ## Class Diagram
@@ -20,7 +22,8 @@ Source: [GBL/POUs/5_Auxiliary/Base/_Statistics/FB_BaseExt_Statistics.TcPOU](http
 classDiagram
     class FB_BaseExt_Statistics {
         +m_Reset()
-        +m_AddHmi(): BOOL
+        +m_Main() : FB_Base
+        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -34,6 +37,15 @@ classDiagram
 
     FB_BaseExt_Statistics ..|> ITF_BaseExt_Statistics : implements
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_BaseExt_Statistics | m_Reset | Method | Reset state |
+| FB_Base | m_Main | Method | Main method of the FB |
+| FB_Base | p_sInstancePath | Property |  |
 
 ## Relationships
 
@@ -51,6 +63,13 @@ classDiagram
 <summary><strong>m_Reset</strong></summary>
 
 Reset state
+
+</details>
+
+<details>
+<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
+
+Main method of the FB
 
 </details>
 

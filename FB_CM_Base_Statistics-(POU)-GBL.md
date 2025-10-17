@@ -9,11 +9,12 @@
 
 Source: [GBL/POUs/4_Control_Modules/Base/_Statistics/FB_CM_Base_Statistics.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Base/_Statistics/FB_CM_Base_Statistics.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
-- [Properties](#properties)
 
 ## Class Diagram
 
@@ -22,8 +23,9 @@ classDiagram
     class FB_CM_Base_Statistics {
         +m_IncCntFaults()
         +m_Reset()
-        +m_AddHmi(): BOOL
+        +m_Main() : FB_Base
         +p_nCntFaults
+        +p_sInstancePath : FB_Base
     }
 
     class FB_BaseExt_Statistics {
@@ -37,6 +39,17 @@ classDiagram
 
     FB_CM_Base_Statistics ..|> ITF_CM_Base_Statistics : implements
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_CM_Base_Statistics | m_IncCntFaults | Method | Inc cnt faults |
+| FB_CM_Base_Statistics | m_Reset | Method | Reset state |
+| FB_CM_Base_Statistics | p_nCntFaults | Property |  |
+| FB_Base | m_Main | Method | Main method of the FB |
+| FB_Base | p_sInstancePath | Property |  |
 
 ## Relationships
 
@@ -64,14 +77,10 @@ Reset state
 
 </details>
 
-## Properties
-
 <details>
-<summary><strong>p_nCntFaults</strong></summary>
+<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
 
-```st
-PROPERTY p_nCntFaults
-```
+Main method of the FB
 
 </details>
 

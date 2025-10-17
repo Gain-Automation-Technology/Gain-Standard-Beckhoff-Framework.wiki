@@ -9,11 +9,12 @@
 
 Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve_Base/CM_Valve_Base.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Valve/CM_Valve_Base/CM_Valve_Base.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
-- [Properties](#properties)
 
 ## Class Diagram
 
@@ -23,10 +24,16 @@ classDiagram
         +m_Off()
         +m_On()
         +m_Release()
-        +m_AddHmi(): BOOL
+        +m_AddHmi() : FB_CM_Base
+        +m_Main() : FB_CM_Base
         +p_bStaPosOff
         +p_bStaPosOn
         +p_bStaPosReleased
+        +p_bAlwManualCtrl : FB_CM_Base
+        +p_bStaEnable : FB_CM_Base
+        +p_eAlarmState : FB_CM_Base
+        +p_itfAlarmCollector : FB_CM_Base
+        +p_sInstancePath : FB_Base
     }
 
     class FB_CM_Base {
@@ -41,6 +48,25 @@ classDiagram
     CM_Valve_Base ..|> ITF_CM_Valve_Base : implements
 ```
 
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| CM_Valve_Base | m_Off | Method | Switch the valve off.  Returns TRUE if Valvue is in OFF position |
+| CM_Valve_Base | m_On | Method | Switch the valve on.  Returns TRUE IF Valvue is in ON position. |
+| CM_Valve_Base | m_Release | Method | Release the valve, the commands s_bCmdOn and s_bCmdOff will both be set to FALSE.   Returns TRUE if valve is in released or unknown position |
+| CM_Valve_Base | p_bStaPosOff | Property |  |
+| CM_Valve_Base | p_bStaPosOn | Property |  |
+| CM_Valve_Base | p_bStaPosReleased | Property |  |
+| FB_CM_Base | m_AddHmi | Method | Method to add HMI. Returns TRUE if HMI is added. |
+| FB_CM_Base | m_Main | Method | Main method of the FB |
+| FB_CM_Base | p_bAlwManualCtrl | Property |  |
+| FB_CM_Base | p_bStaEnable | Property |  |
+| FB_CM_Base | p_eAlarmState | Property |  |
+| FB_CM_Base | p_itfAlarmCollector | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
+
 ## Relationships
 
 ### Inheritance/Extension
@@ -52,51 +78,6 @@ classDiagram
 
 
 ## Methods
-
-<details>
-<summary><strong>_m_Init</strong></summary>
-
-Module initialization, set initial data.
-
-</details>
-
-<details>
-<summary><strong>_m_InitInterfaces</strong> → BOOL;</summary>
-
-Module initialization, set config interface.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_itfConfig` | `ITF_BaseExt_Config` | INPUT |  |
-| `i_itfStatistics` | `ITF_BaseExt_Statistics` | INPUT |  |
-
-#### Returns
-**BOOL;**
-
-</details>
-
-<details>
-<summary><strong>_m_Logic</strong></summary>
-
-Handle the internal logic of the control module.
-
-</details>
-
-<details>
-<summary><strong>_m_States</strong></summary>
-
-Set statusses of the control module.
-
-</details>
-
-<details>
-<summary><strong>_m_Statistics</strong></summary>
-
-Update statistical data.
-
-</details>
 
 <details>
 <summary><strong>m_Off</strong></summary>
@@ -122,32 +103,24 @@ Release the valve, the commands s_bCmdOn and s_bCmdOff will both be set to FALSE
 
 </details>
 
-## Properties
-
 <details>
-<summary><strong>p_bStaPosOff</strong></summary>
+<summary><strong>m_AddHmi <em>(inherited from FB_CM_Base)</em></strong></summary>
 
-```st
-PROPERTY p_bStaPosOff
-```
+Method to add HMI.
+Returns TRUE if HMI is added.
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_itfHmi` | `ITF_Hmi_Base` | INPUT |  |
 
 </details>
 
 <details>
-<summary><strong>p_bStaPosOn</strong></summary>
+<summary><strong>m_Main <em>(inherited from FB_CM_Base)</em></strong></summary>
 
-```st
-PROPERTY p_bStaPosOn
-```
-
-</details>
-
-<details>
-<summary><strong>p_bStaPosReleased</strong></summary>
-
-```st
-PROPERTY p_bStaPosReleased
-```
+Main method of the FB
 
 </details>
 

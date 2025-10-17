@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/1_Management_Layer/AlarmManagement/ProgramError/F_ProgramError_Set.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/1_Management_Layer/AlarmManagement/ProgramError/F_ProgramError_Set.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 
 ## Class Diagram
@@ -19,10 +21,6 @@ Source: [GBL/POUs/1_Management_Layer/AlarmManagement/ProgramError/F_ProgramError
 ```mermaid
 classDiagram
     class F_ProgramError_Set {
-        +i_sInstancePath: T_MaxString
-        +i_sMsgVar1: STRING(150)
-        +i_sMsgVar2: STRING(150)
-        +i_sMsgVar3: STRING(150)
     }
 ```
 

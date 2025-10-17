@@ -9,11 +9,12 @@
 
 Source: [GBL/POUs/5_Auxiliary/IO/DigitalInput/FB_DigitalInput.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/IO/DigitalInput/FB_DigitalInput.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
-- [Properties](#properties)
 
 ## Class Diagram
 
@@ -23,10 +24,14 @@ classDiagram
         +m_Filter()
         +m_Main()
         +m_Simulation()
-        +m_AddHmi(): BOOL
         +p_bStaValue
         +p_bStaValueOsf
         +p_bStaValueOsr
+        +p_bStaValueRaw
+        +p_bStaValueRawOsf
+        +p_bStaValueRawOsr
+        +p_itfConfig
+        +p_sInstancePath : FB_Base
     }
 
     class FB_BaseExt {
@@ -41,6 +46,23 @@ classDiagram
     FB_DigitalInput ..|> ITF_DigitalInput : implements
 ```
 
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_DigitalInput | m_Filter | Method | Filter the input value by shift, on-delay and off-delay times  Returns filtered value  NOTE: When the Shift time is set to, for example, 60s, then only the first osr and osf signal during the shift time is used.  The other osr and osf signals during the 60s are ignored! Loss of signals is possible! |
+| FB_DigitalInput | m_Main | Method | Main method of the FB |
+| FB_DigitalInput | m_Simulation | Method | Method to turn the simulation on and set simulation value with i_bValue. Returns TRUE if simulation is turned ON. |
+| FB_DigitalInput | p_bStaValue | Property |  |
+| FB_DigitalInput | p_bStaValueOsf | Property |  |
+| FB_DigitalInput | p_bStaValueOsr | Property |  |
+| FB_DigitalInput | p_bStaValueRaw | Property |  |
+| FB_DigitalInput | p_bStaValueRawOsf | Property |  |
+| FB_DigitalInput | p_bStaValueRawOsr | Property |  |
+| FB_DigitalInput | p_itfConfig | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
+
 ## Relationships
 
 ### Inheritance/Extension
@@ -52,23 +74,6 @@ classDiagram
 
 
 ## Methods
-
-<details>
-<summary><strong>_m_InitInterfaces</strong> → BOOL;</summary>
-
-Module initialization, set config interface.
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_itfConfig` | `ITF_BaseExt_Config` | INPUT |  |
-| `i_itfStatistics` | `ITF_BaseExt_Statistics` | INPUT |  |
-
-#### Returns
-**BOOL;**
-
-</details>
 
 <details>
 <summary><strong>m_Filter</strong></summary>
@@ -105,71 +110,6 @@ Returns TRUE if simulation is turned ON.
 |------|------|-----------|-------------|
 | `i_bSimulate` | `BOOL` | INPUT |  |
 | `i_bValue` | `BOOL` | INPUT |  |
-
-</details>
-
-## Properties
-
-<details>
-<summary><strong>p_bStaValue</strong></summary>
-
-```st
-PROPERTY p_bStaValue
-```
-
-</details>
-
-<details>
-<summary><strong>p_bStaValueOsf</strong></summary>
-
-```st
-PROPERTY p_bStaValueOsf
-```
-
-</details>
-
-<details>
-<summary><strong>p_bStaValueOsr</strong></summary>
-
-```st
-PROPERTY p_bStaValueOsr
-```
-
-</details>
-
-<details>
-<summary><strong>p_bStaValueRaw</strong></summary>
-
-```st
-PROPERTY p_bStaValueRaw
-```
-
-</details>
-
-<details>
-<summary><strong>p_bStaValueRawOsf</strong></summary>
-
-```st
-PROPERTY p_bStaValueRawOsf
-```
-
-</details>
-
-<details>
-<summary><strong>p_bStaValueRawOsr</strong></summary>
-
-```st
-PROPERTY p_bStaValueRawOsr
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfConfig</strong></summary>
-
-```st
-PROPERTY p_itfConfig
-```
 
 </details>
 

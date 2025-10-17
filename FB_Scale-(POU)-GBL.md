@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/Filters/FB_Scale.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Filters/FB_Scale.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 - [Methods](#methods)
@@ -21,15 +23,8 @@ Source: [GBL/POUs/5_Auxiliary/Filters/FB_Scale.TcPOU](https://github.com/Gain-Au
 ```mermaid
 classDiagram
     class FB_Scale {
-        +i_fRawValue: LREAL
-        +i_fRawMinValue: LREAL
-        +i_fRawMaxValue: LREAL
-        +i_fScaledMinValue: LREAL
-        +i_fScaledMaxValue: LREAL
-        +i_bCfgLimitValToMinMax: BOOL = TRUE
-        +q_fOutputValue: LREAL
         +m_Main()
-        +m_AddHmi(): BOOL
+        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -37,6 +32,14 @@ classDiagram
 
     FB_Scale --|> FB_Base : extends
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_Scale | m_Main | Method | Main method of the FB |
+| FB_Base | p_sInstancePath | Property |  |
 
 ## Relationships
 

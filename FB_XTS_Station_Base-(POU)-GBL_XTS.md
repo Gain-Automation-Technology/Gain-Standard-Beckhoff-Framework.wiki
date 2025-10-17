@@ -9,33 +9,38 @@
 
 Source: [GBL_XTS/POUs/5_Auxiliary/XTS/XTS_Station/FB_XTS_Station_Base.TcPOU](https://github.com/Gain-Automation-Technology/GBL_XTS/blob/main/GBL_XTS/POUs/5_Auxiliary/XTS/XTS_Station/FB_XTS_Station_Base.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Methods](#methods)
-- [Properties](#properties)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class FB_XTS_Station_Base {
-        +i_stConfig: ST_FB_XTS_Station_Base_Config
-        +i_bEnableStation: BOOL
-        +i_itfXtsManager: ITF_XTS_Manager
-        +i_bStaMotionAllowed: BOOL
-        +m_AddMoverOnTheWay() BOOL
-        +m_AddMoverToStation() BOOL
-        +m_ClearMoverFromStation() BOOL
-        +m_GetMoversOnTheGo() ARRAY [1..Param_XTS.s_nMaxNrOfMovers] OF ITF_CM_XTS_MoverStation;
+        +m_AddMoverOnTheWay()
+        +m_AddMoverToStation()
+        +m_ClearMoverFromStation()
+        +m_GetMoversOnTheGo()
         +m_Main()
-        +m_SetStationBusy() BOOL
-        +m_SetStationDone() BOOL
-        +m_AddHmi(): BOOL
+        +m_SetStationBusy()
+        +m_SetStationDone()
         +p_arrMoversNumberOnTheGo
         +p_bMoverAtStation
         +p_bStaMotionAllowed
+        +p_bStaStationEnabled
+        +p_bStaTrackReady
+        +p_eMoverStatus
+        +p_eStationStatus
+        +p_fCmdPositionMover
+        +p_nMoverNr
+        +p_nNumberOfMoverOnTheGo
+        +p_nStationNr
+        +p_rstConfig
     }
 
     class FB_Base {
@@ -49,6 +54,31 @@ classDiagram
 
     FB_XTS_Station_Base ..|> ITF_XTS_Station_Base : implements
 ```
+
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_XTS_Station_Base | m_AddMoverOnTheWay | Method | Add mover on the way |
+| FB_XTS_Station_Base | m_AddMoverToStation | Method | Add mover to station |
+| FB_XTS_Station_Base | m_ClearMoverFromStation | Method | Reset mover from station |
+| FB_XTS_Station_Base | m_GetMoversOnTheGo | Method | Get movers on the go |
+| FB_XTS_Station_Base | m_Main | Method | Main method of the FB |
+| FB_XTS_Station_Base | m_SetStationBusy | Method | Set station busy |
+| FB_XTS_Station_Base | m_SetStationDone | Method | Set station done |
+| FB_XTS_Station_Base | p_arrMoversNumberOnTheGo | Property |  |
+| FB_XTS_Station_Base | p_bMoverAtStation | Property |  |
+| FB_XTS_Station_Base | p_bStaMotionAllowed | Property |  |
+| FB_XTS_Station_Base | p_bStaStationEnabled | Property |  |
+| FB_XTS_Station_Base | p_bStaTrackReady | Property |  |
+| FB_XTS_Station_Base | p_eMoverStatus | Property |  |
+| FB_XTS_Station_Base | p_eStationStatus | Property |  |
+| FB_XTS_Station_Base | p_fCmdPositionMover | Property |  |
+| FB_XTS_Station_Base | p_nMoverNr | Property |  |
+| FB_XTS_Station_Base | p_nNumberOfMoverOnTheGo | Property |  |
+| FB_XTS_Station_Base | p_nStationNr | Property |  |
+| FB_XTS_Station_Base | p_rstConfig | Property |  |
 
 ## Relationships
 
@@ -70,13 +100,6 @@ classDiagram
 
 
 ## Methods
-
-<details>
-<summary><strong>_m_Init</strong></summary>
-
-Initialization, set initial data.
-
-</details>
 
 <details>
 <summary><strong>m_AddMoverOnTheWay</strong> → BOOL</summary>
@@ -166,116 +189,6 @@ Set station done
 
 #### Returns
 **BOOL**
-
-</details>
-
-## Properties
-
-<details>
-<summary><strong>p_arrMoversNumberOnTheGo</strong></summary>
-
-```st
-PROPERTY p_arrMoversNumberOnTheGo : ARRAY [1..Param_XTS.s_nMaxNrOfMovers] OF INT;
-```
-
-</details>
-
-<details>
-<summary><strong>p_bMoverAtStation</strong></summary>
-
-```st
-PROPERTY p_bMoverAtStation : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_bStaMotionAllowed</strong></summary>
-
-```st
-PROPERTY p_bStaMotionAllowed : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_bStaStationEnabled</strong></summary>
-
-```st
-PROPERTY p_bStaStationEnabled : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_bStaTrackReady</strong></summary>
-
-```st
-PROPERTY p_bStaTrackReady : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_eMoverStatus</strong></summary>
-
-```st
-PROPERTY p_eMoverStatus : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_eStationStatus</strong></summary>
-
-```st
-PROPERTY p_eStationStatus : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_fCmdPositionMover</strong></summary>
-
-```st
-PROPERTY p_fCmdPositionMover : LREAL
-```
-
-</details>
-
-<details>
-<summary><strong>p_nMoverNr</strong></summary>
-
-```st
-PROPERTY p_nMoverNr : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_nNumberOfMoverOnTheGo</strong></summary>
-
-```st
-PROPERTY p_nNumberOfMoverOnTheGo : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_nStationNr</strong></summary>
-
-```st
-PROPERTY p_nStationNr : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_rstConfig</strong></summary>
-
-```st
-PROPERTY p_rstConfig : REFERENCE TO ST_FB_XTS_Station_Base_Config
-```
 
 </details>
 

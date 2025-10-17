@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/Filters/FB_FilterShifting_SinglePulse.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Filters/FB_FilterShifting_SinglePulse.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 
@@ -20,9 +22,6 @@ Source: [GBL/POUs/5_Auxiliary/Filters/FB_FilterShifting_SinglePulse.TcPOU](https
 ```mermaid
 classDiagram
     class FB_FilterShifting_SinglePulse {
-        +i_bValue: BOOL
-        +i_tmShift: TIME
-        +q_bValueFiltered: BOOL
     }
 ```
 

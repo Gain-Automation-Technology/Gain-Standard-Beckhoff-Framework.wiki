@@ -9,27 +9,28 @@
 
 Source: [GBL_XTS/POUs/4_Control_Modules/CM_Servo_CA/CM_Servo_CaAddon.TcPOU](https://github.com/Gain-Automation-Technology/GBL_XTS/blob/main/GBL_XTS/POUs/4_Control_Modules/CM_Servo_CA/CM_Servo_CaAddon.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
-- [Properties](#properties)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class CM_Servo_CaAddon {
-        +m_AddAxisToGroup() BOOL
+        +m_AddAxisToGroup()
         +m_GearInPosCA()
         +m_HaltCA()
         +m_Main()
         +m_MoveAbsoluteCA()
         +m_UpdateAxisState()
-        +m_AddHmi(): BOOL
         +p_bStaInPosCA
         +p_bStaInPosToleranceCA
         +p_fStaReqGap
+        +p_itfAxis
     }
 
     class FB_Base {
@@ -50,6 +51,22 @@ classDiagram
     CM_Servo_CaAddon ..|> ITF_CM_Servo_CA_Addon : implements
 ```
 
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| CM_Servo_CaAddon | m_AddAxisToGroup | Method | Add axis to group |
+| CM_Servo_CaAddon | m_GearInPosCA | Method | Couples the slave (at a set position) to the master (at a set position). Uses the Beckhoff library function MC_GearInPos  Returns TRUE if coupling was succesful |
+| CM_Servo_CaAddon | m_HaltCA | Method | Stops an axis with a defined braking ramp.  Uses the Beckhoff library function MC_HaltCA Returns TRUE if axis is stopped. |
+| CM_Servo_CaAddon | m_Main | Method | Main method of the AddOn Control Module |
+| CM_Servo_CaAddon | m_MoveAbsoluteCA | Method | Start absolute movement. Give acceleration, deceleration, jerk, speed and position as input. Uses the Beckhoff library function MC_MoveAbsoluteCA   Can only be used when axis is added to AXES_GROUP_REF.  Returns TRUE when movement is started |
+| CM_Servo_CaAddon | m_UpdateAxisState | Method | Set axis state |
+| CM_Servo_CaAddon | p_bStaInPosCA | Property |  |
+| CM_Servo_CaAddon | p_bStaInPosToleranceCA | Property |  |
+| CM_Servo_CaAddon | p_fStaReqGap | Property |  |
+| CM_Servo_CaAddon | p_itfAxis | Property |  |
+
 ## Relationships
 
 ### Inheritance/Extension
@@ -61,13 +78,6 @@ classDiagram
 
 
 ## Methods
-
-<details>
-<summary><strong>_m_CallMCFunctions</strong></summary>
-
-Call mc functions
-
-</details>
 
 <details>
 <summary><strong>m_AddAxisToGroup</strong> → BOOL</summary>
@@ -166,44 +176,6 @@ Returns TRUE when movement is started
 <summary><strong>m_UpdateAxisState</strong></summary>
 
 Set axis state
-
-</details>
-
-## Properties
-
-<details>
-<summary><strong>p_bStaInPosCA</strong></summary>
-
-```st
-PROPERTY p_bStaInPosCA : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_bStaInPosToleranceCA</strong></summary>
-
-```st
-PROPERTY p_bStaInPosToleranceCA : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_fStaReqGap</strong></summary>
-
-```st
-PROPERTY p_fStaReqGap : = &#39;call&#39;}
-```
-
-</details>
-
-<details>
-<summary><strong>p_itfAxis</strong></summary>
-
-```st
-PROPERTY p_itfAxis : ITF_CM_Encoder
-```
 
 </details>
 

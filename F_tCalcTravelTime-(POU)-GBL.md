@@ -9,9 +9,11 @@
 
 Source: [GBL/POUs/5_Auxiliary/Calc Motion Functions/F_tCalcTravelTime.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Calc Motion Functions/F_tCalcTravelTime.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
 
 ## Class Diagram
@@ -19,10 +21,6 @@ Source: [GBL/POUs/5_Auxiliary/Calc Motion Functions/F_tCalcTravelTime.TcPOU](htt
 ```mermaid
 classDiagram
     class F_tCalcTravelTime {
-        +i_fVelocity: LREAL
-        +i_fDistance: LREAL
-        +i_fAcceleration: LREAL
-        +i_fJerk: LREAL
     }
 ```
 

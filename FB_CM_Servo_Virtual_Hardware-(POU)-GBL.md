@@ -9,16 +9,19 @@
 
 Source: [GBL/POUs/4_Control_Modules/Motion/CM_Servo_Virtual/_Hardware/FB_CM_Servo_Virtual_Hardware.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_Servo_Virtual/_Hardware/FB_CM_Servo_Virtual_Hardware.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class FB_CM_Servo_Virtual_Hardware {
-        +m_AddHmi(): BOOL
+        +m_Main() : FB_Base
+        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -33,6 +36,14 @@ classDiagram
     FB_CM_Servo_Virtual_Hardware ..|> ITF_CM_Servo_Virtual_Hardware : implements
 ```
 
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_Base | m_Main | Method | Main method of the FB |
+| FB_Base | p_sInstancePath | Property |  |
+
 ## Relationships
 
 ### Inheritance/Extension
@@ -42,4 +53,13 @@ classDiagram
 
 - Implements: `ITF_CM_Servo_Virtual_Hardware`
 
+
+## Methods
+
+<details>
+<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
+
+Main method of the FB
+
+</details>
 

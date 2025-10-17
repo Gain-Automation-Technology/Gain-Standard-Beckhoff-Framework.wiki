@@ -9,16 +9,27 @@
 
 Source: [GBL/POUs/4_Control_Modules/Motion/CM_Encoder/_Config/FB_CM_Encoder_Config.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_Encoder/_Config/FB_CM_Encoder_Config.TcPOU)
 
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class FB_CM_Encoder_Config {
-        +m_AddHmi(): BOOL
+        +m_Main() : FB_Base
+        +p_bEnableCalibration : FB_CM_Encoder_Base_Config
+        +p_eAxisType : FB_CM_Encoder_Base_Config
+        +p_fSetReferencePos : FB_CM_Encoder_Base_Config
+        +p_itfAlmAxis : FB_CM_Encoder_Base_Config
+        +p_itfAlmServoCommand : FB_CM_Encoder_Base_Config
+        +p_itfAlmWriteEncoderOffset : FB_CM_Encoder_Base_Config
+        +p_bCfgEnable : FB_CM_Base_Config
+        +p_stCfgEventEntry : FB_CM_Base_Config
+        +p_sInstancePath : FB_Base
     }
 
     class FB_CM_Encoder_Base_Config {
@@ -33,6 +44,22 @@ classDiagram
     FB_CM_Encoder_Config ..|> ITF_CM_Encoder_Config : implements
 ```
 
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_Base | m_Main | Method | Main method of the FB |
+| FB_CM_Encoder_Base_Config | p_bEnableCalibration | Property |  |
+| FB_CM_Encoder_Base_Config | p_eAxisType | Property |  |
+| FB_CM_Encoder_Base_Config | p_fSetReferencePos | Property |  |
+| FB_CM_Encoder_Base_Config | p_itfAlmAxis | Property |  |
+| FB_CM_Encoder_Base_Config | p_itfAlmServoCommand | Property |  |
+| FB_CM_Encoder_Base_Config | p_itfAlmWriteEncoderOffset | Property |  |
+| FB_CM_Base_Config | p_bCfgEnable | Property |  |
+| FB_CM_Base_Config | p_stCfgEventEntry | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
+
 ## Relationships
 
 ### Inheritance/Extension
@@ -42,4 +69,13 @@ classDiagram
 
 - Implements: `ITF_CM_Encoder_Config`
 
+
+## Methods
+
+<details>
+<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
+
+Main method of the FB
+
+</details>
 
