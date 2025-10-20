@@ -46,22 +46,3 @@ classDiagram
 | `bClear` |`BOOL`| `` |
 | `bComplete` |`BOOL`| `` |
 
-## Declaration
-
-```st
-TYPE ST_PackML_CntrlCmdBits :
-STRUCT
-	bReset			: BOOL;
-	bStart			: BOOL;
-	bStop			: BOOL;
-	bHold			: BOOL;
-	bUnhold			: BOOL;	
-	bSuspend		: BOOL;
-	bUnsuspend		: BOOL;
-	bAbort			: BOOL;
-	bClear			: BOOL;
-	bComplete		: BOOL;
-END_STRUCT
-END_TYPE
-```
-

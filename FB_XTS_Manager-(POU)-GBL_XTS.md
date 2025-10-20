@@ -7,7 +7,7 @@
 
 [Home](Home) · [POUs](POUs) · [GBL_XTS](GBL_XTS-library)
 
-Source: [GBL_XTS/POUs/5_Auxiliary/XTS/XTS_Manager/FB_XTS_Manager.TcPOU](https://github.com/Gain-Automation-Technology/GBL_XTS/blob/main/GBL_XTS/POUs/5_Auxiliary/XTS/XTS_Manager/FB_XTS_Manager.TcPOU)
+Source: [GBL_XTS/POUs/5_Auxiliary/XTS/XTS_Manager/FB_XTS_Manager.TcPOU](GBL_XTS/POUs/5_Auxiliary/XTS/XTS_Manager/FB_XTS_Manager.TcPOU)
 
 ## Contents
 

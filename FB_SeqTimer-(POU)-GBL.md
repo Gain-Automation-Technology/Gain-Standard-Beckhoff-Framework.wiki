@@ -7,7 +7,7 @@
 
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/Sequence/FB_SeqTimer.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Sequence/FB_SeqTimer.TcPOU)
+Source: [GBL/POUs/5_Auxiliary/Sequence/FB_SeqTimer.TcPOU](GBL/POUs/5_Auxiliary/Sequence/FB_SeqTimer.TcPOU)
 
 ## Contents
 

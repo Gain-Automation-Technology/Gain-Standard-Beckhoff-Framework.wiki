@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/StackLight/_DUTs/ITF_StackLights.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/StackLight/_DUTs/ITF_StackLights.TcIO)
+Source: [GBL/POUs/5_Auxiliary/StackLight/_DUTs/ITF_StackLights.TcIO](GBL/POUs/5_Auxiliary/StackLight/_DUTs/ITF_StackLights.TcIO)
 
 ## Contents
 

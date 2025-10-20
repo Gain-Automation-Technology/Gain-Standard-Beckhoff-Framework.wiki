@@ -32,17 +32,3 @@ classDiagram
 | `fMinValue` |`REAL`| `` |
 | `fMaxValue` |`REAL`| `` |
 
-## Declaration
-
-```st
-TYPE ST_Parameter_REAL_Hmi :
-STRUCT
-	/// value of the parameter	
-	fValue		: REAL;
-	/// limits of the parameter	
-	fMinValue		: REAL;
-	fMaxValue		: REAL;
-END_STRUCT
-END_TYPE
-```
-

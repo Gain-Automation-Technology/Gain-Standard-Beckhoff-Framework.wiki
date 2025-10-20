@@ -9,40 +9,25 @@ Source: [GBL/POUs/4_Control_Modules/Motion/_DUTs/E_CM_Encoder_AxisType.TcDUT](ht
 
 # E_CM_Encoder_AxisType (ENUM)
 
+## Structure
+
+```mermaid
+classDiagram
+    class E_CM_Encoder_AxisType {
+        &lt;&lt;enumeration&gt;&gt;
+        LINEAR
+        ROTATION
+    }
+
+    %% Styling
+    classDef enumClass fill:#fff2cc,stroke:#d6b656,stroke-width:2px
+    class E_CM_Encoder_AxisType enumClass
+```
+
 ## Members
 
 | Name | Type | Init |
 | ---- | ---- | ---- |
 | `LINEAR` |``| `` |
 | `ROTATION` |``| `` |
-
-## Enumeration
-
-```mermaid
-classDiagram
-    class E_CM_Encoder_AxisType {
-        +LINEAR = 
-        +ROTATION = 
-    }
-```
-
-## Values
-
-| Name | Value |
-| ---- | ----- |
-| `LINEAR` | `` |
-| `ROTATION` | `` |
-
-## Declaration
-
-```st
-(* Enum for CM_Servo_Base, type of the axis, Linear or Rotation *)
-{attribute &#39;qualified_only&#39;}
-TYPE E_CM_Encoder_AxisType :
-(
-	LINEAR,
-	ROTATION
-);
-END_TYPE
-```
 

@@ -9,6 +9,25 @@ Source: [GBL/POUs/4_Control_Modules/Motion/CM_Encoder/_DUTs/E_CM_Encoder_SeqWrit
 
 # E_CM_Encoder_SeqWriteEncoderSettings (ENUM)
 
+## Structure
+
+```mermaid
+classDiagram
+    class E_CM_Encoder_SeqWriteEncoderSettings {
+        &lt;&lt;enumeration&gt;&gt;
+        Idle = c_nSeqIdle,		// Idle step, do nothing
+        Start = c_nSeqStart,		// First step executed after a reset of the sequence
+        WriteParam1
+        WriteParam2
+        Ready = c_nSeqReady,	// Module is ready, ready step is only executed once
+        Error = c_nSeqError	// Module has an error, error step is only executed once
+    }
+
+    %% Styling
+    classDef enumClass fill:#fff2cc,stroke:#d6b656,stroke-width:2px
+    class E_CM_Encoder_SeqWriteEncoderSettings enumClass
+```
+
 ## Members
 
 | Name | Type | Init |
@@ -19,54 +38,4 @@ Source: [GBL/POUs/4_Control_Modules/Motion/CM_Encoder/_DUTs/E_CM_Encoder_SeqWrit
 | `WriteParam2` |``| `` |
 | `Ready` |``| `c_nSeqReady,	// Module is ready, ready step is only executed once` |
 | `Error` |``| `c_nSeqError	// Module has an error, error step is only executed once` |
-
-## Enumeration
-
-```mermaid
-classDiagram
-    class E_CM_Encoder_SeqWriteEncoderSettings {
-        +Idle = c_nSeqIdle
-        +do nothing
-	Start				:= c_nSeqStart = 
-        +WriteParam2 = 
-        +Ready = c_nSeqReady
-        +ready step is only executed once
-	Error				:= c_nSeqError = 
-        +error step is only executed once = 
-    }
-```
-
-## Values
-
-| Name | Value |
-| ---- | ----- |
-| `Idle` | `c_nSeqIdle` |
-| `do nothing
-	Start				:= c_nSeqStart` | `` |
-| `WriteParam2` | `` |
-| `Ready` | `c_nSeqReady` |
-| `ready step is only executed once
-	Error				:= c_nSeqError` | `` |
-| `error step is only executed once` | `` |
-
-## Declaration
-
-```st
-(* Enum for CM_Encoder, sequence to write encoder settings *)
-{attribute &#39;qualified_only&#39;}
-{attribute &#39;strict&#39;}
-{attribute &#39;to_string&#39;}
-TYPE E_CM_Encoder_SeqWriteEncoderSettings :
-(
-	Idle				:= c_nSeqIdle,		// Idle step, do nothing
-	Start				:= c_nSeqStart,		// First step executed after a reset of the sequence
-
-	WriteParam1,
-	WriteParam2,
-
-	Ready				:= c_nSeqReady,	// Module is ready, ready step is only executed once
-	Error				:= c_nSeqError	// Module has an error, error step is only executed once
-);
-END_TYPE
-```
 

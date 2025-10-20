@@ -7,7 +7,7 @@
 
 [Home](Home) · [POUs](POUs) · [GBL_XTS](GBL_XTS-library)
 
-Source: [GBL_XTS/POUs/4_Control_Modules/CM_MotionGroup_Base/CM_MotionGroup_Base.TcPOU](https://github.com/Gain-Automation-Technology/GBL_XTS/blob/main/GBL_XTS/POUs/4_Control_Modules/CM_MotionGroup_Base/CM_MotionGroup_Base.TcPOU)
+Source: [GBL_XTS/POUs/4_Control_Modules/CM_MotionGroup_Base/CM_MotionGroup_Base.TcPOU](GBL_XTS/POUs/4_Control_Modules/CM_MotionGroup_Base/CM_MotionGroup_Base.TcPOU)
 
 ## Contents
 

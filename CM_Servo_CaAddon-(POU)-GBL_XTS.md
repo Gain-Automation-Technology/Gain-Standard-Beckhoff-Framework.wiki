@@ -7,7 +7,7 @@
 
 [Home](Home) · [POUs](POUs) · [GBL_XTS](GBL_XTS-library)
 
-Source: [GBL_XTS/POUs/4_Control_Modules/CM_Servo_CA/CM_Servo_CaAddon.TcPOU](https://github.com/Gain-Automation-Technology/GBL_XTS/blob/main/GBL_XTS/POUs/4_Control_Modules/CM_Servo_CA/CM_Servo_CaAddon.TcPOU)
+Source: [GBL_XTS/POUs/4_Control_Modules/CM_Servo_CA/CM_Servo_CaAddon.TcPOU](GBL_XTS/POUs/4_Control_Modules/CM_Servo_CA/CM_Servo_CaAddon.TcPOU)
 
 ## Contents
 

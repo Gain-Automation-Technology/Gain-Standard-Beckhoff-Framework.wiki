@@ -45,25 +45,3 @@ classDiagram
 | `AccelerationTime` |``| `7` |
 | `DeccelerationTime` |``| `8` |
 
-## Declaration
-
-```st
-(* Enumeration with the list of default motor parameters of Lenze i5xx VFD *)
-{attribute &#39;qualified_only&#39;}
-{attribute &#39;strict&#39;}
-{attribute &#39;to_string&#39;}
-TYPE E_CM_MotorVFD_Lenze_i5xx_MotorParamList :
-(
-	RatedPower			:= 0,
-    RatedMotorSpeed		:= 1,
-    RatedCurrent		:= 2,
-    RatedVoltage		:= 3,
-    RatedFrequency		:= 4,
-    CosinePhi			:= 5,
-    MaxMotorSpeed		:= 6,
-    AccelerationTime	:= 7,
-    DeccelerationTime	:= 8
-)INT;
-END_TYPE
-```
-

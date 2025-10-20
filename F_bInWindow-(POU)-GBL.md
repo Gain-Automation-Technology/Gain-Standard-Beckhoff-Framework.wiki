@@ -7,7 +7,7 @@
 
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/F_bInWindow.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/F_bInWindow.TcPOU)
+Source: [GBL/POUs/5_Auxiliary/F_bInWindow.TcPOU](GBL/POUs/5_Auxiliary/F_bInWindow.TcPOU)
 
 ## Contents
 

@@ -9,6 +9,26 @@ Source: [GBL/POUs/5_Auxiliary/Logging/_DUTs/E_LogSeverity.TcDUT](https://github.
 
 # E_LogSeverity (ENUM)
 
+## Structure
+
+```mermaid
+classDiagram
+    class E_LogSeverity {
+        &lt;&lt;enumeration&gt;&gt;
+        None = 0
+        Fatal = 1
+        Error = 2
+        Warn = 3
+        Info = 4
+        Debug = 5
+        Trace = 6
+    }
+
+    %% Styling
+    classDef enumClass fill:#fff2cc,stroke:#d6b656,stroke-width:2px
+    class E_LogSeverity enumClass
+```
+
 ## Members
 
 | Name | Type | Init |
@@ -20,51 +40,4 @@ Source: [GBL/POUs/5_Auxiliary/Logging/_DUTs/E_LogSeverity.TcDUT](https://github.
 | `Info` |``| `4` |
 | `Debug` |``| `5` |
 | `Trace` |``| `6` |
-
-## Enumeration
-
-```mermaid
-classDiagram
-    class E_LogSeverity {
-        +None = 0
-        +Fatal = 1
-        +Error = 2
-        +Warn = 3
-        +Info = 4
-        +Debug = 5
-        +Trace = 6
-    }
-```
-
-## Values
-
-| Name | Value |
-| ---- | ----- |
-| `None` | `0` |
-| `Fatal` | `1` |
-| `Error` | `2` |
-| `Warn` | `3` |
-| `Info` | `4` |
-| `Debug` | `5` |
-| `Trace` | `6` |
-
-## Declaration
-
-```st
-(* Enum for indicating severity of the log message *)
-{attribute &#39;qualified_only&#39;}
-{attribute &#39;strict&#39;}
-{attribute &#39;to_string&#39;} 
-TYPE E_LogSeverity :
-(
-	None	:= 0,
-	Fatal	:= 1,
-	Error	:= 2,
-	Warn	:= 3,
-	Info	:= 4,
-	Debug	:= 5,
-	Trace	:= 6
-);
-END_TYPE
-```
 

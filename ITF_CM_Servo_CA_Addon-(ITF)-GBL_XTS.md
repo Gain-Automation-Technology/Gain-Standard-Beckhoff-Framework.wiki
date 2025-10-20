@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL_XTS](GBL_XTS-library)
 
-Source: [GBL_XTS/POUs/4_Control_Modules/CM_Servo_CA/ITF_CM_Servo_CA_Addon.TcIO](https://github.com/Gain-Automation-Technology/GBL_XTS/blob/main/GBL_XTS/POUs/4_Control_Modules/CM_Servo_CA/ITF_CM_Servo_CA_Addon.TcIO)
+Source: [GBL_XTS/POUs/4_Control_Modules/CM_Servo_CA/ITF_CM_Servo_CA_Addon.TcIO](GBL_XTS/POUs/4_Control_Modules/CM_Servo_CA/ITF_CM_Servo_CA_Addon.TcIO)
 
 ## Contents
 

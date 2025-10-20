@@ -9,6 +9,26 @@ Source: [GBL/POUs/4_Control_Modules/Motion/CM_Encoder_Base/_DUTs/E_CM_Encoder_Se
 
 # E_CM_Encoder_SeqWriteBias (ENUM)
 
+## Structure
+
+```mermaid
+classDiagram
+    class E_CM_Encoder_SeqWriteBias {
+        &lt;&lt;enumeration&gt;&gt;
+        Idle = c_nSeqIdle,		// Idle step, do nothing
+        Start = c_nSeqStart,		// First step executed after a reset of the sequence
+        ReInit
+        WriteBias
+        WriteReferenceFlag
+        Ready = c_nSeqReady,	// Module is ready, ready step is only executed once
+        Error = c_nSeqError	// Module has an error, error step is only executed once
+    }
+
+    %% Styling
+    classDef enumClass fill:#fff2cc,stroke:#d6b656,stroke-width:2px
+    class E_CM_Encoder_SeqWriteBias enumClass
+```
+
 ## Members
 
 | Name | Type | Init |
@@ -20,57 +40,4 @@ Source: [GBL/POUs/4_Control_Modules/Motion/CM_Encoder_Base/_DUTs/E_CM_Encoder_Se
 | `WriteReferenceFlag` |``| `` |
 | `Ready` |``| `c_nSeqReady,	// Module is ready, ready step is only executed once` |
 | `Error` |``| `c_nSeqError	// Module has an error, error step is only executed once` |
-
-## Enumeration
-
-```mermaid
-classDiagram
-    class E_CM_Encoder_SeqWriteBias {
-        +Idle = c_nSeqIdle
-        +do nothing
-	Start				:= c_nSeqStart = 
-        +WriteBias = 
-        +WriteReferenceFlag = 
-        +Ready = c_nSeqReady
-        +ready step is only executed once
-	Error				:= c_nSeqError = 
-        +error step is only executed once = 
-    }
-```
-
-## Values
-
-| Name | Value |
-| ---- | ----- |
-| `Idle` | `c_nSeqIdle` |
-| `do nothing
-	Start				:= c_nSeqStart` | `` |
-| `WriteBias` | `` |
-| `WriteReferenceFlag` | `` |
-| `Ready` | `c_nSeqReady` |
-| `ready step is only executed once
-	Error				:= c_nSeqError` | `` |
-| `error step is only executed once` | `` |
-
-## Declaration
-
-```st
-(* Enum for CM_Encoder, sequence to write bias *)
-{attribute &#39;qualified_only&#39;}
-{attribute &#39;strict&#39;}
-{attribute &#39;to_string&#39;}
-TYPE E_CM_Encoder_SeqWriteBias :
-(
-	Idle				:= c_nSeqIdle,		// Idle step, do nothing
-	Start				:= c_nSeqStart,		// First step executed after a reset of the sequence
-
-	ReInit,	
-	WriteBias,
-	WriteReferenceFlag,
-	
-	Ready				:= c_nSeqReady,	// Module is ready, ready step is only executed once
-	Error				:= c_nSeqError	// Module has an error, error step is only executed once
-);
-END_TYPE
-```
 

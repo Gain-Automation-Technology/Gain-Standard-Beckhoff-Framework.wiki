@@ -5,7 +5,7 @@
 
 [Home](Home) · [Data Types](Data-Types) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/_DUTs/ReadWrite parameters at drive/ST_CM_MotorVFD_Lenze_i5xx_Comm_DriveToPlc.TcDUT](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/_DUTs/ReadWrite%20parameters%20at%20drive/ST_CM_MotorVFD_Lenze_i5xx_Comm_DriveToPlc.TcDUT)
+Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/_DUTs/ReadWrite parameters at drive/ST_CM_MotorVFD_Lenze_i5xx_Comm_DriveToPlc.TcDUT](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/_DUTs/ReadWrite parameters at drive/ST_CM_MotorVFD_Lenze_i5xx_Comm_DriveToPlc.TcDUT)
 
 # ST_CM_MotorVFD_Lenze_i5xx_Comm_DriveToPlc (STRUCT)
 
@@ -33,18 +33,4 @@ classDiagram
 | `nActVelo` |`WORD`| `` |
 | `eErrorCode` |[E_CM_MotorVFD_Lenze_i5xx_ErrorList](E_CM_MotorVFD_Lenze_i5xx_ErrorList-%28DUT%29-GBL)| `` |
 | `stAdsAddr` |`AMSADDR`| `` |
-
-## Declaration
-
-```st
-(* Struct for communication from Drive to PLC of Lenze i5xx VFD *)
-TYPE ST_CM_MotorVFD_Lenze_i5xx_Comm_DriveToPlc :
-STRUCT
-	nStatusWord 	: WORD;			// NetWordOUT1
-	nActVelo		: WORD;			// Motor Speed
-	eErrorCode 		: E_CM_MotorVFD_Lenze_i5xx_ErrorList;	// Error Code
-	stAdsAddr		: AMSADDR;		// Ads address of Freq. Drive, link to InfoData.AdsAddr
-END_STRUCT
-END_TYPE
-```
 

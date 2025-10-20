@@ -9,6 +9,22 @@ Source: [GBL/POUs/5_Auxiliary/Logging/_DUTs/E_LogToFile_FileInterval.TcDUT](http
 
 # E_LogToFile_FileInterval (ENUM)
 
+## Structure
+
+```mermaid
+classDiagram
+    class E_LogToFile_FileInterval {
+        &lt;&lt;enumeration&gt;&gt;
+        Day
+        Week
+        Month
+    }
+
+    %% Styling
+    classDef enumClass fill:#fff2cc,stroke:#d6b656,stroke-width:2px
+    class E_LogToFile_FileInterval enumClass
+```
+
 ## Members
 
 | Name | Type | Init |
@@ -16,39 +32,4 @@ Source: [GBL/POUs/5_Auxiliary/Logging/_DUTs/E_LogToFile_FileInterval.TcDUT](http
 | `Day` |``| `` |
 | `Week` |``| `` |
 | `Month` |``| `` |
-
-## Enumeration
-
-```mermaid
-classDiagram
-    class E_LogToFile_FileInterval {
-        +Day = 
-        +Week = 
-        +Month = 
-    }
-```
-
-## Values
-
-| Name | Value |
-| ---- | ----- |
-| `Day` | `` |
-| `Week` | `` |
-| `Month` | `` |
-
-## Declaration
-
-```st
-(* Enum for indicating severity of the log message *)
-{attribute &#39;qualified_only&#39;}
-{attribute &#39;strict&#39;}
-{attribute &#39;to_string&#39;} 
-TYPE E_LogToFile_FileInterval :
-(
-	Day,
-	Week,
-	Month
-);
-END_TYPE
-```
 

@@ -7,7 +7,7 @@
 
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/FB_ProgramBase.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/FB_ProgramBase.TcPOU)
+Source: [GBL/POUs/FB_ProgramBase.TcPOU](GBL/POUs/FB_ProgramBase.TcPOU)
 
 ## Contents
 

@@ -5,7 +5,7 @@
 
 [Home](Home) · [Data Types](Data-Types) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/_DUTs/ReadWrite parameters at drive/ST_CM_MotorVFD_Lenze_i5xx_CoE_ServiceDataObject.TcDUT](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/_DUTs/ReadWrite%20parameters%20at%20drive/ST_CM_MotorVFD_Lenze_i5xx_CoE_ServiceDataObject.TcDUT)
+Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/_DUTs/ReadWrite parameters at drive/ST_CM_MotorVFD_Lenze_i5xx_CoE_ServiceDataObject.TcDUT](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/_DUTs/ReadWrite parameters at drive/ST_CM_MotorVFD_Lenze_i5xx_CoE_ServiceDataObject.TcDUT)
 
 # ST_CM_MotorVFD_Lenze_i5xx_CoE_ServiceDataObject (STRUCT)
 
@@ -33,18 +33,4 @@ classDiagram
 | `nSubcode` |`BYTE`| `` |
 | `nSize` |`BYTE`| `` |
 | `nData` |`DINT`| `` |
-
-## Declaration
-
-```st
-// CANopen over EtherCAT - Service Data Object, data size is limited to DINT 
-TYPE ST_CM_MotorVFD_Lenze_i5xx_CoE_ServiceDataObject :
-STRUCT
-	nCode		: WORD;	// Parameter number in drive
-	nSubcode	: BYTE;	// Parameter sub-number in drive
-	nSize		: BYTE;	// Size of the parameter value in number of bytes
-	nData		: DINT;	// The value of the parameter
-END_STRUCT
-END_TYPE
-```
 

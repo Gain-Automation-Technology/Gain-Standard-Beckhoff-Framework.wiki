@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL_XTS](GBL_XTS-library)
 
-Source: [GBL_XTS/POUs/4_Control_Modules/CM_XTS_Mover/DUTs/ITF_CM_XTS_MoverStation.TcIO](https://github.com/Gain-Automation-Technology/GBL_XTS/blob/main/GBL_XTS/POUs/4_Control_Modules/CM_XTS_Mover/DUTs/ITF_CM_XTS_MoverStation.TcIO)
+Source: [GBL_XTS/POUs/4_Control_Modules/CM_XTS_Mover/DUTs/ITF_CM_XTS_MoverStation.TcIO](GBL_XTS/POUs/4_Control_Modules/CM_XTS_Mover/DUTs/ITF_CM_XTS_MoverStation.TcIO)
 
 ## Contents
 

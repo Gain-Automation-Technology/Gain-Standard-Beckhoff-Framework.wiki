@@ -9,6 +9,23 @@ Source: [GBL/POUs/4_Control_Modules/Motion/_DUTs/E_CM_Servo_CoupleState.TcDUT](h
 
 # E_CM_Servo_CoupleState (ENUM)
 
+## Structure
+
+```mermaid
+classDiagram
+    class E_CM_Servo_CoupleState {
+        &lt;&lt;enumeration&gt;&gt;
+        CS_SINGLE = 0
+        CS_MASTER = 1
+        CS_MASTERSLAVE = 2
+        CS_SLAVE = 3
+    }
+
+    %% Styling
+    classDef enumClass fill:#fff2cc,stroke:#d6b656,stroke-width:2px
+    class E_CM_Servo_CoupleState enumClass
+```
+
 ## Members
 
 | Name | Type | Init |
@@ -17,39 +34,4 @@ Source: [GBL/POUs/4_Control_Modules/Motion/_DUTs/E_CM_Servo_CoupleState.TcDUT](h
 | `CS_MASTER` |``| `1` |
 | `CS_MASTERSLAVE` |``| `2` |
 | `CS_SLAVE` |``| `3` |
-
-## Enumeration
-
-```mermaid
-classDiagram
-    class E_CM_Servo_CoupleState {
-        +CS_SINGLE = 0
-        +CS_MASTER = 1
-        +CS_MASTERSLAVE = 2
-        +CS_SLAVE = 3
-    }
-```
-
-## Values
-
-| Name | Value |
-| ---- | ----- |
-| `CS_SINGLE` | `0` |
-| `CS_MASTER` | `1` |
-| `CS_MASTERSLAVE` | `2` |
-| `CS_SLAVE` | `3` |
-
-## Declaration
-
-```st
-(* Enum for CM_Servo_Base, Couple state *)
-TYPE E_CM_Servo_CoupleState :
-(
-	CS_SINGLE := 0,
-	CS_MASTER := 1,
-	CS_MASTERSLAVE := 2,
-	CS_SLAVE := 3
-);
-END_TYPE
-```
 

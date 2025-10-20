@@ -39,22 +39,3 @@ classDiagram
 | `Error` |``| `Param_Alarms.c_nErrorStart` |
 | `Critical` |``| `Param_Alarms.c_nCriticalStart` |
 
-## Declaration
-
-```st
-(* Enumeration used to qualify a HMI action to a specific alarm *)
-{attribute &#39;qualified_only&#39;}
-{attribute &#39;to_string&#39;}
-TYPE E_Alarm_Severity :
-	(
-		None			:= 0,
-		Verbose			:= Param_Alarms.c_nVerboseStart,
-		Info			:= Param_Alarms.c_nInfoStart,
-		Warning			:= Param_Alarms.c_nWarningStart,
-		Error			:= Param_Alarms.c_nErrorStart,
-		Critical		:= Param_Alarms.c_nCriticalStart
-	)
-UINT;
-END_TYPE
-```
-
