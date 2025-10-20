@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_DUTs/ITF_CM_MotorDol.TcIO](GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_DUTs/ITF_CM_MotorDol.TcIO)
+Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_DUTs/ITF_CM_MotorDol.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_DUTs/ITF_CM_MotorDol.TcIO)
 
 ## Contents
 

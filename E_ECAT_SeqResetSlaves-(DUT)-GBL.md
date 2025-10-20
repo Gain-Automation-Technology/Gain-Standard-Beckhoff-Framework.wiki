@@ -9,3 +9,49 @@ Source: [GBL/POUs/5_Auxiliary/Ethercat/EtherCat_Diagnostics/DUTs/E_ECAT_SeqReset
 
 # E_ECAT_SeqResetSlaves (ALIAS)
 
+## Enumeration
+
+```mermaid
+classDiagram
+    class E_ECAT_SeqResetSlaves {
+        +INIT = 
+        +START = 
+        +CHANGETOINIT = 
+        +CHANGETOINITWAIT = 
+        +CHANGETOOP = 
+        +CHANGETOOPWAIT = 
+        +NEXTSLAVE = 
+        +RDY = 
+    }
+```
+
+## Values
+
+| Name | Value |
+| ---- | ----- |
+| `INIT` | `` |
+| `START` | `` |
+| `CHANGETOINIT` | `` |
+| `CHANGETOINITWAIT` | `` |
+| `CHANGETOOP` | `` |
+| `CHANGETOOPWAIT` | `` |
+| `NEXTSLAVE` | `` |
+| `RDY` | `` |
+
+## Declaration
+
+```st
+TYPE E_ECAT_SeqResetSlaves :
+(
+	INIT,
+	START,
+	CHANGETOINIT,
+	CHANGETOINITWAIT,
+	CHANGETOOP,
+	CHANGETOOPWAIT,
+	NEXTSLAVE,
+	RDY
+);
+END_TYPE
+```
+

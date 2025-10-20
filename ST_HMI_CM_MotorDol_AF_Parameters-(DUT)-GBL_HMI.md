@@ -28,3 +28,14 @@ classDiagram
 | ---- | ---- | ---- |
 | `fReqPosition` |`LREAL`| `` |
 
+## Declaration
+
+```st
+TYPE ST_HMI_CM_MotorDol_AF_Parameters :
+STRUCT
+	// Parameters from HMI
+	fReqPosition		: LREAL;	// Position for position move
+END_STRUCT
+END_TYPE
+```
+

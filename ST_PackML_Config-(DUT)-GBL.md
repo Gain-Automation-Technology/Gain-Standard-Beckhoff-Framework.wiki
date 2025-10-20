@@ -28,3 +28,13 @@ classDiagram
 | ---- | ---- | ---- |
 | `bEnabled` |`BOOL`| `TRUE` |
 
+## Declaration
+
+```st
+TYPE ST_PackML_Config :
+STRUCT
+	bEnabled			: BOOL := TRUE;	// Enable PackML.	
+END_STRUCT
+END_TYPE
+```
+

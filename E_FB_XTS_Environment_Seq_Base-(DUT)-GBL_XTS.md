@@ -9,3 +9,49 @@ Source: [GBL_XTS/POUs/5_Auxiliary/XTS/XTS_Environment/DUTs/E_FB_XTS_Environment_
 
 # E_FB_XTS_Environment_Seq_Base (UNKNOWN)
 
+## Enumeration
+
+```mermaid
+classDiagram
+    class E_FB_XTS_Environment_Seq_Base {
+        +Idle = c_nSeqIdle
+        +do nothing
+	Start				:= c_nSeqStart = 
+        +Ready = c_nSeqReady
+        +ready step is only executed once
+	Error				:= c_nSeqError = 
+        +error step is only executed once = 
+    }
+```
+
+## Values
+
+| Name | Value |
+| ---- | ----- |
+| `Idle` | `c_nSeqIdle` |
+| `do nothing
+	Start				:= c_nSeqStart` | `` |
+| `Ready` | `c_nSeqReady` |
+| `ready step is only executed once
+	Error				:= c_nSeqError` | `` |
+| `error step is only executed once` | `` |
+
+## Declaration
+
+```st
+{attribute &#39;qualified_only&#39;}
+{attribute &#39;strict&#39;}
+{attribute &#39;to_string&#39;}
+TYPE E_FB_XTS_Environment_Seq_Base :
+(
+	Idle				:= c_nSeqIdle,		// Idle step, do nothing
+	Start				:= c_nSeqStart,		// First step executed after a reset of the sequence
+	
+	Busy,
+	
+	Ready				:= c_nSeqReady,	// Module is ready, ready step is only executed once
+	Error				:= c_nSeqError	// Module has an error, error step is only executed once	
+);
+END_TYPE
+```
+

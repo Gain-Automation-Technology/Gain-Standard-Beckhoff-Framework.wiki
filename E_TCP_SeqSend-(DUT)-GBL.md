@@ -9,22 +9,6 @@ Source: [GBL/POUs/5_Auxiliary/TcpIp/_DUTs/E_TCP_SeqSend.TcDUT](https://github.co
 
 # E_TCP_SeqSend (ENUM)
 
-## Structure
-
-```mermaid
-classDiagram
-    class E_TCP_SeqSend {
-        &lt;&lt;enumeration&gt;&gt;
-        Init = 0,		// Init
-        Start = 1,		// Start
-        Ready = 10		// Ready
-    }
-
-    %% Styling
-    classDef enumClass fill:#fff2cc,stroke:#d6b656,stroke-width:2px
-    class E_TCP_SeqSend enumClass
-```
-
 ## Members
 
 | Name | Type | Init |
@@ -32,4 +16,36 @@ classDiagram
 | `Init` |``| `0,		// Init` |
 | `Start` |``| `1,		// Start` |
 | `Ready` |``| `10		// Ready` |
+
+## Enumeration
+
+```mermaid
+classDiagram
+    class E_TCP_SeqSend {
+        +Init = 0
+    }
+```
+
+## Values
+
+| Name | Value |
+| ---- | ----- |
+| `Init` | `0` |
+
+## Declaration
+
+```st
+(* Enumeration used by FB_TcpIp, sequencer for sending data *)
+{attribute &#39;qualified_only&#39;}
+{attribute &#39;strict&#39;}
+{attribute &#39;to_string&#39;} 
+TYPE E_TCP_SeqSend :
+(
+	Init 	:= 0,		// Init
+	Start 	:= 1,		// Start
+	
+	Ready 	:= 10		// Ready
+);
+END_TYPE
+```
 

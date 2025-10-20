@@ -9,3 +9,42 @@ Source: [GBL_XTS/POUs/4_Control_Modules/CM_XTS_Mover/DUTs/E_CM_XTS_Mover_Status.
 
 # E_CM_XTS_Mover_Status (ALIAS)
 
+## Enumeration
+
+```mermaid
+classDiagram
+    class E_CM_XTS_Mover_Status {
+        +NoStationOrDestination = 0
+        +MovingToStation = 
+        +ArrivedAtStation = 
+        +BusyAtStation = 
+        +DoneAtStation = 
+    }
+```
+
+## Values
+
+| Name | Value |
+| ---- | ----- |
+| `NoStationOrDestination` | `0` |
+| `MovingToStation` | `` |
+| `ArrivedAtStation` | `` |
+| `BusyAtStation` | `` |
+| `DoneAtStation` | `` |
+
+## Declaration
+
+```st
+{attribute &#39;qualified_only&#39;}
+{attribute &#39;strict&#39;}
+TYPE E_CM_XTS_Mover_Status :
+(
+	NoStationOrDestination := 0,
+	MovingToStation, 
+	ArrivedAtStation, 
+	BusyAtStation, 
+	DoneAtStation
+);
+END_TYPE
+```
+

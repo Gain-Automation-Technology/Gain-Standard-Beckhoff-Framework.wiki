@@ -30,3 +30,14 @@ classDiagram
 | `nECAddr` |`UINT`| `` |
 | `bDisablealarm` |`BOOL`| `` |
 
+## Declaration
+
+```st
+TYPE ST_ECAT_ExcludeSlaveAlarm :
+STRUCT
+	nECAddr			: UINT;		// EtherCAT Slave Addr
+	bDisablealarm	: BOOL;
+END_STRUCT
+END_TYPE
+```
+

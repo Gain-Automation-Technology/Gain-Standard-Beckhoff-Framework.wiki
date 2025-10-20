@@ -5,7 +5,7 @@
 
 [Home](Home) · [GVLs](GVLs) · [GBL](GBL-library)
 
-Source: [GBL/PARAMs/Param_Alarms.TcGVL](GBL/PARAMs/Param_Alarms.TcGVL)
+Source: [GBL/PARAMs/Param_Alarms.TcGVL](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/PARAMs/Param_Alarms.TcGVL)
 
 # Param_Alarms (GVL)
 

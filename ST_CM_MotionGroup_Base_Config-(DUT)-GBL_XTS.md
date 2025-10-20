@@ -32,3 +32,17 @@ classDiagram
 | `stAlmGroupError` |`ST_AlarmHandler_Config`| `(nIDnr := 1, stEventEntry := TC_EVENTS.ec_GBL_XTS_Alarms.CM_MotionGroup_AlmGroupError)` |
 | `stAlmGroupCommand` |`ST_AlarmHandler_Config`| `(nIDnr := 2, stEventEntry := TC_EVENTS.ec_GBL_XTS_Alarms.CM_MotionGroup_AlmGroupError)` |
 
+## Declaration
+
+```st
+/// Struct for  motion group 
+TYPE ST_CM_MotionGroup_Base_Config :
+STRUCT
+	/// Configuration of the AlarmCollector
+	stAlarmCollector	: ST_AlarmCollector_Config;
+	stAlmGroupError		: ST_AlarmHandler_Config := (nIDnr := 1, stEventEntry := TC_EVENTS.ec_GBL_XTS_Alarms.CM_MotionGroup_AlmGroupError);
+	stAlmGroupCommand	: ST_AlarmHandler_Config := (nIDnr := 2, stEventEntry := TC_EVENTS.ec_GBL_XTS_Alarms.CM_MotionGroup_AlmGroupError);
+END_STRUCT
+END_TYPE
+```
+

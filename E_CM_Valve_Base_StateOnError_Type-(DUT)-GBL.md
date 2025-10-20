@@ -9,23 +9,6 @@ Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve_Base/_DUTs/E_CM_Valve_Base_St
 
 # E_CM_Valve_Base_StateOnError_Type (ENUM)
 
-## Structure
-
-```mermaid
-classDiagram
-    class E_CM_Valve_Base_StateOnError_Type {
-        &lt;&lt;enumeration&gt;&gt;
-        OPEN
-        CLOSE
-        RELEASE
-        HOLD
-    }
-
-    %% Styling
-    classDef enumClass fill:#fff2cc,stroke:#d6b656,stroke-width:2px
-    class E_CM_Valve_Base_StateOnError_Type enumClass
-```
-
 ## Members
 
 | Name | Type | Init |
@@ -34,4 +17,40 @@ classDiagram
 | `CLOSE` |``| `` |
 | `RELEASE` |``| `` |
 | `HOLD` |``| `` |
+
+## Enumeration
+
+```mermaid
+classDiagram
+    class E_CM_Valve_Base_StateOnError_Type {
+        +OPEN = 
+        +CLOSE = 
+        +RELEASE = 
+        +HOLD = 
+    }
+```
+
+## Values
+
+| Name | Value |
+| ---- | ----- |
+| `OPEN` | `` |
+| `CLOSE` | `` |
+| `RELEASE` | `` |
+| `HOLD` | `` |
+
+## Declaration
+
+```st
+(* Enum for CM_Valve_Base *)
+{attribute &#39;qualified_only&#39;}
+TYPE E_CM_Valve_Base_StateOnError_Type :
+(
+	OPEN,
+	CLOSE,
+	RELEASE,
+	HOLD
+);
+END_TYPE
+```
 

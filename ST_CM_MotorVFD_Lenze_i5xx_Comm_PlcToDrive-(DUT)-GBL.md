@@ -5,7 +5,7 @@
 
 [Home](Home) · [Data Types](Data-Types) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/_DUTs/ReadWrite parameters at drive/ST_CM_MotorVFD_Lenze_i5xx_Comm_PlcToDrive.TcDUT](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/_DUTs/ReadWrite parameters at drive/ST_CM_MotorVFD_Lenze_i5xx_Comm_PlcToDrive.TcDUT)
+Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/_DUTs/ReadWrite parameters at drive/ST_CM_MotorVFD_Lenze_i5xx_Comm_PlcToDrive.TcDUT](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/_DUTs/ReadWrite%20parameters%20at%20drive/ST_CM_MotorVFD_Lenze_i5xx_Comm_PlcToDrive.TcDUT)
 
 # ST_CM_MotorVFD_Lenze_i5xx_Comm_PlcToDrive (STRUCT)
 
@@ -29,4 +29,16 @@ classDiagram
 | ---- | ---- | ---- |
 | `nControlWord` |`WORD`| `` |
 | `nTargetVelo` |`WORD`| `` |
+
+## Declaration
+
+```st
+(* Struct for communication from PLC to Drive of Lenze i5xx VFD *)
+TYPE ST_CM_MotorVFD_Lenze_i5xx_Comm_PlcToDrive :
+STRUCT
+	nControlWord	:  WORD;	// NetWordIN1
+	nTargetVelo		:  WORD;	// Motor speed setpoint
+END_STRUCT
+END_TYPE
+```
 

@@ -9,3 +9,47 @@ Source: [GBL/POUs/5_Auxiliary/FileHandling/FB_CreateDirectory/DUTs/E_CreateDirec
 
 # E_CreateDirectorySeq (ALIAS)
 
+## Enumeration
+
+```mermaid
+classDiagram
+    class E_CreateDirectorySeq {
+        +Init = 0
+        +Start = 
+        +CreatePath = 
+        +CreatePathBusy = 
+        +Ready = 10000
+        +Error = 20000
+    }
+```
+
+## Values
+
+| Name | Value |
+| ---- | ----- |
+| `Init` | `0` |
+| `Start` | `` |
+| `CreatePath` | `` |
+| `CreatePathBusy` | `` |
+| `Ready` | `10000` |
+| `Error` | `20000` |
+
+## Declaration
+
+```st
+{attribute &#39;qualified_only&#39;}
+{attribute &#39;strict&#39;}
+TYPE E_CreateDirectorySeq :
+(
+	Init := 0,
+	Start,
+
+	CreatePath,
+	CreatePathBusy,
+	
+	Ready			:= 10000,
+	Error			:= 20000
+);
+END_TYPE
+```
+

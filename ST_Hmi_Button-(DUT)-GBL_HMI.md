@@ -30,3 +30,15 @@ classDiagram
 | `stToHmi` |[ST_ToHmi](ST_ToHmi-%28DUT%29-GBL_HMI)| `` |
 | `stFromHmi` |[ST_FromHmi](ST_FromHmi-%28DUT%29-GBL_HMI)| `` |
 
+## Declaration
+
+```st
+TYPE ST_Hmi_Button :
+STRUCT
+	stToHmi		: ST_ToHmi;
+	stFromHmi	: ST_FromHmi;		
+END_STRUCT
+
+END_TYPE
+```
+

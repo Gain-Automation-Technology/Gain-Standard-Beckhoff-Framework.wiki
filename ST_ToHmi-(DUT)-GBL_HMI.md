@@ -32,3 +32,15 @@ classDiagram
 | `bState` |`BOOL`| `` |
 | `bInvisible` |`BOOL`| `` |
 
+## Declaration
+
+```st
+TYPE ST_ToHmi :
+STRUCT
+	bEnabled	: BOOL;
+	bState		: BOOL;
+	bInvisible	: BOOL;
+END_STRUCT
+END_TYPE
+```
+

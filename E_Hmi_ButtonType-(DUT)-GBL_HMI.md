@@ -9,23 +9,6 @@ Source: [GBL_HMI/POUs/5_Auxiliary/HMI/Hmi_Button/DUTs/E_Hmi_ButtonType.TcDUT](ht
 
 # E_Hmi_ButtonType (ENUM)
 
-## Structure
-
-```mermaid
-classDiagram
-    class E_Hmi_ButtonType {
-        &lt;&lt;enumeration&gt;&gt;
-        None = 0
-        PushButton = 10
-        ToggleButton = 20
-        Maintained = 30
-    }
-
-    %% Styling
-    classDef enumClass fill:#fff2cc,stroke:#d6b656,stroke-width:2px
-    class E_Hmi_ButtonType enumClass
-```
-
 ## Members
 
 | Name | Type | Init |
@@ -34,4 +17,42 @@ classDiagram
 | `PushButton` |``| `10` |
 | `ToggleButton` |``| `20` |
 | `Maintained` |``| `30` |
+
+## Enumeration
+
+```mermaid
+classDiagram
+    class E_Hmi_ButtonType {
+        +None = 0
+        +PushButton = 10
+        +ToggleButton = 20
+        +Maintained = 30
+    }
+```
+
+## Values
+
+| Name | Value |
+| ---- | ----- |
+| `None` | `0` |
+| `PushButton` | `10` |
+| `ToggleButton` | `20` |
+| `Maintained` | `30` |
+
+## Declaration
+
+```st
+(* Enumeration used for HMI buttons, type of button (Push, Toggle, Maintained) *)
+{attribute &#39;qualified_only&#39;}
+{attribute &#39;strict&#39;}
+{attribute &#39;to_string&#39;}
+TYPE E_Hmi_ButtonType :
+(
+	None 			:= 0,
+	PushButton 		:= 10,
+	ToggleButton	:= 20,
+	Maintained		:= 30
+);
+END_TYPE
+```
 

@@ -5,7 +5,7 @@
 
 [Home](Home) · [GVLs](GVLs) · [GBL](GBL-library)
 
-Source: [GBL/GVLs/GVL_GBL.TcGVL](GBL/GVLs/GVL_GBL.TcGVL)
+Source: [GBL/GVLs/GVL_GBL.TcGVL](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/GVLs/GVL_GBL.TcGVL)
 
 # GVL_GBL (GVL)
 

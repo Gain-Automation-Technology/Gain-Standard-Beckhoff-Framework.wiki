@@ -5,7 +5,7 @@
 
 [Home](Home) · [Data Types](Data-Types) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/Calc Math Matrix/ST_3DPoint.TcDUT](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Calc Math Matrix/ST_3DPoint.TcDUT)
+Source: [GBL/POUs/5_Auxiliary/Calc Math Matrix/ST_3DPoint.TcDUT](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Calc%20Math%20Matrix/ST_3DPoint.TcDUT)
 
 # ST_3DPoint (STRUCT)
 
@@ -31,4 +31,17 @@ classDiagram
 | `fX` |`LREAL`| `` |
 | `fY` |`LREAL`| `` |
 | `fZ` |`LREAL`| `` |
+
+## Declaration
+
+```st
+(* Struct used for matrix calculations*)
+TYPE ST_3DPoint :
+STRUCT
+	fX	:	LREAL;
+	fY	:	LREAL;
+	fZ	:	LREAL;
+END_STRUCT
+END_TYPE
+```
 

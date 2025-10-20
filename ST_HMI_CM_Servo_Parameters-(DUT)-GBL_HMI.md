@@ -30,3 +30,15 @@ classDiagram
 | `fReqPosition` |`LREAL`| `` |
 | `fReqOffset` |`LREAL`| `` |
 
+## Declaration
+
+```st
+TYPE ST_HMI_CM_Servo_Parameters :
+STRUCT
+	// Parameters from HMI
+	fReqPosition		: LREAL;	// Position for position move (bit 6,7)
+	fReqOffset			: LREAL;	// Offset for offset moves (bit 0,1,2,3) negative for negative moves !!
+END_STRUCT
+END_TYPE
+```
+

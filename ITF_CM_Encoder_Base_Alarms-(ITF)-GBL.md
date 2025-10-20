@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motion/CM_Encoder_Base/_Alarms/ITF_CM_Encoder_Base_Alarms.TcIO](GBL/POUs/4_Control_Modules/Motion/CM_Encoder_Base/_Alarms/ITF_CM_Encoder_Base_Alarms.TcIO)
+Source: [GBL/POUs/4_Control_Modules/Motion/CM_Encoder_Base/_Alarms/ITF_CM_Encoder_Base_Alarms.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_Encoder_Base/_Alarms/ITF_CM_Encoder_Base_Alarms.TcIO)
 
 ## Contents
 

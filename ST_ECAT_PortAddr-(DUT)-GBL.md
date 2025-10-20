@@ -34,3 +34,16 @@ classDiagram
 | `portC` |`UINT`| `` |
 | `portD` |`UINT`| `` |
 
+## Declaration
+
+```st
+TYPE ST_ECAT_PortAddr :
+STRUCT
+	portA: UINT;
+	portB: UINT;
+	portC: UINT;
+	portD: UINT;
+END_STRUCT
+END_TYPE
+```
+

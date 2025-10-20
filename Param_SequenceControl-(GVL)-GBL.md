@@ -5,7 +5,7 @@
 
 [Home](Home) · [GVLs](GVLs) · [GBL](GBL-library)
 
-Source: [GBL/PARAMs/Param_SequenceControl.TcGVL](GBL/PARAMs/Param_SequenceControl.TcGVL)
+Source: [GBL/PARAMs/Param_SequenceControl.TcGVL](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/PARAMs/Param_SequenceControl.TcGVL)
 
 # Param_SequenceControl (GVL)
 

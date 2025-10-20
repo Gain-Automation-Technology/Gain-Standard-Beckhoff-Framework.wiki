@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoStepper/_DUTs/ITF_CM_ServoStepper.TcIO](GBL/POUs/4_Control_Modules/Motion/CM_ServoStepper/_DUTs/ITF_CM_ServoStepper.TcIO)
+Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoStepper/_DUTs/ITF_CM_ServoStepper.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_ServoStepper/_DUTs/ITF_CM_ServoStepper.TcIO)
 
 ## Contents
 

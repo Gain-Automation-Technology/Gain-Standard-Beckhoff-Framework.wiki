@@ -7,7 +7,7 @@
 
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoEL72xx/_Config/FB_CM_ServoEL72XX_Config.TcPOU](GBL/POUs/4_Control_Modules/Motion/CM_ServoEL72xx/_Config/FB_CM_ServoEL72XX_Config.TcPOU)
+Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoEL72xx/_Config/FB_CM_ServoEL72XX_Config.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_ServoEL72xx/_Config/FB_CM_ServoEL72XX_Config.TcPOU)
 
 ## Contents
 

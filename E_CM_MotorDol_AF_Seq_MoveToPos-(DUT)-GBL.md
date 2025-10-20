@@ -9,26 +9,6 @@ Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_AnalogPosition
 
 # E_CM_MotorDol_AF_Seq_MoveToPos (ENUM)
 
-## Structure
-
-```mermaid
-classDiagram
-    class E_CM_MotorDol_AF_Seq_MoveToPos {
-        &lt;&lt;enumeration&gt;&gt;
-        Idle = c_nSeqIdle,		// Idle step, do nothing
-        Start = c_nSeqStart,		// First step executed after a reset of the sequence
-        Move_Fwd
-        Move_Rev
-        InPosition
-        Ready = c_nSeqReady,	// Module is ready, ready step is only executed once
-        Error = c_nSeqError	// Module has an error, error step is only executed once
-    }
-
-    %% Styling
-    classDef enumClass fill:#fff2cc,stroke:#d6b656,stroke-width:2px
-    class E_CM_MotorDol_AF_Seq_MoveToPos enumClass
-```
-
 ## Members
 
 | Name | Type | Init |
@@ -40,4 +20,56 @@ classDiagram
 | `InPosition` |``| `` |
 | `Ready` |``| `c_nSeqReady,	// Module is ready, ready step is only executed once` |
 | `Error` |``| `c_nSeqError	// Module has an error, error step is only executed once` |
+
+## Enumeration
+
+```mermaid
+classDiagram
+    class E_CM_MotorDol_AF_Seq_MoveToPos {
+        +Idle = c_nSeqIdle
+        +do nothing
+	Start				:= c_nSeqStart = 
+        +Move_Rev = 
+        +InPosition = 
+        +Ready = c_nSeqReady
+        +ready step is only executed once
+	Error				:= c_nSeqError = 
+        +error step is only executed once = 
+    }
+```
+
+## Values
+
+| Name | Value |
+| ---- | ----- |
+| `Idle` | `c_nSeqIdle` |
+| `do nothing
+	Start				:= c_nSeqStart` | `` |
+| `Move_Rev` | `` |
+| `InPosition` | `` |
+| `Ready` | `c_nSeqReady` |
+| `ready step is only executed once
+	Error				:= c_nSeqError` | `` |
+| `error step is only executed once` | `` |
+
+## Declaration
+
+```st
+(* Enum for CM_MotorDol_AF sequencer *)
+{attribute &#39;qualified_only&#39;}
+{attribute &#39;strict&#39;}
+TYPE E_CM_MotorDol_AF_Seq_MoveToPos :
+(
+	Idle				:= c_nSeqIdle,		// Idle step, do nothing
+	Start				:= c_nSeqStart,		// First step executed after a reset of the sequence
+	
+	Move_Fwd,
+	Move_Rev,
+	InPosition,
+	
+	Ready				:= c_nSeqReady,	// Module is ready, ready step is only executed once
+	Error				:= c_nSeqError	// Module has an error, error step is only executed once	
+);
+END_TYPE
+```
 

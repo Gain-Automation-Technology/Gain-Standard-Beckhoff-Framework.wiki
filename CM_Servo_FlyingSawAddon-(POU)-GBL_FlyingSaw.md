@@ -7,7 +7,7 @@
 
 [Home](Home) · [POUs](POUs) · [GBL_FlyingSaw](GBL_FlyingSaw-library)
 
-Source: [GBL_FlyingSaw/POUs/4_Control_Modules/CM_Servo_FlyingSaw/CM_Servo_FlyingSawAddon.TcPOU](GBL_FlyingSaw/POUs/4_Control_Modules/CM_Servo_FlyingSaw/CM_Servo_FlyingSawAddon.TcPOU)
+Source: [GBL_FlyingSaw/POUs/4_Control_Modules/CM_Servo_FlyingSaw/CM_Servo_FlyingSawAddon.TcPOU](https://github.com/Gain-Automation-Technology/GBL_FlyingSaw/blob/main/GBL_FlyingSaw/POUs/4_Control_Modules/CM_Servo_FlyingSaw/CM_Servo_FlyingSawAddon.TcPOU)
 
 ## Contents
 

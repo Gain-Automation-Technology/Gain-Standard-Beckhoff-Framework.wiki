@@ -30,3 +30,14 @@ classDiagram
 | `sInstanceName` |`T_MaxString`| `` |
 | `iftChild` |`ITF_PackML_Child`| `` |
 
+## Declaration
+
+```st
+TYPE ST_PackML_Child :
+STRUCT
+	sInstanceName	: T_MaxString;
+	iftChild		: ITF_PackML_Child;
+END_STRUCT
+END_TYPE
+```
+

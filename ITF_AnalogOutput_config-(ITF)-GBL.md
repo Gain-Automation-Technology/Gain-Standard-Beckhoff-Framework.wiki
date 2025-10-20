@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/IO/AnalogOutput/_Config/ITF_AnalogOutput_config.TcIO](GBL/POUs/5_Auxiliary/IO/AnalogOutput/_Config/ITF_AnalogOutput_config.TcIO)
+Source: [GBL/POUs/5_Auxiliary/IO/AnalogOutput/_Config/ITF_AnalogOutput_config.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/IO/AnalogOutput/_Config/ITF_AnalogOutput_config.TcIO)
 
 ## Contents
 

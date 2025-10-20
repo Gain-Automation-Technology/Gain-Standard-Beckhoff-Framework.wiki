@@ -5,7 +5,7 @@
 
 [Home](Home) · [GVLs](GVLs) · [GBL_XTS](GBL_XTS-library)
 
-Source: [GBL_XTS/PARAMs/Param_XTS.TcGVL](GBL_XTS/PARAMs/Param_XTS.TcGVL)
+Source: [GBL_XTS/PARAMs/Param_XTS.TcGVL](https://github.com/Gain-Automation-Technology/GBL_XTS/blob/main/GBL_XTS/PARAMs/Param_XTS.TcGVL)
 
 # Param_XTS (GVL)
 

@@ -30,3 +30,14 @@ classDiagram
 | `nColor` |`BYTE`| `` |
 | `stStatus` |[ST_HmiLedStatus](ST_HmiLedStatus-%28DUT%29-GBL_HMI)| `` |
 
+## Declaration
+
+```st
+TYPE ST_Hmi_Led :
+STRUCT
+	nColor		: BYTE;
+	stStatus	: ST_HmiLedStatus;
+END_STRUCT
+END_TYPE
+```
+

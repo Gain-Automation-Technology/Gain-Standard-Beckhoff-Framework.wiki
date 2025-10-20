@@ -7,7 +7,7 @@
 
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/Timers/FB_FlashPulse.TcPOU](GBL/POUs/5_Auxiliary/Timers/FB_FlashPulse.TcPOU)
+Source: [GBL/POUs/5_Auxiliary/Timers/FB_FlashPulse.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Timers/FB_FlashPulse.TcPOU)
 
 ## Contents
 

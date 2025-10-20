@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoAX5000/_DUTs/ITF_CM_ServoAX5000.TcIO](GBL/POUs/4_Control_Modules/Motion/CM_ServoAX5000/_DUTs/ITF_CM_ServoAX5000.TcIO)
+Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoAX5000/_DUTs/ITF_CM_ServoAX5000.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_ServoAX5000/_DUTs/ITF_CM_ServoAX5000.TcIO)
 
 ## Contents
 

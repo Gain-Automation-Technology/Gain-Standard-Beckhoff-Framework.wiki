@@ -40,3 +40,20 @@ classDiagram
 | `sPosition` |`STRING(50)`| `` |
 | `sDescription` |`T_MaxString`| `` |
 
+## Declaration
+
+```st
+{attribute &#39;pack_mode&#39; := &#39;1&#39;}
+TYPE ST_FB_LoggerToRemote :
+STRUCT
+	nId				: UDINT;			//Following number
+	sTime			: STRING(30);		//Time in UTC in ns notation (100ns precision)
+	eSeverity		: E_LogSeverity;
+	sInstance		: T_MaxString;		//Instance that writes the logging
+	sPouName		: T_MaxString;		//Method or property that writes te logging
+	sPosition		: STRING(50);				//Location in code
+	sDescription	: T_MaxString;		//Logging description
+END_STRUCT
+END_TYPE
+```
+

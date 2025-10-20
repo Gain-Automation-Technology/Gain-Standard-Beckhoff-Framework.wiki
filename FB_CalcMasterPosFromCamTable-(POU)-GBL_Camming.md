@@ -7,7 +7,7 @@
 
 [Home](Home) · [POUs](POUs) · [GBL_Camming](GBL_Camming-library)
 
-Source: [GBL_Camming/POUs/5_Auxiliary/NC functions/FB_CalcMasterPosFromCamTable.TcPOU](GBL_Camming/POUs/5_Auxiliary/NC%20functions/FB_CalcMasterPosFromCamTable.TcPOU)
+Source: [GBL_Camming/POUs/5_Auxiliary/NC functions/FB_CalcMasterPosFromCamTable.TcPOU](https://github.com/Gain-Automation-Technology/GBL_Camming/blob/main/GBL_Camming/POUs/5_Auxiliary/NC%20functions/FB_CalcMasterPosFromCamTable.TcPOU)
 
 ## Contents
 
