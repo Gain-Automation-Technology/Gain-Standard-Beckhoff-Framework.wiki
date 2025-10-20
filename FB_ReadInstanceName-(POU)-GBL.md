@@ -1,49 +1,34 @@
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/InstancePath/FB_ReadInstanceName.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/InstancePath/FB_ReadInstanceName.TcPOU)
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
 
 # FB_ReadInstanceName (FUNCTION_BLOCK)
 
-## Description
+[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-FB to get the instance name.
+Source: [GBL/POUs/5_Auxiliary/InstancePath/FB_ReadInstanceName.TcPOU](GBL/POUs/5_Auxiliary/InstancePath/FB_ReadInstanceName.TcPOU)
 
-## Declaration
+## Contents
 
-```st
-(* FB to get the instance name.*)
-{attribute 'reflection'} 
-FUNCTION_BLOCK FB_ReadInstanceName
-VAR 
-	{attribute 'instance-path'} 
-    {attribute 'noinit'} 
-    s_sPathFull		: T_MaxString;
+- [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
+- [Methods](#methods)
 
-	s_sInstancePath	: T_MaxString;
-END_VAR
-VAR CONSTANT
-	c_nDeletePartsBackside 	: UDINT :=1;	//Delete parts to do at backside
-	c_nDeletePartsFrontside : UDINT :=2;	//Delete parts to do at frontside
-END_VAR
+## Class Diagram
+
+```mermaid
+classDiagram
+    class FB_ReadInstanceName {
+        +p_sPath
+    }
 ```
 
-## Locals
+## Total Members Overview
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_sPathFull` | `T_MaxString` | `` |  |
-| `s_sInstancePath` | `T_MaxString` | `` |  |
-| `c_nDeletePartsBackside` | `UDINT` | `1` | Delete parts to do at backside |
-| `c_nDeletePartsFrontside` | `UDINT` | `2` | Delete parts to do at frontside |
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_ReadInstanceName | p_sPath | Property |  |
 
-## Methods
 
-| Name | Returns |
-| ---- | ------- |
-| `_m_GetPathNames` | `BOOL` |
 
-## Properties
-
-| Name | Type |
-| ---- | ---- |
-| `p_sPath` | `= 'call'}` |

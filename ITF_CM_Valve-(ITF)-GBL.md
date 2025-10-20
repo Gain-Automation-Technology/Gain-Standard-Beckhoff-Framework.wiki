@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve/_DUTs/ITF_CM_Valve.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Valve/CM_Valve/_DUTs/ITF_CM_Valve.TcIO)
+Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve/_DUTs/ITF_CM_Valve.TcIO](GBL/POUs/4_Control_Modules/Valve/CM_Valve/_DUTs/ITF_CM_Valve.TcIO)
 
 ## Contents
 

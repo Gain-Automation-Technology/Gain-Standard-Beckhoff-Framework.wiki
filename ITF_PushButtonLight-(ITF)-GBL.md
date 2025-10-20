@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/IO/PushButtonLight/_DUTs/ITF_PushButtonLight.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/IO/PushButtonLight/_DUTs/ITF_PushButtonLight.TcIO)
+Source: [GBL/POUs/5_Auxiliary/IO/PushButtonLight/_DUTs/ITF_PushButtonLight.TcIO](GBL/POUs/5_Auxiliary/IO/PushButtonLight/_DUTs/ITF_PushButtonLight.TcIO)
 
 ## Contents
 

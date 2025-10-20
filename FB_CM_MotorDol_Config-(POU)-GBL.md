@@ -1,52 +1,89 @@
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Config/FB_CM_MotorDol_Config.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Config/FB_CM_MotorDol_Config.TcPOU)
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
 
 # FB_CM_MotorDol_Config (FUNCTION_BLOCK)
 
-## Declaration
+[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-```st
-FUNCTION_BLOCK FB_CM_MotorDol_Config EXTENDS FB_CM_MotorDol_Base_Config IMPLEMENTS ITF_CM_MotorDol_Config
-VAR
-    s_itfThThermOk 						: ITF_DigitalInput_Config;
-    s_itfFbForward 						: ITF_DigitalInput_Config;
-    s_itfFbReverse 						: ITF_DigitalInput_Config;
+Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Config/FB_CM_MotorDol_Config.TcPOU](GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Config/FB_CM_MotorDol_Config.TcPOU)
 
-    s_itfStart 							: ITF_DigitalOutput_Config;
-    s_itfForward 						: ITF_DigitalOutput_Config;
-    s_itfReverse 						: ITF_DigitalOutput_Config;
-	
-    s_itfAlmThermal		 				: ITF_AlarmHandler_Config;
-    s_itfAlmFeedbackFwd					: ITF_AlarmHandler_Config;
-    s_itfAlmFeedbackRev					: ITF_AlarmHandler_Config;
-END_VAR
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class FB_CM_MotorDol_Config {
+        +m_Main() : FB_Base
+        +p_itfAlmFeedbackFwd
+        +p_itfAlmFeedbackRev
+        +p_itfAlmThermal
+        +p_itfFbForward
+        +p_itfFbReverse
+        +p_itfForward
+        +p_itfReverse
+        +p_itfStart
+        +p_itfThThermOk
+        +p_bCfgEnableReverse : FB_CM_MotorDol_Base_Config
+        +p_tmCfgOutputStartDelay : FB_CM_MotorDol_Base_Config
+        +p_tmCfgReversingDelay : FB_CM_MotorDol_Base_Config
+        +p_tmCfgStartDelay : FB_CM_MotorDol_Base_Config
+        +p_bCfgEnable : FB_CM_Base_Config
+        +p_stCfgEventEntry : FB_CM_Base_Config
+        +p_sInstancePath : FB_Base
+    }
+
+    class FB_CM_MotorDol_Base_Config {
+    }
+
+    FB_CM_MotorDol_Config --|> FB_CM_MotorDol_Base_Config : extends
+
+    class ITF_CM_MotorDol_Config {
+        <<interface>>
+    }
+
+    FB_CM_MotorDol_Config ..|> ITF_CM_MotorDol_Config : implements
 ```
 
-## Locals
+## Total Members Overview
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfThThermOk` | `ITF_DigitalInput_Config` | `` |  |
-| `s_itfFbForward` | `ITF_DigitalInput_Config` | `` |  |
-| `s_itfFbReverse` | `ITF_DigitalInput_Config` | `` |  |
-| `s_itfStart` | `ITF_DigitalOutput_Config` | `` |  |
-| `s_itfForward` | `ITF_DigitalOutput_Config` | `` |  |
-| `s_itfReverse` | `ITF_DigitalOutput_Config` | `` |  |
-| `s_itfAlmThermal` | `ITF_AlarmHandler_Config` | `` |  |
-| `s_itfAlmFeedbackFwd` | `ITF_AlarmHandler_Config` | `` |  |
-| `s_itfAlmFeedbackRev` | `ITF_AlarmHandler_Config` | `` |  |
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_CM_MotorDol_Config | p_itfAlmFeedbackFwd | Property |  |
+| FB_CM_MotorDol_Config | p_itfAlmFeedbackRev | Property |  |
+| FB_CM_MotorDol_Config | p_itfAlmThermal | Property |  |
+| FB_CM_MotorDol_Config | p_itfFbForward | Property |  |
+| FB_CM_MotorDol_Config | p_itfFbReverse | Property |  |
+| FB_CM_MotorDol_Config | p_itfForward | Property |  |
+| FB_CM_MotorDol_Config | p_itfReverse | Property |  |
+| FB_CM_MotorDol_Config | p_itfStart | Property |  |
+| FB_CM_MotorDol_Config | p_itfThThermOk | Property |  |
+| FB_Base | m_Main | Method | Main method of the FB |
+| FB_CM_MotorDol_Base_Config | p_bCfgEnableReverse | Property |  |
+| FB_CM_MotorDol_Base_Config | p_tmCfgOutputStartDelay | Property |  |
+| FB_CM_MotorDol_Base_Config | p_tmCfgReversingDelay | Property |  |
+| FB_CM_MotorDol_Base_Config | p_tmCfgStartDelay | Property |  |
+| FB_CM_Base_Config | p_bCfgEnable | Property |  |
+| FB_CM_Base_Config | p_stCfgEventEntry | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
 
-## Properties
+## Relationships
 
-| Name | Type |
-| ---- | ---- |
-| `p_itfAlmFeedbackFwd` | `` |
-| `p_itfAlmFeedbackRev` | `` |
-| `p_itfAlmThermal` | `` |
-| `p_itfFbForward` | `` |
-| `p_itfFbReverse` | `` |
-| `p_itfForward` | `` |
-| `p_itfReverse` | `` |
-| `p_itfStart` | `` |
-| `p_itfThThermOk` | `` |
+### Inheritance/Extension
+
+- Extends: [FB_CM_MotorDol_Base_Config](FB_CM_MotorDol_Base_Config-%28POU%29-GBL)
+
+## Methods
+
+<details>
+<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
+
+Main method of the FB
+
+</details>
+

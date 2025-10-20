@@ -1,35 +1,67 @@
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve/_Hardware/FB_CM_Valve_Hardware.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Valve/CM_Valve/_Hardware/FB_CM_Valve_Hardware.TcPOU)
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
 
 # FB_CM_Valve_Hardware (FUNCTION_BLOCK)
 
-## Declaration
+[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-```st
-FUNCTION_BLOCK FB_CM_Valve_Hardware EXTENDS FB_Base IMPLEMENTS ITF_CM_Valve_Hardware
-VAR
-	s_fbFbOn						: FB_DigitalInput;
-	s_fbFbOff						: FB_DigitalInput;
-	s_fbVvOn						: FB_DigitalOutput;
-	s_fbVvOff						: FB_DigitalOutput;
-END_VAR
+Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve/_Hardware/FB_CM_Valve_Hardware.TcPOU](GBL/POUs/4_Control_Modules/Valve/CM_Valve/_Hardware/FB_CM_Valve_Hardware.TcPOU)
+
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class FB_CM_Valve_Hardware {
+        +m_Main() : FB_Base
+        +p_ItfFbOff
+        +p_ItfFbOn
+        +p_itfVvOff
+        +p_itfVvOn
+        +p_sInstancePath : FB_Base
+    }
+
+    class FB_Base {
+    }
+
+    FB_CM_Valve_Hardware --|> FB_Base : extends
+
+    class ITF_CM_Valve_Hardware {
+        <<interface>>
+    }
+
+    FB_CM_Valve_Hardware ..|> ITF_CM_Valve_Hardware : implements
 ```
 
-## Locals
+## Total Members Overview
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_fbFbOn` | `FB_DigitalInput` | `` |  |
-| `s_fbFbOff` | `FB_DigitalInput` | `` |  |
-| `s_fbVvOn` | `FB_DigitalOutput` | `` |  |
-| `s_fbVvOff` | `FB_DigitalOutput` | `` |  |
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_CM_Valve_Hardware | p_ItfFbOff | Property |  |
+| FB_CM_Valve_Hardware | p_ItfFbOn | Property |  |
+| FB_CM_Valve_Hardware | p_itfVvOff | Property |  |
+| FB_CM_Valve_Hardware | p_itfVvOn | Property |  |
+| FB_Base | m_Main | Method | Main method of the FB |
+| FB_Base | p_sInstancePath | Property |  |
 
-## Properties
+## Relationships
 
-| Name | Type |
-| ---- | ---- |
-| `p_ItfFbOff` | `` |
-| `p_ItfFbOn` | `` |
-| `p_itfVvOff` | `` |
-| `p_itfVvOn` | `` |
+### Inheritance/Extension
+
+- Extends: [FB_Base](FB_Base-%28POU%29-GBL)
+
+## Methods
+
+<details>
+<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
+
+Main method of the FB
+
+</details>
+

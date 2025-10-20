@@ -1,70 +1,130 @@
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/CM_MotorDol.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/CM_MotorDol.TcPOU)
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
 
 # CM_MotorDol (FUNCTION_BLOCK)
 
-## Description
+[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-CM_MotorDol is used for controlling Direct On Line (DOL) motors.
-This control module needs as input the configuration (ST_CM_MotorDol_Config) of the motor.
-In this configuration the different configurations of the digital inputs and outputs can be set, as well as multiple delays and whether there are thermal contacts or feedback contacts available.
-The control module gives as output whether the motor is ready, moving in reverse, moving forward or is at standstill.
-This control module also gives the possibility to move the motor forwards, in reverse or stop the motor.
+Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/CM_MotorDol.TcPOU](GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/CM_MotorDol.TcPOU)
 
-## Declaration
+## Contents
 
-```st
-(* CM_MotorDol is used for controlling Direct On Line (DOL) motors.
-This control module needs as input the configuration (ST_CM_MotorDol_Config) of the motor.
-In this configuration the different configurations of the digital inputs and outputs can be set, as well as multiple delays and whether there are thermal contacts or feedback contacts available.
-The control module gives as output whether the motor is ready, moving in reverse, moving forward or is at standstill.
-This control module also gives the possibility to move the motor forwards, in reverse or stop the motor.
- *)
-FUNCTION_BLOCK CM_MotorDol EXTENDS CM_MotorDol_Base IMPLEMENTS ITF_CM_MotorDol
-VAR
-// Config
-	s_itfConfig							: ITF_CM_MotorDol_Config := s_fbConfig;	// Configuration struct as an interface
-	{attribute 'hide'}
-	s_fbConfig							: FB_CM_MotorDol_Config;
+- [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
+- [Methods](#methods)
 
-// Statistics
-	s_itfStatistics						: ITF_CM_MotorDol_Base_Statistics := s_fbStatistics;
-	{attribute 'hide'}
-	s_fbStatistics						: FB_CM_MotorDol_Base_Statistics;
+## Class Diagram
 
-	s_fbAlarms							: FB_CM_MotorDol_Alarms;
-	s_fbHardware						: FB_CM_MotorDol_Hardware;
-END_VAR
+```mermaid
+classDiagram
+    class CM_MotorDol {
+        +m_StartFwd() : CM_MotorDol_Base
+        +m_StartRev() : CM_MotorDol_Base
+        +m_Stop() : CM_MotorDol_Base
+        +m_AddHmi() : FB_CM_Base
+        +m_Main() : FB_CM_Base
+        +p_itfAlarms
+        +p_itfConfig
+        +p_itfHardware
+        +p_itfStatistics
+        +p_bStaReady : CM_MotorDol_Base
+        +p_bStaRunningFwd : CM_MotorDol_Base
+        +p_bStaRunningRev : CM_MotorDol_Base
+        +p_bStaStandstill : CM_MotorDol_Base
+        +p_bAlwManualCtrl : FB_CM_Base
+        +p_bStaEnable : FB_CM_Base
+        +p_eAlarmState : FB_CM_Base
+        +p_itfAlarmCollector : FB_CM_Base
+        +p_sInstancePath : FB_Base
+    }
+
+    class CM_MotorDol_Base {
+    }
+
+    CM_MotorDol --|> CM_MotorDol_Base : extends
+
+    class ITF_CM_MotorDol {
+        <<interface>>
+    }
+
+    CM_MotorDol ..|> ITF_CM_MotorDol : implements
 ```
 
-## Locals
+## Total Members Overview
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfConfig` | `ITF_CM_MotorDol_Config` | `s_fbConfig` | Configuration struct as an interface |
-| `s_fbConfig` | `FB_CM_MotorDol_Config` | `` |  |
-| `s_itfStatistics` | `ITF_CM_MotorDol_Base_Statistics` | `s_fbStatistics` | Statistics |
-| `s_fbStatistics` | `FB_CM_MotorDol_Base_Statistics` | `` |  |
-| `s_fbAlarms` | `FB_CM_MotorDol_Alarms` | `` |  |
-| `s_fbHardware` | `FB_CM_MotorDol_Hardware` | `` |  |
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| CM_MotorDol | p_itfAlarms | Property |  |
+| CM_MotorDol | p_itfConfig | Property |  |
+| CM_MotorDol | p_itfHardware | Property |  |
+| CM_MotorDol | p_itfStatistics | Property |  |
+| CM_MotorDol_Base | m_StartFwd | Method | Start moving the motor forward. Returns TRUE when motor is running forward |
+| CM_MotorDol_Base | m_StartRev | Method | Start moving the motor in reverse Returns TRUE if motor is running in reverse |
+| CM_MotorDol_Base | m_Stop | Method | Stop the motor.  Returns TRUE if motor has stopped. |
+| FB_CM_Base | m_AddHmi | Method | Method to add HMI. Returns TRUE if HMI is added. |
+| FB_CM_Base | m_Main | Method | Main method of the FB |
+| CM_MotorDol_Base | p_bStaReady | Property |  |
+| CM_MotorDol_Base | p_bStaRunningFwd | Property |  |
+| CM_MotorDol_Base | p_bStaRunningRev | Property |  |
+| CM_MotorDol_Base | p_bStaStandstill | Property |  |
+| FB_CM_Base | p_bAlwManualCtrl | Property |  |
+| FB_CM_Base | p_bStaEnable | Property |  |
+| FB_CM_Base | p_eAlarmState | Property |  |
+| FB_CM_Base | p_itfAlarmCollector | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
+
+## Relationships
+
+### Inheritance/Extension
+
+- Extends: [CM_MotorDol_Base](CM_MotorDol_Base-%28POU%29-GBL)
 
 ## Methods
 
-| Name | Returns |
-| ---- | ------- |
-| `_m_Alarms` | `` |
-| `_m_Init` | `` |
-| `_m_InitInterfaces` | `BOOL;` |
-| `_m_Inputs` | `` |
-| `_m_Outputs` | `` |
-| `_m_States` | `` |
+<details>
+<summary><strong>m_StartFwd <em>(inherited from CM_MotorDol_Base)</em></strong></summary>
 
-## Properties
+Start moving the motor forward.
+Returns TRUE when motor is running forward
 
-| Name | Type |
-| ---- | ---- |
-| `p_itfAlarms` | `` |
-| `p_itfConfig` | `` |
-| `p_itfHardware` | `` |
-| `p_itfStatistics` | `` |
+</details>
+
+<details>
+<summary><strong>m_StartRev <em>(inherited from CM_MotorDol_Base)</em></strong></summary>
+
+Start moving the motor in reverse
+Returns TRUE if motor is running in reverse
+
+</details>
+
+<details>
+<summary><strong>m_Stop <em>(inherited from CM_MotorDol_Base)</em></strong></summary>
+
+Stop the motor. 
+Returns TRUE if motor has stopped.
+
+</details>
+
+<details>
+<summary><strong>m_AddHmi <em>(inherited from FB_CM_Base)</em></strong></summary>
+
+Method to add HMI.
+Returns TRUE if HMI is added.
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_itfHmi` | `ITF_Hmi_Base` | INPUT |  |
+
+</details>
+
+<details>
+<summary><strong>m_Main <em>(inherited from FB_CM_Base)</em></strong></summary>
+
+Main method of the FB
+
+</details>
+

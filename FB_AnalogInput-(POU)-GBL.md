@@ -1,95 +1,109 @@
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/IO/AnalogInput/FB_AnalogInput.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/IO/AnalogInput/FB_AnalogInput.TcPOU)
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
 
 # FB_AnalogInput (FUNCTION_BLOCK)
 
-## Description
+[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-This functionblock reads in the analog input from the hardware
-The Function scales the raw input value to a engineering value according to the input configuration (ST_AnalogInput_Config). 
-It can also apply a preconfigured filter time to the output value of the function.
-Also, a over and underrange detection is sent to the output. 
-Locally, simulation value can be set to overwrite the hardware value
+Source: [GBL/POUs/5_Auxiliary/IO/AnalogInput/FB_AnalogInput.TcPOU](GBL/POUs/5_Auxiliary/IO/AnalogInput/FB_AnalogInput.TcPOU)
 
-## Declaration
+## Contents
 
-```st
-(* This functionblock reads in the analog input from the hardware
+- [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
+- [Methods](#methods)
 
-The Function scales the raw input value to a engineering value according to the input configuration (ST_AnalogInput_Config). 
-It can also apply a preconfigured filter time to the output value of the function.
-Also, a over and underrange detection is sent to the output. 
-Locally, simulation value can be set to overwrite the hardware value *)
-FUNCTION_BLOCK FB_AnalogInput EXTENDS FB_BaseExt IMPLEMENTS ITF_AnalogInput
-VAR
-// Config
-	s_itfConfig							: ITF_AnalogInput_Config := s_fbConfig;		// Configuration struct as an interface
-	{attribute 'hide'}
-	s_fbConfig							: FB_AnalogInput_Config;
+## Class Diagram
 
-// Statistics
-	s_itfStatistics						: ITF_BaseExt_Statistics := s_fbStatistics;
-	{attribute 'hide'}
-	s_fbStatistics						: FB_BaseExt_Statistics;
-	
-// Local var 
-	s_fStaValue							: LREAL;						// Scaled and filtered value of analogue input
-	s_fStaValueRaw						: LREAL;						// Raw value of analogue input
-	s_bStaOverrange						: BOOL;							// Input value at overrange 
-	s_bStaUnderrange					: BOOL;							// Input value at underrange
-	s_bStaError							: BOOL;							// Input value has an error
-	s_fbScaleInput						: FB_Scale;						// FB for scaling input
-	s_fStaValueScaled					: LREAL;						// Scaled value
-	s_fStaValueFiltered					: LREAL;						// Filtered (and scaled) value
-                            			
-// Simulation               			
-	s_bStaSimulation_On					: BOOL;
-	s_fActSimulation_Value				: LREAL;						// value for testing
-	                        			
-// IO                       			
-	I_nActValue 				AT %I*	: INT;							// IO var 
-	I_bStaOverrange 			AT %I*	: BOOL;							// status overrange analogue input 
-	I_bStaUnderrange 			AT %I*	: BOOL;							// status underrange analogue input 
-	I_bStaError 				AT %I*	: BOOL;							// status error analogue input 
-END_VAR
+```mermaid
+classDiagram
+    class FB_AnalogInput {
+        +m_Filter()
+        +m_Main()
+        +m_Simulation()
+        +p_bStaError
+        +p_bStaOverrange
+        +p_bStaUnderrange
+        +p_fStaValue
+        +p_fStaValueRaw
+        +p_itfConfig
+        +p_sInstancePath : FB_Base
+    }
+
+    class FB_BaseExt {
+    }
+
+    FB_AnalogInput --|> FB_BaseExt : extends
+
+    class ITF_AnalogInput {
+        <<interface>>
+    }
+
+    FB_AnalogInput ..|> ITF_AnalogInput : implements
 ```
 
-## Locals
+## Total Members Overview
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfConfig` | `ITF_AnalogInput_Config` | `s_fbConfig` | Configuration struct as an interface |
-| `s_fbConfig` | `FB_AnalogInput_Config` | `` |  |
-| `s_itfStatistics` | `ITF_BaseExt_Statistics` | `s_fbStatistics` | Statistics |
-| `s_fbStatistics` | `FB_BaseExt_Statistics` | `` |  |
-| `s_fStaValue` | `LREAL` | `` | Scaled and filtered value of analogue input |
-| `s_fStaValueRaw` | `LREAL` | `` | Raw value of analogue input |
-| `s_bStaOverrange` | `BOOL` | `` | Input value at overrange |
-| `s_bStaUnderrange` | `BOOL` | `` | Input value at underrange |
-| `s_bStaError` | `BOOL` | `` | Input value has an error |
-| `s_fbScaleInput` | `FB_Scale` | `` | FB for scaling input |
-| `s_fStaValueScaled` | `LREAL` | `` | Scaled value |
-| `s_fStaValueFiltered` | `LREAL` | `` | Filtered (and scaled) value |
-| `s_bStaSimulation_On` | `BOOL` | `` | Simulation |
-| `s_fActSimulation_Value` | `LREAL` | `` | value for testing |
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_AnalogInput | m_Filter | Method | Filter the scaled value by as filtertime |
+| FB_AnalogInput | m_Main | Method | Main method of the FB |
+| FB_AnalogInput | m_Simulation | Method | Method to turn the simulation on and set simulation value with i_fValue. |
+| FB_AnalogInput | p_bStaError | Property |  |
+| FB_AnalogInput | p_bStaOverrange | Property |  |
+| FB_AnalogInput | p_bStaUnderrange | Property |  |
+| FB_AnalogInput | p_fStaValue | Property |  |
+| FB_AnalogInput | p_fStaValueRaw | Property |  |
+| FB_AnalogInput | p_itfConfig | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
+
+## Relationships
+
+### Inheritance/Extension
+
+- Extends: [FB_BaseExt](FB_BaseExt-%28POU%29-GBL)
 
 ## Methods
 
-| Name | Returns |
-| ---- | ------- |
-| `_m_InitInterfaces` | `BOOL;` |
-| `m_Filter` | `LREAL // Filtered value used at q_fStaValue and p_fStaValue` |
-| `m_Main` | `` |
-| `m_Simulation` | `BOOL` |
+<details>
+<summary><strong>m_Filter</strong> → LREAL // Filtered value used at q_fStaValue and p_fStaValue</summary>
 
-## Properties
+Filter the scaled value by as filtertime
 
-| Name | Type |
-| ---- | ---- |
-| `p_bStaError` | `` |
-| `p_bStaOverrange` | `` |
-| `p_bStaUnderrange` | `` |
-| `p_fStaValue` | `` |
-| `p_fStaValueRaw` | `` |
-| `p_itfConfig` | `` |
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_fValue` | `LREAL` | INPUT |  |
+
+#### Returns
+**LREAL // Filtered value used at q_fStaValue and p_fStaValue**
+
+</details>
+
+<details>
+<summary><strong>m_Main</strong></summary>
+
+Main method of the FB
+
+</details>
+
+<details>
+<summary><strong>m_Simulation</strong> → BOOL</summary>
+
+Method to turn the simulation on and set simulation value with i_fValue.
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_bSimulate` | `BOOL` | INPUT |  |
+| `i_fValue` | `LREAL` | INPUT |  |
+
+#### Returns
+**BOOL**
+
+</details>
+

@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/1_Management_Layer/MachineControlsManagement/_DUTs/ITF_MachineControlsManager.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/1_Management_Layer/MachineControlsManagement/_DUTs/ITF_MachineControlsManager.TcIO)
+Source: [GBL/POUs/1_Management_Layer/MachineControlsManagement/_DUTs/ITF_MachineControlsManager.TcIO](GBL/POUs/1_Management_Layer/MachineControlsManagement/_DUTs/ITF_MachineControlsManager.TcIO)
 
 ## Contents
 

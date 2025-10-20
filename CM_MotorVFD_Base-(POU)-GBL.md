@@ -1,102 +1,134 @@
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Base/CM_MotorVFD_Base.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Base/CM_MotorVFD_Base.TcPOU)
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
 
 # CM_MotorVFD_Base (FUNCTION_BLOCK)
 
-## Description
+[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-CM_MotorVFD_Lenze_i5xx can be used for motor controlled by Lenze i5xx VFD's (Variable-frequency drive).
-This control module needs as input the configuration (ST_CM_MotorVFD_Lenze_i5x_Config) of the motor controlled by the VFD.
-The control module gives as output whether the motor is ready, moving in reverse, moving forward, is at standstill and the velocity of the motor.
-This control module also gives the possibility to move the motor forwards, in reverse or stop the motor as well as read/write drive parameters and reset/initialize the drive.
+Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Base/CM_MotorVFD_Base.TcPOU](GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Base/CM_MotorVFD_Base.TcPOU)
 
-## Declaration
+## Contents
 
-```st
-(* CM_MotorVFD_Lenze_i5xx can be used for motor controlled by Lenze i5xx VFD's (Variable-frequency drive).
-This control module needs as input the configuration (ST_CM_MotorVFD_Lenze_i5x_Config) of the motor controlled by the VFD.
-The control module gives as output whether the motor is ready, moving in reverse, moving forward, is at standstill and the velocity of the motor.
-This control module also gives the possibility to move the motor forwards, in reverse or stop the motor as well as read/write drive parameters and reset/initialize the drive.
- *)
-FUNCTION_BLOCK ABSTRACT CM_MotorVFD_Base EXTENDS FB_CM_MotorDOL_Base IMPLEMENTS ITF_CM_MotorVFD_Base
-VAR
-	// Config
-	s_itfConfig_Base			: ITF_CM_MotorVFD_Base_Config := s_fbConfig_Base;	// Configuration struct as an interface
-	{attribute 'hide'}
-	s_fbConfig_Base				: FB_CM_MotorVFD_Base_Config;	// Configuration struct as an interface
-	// Statusses
-	s_bStaMovingFwd				: BOOL;	// Status bit - Motor is running at wanted speed in forward direction
-	s_bStaMovingRev				: BOOL;	// Status bit - Motor is running at wanted speed in reverse direction
-	s_bStaRunAtVelocity			: BOOL;	// Status bit - Motor is running at wanted speed
-	s_bStaStandstill			: BOOL; // Status bit - Speed is equal to zero
-	s_bStaReversedDirection		: BOOL; // Status bit - Direction reversed
-	s_fActSpeed					: LREAL;
-	s_fActVelocity				: LREAL;
-	// Commands
-	s_bCmdQuickStop				: BOOL; // Command bit - Quick stop
-	s_bCmdRun					: BOOL; // Command bit - Run
-	s_bCmdJog					: BOOL; // Command bit - Jog
-	s_bCmdReverseDirection		: BOOL; // Command bit - Invert direction
-	s_fCmdSpeed					: LREAL;
-	s_fCmdVelocity				: LREAL;
-	
-	// Statistics
-	s_itfStatistics_Base		: ITF_CM_MotorVFD_Base_Statistics := s_fbStatistics_Base;
-	{attribute 'hide'}
-	s_fbStatistics_Base			: FB_CM_MotorVFD_Base_Statistics;
-	
-	// Alarms 
-	s_fbAlmReverseNotAllowed	: FB_AlarmHandler; // Warning
-	s_fbAlmInvalidVelocity		: FB_AlarmHandler; // Warning
-END_VAR
+- [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
+- [Methods](#methods)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class CM_MotorVFD_Base {
+        +m_Jog()
+        +m_Main()
+        +m_StartFwd()
+        +m_StartRev()
+        +m_Stop()
+        +p_bStaMovingFwd
+        +p_bStaMovingRev
+        +p_bStaRunAtVelocity
+        +p_bStaStandstill
+        +p_fStaActSpeed
+    }
+
+    class FB_CM_MotorDOL_Base {
+    }
+
+    CM_MotorVFD_Base --|> FB_CM_MotorDOL_Base : extends
+
+    class ITF_CM_MotorVFD_Base {
+        <<interface>>
+    }
+
+    CM_MotorVFD_Base ..|> ITF_CM_MotorVFD_Base : implements
 ```
 
-## Locals
+## Total Members Overview
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfConfig_Base` | `ITF_CM_MotorVFD_Base_Config` | `s_fbConfig_Base` | Configuration struct as an interface |
-| `s_fbConfig_Base` | `FB_CM_MotorVFD_Base_Config` | `` | Configuration struct as an interface |
-| `s_bStaMovingFwd` | `BOOL` | `` | Status bit - Motor is running at wanted speed in forward direction |
-| `s_bStaMovingRev` | `BOOL` | `` | Status bit - Motor is running at wanted speed in reverse direction |
-| `s_bStaRunAtVelocity` | `BOOL` | `` | Status bit - Motor is running at wanted speed |
-| `s_bStaStandstill` | `BOOL` | `` | Status bit - Speed is equal to zero |
-| `s_bStaReversedDirection` | `BOOL` | `` | Status bit - Direction reversed |
-| `s_fActSpeed` | `LREAL` | `` |  |
-| `s_fActVelocity` | `LREAL` | `` |  |
-| `s_bCmdQuickStop` | `BOOL` | `` | Command bit - Quick stop |
-| `s_bCmdRun` | `BOOL` | `` | Command bit - Run |
-| `s_bCmdJog` | `BOOL` | `` | Command bit - Jog |
-| `s_bCmdReverseDirection` | `BOOL` | `` | Command bit - Invert direction |
-| `s_fCmdSpeed` | `LREAL` | `` |  |
-| `s_fCmdVelocity` | `LREAL` | `` |  |
-| `s_itfStatistics_Base` | `ITF_CM_MotorVFD_Base_Statistics` | `s_fbStatistics_Base` | Statistics |
-| `s_fbStatistics_Base` | `FB_CM_MotorVFD_Base_Statistics` | `` |  |
-| `s_fbAlmReverseNotAllowed` | `FB_AlarmHandler` | `` | Warning |
-| `s_fbAlmInvalidVelocity` | `FB_AlarmHandler` | `` | Warning |
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| CM_MotorVFD_Base | m_Jog | Method | Method to jog the motor, should be actively called to keep jogging. Stops immediately when no longer called.  Returns TRUE if motor is running at wanted speed AND in the wanted direction |
+| CM_MotorVFD_Base | m_Main | Method | Main method of the FB |
+| CM_MotorVFD_Base | m_StartFwd | Method | Method to move the motor. Call once to start, use m_Stop to stop. Returns TRUE if motor is running at wanted speed AND in the wanted direction (Forward). |
+| CM_MotorVFD_Base | m_StartRev | Method | Method to, if allowed, reverse the motor. Call once to start, use m_Stop to stop. Returns TRUE if motor is running AT wanted speed AND in the wanted direction (Reverse). |
+| CM_MotorVFD_Base | m_Stop | Method | Method to stop the motor, enables brake and returns true when velocity is zero. Returns TRUE if motorspeed is equal to zero. |
+| CM_MotorVFD_Base | p_bStaMovingFwd | Property |  |
+| CM_MotorVFD_Base | p_bStaMovingRev | Property |  |
+| CM_MotorVFD_Base | p_bStaRunAtVelocity | Property |  |
+| CM_MotorVFD_Base | p_bStaStandstill | Property |  |
+| CM_MotorVFD_Base | p_fStaActSpeed | Property |  |
+
+## Relationships
+
+### Inheritance/Extension
+
+- Extends: `FB_CM_MotorDOL_Base`
 
 ## Methods
 
-| Name | Returns |
-| ---- | ------- |
-| `_m_Alarms` | `` |
-| `_m_Init` | `` |
-| `_m_InitInterfaces` | `BOOL;` |
-| `_m_States` | `` |
-| `_m_Statistics` | `` |
-| `m_Jog` | `` |
-| `m_Main` | `` |
-| `m_StartFwd` | `` |
-| `m_StartRev` | `` |
-| `m_Stop` | `` |
+<details>
+<summary><strong>m_Jog</strong></summary>
 
-## Properties
+Method to jog the motor, should be actively called to keep jogging.
+Stops immediately when no longer called. 
+Returns TRUE if motor is running at wanted speed AND in the wanted direction
 
-| Name | Type |
-| ---- | ---- |
-| `p_bStaMovingFwd` | `` |
-| `p_bStaMovingRev` | `` |
-| `p_bStaRunAtVelocity` | `` |
-| `p_bStaStandstill` | `` |
-| `p_fStaActSpeed` | `` |
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_bCmdFast` | `BOOL` | INPUT |  |
+| `i_bCmdReverse` | `BOOL` | INPUT |  |
+
+</details>
+
+<details>
+<summary><strong>m_Main</strong></summary>
+
+Main method of the FB
+
+</details>
+
+<details>
+<summary><strong>m_StartFwd</strong></summary>
+
+Method to move the motor. Call once to start, use m_Stop to stop.
+Returns TRUE if motor is running at wanted speed AND in the wanted direction (Forward).
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_fCfgSpeed` | `LREAL` | INPUT |  |
+
+</details>
+
+<details>
+<summary><strong>m_StartRev</strong></summary>
+
+Method to, if allowed, reverse the motor. Call once to start, use m_Stop to stop.
+Returns TRUE if motor is running AT wanted speed AND in the wanted direction (Reverse).
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_fCfgSpeed` | `LREAL` | INPUT |  |
+
+</details>
+
+<details>
+<summary><strong>m_Stop</strong></summary>
+
+Method to stop the motor, enables brake and returns true when velocity is zero.
+Returns TRUE if motorspeed is equal to zero.
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_bCfgQuickStop` | `BOOL` | INPUT |  |
+
+</details>
+

@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/Base/_Statistics/ITF_BaseExt_Statistics.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Base/_Statistics/ITF_BaseExt_Statistics.TcIO)
+Source: [GBL/POUs/5_Auxiliary/Base/_Statistics/ITF_BaseExt_Statistics.TcIO](GBL/POUs/5_Auxiliary/Base/_Statistics/ITF_BaseExt_Statistics.TcIO)
 
 ## Contents
 

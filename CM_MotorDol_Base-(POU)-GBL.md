@@ -1,104 +1,122 @@
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_Base/CM_MotorDol_Base.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_Base/CM_MotorDol_Base.TcPOU)
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
 
 # CM_MotorDol_Base (FUNCTION_BLOCK)
 
-## Description
+[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-CM_MotorDol is used for controlling Direct On Line (DOL) motors.
-This control module needs as input the configuration (ST_CM_MotorDol_Config) of the motor.
-In this configuration the different configurations of the digital inputs and outputs can be set, as well as multiple delays and whether there are thermal contacts or feedback contacts available.
-The control module gives as output whether the motor is ready, moving in reverse, moving forward or is at standstill.
-This control module also gives the possibility to move the motor forwards, in reverse or stop the motor.
+Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_Base/CM_MotorDol_Base.TcPOU](GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_Base/CM_MotorDol_Base.TcPOU)
 
-## Declaration
+## Contents
 
-```st
-(* CM_MotorDol is used for controlling Direct On Line (DOL) motors.
-This control module needs as input the configuration (ST_CM_MotorDol_Config) of the motor.
-In this configuration the different configurations of the digital inputs and outputs can be set, as well as multiple delays and whether there are thermal contacts or feedback contacts available.
-The control module gives as output whether the motor is ready, moving in reverse, moving forward or is at standstill.
-This control module also gives the possibility to move the motor forwards, in reverse or stop the motor.
- *)
-FUNCTION_BLOCK ABSTRACT CM_MotorDol_Base EXTENDS FB_CM_Base IMPLEMENTS ITF_CM_MotorDol_Base
-VAR_INPUT
-END_VAR
-VAR
-	// Config
-	s_itfConfig_Base				: ITF_CM_MotorDol_Base_Config;	// Configuration struct as an interface
-	{attribute 'hide'}
-	s_fbConfig_Base					: FB_CM_MotorDol_Base_Config;
+- [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
+- [Methods](#methods)
 
-	// Statistics
-	s_itfStatistics_Base			: ITF_CM_MotorDol_Base_Statistics;
-	{attribute 'hide'}
-	s_fbStatistics_Base				: FB_CM_MotorDol_Base_Statistics;
-	
-	// timers and timer values 
-	s_tofForwardBusy				: TOF;		// Delay before starting Reverse direction 
-	s_tofReverseBusy				: TOF;		// Delay before starting Forward direction 
-	s_tonStartDelayFwd				: TON;		// Delay before starting Fwd
-	s_tonStartDelayRev				: TON;		// Delay before starting Rev
-	s_tonOutputStartDelay			: TON;		// Delay on at output signal 'start'
-	                            	
-	// Commands                 	
-	s_bCmdFwd						: BOOL;
-	s_bCmdRev						: BOOL;
-	                        		
-	s_bCmdOutput_Start				: BOOL;	// Command to set the output 'Start' to true
-	s_bCmdOutput_Fwd				: BOOL;	// Command to set the output 'Forward' to true
-	s_bCmdOutput_Rev				: BOOL;	// Command to set the output 'Reverse' to true
-	                        		
-	// Statusses            		
-	s_bStaReady						: BOOL;
-	s_bStaRunningFwd				: BOOL;
-	s_bStaRunningRev				: BOOL;
-	s_bStaStandstill				: BOOL;
-END_VAR
+## Class Diagram
+
+```mermaid
+classDiagram
+    class CM_MotorDol_Base {
+        +m_StartFwd()
+        +m_StartRev()
+        +m_Stop()
+        +m_AddHmi() : FB_CM_Base
+        +m_Main() : FB_CM_Base
+        +p_bStaReady
+        +p_bStaRunningFwd
+        +p_bStaRunningRev
+        +p_bStaStandstill
+        +p_bAlwManualCtrl : FB_CM_Base
+        +p_bStaEnable : FB_CM_Base
+        +p_eAlarmState : FB_CM_Base
+        +p_itfAlarmCollector : FB_CM_Base
+        +p_sInstancePath : FB_Base
+    }
+
+    class FB_CM_Base {
+    }
+
+    CM_MotorDol_Base --|> FB_CM_Base : extends
+
+    class ITF_CM_MotorDol_Base {
+        <<interface>>
+    }
+
+    CM_MotorDol_Base ..|> ITF_CM_MotorDol_Base : implements
 ```
 
-## Locals
+## Total Members Overview
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfConfig_Base` | `ITF_CM_MotorDol_Base_Config` | `` | Configuration struct as an interface |
-| `s_fbConfig_Base` | `FB_CM_MotorDol_Base_Config` | `` |  |
-| `s_itfStatistics_Base` | `ITF_CM_MotorDol_Base_Statistics` | `` | Statistics |
-| `s_fbStatistics_Base` | `FB_CM_MotorDol_Base_Statistics` | `` |  |
-| `s_tofForwardBusy` | `TOF` | `` | Delay before starting Reverse direction |
-| `s_tofReverseBusy` | `TOF` | `` | Delay before starting Forward direction |
-| `s_tonStartDelayFwd` | `TON` | `` | Delay before starting Fwd |
-| `s_tonStartDelayRev` | `TON` | `` | Delay before starting Rev |
-| `s_tonOutputStartDelay` | `TON` | `` | Delay on at output signal 'start' |
-| `s_bCmdFwd` | `BOOL` | `` | Commands |
-| `s_bCmdRev` | `BOOL` | `` |  |
-| `s_bCmdOutput_Start` | `BOOL` | `` | Command to set the output 'Start' to true |
-| `s_bCmdOutput_Fwd` | `BOOL` | `` | Command to set the output 'Forward' to true |
-| `s_bCmdOutput_Rev` | `BOOL` | `` | Command to set the output 'Reverse' to true |
-| `s_bStaReady` | `BOOL` | `` | Statusses |
-| `s_bStaRunningFwd` | `BOOL` | `` |  |
-| `s_bStaRunningRev` | `BOOL` | `` |  |
-| `s_bStaStandstill` | `BOOL` | `` |  |
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| CM_MotorDol_Base | m_StartFwd | Method | Start moving the motor forward. Returns TRUE when motor is running forward |
+| CM_MotorDol_Base | m_StartRev | Method | Start moving the motor in reverse Returns TRUE if motor is running in reverse |
+| CM_MotorDol_Base | m_Stop | Method | Stop the motor.  Returns TRUE if motor has stopped. |
+| CM_MotorDol_Base | p_bStaReady | Property |  |
+| CM_MotorDol_Base | p_bStaRunningFwd | Property |  |
+| CM_MotorDol_Base | p_bStaRunningRev | Property |  |
+| CM_MotorDol_Base | p_bStaStandstill | Property |  |
+| FB_CM_Base | m_AddHmi | Method | Method to add HMI. Returns TRUE if HMI is added. |
+| FB_CM_Base | m_Main | Method | Main method of the FB |
+| FB_CM_Base | p_bAlwManualCtrl | Property |  |
+| FB_CM_Base | p_bStaEnable | Property |  |
+| FB_CM_Base | p_eAlarmState | Property |  |
+| FB_CM_Base | p_itfAlarmCollector | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
+
+## Relationships
+
+### Inheritance/Extension
+
+- Extends: [FB_CM_Base](FB_CM_Base-%28POU%29-GBL)
 
 ## Methods
 
-| Name | Returns |
-| ---- | ------- |
-| `_m_Init` | `` |
-| `_m_InitInterfaces` | `BOOL;` |
-| `_m_Logic` | `` |
-| `_m_States` | `` |
-| `_m_Statistics` | `` |
-| `m_StartFwd` | `` |
-| `m_StartRev` | `` |
-| `m_Stop` | `` |
+<details>
+<summary><strong>m_StartFwd</strong></summary>
 
-## Properties
+Start moving the motor forward.
+Returns TRUE when motor is running forward
 
-| Name | Type |
-| ---- | ---- |
-| `p_bStaReady` | `` |
-| `p_bStaRunningFwd` | `` |
-| `p_bStaRunningRev` | `` |
-| `p_bStaStandstill` | `` |
+</details>
+
+<details>
+<summary><strong>m_StartRev</strong></summary>
+
+Start moving the motor in reverse
+Returns TRUE if motor is running in reverse
+
+</details>
+
+<details>
+<summary><strong>m_Stop</strong></summary>
+
+Stop the motor. 
+Returns TRUE if motor has stopped.
+
+</details>
+
+<details>
+<summary><strong>m_AddHmi <em>(inherited from FB_CM_Base)</em></strong></summary>
+
+Method to add HMI.
+Returns TRUE if HMI is added.
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_itfHmi` | `ITF_Hmi_Base` | INPUT |  |
+
+</details>
+
+<details>
+<summary><strong>m_Main <em>(inherited from FB_CM_Base)</em></strong></summary>
+
+Main method of the FB
+
+</details>
+

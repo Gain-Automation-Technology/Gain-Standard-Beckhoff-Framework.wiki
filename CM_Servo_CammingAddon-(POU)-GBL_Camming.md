@@ -1,74 +1,148 @@
-[Home](Home) · [POUs](POUs) · [GBL_Camming](GBL_Camming-library)
 
-Source: [GBL_Camming/POUs/4_Control_Modules/CM_Servo_Camming/CM_Servo_CammingAddon.TcPOU](https://github.com/Gain-Automation-Technology/GBL_Camming/blob/main/GBL_Camming/POUs/4_Control_Modules/CM_Servo_Camming/CM_Servo_CammingAddon.TcPOU)
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL_Camming Library</a>
+</div>
 
 # CM_Servo_CammingAddon (FUNCTION_BLOCK)
 
-## Description
+[Home](Home) · [POUs](POUs) · [GBL_Camming](GBL_Camming-library)
 
-This CM is an AddOn. This CM must be used together with a CM_ServoX.
-This CM adds the functionality to a CM_ServoX to use camming functions.
+Source: [GBL_Camming/POUs/4_Control_Modules/CM_Servo_Camming/CM_Servo_CammingAddon.TcPOU](GBL_Camming/POUs/4_Control_Modules/CM_Servo_Camming/CM_Servo_CammingAddon.TcPOU)
 
-## Declaration
+## Contents
 
-```st
-(* This CM is an AddOn. This CM must be used together with a CM_ServoX.
-This CM adds the functionality to a CM_ServoX to use camming functions.*)
-FUNCTION_BLOCK CM_Servo_CammingAddon EXTENDS FB_Base IMPLEMENTS ITF_CM_ServoAddOn
-VAR_OUTPUT
-	q_bCamInSync						: BOOL;												// CAM IN in sync > axis is coupled and cam is queued
-END_VAR
-VAR
-	s_itfMaster							: ITF_CM_Encoder;
-	s_itfAxis							: ITF_CM_Encoder;
-	
-	{attribute 'tc_no_symbol'}            
-	s_fbCamIn							: MC_CamIn_V2;
-	{attribute 'tc_no_symbol'}            
-	s_stCamInScaling 					: ST_CamScalingData;
-	{attribute 'tc_no_symbol'}            
- 	s_stCamInOptions 					: ST_CamInOptions_V2;
-                                          
-	{attribute 'tc_no_symbol'}            
-	s_fbCamScale						: MC_CamScaling_V2;
-	{attribute 'tc_no_symbol'}            
-	s_stCamScaleScaling 				: ST_CamScalingData;
-	{attribute 'tc_no_symbol'}            
-	s_stCamScaleOptions 				: ST_CamScalingOptions_V2;
-END_VAR
+- [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
+- [Outputs](#outputs)
+- [Methods](#methods)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class CM_Servo_CammingAddon {
+        +FB_init()
+        +m_CamIn()
+        +m_CamScale()
+        +m_Main()
+        +p_itfAxis
+        +q_bCamInSync : BOOL
+    }
+
+    class FB_Base {
+    }
+
+    CM_Servo_CammingAddon --|> FB_Base : extends
+
+    class ITF_CM_ServoAddOn {
+        <<interface>>
+    }
+
+    CM_Servo_CammingAddon ..|> ITF_CM_ServoAddOn : implements
 ```
 
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| CM_Servo_CammingAddon | FB_init | Method | Module initialization, set initial data, set interface connection to base CM. |
+| CM_Servo_CammingAddon | m_CamIn | Method | Activates a master-slave coupling (by a cam-table coupling). Uses the Beckhoff library function MC_CamIn_V2  Returns TRUE if cam-coupling was succesful |
+| CM_Servo_CammingAddon | m_CamScale | Method | Set new scale and/or offset for an active coupling by cam-table. Uses the Beckhoff library function MC_CamScaling_V2  Returns TRUE if scale adjustment was succesful |
+| CM_Servo_CammingAddon | m_Main | Method | Main method of the AddOn Control Module |
+| CM_Servo_CammingAddon | p_itfAxis | Property |  |
+
+## Relationships
+
+### Inheritance/Extension
+
+- Extends: `FB_Base`
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_bCamInSync` | `BOOL` | `` | CAM IN in sync > axis is coupled and cam is queued |
+| `q_bCamInSync` |`BOOL`| `` | CAM IN in sync &gt; axis is coupled and cam is queued |
 
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfMaster` | `ITF_CM_Encoder` | `` |  |
-| `s_itfAxis` | `ITF_CM_Encoder` | `` |  |
-| `s_fbCamIn` | `MC_CamIn_V2` | `` |  |
-| `s_stCamInScaling` | `ST_CamScalingData` | `` |  |
-| `s_stCamInOptions` | `ST_CamInOptions_V2` | `` |  |
-| `s_fbCamScale` | `MC_CamScaling_V2` | `` |  |
-| `s_stCamScaleScaling` | `ST_CamScalingData` | `` |  |
-| `s_stCamScaleOptions` | `ST_CamScalingOptions_V2` | `` |  |
 
 ## Methods
 
-| Name | Returns |
-| ---- | ------- |
-| `_m_CallMCFunctions` | `` |
-| `FB_init` | `BOOL` |
-| `m_CamIn` | `` |
-| `m_CamScale` | `` |
-| `m_Main` | `` |
+<details>
+<summary><strong>FB_init</strong> → BOOL</summary>
 
-## Properties
+Module initialization, set initial data, set interface connection to base CM.
 
-| Name | Type |
-| ---- | ---- |
-| `p_itfAxis` | `GBL.ITF_CM_Encoder_Base` |
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `bInitRetains` | `BOOL` | INPUT |  |
+| `bInCopyCode` | `BOOL` | INPUT |  |
+| `i_itfCM_Encoder` | `ITF_CM_Encoder` | INPUT |  |
+
+#### Returns
+**BOOL**
+
+</details>
+
+<details>
+<summary><strong>m_CamIn</strong></summary>
+
+Activates a master-slave coupling (by a cam-table coupling).
+Uses the Beckhoff library function MC_CamIn_V2 
+Returns TRUE if cam-coupling was succesful
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_bCmdReset` | `BOOL` | INPUT |  |
+| `i_fMasterOffset` | `LREAL` | INPUT |  |
+| `i_fSlaveOffset` | `LREAL` | INPUT |  |
+| `i_fMasterScale` | `LREAL` | INPUT |  |
+| `i_fSlaveScale` | `LREAL` | INPUT |  |
+| `i_bMasterOffsetIsRelative` | `BOOL` | INPUT |  |
+| `i_bSlaveOffsetIsRelative` | `BOOL` | INPUT |  |
+| `i_nCamTableId` | `UINT` | INPUT |  |
+| `i_fMasterActivationPos` | `LREAL` | INPUT |  |
+| `i_mcCamOperationMode` | `MC_CamOperationMode` | INPUT |  |
+| `i_InterpolationType` | `MC_InterpolationType` | INPUT |  |
+| `i_nReferenceCamTableID` | `UINT` | INPUT |  |
+| `i_mcCamActivationMode` | `MC_CamActivationMode` | INPUT |  |
+| `i_mcMasterScalingMode` | `MC_CamScalingMode` | INPUT |  |
+| `i_mcSlaveScalingMode` | `MC_CamScalingMode` | INPUT |  |
+| `i_itfMaster` | `ITF_CM_Encoder` | INPUT |  |
+
+</details>
+
+<details>
+<summary><strong>m_CamScale</strong></summary>
+
+Set new scale and/or offset for an active coupling by cam-table.
+Uses the Beckhoff library function MC_CamScaling_V2 
+Returns TRUE if scale adjustment was succesful
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_bCmdReset` | `BOOL` | INPUT |  |
+| `i_fSlaveOffset` | `LREAL` | INPUT |  |
+| `i_fMasterOffset` | `LREAL` | INPUT |  |
+| `i_fSlaveScale` | `LREAL` | INPUT |  |
+| `i_fMasterScale` | `LREAL` | INPUT |  |
+| `i_bMasterOffsetIsRelative` | `BOOL` | INPUT |  |
+| `i_bSlaveOffsetIsRelative` | `BOOL` | INPUT |  |
+| `i_nCamTableId` | `UINT` | INPUT |  |
+| `i_fMasterActivationPos` | `LREAL` | INPUT |  |
+| `i_mcCamActivationMode` | `MC_CamActivationMode` | INPUT |  |
+| `i_mcMasterScalingMode` | `MC_CamScalingMode` | INPUT |  |
+| `i_mcSlaveScalingMode` | `MC_CamScalingMode` | INPUT |  |
+
+</details>
+
+<details>
+<summary><strong>m_Main</strong></summary>
+
+Main method of the AddOn Control Module
+
+</details>
+

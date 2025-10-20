@@ -1,80 +1,49 @@
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/Calc Math/F_CalcQuadraticEquation.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Calc%20Math/F_CalcQuadraticEquation.TcPOU)
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
 
 # F_CalcQuadraticEquation (FUNCTION)
+
+[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+
+Source: [GBL/POUs/5_Auxiliary/Calc Math/F_CalcQuadraticEquation.TcPOU](GBL/POUs/5_Auxiliary/Calc%20Math/F_CalcQuadraticEquation.TcPOU)
+
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
 
 ## Class Diagram
 
 ```mermaid
 classDiagram
     class F_CalcQuadraticEquation {
-        +i_fa
-        +i_fb
-        +i_fc
-        +q_stx
-        +q_stx2
+        +i_fa : LREAL
+        +i_fb : LREAL
+        +i_fc : LREAL
+        +q_stx : ST_ComplexValue
+        +q_stx2 : ST_ComplexValue
     }
 ```
 
-## Total Members Overview
 
-| Name | Type | Member Type | Description |
-| ---- | ---- | ----------- | ----------- |
-| `i_fa` |`LREAL`| Input |  |
-| `i_fb` |`LREAL`| Input |  |
-| `i_fc` |`LREAL`| Input |  |
-| `q_stx` |`ST_ComplexValue`| Output |  |
-| `q_stx2` |`ST_ComplexValue`| Output |  |
-
-## Description
-
-Solves x from formula ax2 + bx + c = 0. 
-See https://en.wikipedia.org/wiki/Quadratic_equation
-
-## Declaration
-
-```st
-(* Solves x from formula ax2 + bx + c = 0. 
-See https://en.wikipedia.org/wiki/Quadratic_equation *)
-FUNCTION F_CalcQuadraticEquation
-VAR_INPUT
-	i_fa	: LREAL;
-	i_fb	: LREAL;
-	i_fc	: LREAL;
-END_VAR
-VAR_OUTPUT
-	q_stx	: ST_ComplexValue;
-	q_stx2	: ST_ComplexValue;
-END_VAR
-VAR
-	s_fa		: LREAL;
-	s_fb		: LREAL;
-	s_fc		: LREAL;
-	s_fdisc		: LREAL;
-END_VAR
-```
 
 ## Inputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_fa` | `LREAL` | `` |  |
-| `i_fb` | `LREAL` | `` |  |
-| `i_fc` | `LREAL` | `` |  |
+| `i_fa` |`LREAL`| `` |  |
+| `i_fb` |`LREAL`| `` |  |
+| `i_fc` |`LREAL`| `` |  |
 
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_stx` | [ST_ComplexValue](ST_ComplexValue-%28DUT%29-GBL) | `` |  |
-| `q_stx2` | [ST_ComplexValue](ST_ComplexValue-%28DUT%29-GBL) | `` |  |
+| `q_stx` |[ST_ComplexValue](ST_ComplexValue-%28DUT%29-GBL)| `` |  |
+| `q_stx2` |[ST_ComplexValue](ST_ComplexValue-%28DUT%29-GBL)| `` |  |
 
-## Locals
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_fa` | `LREAL` | `` |  |
-| `s_fb` | `LREAL` | `` |  |
-| `s_fc` | `LREAL` | `` |  |
-| `s_fdisc` | `LREAL` | `` |  |

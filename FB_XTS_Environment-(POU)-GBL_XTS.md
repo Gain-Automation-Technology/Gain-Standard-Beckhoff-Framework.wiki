@@ -1,114 +1,127 @@
-[Home](Home) · [POUs](POUs) · [GBL_XTS](GBL_XTS-library)
 
-Source: [GBL_XTS/POUs/5_Auxiliary/XTS/XTS_Environment/FB_XTS_Environment.TcPOU](https://github.com/Gain-Automation-Technology/GBL_XTS/blob/main/GBL_XTS/POUs/5_Auxiliary/XTS/XTS_Environment/FB_XTS_Environment.TcPOU)
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL_XTS Library</a>
+</div>
 
 # FB_XTS_Environment (FUNCTION_BLOCK)
 
-## Declaration
+[Home](Home) · [POUs](POUs) · [GBL_XTS](GBL_XTS-library)
 
-```st
-FUNCTION_BLOCK FB_XTS_Environment EXTENDS FB_Base
-VAR_INPUT
-	i_bReqEnable					: BOOL := FALSE;			// Request to enable the module. When not enabled then all actions and alarms are disabled.
-	i_bReqReset						: BOOL;						// Request reset of all alarms.
-	i_itfAlarmCollector_Parent		: ITF_AlarmCollector_Connector;	// Interface of the parent alarm collector
-	i_stConfig						: ST_FB_XTS_Environment_Config;	// Reference to configuration/settings of CM_Encoder 
-END_VAR
-VAR_OUTPUT
-	// Alarm control
-	q_stStaAlarms_CollectedAction	: ST_AlarmCollector_ActionStates;	// Collected state of alarm handlers and child alarm collectors
-END_VAR
-VAR
+Source: [GBL_XTS/POUs/5_Auxiliary/XTS/XTS_Environment/FB_XTS_Environment.TcPOU](GBL_XTS/POUs/5_Auxiliary/XTS/XTS_Environment/FB_XTS_Environment.TcPOU)
 
-	// Alarm control
-	s_fbAlarmCollector							: FB_AlarmCollector;	
-	s_fbAlmMoverDetectionFailed 				: FB_AlarmHandler;
-	s_fbAlmNotAllMoverPositionsValid	 		: FB_AlarmHandler;
-	s_fbAlmExpectedAndDetectedMoversNotEqual 	: FB_AlarmHandler;
-	s_fbAlmDCLinkVoltageNotOk				 	: FB_AlarmHandler;
-	s_fbAlmDriveStatus						 	: FB_AlarmHandler;
+## Contents
 
-	// FB' s
-	s_fbXTSEnvironment						: FB_TcIoXtsEnvironment; // Needed for XTS Processing Unit - XTS diag and visu
-		
-	// Information XTS
-	s_arrDCLinkVoltageModule	: 	ARRAY[0..s_nMaxNrOfModules] OF UINT;	// actual DC link voltage of XTS module from COE update
-	s_arrAux24VoltageModule		: 	ARRAY[0..s_nMaxNrOfModules] OF UINT;	// actual aux 24 voltage of XTS module from COE update
-	s_arrDeviceInfoModule		: 	ARRAY[0..s_nMaxNrOfModules] OF UDINT;	// device info of XTS module from COE update
-	s_arrDiagDataModule			: 	ARRAY[0..s_nMaxNrOfModules] OF ST_AT2xxxDiagData;		// device info of XTS module from COE update
-	
-	// Local variables
-	s_bStaError  		: BOOL;
-	s_bEnvironmentReady	: BOOL;
-	s_nNrOfModules 		: DINT;
-	
-	s_fTrackLenght	: LREAL;
-	s_nModuleLoop	: UINT;
-	s_bPowerOK		: BOOL;
-	s_bIsInitialized : BOOL;
-	s_bStaAllPositionsValid : BOOL;
-END_VAR
-VAR CONSTANT
-	s_nMaxNrOfModules : DINT := 100;
-END_VAR
+- [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [Methods](#methods)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class FB_XTS_Environment {
+        +m_DetectAllPositionsMovers()
+        +m_Main()
+        +m_MoverIdDetection()
+        +m_Utilities()
+        +p_bEnvironmentReady
+        +p_bStaIsInitialized
+        +p_fStaTrackLenght
+        +p_itfSourceInfo
+        +i_bReqEnable : BOOL
+        +i_bReqReset : BOOL
+        +i_itfAlarmCollector_Parent : ITF_AlarmCollector_Connector
+        +i_stConfig : ST_FB_XTS_Environment_Config
+        +q_stStaAlarms_CollectedAction : ST_AlarmCollector_ActionStates
+    }
+
+    class FB_Base {
+    }
+
+    FB_XTS_Environment --|> FB_Base : extends
 ```
 
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_XTS_Environment | m_DetectAllPositionsMovers | Method | When not all movers valid trigger redetection do search all movers again |
+| FB_XTS_Environment | m_Main | Method | Main method of the FB |
+| FB_XTS_Environment | m_MoverIdDetection | Method | Mover id detection |
+| FB_XTS_Environment | m_Utilities | Method | Utilities |
+| FB_XTS_Environment | p_bEnvironmentReady | Property |  |
+| FB_XTS_Environment | p_bStaIsInitialized | Property |  |
+| FB_XTS_Environment | p_fStaTrackLenght | Property |  |
+| FB_XTS_Environment | p_itfSourceInfo | Property |  |
+
+## Relationships
+
+### Inheritance/Extension
+
+- Extends: `FB_Base`
 ## Inputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_bReqEnable` | `BOOL` | `FALSE` | Request to enable the module. When not enabled then all actions and alarms are disabled. |
-| `i_bReqReset` | `BOOL` | `` | Request reset of all alarms. |
-| `i_itfAlarmCollector_Parent` | `ITF_AlarmCollector_Connector` | `` | Interface of the parent alarm collector |
-| `i_stConfig` | [ST_FB_XTS_Environment_Config](ST_FB_XTS_Environment_Config-%28DUT%29-GBL_XTS) | `` | Reference to configuration/settings of CM_Encoder |
+| `i_bReqEnable` |`BOOL`| `FALSE` | Request to enable the module. When not enabled then all actions and alarms are disabled. |
+| `i_bReqReset` |`BOOL`| `` | Request reset of all alarms. |
+| `i_itfAlarmCollector_Parent` |`ITF_AlarmCollector_Connector`| `` | Interface of the parent alarm collector |
+| `i_stConfig` |[ST_FB_XTS_Environment_Config](ST_FB_XTS_Environment_Config-%28DUT%29-GBL_XTS)| `` | Reference to configuration/settings of CM_Encoder |
 
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_stStaAlarms_CollectedAction` | `ST_AlarmCollector_ActionStates` | `` | Collected state of alarm handlers and child alarm collectors |
+| `q_stStaAlarms_CollectedAction` |`ST_AlarmCollector_ActionStates`| `` | Collected state of alarm handlers and child alarm collectors |
 
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_fbAlarmCollector` | `FB_AlarmCollector` | `` | Alarm control |
-| `s_fbAlmMoverDetectionFailed` | `FB_AlarmHandler` | `` |  |
-| `s_fbAlmNotAllMoverPositionsValid` | `FB_AlarmHandler` | `` |  |
-| `s_fbAlmExpectedAndDetectedMoversNotEqual` | `FB_AlarmHandler` | `` |  |
-| `s_fbAlmDCLinkVoltageNotOk` | `FB_AlarmHandler` | `` |  |
-| `s_fbAlmDriveStatus` | `FB_AlarmHandler` | `` |  |
-| `s_fbXTSEnvironment` | `FB_TcIoXtsEnvironment` | `` | Needed for XTS Processing Unit - XTS diag and visu |
-| `s_arrDCLinkVoltageModule` | `ARRAY[0..s_nMaxNrOfModules] OF UINT` | `` | actual DC link voltage of XTS module from COE update |
-| `s_arrAux24VoltageModule` | `ARRAY[0..s_nMaxNrOfModules] OF UINT` | `` | actual aux 24 voltage of XTS module from COE update |
-| `s_arrDeviceInfoModule` | `ARRAY[0..s_nMaxNrOfModules] OF UDINT` | `` | device info of XTS module from COE update |
-| `s_arrDiagDataModule` | `ARRAY[0..s_nMaxNrOfModules] OF ST_AT2xxxDiagData` | `` | device info of XTS module from COE update |
-| `s_bStaError` | `BOOL` | `` | Local variables |
-| `s_bEnvironmentReady` | `BOOL` | `` |  |
-| `s_nNrOfModules` | `DINT` | `` |  |
-| `s_fTrackLenght` | `LREAL` | `` |  |
-| `s_nModuleLoop` | `UINT` | `` |  |
-| `s_bPowerOK` | `BOOL` | `` |  |
-| `s_bIsInitialized` | `BOOL` | `` |  |
-| `s_bStaAllPositionsValid` | `BOOL` | `` |  |
-| `s_nMaxNrOfModules` | `DINT` | `100` |  |
 
 ## Methods
 
-| Name | Returns |
-| ---- | ------- |
-| `_m_Alarms` | `` |
-| `_m_Init` | `` |
-| `m_DetectAllPositionsMovers` | `BOOL` |
-| `m_Main` | `` |
-| `m_MoverIdDetection` | `BOOL` |
-| `m_Utilities` | `` |
+<details>
+<summary><strong>m_DetectAllPositionsMovers</strong> → BOOL</summary>
 
-## Properties
+When not all movers valid trigger redetection do search all movers again
 
-| Name | Type |
-| ---- | ---- |
-| `p_bEnvironmentReady` | `= 'call'}` |
-| `p_bStaIsInitialized` | `` |
-| `p_fStaTrackLenght` | `= 'call'}` |
-| `p_itfSourceInfo` | `` |
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_bCmdExecute` | `BOOL` | INPUT |  |
+
+#### Returns
+**BOOL**
+
+</details>
+
+<details>
+<summary><strong>m_Main</strong></summary>
+
+Main method of the FB
+
+</details>
+
+<details>
+<summary><strong>m_MoverIdDetection</strong> → BOOL</summary>
+
+Mover id detection
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_bCmdExecute` | `BOOL` | INPUT |  |
+
+#### Returns
+**BOOL**
+
+</details>
+
+<details>
+<summary><strong>m_Utilities</strong></summary>
+
+Utilities
+
+</details>
+

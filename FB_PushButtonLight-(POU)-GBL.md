@@ -1,92 +1,90 @@
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/IO/PushButtonLight/FB_PushButtonLight.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/IO/PushButtonLight/FB_PushButtonLight.TcPOU)
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
 
 # FB_PushButtonLight (FUNCTION_BLOCK)
 
-## Description
+[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-This functionblock reads a pushbutton containing a light.
-The Function reads the input of the pushbutton. It can also invert and/or add time delays to the digital input.
-Additionally, it can turn the light on/off or flash the light (ST_PushButtonLight_Config).
+Source: [GBL/POUs/5_Auxiliary/IO/PushButtonLight/FB_PushButtonLight.TcPOU](GBL/POUs/5_Auxiliary/IO/PushButtonLight/FB_PushButtonLight.TcPOU)
 
-## Declaration
+## Contents
 
-```st
-(* This functionblock reads a pushbutton containing a light.
+- [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [Methods](#methods)
 
-The Function reads the input of the pushbutton. It can also invert and/or add time delays to the digital input.
-Additionally, it can turn the light on/off or flash the light (ST_PushButtonLight_Config). *)
-FUNCTION_BLOCK FB_PushButtonLight EXTENDS FB_BaseExt IMPLEMENTS ITF_PushButtonLight
-VAR_INPUT
-	i_bReqLightOn						: BOOL;							// Request light on 
-	i_bReqFlashLight					: BOOL;							// Request to flash light 
-END_VAR
-VAR_OUTPUT
-	q_bStaInput							: BOOL;							// Filtered value input (can be inverted) 	
-	q_bStaInputRaw						: BOOL;							// Raw value input (can be inverted), without filtering
-	q_bStaInputOsr						: BOOL;							// one shot rising edge value input 
-	q_bStaInputOsf						: BOOL;							// one shot falling edge value input 
-	q_bStaInputRawOsr					: BOOL;							// one shot rising edge raw value input, without filtering
-	q_bStaInputRawOsf					: BOOL;							// one shot falling edge raw value input, without filtering
-END_VAR
+## Class Diagram
 
-VAR
-// Config
-	s_itfConfig							: ITF_PushButtonLight_Config := s_fbConfig;	// Configuration struct as an interface
-	{attribute 'hide'}
-	s_fbConfig							: FB_PushButtonLight_Config;
+```mermaid
+classDiagram
+    class FB_PushButtonLight {
+        +m_Main()
+        +p_itfConfig
+        +p_sInstancePath : FB_Base
+        +i_bReqLightOn : BOOL
+        +i_bReqFlashLight : BOOL
+        +q_bStaInput : BOOL
+        +q_bStaInputRaw : BOOL
+        +q_bStaInputOsr : BOOL
+        +q_bStaInputOsf : BOOL
+        +q_bStaInputRawOsr : BOOL
+        +q_bStaInputRawOsf : BOOL
+    }
 
-// Statistics
-	s_itfStatistics						: ITF_CM_Base_Statistics := s_fbStatistics;
-	{attribute 'hide'}
-	s_fbStatistics						: FB_CM_Base_Statistics;
-	
-// Devices
-	s_fbPushButton						: FB_DigitalInput; 				// Input Pushbutton
-	s_fbLight							: FB_Light; 					// Output light
-END_VAR
+    class FB_BaseExt {
+    }
+
+    FB_PushButtonLight --|> FB_BaseExt : extends
+
+    class ITF_PushButtonLight {
+        <<interface>>
+    }
+
+    FB_PushButtonLight ..|> ITF_PushButtonLight : implements
 ```
 
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_PushButtonLight | m_Main | Method | Main method of the FB |
+| FB_PushButtonLight | p_itfConfig | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
+
+## Relationships
+
+### Inheritance/Extension
+
+- Extends: [FB_BaseExt](FB_BaseExt-%28POU%29-GBL)
 ## Inputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_bReqLightOn` | `BOOL` | `` | Request light on |
-| `i_bReqFlashLight` | `BOOL` | `` | Request to flash light |
+| `i_bReqLightOn` |`BOOL`| `` | Request light on |
+| `i_bReqFlashLight` |`BOOL`| `` | Request to flash light |
 
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_bStaInput` | `BOOL` | `` | Filtered value input (can be inverted) |
-| `q_bStaInputRaw` | `BOOL` | `` | Raw value input (can be inverted), without filtering |
-| `q_bStaInputOsr` | `BOOL` | `` | one shot rising edge value input |
-| `q_bStaInputOsf` | `BOOL` | `` | one shot falling edge value input |
-| `q_bStaInputRawOsr` | `BOOL` | `` | one shot rising edge raw value input, without filtering |
-| `q_bStaInputRawOsf` | `BOOL` | `` | one shot falling edge raw value input, without filtering |
+| `q_bStaInput` |`BOOL`| `` | Filtered value input (can be inverted) |
+| `q_bStaInputRaw` |`BOOL`| `` | Raw value input (can be inverted), without filtering |
+| `q_bStaInputOsr` |`BOOL`| `` | one shot rising edge value input |
+| `q_bStaInputOsf` |`BOOL`| `` | one shot falling edge value input |
+| `q_bStaInputRawOsr` |`BOOL`| `` | one shot rising edge raw value input, without filtering |
+| `q_bStaInputRawOsf` |`BOOL`| `` | one shot falling edge raw value input, without filtering |
 
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfConfig` | `ITF_PushButtonLight_Config` | `s_fbConfig` | Configuration struct as an interface |
-| `s_fbConfig` | `FB_PushButtonLight_Config` | `` |  |
-| `s_itfStatistics` | `ITF_CM_Base_Statistics` | `s_fbStatistics` | Statistics |
-| `s_fbStatistics` | `FB_CM_Base_Statistics` | `` |  |
-| `s_fbPushButton` | `FB_DigitalInput` | `` | Input Pushbutton |
-| `s_fbLight` | `FB_Light` | `` | Output light |
 
 ## Methods
 
-| Name | Returns |
-| ---- | ------- |
-| `_m_InitInterfaces` | `BOOL;` |
-| `_m_Inputs` | `` |
-| `m_Main` | `` |
+<details>
+<summary><strong>m_Main</strong></summary>
 
-## Properties
+Main method of the FB
 
-| Name | Type |
-| ---- | ---- |
-| `p_itfConfig` | `` |
+</details>
+

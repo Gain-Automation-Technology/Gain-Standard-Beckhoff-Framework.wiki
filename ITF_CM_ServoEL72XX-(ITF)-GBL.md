@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoEL72xx/_DUTs/ITF_CM_ServoEL72XX.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_ServoEL72xx/_DUTs/ITF_CM_ServoEL72XX.TcIO)
+Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoEL72xx/_DUTs/ITF_CM_ServoEL72XX.TcIO](GBL/POUs/4_Control_Modules/Motion/CM_ServoEL72xx/_DUTs/ITF_CM_ServoEL72XX.TcIO)
 
 ## Contents
 

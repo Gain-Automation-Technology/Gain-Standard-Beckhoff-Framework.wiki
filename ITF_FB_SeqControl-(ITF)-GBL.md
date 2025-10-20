@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/Sequence/_DUTs/ITF_FB_SeqControl.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Sequence/_DUTs/ITF_FB_SeqControl.TcIO)
+Source: [GBL/POUs/5_Auxiliary/Sequence/_DUTs/ITF_FB_SeqControl.TcIO](GBL/POUs/5_Auxiliary/Sequence/_DUTs/ITF_FB_SeqControl.TcIO)
 
 ## Contents
 

@@ -1,57 +1,72 @@
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/Sequence/FB_SeqTimer.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Sequence/FB_SeqTimer.TcPOU)
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
 
 # FB_SeqTimer (FUNCTION_BLOCK)
 
-## Description
+[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-The FunctionBlock FB_SeqTimer is used as a timer that keeps track of the time a step is active.
-As an input the FB receives the current sequencer state.
-As an output the FB gives the active step time and a boolean whether the step is active for the first time.
+Source: [GBL/POUs/5_Auxiliary/Sequence/FB_SeqTimer.TcPOU](GBL/POUs/5_Auxiliary/Sequence/FB_SeqTimer.TcPOU)
 
-## Declaration
+## Contents
 
-```st
-(* The FunctionBlock FB_SeqTimer is used as a timer that keeps track of the time a step is active.
-As an input the FB receives the current sequencer state.
-As an output the FB gives the active step time and a boolean whether the step is active for the first time. *)
-FUNCTION_BLOCK FB_SeqTimer EXTENDS FB_Base
-VAR_INPUT
-	i_nSeq		: INT;		// Current Sequencer state 
-END_VAR
-VAR_OUTPUT
-	q_tmStepTime: TIME;		// Step active time 
-	q_bEntry	: BOOL;		// 1st time step active (Entry) 
-END_VAR
-VAR
-	s_nOldSeq	: INT := -1;
-	s_tonSeq	: TON;
-END_VAR
+- [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [Methods](#methods)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class FB_SeqTimer {
+        +m_Main()
+        +p_sInstancePath : FB_Base
+        +i_nSeq : INT
+        +q_tmStepTime : TIME
+        +q_bEntry : BOOL
+    }
+
+    class FB_Base {
+    }
+
+    FB_SeqTimer --|> FB_Base : extends
 ```
 
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_SeqTimer | m_Main | Method | Main method of the FB. |
+| FB_Base | p_sInstancePath | Property |  |
+
+## Relationships
+
+### Inheritance/Extension
+
+- Extends: [FB_Base](FB_Base-%28POU%29-GBL)
 ## Inputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_nSeq` | `INT` | `` | Current Sequencer state |
+| `i_nSeq` |`INT`| `` | Current Sequencer state |
 
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_tmStepTime` | `TIME` | `` | Step active time |
-| `q_bEntry` | `BOOL` | `` | 1st time step active (Entry) |
+| `q_tmStepTime` |`TIME`| `` | Step active time |
+| `q_bEntry` |`BOOL`| `` | 1st time step active (Entry) |
 
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_nOldSeq` | `INT` | `-1` |  |
-| `s_tonSeq` | `TON` | `` |  |
 
 ## Methods
 
-| Name | Returns |
-| ---- | ------- |
-| `m_Main` | `` |
+<details>
+<summary><strong>m_Main</strong></summary>
+
+Main method of the FB.
+
+</details>
+

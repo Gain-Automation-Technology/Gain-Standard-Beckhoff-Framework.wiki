@@ -1,93 +1,139 @@
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/Sequence/FB_SeqControl.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Sequence/FB_SeqControl.TcPOU)
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
 
 # FB_SeqControl (FUNCTION_BLOCK)
 
-## Description
+[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-The FunctionBlock FB_SeqControl is used for controlling sequencers.
-As input the FB takes whether to (re)start the sequencer, the actual step and the name of the actual step.
-As output the FB gives a BOOL for when a sequencer is entering a step, exiting a step and a TIME with the time the step was active.
+Source: [GBL/POUs/5_Auxiliary/Sequence/FB_SeqControl.TcPOU](GBL/POUs/5_Auxiliary/Sequence/FB_SeqControl.TcPOU)
 
-## Declaration
+## Contents
 
-```st
-(* The FunctionBlock FB_SeqControl is used for controlling sequencers.
-As input the FB takes whether to (re)start the sequencer, the actual step and the name of the actual step.
-As output the FB gives a BOOL for when a sequencer is entering a step, exiting a step and a TIME with the time the step was active. *)
-FUNCTION_BLOCK FB_SeqControl EXTENDS FB_Base IMPLEMENTS ITF_FB_SeqControl
-VAR_INPUT
-	i_bReqStart 			: BOOL;		// Request go to start step at rising edge
-	i_rnActSeqStep 			: REFERENCE TO INT;
-	i_sActSeqStep			: STRING;	// String value of requested step, only used for stephistory. Use {attribute 'to_string'} by ENUM of sequencesteps
-END_VAR
-VAR_OUTPUT
-END_VAR
-VAR 
-	s_nPrevSeqStep 			: INT;
-	s_bReqStart_Done		: BOOL;
-	s_bStaEntry				: BOOL;
-	s_sActLogStep			: T_MaxString;
-	s_sPrevLogStep			: T_MaxString;
-	s_nPrevLogStep			: INT;
-	s_tmPrevLogStepTime		: TIME;
-	s_nActLogStep			: INT;
-	s_bForceLogging			: BOOL;
-	s_bRestart				: BOOL;
-	s_tonSeqTimer			: TON;
-	s_asSeqStepHistory		: ARRAY[1..c_nSizeOfStepHistory_Index] OF T_MaxString; // Step history; Index 1 is most current step, Index 10 is oldest step.
-END_VAR
-VAR CONSTANT
-	c_nSizeOfStepHistory_Index	: INT := 10;
-END_VAR
+- [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
+- [Inputs](#inputs)
+- [Methods](#methods)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class FB_SeqControl {
+        +m_getResult()
+        +m_Main()
+        +m_ReqStep()
+        +m_Update()
+        +p_bStaEntry
+        +p_bStaError
+        +p_bStaReady
+        +p_nActStep
+        +p_rstaHistory
+        +p_sActStep
+        +p_tmStepTime
+        +p_sInstancePath : FB_Base
+        +i_bReqStart : BOOL
+        +i_rnActSeqStep : REFERENCE TO INT
+        +i_sActSeqStep : STRING
+    }
+
+    class FB_Base {
+    }
+
+    FB_SeqControl --|> FB_Base : extends
+
+    class ITF_FB_SeqControl {
+        <<interface>>
+    }
+
+    FB_SeqControl ..|> ITF_FB_SeqControl : implements
 ```
 
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_SeqControl | m_getResult | Method | Update the sequencer and get an interface to the sequencer Call this method after te CASE structure The interface can be uses as result of a procedure call |
+| FB_SeqControl | m_Main | Method | Main method of the FB. |
+| FB_SeqControl | m_ReqStep | Method | Method for changing actual step to requested step. |
+| FB_SeqControl | m_Update | Method | Update the logger Call this method after te CASE structure |
+| FB_SeqControl | p_bStaEntry | Property |  |
+| FB_SeqControl | p_bStaError | Property |  |
+| FB_SeqControl | p_bStaReady | Property |  |
+| FB_SeqControl | p_nActStep | Property |  |
+| FB_SeqControl | p_rstaHistory | Property |  |
+| FB_SeqControl | p_sActStep | Property |  |
+| FB_SeqControl | p_tmStepTime | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
+
+## Relationships
+
+### Inheritance/Extension
+
+- Extends: [FB_Base](FB_Base-%28POU%29-GBL)
 ## Inputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_bReqStart` | `BOOL` | `` | Request go to start step at rising edge |
-| `i_rnActSeqStep` | `REFERENCE TO INT` | `` |  |
-| `i_sActSeqStep` | `STRING` | `` | String value of requested step, only used for stephistory. Use {attribute 'to_string'} by ENUM of sequencesteps |
+| `i_bReqStart` |`BOOL`| `` | Request go to start step at rising edge |
+| `i_rnActSeqStep` |`REFERENCE TO INT`| `` |  |
+| `i_sActSeqStep` |`STRING`| `` | String value of requested step, only used for stephistory. Use {attribute &#39;to_string&#39;} by ENUM of sequencesteps |
 
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_nPrevSeqStep` | `INT` | `` |  |
-| `s_bReqStart_Done` | `BOOL` | `` |  |
-| `s_bStaEntry` | `BOOL` | `` |  |
-| `s_sActLogStep` | `T_MaxString` | `` |  |
-| `s_sPrevLogStep` | `T_MaxString` | `` |  |
-| `s_nPrevLogStep` | `INT` | `` |  |
-| `s_tmPrevLogStepTime` | `TIME` | `` |  |
-| `s_nActLogStep` | `INT` | `` |  |
-| `s_bForceLogging` | `BOOL` | `` |  |
-| `s_bRestart` | `BOOL` | `` |  |
-| `s_tonSeqTimer` | `TON` | `` |  |
-| `s_asSeqStepHistory` | `ARRAY[1..c_nSizeOfStepHistory_Index] OF T_MaxString` | `` | Step history; Index 1 is most current step, Index 10 is oldest step. |
-| `c_nSizeOfStepHistory_Index` | `INT` | `10` |  |
 
 ## Methods
 
-| Name | Returns |
-| ---- | ------- |
-| `_m_LoggingToLocalArray` | `` |
-| `_m_LoggingToLogger` | `` |
-| `m_getResult` | `ITF_FB_SeqControl` |
-| `m_Main` | `` |
-| `m_ReqStep` | `` |
-| `m_Update` | `` |
+<details>
+<summary><strong>m_getResult</strong> → ITF_FB_SeqControl</summary>
 
-## Properties
+Update the sequencer and get an interface to the sequencer
+Call this method after te CASE structure
+The interface can be uses as result of a procedure call
 
-| Name | Type |
-| ---- | ---- |
-| `p_bStaEntry` | `` |
-| `p_bStaError` | `` |
-| `p_bStaReady` | `` |
-| `p_nActStep` | `` |
-| `p_rstaHistory` | `` |
-| `p_sActStep` | `` |
-| `p_tmStepTime` | `` |
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_sActSeqStep` | `STRING` | INPUT |  |
+| `i_bDisableLogger` | `BOOL` | INPUT |  |
+
+#### Returns
+**ITF_FB_SeqControl**
+
+</details>
+
+<details>
+<summary><strong>m_Main</strong></summary>
+
+Main method of the FB.
+
+</details>
+
+<details>
+<summary><strong>m_ReqStep</strong></summary>
+
+Method for changing actual step to requested step.
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_nStep` | `INT` | INPUT |  |
+
+</details>
+
+<details>
+<summary><strong>m_Update</strong></summary>
+
+Update the logger
+Call this method after te CASE structure
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_sActSeqStep` | `STRING` | INPUT |  |
+| `i_bDisableLogger` | `BOOL` | INPUT |  |
+
+</details>
+

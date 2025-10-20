@@ -1,140 +1,162 @@
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/CM_MotorVFD_Lenze_i5xx.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/CM_MotorVFD_Lenze_i5xx.TcPOU)
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
 
 # CM_MotorVFD_Lenze_i5xx (FUNCTION_BLOCK)
 
-## Description
+[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-CM_MotorVFD_Lenze_i5xx can be used for motor controlled by Lenze i5xx VFD's (Variable-frequency drive).
-This control module needs as input the configuration (ST_CM_MotorVFD_Lenze_i5x_Config) of the motor controlled by the VFD.
-The control module gives as output whether the motor is ready, moving in reverse, moving forward, is at standstill and the velocity of the motor.
-This control module also gives the possibility to move the motor forwards, in reverse or stop the motor as well as read/write drive parameters and reset/initialize the drive.
+Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/CM_MotorVFD_Lenze_i5xx.TcPOU](GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/CM_MotorVFD_Lenze_i5xx.TcPOU)
 
-## Declaration
+## Contents
 
-```st
-(* CM_MotorVFD_Lenze_i5xx can be used for motor controlled by Lenze i5xx VFD's (Variable-frequency drive).
-This control module needs as input the configuration (ST_CM_MotorVFD_Lenze_i5x_Config) of the motor controlled by the VFD.
-The control module gives as output whether the motor is ready, moving in reverse, moving forward, is at standstill and the velocity of the motor.
-This control module also gives the possibility to move the motor forwards, in reverse or stop the motor as well as read/write drive parameters and reset/initialize the drive.
- *)
-FUNCTION_BLOCK CM_MotorVFD_Lenze_i5xx EXTENDS CM_MotorVFD_Base IMPLEMENTS ITF_CM_MotorVFD_Lenze_i5xx
-VAR
-	// Config
-	s_itfConfig			: ITF_CM_MotorVFD_Lenze_i5xx_Config := s_fbConfig;
-	{attribute 'hide'}
-	s_fbConfig			: FB_CM_MotorVFD_Lenze_i5xx_Config;	// Configuration struct as an function block
-	                                                                                                       
-	// IO var
-	I_stFreqInvToPLC	AT %I* 	: ST_CM_MotorVFD_Lenze_i5xx_Comm_DriveToPlc; 
-	Q_stPLCToFreqInv	AT %Q*	: ST_CM_MotorVFD_Lenze_i5xx_Comm_PlcToDrive;
-	
-	// Communication with drive
-	s_stDeviceState		: ST_EcSlaveState;
-	s_tonCommTimeout	: TON;
-	s_bStaCommOk		: BOOL := FALSE;
-	s_bStaDriveInitDone	: BOOL := FALSE;
-	s_bStaSlaveStateFault		: BOOL;
-	s_nActSlaveStateFault_ID	: UDINT;
-	// Var
-	s_nIndex				: INT;
-	s_fbVelocityScaling		: FB_Scale;
-	// Statusses
-		
+- [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
+- [Methods](#methods)
 
-	s_bStaReady				: BOOL;	// Status bit - Ready (drive ready and (drive)init done);
-	s_bStaDriveError		: BOOL; // Status bit - Error
-	s_bStaDriveWarning		: BOOL; // Status bit - Warning
-	s_bStaDriveReady		: BOOL; // Status bit - DriveReady
-	s_bStaDriveEnabled		: BOOL; // Status bit - Enabled
-	s_bStaQuickStopActive	: BOOL; // Status bit - Quick Stop Active
-	s_bStaSafeTorqueOff		: BOOL; // Status bit - Safe torque off (TRUE is inverter disabled)
-	// Commands
-	s_bCmdEnableDrive		: BOOL;	// Control bit - Enable drive
-	s_bCmdResetDrive		: BOOL; // Control bit - Reset
-	
-	// Statistics
-	s_itfStatistics				: ITF_CM_MotorVFD_Lenze_i5xx_Statistics := s_fbStatistics;
-	{attribute 'hide'}
-	s_fbStatistics				: FB_CM_MotorVFD_Lenze_i5xx_Statistics;
-	
-	// Alarms 
-	s_fbAlmDriveError			: FB_AlarmHandler;
-	s_fbAlmDriveWarning			: FB_AlarmHandler;
-	s_fbAlmCommFault			: FB_AlarmHandler;
-	s_fbAlmSlaveStateFault		: FB_AlarmHandler;
-	s_fbAlmDriveInitFault		: FB_AlarmHandler;
-	s_fbAlmParamReadFault		: FB_AlarmHandler;
-	s_fbAlmParamWriteFault		: FB_AlarmHandler;
-	s_fbAlmParamRangeFault		: FB_AlarmHandler; // Warning
-	s_fbAlmDriveNotReady		: FB_AlarmHandler;
-END_VAR
+## Class Diagram
+
+```mermaid
+classDiagram
+    class CM_MotorVFD_Lenze_i5xx {
+        +m_Jog()
+        +m_ReadParameters()
+        +m_StartFwd()
+        +m_StartRev()
+        +m_WriteParameters()
+        +m_Main() : CM_MotorVFD_Base
+        +m_Stop() : CM_MotorVFD_Base
+        +p_bStaReady
+        +p_itfConfig
+        +p_itfStatistics
+        +p_bStaMovingFwd : CM_MotorVFD_Base
+        +p_bStaMovingRev : CM_MotorVFD_Base
+        +p_bStaRunAtVelocity : CM_MotorVFD_Base
+        +p_bStaStandstill : CM_MotorVFD_Base
+        +p_fStaActSpeed : CM_MotorVFD_Base
+    }
+
+    class CM_MotorVFD_Base {
+    }
+
+    CM_MotorVFD_Lenze_i5xx --|> CM_MotorVFD_Base : extends
+
+    class ITF_CM_MotorVFD_Lenze_i5xx {
+        <<interface>>
+    }
+
+    CM_MotorVFD_Lenze_i5xx ..|> ITF_CM_MotorVFD_Lenze_i5xx : implements
 ```
 
-## Locals
+## Total Members Overview
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfConfig` | `ITF_CM_MotorVFD_Lenze_i5xx_Config` | `s_fbConfig` | Config |
-| `s_fbConfig` | `FB_CM_MotorVFD_Lenze_i5xx_Config` | `` | Configuration struct as an function block |
-| `s_stDeviceState` | `ST_EcSlaveState` | `` | Communication with drive |
-| `s_tonCommTimeout` | `TON` | `` |  |
-| `s_bStaCommOk` | `BOOL` | `FALSE` |  |
-| `s_bStaDriveInitDone` | `BOOL` | `FALSE` |  |
-| `s_bStaSlaveStateFault` | `BOOL` | `` |  |
-| `s_nActSlaveStateFault_ID` | `UDINT` | `` |  |
-| `s_nIndex` | `INT` | `` |  |
-| `s_fbVelocityScaling` | `FB_Scale` | `` |  |
-| `s_bStaReady` | `BOOL` | `` | Status bit - Ready (drive ready and (drive)init done); |
-| `s_bStaDriveError` | `BOOL` | `` | Status bit - Error |
-| `s_bStaDriveWarning` | `BOOL` | `` | Status bit - Warning |
-| `s_bStaDriveReady` | `BOOL` | `` | Status bit - DriveReady |
-| `s_bStaDriveEnabled` | `BOOL` | `` | Status bit - Enabled |
-| `s_bStaQuickStopActive` | `BOOL` | `` | Status bit - Quick Stop Active |
-| `s_bStaSafeTorqueOff` | `BOOL` | `` | Status bit - Safe torque off (TRUE is inverter disabled) |
-| `s_bCmdEnableDrive` | `BOOL` | `` | Control bit - Enable drive |
-| `s_bCmdResetDrive` | `BOOL` | `` | Control bit - Reset |
-| `s_itfStatistics` | `ITF_CM_MotorVFD_Lenze_i5xx_Statistics` | `s_fbStatistics` | Statistics |
-| `s_fbStatistics` | `FB_CM_MotorVFD_Lenze_i5xx_Statistics` | `` |  |
-| `s_fbAlmDriveError` | `FB_AlarmHandler` | `` |  |
-| `s_fbAlmDriveWarning` | `FB_AlarmHandler` | `` |  |
-| `s_fbAlmCommFault` | `FB_AlarmHandler` | `` |  |
-| `s_fbAlmSlaveStateFault` | `FB_AlarmHandler` | `` |  |
-| `s_fbAlmDriveInitFault` | `FB_AlarmHandler` | `` |  |
-| `s_fbAlmParamReadFault` | `FB_AlarmHandler` | `` |  |
-| `s_fbAlmParamWriteFault` | `FB_AlarmHandler` | `` |  |
-| `s_fbAlmParamRangeFault` | `FB_AlarmHandler` | `` | Warning |
-| `s_fbAlmDriveNotReady` | `FB_AlarmHandler` | `` |  |
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| CM_MotorVFD_Lenze_i5xx | m_Jog | Method | Method to jog the motor, should be actively called to keep jogging. Stops immediately when no longer called.  Returns TRUE if motor is running at wanted speed AND in the wanted direction |
+| CM_MotorVFD_Lenze_i5xx | m_ReadParameters | Method | Method to retrieve all configured servicedata parameters from inverter.  Items will be saved in rDrivePar. Returns TRUE if parameters are read. |
+| CM_MotorVFD_Lenze_i5xx | m_StartFwd | Method | Method to move the motor. Call once to start, use M_Halt to stop. Returns TRUE if motor is running at wanted speed AND in the wanted direction (Forward). |
+| CM_MotorVFD_Lenze_i5xx | m_StartRev | Method | Method to, if allowed, reverse the motor. Call once to start, use M_Halt to stop. Returns TRUE if motor is running AT wanted speed AND in the wanted direction (Reverse). |
+| CM_MotorVFD_Lenze_i5xx | m_WriteParameters | Method | Method to Load all configured servicedata parameters to the inverter and give the command to store them.  Items will be retrieved FROM stServiceData.astParameter[x].rLocalPar. Returns TRUE if parameters are written or has failed to write all parameters. |
+| CM_MotorVFD_Lenze_i5xx | p_bStaReady | Property |  |
+| CM_MotorVFD_Lenze_i5xx | p_itfConfig | Property |  |
+| CM_MotorVFD_Lenze_i5xx | p_itfStatistics | Property |  |
+| CM_MotorVFD_Base | m_Main | Method | Main method of the FB |
+| CM_MotorVFD_Base | m_Stop | Method | Method to stop the motor, enables brake and returns true when velocity is zero. Returns TRUE if motorspeed is equal to zero. |
+| CM_MotorVFD_Base | p_bStaMovingFwd | Property |  |
+| CM_MotorVFD_Base | p_bStaMovingRev | Property |  |
+| CM_MotorVFD_Base | p_bStaRunAtVelocity | Property |  |
+| CM_MotorVFD_Base | p_bStaStandstill | Property |  |
+| CM_MotorVFD_Base | p_fStaActSpeed | Property |  |
+
+## Relationships
+
+### Inheritance/Extension
+
+- Extends: [CM_MotorVFD_Base](CM_MotorVFD_Base-%28POU%29-GBL)
 
 ## Methods
 
-| Name | Returns |
-| ---- | ------- |
-| `_m_Alarms` | `` |
-| `_m_DriveInit` | `` |
-| `_m_DriveReset` | `` |
-| `_m_FactoryReset` | `` |
-| `_m_GetComState` | `` |
-| `_m_Init` | `` |
-| `_m_InitInterfaces` | `BOOL;` |
-| `_m_Inputs` | `` |
-| `_m_Logic` | `` |
-| `_m_Outputs` | `` |
-| `_m_SaveParameters` | `` |
-| `_m_SDOread` | `` |
-| `_m_SDOwrite` | `` |
-| `_m_States` | `` |
-| `m_Jog` | `` |
-| `m_ReadParameters` | `` |
-| `m_StartFwd` | `` |
-| `m_StartRev` | `` |
-| `m_WriteParameters` | `` |
+<details>
+<summary><strong>m_Jog</strong></summary>
 
-## Properties
+Method to jog the motor, should be actively called to keep jogging.
+Stops immediately when no longer called. 
+Returns TRUE if motor is running at wanted speed AND in the wanted direction
 
-| Name | Type |
-| ---- | ---- |
-| `p_bStaReady` | `` |
-| `p_itfConfig` | `` |
-| `p_itfStatistics` | `` |
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_bCmdFast` | `BOOL` | INPUT |  |
+| `i_bCmdReverse` | `BOOL` | INPUT |  |
+
+</details>
+
+<details>
+<summary><strong>m_ReadParameters</strong></summary>
+
+Method to retrieve all configured servicedata parameters from inverter. 
+Items will be saved in rDrivePar.
+Returns TRUE if parameters are read.
+
+</details>
+
+<details>
+<summary><strong>m_StartFwd</strong></summary>
+
+Method to move the motor. Call once to start, use M_Halt to stop.
+Returns TRUE if motor is running at wanted speed AND in the wanted direction (Forward).
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_fCfgSpeed` | `LREAL` | INPUT |  |
+
+</details>
+
+<details>
+<summary><strong>m_StartRev</strong></summary>
+
+Method to, if allowed, reverse the motor. Call once to start, use M_Halt to stop.
+Returns TRUE if motor is running AT wanted speed AND in the wanted direction (Reverse).
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_fCfgSpeed` | `LREAL` | INPUT |  |
+
+</details>
+
+<details>
+<summary><strong>m_WriteParameters</strong></summary>
+
+Method to Load all configured servicedata parameters to the inverter and give the command to store them. 
+Items will be retrieved FROM stServiceData.astParameter[x].rLocalPar.
+Returns TRUE if parameters are written or has failed to write all parameters.
+
+</details>
+
+<details>
+<summary><strong>m_Main <em>(inherited from CM_MotorVFD_Base)</em></strong></summary>
+
+Main method of the FB
+
+</details>
+
+<details>
+<summary><strong>m_Stop <em>(inherited from CM_MotorVFD_Base)</em></strong></summary>
+
+Method to stop the motor, enables brake and returns true when velocity is zero.
+Returns TRUE if motorspeed is equal to zero.
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_bCfgQuickStop` | `BOOL` | INPUT |  |
+
+</details>
+

@@ -1,35 +1,75 @@
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoEL72xx/_Alarms/FB_CM_ServoEL72xx_Alarms.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_ServoEL72xx/_Alarms/FB_CM_ServoEL72xx_Alarms.TcPOU)
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
 
 # FB_CM_ServoEL72xx_Alarms (FUNCTION_BLOCK)
 
-## Declaration
+[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-```st
-FUNCTION_BLOCK FB_CM_ServoEL72xx_Alarms EXTENDS FB_CM_Servo_Base_Alarms IMPLEMENTS ITF_CM_ServoEL72xx_Alarms
-VAR
-	s_fbAlmServoDrive					: FB_AlarmHandler;									// Error message from servo drive. Errorcode in s_stHmi. nErrorCode 
-	s_fbAlmRefToLong					: FB_AlarmHandler;									// The traveling distance is too long at a reference run 
-	s_fbAlmRefRunning					: FB_AlarmHandler;									// Reference run is active 
-	s_fbAlmNotRef						: FB_AlarmHandler;									// The drive must be referenced 
-END_VAR
+Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoEL72xx/_Alarms/FB_CM_ServoEL72xx_Alarms.TcPOU](GBL/POUs/4_Control_Modules/Motion/CM_ServoEL72xx/_Alarms/FB_CM_ServoEL72xx_Alarms.TcPOU)
+
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class FB_CM_ServoEL72xx_Alarms {
+        +m_Main() : FB_Base
+        +p_itfAlmNotRef
+        +p_itfAlmRefRunning
+        +p_itfAlmRefToLong
+        +p_itfAlmServoDrive
+        +p_itfAlmNotReady : FB_CM_Servo_Base_Alarms
+        +p_itfAlmAxis : FB_CM_Encoder_Base_Alarms
+        +p_itfAlmServoCommand : FB_CM_Encoder_Base_Alarms
+        +p_itfAlmWriteEncoderOffset : FB_CM_Encoder_Base_Alarms
+        +p_sInstancePath : FB_Base
+    }
+
+    class FB_CM_Servo_Base_Alarms {
+    }
+
+    FB_CM_ServoEL72xx_Alarms --|> FB_CM_Servo_Base_Alarms : extends
+
+    class ITF_CM_ServoEL72xx_Alarms {
+        <<interface>>
+    }
+
+    FB_CM_ServoEL72xx_Alarms ..|> ITF_CM_ServoEL72xx_Alarms : implements
 ```
 
-## Locals
+## Total Members Overview
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_fbAlmServoDrive` | `FB_AlarmHandler` | `` | Error message from servo drive. Errorcode in s_stHmi. nErrorCode |
-| `s_fbAlmRefToLong` | `FB_AlarmHandler` | `` | The traveling distance is too long at a reference run |
-| `s_fbAlmRefRunning` | `FB_AlarmHandler` | `` | Reference run is active |
-| `s_fbAlmNotRef` | `FB_AlarmHandler` | `` | The drive must be referenced |
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_CM_ServoEL72xx_Alarms | p_itfAlmNotRef | Property |  |
+| FB_CM_ServoEL72xx_Alarms | p_itfAlmRefRunning | Property |  |
+| FB_CM_ServoEL72xx_Alarms | p_itfAlmRefToLong | Property |  |
+| FB_CM_ServoEL72xx_Alarms | p_itfAlmServoDrive | Property |  |
+| FB_Base | m_Main | Method | Main method of the FB |
+| FB_CM_Servo_Base_Alarms | p_itfAlmNotReady | Property |  |
+| FB_CM_Encoder_Base_Alarms | p_itfAlmAxis | Property |  |
+| FB_CM_Encoder_Base_Alarms | p_itfAlmServoCommand | Property |  |
+| FB_CM_Encoder_Base_Alarms | p_itfAlmWriteEncoderOffset | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
 
-## Properties
+## Relationships
 
-| Name | Type |
-| ---- | ---- |
-| `p_itfAlmNotRef` | `` |
-| `p_itfAlmRefRunning` | `` |
-| `p_itfAlmRefToLong` | `` |
-| `p_itfAlmServoDrive` | `` |
+### Inheritance/Extension
+
+- Extends: [FB_CM_Servo_Base_Alarms](FB_CM_Servo_Base_Alarms-%28POU%29-GBL)
+
+## Methods
+
+<details>
+<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
+
+Main method of the FB
+
+</details>
+

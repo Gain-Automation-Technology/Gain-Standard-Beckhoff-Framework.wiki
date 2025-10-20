@@ -1,129 +1,298 @@
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/PackML/FB_PackML.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/PackML/FB_PackML.TcPOU)
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
 
 # FB_PackML (FUNCTION_BLOCK)
 
-## Declaration
+[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-```st
-FUNCTION_BLOCK FB_PackML EXTENDS FB_Base IMPLEMENTS ITF_PackML_Parent, ITF_PackML_Data, ITF_PackML_Command, ITF_PackML_Child
-VAR_INPUT
-	i_itfPackML_Parent				: ITF_PackML_Parent;	// Interface to the parent Omac PackML
-	i_stPackML_Command				: ST_PackML_Command; 	// Commands from a manager (Unit only)
-END_VAR
-VAR_OUTPUT
-	q_stStatus						: ST_PackML_Status;
-END_VAR
-VAR
-// External Requests (methods calls from previous PLC cycle)
-// These variable should NOT be observed/scoped and are hidden from online monitoring.
-// Each PLC cycle they are resetted internally, this may lead to incorrect assumptions/observations
-// Use the variables in _m_SetActCntrlCmd for debugging purposes
-{attribute 'hide'}
-	s_eParentReqMode				: E_PackML_Mode;
-{attribute 'hide'}
-	s_stParentCntrlBits				: ST_PackML_CntrlCmdBits;
-{attribute 'hide'} 
-	s_eExtReqMode					: E_PackML_Mode;
-{attribute 'hide'}
-	s_eExtCntrlCmd					: E_PackML_CntrlCmd;
-{attribute 'hide'}	
-	s_stExtCntrlBits				: ST_PackML_CntrlCmdBits; 
-	
-// PackML control
-	s_stConfig						: ST_PackML_Config;	
-	s_stStatus						: ST_PackML_Status;
-	s_astPackML_ChildrenList		: ARRAY[1..Param_PackML.c_nMaxNrOfChildrenPerParent] OF ST_PackML_Child;
-	
-// Local var
-	s_bStaEnabled			: BOOL;
-	s_bCfgParentless		: BOOL;
-	s_nCfgNrOfChildren		: INT;
-	
-	s_fbStateCtrl			: FB_SeqControl;
-	s_fbSubStateCtrl		: FB_SeqControl;
-END_VAR
+Source: [GBL/POUs/5_Auxiliary/PackML/FB_PackML.TcPOU](GBL/POUs/5_Auxiliary/PackML/FB_PackML.TcPOU)
+
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [Methods](#methods)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class FB_PackML {
+        +m_AddChild()
+        +m_Main()
+        +m_ReqAbort()
+        +m_ReqClear()
+        +m_ReqComplete()
+        +m_ReqHold()
+        +m_ReqMode()
+        +m_ReqReset()
+        +m_ReqStart()
+        +m_ReqStop()
+        +m_ReqSuspend()
+        +m_ReqUnhold()
+        +m_ReqUnsuspend()
+        +m_SetChildCommand()
+        +m_UpdateStatus()
+        +p_bAlwStateChange
+        +p_bCfgEnable
+        +p_bStaEnabled
+        +p_bStateComplete
+        +p_bStateEntry
+        +p_bSubStateEntry
+        +p_eActCntrlCmd
+        +p_eActMode
+        +p_eActReqMode
+        +p_eActReqState
+        +p_eActState
+        +p_eReqMode
+        +p_itfStatusManager
+        +p_nActReqSubState
+        +p_nActSubState
+        +p_tmStateTime
+        +p_sInstancePath : FB_Base
+        +i_itfPackML_Parent : ITF_PackML_Parent
+        +i_stPackML_Command : ST_PackML_Command
+        +q_stStatus : ST_PackML_Status
+    }
+
+    class FB_Base {
+    }
+
+    FB_PackML --|> FB_Base : extends
+
+    class ITF_PackML_Parent {
+        <<interface>>
+    }
+
+    FB_PackML ..|> ITF_PackML_Parent : implements
+
+    class ITF_PackML_Data {
+        <<interface>>
+    }
+
+    FB_PackML ..|> ITF_PackML_Data : implements
+
+    class ITF_PackML_Command {
+        <<interface>>
+    }
+
+    FB_PackML ..|> ITF_PackML_Command : implements
+
+    class ITF_PackML_Child {
+        <<interface>>
+    }
+
+    FB_PackML ..|> ITF_PackML_Child : implements
 ```
 
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_PackML | m_AddChild | Method | Add child |
+| FB_PackML | m_Main | Method | PackML control and handling. Handles - External commands - mode requests,  - state control,  - alarm actions to PackML commands - and PackML commands of the child EMs |
+| FB_PackML | m_ReqAbort | Method | Method to request abort state. Returns TRUE if actual state is Aborting or Aborted. |
+| FB_PackML | m_ReqClear | Method | Method to request clear state. Returns TRUE if actual state is NOT Aborting and NOT Aborted. |
+| FB_PackML | m_ReqComplete | Method | Method to request complete state. Returns TRUE if actual state is Completing or Completed. |
+| FB_PackML | m_ReqHold | Method | Method to request hold state. Returns TRUE if actual state is Holding or Held. |
+| FB_PackML | m_ReqMode | Method | Method to request a PackML mode. Returns TRUE if actual mode is equal to requested mode. |
+| FB_PackML | m_ReqReset | Method | Method to request reset state. Returns TRUE if actual state is Resetting or IDLE. |
+| FB_PackML | m_ReqStart | Method | Method to request execute state. Returns TRUE if actual state is Starting or Execute. |
+| FB_PackML | m_ReqStop | Method | Method to request stop state from the modules logic. Returns TRUE if actual state is Stopping or Stopped. |
+| FB_PackML | m_ReqSuspend | Method | Method to request suspend state. Returns TRUE if actual state is Suspending or Suspended. |
+| FB_PackML | m_ReqUnhold | Method | Method to request unhold state. Returns TRUE if actual state is NOT Holding and NOT Held. |
+| FB_PackML | m_ReqUnsuspend | Method | Method to request unsuspend state. Returns TRUE if actual state is NOT Suspending and NOT Suspended. |
+| FB_PackML | m_SetChildCommand | Method | Set child command |
+| FB_PackML | m_UpdateStatus | Method | PackML status for an EM or unit.  Gets the PackML status of the child EMs |
+| FB_PackML | p_bAlwStateChange | Property |  |
+| FB_PackML | p_bCfgEnable | Property |  |
+| FB_PackML | p_bStaEnabled | Property |  |
+| FB_PackML | p_bStateComplete | Property |  |
+| FB_PackML | p_bStateEntry | Property |  |
+| FB_PackML | p_bSubStateEntry | Property |  |
+| FB_PackML | p_eActCntrlCmd | Property |  |
+| FB_PackML | p_eActMode | Property |  |
+| FB_PackML | p_eActReqMode | Property |  |
+| FB_PackML | p_eActReqState | Property |  |
+| FB_PackML | p_eActState | Property |  |
+| FB_PackML | p_eReqMode | Property |  |
+| FB_PackML | p_itfStatusManager | Property |  |
+| FB_PackML | p_nActReqSubState | Property |  |
+| FB_PackML | p_nActSubState | Property |  |
+| FB_PackML | p_tmStateTime | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
+
+## Relationships
+
+### Inheritance/Extension
+
+- Extends: [FB_Base](FB_Base-%28POU%29-GBL)
 ## Inputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_itfPackML_Parent` | `ITF_PackML_Parent` | `` | Interface to the parent Omac PackML |
-| `i_stPackML_Command` | [ST_PackML_Command](ST_PackML_Command-%28DUT%29-GBL) | `` | Commands from a manager (Unit only) |
+| `i_itfPackML_Parent` |`ITF_PackML_Parent`| `` | Interface to the parent Omac PackML |
+| `i_stPackML_Command` |[ST_PackML_Command](ST_PackML_Command-%28DUT%29-GBL)| `` | Commands from a manager (Unit only) |
 
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_stStatus` | [ST_PackML_Status](ST_PackML_Status-%28DUT%29-GBL) | `` |  |
+| `q_stStatus` |[ST_PackML_Status](ST_PackML_Status-%28DUT%29-GBL)| `` |  |
 
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_eParentReqMode` | [E_PackML_Mode](E_PackML_Mode-%28DUT%29-GBL) | `` | Use the variables in _m_SetActCntrlCmd for debugging purposes |
-| `s_stParentCntrlBits` | [ST_PackML_CntrlCmdBits](ST_PackML_CntrlCmdBits-%28DUT%29-GBL) | `` |  |
-| `s_eExtReqMode` | [E_PackML_Mode](E_PackML_Mode-%28DUT%29-GBL) | `` |  |
-| `s_eExtCntrlCmd` | [E_PackML_CntrlCmd](E_PackML_CntrlCmd-%28DUT%29-GBL) | `` |  |
-| `s_stExtCntrlBits` | [ST_PackML_CntrlCmdBits](ST_PackML_CntrlCmdBits-%28DUT%29-GBL) | `` |  |
-| `s_stConfig` | [ST_PackML_Config](ST_PackML_Config-%28DUT%29-GBL) | `` | PackML control |
-| `s_stStatus` | [ST_PackML_Status](ST_PackML_Status-%28DUT%29-GBL) | `` |  |
-| `s_astPackML_ChildrenList` | `ARRAY[1..Param_PackML.c_nMaxNrOfChildrenPerParent] OF ST_PackML_Child` | `` |  |
-| `s_bStaEnabled` | `BOOL` | `` |  |
-| `s_bCfgParentless` | `BOOL` | `` |  |
-| `s_nCfgNrOfChildren` | `INT` | `` |  |
-| `s_fbStateCtrl` | `FB_SeqControl` | `` |  |
-| `s_fbSubStateCtrl` | `FB_SeqControl` | `` |  |
 
 ## Methods
 
-| Name | Returns |
-| ---- | ------- |
-| `_m_CheckChildAtFurtherState` | `BOOL` |
-| `_m_CheckChildAtNextState` | `BOOL` |
-| `_m_GetChildrenStatus` | `` |
-| `_m_Init` | `` |
-| `_m_ModeControl` | `` |
-| `_m_SetActCntrlCmd` | `` |
-| `_m_SetChildrenCommands` | `` |
-| `_m_SetReqMode` | `` |
-| `_m_StateModel` | `` |
-| `_m_SubStates` | `BOOL` |
-| `m_AddChild` | `BOOL` |
-| `m_Main` | `` |
-| `m_ReqAbort` | `` |
-| `m_ReqClear` | `` |
-| `m_ReqComplete` | `` |
-| `m_ReqHold` | `` |
-| `m_ReqMode` | `` |
-| `m_ReqReset` | `` |
-| `m_ReqStart` | `` |
-| `m_ReqStop` | `` |
-| `m_ReqSuspend` | `` |
-| `m_ReqUnhold` | `` |
-| `m_ReqUnsuspend` | `` |
-| `m_SetChildCommand` | `BOOL` |
-| `m_UpdateStatus` | `` |
+<details>
+<summary><strong>m_AddChild</strong> → BOOL</summary>
 
-## Properties
+Add child
 
-| Name | Type |
-| ---- | ---- |
-| `p_bAlwStateChange` | `= 'call'}` |
-| `p_bCfgEnable` | `= 'call'}` |
-| `p_bStaEnabled` | `= 'call'}` |
-| `p_bStateComplete` | `= 'call'}` |
-| `p_bStateEntry` | `= 'call'}` |
-| `p_bSubStateEntry` | `= 'call'}` |
-| `p_eActCntrlCmd` | `= 'call'}` |
-| `p_eActMode` | `= 'call'}` |
-| `p_eActReqMode` | `= 'call'}` |
-| `p_eActReqState` | `= 'call'}` |
-| `p_eActState` | `= 'call'}` |
-| `p_eReqMode` | `= 'call'}` |
-| `p_itfStatusManager` | `ITF_PackML_StatusManager` |
-| `p_nActReqSubState` | `= 'call'}` |
-| `p_nActSubState` | `= 'call'}` |
-| `p_tmStateTime` | `= 'call'}` |
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_itfChild` | `ITF_PackML_Child` | INPUT |  |
+
+#### Returns
+**BOOL**
+
+</details>
+
+<details>
+<summary><strong>m_Main</strong></summary>
+
+PackML control and handling.
+Handles
+- External commands
+- mode requests, 
+- state control, 
+- alarm actions to PackML commands
+- and PackML commands of the child EMs
+
+</details>
+
+<details>
+<summary><strong>m_ReqAbort</strong></summary>
+
+Method to request abort state.
+Returns TRUE if actual state is Aborting or Aborted.
+
+</details>
+
+<details>
+<summary><strong>m_ReqClear</strong></summary>
+
+Method to request clear state.
+Returns TRUE if actual state is NOT Aborting and NOT Aborted.
+
+</details>
+
+<details>
+<summary><strong>m_ReqComplete</strong></summary>
+
+Method to request complete state.
+Returns TRUE if actual state is Completing or Completed.
+
+</details>
+
+<details>
+<summary><strong>m_ReqHold</strong></summary>
+
+Method to request hold state.
+Returns TRUE if actual state is Holding or Held.
+
+</details>
+
+<details>
+<summary><strong>m_ReqMode</strong></summary>
+
+Method to request a PackML mode.
+Returns TRUE if actual mode is equal to requested mode.
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_eReqMode` | `E_PackML_Mode` | INPUT |  |
+
+</details>
+
+<details>
+<summary><strong>m_ReqReset</strong></summary>
+
+Method to request reset state.
+Returns TRUE if actual state is Resetting or IDLE.
+
+</details>
+
+<details>
+<summary><strong>m_ReqStart</strong></summary>
+
+Method to request execute state.
+Returns TRUE if actual state is Starting or Execute.
+
+</details>
+
+<details>
+<summary><strong>m_ReqStop</strong></summary>
+
+Method to request stop state from the modules logic.
+Returns TRUE if actual state is Stopping or Stopped.
+
+</details>
+
+<details>
+<summary><strong>m_ReqSuspend</strong></summary>
+
+Method to request suspend state.
+Returns TRUE if actual state is Suspending or Suspended.
+
+</details>
+
+<details>
+<summary><strong>m_ReqUnhold</strong></summary>
+
+Method to request unhold state.
+Returns TRUE if actual state is NOT Holding and NOT Held.
+
+</details>
+
+<details>
+<summary><strong>m_ReqUnsuspend</strong></summary>
+
+Method to request unsuspend state.
+Returns TRUE if actual state is NOT Suspending and NOT Suspended.
+
+</details>
+
+<details>
+<summary><strong>m_SetChildCommand</strong> → BOOL</summary>
+
+Set child command
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_eReqMode` | `E_PackML_Mode` | INPUT |  |
+| `i_stCntrlCmdBits` | `ST_PackML_CntrlCmdBits` | INPUT |  |
+| `i_bAlwStateChange` | `BOOL` | INPUT |  |
+
+#### Returns
+**BOOL**
+
+</details>
+
+<details>
+<summary><strong>m_UpdateStatus</strong></summary>
+
+PackML status for an EM or unit. 
+Gets the PackML status of the child EMs
+
+</details>
+

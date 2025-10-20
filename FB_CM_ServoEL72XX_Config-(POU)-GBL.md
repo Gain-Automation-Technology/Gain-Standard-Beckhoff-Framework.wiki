@@ -1,65 +1,109 @@
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoEL72xx/_Config/FB_CM_ServoEL72XX_Config.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_ServoEL72xx/_Config/FB_CM_ServoEL72XX_Config.TcPOU)
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
 
 # FB_CM_ServoEL72XX_Config (FUNCTION_BLOCK)
 
-## Declaration
+[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-```st
-FUNCTION_BLOCK FB_CM_ServoEL72XX_Config EXTENDS FB_CM_Servo_Base_Config IMPLEMENTS ITF_CM_ServoEL72XX_Config
-VAR
-    s_itfDtReference 				: ITF_DigitalInput_Config;
-    s_itfAlmServoDrive 				: ITF_AlarmHandler_Config; (* Error message from servo drive. Errorcode in s_stHmi. nErrorCode *)
-    s_itfAlmRefToLong 				: ITF_AlarmHandler_Config; (* The traveling distance is too long at a reference run *)
-    s_itfAlmRefRunning 				: ITF_AlarmHandler_Config;
-    s_itfAlmNotRef 					: ITF_AlarmHandler_Config;
-    s_fSetMaxTorque 				: LREAL; (* Maximum torque at running in % *)
-    s_bMotorHasBrake 				: BOOL; (* False motor has no brake, True motor has brake *)
-    s_fSetReferenceTorque 			: LREAL; (* Torque at reference run in % *)
-    s_fSetMaxRefDistance 			: LREAL; (* Maximum traveling distance at reference run 0 is alarm disabled *)
-    s_tmReferenceTimeOut 			: TIME; (* Maximum reference time at reference run t#0s is alarm disabled *)
-    s_bReqPosAfterReference 		: BOOL; (* Enable requested position after manual reference run *)
-    s_fReqPosAfterReference 		: LREAL; (* Requested position after manual reference run *)
-    s_eSetReferencetype 			: E_CM_Servo_ReferenceSwitchType;
-	s_bEnableManualReference 		: BOOL; (*Enable button for manual homing *)
-END_VAR
+Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoEL72xx/_Config/FB_CM_ServoEL72XX_Config.TcPOU](GBL/POUs/4_Control_Modules/Motion/CM_ServoEL72xx/_Config/FB_CM_ServoEL72XX_Config.TcPOU)
+
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class FB_CM_ServoEL72XX_Config {
+        +m_Main() : FB_Base
+        +p_bEnableManualReference
+        +p_bMotorHasBrake
+        +p_bReqPosAfterReference
+        +p_eSetReferencetype
+        +p_fReqPosAfterReference
+        +p_fSetMaxRefDistance
+        +p_fSetMaxTorque
+        +p_fSetReferenceTorque
+        +p_itfAlmNotRef
+        +p_itfAlmRefRunning
+        +p_itfAlmRefToLong
+        +p_itfAlmServoDrive
+        +p_itfDtReference
+        +p_tmReferenceTimeOut
+        +p_bEnableManualForward : FB_CM_Servo_Base_Config
+        +p_bEnableManualReverse : FB_CM_Servo_Base_Config
+        +p_itfAlmNotReady : FB_CM_Servo_Base_Config
+        +p_bEnableCalibration : FB_CM_Encoder_Base_Config
+        +p_eAxisType : FB_CM_Encoder_Base_Config
+        +p_fSetReferencePos : FB_CM_Encoder_Base_Config
+        +p_itfAlmAxis : FB_CM_Encoder_Base_Config
+        +p_itfAlmServoCommand : FB_CM_Encoder_Base_Config
+        +p_itfAlmWriteEncoderOffset : FB_CM_Encoder_Base_Config
+        +p_bCfgEnable : FB_CM_Base_Config
+        +p_stCfgEventEntry : FB_CM_Base_Config
+        +p_sInstancePath : FB_Base
+    }
+
+    class FB_CM_Servo_Base_Config {
+    }
+
+    FB_CM_ServoEL72XX_Config --|> FB_CM_Servo_Base_Config : extends
+
+    class ITF_CM_ServoEL72XX_Config {
+        <<interface>>
+    }
+
+    FB_CM_ServoEL72XX_Config ..|> ITF_CM_ServoEL72XX_Config : implements
 ```
 
-## Locals
+## Total Members Overview
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfDtReference` | `ITF_DigitalInput_Config` | `` |  |
-| `s_itfAlmServoDrive` | `ITF_AlarmHandler_Config` | `` | Error message from servo drive. Errorcode in s_stHmi. nErrorCode |
-| `s_itfAlmRefToLong` | `ITF_AlarmHandler_Config` | `` | The traveling distance is too long at a reference run |
-| `s_itfAlmRefRunning` | `ITF_AlarmHandler_Config` | `` |  |
-| `s_itfAlmNotRef` | `ITF_AlarmHandler_Config` | `` |  |
-| `s_fSetMaxTorque` | `LREAL` | `` | Maximum torque at running in % |
-| `s_bMotorHasBrake` | `BOOL` | `` | False motor has no brake, True motor has brake |
-| `s_fSetReferenceTorque` | `LREAL` | `` | Torque at reference run in % |
-| `s_fSetMaxRefDistance` | `LREAL` | `` | Maximum traveling distance at reference run 0 is alarm disabled |
-| `s_tmReferenceTimeOut` | `TIME` | `` | Maximum reference time at reference run t#0s is alarm disabled |
-| `s_bReqPosAfterReference` | `BOOL` | `` | Enable requested position after manual reference run |
-| `s_fReqPosAfterReference` | `LREAL` | `` | Requested position after manual reference run |
-| `s_eSetReferencetype` | [E_CM_Servo_ReferenceSwitchType](E_CM_Servo_ReferenceSwitchType-%28DUT%29-GBL) | `` |  |
-| `s_bEnableManualReference` | `BOOL` | `` | Enable button for manual homing |
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_CM_ServoEL72XX_Config | p_bEnableManualReference | Property |  |
+| FB_CM_ServoEL72XX_Config | p_bMotorHasBrake | Property |  |
+| FB_CM_ServoEL72XX_Config | p_bReqPosAfterReference | Property |  |
+| FB_CM_ServoEL72XX_Config | p_eSetReferencetype | Property |  |
+| FB_CM_ServoEL72XX_Config | p_fReqPosAfterReference | Property |  |
+| FB_CM_ServoEL72XX_Config | p_fSetMaxRefDistance | Property |  |
+| FB_CM_ServoEL72XX_Config | p_fSetMaxTorque | Property |  |
+| FB_CM_ServoEL72XX_Config | p_fSetReferenceTorque | Property |  |
+| FB_CM_ServoEL72XX_Config | p_itfAlmNotRef | Property |  |
+| FB_CM_ServoEL72XX_Config | p_itfAlmRefRunning | Property |  |
+| FB_CM_ServoEL72XX_Config | p_itfAlmRefToLong | Property |  |
+| FB_CM_ServoEL72XX_Config | p_itfAlmServoDrive | Property |  |
+| FB_CM_ServoEL72XX_Config | p_itfDtReference | Property |  |
+| FB_CM_ServoEL72XX_Config | p_tmReferenceTimeOut | Property |  |
+| FB_Base | m_Main | Method | Main method of the FB |
+| FB_CM_Servo_Base_Config | p_bEnableManualForward | Property |  |
+| FB_CM_Servo_Base_Config | p_bEnableManualReverse | Property |  |
+| FB_CM_Servo_Base_Config | p_itfAlmNotReady | Property |  |
+| FB_CM_Encoder_Base_Config | p_bEnableCalibration | Property |  |
+| FB_CM_Encoder_Base_Config | p_eAxisType | Property |  |
+| FB_CM_Encoder_Base_Config | p_fSetReferencePos | Property |  |
+| FB_CM_Encoder_Base_Config | p_itfAlmAxis | Property |  |
+| FB_CM_Encoder_Base_Config | p_itfAlmServoCommand | Property |  |
+| FB_CM_Encoder_Base_Config | p_itfAlmWriteEncoderOffset | Property |  |
+| FB_CM_Base_Config | p_bCfgEnable | Property |  |
+| FB_CM_Base_Config | p_stCfgEventEntry | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
 
-## Properties
+## Relationships
 
-| Name | Type |
-| ---- | ---- |
-| `p_bEnableManualReference` | `` |
-| `p_bMotorHasBrake` | `` |
-| `p_bReqPosAfterReference` | `` |
-| `p_eSetReferencetype` | `` |
-| `p_fReqPosAfterReference` | `` |
-| `p_fSetMaxRefDistance` | `` |
-| `p_fSetMaxTorque` | `` |
-| `p_fSetReferenceTorque` | `` |
-| `p_itfAlmNotRef` | `` |
-| `p_itfAlmRefRunning` | `` |
-| `p_itfAlmRefToLong` | `` |
-| `p_itfAlmServoDrive` | `` |
-| `p_itfDtReference` | `` |
-| `p_tmReferenceTimeOut` | `` |
+### Inheritance/Extension
+
+- Extends: [FB_CM_Servo_Base_Config](FB_CM_Servo_Base_Config-%28POU%29-GBL)
+
+## Methods
+
+<details>
+<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
+
+Main method of the FB
+
+</details>
+

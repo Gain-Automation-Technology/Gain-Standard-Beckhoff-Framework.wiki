@@ -1,72 +1,76 @@
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/TcpIp/FB_TcpIp_UsageExample.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/TcpIp/FB_TcpIp_UsageExample.TcPOU)
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
 
 # FB_TcpIp_UsageExample (FUNCTION_BLOCK)
 
-## Description
+[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-This FunctionBlock is used as an usage example for the FunctionBlock FB_TcpIp.
-In this example an connection with a remote server is made and data can be received and/or sent.
+Source: [GBL/POUs/5_Auxiliary/TcpIp/FB_TcpIp_UsageExample.TcPOU](GBL/POUs/5_Auxiliary/TcpIp/FB_TcpIp_UsageExample.TcPOU)
 
-## Declaration
+## Contents
 
-```st
-(* This FunctionBlock is used as an usage example for the FunctionBlock FB_TcpIp.
-In this example an connection with a remote server is made and data can be received and/or sent. *)
-FUNCTION_BLOCK PUBLIC FB_TcpIp_UsageExample EXTENDS FB_Base IMPLEMENTS ITF_TcpIp_Responder
-VAR CONSTANT
-	c_sStartCharacters			: STRING := '&';
-	c_sStopCharacters			: STRING := '*';
-	c_sSeperationCharacters		: STRING := ';';
-END_VAR
-VAR
-	//TcpIp
-	s_fbTcpIp						: FB_TcpIp;
-	
-	//Required memory for storing message info
-	s_sBuffer						: STRING(255);
-	s_asReceivedMessageSegments	: ARRAY[1..GVL_TcpIpResponder.c_nMaxMessageSeqments] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize);
-	s_asToSendMessageSegments		: ARRAY[1..GVL_TcpIpResponder.c_nMaxMessageSeqments-2] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize);
-	
-	//Control bits
-	s_bReqTcpIpEnable	: BOOL;
-	
-	s_bReqSend			: BOOL;
-	s_bRequireSendAck	: BOOL;
-	
-	s_bReqQuerySendAck	: BOOL;
-	
-	s_bReqSendReset		: BOOL;
-		
-	//For testing and demonstration
-	s_sReceivedMessage					: STRING(255);
-	s_sMessageToSend					: STRING(255);
-	
-END_VAR
+- [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
+- [Methods](#methods)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class FB_TcpIp_UsageExample {
+        +m_TcpIp_Responder()
+        +m_Main() : FB_Base
+        +p_sInstancePath : FB_Base
+    }
+
+    class FB_Base {
+    }
+
+    FB_TcpIp_UsageExample --|> FB_Base : extends
+
+    class ITF_TcpIp_Responder {
+        <<interface>>
+    }
+
+    FB_TcpIp_UsageExample ..|> ITF_TcpIp_Responder : implements
 ```
 
-## Locals
+## Total Members Overview
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `c_sStartCharacters` | `STRING` | `'&'` |  |
-| `c_sStopCharacters` | `STRING` | `'*'` |  |
-| `c_sSeperationCharacters` | `STRING` | `'` |  |
-| `s_fbTcpIp` | `FB_TcpIp` | `` | TcpIp |
-| `s_sBuffer` | `STRING(255)` | `` | Required memory for storing message info |
-| `s_asReceivedMessageSegments` | `ARRAY[1..GVL_TcpIpResponder.c_nMaxMessageSeqments] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)` | `` |  |
-| `s_asToSendMessageSegments` | `ARRAY[1..GVL_TcpIpResponder.c_nMaxMessageSeqments-2] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)` | `` |  |
-| `s_bReqTcpIpEnable` | `BOOL` | `` | Control bits |
-| `s_bReqSend` | `BOOL` | `` |  |
-| `s_bRequireSendAck` | `BOOL` | `` |  |
-| `s_bReqQuerySendAck` | `BOOL` | `` |  |
-| `s_bReqSendReset` | `BOOL` | `` |  |
-| `s_sReceivedMessage` | `STRING(255)` | `` | For testing and demonstration |
-| `s_sMessageToSend` | `STRING(255)` | `` |  |
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_TcpIp_UsageExample | m_TcpIp_Responder | Method | Method for processing a message of type AC1, reconstruct the message and writes it a local variable of the responding function block. Method returns TRUE when method is called and FALSE when the message type is not &#39;AC1&#39;. |
+| FB_Base | m_Main | Method | Main method of the FB |
+| FB_Base | p_sInstancePath | Property |  |
+
+## Relationships
+
+### Inheritance/Extension
+
+- Extends: [FB_Base](FB_Base-%28POU%29-GBL)
 
 ## Methods
 
-| Name | Returns |
-| ---- | ------- |
-| `m_TcpIp_Responder` | `` |
+<details>
+<summary><strong>m_TcpIp_Responder</strong></summary>
+
+Method for processing a message of type AC1, reconstruct the message and writes it a local variable of the responding function block.
+Method returns TRUE when method is called and FALSE when the message type is not &#39;AC1&#39;.
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `iq_asMessageSegments` | `ARRAY [1..GVL_TcpIpResponder.c_nMaxMessageSeqments] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)` | INOUT |  |
+
+</details>
+
+<details>
+<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
+
+Main method of the FB
+
+</details>
+

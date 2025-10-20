@@ -1,119 +1,112 @@
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/2_Units/Base/FB_UN_Base.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/2_Units/Base/FB_UN_Base.TcPOU)
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
 
 # FB_UN_Base (FUNCTION_BLOCK)
 
-## Declaration
+[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-```st
-FUNCTION_BLOCK FB_UN_Base EXTENDS FB_BaseExt IMPLEMENTS ITF_UN_Base
-VAR_INPUT
-	i_bReqEnable					: BOOL;
-	i_bReqReset						: BOOL;					// Reset command, for example, from the FB_AlarmManager
-	i_bReqSimulationOn				: BOOL := FALSE;		// Request simulation, no hardware used/needed
-	i_itfAlarmManager				: ITF_AlarmCollector;	// Interface of the alarm list manager
-	i_stPackML_Command				: ST_PackML_Command; 
-	i_itfPackML_StatusManager		: ITF_PackML_StatusManager;
-END_VAR
-VAR_OUTPUT
-	q_bStaEnabled 					: BOOL;
-// PackML
-	q_stStaPackML					: ST_PackML_Status;
-END_VAR
-VAR
-	s_bStaEnable					: BOOL;
-	
-// Hmi connection	
-	s_itfHmi						: ITF_Hmi_Base;
-	s_bAlwManualControl				: BOOL;
-	
-// Alarm control
-	s_fbAlarmCollector				: FB_AlarmCollector;
-	
-// PackML control
-	s_fbAlarmToPackML				: FB_AlarmToPackML;
-	s_fbPackML						: FB_PackML;
-	
-// Logging
-	s_bCmdLogging_OverrideDefaultSeverity	: BOOL;				// Want to change logging severity for this EM only? Set this value to TRUE and...
-	s_eLogging_SeverityLocal				: E_LogSeverity;	// Set this to the wanted logging level
-	s_eLogging_SeverityDefault				: E_LogSeverity;	// Do not write this variable
-	
-//Simulation
-	s_fbSimulation		: FB_Simulation; // Simulation statusses
-END_VAR
+Source: [GBL/POUs/2_Units/Base/FB_UN_Base.TcPOU](GBL/POUs/2_Units/Base/FB_UN_Base.TcPOU)
+
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [Methods](#methods)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class FB_UN_Base {
+        +m_AddHmi()
+        +m_Main()
+        +p_bStaEnable
+        +p_bStaSimulation_On
+        +p_itfAlarmCollector
+        +p_rstStaPackML
+        +p_sInstancePath : FB_Base
+        +i_bReqEnable : BOOL
+        +i_bReqReset : BOOL
+        +i_bReqSimulationOn : BOOL
+        +i_itfAlarmManager : ITF_AlarmCollector
+        +i_stPackML_Command : ST_PackML_Command
+        +i_itfPackML_StatusManager : ITF_PackML_StatusManager
+        +q_bStaEnabled : BOOL
+        +q_stStaPackML : ST_PackML_Status
+    }
+
+    class FB_BaseExt {
+    }
+
+    FB_UN_Base --|> FB_BaseExt : extends
+
+    class ITF_UN_Base {
+        <<interface>>
+    }
+
+    FB_UN_Base ..|> ITF_UN_Base : implements
 ```
 
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_UN_Base | m_AddHmi | Method | Method to add HMI. Returns TRUE if HMI is added. |
+| FB_UN_Base | m_Main | Method | Main method of the FB |
+| FB_UN_Base | p_bStaEnable | Property |  |
+| FB_UN_Base | p_bStaSimulation_On | Property |  |
+| FB_UN_Base | p_itfAlarmCollector | Property |  |
+| FB_UN_Base | p_rstStaPackML | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
+
+## Relationships
+
+### Inheritance/Extension
+
+- Extends: [FB_BaseExt](FB_BaseExt-%28POU%29-GBL)
 ## Inputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_bReqEnable` | `BOOL` | `` |  |
-| `i_bReqReset` | `BOOL` | `` | Reset command, for example, from the FB_AlarmManager |
-| `i_bReqSimulationOn` | `BOOL` | `FALSE` | Request simulation, no hardware used/needed |
-| `i_itfAlarmManager` | `ITF_AlarmCollector` | `` | Interface of the alarm list manager |
-| `i_stPackML_Command` | [ST_PackML_Command](ST_PackML_Command-%28DUT%29-GBL) | `` |  |
-| `i_itfPackML_StatusManager` | `ITF_PackML_StatusManager` | `` |  |
+| `i_bReqEnable` |`BOOL`| `` |  |
+| `i_bReqReset` |`BOOL`| `` | Reset command, for example, from the FB_AlarmManager |
+| `i_bReqSimulationOn` |`BOOL`| `FALSE` | Request simulation, no hardware used/needed |
+| `i_itfAlarmManager` |`ITF_AlarmCollector`| `` | Interface of the alarm list manager |
+| `i_stPackML_Command` |[ST_PackML_Command](ST_PackML_Command-%28DUT%29-GBL)| `` |  |
+| `i_itfPackML_StatusManager` |`ITF_PackML_StatusManager`| `` |  |
 
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_bStaEnabled` | `BOOL` | `` |  |
-| `q_stStaPackML` | [ST_PackML_Status](ST_PackML_Status-%28DUT%29-GBL) | `` | PackML |
+| `q_bStaEnabled` |`BOOL`| `` |  |
+| `q_stStaPackML` |[ST_PackML_Status](ST_PackML_Status-%28DUT%29-GBL)| `` | PackML |
 
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_bStaEnable` | `BOOL` | `` |  |
-| `s_itfHmi` | `ITF_Hmi_Base` | `` | Hmi connection |
-| `s_bAlwManualControl` | `BOOL` | `` |  |
-| `s_fbAlarmCollector` | `FB_AlarmCollector` | `` | Alarm control |
-| `s_fbAlarmToPackML` | `FB_AlarmToPackML` | `` | PackML control |
-| `s_fbPackML` | `FB_PackML` | `` |  |
-| `s_bCmdLogging_OverrideDefaultSeverity` | `BOOL` | `` | Want to change logging severity for this EM only? Set this value to TRUE and... |
-| `s_eLogging_SeverityLocal` | [E_LogSeverity](E_LogSeverity-%28DUT%29-GBL) | `` | Set this to the wanted logging level |
-| `s_eLogging_SeverityDefault` | [E_LogSeverity](E_LogSeverity-%28DUT%29-GBL) | `` | Do not write this variable |
-| `s_fbSimulation` | `FB_Simulation` | `` | Simulation statusses |
 
 ## Methods
 
-| Name | Returns |
-| ---- | ------- |
-| `_m_Aborted` | `BOOL // Return state complete when state is ready` |
-| `_m_Aborting` | `BOOL // Return state complete when state is ready` |
-| `_m_Alarms` | `` |
-| `_m_Clearing` | `BOOL // Return state complete when state is ready` |
-| `_m_Completed` | `BOOL // Return state complete when state is ready` |
-| `_m_Completing` | `BOOL // Return state complete when state is ready` |
-| `_m_Execute` | `BOOL // Return state complete when state is ready` |
-| `_m_Held` | `BOOL // Return state complete when state is ready` |
-| `_m_Holding` | `BOOL // Return state complete when state is ready` |
-| `_m_Idle` | `BOOL // Return state complete when state is ready` |
-| `_m_Inputs` | `` |
-| `_m_Logic` | `` |
-| `_m_Modules` | `` |
-| `_m_Outputs` | `` |
-| `_m_PackML_Logic` | `` |
-| `_m_Resetting` | `BOOL // Return state complete when state is ready` |
-| `_m_Starting` | `BOOL // Return state complete when state is ready` |
-| `_m_Statistics` | `` |
-| `_m_Stopped` | `BOOL // Return state complete when state is ready` |
-| `_m_Stopping` | `BOOL // Return state complete when state is ready` |
-| `_m_Suspended` | `BOOL // Return state complete when state is ready` |
-| `_m_Suspending` | `BOOL // Return state complete when state is ready` |
-| `_m_Unholding` | `BOOL // Return state complete when state is ready` |
-| `_m_Unsuspending` | `BOOL // Return state complete when state is ready` |
-| `m_AddHmi` | `` |
-| `m_Main` | `` |
+<details>
+<summary><strong>m_AddHmi</strong></summary>
 
-## Properties
+Method to add HMI.
+Returns TRUE if HMI is added.
 
-| Name | Type |
-| ---- | ---- |
-| `p_bStaEnable` | `BOOL` |
-| `p_bStaSimulation_On` | `BOOL` |
-| `p_itfAlarmCollector` | `` |
-| `p_rstStaPackML` | `REFERENCE TO ST_PackML_Status` |
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_itfHmi` | `ITF_Hmi_Base` | INPUT |  |
+
+</details>
+
+<details>
+<summary><strong>m_Main</strong></summary>
+
+Main method of the FB
+
+</details>
+

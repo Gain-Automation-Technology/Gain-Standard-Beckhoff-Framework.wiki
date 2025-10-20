@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motion/CM_Servo_Base/_DUTs/ITF_CM_ServoDrive.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_Servo_Base/_DUTs/ITF_CM_ServoDrive.TcIO)
+Source: [GBL/POUs/4_Control_Modules/Motion/CM_Servo_Base/_DUTs/ITF_CM_ServoDrive.TcIO](GBL/POUs/4_Control_Modules/Motion/CM_Servo_Base/_DUTs/ITF_CM_ServoDrive.TcIO)
 
 ## Contents
 
