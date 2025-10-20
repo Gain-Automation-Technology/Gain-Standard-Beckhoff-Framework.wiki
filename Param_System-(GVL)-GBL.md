@@ -5,7 +5,7 @@
 
 [Home](Home) · [GVLs](GVLs) · [GBL](GBL-library)
 
-Source: [GBL/PARAMs/Param_System.TcGVL](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/PARAMs/Param_System.TcGVL)
+Source: [GBL/PARAMs/Param_System.TcGVL](GBL/PARAMs/Param_System.TcGVL)
 
 # Param_System (GVL)
 

@@ -5,7 +5,7 @@
 
 [Home](Home) · [GVLs](GVLs) · [GBL](GBL-library)
 
-Source: [GBL/GVLs/GVL_TwinCatChecks.TcGVL](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/GVLs/GVL_TwinCatChecks.TcGVL)
+Source: [GBL/GVLs/GVL_TwinCatChecks.TcGVL](GBL/GVLs/GVL_TwinCatChecks.TcGVL)
 
 # GVL_TwinCatChecks (GVL)
 

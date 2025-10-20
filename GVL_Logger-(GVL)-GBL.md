@@ -5,7 +5,7 @@
 
 [Home](Home) · [GVLs](GVLs) · [GBL](GBL-library)
 
-Source: [GBL/GVLs/GVL_Logger.TcGVL](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/GVLs/GVL_Logger.TcGVL)
+Source: [GBL/GVLs/GVL_Logger.TcGVL](GBL/GVLs/GVL_Logger.TcGVL)
 
 # GVL_Logger (GVL)
 
