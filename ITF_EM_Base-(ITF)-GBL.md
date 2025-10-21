@@ -1,0 +1,83 @@
+
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
+
+# ITF_EM_Base (INTERFACE)
+
+[Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
+
+Source: [GBL/POUs/3_Equipment_Modules/Base/_DUTs/ITF_EM_Base.TcIO](GBL/POUs/3_Equipment_Modules/Base/_DUTs/ITF_EM_Base.TcIO)
+
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Properties](#properties)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class ITF_EM_Base {
+        <<interface>>
+        +p_bStaEnable : BOOL
+        +p_bStaSimulation_On : BOOL
+        +p_itfAlarmCollector : ITF_AlarmCollector
+        +p_rstStaPackML : REFERENCE TO ST_PackML_Status
+    }
+
+    %% Styling
+    classDef interfaceClass fill:#e1bee7,stroke:#8e24aa,stroke-width:2px,stroke-dasharray: 5 5
+    class ITF_EM_Base interfaceClass
+```
+
+## Properties
+
+<details>
+<summary><strong>p_bStaEnable</strong></summary>
+
+Get &#39;Enabled&#39;  status
+
+```st
+PROPERTY p_bStaEnable : BOOL
+```
+
+**Access:** Read
+
+</details>
+
+<details>
+<summary><strong>p_bStaSimulation_On</strong></summary>
+
+```st
+PROPERTY p_bStaSimulation_On : BOOL
+```
+
+**Access:** Read
+
+</details>
+
+<details>
+<summary><strong>p_itfAlarmCollector</strong></summary>
+
+Property to get Alarm Collector status
+
+```st
+PROPERTY p_itfAlarmCollector : ITF_AlarmCollector
+```
+
+**Access:** Read
+
+</details>
+
+<details>
+<summary><strong>p_rstStaPackML</strong></summary>
+
+```st
+PROPERTY p_rstStaPackML : REFERENCE TO ST_PackML_Status
+```
+
+**Access:** Read
+
+</details>
+

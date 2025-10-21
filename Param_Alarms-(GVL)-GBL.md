@@ -1,0 +1,63 @@
+
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
+
+[Home](Home) · [GVLs](GVLs) · [GBL](GBL-library)
+
+Source: [GBL/PARAMs/Param_Alarms.TcGVL](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/PARAMs/Param_Alarms.TcGVL)
+
+# Param_Alarms (GVL)
+
+## Parameter Structure
+
+```mermaid
+classDiagram
+    class Param_Alarms {
+        &amp;lt;&amp;lt;GVL Parameters&amp;gt;&amp;gt;
+        INT c_nAlarmManager_MaxNrOfResetBtn = 1
+        UINT c_nMaxHandlersPerCollector = 50
+        UINT c_nMaxChildCollectorsPerCollector = 50
+        UINT c_nMaxNrOfListEntries = 100
+        UINT c_nMaxNumberHandlerExtentions = 5
+        UINT c_nMaxMessageLength = 30
+        UINT c_nVerboseStart = 10
+        UINT c_nVerboseEnd = 19
+        UINT c_nInfoStart = 20
+        UINT c_nInfoEnd = 29
+        UINT c_nWarningStart = 30
+        UINT c_nWarningEnd = 39
+        UINT c_nErrorStart = 40
+        UINT c_nErrorEnd = 49
+        UINT c_nCriticalStart = 50
+        UINT c_nCriticalEnd = 59
+        UINT c_nMaxValueOfSeverity = c_nCriticalEnd
+    }
+
+    %% Styling
+    classDef paramClass fill:#e1f5fe,stroke:#01579b,stroke-width:2px
+    class Param_Alarms paramClass
+```
+
+## Variables
+
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `c_nAlarmManager_MaxNrOfResetBtn` |`INT`| `1` | Maximum number of reset buttons available at a alarm manager |
+| `c_nMaxHandlersPerCollector` |`UINT`| `50` | Maximum number of alarm handlers allowed to connect to a alarm collector. |
+| `c_nMaxChildCollectorsPerCollector` |`UINT`| `50` | Maximum number of child alarm collectors allowed to connect to a parent alarm collector |
+| `c_nMaxNrOfListEntries` |`UINT`| `100` | Alarm list manager: Max number of active alarms for the list(array) length |
+| `c_nMaxNumberHandlerExtentions` |`UINT`| `5` | Maximum number of extentions that can be added to an alarmhandler |
+| `c_nMaxMessageLength` |`UINT`| `30` | Maximum length of a message text at a alarm handler |
+| `c_nVerboseStart` |`UINT`| `10` | Start number verbrose alarms |
+| `c_nVerboseEnd` |`UINT`| `19` | End number verbrose alarms |
+| `c_nInfoStart` |`UINT`| `20` | Start number Info alarms |
+| `c_nInfoEnd` |`UINT`| `29` | End number Info alarms |
+| `c_nWarningStart` |`UINT`| `30` | Start number Warning alarms |
+| `c_nWarningEnd` |`UINT`| `39` | End number Warning alarms |
+| `c_nErrorStart` |`UINT`| `40` | Start number Error alarms |
+| `c_nErrorEnd` |`UINT`| `49` | End number Error alarms |
+| `c_nCriticalStart` |`UINT`| `50` | Start number Critical alarms |
+| `c_nCriticalEnd` |`UINT`| `59` | End number Critical alarms |
+| `c_nMaxValueOfSeverity` |`UINT`| `c_nCriticalEnd` |  |
+

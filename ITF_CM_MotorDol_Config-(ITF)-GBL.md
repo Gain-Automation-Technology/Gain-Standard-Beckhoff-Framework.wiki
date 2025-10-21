@@ -1,0 +1,157 @@
+
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
+
+# ITF_CM_MotorDol_Config (INTERFACE)
+
+[Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
+
+Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Config/ITF_CM_MotorDol_Config.TcIO](GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Config/ITF_CM_MotorDol_Config.TcIO)
+
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Properties](#properties)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class ITF_CM_MotorDol_Config {
+        <<interface>>
+        +p_itfAlmFeedbackFwd : ITF_AlarmHandler_Config
+        +p_itfAlmFeedbackRev : ITF_AlarmHandler_Config
+        +p_itfAlmThermal : ITF_AlarmHandler_Config
+        +p_itfFbForward : itf_DigitalInput_Config
+        +p_itfFbReverse : itf_DigitalInput_Config
+        +p_itfForward : itf_DigitalOutput_Config
+        +p_itfReverse : itf_DigitalOutput_Config
+        +p_itfStart : itf_DigitalOutput_Config
+        +p_itfThThermOk : itf_DigitalInput_Config
+    }
+
+    %% Styling
+    classDef interfaceClass fill:#e1bee7,stroke:#8e24aa,stroke-width:2px,stroke-dasharray: 5 5
+    class ITF_CM_MotorDol_Config interfaceClass
+```
+
+## Properties
+
+<details>
+<summary><strong>p_itfAlmFeedbackFwd</strong></summary>
+
+Get/Set configuration
+
+```st
+PROPERTY p_itfAlmFeedbackFwd : ITF_AlarmHandler_Config
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_itfAlmFeedbackRev</strong></summary>
+
+Get/Set configuration
+
+```st
+PROPERTY p_itfAlmFeedbackRev : ITF_AlarmHandler_Config
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_itfAlmThermal</strong></summary>
+
+Get/Set configuration
+
+```st
+PROPERTY p_itfAlmThermal : ITF_AlarmHandler_Config
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_itfFbForward</strong></summary>
+
+Get/Set configuration
+
+```st
+PROPERTY p_itfFbForward : itf_DigitalInput_Config
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_itfFbReverse</strong></summary>
+
+Get/Set configuration
+
+```st
+PROPERTY p_itfFbReverse : itf_DigitalInput_Config
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_itfForward</strong></summary>
+
+Get/Set configuration
+
+```st
+PROPERTY p_itfForward : itf_DigitalOutput_Config
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_itfReverse</strong></summary>
+
+Get/Set configuration
+
+```st
+PROPERTY p_itfReverse : itf_DigitalOutput_Config
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_itfStart</strong></summary>
+
+Get/Set configuration
+
+```st
+PROPERTY p_itfStart : itf_DigitalOutput_Config
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_itfThThermOk</strong></summary>
+
+Get/Set configuration
+
+```st
+PROPERTY p_itfThThermOk : itf_DigitalInput_Config
+```
+
+**Access:** Read/Write
+
+</details>
+

@@ -1,0 +1,112 @@
+
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
+
+# FB_EM_Base (FUNCTION_BLOCK)
+
+[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+
+Source: [GBL/POUs/3_Equipment_Modules/Base/FB_EM_Base.TcPOU](GBL/POUs/3_Equipment_Modules/Base/FB_EM_Base.TcPOU)
+
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Total Members Overview](#total-members-overview)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [Methods](#methods)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class FB_EM_Base {
+        +m_AddHmi()
+        +m_Main()
+        +p_bStaEnable
+        +p_bStaSimulation_On
+        +p_itfAlarmCollector
+        +p_rstStaPackML
+        +p_sInstancePath : FB_Base
+        +i_bReqEnable : BOOL
+        +i_bReqReset : BOOL
+        +i_bStaSafetyOk : BOOL
+        +i_bReqSimulationOn : BOOL
+        +i_itfPackML_Parent : ITF_PackML_Parent
+        +i_itfAlarmCollector_Parent : ITF_AlarmCollector
+        +q_bStaEnabled : BOOL
+        +q_stStaPackML : ST_PackML_Status
+    }
+
+    class FB_BaseExt {
+    }
+
+    FB_EM_Base --|> FB_BaseExt : extends
+
+    class ITF_EM_Base {
+        <<interface>>
+    }
+
+    FB_EM_Base ..|> ITF_EM_Base : implements
+```
+
+## Total Members Overview
+
+| Inherited from | Name | Type | Description |
+|---------------|------|------|-------------|
+| FB_EM_Base | m_AddHmi | Method | Method to add HMI. Returns TRUE if HMI is added. |
+| FB_EM_Base | m_Main | Method | Main method of the FB |
+| FB_EM_Base | p_bStaEnable | Property |  |
+| FB_EM_Base | p_bStaSimulation_On | Property |  |
+| FB_EM_Base | p_itfAlarmCollector | Property |  |
+| FB_EM_Base | p_rstStaPackML | Property |  |
+| FB_Base | p_sInstancePath | Property |  |
+
+## Relationships
+
+### Inheritance/Extension
+
+- Extends: [FB_BaseExt](FB_BaseExt-%28POU%29-GBL)
+## Inputs
+
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `i_bReqEnable` |`BOOL`| `` | Request to enable the module |
+| `i_bReqReset` |`BOOL`| `` | Request reset of all alarms etc.. |
+| `i_bStaSafetyOk` |`BOOL`| `` | Emergencystops are Ok |
+| `i_bReqSimulationOn` |`BOOL`| `FALSE` | Request simulation, no hardware used/needed |
+| `i_itfPackML_Parent` |`ITF_PackML_Parent`| `` | Interface to the parent Omac PackML |
+| `i_itfAlarmCollector_Parent` |`ITF_AlarmCollector`| `` | Interface of the parent alarm collector |
+
+## Outputs
+
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `q_bStaEnabled` |`BOOL`| `` |  |
+| `q_stStaPackML` |[ST_PackML_Status](ST_PackML_Status-%28DUT%29-GBL)| `` | PackML |
+
+
+## Methods
+
+<details>
+<summary><strong>m_AddHmi</strong></summary>
+
+Method to add HMI.
+Returns TRUE if HMI is added.
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_itfHmi` | `ITF_Hmi_Base` | INPUT |  |
+
+</details>
+
+<details>
+<summary><strong>m_Main</strong></summary>
+
+Main method of the FB
+
+</details>
+

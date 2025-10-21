@@ -1,0 +1,111 @@
+
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
+
+# ITF_MachineControlsManager_Config (INTERFACE)
+
+[Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
+
+Source: [GBL/POUs/1_Management_Layer/MachineControlsManagement/_Config/ITF_MachineControlsManager_Config.TcIO](GBL/POUs/1_Management_Layer/MachineControlsManagement/_Config/ITF_MachineControlsManager_Config.TcIO)
+
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Properties](#properties)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class ITF_MachineControlsManager_Config {
+        <<interface>>
+        +p_aItfDiBtnStart : ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStartButtons] OF ITF_DigitalInput_Config
+        +p_aItfDiBtnStop : ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStopButtons] OF ITF_DigitalInput_Config
+        +p_itfDoStartButtonLight : ITF_DigitalOutput_Config
+        +p_itfDoStopButtonLight : ITF_DigitalOutput_Config
+        +p_itfStackLight : ITF_StackLight_Config
+        +p_tmStartButtonLight_FlashTime : TIME
+    }
+
+    %% Styling
+    classDef interfaceClass fill:#e1bee7,stroke:#8e24aa,stroke-width:2px,stroke-dasharray: 5 5
+    class ITF_MachineControlsManager_Config interfaceClass
+```
+
+## Properties
+
+<details>
+<summary><strong>p_aItfDiBtnStart</strong></summary>
+
+```st
+PROPERTY p_aItfDiBtnStart : ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStartButtons] OF ITF_DigitalInput_Config
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_aItfDiBtnStop</strong></summary>
+
+```st
+PROPERTY p_aItfDiBtnStop : ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStopButtons] OF ITF_DigitalInput_Config
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_itfDoStartButtonLight</strong></summary>
+
+Get/Set configuration
+
+```st
+PROPERTY p_itfDoStartButtonLight : ITF_DigitalOutput_Config
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_itfDoStopButtonLight</strong></summary>
+
+Get/Set configuration
+
+```st
+PROPERTY p_itfDoStopButtonLight : ITF_DigitalOutput_Config
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_itfStackLight</strong></summary>
+
+Get/Set configuration
+
+```st
+PROPERTY p_itfStackLight : ITF_StackLight_Config
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_tmStartButtonLight_FlashTime</strong></summary>
+
+Get/Set configuration
+
+```st
+PROPERTY p_tmStartButtonLight_FlashTime : TIME
+```
+
+**Access:** Read/Write
+
+</details>
+

@@ -1,0 +1,227 @@
+
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
+
+# ITF_AlarmHandler (INTERFACE)
+
+[Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
+
+Source: [GBL/POUs/1_Management_Layer/AlarmManagement/AlarmHandler/_DUTs/ITF_AlarmHandler.TcIO](GBL/POUs/1_Management_Layer/AlarmManagement/AlarmHandler/_DUTs/ITF_AlarmHandler.TcIO)
+
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Methods](#methods)
+- [Properties](#properties)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class ITF_AlarmHandler {
+        <<interface>>
+        +p_bStaClearable : BOOL
+        +p_bStaEnabled : BOOL
+        +p_bStaRaised : BOOL
+        +p_eAlarmState : E_Alarm_Severity
+        +p_itfAlarmCollector : ITF_AlarmCollector
+        +p_itfConfig : ITF_AlarmHandler_Config
+        +p_sEventText : STRING(255)
+        +p_stIpSourceInfo : I_TcSourceInfo
+        +p_tmTimeCleared : LTIME
+        +p_tmTimeRaised : LTIME
+        +m_AddExtension() BOOL
+        +m_CmdClear()
+        +m_CmdRaise()
+        +m_Update()
+    }
+
+    %% Styling
+    classDef interfaceClass fill:#e1bee7,stroke:#8e24aa,stroke-width:2px,stroke-dasharray: 5 5
+    class ITF_AlarmHandler interfaceClass
+```
+
+## Methods
+
+<details>
+<summary><strong>m_AddExtension</strong> → BOOL</summary>
+
+Add extension
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_ItfExtension` | `ITF_AlarmHandlerExtension` | INPUT |  |
+
+#### Returns
+**BOOL**
+</details>
+
+<details>
+<summary><strong>m_CmdClear</strong></summary>
+
+Methode to reset the alarm
+
+</details>
+
+<details>
+<summary><strong>m_CmdRaise</strong></summary>
+
+Methode to set the alarm with optional message texts, with adjustable delay time
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_sMessage` | `STRING(Param_Alarms.c_nMaxMessageLength)` | INPUT |  |
+
+</details>
+
+<details>
+<summary><strong>m_Update</strong></summary>
+
+Set value
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_bCmdRaise` | `BOOL` | INPUT |  |
+| `i_sMessage` | `STRING(Param_Alarms.c_nMaxMessageLength)` | INPUT |  |
+
+</details>
+
+## Properties
+
+<details>
+<summary><strong>p_bStaClearable</strong></summary>
+
+Alarm can be cleared
+
+```st
+PROPERTY p_bStaClearable : BOOL
+```
+
+**Access:** Read
+
+</details>
+
+<details>
+<summary><strong>p_bStaEnabled</strong></summary>
+
+Alarm is enabled
+
+```st
+PROPERTY p_bStaEnabled : BOOL
+```
+
+**Access:** Read
+
+</details>
+
+<details>
+<summary><strong>p_bStaRaised</strong></summary>
+
+If true, the alarm is raised/active.
+
+```st
+PROPERTY p_bStaRaised : BOOL
+```
+
+**Access:** Read
+
+</details>
+
+<details>
+<summary><strong>p_eAlarmState</strong></summary>
+
+Active alarm state
+
+```st
+PROPERTY p_eAlarmState : E_Alarm_Severity
+```
+
+**Access:** Read
+
+</details>
+
+<details>
+<summary><strong>p_itfAlarmCollector</strong></summary>
+
+Gets the interface to the configuration
+
+```st
+PROPERTY p_itfAlarmCollector : ITF_AlarmCollector
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_itfConfig</strong></summary>
+
+Gets the interface to the configuration
+
+```st
+PROPERTY p_itfConfig : ITF_AlarmHandler_Config
+```
+
+**Access:** Read
+
+</details>
+
+<details>
+<summary><strong>p_sEventText</strong></summary>
+
+Additional event text of the alarm
+
+```st
+PROPERTY p_sEventText : STRING(255)
+```
+
+**Access:** Read
+
+</details>
+
+<details>
+<summary><strong>p_stIpSourceInfo</strong></summary>
+
+Interface to the alarm source
+
+```st
+PROPERTY p_stIpSourceInfo : I_TcSourceInfo
+```
+
+**Access:** Read
+
+</details>
+
+<details>
+<summary><strong>p_tmTimeCleared</strong></summary>
+
+Tiime when alarm is cleared
+
+```st
+PROPERTY p_tmTimeCleared : LTIME
+```
+
+**Access:** Read
+
+</details>
+
+<details>
+<summary><strong>p_tmTimeRaised</strong></summary>
+
+Time when alarm is raised
+
+```st
+PROPERTY p_tmTimeRaised : LTIME
+```
+
+**Access:** Read
+
+</details>
+

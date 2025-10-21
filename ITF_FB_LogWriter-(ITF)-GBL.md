@@ -1,0 +1,81 @@
+
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
+
+# ITF_FB_LogWriter (INTERFACE)
+
+[Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
+
+Source: [GBL/POUs/5_Auxiliary/Logging/_DUTs/ITF_FB_LogWriter.TcIO](GBL/POUs/5_Auxiliary/Logging/_DUTs/ITF_FB_LogWriter.TcIO)
+
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Methods](#methods)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class ITF_FB_LogWriter {
+        <<interface>>
+        +m_AddParam() BOOL
+        +m_Finish() BOOL
+        +m_InitLog()
+    }
+
+    %% Styling
+    classDef interfaceClass fill:#e1bee7,stroke:#8e24aa,stroke-width:2px,stroke-dasharray: 5 5
+    class ITF_FB_LogWriter interfaceClass
+```
+
+## Methods
+
+<details>
+<summary><strong>m_AddParam</strong> → BOOL</summary>
+
+Add param
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_sParamName` | `T_MaxString` | INPUT |  |
+| `i_sValue` | `T_MaxString` | INPUT |  |
+
+#### Returns
+**BOOL**
+</details>
+
+<details>
+<summary><strong>m_Finish</strong> → BOOL</summary>
+
+Finish
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_eSeverity` | `E_LogSeverity` | INPUT |  |
+
+#### Returns
+**BOOL**
+</details>
+
+<details>
+<summary><strong>m_InitLog</strong></summary>
+
+Initialize log
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_sPosition` | `T_MaxString` | INPUT |  |
+| `i_sPouName` | `T_MaxString` | INPUT |  |
+| `i_sInstance` | `T_MaxString` | INPUT |  |
+| `i_sDescription` | `T_MaxString` | INPUT |  |
+
+</details>
+

@@ -1,0 +1,45 @@
+
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
+
+# ITF_DigitalOutput_Config (INTERFACE)
+
+[Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
+
+Source: [GBL/POUs/5_Auxiliary/IO/DigitalOutput/_Config/ITF_DigitalOutput_Config.TcIO](GBL/POUs/5_Auxiliary/IO/DigitalOutput/_Config/ITF_DigitalOutput_Config.TcIO)
+
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Properties](#properties)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class ITF_DigitalOutput_Config {
+        <<interface>>
+        +p_bCfgInvert : Bool
+    }
+
+    %% Styling
+    classDef interfaceClass fill:#e1bee7,stroke:#8e24aa,stroke-width:2px,stroke-dasharray: 5 5
+    class ITF_DigitalOutput_Config interfaceClass
+```
+
+## Properties
+
+<details>
+<summary><strong>p_bCfgInvert</strong></summary>
+
+Get/Set configuration
+
+```st
+PROPERTY p_bCfgInvert : Bool
+```
+
+**Access:** Read/Write
+
+</details>
+

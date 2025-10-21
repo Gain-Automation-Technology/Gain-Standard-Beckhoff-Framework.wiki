@@ -1,0 +1,59 @@
+
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
+
+# ITF_PushButtonLight_Config (INTERFACE)
+
+[Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
+
+Source: [GBL/POUs/5_Auxiliary/IO/PushButtonLight/_Config/ITF_PushButtonLight_Config.TcIO](GBL/POUs/5_Auxiliary/IO/PushButtonLight/_Config/ITF_PushButtonLight_Config.TcIO)
+
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Properties](#properties)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class ITF_PushButtonLight_Config {
+        <<interface>>
+        +p_itfLight : ITF_Light_Config
+        +p_itfPushButton : ITF_DigitalInput_Config
+    }
+
+    %% Styling
+    classDef interfaceClass fill:#e1bee7,stroke:#8e24aa,stroke-width:2px,stroke-dasharray: 5 5
+    class ITF_PushButtonLight_Config interfaceClass
+```
+
+## Properties
+
+<details>
+<summary><strong>p_itfLight</strong></summary>
+
+Get/Set configuration
+
+```st
+PROPERTY p_itfLight : ITF_Light_Config
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_itfPushButton</strong></summary>
+
+Get/Set configuration
+
+```st
+PROPERTY p_itfPushButton : ITF_DigitalInput_Config
+```
+
+**Access:** Read/Write
+
+</details>
+

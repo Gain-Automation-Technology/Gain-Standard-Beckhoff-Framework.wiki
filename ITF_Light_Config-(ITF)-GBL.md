@@ -1,0 +1,73 @@
+
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
+
+# ITF_Light_Config (INTERFACE)
+
+[Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
+
+Source: [GBL/POUs/5_Auxiliary/IO/Light/_Config/ITF_Light_Config.TcIO](GBL/POUs/5_Auxiliary/IO/Light/_Config/ITF_Light_Config.TcIO)
+
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Properties](#properties)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class ITF_Light_Config {
+        <<interface>>
+        +p_itfLight : ITF_DigitalOutput_Config
+        +p_tmCfgFlashTimeOff : Time
+        +p_tmCfgFlashTimeOn : Time
+    }
+
+    %% Styling
+    classDef interfaceClass fill:#e1bee7,stroke:#8e24aa,stroke-width:2px,stroke-dasharray: 5 5
+    class ITF_Light_Config interfaceClass
+```
+
+## Properties
+
+<details>
+<summary><strong>p_itfLight</strong></summary>
+
+Get/Set configuration
+
+```st
+PROPERTY p_itfLight : ITF_DigitalOutput_Config
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_tmCfgFlashTimeOff</strong></summary>
+
+Get/Set configuration
+
+```st
+PROPERTY p_tmCfgFlashTimeOff : Time
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_tmCfgFlashTimeOn</strong></summary>
+
+Get/Set configuration
+
+```st
+PROPERTY p_tmCfgFlashTimeOn : Time
+```
+
+**Access:** Read/Write
+
+</details>
+

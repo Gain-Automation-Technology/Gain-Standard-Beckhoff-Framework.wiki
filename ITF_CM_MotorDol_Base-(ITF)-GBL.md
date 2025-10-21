@@ -1,0 +1,120 @@
+
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
+
+# ITF_CM_MotorDol_Base (INTERFACE)
+
+[Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
+
+Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_Base/_DUTs/ITF_CM_MotorDol_Base.TcIO](GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_Base/_DUTs/ITF_CM_MotorDol_Base.TcIO)
+
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Methods](#methods)
+- [Properties](#properties)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class ITF_CM_MotorDol_Base {
+        <<interface>>
+        +p_bStaReady : BOOL
+        +p_bStaRunningFwd : BOOL
+        +p_bStaRunningRev : BOOL
+        +p_bStaStandstill : BOOL
+        +m_StartFwd() BOOL
+        +m_StartRev() BOOL
+        +m_Stop() BOOL
+    }
+
+    %% Styling
+    classDef interfaceClass fill:#e1bee7,stroke:#8e24aa,stroke-width:2px,stroke-dasharray: 5 5
+    class ITF_CM_MotorDol_Base interfaceClass
+```
+
+## Methods
+
+<details>
+<summary><strong>m_StartFwd</strong> → BOOL</summary>
+
+Enable fwd
+
+#### Returns
+**BOOL**
+</details>
+
+<details>
+<summary><strong>m_StartRev</strong> → BOOL</summary>
+
+Enable rev
+
+#### Returns
+**BOOL**
+</details>
+
+<details>
+<summary><strong>m_Stop</strong> → BOOL</summary>
+
+Disable functionality
+
+#### Returns
+**BOOL**
+</details>
+
+## Properties
+
+<details>
+<summary><strong>p_bStaReady</strong></summary>
+
+Get a BOOLEAN indicating whether the motor is ready or not
+
+```st
+PROPERTY p_bStaReady : BOOL
+```
+
+**Access:** Read
+
+</details>
+
+<details>
+<summary><strong>p_bStaRunningFwd</strong></summary>
+
+Get a BOOLEAN indicating whether the motor is moving forward or not
+
+```st
+PROPERTY p_bStaRunningFwd : BOOL
+```
+
+**Access:** Read
+
+</details>
+
+<details>
+<summary><strong>p_bStaRunningRev</strong></summary>
+
+Get a BOOLEAN indicating whether the motor is moving in reverse or not
+
+```st
+PROPERTY p_bStaRunningRev : BOOL
+```
+
+**Access:** Read
+
+</details>
+
+<details>
+<summary><strong>p_bStaStandstill</strong></summary>
+
+Get a BOOLEAN indicating whether the motor is in standstill or not
+
+```st
+PROPERTY p_bStaStandstill : BOOL
+```
+
+**Access:** Read
+
+</details>
+

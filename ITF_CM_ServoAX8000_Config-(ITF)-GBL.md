@@ -1,0 +1,223 @@
+
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
+
+# ITF_CM_ServoAX8000_Config (INTERFACE)
+
+[Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
+
+Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoAX8000/_Config/ITF_CM_ServoAX8000_Config.TcIO](GBL/POUs/4_Control_Modules/Motion/CM_ServoAX8000/_Config/ITF_CM_ServoAX8000_Config.TcIO)
+
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Properties](#properties)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class ITF_CM_ServoAX8000_Config {
+        <<interface>>
+        +p_bEnableManualReference : BOOL
+        +p_bMotorHasBrake : BOOL
+        +p_bReqPosAfterReference : BOOL
+        +p_eSetReferencetype : E_CM_Servo_ReferenceSwitchType
+        +p_fReqPosAfterReference : LREAL
+        +p_fSetMaxRefDistance : LREAL
+        +p_fSetMaxTorque : LREAL
+        +p_fSetReferenceTorque : LREAL
+        +p_itfAlmNotRef : ITF_AlarmHandler_Config
+        +p_itfAlmRefRunning : ITF_AlarmHandler_Config
+    }
+
+    %% Styling
+    classDef interfaceClass fill:#e1bee7,stroke:#8e24aa,stroke-width:2px,stroke-dasharray: 5 5
+    class ITF_CM_ServoAX8000_Config interfaceClass
+```
+
+## Properties
+
+<details>
+<summary><strong>p_bEnableManualReference</strong></summary>
+
+Get/Set configuration
+
+```st
+PROPERTY p_bEnableManualReference : BOOL
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_bMotorHasBrake</strong></summary>
+
+Get/Set configuration
+
+```st
+PROPERTY p_bMotorHasBrake : BOOL
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_bReqPosAfterReference</strong></summary>
+
+Get/Set configuration
+
+```st
+PROPERTY p_bReqPosAfterReference : BOOL
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_eSetReferencetype</strong></summary>
+
+Get/Set configuration
+
+```st
+PROPERTY p_eSetReferencetype : E_CM_Servo_ReferenceSwitchType
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_fReqPosAfterReference</strong></summary>
+
+Get/Set configuration
+
+```st
+PROPERTY p_fReqPosAfterReference : LREAL
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_fSetMaxRefDistance</strong></summary>
+
+Get/Set configuration
+
+```st
+PROPERTY p_fSetMaxRefDistance : LREAL
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_fSetMaxTorque</strong></summary>
+
+Get/Set configuration
+
+```st
+PROPERTY p_fSetMaxTorque : LREAL
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_fSetReferenceTorque</strong></summary>
+
+Get/Set configuration
+
+```st
+PROPERTY p_fSetReferenceTorque : LREAL
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_itfAlmNotRef</strong></summary>
+
+Get/Set configuration
+
+```st
+PROPERTY p_itfAlmNotRef : ITF_AlarmHandler_Config
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_itfAlmRefRunning</strong></summary>
+
+Get/Set configuration
+
+```st
+PROPERTY p_itfAlmRefRunning : ITF_AlarmHandler_Config
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_itfAlmRefToLong</strong></summary>
+
+Get/Set configuration
+
+```st
+PROPERTY p_itfAlmRefToLong : ITF_AlarmHandler_Config
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_itfAlmServoDrive</strong></summary>
+
+Get/Set configuration
+
+```st
+PROPERTY p_itfAlmServoDrive : ITF_AlarmHandler_Config
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_itfDtReference</strong></summary>
+
+Get/Set configuration
+
+```st
+PROPERTY p_itfDtReference : ITF_DigitalInput_Config
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_tmReferenceTimeOut</strong></summary>
+
+Get/Set configuration
+
+```st
+PROPERTY p_tmReferenceTimeOut : TIME
+```
+
+**Access:** Read/Write
+
+</details>
+

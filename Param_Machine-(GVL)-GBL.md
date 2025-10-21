@@ -1,0 +1,43 @@
+
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
+
+[Home](Home) · [GVLs](GVLs) · [GBL](GBL-library)
+
+Source: [GBL/PARAMs/Param_Machine.TcGVL](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/PARAMs/Param_Machine.TcGVL)
+
+# Param_Machine (GVL)
+
+## Parameter Structure
+
+```mermaid
+classDiagram
+    class Param_Machine {
+        &amp;lt;&amp;lt;GVL Parameters&amp;gt;&amp;gt;
+        INT c_nMachineControlsManager_NrOfStartButtons = 1
+        INT c_nMachineControlsManager_NrOfStopButtons = 1
+        INT c_nNrOfEthercatMasters = 4
+        INT c_nMaxNrOfUnits = 25
+        INT c_nCmValve_MaxNrOfFeedbacks = 10
+        INT c_nCmMotorVfdLenzeI5xx_NrOfDriveParams = 5
+        INT c_nCmMotorVfdLenzeI5xx_NrOfMotorParams = 9
+    }
+
+    %% Styling
+    classDef paramClass fill:#e1f5fe,stroke:#01579b,stroke-width:2px
+    class Param_Machine paramClass
+```
+
+## Variables
+
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `c_nMachineControlsManager_NrOfStartButtons` |`INT`| `1` | Number of start buttons available at the Machine Controls Manager |
+| `c_nMachineControlsManager_NrOfStopButtons` |`INT`| `1` | Number of stop buttons available at the Machine Controls Manager |
+| `c_nNrOfEthercatMasters` |`INT`| `4` | Actual number of EthercatMasters available |
+| `c_nMaxNrOfUnits` |`INT`| `25` | Maximum number of Units |
+| `c_nCmValve_MaxNrOfFeedbacks` |`INT`| `10` | CM_Valve max number of feedbacks (On and Off together is 1 feedback) |
+| `c_nCmMotorVfdLenzeI5xx_NrOfDriveParams` |`INT`| `5` | CM_MotorVFD_Lenze_i5xx number of drive parameters |
+| `c_nCmMotorVfdLenzeI5xx_NrOfMotorParams` |`INT`| `9` | CM_MotorVFD_Lenze_i5xx number of motor parameters |
+

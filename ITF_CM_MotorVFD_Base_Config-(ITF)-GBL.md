@@ -1,0 +1,115 @@
+
+<div style="margin-bottom: 12px;">
+	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+</div>
+
+# ITF_CM_MotorVFD_Base_Config (INTERFACE)
+
+[Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
+
+Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Base/_DUTs/ITF_CM_MotorVFD_Base_Config.TcIO](GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Base/_DUTs/ITF_CM_MotorVFD_Base_Config.TcIO)
+
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Properties](#properties)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class ITF_CM_MotorVFD_Base_Config {
+        <<interface>>
+        +p_bCfgAlwReverse : BOOL
+        +p_bCfgInvertRotation : BOOL
+        +p_fCfgJogSpeed_Fast : LREAL
+        +p_fCfgJogSpeed_Slow : LREAL
+        +p_fCfgVelocityWindowSize : LREAL
+        +p_rstCfgAlmInvalidVelocity : REFERENCE TO ST_AlarmHandler_Config
+        +p_rstCfgAlmReverseNotAllowed : REFERENCE TO ST_AlarmHandler_Config
+    }
+
+    %% Styling
+    classDef interfaceClass fill:#e1bee7,stroke:#8e24aa,stroke-width:2px,stroke-dasharray: 5 5
+    class ITF_CM_MotorVFD_Base_Config interfaceClass
+```
+
+## Properties
+
+<details>
+<summary><strong>p_bCfgAlwReverse</strong></summary>
+
+```st
+PROPERTY p_bCfgAlwReverse : BOOL
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_bCfgInvertRotation</strong></summary>
+
+```st
+PROPERTY p_bCfgInvertRotation : BOOL
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_fCfgJogSpeed_Fast</strong></summary>
+
+```st
+PROPERTY p_fCfgJogSpeed_Fast : LREAL
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_fCfgJogSpeed_Slow</strong></summary>
+
+```st
+PROPERTY p_fCfgJogSpeed_Slow : LREAL
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_fCfgVelocityWindowSize</strong></summary>
+
+```st
+PROPERTY p_fCfgVelocityWindowSize : LREAL
+```
+
+**Access:** Read/Write
+
+</details>
+
+<details>
+<summary><strong>p_rstCfgAlmInvalidVelocity</strong></summary>
+
+```st
+PROPERTY p_rstCfgAlmInvalidVelocity : REFERENCE TO ST_AlarmHandler_Config
+```
+
+**Access:** Read
+
+</details>
+
+<details>
+<summary><strong>p_rstCfgAlmReverseNotAllowed</strong></summary>
+
+```st
+PROPERTY p_rstCfgAlmReverseNotAllowed : REFERENCE TO ST_AlarmHandler_Config
+```
+
+**Access:** Read
+
+</details>
+
