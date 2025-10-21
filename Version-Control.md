@@ -1,1 +1,0 @@
-<!-- Version Control page is only visible in the private wiki. -->
