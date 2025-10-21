@@ -151,4 +151,4 @@ The **Management Layer** provides system-wide services:
 
 ---
 
-<!-- generated: 21-10-2025 10:36 UTC +02:00 -->
+<!-- generated: 21-10-2025 10:50 UTC +02:00 -->
