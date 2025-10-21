@@ -29,20 +29,6 @@ _No libraries depend on this library._
 
 ---
 
-## 🔧 POUs (Program Organization Units)
-
-### Function Blocks (FB)
-- [CM_Servo_FlyingSawAddon](CM_Servo_FlyingSawAddon-(POU)-GBL_FlyingSaw)
-
-### Functions (FUN)
-_No Functions found._
-
-### Programs (PRG)
-_No Programs found._
-
-### Other POUs
-_No other POUs found._
-
 
 ---
 
@@ -55,6 +41,14 @@ _No other POUs found._
 
 ---
 
+## 📝 Library Status
+
+_This library is currently being processed. Content will be available once generation is complete._
+
+### Quick Navigation
+- [Browse All POUs](POUs)
+- [Browse All Data Types](Data-Types)
+- [Return to Home](Home)
 
 ## 🔗 Quick Links
 
