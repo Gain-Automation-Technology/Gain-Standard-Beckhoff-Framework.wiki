@@ -6,6 +6,11 @@
 # Welcome to Gain Beckhoff Library
 
 <div style="display:flex; gap:16px; flex-wrap:wrap;">
+<a href="Gain-PLC-Standard" style="flex:1 1 240px; text-decoration:none;">
+<div style="border:1px solid #ddd; border-radius:8px; padding:16px; text-align:center;">
+  <strong>Gain PLC Standard</strong>
+</div>
+</a>
 <a href="PLC-Library-documentation" style="flex:1 1 240px; text-decoration:none;">
 <div style="border:1px solid #ddd; border-radius:8px; padding:16px; text-align:center;">
   <strong>PLC Library documentation</strong>
@@ -39,4 +44,4 @@ This documentation uses standard TwinCAT terminology:
 
 ---
 
-<!-- generated: 21-10-2025 11:01 UTC +02:00 -->
+<!-- generated: 21-10-2025 11:14 UTC +02:00 -->
