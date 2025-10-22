@@ -29,12 +29,27 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init |
-| ---- | ---- | ---- |
+| Name | Type | Init | Comments |
+| ---- | ---- | ---- | ---- |
 | `iOwnPhysicalAddr` |`UINT`| `` |
 | `iOwnAutoIncAddr` |`UINT`| `` |
 | `stPhysicalAddr` |[ST_ECAT_PortAddr](ST_ECAT_PortAddr-%28DUT%29-GBL)| `` |
 | `stAutoIncAddr` |[ST_ECAT_PortAddr](ST_ECAT_PortAddr-%28DUT%29-GBL)| `` |
 | `iPortDelay` |`ARRAY[0..2] OF UDINT`| `` |
 | `iReserved` |`ARRAY[0..7] OF UDINT`| `` |
+
+## Declaration
+
+```st
+TYPE ST_ECAT_TopologyData :
+STRUCT
+	iOwnPhysicalAddr	: UINT;
+	iOwnAutoIncAddr		: UINT;
+	stPhysicalAddr		: ST_ECAT_PortAddr;
+	stAutoIncAddr		: ST_ECAT_PortAddr;
+	iPortDelay			: ARRAY[0..2] OF UDINT;	// EC_AD, EC_DB, EC_BC
+	iReserved			: ARRAY[0..7] OF UDINT;
+END_STRUCT
+END_TYPE
+```
 

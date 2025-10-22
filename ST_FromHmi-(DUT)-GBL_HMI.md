@@ -31,8 +31,8 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init |
-| ---- | ---- | ---- |
+| Name | Type | Init | Comments |
+| ---- | ---- | ---- | ---- |
 | `bPressed` |`BOOL`| `` |
 | `bSpare1` |`BOOL`| `` |
 | `bSpare2` |`BOOL`| `` |
@@ -41,4 +41,21 @@ classDiagram
 | `bSpare5` |`BOOL`| `` |
 | `bSpare6` |`BOOL`| `` |
 | `bSpare7` |`BOOL`| `` |
+
+## Declaration
+
+```st
+TYPE ST_FromHmi :
+STRUCT
+	bPressed	: BOOL;
+	bSpare1		: BOOL;
+	bSpare2		: BOOL;
+	bSpare3		: BOOL;
+	bSpare4		: BOOL;
+	bSpare5		: BOOL;
+	bSpare6		: BOOL;
+	bSpare7		: BOOL;	
+END_STRUCT
+END_TYPE
+```
 

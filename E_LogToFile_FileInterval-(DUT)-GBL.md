@@ -27,9 +27,25 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init |
-| ---- | ---- | ---- |
+| Name | Type | Init | Comments |
+| ---- | ---- | ---- | ---- |
 | `Day` |``| `` |
 | `Week` |``| `` |
 | `Month` |``| `` |
+
+## Declaration
+
+```st
+(* Enum for indicating severity of the log message *)
+{attribute &#39;qualified_only&#39;}
+{attribute &#39;strict&#39;}
+{attribute &#39;to_string&#39;} 
+TYPE E_LogToFile_FileInterval :
+(
+	Day,
+	Week,
+	Month
+);
+END_TYPE
+```
 

@@ -26,9 +26,23 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init |
-| ---- | ---- | ---- |
+| Name | Type | Init | Comments |
+| ---- | ---- | ---- | ---- |
 | `nValue` |`DINT`| `` |
 | `nMinValue` |`DINT`| `` |
 | `nMaxValue` |`DINT`| `` |
+
+## Declaration
+
+```st
+TYPE ST_Parameter_DINT_Hmi :
+STRUCT
+	/// value of the parameter	
+	nValue		: DINT;
+	/// limits of the parameter
+	nMinValue		: DINT;
+	nMaxValue		: DINT;
+END_STRUCT
+END_TYPE
+```
 

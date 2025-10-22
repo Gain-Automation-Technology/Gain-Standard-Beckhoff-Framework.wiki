@@ -38,8 +38,8 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init |
-| ---- | ---- | ---- |
+| Name | Type | Init | Comments |
+| ---- | ---- | ---- | ---- |
 | `sPackML_InstancePath` |`STRING`| `` |
 | `eActMode` |[E_PackML_Mode](E_PackML_Mode-%28DUT%29-GBL)| `E_PackML_Mode.Production` |
 | `eReqMode` |[E_PackML_Mode](E_PackML_Mode-%28DUT%29-GBL)| `E_PackML_Mode.Production` |
@@ -57,4 +57,36 @@ classDiagram
 | `nReqSubState` |`INT`| `` |
 | `bSubStateEntry` |`BOOL`| `` |
 | `bChildrenStateComplete` |`BOOL`| `` |
+
+## Declaration
+
+```st
+TYPE ST_PackML_Status :
+STRUCT
+// Local &amp; Children
+	sPackML_InstancePath	: STRING;
+	
+	eActMode				: E_PackML_Mode :=  E_PackML_Mode.Production;
+	eReqMode				: E_PackML_Mode :=  E_PackML_Mode.Production;
+	eActState				: E_PackML_State;
+	eReqState				: E_PackML_State;
+
+	bStateComplete			: BOOL;	// SC; Local state and children have state complete (to parent)
+
+	nActSubState			: INT;
+	
+	bAlwStateChange			: BOOL;		// From parent
+	bModeChangeInProcess	: BOOL;
+	stReqCntrlCmd			: ST_PackML_CntrlCmdBits;
+	eActCntrlCmd			: E_PackML_CntrlCmd;
+	bStateEntry				: BOOL;
+	bStateChangeInProcess	: BOOL;
+	tmStateTime				: TIME;
+	nReqSubState			: INT;
+	bSubStateEntry			: BOOL;
+	bChildrenStateComplete	: BOOL;	
+	
+END_STRUCT
+END_TYPE
+```
 

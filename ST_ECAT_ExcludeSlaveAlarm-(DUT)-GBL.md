@@ -25,8 +25,19 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init |
-| ---- | ---- | ---- |
+| Name | Type | Init | Comments |
+| ---- | ---- | ---- | ---- |
 | `nECAddr` |`UINT`| `` |
 | `bDisablealarm` |`BOOL`| `` |
+
+## Declaration
+
+```st
+TYPE ST_ECAT_ExcludeSlaveAlarm :
+STRUCT
+	nECAddr			: UINT;		// EtherCAT Slave Addr
+	bDisablealarm	: BOOL;
+END_STRUCT
+END_TYPE
+```
 

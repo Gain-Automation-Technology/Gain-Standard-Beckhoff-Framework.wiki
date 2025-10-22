@@ -33,8 +33,8 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init |
-| ---- | ---- | ---- |
+| Name | Type | Init | Comments |
+| ---- | ---- | ---- | ---- |
 | `Idle` |``| `c_nSeqIdle` |
 | `Start` |``| `c_nSeqStart` |
 | `GetFileInfo` |``| `` |
@@ -44,4 +44,30 @@ classDiagram
 | `AbortFileSearch` |``| `` |
 | `Ready` |``| `c_nSeqReady` |
 | `Error` |``| `c_nSeqError` |
+
+## Declaration
+
+```st
+(* Enum for indicating severity of the log message *)
+{attribute &#39;qualified_only&#39;}
+{attribute &#39;strict&#39;}
+{attribute &#39;to_string&#39;} 
+TYPE E_LogToFile_Seq_DeleteFiles :
+(
+	Idle	:= c_nSeqIdle,
+	Start	:= c_nSeqStart,
+	
+	GetFileInfo,
+	CheckFileInfo,
+	GetNextFile,
+	
+	DeleteFile,
+	
+	AbortFileSearch,
+	
+	Ready	:= c_nSeqReady,
+	Error	:= c_nSeqError
+);
+END_TYPE
+```
 

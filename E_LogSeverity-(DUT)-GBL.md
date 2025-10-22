@@ -31,8 +31,8 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init |
-| ---- | ---- | ---- |
+| Name | Type | Init | Comments |
+| ---- | ---- | ---- | ---- |
 | `None` |``| `0` |
 | `Fatal` |``| `1` |
 | `Error` |``| `2` |
@@ -40,4 +40,24 @@ classDiagram
 | `Info` |``| `4` |
 | `Debug` |``| `5` |
 | `Trace` |``| `6` |
+
+## Declaration
+
+```st
+(* Enum for indicating severity of the log message *)
+{attribute &#39;qualified_only&#39;}
+{attribute &#39;strict&#39;}
+{attribute &#39;to_string&#39;} 
+TYPE E_LogSeverity :
+(
+	None	:= 0,
+	Fatal	:= 1,
+	Error	:= 2,
+	Warn	:= 3,
+	Info	:= 4,
+	Debug	:= 5,
+	Trace	:= 6
+);
+END_TYPE
+```
 

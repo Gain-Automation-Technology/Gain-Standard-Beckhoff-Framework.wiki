@@ -5,7 +5,7 @@
 
 [Home](Home) · [Data Types](Data-Types) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/Calc Math/_DUTs/ST_ComplexValue.TcDUT](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Calc Math/_DUTs/ST_ComplexValue.TcDUT)
+Source: [GBL/POUs/5_Auxiliary/Calc Math/_DUTs/ST_ComplexValue.TcDUT](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Calc%20Math/_DUTs/ST_ComplexValue.TcDUT)
 
 # ST_ComplexValue (STRUCT)
 
@@ -26,9 +26,22 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init |
-| ---- | ---- | ---- |
+| Name | Type | Init | Comments |
+| ---- | ---- | ---- | ---- |
 | `fr` |`LREAL`| `` |
 | `fi` |`LREAL`| `` |
 | `bValid` |`BOOL`| `` |
+
+## Declaration
+
+```st
+(* STRUCT used for complex values. *)
+TYPE ST_ComplexValue :
+STRUCT
+	fr		: LREAL;	// Real part first result
+	fi 		: LREAL;	// Imaginair part first result
+	bValid	: BOOL;		// Value is valid
+END_STRUCT
+END_TYPE
+```
 

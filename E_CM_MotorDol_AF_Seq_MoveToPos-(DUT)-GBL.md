@@ -31,8 +31,8 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init |
-| ---- | ---- | ---- |
+| Name | Type | Init | Comments |
+| ---- | ---- | ---- | ---- |
 | `Idle` |``| `c_nSeqIdle,		// Idle step, do nothing` |
 | `Start` |``| `c_nSeqStart,		// First step executed after a reset of the sequence` |
 | `Move_Fwd` |``| `` |
@@ -40,4 +40,25 @@ classDiagram
 | `InPosition` |``| `` |
 | `Ready` |``| `c_nSeqReady,	// Module is ready, ready step is only executed once` |
 | `Error` |``| `c_nSeqError	// Module has an error, error step is only executed once` |
+
+## Declaration
+
+```st
+(* Enum for CM_MotorDol_AF sequencer *)
+{attribute &#39;qualified_only&#39;}
+{attribute &#39;strict&#39;}
+TYPE E_CM_MotorDol_AF_Seq_MoveToPos :
+(
+	Idle				:= c_nSeqIdle,		// Idle step, do nothing
+	Start				:= c_nSeqStart,		// First step executed after a reset of the sequence
+	
+	Move_Fwd,
+	Move_Rev,
+	InPosition,
+	
+	Ready				:= c_nSeqReady,	// Module is ready, ready step is only executed once
+	Error				:= c_nSeqError	// Module has an error, error step is only executed once	
+);
+END_TYPE
+```
 

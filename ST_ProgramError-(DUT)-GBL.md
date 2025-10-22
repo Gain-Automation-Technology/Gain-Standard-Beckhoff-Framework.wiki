@@ -27,10 +27,25 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init |
-| ---- | ---- | ---- |
+| Name | Type | Init | Comments |
+| ---- | ---- | ---- | ---- |
 | `sInstancePath` |`T_MaxString`| `` |
 | `sMsgVar1` |`T_MaxString`| `` |
 | `sMsgVar2` |`T_MaxString`| `` |
 | `sMsgVar3` |`T_MaxString`| `` |
+
+## Declaration
+
+```st
+(* Struct with all data of an Program error *)
+TYPE ST_ProgramError :
+STRUCT
+	sInstancePath			: T_MaxString;
+	sMsgVar1				: T_MaxString;			// 1th aditional alarm variable/text
+	sMsgVar2				: T_MaxString;			// 2nd aditional alarm variable/text
+	sMsgVar3				: T_MaxString;			// 3rd aditional alarm variable/text
+
+END_STRUCT
+END_TYPE
+```
 

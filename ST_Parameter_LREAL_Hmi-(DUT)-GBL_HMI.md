@@ -26,9 +26,23 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init |
-| ---- | ---- | ---- |
+| Name | Type | Init | Comments |
+| ---- | ---- | ---- | ---- |
 | `fValue` |`LREAL`| `` |
 | `fMinValue` |`LREAL`| `` |
 | `fMaxValue` |`LREAL`| `` |
+
+## Declaration
+
+```st
+TYPE ST_Parameter_LREAL_Hmi :
+STRUCT
+	/// value of the parameter	
+	fValue		: LREAL;
+	/// limits of the parameter
+	fMinValue		: LREAL;
+	fMaxValue		: LREAL;
+END_STRUCT
+END_TYPE
+```
 

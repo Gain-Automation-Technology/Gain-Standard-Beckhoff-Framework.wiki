@@ -7,5 +7,50 @@
 
 Source: [GBL/POUs/5_Auxiliary/Ethercat/EtherCat_Diagnostics/DUTs/E_ECAT_CommState.TcDUT](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Ethercat/EtherCat_Diagnostics/DUTs/E_ECAT_CommState.TcDUT)
 
-# E_ECAT_CommState (ALIAS)
+# E_ECAT_CommState (ENUM)
+
+## Structure
+
+```mermaid
+classDiagram
+    class E_ECAT_CommState {
+        &lt;&lt;enumeration&gt;&gt;
+        eEcState_UNDEFINED = 0
+        eEcState_INIT = 1
+        eEcState_PREOP = 2
+        eEcState_BOOT = 3
+        eEcState_SAFEOP = 4
+        eEcState_OP = 8
+    }
+
+    %% Styling
+    classDef enumClass fill:#fff2cc,stroke:#d6b656,stroke-width:2px
+    class E_ECAT_CommState enumClass
+```
+
+## Members
+
+| Name | Type | Init | Comments |
+| ---- | ---- | ---- | ---- |
+| `eEcState_UNDEFINED` |``| `0` |
+| `eEcState_INIT` |``| `1` |
+| `eEcState_PREOP` |``| `2` |
+| `eEcState_BOOT` |``| `3` |
+| `eEcState_SAFEOP` |``| `4` |
+| `eEcState_OP` |``| `8` |
+
+## Declaration
+
+```st
+TYPE E_ECAT_CommState :
+(
+	eEcState_UNDEFINED	:= 0,
+	eEcState_INIT 		:= 1,
+	eEcState_PREOP		:= 2,
+	eEcState_BOOT		:= 3,
+	eEcState_SAFEOP		:= 4,
+	eEcState_OP			:= 8
+);
+END_TYPE
+```
 

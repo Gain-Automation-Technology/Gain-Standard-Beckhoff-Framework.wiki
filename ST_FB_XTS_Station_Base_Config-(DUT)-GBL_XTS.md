@@ -27,10 +27,24 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init |
-| ---- | ---- | ---- |
+| Name | Type | Init | Comments |
+| ---- | ---- | ---- | ---- |
 | `nStationNr` |`INT`| `` |
 | `fBasePosition` |`LREAL`| `` |
 | `fStartTransportArea` |`LREAL`| `` |
 | `fEndTransportArea` |`LREAL`| `` |
+
+## Declaration
+
+```st
+TYPE ST_FB_XTS_Station_Base_Config :
+STRUCT
+	nStationNr		: INT;
+	fBasePosition 	: LREAL;
+	
+	fStartTransportArea		: LREAL;
+	fEndTransportArea 		: LREAL;
+END_STRUCT
+END_TYPE
+```
 

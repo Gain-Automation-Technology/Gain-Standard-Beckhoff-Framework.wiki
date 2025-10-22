@@ -32,8 +32,8 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init |
-| ---- | ---- | ---- |
+| Name | Type | Init | Comments |
+| ---- | ---- | ---- | ---- |
 | `Idle` |``| `c_nSeqIdle,		// Idle step, do nothing` |
 | `Start` |``| `c_nSeqStart,		// First step executed after a reset of the sequence` |
 | `Drive` |``| `` |
@@ -42,4 +42,27 @@ classDiagram
 | `Wait` |``| `` |
 | `Ready` |``| `c_nSeqReady,	// Module is ready, ready step is only executed once` |
 | `Error` |``| `c_nSeqError	// Module has an error, error step is only executed once` |
+
+## Declaration
+
+```st
+(* Enum for CM_Servo_Base, sequence for resetting Servo *)
+{attribute &#39;qualified_only&#39;}
+{attribute &#39;strict&#39;}
+{attribute &#39;to_string&#39;}
+TYPE E_CM_Servo_Seq_Reset :
+(
+	Idle				:= c_nSeqIdle,		// Idle step, do nothing
+	Start				:= c_nSeqStart,		// First step executed after a reset of the sequence
+
+	Drive,
+	DriveBusy,
+	ResetNC,
+	Wait,
+	
+	Ready				:= c_nSeqReady,	// Module is ready, ready step is only executed once
+	Error				:= c_nSeqError	// Module has an error, error step is only executed once	
+);
+END_TYPE
+```
 

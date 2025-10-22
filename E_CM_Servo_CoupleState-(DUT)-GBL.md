@@ -28,10 +28,24 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init |
-| ---- | ---- | ---- |
+| Name | Type | Init | Comments |
+| ---- | ---- | ---- | ---- |
 | `CS_SINGLE` |``| `0` |
 | `CS_MASTER` |``| `1` |
 | `CS_MASTERSLAVE` |``| `2` |
 | `CS_SLAVE` |``| `3` |
+
+## Declaration
+
+```st
+(* Enum for CM_Servo_Base, Couple state *)
+TYPE E_CM_Servo_CoupleState :
+(
+	CS_SINGLE := 0,
+	CS_MASTER := 1,
+	CS_MASTERSLAVE := 2,
+	CS_SLAVE := 3
+);
+END_TYPE
+```
 

@@ -33,8 +33,8 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init |
-| ---- | ---- | ---- |
+| Name | Type | Init | Comments |
+| ---- | ---- | ---- | ---- |
 | `Idle` |``| `c_nSeqIdle,		// Idle step, do nothing` |
 | `Start` |``| `c_nSeqStart,		// First step executed after a reset of the sequence` |
 | `WaitForConnection` |``| `` |
@@ -44,4 +44,28 @@ classDiagram
 | `SaveParameters` |``| `` |
 | `Ready` |``| `c_nSeqReady,	// Module is ready, ready step is only executed once` |
 | `Error` |``| `c_nSeqError	// Module has an error, error step is only executed once` |
+
+## Declaration
+
+```st
+(* Enumeration for sequencer of the drive initialisation of a Lenze i5xx VFD. *)
+{attribute &#39;qualified_only&#39;}
+{attribute &#39;strict&#39;}
+{attribute &#39;to_string&#39;}
+TYPE E_CM_MotorVFD_Lenze_i5x_DriveInit :
+(
+	Idle				:= c_nSeqIdle,		// Idle step, do nothing
+	Start				:= c_nSeqStart,		// First step executed after a reset of the sequence
+	
+	WaitForConnection,
+	ReadParameters,
+	FactoryReset,
+	WriteParameters,
+	SaveParameters,
+	
+	Ready				:= c_nSeqReady,	// Module is ready, ready step is only executed once
+	Error				:= c_nSeqError	// Module has an error, error step is only executed once	
+);
+END_TYPE
+```
 

@@ -27,9 +27,26 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init |
-| ---- | ---- | ---- |
+| Name | Type | Init | Comments |
+| ---- | ---- | ---- | ---- |
 | `Init` |``| `0,		// Init` |
 | `Start` |``| `1,		// Start` |
 | `Ready` |``| `10		// Ready` |
+
+## Declaration
+
+```st
+(* Enumeration used by FB_TcpIp, sequencer for sending data *)
+{attribute &#39;qualified_only&#39;}
+{attribute &#39;strict&#39;}
+{attribute &#39;to_string&#39;} 
+TYPE E_TCP_SeqSend :
+(
+	Init 	:= 0,		// Init
+	Start 	:= 1,		// Start
+	
+	Ready 	:= 10		// Ready
+);
+END_TYPE
+```
 

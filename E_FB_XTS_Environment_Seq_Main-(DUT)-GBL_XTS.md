@@ -33,8 +33,8 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init |
-| ---- | ---- | ---- |
+| Name | Type | Init | Comments |
+| ---- | ---- | ---- | ---- |
 | `Idle` |``| `c_nSeqIdle,		// Idle step, do nothing` |
 | `Start` |``| `c_nSeqStart,		// First step executed after a reset of the sequence` |
 | `WaitDrivesReady` |``| `` |
@@ -44,4 +44,31 @@ classDiagram
 | `Reset` |``| `` |
 | `Ready` |``| `c_nSeqReady,	// Module is ready, ready step is only executed once` |
 | `Error` |``| `c_nSeqError	// Module has an error, error step is only executed once` |
+
+## Declaration
+
+```st
+(* Enum for FB_XTS_Environment, Main sequence *)
+{attribute &#39;qualified_only&#39;}
+{attribute &#39;strict&#39;}
+{attribute &#39;to_string&#39;}
+TYPE E_FB_XTS_Environment_Seq_Main :
+(
+	Idle					:= c_nSeqIdle,		// Idle step, do nothing
+	Start				:= c_nSeqStart,		// First step executed after a reset of the sequence
+	
+	
+	WaitDrivesReady,
+	CheckAllPositionsValid,
+	DetectMover1,
+	
+		
+	Busy,
+	Reset,
+
+	Ready				:= c_nSeqReady,	// Module is ready, ready step is only executed once
+	Error				:= c_nSeqError	// Module has an error, error step is only executed once
+);
+END_TYPE
+```
 

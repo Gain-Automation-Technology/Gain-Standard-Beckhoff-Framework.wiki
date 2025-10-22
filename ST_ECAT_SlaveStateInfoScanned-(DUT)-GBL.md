@@ -30,8 +30,8 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init |
-| ---- | ---- | ---- |
+| Name | Type | Init | Comments |
+| ---- | ---- | ---- | ---- |
 | `nIndex` |`DINT`| `` |
 | `sName` |`STRING`| `` |
 | `sType` |`STRING`| `` |
@@ -39,4 +39,20 @@ classDiagram
 | `bDifferentName` |`BOOL`| `` |
 | `bDifferentType` |`BOOL`| `` |
 | `bDifferentAddr` |`BOOL`| `` |
+
+## Declaration
+
+```st
+TYPE ST_ECAT_SlaveStateInfoScanned :
+STRUCT
+	nIndex			: DINT;
+	sName			: STRING;	// name of slave given in System Manager
+	sType			: STRING;	// type of slave, e.g. EK1100
+	nECAddr			: UINT;		// EtherCAT Slave Addr
+	bDifferentName	: BOOL;		// Name of Scanned configuration differs from Configured configuration
+	bDifferentType	: BOOL;		// Type Of Scanned configuration differs from Configured configuration
+	bDifferentAddr	: BOOL;		// EcAddress of Scanned configuration differs from Configured configuration
+END_STRUCT
+END_TYPE
+```
 

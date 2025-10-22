@@ -26,8 +26,21 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init |
-| ---- | ---- | ---- |
+| Name | Type | Init | Comments |
+| ---- | ---- | ---- | ---- |
 | `LINEAR` |``| `` |
 | `ROTATION` |``| `` |
+
+## Declaration
+
+```st
+(* Enum for CM_Servo_Base, type of the axis, Linear or Rotation *)
+{attribute &#39;qualified_only&#39;}
+TYPE E_CM_Encoder_AxisType :
+(
+	LINEAR,
+	ROTATION
+);
+END_TYPE
+```
 

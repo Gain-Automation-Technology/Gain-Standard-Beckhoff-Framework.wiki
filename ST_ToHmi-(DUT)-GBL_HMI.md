@@ -26,9 +26,21 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init |
-| ---- | ---- | ---- |
+| Name | Type | Init | Comments |
+| ---- | ---- | ---- | ---- |
 | `bEnabled` |`BOOL`| `` |
 | `bState` |`BOOL`| `` |
 | `bInvisible` |`BOOL`| `` |
+
+## Declaration
+
+```st
+TYPE ST_ToHmi :
+STRUCT
+	bEnabled	: BOOL;
+	bState		: BOOL;
+	bInvisible	: BOOL;
+END_STRUCT
+END_TYPE
+```
 

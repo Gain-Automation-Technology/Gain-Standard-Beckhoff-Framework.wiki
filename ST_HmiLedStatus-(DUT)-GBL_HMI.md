@@ -31,8 +31,8 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init |
-| ---- | ---- | ---- |
+| Name | Type | Init | Comments |
+| ---- | ---- | ---- | ---- |
 | `bEnable` |`BIT`| `` |
 | `bInvisible` |`BIT`| `` |
 | `bSpare02` |`BIT`| `` |
@@ -41,4 +41,21 @@ classDiagram
 | `bSpare05` |`BIT`| `` |
 | `bSpare06` |`BIT`| `` |
 | `bSpare07` |`BIT`| `` |
+
+## Declaration
+
+```st
+TYPE ST_HmiLedStatus :
+STRUCT
+	bEnable		: BIT;
+	bInvisible	: BIT;
+	bSpare02	: BIT;
+	bSpare03	: BIT;
+	bSpare04	: BIT;
+	bSpare05	: BIT;
+	bSpare06	: BIT;	
+	bSpare07	: BIT;	
+END_STRUCT
+END_TYPE
+```
 

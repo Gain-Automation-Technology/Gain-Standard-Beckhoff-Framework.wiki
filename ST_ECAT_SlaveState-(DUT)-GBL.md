@@ -36,8 +36,8 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init |
-| ---- | ---- | ---- |
+| Name | Type | Init | Comments |
+| ---- | ---- | ---- | ---- |
 | `eEcState` |[E_ECAT_CommState](E_ECAT_CommState-%28DUT%29-GBL)| `` |
 | `nReserved` |`UINT`| `` |
 | `bError` |`BOOL`| `` |
@@ -51,4 +51,26 @@ classDiagram
 | `bPortB` |`BOOL`| `` |
 | `bPortC` |`BOOL`| `` |
 | `bPortD` |`BOOL`| `` |
+
+## Declaration
+
+```st
+TYPE ST_ECAT_SlaveState :
+STRUCT
+	eEcState		: E_ECAT_CommState;	// slave state
+	nReserved		: UINT;
+	bError			: BOOL;
+	bInvalidVPRS	: BOOL;
+	nReserved2		: UINT;
+	bNoCommToSlave	: BOOL;		// link state
+	bLinkError		: BOOL;
+	bMissingLink	: BOOL;
+	bUnexpectedLink	: BOOL;
+	bPortA			: BOOL;
+	bPortB			: BOOL;
+	bPortC			: BOOL;
+	bPortD			: BOOL;
+END_STRUCT
+END_TYPE
+```
 

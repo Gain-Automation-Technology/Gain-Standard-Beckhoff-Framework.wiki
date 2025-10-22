@@ -28,10 +28,25 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init |
-| ---- | ---- | ---- |
+| Name | Type | Init | Comments |
+| ---- | ---- | ---- | ---- |
 | `OPEN` |``| `` |
 | `CLOSE` |``| `` |
 | `RELEASE` |``| `` |
 | `HOLD` |``| `` |
+
+## Declaration
+
+```st
+(* Enum for CM_Valve_Base *)
+{attribute &#39;qualified_only&#39;}
+TYPE E_CM_Valve_Base_StateOnError_Type :
+(
+	OPEN,
+	CLOSE,
+	RELEASE,
+	HOLD
+);
+END_TYPE
+```
 

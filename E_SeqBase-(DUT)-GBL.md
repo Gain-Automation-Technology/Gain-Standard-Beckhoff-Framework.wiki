@@ -28,10 +28,27 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init |
-| ---- | ---- | ---- |
+| Name | Type | Init | Comments |
+| ---- | ---- | ---- | ---- |
 | `Idle` |``| `c_nSeqIdle,		// Idle step, do nothing` |
 | `Start` |``| `c_nSeqStart,		// First step executed after a start osr of the sequence` |
 | `Ready` |``| `c_nSeqReady,		// Sequence is ready.` |
 | `Error` |``| `c_nSeqError		// Sequence is in error step.` |
+
+## Declaration
+
+```st
+(* Enumeration that is used for sequencers. *)
+{attribute &#39;qualified_only&#39;}
+{attribute &#39;strict&#39;}
+{attribute &#39;to_string&#39;}
+TYPE E_SeqBase :
+(
+	Idle		:= c_nSeqIdle,		// Idle step, do nothing
+	Start		:= c_nSeqStart,		// First step executed after a start osr of the sequence
+	Ready		:= c_nSeqReady,		// Sequence is ready.
+	Error		:= c_nSeqError		// Sequence is in error step.
+);
+END_TYPE
+```
 

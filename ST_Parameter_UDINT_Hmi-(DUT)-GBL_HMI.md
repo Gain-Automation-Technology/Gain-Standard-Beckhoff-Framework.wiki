@@ -26,9 +26,23 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init |
-| ---- | ---- | ---- |
+| Name | Type | Init | Comments |
+| ---- | ---- | ---- | ---- |
 | `nValue` |`UDINT`| `` |
 | `nMinValue` |`UDINT`| `` |
 | `nMaxValue` |`UDINT`| `` |
+
+## Declaration
+
+```st
+TYPE ST_Parameter_UDINT_Hmi :
+STRUCT
+	/// value of the parameter	
+	nValue		: UDINT;
+	/// limits of the parameter
+	nMinValue		: UDINT;
+	nMaxValue		: UDINT;
+END_STRUCT
+END_TYPE
+```
 

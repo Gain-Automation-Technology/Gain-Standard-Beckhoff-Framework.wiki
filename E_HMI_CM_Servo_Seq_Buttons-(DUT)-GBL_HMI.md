@@ -7,5 +7,80 @@
 
 Source: [GBL_HMI/POUs/4_Control_Modules/HMI_CM_Servo/DUT/E_HMI_CM_Servo_Seq_Buttons.TcDUT](https://github.com/Gain-Automation-Technology/GBL_HMI/blob/main/GBL_HMI/POUs/4_Control_Modules/HMI_CM_Servo/DUT/E_HMI_CM_Servo_Seq_Buttons.TcDUT)
 
-# E_HMI_CM_Servo_Seq_Buttons (ALIAS)
+# E_HMI_CM_Servo_Seq_Buttons (ENUM)
+
+## Structure
+
+```mermaid
+classDiagram
+    class E_HMI_CM_Servo_Seq_Buttons {
+        &lt;&lt;enumeration&gt;&gt;
+        Idle = c_nSeqIdle,		// Idle step, do nothing
+        Start = c_nSeqStart,		// First step executed after a reset of the sequence
+        Busy
+        JogToPos
+        JogToPosBusy
+        JogForward
+        JogForwardBusy
+        JogReverse
+        JogReverseBusy
+        ResetReference
+    }
+
+    %% Styling
+    classDef enumClass fill:#fff2cc,stroke:#d6b656,stroke-width:2px
+    class E_HMI_CM_Servo_Seq_Buttons enumClass
+```
+
+## Members
+
+| Name | Type | Init | Comments |
+| ---- | ---- | ---- | ---- |
+| `Idle` |``| `c_nSeqIdle,		// Idle step, do nothing` |
+| `Start` |``| `c_nSeqStart,		// First step executed after a reset of the sequence` |
+| `Busy` |``| `` |
+| `JogToPos` |``| `` |
+| `JogToPosBusy` |``| `` |
+| `JogForward` |``| `` |
+| `JogForwardBusy` |``| `` |
+| `JogReverse` |``| `` |
+| `JogReverseBusy` |``| `` |
+| `ResetReference` |``| `` |
+| `ReferenceDrive` |``| `` |
+| `SetZero` |``| `` |
+| `Stop` |``| `` |
+| `SetReferenceToPos` |``| `` |
+| `SetReferenceToPosWait` |``| `` |
+| `Ready` |``| `c_nSeqReady,	// Module is ready, ready step is only executed once` |
+| `Error` |``| `c_nSeqError	// Module has an error, error step is only executed once` |
+
+## Declaration
+
+```st
+{attribute &#39;qualified_only&#39;}
+{attribute &#39;strict&#39;}
+TYPE E_HMI_CM_Servo_Seq_Buttons :
+(
+	Idle				:= c_nSeqIdle,		// Idle step, do nothing
+	Start				:= c_nSeqStart,		// First step executed after a reset of the sequence
+	
+	Busy,
+	JogToPos,
+	JogToPosBusy,
+	JogForward,
+	JogForwardBusy,
+	JogReverse,
+	JogReverseBusy,
+	ResetReference,
+	ReferenceDrive,
+	SetZero,
+	Stop,
+	SetReferenceToPos,
+	SetReferenceToPosWait,
+	
+	Ready				:= c_nSeqReady,	// Module is ready, ready step is only executed once
+	Error				:= c_nSeqError	// Module has an error, error step is only executed once
+);
+END_TYPE
+```
 

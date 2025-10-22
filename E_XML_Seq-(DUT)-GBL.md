@@ -32,8 +32,8 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init |
-| ---- | ---- | ---- |
+| Name | Type | Init | Comments |
+| ---- | ---- | ---- | ---- |
 | `Init` |``| `0` |
 | `Idle` |``| `` |
 | `Read` |``| `` |
@@ -42,4 +42,25 @@ classDiagram
 | `WriteDone` |``| `` |
 | `Ready` |``| `` |
 | `Error` |``| `` |
+
+## Declaration
+
+```st
+(* Enumeration for FB_XML, Sequence for XML *)
+{attribute &#39;qualified_only&#39;}
+{attribute &#39;strict&#39;}
+{attribute &#39;to_string&#39;}
+TYPE E_XML_Seq :
+(
+	Init := 0,
+	Idle,
+	Read,
+	ReadDone,
+	Write,
+	WriteDone,
+	Ready,
+	Error
+);
+END_TYPE
+```
 

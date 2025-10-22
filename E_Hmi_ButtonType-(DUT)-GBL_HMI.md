@@ -28,10 +28,27 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init |
-| ---- | ---- | ---- |
+| Name | Type | Init | Comments |
+| ---- | ---- | ---- | ---- |
 | `None` |``| `0` |
 | `PushButton` |``| `10` |
 | `ToggleButton` |``| `20` |
 | `Maintained` |``| `30` |
+
+## Declaration
+
+```st
+(* Enumeration used for HMI buttons, type of button (Push, Toggle, Maintained) *)
+{attribute &#39;qualified_only&#39;}
+{attribute &#39;strict&#39;}
+{attribute &#39;to_string&#39;}
+TYPE E_Hmi_ButtonType :
+(
+	None 			:= 0,
+	PushButton 		:= 10,
+	ToggleButton	:= 20,
+	Maintained		:= 30
+);
+END_TYPE
+```
 

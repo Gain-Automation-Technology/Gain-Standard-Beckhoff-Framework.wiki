@@ -27,9 +27,25 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init |
-| ---- | ---- | ---- |
+| Name | Type | Init | Comments |
+| ---- | ---- | ---- | ---- |
 | `CmdIdle` |``| `` |
 | `CmdAuto` |``| `` |
 | `CmdManual` |``| `` |
+
+## Declaration
+
+```st
+(* Enum for the mode of the control module (Idle, Auto or Manual) *)
+{attribute &#39;qualified_only&#39;}
+{attribute &#39;strict&#39;}
+{attribute &#39;to_string&#39;}
+TYPE E_CM_Mode :
+(
+	CmdIdle,
+	CmdAuto,
+	CmdManual
+);
+END_TYPE
+```
 
