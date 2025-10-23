@@ -28,12 +28,12 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `OPEN` |``| `` |
-| `CLOSE` |``| `` |
-| `RELEASE` |``| `` |
-| `HOLD` |``| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `OPEN` |``| `` |  |
+| `CLOSE` |``| `` |  |
+| `RELEASE` |``| `` |  |
+| `HOLD` |``| `` |  |
 
 ## Declaration
 

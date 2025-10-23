@@ -27,12 +27,12 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `portA` |`UINT`| `` |
-| `portB` |`UINT`| `` |
-| `portC` |`UINT`| `` |
-| `portD` |`UINT`| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `portA` |`UINT`| `` |  |
+| `portB` |`UINT`| `` |  |
+| `portC` |`UINT`| `` |  |
+| `portD` |`UINT`| `` |  |
 
 ## Declaration
 

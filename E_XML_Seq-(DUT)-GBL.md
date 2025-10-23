@@ -32,16 +32,16 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `Init` |``| `0` |
-| `Idle` |``| `` |
-| `Read` |``| `` |
-| `ReadDone` |``| `` |
-| `Write` |``| `` |
-| `WriteDone` |``| `` |
-| `Ready` |``| `` |
-| `Error` |``| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `Init` |``| `0` |  |
+| `Idle` |``| `` |  |
+| `Read` |``| `` |  |
+| `ReadDone` |``| `` |  |
+| `Write` |``| `` |  |
+| `WriteDone` |``| `` |  |
+| `Ready` |``| `` |  |
+| `Error` |``| `` |  |
 
 ## Declaration
 

@@ -30,14 +30,14 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `SETUP_CAMTABLE` |``| `0` |
-| `READ_CAMTABLE` |``| `10` |
-| `WAIT_FOR_READREQUEST` |``| `20` |
-| `FIND_MASTER_POSITION` |``| `100` |
-| `READY` |``| `c_nSeqReady` |
-| `ERROR` |``| `c_nSeqError` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `SETUP_CAMTABLE` |``| `0` |  |
+| `READ_CAMTABLE` |``| `10` |  |
+| `WAIT_FOR_READREQUEST` |``| `20` |  |
+| `FIND_MASTER_POSITION` |``| `100` |  |
+| `READY` |``| `c_nSeqReady` |  |
+| `ERROR` |``| `c_nSeqError` |  |
 
 ## Declaration
 

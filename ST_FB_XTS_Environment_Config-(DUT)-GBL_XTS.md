@@ -30,14 +30,14 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `stAlarmCollector` |`ST_AlarmCollector_Config`| `` |
-| `stAlmMoverDetectionFailed` |`ST_AlarmHandler_Config`| `(nIDnr := 1, stEventEntry := TC_EVENTS.ec_GBL_XTS_Alarms.FB_XTS_Environment_AlmMoverDetectionFailed)` |
-| `stAlmNotAllMoverPositionsValid` |`ST_AlarmHandler_Config`| `(nIDnr := 2, stEventEntry := TC_EVENTS.ec_GBL_XTS_Alarms.FB_XTS_Environment_AlmNotAllMoverPositionsValid)` |
-| `stAlmExpectedAndDetectedMoversNotEqual` |`ST_AlarmHandler_Config`| `(nIDnr := 3, stEventEntry := TC_EVENTS.ec_GBL_XTS_Alarms.FB_XTS_Environment_AlmExpectedAndDetectedMoversNotEqual)` |
-| `stAlmDCLinkVoltageNotOk` |`ST_AlarmHandler_Config`| `(nIDnr := 4, stEventEntry := TC_EVENTS.ec_GBL_XTS_Alarms.FB_XTS_Environment_AlmDCLinkVoltageNotOk)` |
-| `stAlmDriveStatus` |`ST_AlarmHandler_Config`| `(nIDnr := 5, stEventEntry := TC_EVENTS.ec_GBL_XTS_Alarms.FB_XTS_Environment_AlmDriveStatus)` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `stAlarmCollector` |`ST_AlarmCollector_Config`| `` | Alarms |
+| `stAlmMoverDetectionFailed` |`ST_AlarmHandler_Config`| `(nIDnr := 1, stEventEntry := TC_EVENTS.ec_GBL_XTS_Alarms.FB_XTS_Environment_AlmMoverDetectionFailed)` |  |
+| `stAlmNotAllMoverPositionsValid` |`ST_AlarmHandler_Config`| `(nIDnr := 2, stEventEntry := TC_EVENTS.ec_GBL_XTS_Alarms.FB_XTS_Environment_AlmNotAllMoverPositionsValid)` |  |
+| `stAlmExpectedAndDetectedMoversNotEqual` |`ST_AlarmHandler_Config`| `(nIDnr := 3, stEventEntry := TC_EVENTS.ec_GBL_XTS_Alarms.FB_XTS_Environment_AlmExpectedAndDetectedMoversNotEqual)` |  |
+| `stAlmDCLinkVoltageNotOk` |`ST_AlarmHandler_Config`| `(nIDnr := 4, stEventEntry := TC_EVENTS.ec_GBL_XTS_Alarms.FB_XTS_Environment_AlmDCLinkVoltageNotOk)` |  |
+| `stAlmDriveStatus` |`ST_AlarmHandler_Config`| `(nIDnr := 5, stEventEntry := TC_EVENTS.ec_GBL_XTS_Alarms.FB_XTS_Environment_AlmDriveStatus)` |  |
 
 ## Declaration
 

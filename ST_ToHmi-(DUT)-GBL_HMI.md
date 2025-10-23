@@ -26,11 +26,11 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `bEnabled` |`BOOL`| `` |
-| `bState` |`BOOL`| `` |
-| `bInvisible` |`BOOL`| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `bEnabled` |`BOOL`| `` |  |
+| `bState` |`BOOL`| `` |  |
+| `bInvisible` |`BOOL`| `` |  |
 
 ## Declaration
 

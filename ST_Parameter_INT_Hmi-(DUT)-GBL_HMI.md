@@ -26,11 +26,11 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `nValue` |`INT`| `` |
-| `nMinValue` |`INT`| `` |
-| `nMaxValue` |`INT`| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `nValue` |`INT`| `` | / value of the parameter |
+| `nMinValue` |`INT`| `` | / limits of the parameter |
+| `nMaxValue` |`INT`| `` |  |
 
 ## Declaration
 

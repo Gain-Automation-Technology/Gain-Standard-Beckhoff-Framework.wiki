@@ -30,14 +30,14 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `Idle` |``| `c_nSeqIdle` |
-| `Start` |``| `c_nSeqStart` |
-| `BtnStart_Cmd` |``| `` |
-| `BtnStop_Cmd` |``| `` |
-| `Ready` |``| `c_nSeqReady` |
-| `Error` |``| `c_nSeqError` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `Idle` |``| `c_nSeqIdle` |  |
+| `Start` |``| `c_nSeqStart` |  |
+| `BtnStart_Cmd` |``| `` |  |
+| `BtnStop_Cmd` |``| `` |  |
+| `Ready` |``| `c_nSeqReady` |  |
+| `Error` |``| `c_nSeqError` |  |
 
 ## Declaration
 

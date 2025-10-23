@@ -28,12 +28,12 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `CS_SINGLE` |``| `0` |
-| `CS_MASTER` |``| `1` |
-| `CS_MASTERSLAVE` |``| `2` |
-| `CS_SLAVE` |``| `3` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `CS_SINGLE` |``| `0` |  |
+| `CS_MASTER` |``| `1` |  |
+| `CS_MASTERSLAVE` |``| `2` |  |
+| `CS_SLAVE` |``| `3` |  |
 
 ## Declaration
 

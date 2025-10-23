@@ -24,9 +24,9 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `fActualPos` |`LREAL`| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `fActualPos` |`LREAL`| `` | Values to HMI |
 
 ## Declaration
 

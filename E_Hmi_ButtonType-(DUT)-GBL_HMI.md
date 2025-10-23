@@ -28,12 +28,12 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `None` |``| `0` |
-| `PushButton` |``| `10` |
-| `ToggleButton` |``| `20` |
-| `Maintained` |``| `30` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `None` |``| `0` |  |
+| `PushButton` |``| `10` |  |
+| `ToggleButton` |``| `20` |  |
+| `Maintained` |``| `30` |  |
 
 ## Declaration
 

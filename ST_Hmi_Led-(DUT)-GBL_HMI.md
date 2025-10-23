@@ -25,10 +25,10 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `nColor` |`BYTE`| `` |
-| `stStatus` |[ST_HmiLedStatus](ST_HmiLedStatus-%28DUT%29-GBL_HMI)| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `nColor` |`BYTE`| `` |  |
+| `stStatus` |[ST_HmiLedStatus](ST_HmiLedStatus-%28DUT%29-GBL_HMI)| `` |  |
 
 ## Declaration
 

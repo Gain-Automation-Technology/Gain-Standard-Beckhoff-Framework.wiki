@@ -28,12 +28,12 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `Idle` |``| `c_nSeqIdle,		// Idle step, do nothing` |
-| `Start` |``| `c_nSeqStart,		// First step executed after a start osr of the sequence` |
-| `Ready` |``| `c_nSeqReady,		// Sequence is ready.` |
-| `Error` |``| `c_nSeqError		// Sequence is in error step.` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `Idle` |``| `c_nSeqIdle,		// Idle step, do nothing` |  |
+| `Start` |``| `c_nSeqStart,		// First step executed after a start osr of the sequence` |  |
+| `Ready` |``| `c_nSeqReady,		// Sequence is ready.` |  |
+| `Error` |``| `c_nSeqError		// Sequence is in error step.` |  |
 
 ## Declaration
 

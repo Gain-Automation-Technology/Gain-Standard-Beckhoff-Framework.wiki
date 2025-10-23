@@ -27,12 +27,12 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `nStatusWord` |`WORD`| `` |
-| `nActVelo` |`WORD`| `` |
-| `eErrorCode` |[E_CM_MotorVFD_Lenze_i5xx_ErrorList](E_CM_MotorVFD_Lenze_i5xx_ErrorList-%28DUT%29-GBL)| `` |
-| `stAdsAddr` |`AMSADDR`| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `nStatusWord` |`WORD`| `` |  |
+| `nActVelo` |`WORD`| `` |  |
+| `eErrorCode` |[E_CM_MotorVFD_Lenze_i5xx_ErrorList](E_CM_MotorVFD_Lenze_i5xx_ErrorList-%28DUT%29-GBL)| `` |  |
+| `stAdsAddr` |`AMSADDR`| `` |  |
 
 ## Declaration
 

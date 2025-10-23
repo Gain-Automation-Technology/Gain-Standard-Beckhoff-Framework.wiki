@@ -30,15 +30,15 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `nId` |`UDINT`| `` |
-| `sTime` |`STRING(30)`| `` |
-| `eSeverity` |[E_LogSeverity](E_LogSeverity-%28DUT%29-GBL)| `` |
-| `sInstance` |`T_MaxString`| `` |
-| `sPouName` |`T_MaxString`| `` |
-| `sPosition` |`STRING(50)`| `` |
-| `sDescription` |`T_MaxString`| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `nId` |`UDINT`| `` |  |
+| `sTime` |`STRING(30)`| `` |  |
+| `eSeverity` |[E_LogSeverity](E_LogSeverity-%28DUT%29-GBL)| `` |  |
+| `sInstance` |`T_MaxString`| `` |  |
+| `sPouName` |`T_MaxString`| `` |  |
+| `sPosition` |`STRING(50)`| `` |  |
+| `sDescription` |`T_MaxString`| `` |  |
 
 ## Declaration
 

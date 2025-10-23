@@ -38,25 +38,25 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `sPackML_InstancePath` |`STRING`| `` |
-| `eActMode` |[E_PackML_Mode](E_PackML_Mode-%28DUT%29-GBL)| `E_PackML_Mode.Production` |
-| `eReqMode` |[E_PackML_Mode](E_PackML_Mode-%28DUT%29-GBL)| `E_PackML_Mode.Production` |
-| `eActState` |[E_PackML_State](E_PackML_State-%28DUT%29-GBL)| `` |
-| `eReqState` |[E_PackML_State](E_PackML_State-%28DUT%29-GBL)| `` |
-| `bStateComplete` |`BOOL`| `` |
-| `nActSubState` |`INT`| `` |
-| `bAlwStateChange` |`BOOL`| `` |
-| `bModeChangeInProcess` |`BOOL`| `` |
-| `stReqCntrlCmd` |[ST_PackML_CntrlCmdBits](ST_PackML_CntrlCmdBits-%28DUT%29-GBL)| `` |
-| `eActCntrlCmd` |[E_PackML_CntrlCmd](E_PackML_CntrlCmd-%28DUT%29-GBL)| `` |
-| `bStateEntry` |`BOOL`| `` |
-| `bStateChangeInProcess` |`BOOL`| `` |
-| `tmStateTime` |`TIME`| `` |
-| `nReqSubState` |`INT`| `` |
-| `bSubStateEntry` |`BOOL`| `` |
-| `bChildrenStateComplete` |`BOOL`| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `sPackML_InstancePath` |`STRING`| `` | Local &amp; Children |
+| `eActMode` |[E_PackML_Mode](E_PackML_Mode-%28DUT%29-GBL)| `E_PackML_Mode.Production` |  |
+| `eReqMode` |[E_PackML_Mode](E_PackML_Mode-%28DUT%29-GBL)| `E_PackML_Mode.Production` |  |
+| `eActState` |[E_PackML_State](E_PackML_State-%28DUT%29-GBL)| `` |  |
+| `eReqState` |[E_PackML_State](E_PackML_State-%28DUT%29-GBL)| `` |  |
+| `bStateComplete` |`BOOL`| `` |  |
+| `nActSubState` |`INT`| `` |  |
+| `bAlwStateChange` |`BOOL`| `` |  |
+| `bModeChangeInProcess` |`BOOL`| `` |  |
+| `stReqCntrlCmd` |[ST_PackML_CntrlCmdBits](ST_PackML_CntrlCmdBits-%28DUT%29-GBL)| `` |  |
+| `eActCntrlCmd` |[E_PackML_CntrlCmd](E_PackML_CntrlCmd-%28DUT%29-GBL)| `` |  |
+| `bStateEntry` |`BOOL`| `` |  |
+| `bStateChangeInProcess` |`BOOL`| `` |  |
+| `tmStateTime` |`TIME`| `` |  |
+| `nReqSubState` |`INT`| `` |  |
+| `bSubStateEntry` |`BOOL`| `` |  |
+| `bChildrenStateComplete` |`BOOL`| `` |  |
 
 ## Declaration
 

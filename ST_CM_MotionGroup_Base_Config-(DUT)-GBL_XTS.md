@@ -26,11 +26,11 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `stAlarmCollector` |`ST_AlarmCollector_Config`| `` |
-| `stAlmGroupError` |`ST_AlarmHandler_Config`| `(nIDnr := 1, stEventEntry := TC_EVENTS.ec_GBL_XTS_Alarms.CM_MotionGroup_AlmGroupError)` |
-| `stAlmGroupCommand` |`ST_AlarmHandler_Config`| `(nIDnr := 2, stEventEntry := TC_EVENTS.ec_GBL_XTS_Alarms.CM_MotionGroup_AlmGroupError)` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `stAlarmCollector` |`ST_AlarmCollector_Config`| `` | / Configuration of the AlarmCollector |
+| `stAlmGroupError` |`ST_AlarmHandler_Config`| `(nIDnr := 1, stEventEntry := TC_EVENTS.ec_GBL_XTS_Alarms.CM_MotionGroup_AlmGroupError)` |  |
+| `stAlmGroupCommand` |`ST_AlarmHandler_Config`| `(nIDnr := 2, stEventEntry := TC_EVENTS.ec_GBL_XTS_Alarms.CM_MotionGroup_AlmGroupError)` |  |
 
 ## Declaration
 

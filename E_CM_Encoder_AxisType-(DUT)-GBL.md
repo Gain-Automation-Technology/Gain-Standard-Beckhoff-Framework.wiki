@@ -26,10 +26,10 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `LINEAR` |``| `` |
-| `ROTATION` |``| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `LINEAR` |``| `` |  |
+| `ROTATION` |``| `` |  |
 
 ## Declaration
 

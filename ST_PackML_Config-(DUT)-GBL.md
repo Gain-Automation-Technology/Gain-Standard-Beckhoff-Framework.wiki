@@ -24,9 +24,9 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `bEnabled` |`BOOL`| `TRUE` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `bEnabled` |`BOOL`| `TRUE` |  |
 
 ## Declaration
 

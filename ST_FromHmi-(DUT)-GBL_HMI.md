@@ -31,16 +31,16 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `bPressed` |`BOOL`| `` |
-| `bSpare1` |`BOOL`| `` |
-| `bSpare2` |`BOOL`| `` |
-| `bSpare3` |`BOOL`| `` |
-| `bSpare4` |`BOOL`| `` |
-| `bSpare5` |`BOOL`| `` |
-| `bSpare6` |`BOOL`| `` |
-| `bSpare7` |`BOOL`| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `bPressed` |`BOOL`| `` |  |
+| `bSpare1` |`BOOL`| `` |  |
+| `bSpare2` |`BOOL`| `` |  |
+| `bSpare3` |`BOOL`| `` |  |
+| `bSpare4` |`BOOL`| `` |  |
+| `bSpare5` |`BOOL`| `` |  |
+| `bSpare6` |`BOOL`| `` |  |
+| `bSpare7` |`BOOL`| `` |  |
 
 ## Declaration
 

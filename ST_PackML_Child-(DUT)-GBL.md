@@ -25,10 +25,10 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `sInstanceName` |`T_MaxString`| `` |
-| `iftChild` |`ITF_PackML_Child`| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `sInstanceName` |`T_MaxString`| `` |  |
+| `iftChild` |`ITF_PackML_Child`| `` |  |
 
 ## Declaration
 

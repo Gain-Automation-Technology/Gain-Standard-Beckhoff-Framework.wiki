@@ -26,11 +26,11 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `fValue` |`LREAL`| `` |
-| `fMinValue` |`LREAL`| `` |
-| `fMaxValue` |`LREAL`| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `fValue` |`LREAL`| `` | / value of the parameter |
+| `fMinValue` |`LREAL`| `` | / limits of the parameter |
+| `fMaxValue` |`LREAL`| `` |  |
 
 ## Declaration
 

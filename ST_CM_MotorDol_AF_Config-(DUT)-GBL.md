@@ -38,23 +38,23 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `stCmMotorDol` |`ST_CM_MotorDol_Config`| `` |
-| `stFbPosition` |`ST_AnalogInput_Config`| `` |
-| `stAlmNotInPosition` |`ST_AlarmHandler_Config`| `(nIDnr := 10, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorDol_AF_AlmNotInPosition)` |
-| `stAlmFeedbackPosition` |`ST_AlarmHandler_Config`| `(nIDnr := 11, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorDol_AF_AlmFeedbackPosition)` |
-| `stAlmSoftLimitFwd` |`ST_AlarmHandler_Config`| `(nIDnr := 12, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorDol_AF_AlmSoftLimitFwd)` |
-| `stAlmSoftLimitRev` |`ST_AlarmHandler_Config`| `(nIDnr := 13, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorDol_AF_AlmSoftLimitRev)` |
-| `fPositionOffset` |`LREAL`| `0.0` |
-| `fPositionLimitMax` |`LREAL`| `999999.0` |
-| `fPositionLimitMin` |`LREAL`| `-999999.0` |
-| `fStopDistance_Fwd` |`LREAL`| `1.0` |
-| `fStopDistance_Rev` |`LREAL`| `1.0` |
-| `tmMaxTimeRampDown` |`TIME`| `T#5S` |
-| `fInPositionWindow` |`LREAL`| `1.0` |
-| `tmMaxTimePositioning` |`TIME`| `T#10S` |
-| `fFeedbackPositionDeviation` |`LREAL`| `0.1` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `stCmMotorDol` |`ST_CM_MotorDol_Config`| `` | Base CM&#39;s |
+| `stFbPosition` |`ST_AnalogInput_Config`| `` | Analog inputs |
+| `stAlmNotInPosition` |`ST_AlarmHandler_Config`| `(nIDnr := 10, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorDol_AF_AlmNotInPosition)` | Alarms |
+| `stAlmFeedbackPosition` |`ST_AlarmHandler_Config`| `(nIDnr := 11, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorDol_AF_AlmFeedbackPosition)` |  |
+| `stAlmSoftLimitFwd` |`ST_AlarmHandler_Config`| `(nIDnr := 12, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorDol_AF_AlmSoftLimitFwd)` |  |
+| `stAlmSoftLimitRev` |`ST_AlarmHandler_Config`| `(nIDnr := 13, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorDol_AF_AlmSoftLimitRev)` |  |
+| `fPositionOffset` |`LREAL`| `0.0` | Others |
+| `fPositionLimitMax` |`LREAL`| `999999.0` |  |
+| `fPositionLimitMin` |`LREAL`| `-999999.0` |  |
+| `fStopDistance_Fwd` |`LREAL`| `1.0` |  |
+| `fStopDistance_Rev` |`LREAL`| `1.0` |  |
+| `tmMaxTimeRampDown` |`TIME`| `T#5S` |  |
+| `fInPositionWindow` |`LREAL`| `1.0` |  |
+| `tmMaxTimePositioning` |`TIME`| `T#10S` |  |
+| `fFeedbackPositionDeviation` |`LREAL`| `0.1` |  |
 
 ## Declaration
 

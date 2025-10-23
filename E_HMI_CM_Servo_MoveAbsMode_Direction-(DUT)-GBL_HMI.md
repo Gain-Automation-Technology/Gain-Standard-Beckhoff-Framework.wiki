@@ -26,10 +26,10 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `MoveToAbsPosition,				// Move to an absolute position` |``| `` |
-| `MoveToModuloPosShortestWay,		// Move to a modulo position with the shortest way (forward or reverse` |``| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `MoveToAbsPosition,				// Move to an absolute position` |``| `` |  |
+| `MoveToModuloPosShortestWay,		// Move to a modulo position with the shortest way (forward or reverse` |``| `` |  |
 
 ## Declaration
 

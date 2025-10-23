@@ -27,12 +27,12 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `nCode` |`WORD`| `` |
-| `nSubcode` |`BYTE`| `` |
-| `nSize` |`BYTE`| `` |
-| `nData` |`DINT`| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `nCode` |`WORD`| `` |  |
+| `nSubcode` |`BYTE`| `` |  |
+| `nSize` |`BYTE`| `` |  |
+| `nData` |`DINT`| `` |  |
 
 ## Declaration
 

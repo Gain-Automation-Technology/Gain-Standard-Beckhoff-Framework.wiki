@@ -31,15 +31,15 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `SC_INIT` |``| `0` |
-| `SC_START` |``| `1` |
-| `SC_CHANGETOINIT` |``| `2` |
-| `SC_CHANGETOOP` |``| `3` |
-| `SC_ENABLEALARM` |``| `4` |
-| `SC_DONE` |``| `5` |
-| `SC_ERROR` |``| `6` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `SC_INIT` |``| `0` |  |
+| `SC_START` |``| `1` |  |
+| `SC_CHANGETOINIT` |``| `2` |  |
+| `SC_CHANGETOOP` |``| `3` |  |
+| `SC_ENABLEALARM` |``| `4` |  |
+| `SC_DONE` |``| `5` |  |
+| `SC_ERROR` |``| `6` |  |
 
 ## Declaration
 

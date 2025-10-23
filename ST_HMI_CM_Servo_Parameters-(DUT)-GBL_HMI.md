@@ -25,10 +25,10 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `fReqPosition` |`LREAL`| `` |
-| `fReqOffset` |`LREAL`| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `fReqPosition` |`LREAL`| `` | Parameters from HMI |
+| `fReqOffset` |`LREAL`| `` |  |
 
 ## Declaration
 

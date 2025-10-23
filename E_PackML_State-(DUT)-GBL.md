@@ -34,26 +34,26 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `Undefined` |``| `0, // Init/Invalid, not a valid PML state` |
-| `Clearing` |``| `1` |
-| `Stopped` |``| `2` |
-| `Starting` |``| `3` |
-| `Idle` |``| `4` |
-| `Suspended` |``| `5` |
-| `Execute` |``| `6` |
-| `Stopping` |``| `7` |
-| `Aborting` |``| `8` |
-| `Aborted` |``| `9` |
-| `Holding` |``| `10` |
-| `Held` |``| `11` |
-| `Unholding` |``| `12` |
-| `Suspending` |``| `13` |
-| `Unsuspending` |``| `14` |
-| `Resetting` |``| `15` |
-| `Completing` |``| `16` |
-| `Completed` |``| `17` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `Undefined` |``| `0, // Init/Invalid, not a valid PML state` |  |
+| `Clearing` |``| `1` |  |
+| `Stopped` |``| `2` |  |
+| `Starting` |``| `3` |  |
+| `Idle` |``| `4` |  |
+| `Suspended` |``| `5` |  |
+| `Execute` |``| `6` |  |
+| `Stopping` |``| `7` |  |
+| `Aborting` |``| `8` |  |
+| `Aborted` |``| `9` |  |
+| `Holding` |``| `10` |  |
+| `Held` |``| `11` |  |
+| `Unholding` |``| `12` |  |
+| `Suspending` |``| `13` |  |
+| `Unsuspending` |``| `14` |  |
+| `Resetting` |``| `15` |  |
+| `Completing` |``| `16` |  |
+| `Completed` |``| `17` |  |
 
 ## Declaration
 

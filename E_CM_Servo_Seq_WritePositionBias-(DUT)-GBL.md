@@ -34,19 +34,19 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `Idle` |``| `c_nSeqIdle,		// Idle step, do nothing` |
-| `Start` |``| `c_nSeqStart,		// First step executed after a reset of the sequence` |
-| `WriteBiasReInitEncoder` |``| `` |
-| `WriteBiasWrite` |``| `` |
-| `SetPosition` |``| `` |
-| `SetReferenceFlag` |``| `` |
-| `StartReference` |``| `` |
-| `Stop` |``| `` |
-| `Abort` |``| `` |
-| `Ready` |``| `c_nSeqReady,	// Module is ready, ready step is only executed once` |
-| `Error` |``| `c_nSeqError	// Module has an error, error step is only executed once` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `Idle` |``| `c_nSeqIdle,		// Idle step, do nothing` |  |
+| `Start` |``| `c_nSeqStart,		// First step executed after a reset of the sequence` |  |
+| `WriteBiasReInitEncoder` |``| `` |  |
+| `WriteBiasWrite` |``| `` |  |
+| `SetPosition` |``| `` |  |
+| `SetReferenceFlag` |``| `` |  |
+| `StartReference` |``| `` |  |
+| `Stop` |``| `` |  |
+| `Abort` |``| `` |  |
+| `Ready` |``| `c_nSeqReady,	// Module is ready, ready step is only executed once` |  |
+| `Error` |``| `c_nSeqError	// Module has an error, error step is only executed once` |  |
 
 ## Declaration
 

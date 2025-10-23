@@ -30,14 +30,14 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `Init` |``| `0` |
-| `Start` |``| `` |
-| `CreatePath` |``| `` |
-| `CreatePathBusy` |``| `` |
-| `Ready` |``| `10000` |
-| `Error` |``| `20000` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `Init` |``| `0` |  |
+| `Start` |``| `` |  |
+| `CreatePath` |``| `` |  |
+| `CreatePathBusy` |``| `` |  |
+| `Ready` |``| `10000` |  |
+| `Error` |``| `20000` |  |
 
 ## Declaration
 

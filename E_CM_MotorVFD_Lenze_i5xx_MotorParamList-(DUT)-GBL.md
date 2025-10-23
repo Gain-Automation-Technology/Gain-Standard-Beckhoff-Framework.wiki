@@ -33,17 +33,17 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `RatedPower` |``| `0` |
-| `RatedMotorSpeed` |``| `1` |
-| `RatedCurrent` |``| `2` |
-| `RatedVoltage` |``| `3` |
-| `RatedFrequency` |``| `4` |
-| `CosinePhi` |``| `5` |
-| `MaxMotorSpeed` |``| `6` |
-| `AccelerationTime` |``| `7` |
-| `DeccelerationTime` |``| `8` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `RatedPower` |``| `0` |  |
+| `RatedMotorSpeed` |``| `1` |  |
+| `RatedCurrent` |``| `2` |  |
+| `RatedVoltage` |``| `3` |  |
+| `RatedFrequency` |``| `4` |  |
+| `CosinePhi` |``| `5` |  |
+| `MaxMotorSpeed` |``| `6` |  |
+| `AccelerationTime` |``| `7` |  |
+| `DeccelerationTime` |``| `8` |  |
 
 ## Declaration
 

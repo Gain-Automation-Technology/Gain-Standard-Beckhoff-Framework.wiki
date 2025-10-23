@@ -26,11 +26,11 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `fr` |`LREAL`| `` |
-| `fi` |`LREAL`| `` |
-| `bValid` |`BOOL`| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `fr` |`LREAL`| `` |  |
+| `fi` |`LREAL`| `` |  |
+| `bValid` |`BOOL`| `` |  |
 
 ## Declaration
 

@@ -30,14 +30,14 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `eEcState_UNDEFINED` |``| `0` |
-| `eEcState_INIT` |``| `1` |
-| `eEcState_PREOP` |``| `2` |
-| `eEcState_BOOT` |``| `3` |
-| `eEcState_SAFEOP` |``| `4` |
-| `eEcState_OP` |``| `8` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `eEcState_UNDEFINED` |``| `0` |  |
+| `eEcState_INIT` |``| `1` |  |
+| `eEcState_PREOP` |``| `2` |  |
+| `eEcState_BOOT` |``| `3` |  |
+| `eEcState_SAFEOP` |``| `4` |  |
+| `eEcState_OP` |``| `8` |  |
 
 ## Declaration
 

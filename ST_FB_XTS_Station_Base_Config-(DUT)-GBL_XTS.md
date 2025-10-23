@@ -27,12 +27,12 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `nStationNr` |`INT`| `` |
-| `fBasePosition` |`LREAL`| `` |
-| `fStartTransportArea` |`LREAL`| `` |
-| `fEndTransportArea` |`LREAL`| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `nStationNr` |`INT`| `` |  |
+| `fBasePosition` |`LREAL`| `` |  |
+| `fStartTransportArea` |`LREAL`| `` |  |
+| `fEndTransportArea` |`LREAL`| `` |  |
 
 ## Declaration
 

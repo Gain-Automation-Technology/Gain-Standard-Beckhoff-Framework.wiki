@@ -29,13 +29,13 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `Idle` |``| `0` |
-| `MoverOnTheWay` |``| `` |
-| `MoverArrived` |``| `` |
-| `MoverBusy` |``| `` |
-| `StationDone` |``| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `Idle` |``| `0` |  |
+| `MoverOnTheWay` |``| `` |  |
+| `MoverArrived` |``| `` |  |
+| `MoverBusy` |``| `` |  |
+| `StationDone` |``| `` |  |
 
 ## Declaration
 

@@ -25,10 +25,10 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `nControlWord` |`WORD`| `` |
-| `nTargetVelo` |`WORD`| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `nControlWord` |`WORD`| `` |  |
+| `nTargetVelo` |`WORD`| `` |  |
 
 ## Declaration
 

@@ -34,18 +34,18 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `Idle` |``| `c_nSeqIdle,		// Idle step, do nothing` |
-| `Start` |``| `c_nSeqStart,		// First step executed after a reset of the sequence` |
-| `StartMove2Position` |``| `` |
-| `StartMove2PositionBusy` |``| `` |
-| `StartMove2PositionReverse` |``| `` |
-| `StartMove2PositionReverseBusy` |``| `` |
-| `MoverBlockedByStation` |``| `` |
-| `MoverBusyAtStation` |``| `` |
-| `ReadyAtStation` |``| `c_nSeqReady,	// Module is ready, ready step is only executed once` |
-| `Error` |``| `c_nSeqError	// Module has an error, error step is only executed once` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `Idle` |``| `c_nSeqIdle,		// Idle step, do nothing` |  |
+| `Start` |``| `c_nSeqStart,		// First step executed after a reset of the sequence` |  |
+| `StartMove2Position` |``| `` |  |
+| `StartMove2PositionBusy` |``| `` |  |
+| `StartMove2PositionReverse` |``| `` |  |
+| `StartMove2PositionReverseBusy` |``| `` |  |
+| `MoverBlockedByStation` |``| `` |  |
+| `MoverBusyAtStation` |``| `` |  |
+| `ReadyAtStation` |``| `c_nSeqReady,	// Module is ready, ready step is only executed once` |  |
+| `Error` |``| `c_nSeqError	// Module has an error, error step is only executed once` |  |
 
 ## Declaration
 

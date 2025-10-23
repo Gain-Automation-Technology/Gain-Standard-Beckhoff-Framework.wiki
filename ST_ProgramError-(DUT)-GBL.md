@@ -27,12 +27,12 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `sInstancePath` |`T_MaxString`| `` |
-| `sMsgVar1` |`T_MaxString`| `` |
-| `sMsgVar2` |`T_MaxString`| `` |
-| `sMsgVar3` |`T_MaxString`| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `sInstancePath` |`T_MaxString`| `` |  |
+| `sMsgVar1` |`T_MaxString`| `` |  |
+| `sMsgVar2` |`T_MaxString`| `` |  |
+| `sMsgVar3` |`T_MaxString`| `` |  |
 
 ## Declaration
 

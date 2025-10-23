@@ -32,16 +32,16 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `Idle` |``| `c_nSeqIdle` |
-| `Start` |``| `c_nSeqStart` |
-| `GoToMode_CheckActModeAndState` |``| `` |
-| `GoToMode_SetMode` |``| `` |
-| `GoToMode_Stop` |``| `` |
-| `GoToMode_Start` |``| `` |
-| `Ready` |``| `c_nSeqReady` |
-| `Error` |``| `c_nSeqError` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `Idle` |``| `c_nSeqIdle` |  |
+| `Start` |``| `c_nSeqStart` |  |
+| `GoToMode_CheckActModeAndState` |``| `` |  |
+| `GoToMode_SetMode` |``| `` |  |
+| `GoToMode_Stop` |``| `` |  |
+| `GoToMode_Start` |``| `` |  |
+| `Ready` |``| `c_nSeqReady` |  |
+| `Error` |``| `c_nSeqError` |  |
 
 ## Declaration
 

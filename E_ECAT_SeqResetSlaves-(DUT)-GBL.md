@@ -32,16 +32,16 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `INIT` |``| `` |
-| `START` |``| `` |
-| `CHANGETOINIT` |``| `` |
-| `CHANGETOINITWAIT` |``| `` |
-| `CHANGETOOP` |``| `` |
-| `CHANGETOOPWAIT` |``| `` |
-| `NEXTSLAVE` |``| `` |
-| `RDY` |``| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `INIT` |``| `` |  |
+| `START` |``| `` |  |
+| `CHANGETOINIT` |``| `` |  |
+| `CHANGETOINITWAIT` |``| `` |  |
+| `CHANGETOOP` |``| `` |  |
+| `CHANGETOOPWAIT` |``| `` |  |
+| `NEXTSLAVE` |``| `` |  |
+| `RDY` |``| `` |  |
 
 ## Declaration
 

@@ -32,17 +32,17 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `nIndex` |`DINT`| `` |
-| `sName` |`STRING`| `` |
-| `sType` |`STRING`| `` |
-| `nECAddr` |`UINT`| `` |
-| `bDiagData` |`BOOL`| `` |
-| `stPortCRCErrors` |`ST_EcCrcErrorEx`| `` |
-| `nSumCRCErrors` |`UDINT`| `` |
-| `stState` |[ST_ECAT_SlaveState](ST_ECAT_SlaveState-%28DUT%29-GBL)| `` |
-| `StateAsString` |`STRING`| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `nIndex` |`DINT`| `` |  |
+| `sName` |`STRING`| `` |  |
+| `sType` |`STRING`| `` |  |
+| `nECAddr` |`UINT`| `` |  |
+| `bDiagData` |`BOOL`| `` |  |
+| `stPortCRCErrors` |`ST_EcCrcErrorEx`| `` |  |
+| `nSumCRCErrors` |`UDINT`| `` |  |
+| `stState` |[ST_ECAT_SlaveState](ST_ECAT_SlaveState-%28DUT%29-GBL)| `` |  |
+| `StateAsString` |`STRING`| `` |  |
 
 ## Declaration
 

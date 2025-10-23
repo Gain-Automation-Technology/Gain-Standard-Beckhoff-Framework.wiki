@@ -34,19 +34,19 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `Undefined` |``| `0,  // No PackML command set` |
-| `Reset` |``| `1` |
-| `Start` |``| `2` |
-| `Stop` |``| `3` |
-| `Hold` |``| `4` |
-| `Unhold` |``| `5` |
-| `Suspend` |``| `6` |
-| `Unsuspend` |``| `7` |
-| `Abort` |``| `8` |
-| `Clear` |``| `9` |
-| `Complete` |``| `10` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `Undefined` |``| `0,  // No PackML command set` |  |
+| `Reset` |``| `1` |  |
+| `Start` |``| `2` |  |
+| `Stop` |``| `3` |  |
+| `Hold` |``| `4` |  |
+| `Unhold` |``| `5` |  |
+| `Suspend` |``| `6` |  |
+| `Unsuspend` |``| `7` |  |
+| `Abort` |``| `8` |  |
+| `Clear` |``| `9` |  |
+| `Complete` |``| `10` |  |
 
 ## Declaration
 

@@ -33,18 +33,18 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `bReset` |`BOOL`| `` |
-| `bStart` |`BOOL`| `` |
-| `bStop` |`BOOL`| `` |
-| `bHold` |`BOOL`| `` |
-| `bUnhold` |`BOOL`| `` |
-| `bSuspend` |`BOOL`| `` |
-| `bUnsuspend` |`BOOL`| `` |
-| `bAbort` |`BOOL`| `` |
-| `bClear` |`BOOL`| `` |
-| `bComplete` |`BOOL`| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `bReset` |`BOOL`| `` |  |
+| `bStart` |`BOOL`| `` |  |
+| `bStop` |`BOOL`| `` |  |
+| `bHold` |`BOOL`| `` |  |
+| `bUnhold` |`BOOL`| `` |  |
+| `bSuspend` |`BOOL`| `` |  |
+| `bUnsuspend` |`BOOL`| `` |  |
+| `bAbort` |`BOOL`| `` |  |
+| `bClear` |`BOOL`| `` |  |
+| `bComplete` |`BOOL`| `` |  |
 
 ## Declaration
 

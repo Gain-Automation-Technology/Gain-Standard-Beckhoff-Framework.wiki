@@ -27,11 +27,11 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `Day` |``| `` |
-| `Week` |``| `` |
-| `Month` |``| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `Day` |``| `` |  |
+| `Week` |``| `` |  |
+| `Month` |``| `` |  |
 
 ## Declaration
 

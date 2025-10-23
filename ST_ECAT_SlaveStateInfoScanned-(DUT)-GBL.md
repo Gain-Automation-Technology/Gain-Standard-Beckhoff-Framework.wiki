@@ -30,15 +30,15 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `nIndex` |`DINT`| `` |
-| `sName` |`STRING`| `` |
-| `sType` |`STRING`| `` |
-| `nECAddr` |`UINT`| `` |
-| `bDifferentName` |`BOOL`| `` |
-| `bDifferentType` |`BOOL`| `` |
-| `bDifferentAddr` |`BOOL`| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `nIndex` |`DINT`| `` |  |
+| `sName` |`STRING`| `` |  |
+| `sType` |`STRING`| `` |  |
+| `nECAddr` |`UINT`| `` |  |
+| `bDifferentName` |`BOOL`| `` |  |
+| `bDifferentType` |`BOOL`| `` |  |
+| `bDifferentAddr` |`BOOL`| `` |  |
 
 ## Declaration
 

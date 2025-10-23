@@ -29,13 +29,13 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `NoStationOrDestination` |``| `0` |
-| `MovingToStation` |``| `` |
-| `ArrivedAtStation` |``| `` |
-| `BusyAtStation` |``| `` |
-| `DoneAtStation` |``| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `NoStationOrDestination` |``| `0` |  |
+| `MovingToStation` |``| `` |  |
+| `ArrivedAtStation` |``| `` |  |
+| `BusyAtStation` |``| `` |  |
+| `DoneAtStation` |``| `` |  |
 
 ## Declaration
 

@@ -26,11 +26,11 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `fX` |`LREAL`| `` |
-| `fY` |`LREAL`| `` |
-| `fZ` |`LREAL`| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `fX` |`LREAL`| `` |  |
+| `fY` |`LREAL`| `` |  |
+| `fZ` |`LREAL`| `` |  |
 
 ## Declaration
 

@@ -30,15 +30,15 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `sName` |`STRING`| `` |
-| `fLocalPar` |`REAL`| `` |
-| `fMaxValue` |`REAL`| `` |
-| `fMinValue` |`REAL`| `` |
-| `fDrivePar` |`REAL`| `` |
-| `stCoE_Sdo` |[ST_CM_MotorVFD_Lenze_i5xx_CoE_ServiceDataObject](ST_CM_MotorVFD_Lenze_i5xx_CoE_ServiceDataObject-%28DUT%29-GBL)| `` |
-| `nScalingFactor` |`UINT`| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `sName` |`STRING`| `` |  |
+| `fLocalPar` |`REAL`| `` |  |
+| `fMaxValue` |`REAL`| `` |  |
+| `fMinValue` |`REAL`| `` |  |
+| `fDrivePar` |`REAL`| `` |  |
+| `stCoE_Sdo` |[ST_CM_MotorVFD_Lenze_i5xx_CoE_ServiceDataObject](ST_CM_MotorVFD_Lenze_i5xx_CoE_ServiceDataObject-%28DUT%29-GBL)| `` |  |
+| `nScalingFactor` |`UINT`| `` |  |
 
 ## Declaration
 

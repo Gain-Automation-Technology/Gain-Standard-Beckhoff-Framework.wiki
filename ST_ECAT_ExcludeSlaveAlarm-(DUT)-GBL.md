@@ -25,10 +25,10 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `nECAddr` |`UINT`| `` |
-| `bDisablealarm` |`BOOL`| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `nECAddr` |`UINT`| `` |  |
+| `bDisablealarm` |`BOOL`| `` |  |
 
 ## Declaration
 

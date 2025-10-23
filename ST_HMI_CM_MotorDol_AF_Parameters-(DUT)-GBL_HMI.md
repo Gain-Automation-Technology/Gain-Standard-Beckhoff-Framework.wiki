@@ -24,9 +24,9 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `fReqPosition` |`LREAL`| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `fReqPosition` |`LREAL`| `` | Parameters from HMI |
 
 ## Declaration
 

@@ -31,16 +31,16 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `bEnable` |`BIT`| `` |
-| `bInvisible` |`BIT`| `` |
-| `bSpare02` |`BIT`| `` |
-| `bSpare03` |`BIT`| `` |
-| `bSpare04` |`BIT`| `` |
-| `bSpare05` |`BIT`| `` |
-| `bSpare06` |`BIT`| `` |
-| `bSpare07` |`BIT`| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `bEnable` |`BIT`| `` |  |
+| `bInvisible` |`BIT`| `` |  |
+| `bSpare02` |`BIT`| `` |  |
+| `bSpare03` |`BIT`| `` |  |
+| `bSpare04` |`BIT`| `` |  |
+| `bSpare05` |`BIT`| `` |  |
+| `bSpare06` |`BIT`| `` |  |
+| `bSpare07` |`BIT`| `` |  |
 
 ## Declaration
 

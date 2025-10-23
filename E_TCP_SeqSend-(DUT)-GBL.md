@@ -27,11 +27,11 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `Init` |``| `0,		// Init` |
-| `Start` |``| `1,		// Start` |
-| `Ready` |``| `10		// Ready` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `Init` |``| `0,		// Init` |  |
+| `Start` |``| `1,		// Start` |  |
+| `Ready` |``| `10		// Ready` |  |
 
 ## Declaration
 

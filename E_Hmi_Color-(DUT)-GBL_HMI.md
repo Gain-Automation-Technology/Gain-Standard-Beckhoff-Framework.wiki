@@ -25,9 +25,9 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `Gray,			(* 0 *` |``| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `Gray,			(* 0 *` |``| `` |  |
 
 ## Declaration
 

@@ -27,11 +27,11 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `CmdIdle` |``| `` |
-| `CmdAuto` |``| `` |
-| `CmdManual` |``| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `CmdIdle` |``| `` |  |
+| `CmdAuto` |``| `` |  |
+| `CmdManual` |``| `` |  |
 
 ## Declaration
 

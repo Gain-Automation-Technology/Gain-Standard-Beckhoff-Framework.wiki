@@ -26,11 +26,11 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Comments |
-| ---- | ---- | ---- | ---- |
-| `sDataToSend` |`STRING(255)`| `` |
-| `bRequireAcknowledgement` |`BOOL`| `` |
-| `bSendAcknowledgementReceived` |`BOOL`| `` |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `sDataToSend` |`STRING(255)`| `` |  |
+| `bRequireAcknowledgement` |`BOOL`| `` |  |
+| `bSendAcknowledgementReceived` |`BOOL`| `` |  |
 
 ## Declaration
 
