@@ -11,7 +11,8 @@ Source: [GBL/GVLs/GVL_Logger.TcGVL](https://github.com/Gain-Automation-Technolog
 
 ## Variables
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `g_fbGBL_Logger` |`FB_LoggerCore`| `` | Logging for debug purpose |
+| Name | Type | Init | Description | Used By |
+| ---- | ---- | ---- | ----------- | ------- |
+| `g_fbGBL_Logger` |`FB_LoggerCore`| `` | Logging for debug purpose ||
+
 

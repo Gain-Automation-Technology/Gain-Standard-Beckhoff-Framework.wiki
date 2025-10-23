@@ -27,9 +27,10 @@ classDiagram
 
 ## Variables
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `c_nMaxMsgWords` |`INT`| `100` | Messages array dimentions |
-| `c_nMaxMsgBits` |`INT`| `15` |  |
-| `c_nMaxMsgInList` |`INT`| `100` |  |
+| Name | Type | Init | Description | Used By |
+| ---- | ---- | ---- | ----------- | ------- |
+| `c_nMaxMsgWords` |`INT`| `100` | Messages array dimentions ||
+| `c_nMaxMsgBits` |`INT`| `15` |  ||
+| `c_nMaxMsgInList` |`INT`| `100` |  ||
+
 

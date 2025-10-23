@@ -28,10 +28,11 @@ classDiagram
 
 ## Variables
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `c_nSeqIdle` |`INT`| `0` | Sequence control value for IDLE state. Zero is highly recommended value. |
-| `c_nSeqStart` |`INT`| `1` | Sequence control value for START state. Only positive numbers allowed. |
-| `c_nSeqReady` |`INT`| `-1` | Sequence control value for READY state. Positive and negative numbers allowed, must be closer to zero then c_nSeqError. |
-| `c_nSeqError` |`INT`| `-2` | Sequence control value for ERROR state. Positive and negative numbers allowed, must be further from zero then c_nSeqReady. |
+| Name | Type | Init | Description | Used By |
+| ---- | ---- | ---- | ----------- | ------- |
+| `c_nSeqIdle` |`INT`| `0` | Sequence control value for IDLE state. Zero is highly recommended value. ||
+| `c_nSeqStart` |`INT`| `1` | Sequence control value for START state. Only positive numbers allowed. ||
+| `c_nSeqReady` |`INT`| `-1` | Sequence control value for READY state. Positive and negative numbers allowed, must be closer to zero then c_nSeqError. ||
+| `c_nSeqError` |`INT`| `-2` | Sequence control value for ERROR state. Positive and negative numbers allowed, must be further from zero then c_nSeqReady. ||
+
 

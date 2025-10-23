@@ -26,8 +26,9 @@ classDiagram
 
 ## Variables
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_nMaxNrOfStations` |`INT`| `100` |  |
-| `s_nMaxNrOfMovers` |`INT`| `25` |  |
+| Name | Type | Init | Description | Used By |
+| ---- | ---- | ---- | ----------- | ------- |
+| `s_nMaxNrOfStations` |`INT`| `100` |  ||
+| `s_nMaxNrOfMovers` |`INT`| `25` |  ||
+
 

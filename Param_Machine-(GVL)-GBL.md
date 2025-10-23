@@ -31,13 +31,14 @@ classDiagram
 
 ## Variables
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `c_nMachineControlsManager_NrOfStartButtons` |`INT`| `1` | Number of start buttons available at the Machine Controls Manager |
-| `c_nMachineControlsManager_NrOfStopButtons` |`INT`| `1` | Number of stop buttons available at the Machine Controls Manager |
-| `c_nNrOfEthercatMasters` |`INT`| `4` | Actual number of EthercatMasters available |
-| `c_nMaxNrOfUnits` |`INT`| `25` | Maximum number of Units |
-| `c_nCmValve_MaxNrOfFeedbacks` |`INT`| `10` | CM_Valve max number of feedbacks (On and Off together is 1 feedback) |
-| `c_nCmMotorVfdLenzeI5xx_NrOfDriveParams` |`INT`| `5` | CM_MotorVFD_Lenze_i5xx number of drive parameters |
-| `c_nCmMotorVfdLenzeI5xx_NrOfMotorParams` |`INT`| `9` | CM_MotorVFD_Lenze_i5xx number of motor parameters |
+| Name | Type | Init | Description | Used By |
+| ---- | ---- | ---- | ----------- | ------- |
+| `c_nMachineControlsManager_NrOfStartButtons` |`INT`| `1` | Number of start buttons available at the Machine Controls Manager ||
+| `c_nMachineControlsManager_NrOfStopButtons` |`INT`| `1` | Number of stop buttons available at the Machine Controls Manager ||
+| `c_nNrOfEthercatMasters` |`INT`| `4` | Actual number of EthercatMasters available ||
+| `c_nMaxNrOfUnits` |`INT`| `25` | Maximum number of Units ||
+| `c_nCmValve_MaxNrOfFeedbacks` |`INT`| `10` | CM_Valve max number of feedbacks (On and Off together is 1 feedback) ||
+| `c_nCmMotorVfdLenzeI5xx_NrOfDriveParams` |`INT`| `5` | CM_MotorVFD_Lenze_i5xx number of drive parameters ||
+| `c_nCmMotorVfdLenzeI5xx_NrOfMotorParams` |`INT`| `9` | CM_MotorVFD_Lenze_i5xx number of motor parameters ||
+
 

@@ -11,8 +11,9 @@ Source: [GBL/GVLs/GVL_Network.TcGVL](https://github.com/Gain-Automation-Technolo
 
 ## Variables
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `g_nSLAVEADDR_ARR_SIZE` |`UINT`| `256` |  |
-| `g_nLASTETHERCATFRAMESTATE` |`UINT`| `4` | Last number of DIAG frame state to monitor |
+| Name | Type | Init | Description | Used By |
+| ---- | ---- | ---- | ----------- | ------- |
+| `g_nSLAVEADDR_ARR_SIZE` |`UINT`| `256` |  ||
+| `g_nLASTETHERCATFRAMESTATE` |`UINT`| `4` | Last number of DIAG frame state to monitor ||
+
 
