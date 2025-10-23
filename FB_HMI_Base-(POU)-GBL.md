@@ -1,6 +1,6 @@
 
 <div style="margin-bottom: 12px;">
-	<a href="" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
 # FB_HMI_Base (FUNCTION_BLOCK)
