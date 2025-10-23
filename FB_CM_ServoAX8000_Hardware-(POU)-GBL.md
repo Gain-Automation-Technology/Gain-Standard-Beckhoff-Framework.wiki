@@ -1,6 +1,6 @@
 
 <div style="margin-bottom: 12px;">
-	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+	<a href="" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
 # FB_CM_ServoAX8000_Hardware (FUNCTION_BLOCK)

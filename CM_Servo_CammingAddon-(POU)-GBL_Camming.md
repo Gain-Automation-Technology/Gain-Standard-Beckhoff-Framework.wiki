@@ -1,6 +1,6 @@
 
 <div style="margin-bottom: 12px;">
-	<a href="../" style="text-decoration:none;">⬅️ Back to GBL_Camming Library</a>
+	<a href="" style="text-decoration:none;">⬅️ Back to GBL_Camming Library</a>
 </div>
 
 # CM_Servo_CammingAddon (FUNCTION_BLOCK)

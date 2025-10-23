@@ -1,6 +1,6 @@
 
 <div style="margin-bottom: 12px;">
-	<a href="../" style="text-decoration:none;">⬅️ Back to GBL_XTS Library</a>
+	<a href="" style="text-decoration:none;">⬅️ Back to GBL_XTS Library</a>
 </div>
 
 # FB_XTS_Manager (FUNCTION_BLOCK)

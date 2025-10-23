@@ -1,6 +1,6 @@
 
 <div style="margin-bottom: 12px;">
-	<a href="../" style="text-decoration:none;">⬅️ Back to GBL_XTS Library</a>
+	<a href="" style="text-decoration:none;">⬅️ Back to GBL_XTS Library</a>
 </div>
 
 [Home](Home) · [GVLs](GVLs) · [GBL_XTS](GBL_XTS-library)

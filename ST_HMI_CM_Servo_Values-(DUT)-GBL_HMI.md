@@ -1,6 +1,6 @@
 
 <div style="margin-bottom: 12px;">
-	<a href="../" style="text-decoration:none;">⬅️ Back to GBL_HMI Library</a>
+	<a href="" style="text-decoration:none;">⬅️ Back to GBL_HMI Library</a>
 </div>
 
 [Home](Home) · [Data Types](Data-Types) · [GBL_HMI](GBL_HMI-library)

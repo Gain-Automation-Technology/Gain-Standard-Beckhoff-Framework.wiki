@@ -1,6 +1,6 @@
 
 <div style="margin-bottom: 12px;">
-	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+	<a href="" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
 # FB_EtherCat_NetworkStatus (FUNCTION_BLOCK)
