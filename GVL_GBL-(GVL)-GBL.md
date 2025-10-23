@@ -11,10 +11,10 @@ Source: [GBL/GVLs/GVL_GBL.TcGVL](https://github.com/Gain-Automation-Technology/G
 
 ## Variables
 
+
 | Name | Type | Init | Description | Used By |
 | ---- | ---- | ---- | ----------- | ------- |
-| `g_fbSystem` |`FB_System`| `` | System variables ||
-| `g_fbProgramError` |`FB_ProgramError`| `` | Alarming ||
-| `g_nLanguageId` |`INT`| `1033` | Translation ||
-
+| `g_fbSystem` |`FB_System`| `` | System variables |-|
+| `g_fbProgramError` |`FB_ProgramError`| `` | Alarming |-|
+| `g_nLanguageId` |`INT`| `1033` | Translation |-|
 

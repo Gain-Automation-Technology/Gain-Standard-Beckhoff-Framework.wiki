@@ -26,9 +26,9 @@ classDiagram
 
 ## Variables
 
+
 | Name | Type | Init | Description | Used By |
 | ---- | ---- | ---- | ----------- | ------- |
-| `s_nMaxNrOfStations` |`INT`| `100` |  ||
-| `s_nMaxNrOfMovers` |`INT`| `25` |  ||
-
+| `s_nMaxNrOfStations` |`INT`| `100` |  |FB_XTS_Manager|
+| `s_nMaxNrOfMovers` |`INT`| `25` |  |FB_XTS_Manager, FB_XTS_Station_Base|
 

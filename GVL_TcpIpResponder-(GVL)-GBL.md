@@ -11,9 +11,9 @@ Source: [GBL/POUs/5_Auxiliary/TcpIp/TcpIpResponder/GVL_TcpIpResponder.TcGVL](htt
 
 ## Variables
 
+
 | Name | Type | Init | Description | Used By |
 | ---- | ---- | ---- | ----------- | ------- |
-| `c_nMaxMessageSeqments` |`USINT`| `15` |  ||
-| `c_nMaxMessageSegmentSize` |`USINT`| `25` |  ||
-
+| `c_nMaxMessageSeqments` |`USINT`| `15` |  |FB_TcpIp_UsageExample, F_sCreateMessage, F_sParseBuffer, F_sParseMessage|
+| `c_nMaxMessageSegmentSize` |`USINT`| `25` |  |FB_TcpIp_UsageExample, F_sCreateMessage, F_sParseBuffer, F_sParseMessage|
 

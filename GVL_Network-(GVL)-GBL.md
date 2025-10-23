@@ -11,9 +11,9 @@ Source: [GBL/GVLs/GVL_Network.TcGVL](https://github.com/Gain-Automation-Technolo
 
 ## Variables
 
+
 | Name | Type | Init | Description | Used By |
 | ---- | ---- | ---- | ----------- | ------- |
-| `g_nSLAVEADDR_ARR_SIZE` |`UINT`| `256` |  ||
-| `g_nLASTETHERCATFRAMESTATE` |`UINT`| `4` | Last number of DIAG frame state to monitor ||
-
+| `g_nSLAVEADDR_ARR_SIZE` |`UINT`| `256` |  |FB_EtherCat_Diag, FB_EtherCat_DisableSlaveAlarm, FB_EtherCat_Master|
+| `g_nLASTETHERCATFRAMESTATE` |`UINT`| `4` | Last number of DIAG frame state to monitor |FB_EtherCat_Master|
 

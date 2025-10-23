@@ -26,9 +26,9 @@ classDiagram
 
 ## Variables
 
+
 | Name | Type | Init | Description | Used By |
 | ---- | ---- | ---- | ----------- | ------- |
-| `c_nMaxNrOfProgramErrors` |`UINT`| `10` | Maximum number of program errors written to the log-file ||
-| `c_nMaxNrOfChilds` |`UINT`| `100` | Maximum number of child each function block can have ||
-
+| `c_nMaxNrOfProgramErrors` |`UINT`| `10` | Maximum number of program errors written to the log-file |FB_ProgramError|
+| `c_nMaxNrOfChilds` |`UINT`| `100` | Maximum number of child each function block can have |-|
 

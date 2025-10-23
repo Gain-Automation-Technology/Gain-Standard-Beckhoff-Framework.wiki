@@ -41,24 +41,24 @@ classDiagram
 
 ## Variables
 
+
 | Name | Type | Init | Description | Used By |
 | ---- | ---- | ---- | ----------- | ------- |
-| `c_nAlarmManager_MaxNrOfResetBtn` |`INT`| `1` | Maximum number of reset buttons available at a alarm manager ||
-| `c_nMaxHandlersPerCollector` |`UINT`| `50` | Maximum number of alarm handlers allowed to connect to a alarm collector. ||
-| `c_nMaxChildCollectorsPerCollector` |`UINT`| `50` | Maximum number of child alarm collectors allowed to connect to a parent alarm collector ||
-| `c_nMaxNrOfListEntries` |`UINT`| `100` | Alarm list manager: Max number of active alarms for the list(array) length ||
-| `c_nMaxNumberHandlerExtentions` |`UINT`| `5` | Maximum number of extentions that can be added to an alarmhandler ||
-| `c_nMaxMessageLength` |`UINT`| `30` | Maximum length of a message text at a alarm handler ||
-| `c_nVerboseStart` |`UINT`| `10` | Start number verbrose alarms ||
-| `c_nVerboseEnd` |`UINT`| `19` | End number verbrose alarms ||
-| `c_nInfoStart` |`UINT`| `20` | Start number Info alarms ||
-| `c_nInfoEnd` |`UINT`| `29` | End number Info alarms ||
-| `c_nWarningStart` |`UINT`| `30` | Start number Warning alarms ||
-| `c_nWarningEnd` |`UINT`| `39` | End number Warning alarms ||
-| `c_nErrorStart` |`UINT`| `40` | Start number Error alarms ||
-| `c_nErrorEnd` |`UINT`| `49` | End number Error alarms ||
-| `c_nCriticalStart` |`UINT`| `50` | Start number Critical alarms ||
-| `c_nCriticalEnd` |`UINT`| `59` | End number Critical alarms ||
-| `c_nMaxValueOfSeverity` |`UINT`| `c_nCriticalEnd` |  ||
-
+| `c_nAlarmManager_MaxNrOfResetBtn` |`INT`| `1` | Maximum number of reset buttons available at a alarm manager |-|
+| `c_nMaxHandlersPerCollector` |`UINT`| `50` | Maximum number of alarm handlers allowed to connect to a alarm collector. |FB_AlarmCollector|
+| `c_nMaxChildCollectorsPerCollector` |`UINT`| `50` | Maximum number of child alarm collectors allowed to connect to a parent alarm collector |FB_AlarmCollector|
+| `c_nMaxNrOfListEntries` |`UINT`| `100` | Alarm list manager: Max number of active alarms for the list(array) length |-|
+| `c_nMaxNumberHandlerExtentions` |`UINT`| `5` | Maximum number of extentions that can be added to an alarmhandler |FB_AlarmHandler|
+| `c_nMaxMessageLength` |`UINT`| `30` | Maximum length of a message text at a alarm handler |FB_AlarmHandler|
+| `c_nVerboseStart` |`UINT`| `10` | Start number verbrose alarms |E_Alarm_Severity|
+| `c_nVerboseEnd` |`UINT`| `19` | End number verbrose alarms |-|
+| `c_nInfoStart` |`UINT`| `20` | Start number Info alarms |E_Alarm_Severity|
+| `c_nInfoEnd` |`UINT`| `29` | End number Info alarms |-|
+| `c_nWarningStart` |`UINT`| `30` | Start number Warning alarms |E_Alarm_Severity|
+| `c_nWarningEnd` |`UINT`| `39` | End number Warning alarms |-|
+| `c_nErrorStart` |`UINT`| `40` | Start number Error alarms |E_Alarm_Severity|
+| `c_nErrorEnd` |`UINT`| `49` | End number Error alarms |-|
+| `c_nCriticalStart` |`UINT`| `50` | Start number Critical alarms |E_Alarm_Severity|
+| `c_nCriticalEnd` |`UINT`| `59` | End number Critical alarms |-|
+| `c_nMaxValueOfSeverity` |`UINT`| `c_nCriticalEnd` |  |-|
 
