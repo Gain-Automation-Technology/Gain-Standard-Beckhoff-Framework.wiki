@@ -8,15 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Ethercat/EtherCat_NetworkStatus/FB_EtherCat_NetworkStatus.TcPOU](GBL/POUs/5_Auxiliary/Ethercat/EtherCat_NetworkStatus/FB_EtherCat_NetworkStatus.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [Methods](#methods)
-
+- [Inputs](#inputs)- [Outputs](#outputs)- [Methods](#methods)
 ## Class Diagram
 
 ```mermaid
@@ -37,6 +33,7 @@ classDiagram
     FB_EtherCat_NetworkStatus --|> FB_Base : extends
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -54,15 +51,16 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_bReqEnable` |`BOOL`| `` | Enable modules and alarms |
-| `i_bSimulateEcatMasterState_Ok` |`BOOL`| `` |  |
-| `i_itfAlarmCollector` |`ITF_AlarmCollector_Connector`| `` |  |
+| `i_bReqEnable` | `BOOL` | `` | Enable modules and alarms |
+| `i_bSimulateEcatMasterState_Ok` | `BOOL` | `` |  |
+| `i_itfAlarmCollector` | `ITF_AlarmCollector_Connector` | `` |  |
 
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_bStaNetworkOk` |`BOOL`| `` | Network is Ok |
+| `q_bStaNetworkOk` | `BOOL` | `` | Network is Ok |
+
 
 
 ## Methods
@@ -71,6 +69,4 @@ classDiagram
 <summary><strong>m_Main</strong></summary>
 
 Main method implementation
-
 </details>
-

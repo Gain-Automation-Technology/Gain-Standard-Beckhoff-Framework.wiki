@@ -8,15 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/IO/Light/FB_Light.TcPOU](GBL/POUs/5_Auxiliary/IO/Light/FB_Light.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [Methods](#methods)
-
+- [Inputs](#inputs)- [Outputs](#outputs)- [Methods](#methods)
 ## Class Diagram
 
 ```mermaid
@@ -42,6 +38,7 @@ classDiagram
     FB_Light ..|> ITF_Light : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -59,14 +56,15 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_bReqLightOn` |`BOOL`| `` | Request light on |
-| `i_bReqFlashLight` |`BOOL`| `` | Request light on (flashing) |
+| `i_bReqLightOn` | `BOOL` | `` | Request light on |
+| `i_bReqFlashLight` | `BOOL` | `` | Request light on (flashing) |
 
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_bStaLightOn` |`BOOL`| `` | Status of the Light in button |
+| `q_bStaLightOn` | `BOOL` | `` | Status of the Light in button |
+
 
 
 ## Methods
@@ -75,6 +73,4 @@ classDiagram
 <summary><strong>m_Main</strong></summary>
 
 Main method of the FB
-
 </details>
-

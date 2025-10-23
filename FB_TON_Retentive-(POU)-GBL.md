@@ -8,15 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Timers/FB_TON_Retentive.TcPOU](GBL/POUs/5_Auxiliary/Timers/FB_TON_Retentive.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [Methods](#methods)
-
+- [Inputs](#inputs)- [Outputs](#outputs)- [Methods](#methods)
 ## Class Diagram
 
 ```mermaid
@@ -37,6 +33,7 @@ classDiagram
     FB_TON_Retentive --|> FB_Base : extends
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -53,16 +50,17 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_bIN` |`BOOL`| `` | Start Timer |
-| `i_bReset` |`BOOL`| `` | Reset Timer |
-| `i_tmPT` |`TIME`| `` | Total delay Time |
+| `i_bIN` | `BOOL` | `` | Start Timer |
+| `i_bReset` | `BOOL` | `` | Reset Timer |
+| `i_tmPT` | `TIME` | `` | Total delay Time |
 
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_bQ` |`BOOL`| `` | Output |
-| `q_tmET` |`TIME`| `` | Time count |
+| `q_bQ` | `BOOL` | `` | Output |
+| `q_tmET` | `TIME` | `` | Time count |
+
 
 
 ## Methods
@@ -71,6 +69,4 @@ classDiagram
 <summary><strong>m_Main</strong></summary>
 
 Main method of the FB
-
 </details>
-

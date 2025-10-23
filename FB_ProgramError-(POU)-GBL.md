@@ -8,15 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/1_Management_Layer/AlarmManagement/ProgramError/FB_ProgramError.TcPOU](GBL/POUs/1_Management_Layer/AlarmManagement/ProgramError/FB_ProgramError.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [Methods](#methods)
-
+- [Inputs](#inputs)- [Outputs](#outputs)- [Methods](#methods)
 ## Class Diagram
 
 ```mermaid
@@ -45,6 +41,7 @@ classDiagram
     FB_ProgramError ..|> ITF_ProgramError : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -65,14 +62,15 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_bReqReset` |`BOOL`| `` | Reset all program errors on rising edge |
+| `i_bReqReset` | `BOOL` | `` | Reset all program errors on rising edge |
 
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_bStaError` |`BOOL`| `` | One or more program errors are active |
-| `q_bStaArrayFull` |`BOOL`| `` | Maximum number of program errors has been exceeded, no more errors are logged |
+| `q_bStaError` | `BOOL` | `` | One or more program errors are active |
+| `q_bStaArrayFull` | `BOOL` | `` | Maximum number of program errors has been exceeded, no more errors are logged |
+
 
 
 ## Methods
@@ -81,14 +79,11 @@ classDiagram
 <summary><strong>m_CmdReset</strong></summary>
 
 Methode to reset all program errors
-
 </details>
-
 <details>
 <summary><strong>m_CmdSet</strong></summary>
 
 Methode to set a program error and write to the logs
-
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -97,13 +92,9 @@ Methode to set a program error and write to the logs
 | `i_sMsgVar1` | `T_MaxString` | INPUT |  |
 | `i_sMsgVar2` | `T_MaxString` | INPUT |  |
 | `i_sMsgVar3` | `T_MaxString` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_Main</strong></summary>
 
 Main method of the FB
-
 </details>
-

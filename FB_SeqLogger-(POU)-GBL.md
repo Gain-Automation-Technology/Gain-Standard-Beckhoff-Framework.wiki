@@ -8,15 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Sequence/FB_SeqLogger.TcPOU](GBL/POUs/5_Auxiliary/Sequence/FB_SeqLogger.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [Methods](#methods)
-
+- [Inputs](#inputs)- [Outputs](#outputs)- [Methods](#methods)
 ## Class Diagram
 
 ```mermaid
@@ -36,6 +32,7 @@ classDiagram
     FB_SeqLogger --|> FB_Base : extends
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -52,15 +49,16 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_nSeq` |`INT`| `` | Current Sequencer state |
-| `i_sTextSeqName` |`STRING(50)`| `` | text with Sequencer name to be printed within the message |
-| `i_sTextSeqStep` |`STRING(100)`| `` | text with Sequencer step name to be printen within the message |
+| `i_nSeq` | `INT` | `` | Current Sequencer state |
+| `i_sTextSeqName` | `STRING(50)` | `` | text with Sequencer name to be printed within the message |
+| `i_sTextSeqStep` | `STRING(100)` | `` | text with Sequencer step name to be printen within the message |
 
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_bEntry` |`BOOL`| `` | 1st time step active (Entry) |
+| `q_bEntry` | `BOOL` | `` | 1st time step active (Entry) |
+
 
 
 ## Methods
@@ -69,6 +67,4 @@ classDiagram
 <summary><strong>m_Main</strong></summary>
 
 Main method implementation
-
 </details>
-

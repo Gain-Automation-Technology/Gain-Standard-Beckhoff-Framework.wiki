@@ -8,13 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Logging/FB_LoggerToFile.TcPOU](GBL/POUs/5_Auxiliary/Logging/FB_LoggerToFile.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
-
 ## Class Diagram
 
 ```mermaid
@@ -53,6 +51,7 @@ classDiagram
     FB_LoggerToFile ..|> ITF_FB_LogWriter : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -83,6 +82,9 @@ classDiagram
 
 - Extends: [FB_Base](FB_Base-%28POU%29-GBL)
 
+
+
+
 ## Methods
 
 <details>
@@ -92,56 +94,45 @@ FB_Init is always available implicitly and it is used primarily for initializati
 The return value is not evaluated. For a specific influence, you can also declare the
 methods explicitly and provide additional code there with the standard initialization
 code. You can evaluate the return value.
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `bInitRetains` | `BOOL` | INPUT |  |
 | `bInCopyCode` | `BOOL` | INPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_AddParam</strong></summary>
 
 Method to add parameters to logger.
 Takes parameters name and value as input.
 Returns TRUE when parameters is added.
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_sParamName` | `T_MaxString` | INPUT |  |
 | `i_sValue` | `T_MaxString` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_Finish</strong></summary>
 
 Method to write the log string containing the header and possible parameters. 
 Takes the severity as input.
 Returns TRUE if string is written to DB.
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_eSeverity` | `E_LogSeverity` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_InitLog</strong></summary>
 
 Method to add the header to the logger.
 Takes as input the instance name, the method name, function name and a description.
-
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -150,13 +141,9 @@ Takes as input the instance name, the method name, function name and a descripti
 | `i_sPouName` | `T_MaxString` | INPUT |  |
 | `i_sInstance` | `T_MaxString` | INPUT |  |
 | `i_sDescription` | `T_MaxString` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_Main</strong></summary>
 
 Main method of the FB
-
 </details>
-

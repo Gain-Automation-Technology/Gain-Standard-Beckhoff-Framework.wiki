@@ -8,13 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL_Camming](GBL_Camming-library)
 
 Source: [GBL_Camming/POUs/5_Auxiliary/NC functions/FB_CamTableCalcMasterPosition.TcPOU](GBL_Camming/POUs/5_Auxiliary/NC%20functions/FB_CamTableCalcMasterPosition.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
-
 ## Class Diagram
 
 ```mermaid
@@ -29,6 +27,7 @@ classDiagram
     FB_CamTableCalcMasterPosition --|> FB_Base : extends
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -41,13 +40,15 @@ classDiagram
 
 - Extends: `FB_Base`
 
+
+
+
 ## Methods
 
 <details>
 <summary><strong>m_CalcMasterPosition</strong> → BOOL</summary>
 
 Calculate the master position from the actual slave position and cam table.
-
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -64,9 +65,6 @@ Calculate the master position from the actual slave position and cam table.
 | `i_fMasterModuloFactor` | `LREAL` | INPUT |  |
 | `q_fMinMasterPosition` | `LREAL` | OUTPUT |  |
 | `q_fMaxMasterPosition` | `LREAL` | OUTPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-

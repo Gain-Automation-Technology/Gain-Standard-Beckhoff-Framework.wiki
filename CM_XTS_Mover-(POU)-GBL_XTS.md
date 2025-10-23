@@ -8,14 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL_XTS](GBL_XTS-library)
 
 Source: [GBL_XTS/POUs/4_Control_Modules/CM_XTS_Mover/CM_XTS_Mover.TcPOU](GBL_XTS/POUs/4_Control_Modules/CM_XTS_Mover/CM_XTS_Mover.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
-- [Inputs](#inputs)
-- [Methods](#methods)
-
+- [Inputs](#inputs)- [Methods](#methods)
 ## Class Diagram
 
 ```mermaid
@@ -68,6 +65,7 @@ classDiagram
     CM_XTS_Mover ..|> ITF_CM_XTS_MoverStation : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -107,8 +105,10 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_nMoverNr` |`INT`| `` |  |
-| `i_itfTransportManager` |`ITF_XTS_Manager`| `` |  |
+| `i_nMoverNr` | `INT` | `` |  |
+| `i_itfTransportManager` | `ITF_XTS_Manager` | `` |  |
+
+
 
 
 ## Methods
@@ -117,69 +117,51 @@ classDiagram
 <summary><strong>m_ClearStationFromMover</strong> → BOOL</summary>
 
 Reset station from mover
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_SetArrivedAtStation</strong> → BOOL</summary>
 
 Set arrived at station
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_nStationNumber` | `INT` | INPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_SetBusyAtStation</strong> → BOOL</summary>
 
 Set busy at station
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_SetDoneAtStation</strong> → BOOL</summary>
 
 Set done at station
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_SetNewDestination</strong> → BOOL</summary>
 
 Set new destination
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_nNextDestination` | `INT` | INPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_AddAxisToGroup <em>(inherited from CM_Servo_CaAddon)</em></strong> → BOOL</summary>
 
 Add axis to group
-
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -187,19 +169,15 @@ Add axis to group
 | `i_bCmdExecute` | `BOOL` | INPUT |  |
 | `i_tIdentInGroup` | `IDENT_IN_GROUP_REF` | INPUT |  |
 | `i_rAxesGroupRef` | `REFERENCE TO AXES_GROUP_REF` | INPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_GearInPosCA <em>(inherited from CM_Servo_CaAddon)</em></strong></summary>
 
 Couples the slave (at a set position) to the master (at a set position).
 Uses the Beckhoff library function MC_GearInPos 
 Returns TRUE if coupling was succesful
-
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -216,16 +194,13 @@ Returns TRUE if coupling was succesful
 | `i_fSlaveScale` | `LREAL` | INPUT |  |
 | `i_fMasterScale` | `LREAL` | INPUT |  |
 | `i_itfMaster` | `ITF_CM_Encoder` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_HaltCA <em>(inherited from CM_Servo_CaAddon)</em></strong></summary>
 
 Stops an axis with a defined braking ramp. 
 Uses the Beckhoff library function MC_HaltCA
 Returns TRUE if axis is stopped.
-
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -234,16 +209,12 @@ Returns TRUE if axis is stopped.
 | `i_fDeceleration` | `LREAL` | INPUT |  |
 | `i_fJerk` | `LREAL` | INPUT |  |
 | `i_fGap` | `LREAL` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_Main <em>(inherited from CM_Servo_CaAddon)</em></strong></summary>
 
 Main method of the AddOn Control Module
-
 </details>
-
 <details>
 <summary><strong>m_MoveAbsoluteCA <em>(inherited from CM_Servo_CaAddon)</em></strong></summary>
 
@@ -251,7 +222,6 @@ Start absolute movement. Give acceleration, deceleration, jerk, speed and positi
 Uses the Beckhoff library function MC_MoveAbsoluteCA  
 Can only be used when axis is added to AXES_GROUP_REF. 
 Returns TRUE when movement is started
-
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -265,13 +235,9 @@ Returns TRUE when movement is started
 | `i_fGap` | `LREAL` | INPUT |  |
 | `i_eBufferMode` | `MC_BUFFER_MODE` | INPUT |  |
 | `i_sLogHint` | `STRING` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_UpdateAxisState <em>(inherited from CM_Servo_CaAddon)</em></strong></summary>
 
 Set axis state
-
 </details>
-

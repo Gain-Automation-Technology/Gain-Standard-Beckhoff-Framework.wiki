@@ -8,7 +8,6 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/IO/PushButtonLight/_Config/FB_PushButtonLight_Config.TcPOU](GBL/POUs/5_Auxiliary/IO/PushButtonLight/_Config/FB_PushButtonLight_Config.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
@@ -37,6 +36,7 @@ classDiagram
     FB_PushButtonLight_Config ..|> ITF_PushButtonLight_Config : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -52,12 +52,13 @@ classDiagram
 
 - Extends: [FB_BaseExt_Config](FB_BaseExt_Config-%28POU%29-GBL)
 
+
+
+
 ## Methods
 
 <details>
 <summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
 
 Main method of the FB
-
 </details>
-

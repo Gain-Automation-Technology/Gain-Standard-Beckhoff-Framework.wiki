@@ -8,14 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL_XTS](GBL_XTS-library)
 
 Source: [GBL_XTS/POUs/5_Auxiliary/XTS/XTS_Station/FB_XTS_Station_Base.TcPOU](GBL_XTS/POUs/5_Auxiliary/XTS/XTS_Station/FB_XTS_Station_Base.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
-- [Inputs](#inputs)
-- [Methods](#methods)
-
+- [Inputs](#inputs)- [Methods](#methods)
 ## Class Diagram
 
 ```mermaid
@@ -58,6 +55,7 @@ classDiagram
     FB_XTS_Station_Base ..|> ITF_XTS_Station_Base : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -91,10 +89,12 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_stConfig` |[ST_FB_XTS_Station_Base_Config](ST_FB_XTS_Station_Base_Config-%28DUT%29-GBL_XTS)| `` | / Reference to configuration of ST_CM_MotionGroup_Base_Config |
-| `i_bEnableStation` |`BOOL`| `` |  |
-| `i_itfXtsManager` |`ITF_XTS_Manager`| `` |  |
-| `i_bStaMotionAllowed` |`BOOL`| `` |  |
+| `i_stConfig` | [ST_FB_XTS_Station_Base_Config](ST_FB_XTS_Station_Base_Config-%28DUT%29-GBL_XTS) | `` | / Reference to configuration of ST_CM_MotionGroup_Base_Config |
+| `i_bEnableStation` | `BOOL` | `` |  |
+| `i_itfXtsManager` | `ITF_XTS_Manager` | `` |  |
+| `i_bStaMotionAllowed` | `BOOL` | `` |  |
+
+
 
 
 ## Methods
@@ -103,90 +103,66 @@ classDiagram
 <summary><strong>m_AddMoverOnTheWay</strong> → BOOL</summary>
 
 Add mover on the way
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_itfMover` | `ITF_CM_XTS_MoverStation` | INPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_AddMoverToStation</strong> → BOOL</summary>
 
 Add mover to station
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_itfMover` | `ITF_CM_XTS_MoverStation` | INPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_ClearMoverFromStation</strong> → BOOL</summary>
 
 Reset mover from station
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_itfMover` | `ITF_CM_XTS_MoverStation` | INPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_GetMoversOnTheGo</strong> → ARRAY [1..Param_XTS.s_nMaxNrOfMovers] OF ITF_CM_XTS_MoverStation;</summary>
 
 Get movers on the go
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `q_nNumberOfMoversOnTheGo` | `INT` | OUTPUT |  |
-
 #### Returns
 **ARRAY [1..Param_XTS.s_nMaxNrOfMovers] OF ITF_CM_XTS_MoverStation;**
-
 </details>
-
 <details>
 <summary><strong>m_Main</strong></summary>
 
 Main method of the FB
-
 </details>
-
 <details>
 <summary><strong>m_SetStationBusy</strong> → BOOL</summary>
 
 Set station busy
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_SetStationDone</strong> → BOOL</summary>
 
 Set station done
-
 #### Returns
 **BOOL**
-
 </details>
-

@@ -8,13 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Calc Motion Functions/F_fCalcShortestModuloStopPosition.TcPOU](GBL/POUs/5_Auxiliary/Calc%20Motion%20Functions/F_fCalcShortestModuloStopPosition.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
-
 ## Class Diagram
 
 ```mermaid
@@ -32,16 +30,19 @@ classDiagram
 
 
 
+
 ## Inputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_fActualSpeed` |`LREAL`| `` | Actual speed, must be constant |
-| `i_fActualAcceleration` |`LREAL`| `` |  |
-| `i_fActualPosition` |`LREAL`| `` | Actual position |
-| `i_fDeceleration` |`LREAL`| `` | Deceleration [&gt;0] |
-| `i_fJerk` |`LREAL`| `` | Jerk [&gt;0] |
-| `i_fModuloFactor` |`LREAL`| `` | Modulo factor of the axis |
-| `i_fTimeDelay` |`LREAL`| `50` | Extra tolerance to avoid moving backwards by timing difference |
+| `i_fActualSpeed` | `LREAL` | `` | Actual speed, must be constant |
+| `i_fActualAcceleration` | `LREAL` | `` |  |
+| `i_fActualPosition` | `LREAL` | `` | Actual position |
+| `i_fDeceleration` | `LREAL` | `` | Deceleration [&gt;0] |
+| `i_fJerk` | `LREAL` | `` | Jerk [&gt;0] |
+| `i_fModuloFactor` | `LREAL` | `` | Modulo factor of the axis |
+| `i_fTimeDelay` | `LREAL` | `50` | Extra tolerance to avoid moving backwards by timing difference |
+
+
 
 

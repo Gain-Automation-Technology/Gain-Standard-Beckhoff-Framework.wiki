@@ -8,15 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/IO/PushButtonLight/FB_PushButtonLight.TcPOU](GBL/POUs/5_Auxiliary/IO/PushButtonLight/FB_PushButtonLight.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [Methods](#methods)
-
+- [Inputs](#inputs)- [Outputs](#outputs)- [Methods](#methods)
 ## Class Diagram
 
 ```mermaid
@@ -47,6 +43,7 @@ classDiagram
     FB_PushButtonLight ..|> ITF_PushButtonLight : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -64,19 +61,20 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_bReqLightOn` |`BOOL`| `` | Request light on |
-| `i_bReqFlashLight` |`BOOL`| `` | Request to flash light |
+| `i_bReqLightOn` | `BOOL` | `` | Request light on |
+| `i_bReqFlashLight` | `BOOL` | `` | Request to flash light |
 
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_bStaInput` |`BOOL`| `` | Filtered value input (can be inverted) |
-| `q_bStaInputRaw` |`BOOL`| `` | Raw value input (can be inverted), without filtering |
-| `q_bStaInputOsr` |`BOOL`| `` | one shot rising edge value input |
-| `q_bStaInputOsf` |`BOOL`| `` | one shot falling edge value input |
-| `q_bStaInputRawOsr` |`BOOL`| `` | one shot rising edge raw value input, without filtering |
-| `q_bStaInputRawOsf` |`BOOL`| `` | one shot falling edge raw value input, without filtering |
+| `q_bStaInput` | `BOOL` | `` | Filtered value input (can be inverted) |
+| `q_bStaInputRaw` | `BOOL` | `` | Raw value input (can be inverted), without filtering |
+| `q_bStaInputOsr` | `BOOL` | `` | one shot rising edge value input |
+| `q_bStaInputOsf` | `BOOL` | `` | one shot falling edge value input |
+| `q_bStaInputRawOsr` | `BOOL` | `` | one shot rising edge raw value input, without filtering |
+| `q_bStaInputRawOsf` | `BOOL` | `` | one shot falling edge raw value input, without filtering |
+
 
 
 ## Methods
@@ -85,6 +83,4 @@ classDiagram
 <summary><strong>m_Main</strong></summary>
 
 Main method of the FB
-
 </details>
-

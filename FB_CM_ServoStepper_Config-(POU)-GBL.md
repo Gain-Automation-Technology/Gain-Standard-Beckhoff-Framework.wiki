@@ -8,7 +8,6 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoStepper/_Config/FB_CM_ServoStepper_Config.TcPOU](GBL/POUs/4_Control_Modules/Motion/CM_ServoStepper/_Config/FB_CM_ServoStepper_Config.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
@@ -57,6 +56,7 @@ classDiagram
     FB_CM_ServoStepper_Config ..|> ITF_CM_ServoStepper_Config : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -92,12 +92,13 @@ classDiagram
 
 - Extends: [FB_CM_Servo_Base_Config](FB_CM_Servo_Base_Config-%28POU%29-GBL)
 
+
+
+
 ## Methods
 
 <details>
 <summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
 
 Main method of the FB
-
 </details>
-

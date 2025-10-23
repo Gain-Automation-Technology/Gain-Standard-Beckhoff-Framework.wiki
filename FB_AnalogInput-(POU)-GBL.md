@@ -8,13 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/IO/AnalogInput/FB_AnalogInput.TcPOU](GBL/POUs/5_Auxiliary/IO/AnalogInput/FB_AnalogInput.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
-
 ## Class Diagram
 
 ```mermaid
@@ -44,6 +42,7 @@ classDiagram
     FB_AnalogInput ..|> ITF_AnalogInput : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -65,45 +64,38 @@ classDiagram
 
 - Extends: [FB_BaseExt](FB_BaseExt-%28POU%29-GBL)
 
+
+
+
 ## Methods
 
 <details>
 <summary><strong>m_Filter</strong> → LREAL // Filtered value used at q_fStaValue and p_fStaValue</summary>
 
 Filter the scaled value by as filtertime
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_fValue` | `LREAL` | INPUT |  |
-
 #### Returns
 **LREAL // Filtered value used at q_fStaValue and p_fStaValue**
-
 </details>
-
 <details>
 <summary><strong>m_Main</strong></summary>
 
 Main method of the FB
-
 </details>
-
 <details>
 <summary><strong>m_Simulation</strong> → BOOL</summary>
 
 Method to turn the simulation on and set simulation value with i_fValue.
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_bSimulate` | `BOOL` | INPUT |  |
 | `i_fValue` | `LREAL` | INPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-

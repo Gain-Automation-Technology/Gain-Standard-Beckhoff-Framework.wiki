@@ -8,13 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/TcpIp/FB_TcpIp_UsageExample.TcPOU](GBL/POUs/5_Auxiliary/TcpIp/FB_TcpIp_UsageExample.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
-
 ## Class Diagram
 
 ```mermaid
@@ -37,6 +35,7 @@ classDiagram
     FB_TcpIp_UsageExample ..|> ITF_TcpIp_Responder : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -51,6 +50,9 @@ classDiagram
 
 - Extends: [FB_Base](FB_Base-%28POU%29-GBL)
 
+
+
+
 ## Methods
 
 <details>
@@ -58,19 +60,14 @@ classDiagram
 
 Method for processing a message of type AC1, reconstruct the message and writes it a local variable of the responding function block.
 Method returns TRUE when method is called and FALSE when the message type is not &#39;AC1&#39;.
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `iq_asMessageSegments` | `ARRAY [1..GVL_TcpIpResponder.c_nMaxMessageSeqments] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)` | INOUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
 
 Main method of the FB
-
 </details>
-

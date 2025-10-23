@@ -8,15 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Statistics/FB_RunningTime.TcPOU](GBL/POUs/5_Auxiliary/Statistics/FB_RunningTime.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [Methods](#methods)
-
+- [Inputs](#inputs)- [Outputs](#outputs)- [Methods](#methods)
 ## Class Diagram
 
 ```mermaid
@@ -37,6 +33,7 @@ classDiagram
     FB_RunningTime --|> FB_Base : extends
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -53,16 +50,17 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_bCmdReset` |`BOOL`| `` | Request reset running hours |
-| `i_bStaRunning` |`BOOL`| `` | Status running (enable counting) |
+| `i_bCmdReset` | `BOOL` | `` | Request reset running hours |
+| `i_bStaRunning` | `BOOL` | `` | Status running (enable counting) |
 
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_nRunningHours` |`DINT`| `` | Actual running hours |
-| `q_nRunningMinutes` |`DINT`| `` | Actual running minuts |
-| `q_nRunningSeconds` |`DINT`| `` | Actual running seconds |
+| `q_nRunningHours` | `DINT` | `` | Actual running hours |
+| `q_nRunningMinutes` | `DINT` | `` | Actual running minuts |
+| `q_nRunningSeconds` | `DINT` | `` | Actual running seconds |
+
 
 
 ## Methods
@@ -71,6 +69,4 @@ classDiagram
 <summary><strong>m_Main</strong></summary>
 
 Main method of the FB
-
 </details>
-

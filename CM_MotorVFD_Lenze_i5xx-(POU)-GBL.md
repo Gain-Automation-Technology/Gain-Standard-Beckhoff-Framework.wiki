@@ -8,13 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/CM_MotorVFD_Lenze_i5xx.TcPOU](GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/CM_MotorVFD_Lenze_i5xx.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
-
 ## Class Diagram
 
 ```mermaid
@@ -49,6 +47,7 @@ classDiagram
     CM_MotorVFD_Lenze_i5xx ..|> ITF_CM_MotorVFD_Lenze_i5xx : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -75,6 +74,9 @@ classDiagram
 
 - Extends: [CM_MotorVFD_Base](CM_MotorVFD_Base-%28POU%29-GBL)
 
+
+
+
 ## Methods
 
 <details>
@@ -83,80 +85,62 @@ classDiagram
 Method to jog the motor, should be actively called to keep jogging.
 Stops immediately when no longer called. 
 Returns TRUE if motor is running at wanted speed AND in the wanted direction
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_bCmdFast` | `BOOL` | INPUT |  |
 | `i_bCmdReverse` | `BOOL` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_ReadParameters</strong></summary>
 
 Method to retrieve all configured servicedata parameters from inverter. 
 Items will be saved in rDrivePar.
 Returns TRUE if parameters are read.
-
 </details>
-
 <details>
 <summary><strong>m_StartFwd</strong></summary>
 
 Method to move the motor. Call once to start, use M_Halt to stop.
 Returns TRUE if motor is running at wanted speed AND in the wanted direction (Forward).
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_fCfgSpeed` | `LREAL` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_StartRev</strong></summary>
 
 Method to, if allowed, reverse the motor. Call once to start, use M_Halt to stop.
 Returns TRUE if motor is running AT wanted speed AND in the wanted direction (Reverse).
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_fCfgSpeed` | `LREAL` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_WriteParameters</strong></summary>
 
 Method to Load all configured servicedata parameters to the inverter and give the command to store them. 
 Items will be retrieved FROM stServiceData.astParameter[x].rLocalPar.
 Returns TRUE if parameters are written or has failed to write all parameters.
-
 </details>
-
 <details>
 <summary><strong>m_Main <em>(inherited from CM_MotorVFD_Base)</em></strong></summary>
 
 Main method of the FB
-
 </details>
-
 <details>
 <summary><strong>m_Stop <em>(inherited from CM_MotorVFD_Base)</em></strong></summary>
 
 Method to stop the motor, enables brake and returns true when velocity is zero.
 Returns TRUE if motorspeed is equal to zero.
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_bCfgQuickStop` | `BOOL` | INPUT |  |
-
 </details>
-

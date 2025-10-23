@@ -8,15 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/PackML/FB_PackML.TcPOU](GBL/POUs/5_Auxiliary/PackML/FB_PackML.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [Methods](#methods)
-
+- [Inputs](#inputs)- [Outputs](#outputs)- [Methods](#methods)
 ## Class Diagram
 
 ```mermaid
@@ -89,6 +85,7 @@ classDiagram
     FB_PackML ..|> ITF_PackML_Child : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -135,14 +132,15 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_itfPackML_Parent` |`ITF_PackML_Parent`| `` | Interface to the parent Omac PackML |
-| `i_stPackML_Command` |[ST_PackML_Command](ST_PackML_Command-%28DUT%29-GBL)| `` | Commands from a manager (Unit only) |
+| `i_itfPackML_Parent` | `ITF_PackML_Parent` | `` | Interface to the parent Omac PackML |
+| `i_stPackML_Command` | [ST_PackML_Command](ST_PackML_Command-%28DUT%29-GBL) | `` | Commands from a manager (Unit only) |
 
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_stStatus` |[ST_PackML_Status](ST_PackML_Status-%28DUT%29-GBL)| `` |  |
+| `q_stStatus` | [ST_PackML_Status](ST_PackML_Status-%28DUT%29-GBL) | `` |  |
+
 
 
 ## Methods
@@ -151,18 +149,14 @@ classDiagram
 <summary><strong>m_AddChild</strong> → BOOL</summary>
 
 Add child
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_itfChild` | `ITF_PackML_Child` | INPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_Main</strong></summary>
 
@@ -173,108 +167,82 @@ Handles
 - state control, 
 - alarm actions to PackML commands
 - and PackML commands of the child EMs
-
 </details>
-
 <details>
 <summary><strong>m_ReqAbort</strong></summary>
 
 Method to request abort state.
 Returns TRUE if actual state is Aborting or Aborted.
-
 </details>
-
 <details>
 <summary><strong>m_ReqClear</strong></summary>
 
 Method to request clear state.
 Returns TRUE if actual state is NOT Aborting and NOT Aborted.
-
 </details>
-
 <details>
 <summary><strong>m_ReqComplete</strong></summary>
 
 Method to request complete state.
 Returns TRUE if actual state is Completing or Completed.
-
 </details>
-
 <details>
 <summary><strong>m_ReqHold</strong></summary>
 
 Method to request hold state.
 Returns TRUE if actual state is Holding or Held.
-
 </details>
-
 <details>
 <summary><strong>m_ReqMode</strong></summary>
 
 Method to request a PackML mode.
 Returns TRUE if actual mode is equal to requested mode.
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_eReqMode` | `E_PackML_Mode` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_ReqReset</strong></summary>
 
 Method to request reset state.
 Returns TRUE if actual state is Resetting or IDLE.
-
 </details>
-
 <details>
 <summary><strong>m_ReqStart</strong></summary>
 
 Method to request execute state.
 Returns TRUE if actual state is Starting or Execute.
-
 </details>
-
 <details>
 <summary><strong>m_ReqStop</strong></summary>
 
 Method to request stop state from the modules logic.
 Returns TRUE if actual state is Stopping or Stopped.
-
 </details>
-
 <details>
 <summary><strong>m_ReqSuspend</strong></summary>
 
 Method to request suspend state.
 Returns TRUE if actual state is Suspending or Suspended.
-
 </details>
-
 <details>
 <summary><strong>m_ReqUnhold</strong></summary>
 
 Method to request unhold state.
 Returns TRUE if actual state is NOT Holding and NOT Held.
-
 </details>
-
 <details>
 <summary><strong>m_ReqUnsuspend</strong></summary>
 
 Method to request unsuspend state.
 Returns TRUE if actual state is NOT Suspending and NOT Suspended.
-
 </details>
-
 <details>
 <summary><strong>m_SetChildCommand</strong> → BOOL</summary>
 
 Set child command
-
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -282,17 +250,12 @@ Set child command
 | `i_eReqMode` | `E_PackML_Mode` | INPUT |  |
 | `i_stCntrlCmdBits` | `ST_PackML_CntrlCmdBits` | INPUT |  |
 | `i_bAlwStateChange` | `BOOL` | INPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_UpdateStatus</strong></summary>
 
 PackML status for an EM or unit. 
 Gets the PackML status of the child EMs
-
 </details>
-

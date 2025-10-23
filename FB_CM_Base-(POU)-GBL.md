@@ -8,14 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/4_Control_Modules/Base/FB_CM_Base.TcPOU](GBL/POUs/4_Control_Modules/Base/FB_CM_Base.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
-- [Inputs](#inputs)
-- [Methods](#methods)
-
+- [Inputs](#inputs)- [Methods](#methods)
 ## Class Diagram
 
 ```mermaid
@@ -47,6 +44,7 @@ classDiagram
     FB_CM_Base ..|> ITF_CM_Base : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -68,11 +66,13 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_bReqEnable` |`BOOL`| `FALSE` | Request to enable the module. When not enabled then all actions and alarms are disabled. |
-| `i_bReqReset` |`BOOL`| `` | Request reset of all alarms. |
-| `i_bAlwManualCtrl` |`BOOL`| `FALSE` | Allow manual control from HMI block |
-| `i_bReqSimulation` |`BOOL`| `FALSE` | Request simulation, no hardware used/needed |
-| `i_itfAlarmCollector_Parent` |`ITF_AlarmCollector`| `` | Interface of the parent alarm collector |
+| `i_bReqEnable` | `BOOL` | `FALSE` | Request to enable the module. When not enabled then all actions and alarms are disabled. |
+| `i_bReqReset` | `BOOL` | `` | Request reset of all alarms. |
+| `i_bAlwManualCtrl` | `BOOL` | `FALSE` | Allow manual control from HMI block |
+| `i_bReqSimulation` | `BOOL` | `FALSE` | Request simulation, no hardware used/needed |
+| `i_itfAlarmCollector_Parent` | `ITF_AlarmCollector` | `` | Interface of the parent alarm collector |
+
+
 
 
 ## Methods
@@ -82,19 +82,14 @@ classDiagram
 
 Method to add HMI.
 Returns TRUE if HMI is added.
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_itfHmi` | `ITF_Hmi_Base` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_Main</strong></summary>
 
 Main method of the FB
-
 </details>
-

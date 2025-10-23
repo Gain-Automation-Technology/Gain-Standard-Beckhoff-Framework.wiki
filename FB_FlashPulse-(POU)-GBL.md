@@ -8,15 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Timers/FB_FlashPulse.TcPOU](GBL/POUs/5_Auxiliary/Timers/FB_FlashPulse.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [Methods](#methods)
-
+- [Inputs](#inputs)- [Outputs](#outputs)- [Methods](#methods)
 ## Class Diagram
 
 ```mermaid
@@ -37,6 +33,7 @@ classDiagram
     FB_FlashPulse --|> FB_Base : extends
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -53,16 +50,17 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_bEnable` |`BOOL`| `` | Enable |
-| `i_tmON` |`TIME`| `` | Time Q = TRUE |
-| `i_tmOFF` |`TIME`| `` | Time Q = FALSE |
+| `i_bEnable` | `BOOL` | `` | Enable |
+| `i_tmON` | `TIME` | `` | Time Q = TRUE |
+| `i_tmOFF` | `TIME` | `` | Time Q = FALSE |
 
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_bStaActive` |`BOOL`| `` | Output pulse on. |
-| `q_bStaActiveOsr` |`BOOL`| `` | One shot rising at pulse on. |
+| `q_bStaActive` | `BOOL` | `` | Output pulse on. |
+| `q_bStaActiveOsr` | `BOOL` | `` | One shot rising at pulse on. |
+
 
 
 ## Methods
@@ -71,6 +69,4 @@ classDiagram
 <summary><strong>m_Main</strong></summary>
 
 Main method of the FB
-
 </details>
-

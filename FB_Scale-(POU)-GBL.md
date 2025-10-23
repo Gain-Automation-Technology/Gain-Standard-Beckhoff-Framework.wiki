@@ -8,15 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Filters/FB_Scale.TcPOU](GBL/POUs/5_Auxiliary/Filters/FB_Scale.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [Methods](#methods)
-
+- [Inputs](#inputs)- [Outputs](#outputs)- [Methods](#methods)
 ## Class Diagram
 
 ```mermaid
@@ -39,6 +35,7 @@ classDiagram
     FB_Scale --|> FB_Base : extends
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -55,18 +52,19 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_fRawValue` |`LREAL`| `` | Raw/Un-scaled value of analogue input in engineering units |
-| `i_fRawMinValue` |`LREAL`| `` | Min value of input |
-| `i_fRawMaxValue` |`LREAL`| `` | Max value of input |
-| `i_fScaledMinValue` |`LREAL`| `` | Min value of output |
-| `i_fScaledMaxValue` |`LREAL`| `` | Max value of output |
-| `i_bCfgLimitValToMinMax` |`BOOL`| `TRUE` | Limit the scaled value to the min max scaled value |
+| `i_fRawValue` | `LREAL` | `` | Raw/Un-scaled value of analogue input in engineering units |
+| `i_fRawMinValue` | `LREAL` | `` | Min value of input |
+| `i_fRawMaxValue` | `LREAL` | `` | Max value of input |
+| `i_fScaledMinValue` | `LREAL` | `` | Min value of output |
+| `i_fScaledMaxValue` | `LREAL` | `` | Max value of output |
+| `i_bCfgLimitValToMinMax` | `BOOL` | `TRUE` | Limit the scaled value to the min max scaled value |
 
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_fOutputValue` |`LREAL`| `` | Scaled value output |
+| `q_fOutputValue` | `LREAL` | `` | Scaled value output |
+
 
 
 ## Methods
@@ -75,6 +73,4 @@ classDiagram
 <summary><strong>m_Main</strong></summary>
 
 Main method of the FB
-
 </details>
-

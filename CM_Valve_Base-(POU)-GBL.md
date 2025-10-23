@@ -8,13 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve_Base/CM_Valve_Base.TcPOU](GBL/POUs/4_Control_Modules/Valve/CM_Valve_Base/CM_Valve_Base.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
-
 ## Class Diagram
 
 ```mermaid
@@ -47,6 +45,7 @@ classDiagram
     CM_Valve_Base ..|> ITF_CM_Valve_Base : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -71,6 +70,9 @@ classDiagram
 
 - Extends: [FB_CM_Base](FB_CM_Base-%28POU%29-GBL)
 
+
+
+
 ## Methods
 
 <details>
@@ -78,43 +80,32 @@ classDiagram
 
 Switch the valve off. 
 Returns TRUE if Valvue is in OFF position
-
 </details>
-
 <details>
 <summary><strong>m_On</strong></summary>
 
 Switch the valve on. 
 Returns TRUE IF Valvue is in ON position.
-
 </details>
-
 <details>
 <summary><strong>m_Release</strong></summary>
 
 Release the valve, the commands s_bCmdOn and s_bCmdOff will both be set to FALSE. 
  Returns TRUE if valve is in released or unknown position
-
 </details>
-
 <details>
 <summary><strong>m_AddHmi <em>(inherited from FB_CM_Base)</em></strong></summary>
 
 Method to add HMI.
 Returns TRUE if HMI is added.
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_itfHmi` | `ITF_Hmi_Base` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_Main <em>(inherited from FB_CM_Base)</em></strong></summary>
 
 Main method of the FB
-
 </details>
-

@@ -8,7 +8,6 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_Base/_Config/FB_CM_MotorDol_Base_Config.TcPOU](GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_Base/_Config/FB_CM_MotorDol_Base_Config.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
@@ -41,6 +40,7 @@ classDiagram
     FB_CM_MotorDol_Base_Config ..|> ITF_CM_MotorDol_Base_Config : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -60,12 +60,13 @@ classDiagram
 
 - Extends: [FB_CM_Base_Config](FB_CM_Base_Config-%28POU%29-GBL)
 
+
+
+
 ## Methods
 
 <details>
 <summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
 
 Main method of the FB
-
 </details>
-

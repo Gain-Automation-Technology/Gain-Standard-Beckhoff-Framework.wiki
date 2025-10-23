@@ -8,14 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL_XTS](GBL_XTS-library)
 
 Source: [GBL_XTS/POUs/4_Control_Modules/CM_MotionGroup_Base/CM_MotionGroup_Base.TcPOU](GBL_XTS/POUs/4_Control_Modules/CM_MotionGroup_Base/CM_MotionGroup_Base.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
-- [Inputs](#inputs)
-- [Methods](#methods)
-
+- [Inputs](#inputs)- [Methods](#methods)
 ## Class Diagram
 
 ```mermaid
@@ -50,6 +47,7 @@ classDiagram
     CM_MotionGroup_Base ..|> ITF_CM_MotionGroup_Base : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -78,7 +76,9 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_stConfig` |[ST_CM_MotionGroup_Base_Config](ST_CM_MotionGroup_Base_Config-%28DUT%29-GBL_XTS)| `` | / Reference to configuration of ST_CM_MotionGroup_Base_Config |
+| `i_stConfig` | [ST_CM_MotionGroup_Base_Config](ST_CM_MotionGroup_Base_Config-%28DUT%29-GBL_XTS) | `` | / Reference to configuration of ST_CM_MotionGroup_Base_Config |
+
+
 
 
 ## Methods
@@ -87,39 +87,30 @@ classDiagram
 <summary><strong>m_GroupDisable</strong> → BOOL</summary>
 
 Group disable
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_bCmdExecute` | `BOOL` | INPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_GroupEnable</strong> → BOOL</summary>
 
 Group enable
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_bCmdExecute` | `BOOL` | INPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_GroupHalt</strong> → BOOL</summary>
 
 Group halt
-
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -127,32 +118,25 @@ Group halt
 | `i_bCmdExecute` | `BOOL` | INPUT |  |
 | `i_fDeceleration` | `LREAL` | INPUT |  |
 | `i_fJerk` | `LREAL` | INPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_GroupReset</strong></summary>
 
 Reset possible alarms - NC reset 
 Uses the Beckhoff library function MC_Reset
 Returns current step of reset sequencer
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_bCmdExecute` | `BOOL` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_GroupStop</strong> → BOOL</summary>
 
 Group stop
-
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -160,39 +144,28 @@ Group stop
 | `i_bCmdExecute` | `BOOL` | INPUT |  |
 | `i_fDeceleration` | `LREAL` | INPUT |  |
 | `i_fJerk` | `LREAL` | INPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_Main</strong></summary>
 
 Main method implementation
-
 </details>
-
 <details>
 <summary><strong>m_UngroupAllAxes</strong> → BOOL</summary>
 
 Ungroup all axes
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_bCmdExecute` | `BOOL` | INPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_UpdateGroupState</strong></summary>
 
 Set group state
-
 </details>
-

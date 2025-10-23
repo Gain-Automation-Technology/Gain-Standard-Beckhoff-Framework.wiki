@@ -8,7 +8,6 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Ethercat/EtherCat_NetworkStatus/DUTs/FB_EtherCat_NetworkStatus_Config.TcPOU](GBL/POUs/5_Auxiliary/Ethercat/EtherCat_NetworkStatus/DUTs/FB_EtherCat_NetworkStatus_Config.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
@@ -30,6 +29,7 @@ classDiagram
     FB_EtherCat_NetworkStatus_Config ..|> ITF_EtherCat_NetworkStatus_Config : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -40,6 +40,9 @@ classDiagram
 ## Relationships
 
 ### Inheritance/Extension
+
+
+
 
 
 

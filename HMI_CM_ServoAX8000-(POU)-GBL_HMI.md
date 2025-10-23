@@ -8,14 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL_HMI](GBL_HMI-library)
 
 Source: [GBL_HMI/POUs/4_Control_Modules/HMI_CM_Servo/HMI_CM_ServoAX8000.TcPOU](GBL_HMI/POUs/4_Control_Modules/HMI_CM_Servo/HMI_CM_ServoAX8000.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
-- [Inputs](#inputs)
-- [Methods](#methods)
-
+- [Inputs](#inputs)- [Methods](#methods)
 ## Class Diagram
 
 ```mermaid
@@ -30,6 +27,7 @@ classDiagram
 
     HMI_CM_ServoAX8000 --|> FB_HMI_Base : extends
 ```
+
 
 ## Total Members Overview
 
@@ -46,7 +44,9 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_eCfgMoveAbs` |`E_HMI_CM_SERVO_MoveAbsMode_Direction`| `E_HMI_CM_SERVO_MoveAbsMode_Direction.MoveToModuloPosShortestWay` | Used move function to move to a requested position |
+| `i_eCfgMoveAbs` | `E_HMI_CM_SERVO_MoveAbsMode_Direction` | `E_HMI_CM_SERVO_MoveAbsMode_Direction.MoveToModuloPosShortestWay` | Used move function to move to a requested position |
+
+
 
 
 ## Methods
@@ -55,6 +55,4 @@ classDiagram
 <summary><strong>m_HmiUpdateStates</strong></summary>
 
 Hmi update states
-
 </details>
-

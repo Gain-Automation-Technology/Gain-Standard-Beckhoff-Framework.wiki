@@ -8,15 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/1_Management_Layer/AlarmManagement/AlarmCollector/FB_AlarmCollector.TcPOU](GBL/POUs/1_Management_Layer/AlarmManagement/AlarmCollector/FB_AlarmCollector.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [Methods](#methods)
-
+- [Inputs](#inputs)- [Outputs](#outputs)- [Methods](#methods)
 ## Class Diagram
 
 ```mermaid
@@ -55,6 +51,7 @@ classDiagram
     FB_AlarmCollector ..|> ITF_AlarmCollector : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -82,17 +79,18 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_bReqEnable` |`BOOL`| `TRUE` | Enable (1 = enabled) |
-| `i_bReqReset` |`BOOL`| `` | Reset message (1 = reset) |
-| `i_itfAlarmCollector_Parent` |`ITF_AlarmCollector`| `` | Interface to parent alarm collector |
+| `i_bReqEnable` | `BOOL` | `TRUE` | Enable (1 = enabled) |
+| `i_bReqReset` | `BOOL` | `` | Reset message (1 = reset) |
+| `i_itfAlarmCollector_Parent` | `ITF_AlarmCollector` | `` | Interface to parent alarm collector |
 
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_bReqReset` |`BOOL`| `` |  |
-| `q_bOsrReset` |`BOOL`| `` |  |
-| `q_bOsfReset` |`BOOL`| `` |  |
+| `q_bReqReset` | `BOOL` | `` |  |
+| `q_bOsrReset` | `BOOL` | `` |  |
+| `q_bOsfReset` | `BOOL` | `` |  |
+
 
 
 ## Methods
@@ -101,46 +99,35 @@ classDiagram
 <summary><strong>m_AddAlarmCollector</strong> → BOOL</summary>
 
 Method to assign a child alarm collector to the list of child alarm collectors at the alarm collector
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_itfAlarmCollector` | `ITF_AlarmCollector` | INPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_AddAlarmHandler</strong> → BOOL</summary>
 
 Method to assign an alarm handler to the list of alarm handlers at the alarm collector
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_itfAlarmHandler` | `ITF_AlarmHandler` | INPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_CmdClear</strong></summary>
 
 Methode to clear all the raised alarms
-
 </details>
-
 <details>
 <summary><strong>m_GetActiveAlarms</strong> → UINT</summary>
 
 Get all alarms with a higher or same severity level as i_eMinSeverity
-
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -148,26 +135,18 @@ Get all alarms with a higher or same severity level as i_eMinSeverity
 | `i_eMinSeverity` | `E_Alarm_Severity` | INPUT |  |
 | `i_eMaxSeverity` | `E_Alarm_Severity` | INPUT |  |
 | `q_aitfAlarms` | `ARRAY[1..Param_Alarms.c_nMaxNrOfListEntries] OF ITF_AlarmHandler` | OUTPUT |  |
-
 #### Returns
 **UINT**
-
 </details>
-
 <details>
 <summary><strong>m_GetCfgEventEntries</strong> → ARRAY[1..10] OF TcEventEntry</summary>
 
 Get cfg event entries
-
 #### Returns
 **ARRAY[1..10] OF TcEventEntry**
-
 </details>
-
 <details>
 <summary><strong>m_Main</strong></summary>
 
 Main method of the Alarm collector
-
 </details>
-

@@ -8,14 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL_XTS](GBL_XTS-library)
 
 Source: [GBL_XTS/POUs/5_Auxiliary/XTS/XTS_Manager/FB_XTS_Manager.TcPOU](GBL_XTS/POUs/5_Auxiliary/XTS/XTS_Manager/FB_XTS_Manager.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
-- [Inputs](#inputs)
-- [Methods](#methods)
-
+- [Inputs](#inputs)- [Methods](#methods)
 ## Class Diagram
 
 ```mermaid
@@ -64,6 +61,7 @@ classDiagram
     FB_XTS_Manager ..|> ITF_XTS_Manager : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -104,9 +102,11 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_fGapBetweenMovers` |`LREAL`| `` |  |
-| `i_itfXtsEnvironment` |`ITF_XTS_Environment`| `` |  |
-| `i_bXtsTrackReadyForControl` |`BOOL`| `` |  |
+| `i_fGapBetweenMovers` | `LREAL` | `` |  |
+| `i_itfXtsEnvironment` | `ITF_XTS_Environment` | `` |  |
+| `i_bXtsTrackReadyForControl` | `BOOL` | `` |  |
+
+
 
 
 ## Methods
@@ -115,39 +115,30 @@ classDiagram
 <summary><strong>m_AddMover</strong> → BOOL</summary>
 
 Add mover
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_itfMover` | `ITF_CM_XTS_Mover` | INPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_AddStation</strong> → BOOL</summary>
 
 Add station
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_itfStation` | `ITF_XTS_Station_Base` | INPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_CheckMoverPassStation</strong> → BOOL</summary>
 
 Check mover pass station
-
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -156,305 +147,229 @@ Check mover pass station
 | `i_fTargetPos` | `LREAL` | INPUT |  |
 | `i_nStationIndex` | `INT` | INPUT |  |
 | `q_fPositionMoverHitsTheStation` | `LREAL` | OUTPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_ClearMoverFromStation</strong> → BOOL</summary>
 
 Reset mover from station
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_nStationNr` | `INT` | INPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_GetMoverDestination</strong> → INT</summary>
 
 Get mover destination
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_nMoverNr` | `INT` | INPUT |  |
-
 #### Returns
 **INT**
-
 </details>
-
 <details>
 <summary><strong>m_GetMoverHasJob</strong> → BOOL</summary>
 
 Get mover has job
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_nMoverNr` | `INT` | INPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_GetMoverITF</strong> → ITF_CM_XTS_Mover</summary>
 
 Get mover itf
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_nMoverNr` | `INT` | INPUT |  |
-
 #### Returns
 **ITF_CM_XTS_Mover**
-
 </details>
-
 <details>
 <summary><strong>m_GetMoversOnTheGo</strong> → BOOL</summary>
 
 Get movers on the go
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_nStationNr` | `INT` | INPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_GetMoverStationNumber</strong> → INT</summary>
 
 Get mover station number
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_nMoverNr` | `INT` | INPUT |  |
-
 #### Returns
 **INT**
-
 </details>
-
 <details>
 <summary><strong>m_GetMoverStatus</strong> → E_CM_XTS_Mover_Status</summary>
 
 Get mover status
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_nMoverNr` | `INT` | INPUT |  |
-
 #### Returns
 **E_CM_XTS_Mover_Status**
-
 </details>
-
 <details>
 <summary><strong>m_GetStationArrayIndex</strong> → BOOL</summary>
 
 Get station array index
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_nStationNr` | `INT` | INPUT |  |
 | `q_nStaIndexNr` | `INT` | OUTPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_GetStationBasePosition</strong> → LREAL</summary>
 
 Get station base position
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_nStationNr` | `INT` | INPUT |  |
-
 #### Returns
 **LREAL**
-
 </details>
-
 <details>
 <summary><strong>m_GetStationEnabled</strong> → BOOL</summary>
 
 Get station enabled
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_nStationNr` | `INT` | INPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_GetStationItf</strong> → ITF_XTS_Station_Base</summary>
 
 Get station itf
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_nStationNr` | `INT` | INPUT |  |
-
 #### Returns
 **ITF_XTS_Station_Base**
-
 </details>
-
 <details>
 <summary><strong>m_GetStationMoverNr</strong> → INT</summary>
 
 Get station mover nr
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_nStationNr` | `INT` | INPUT |  |
-
 #### Returns
 **INT**
-
 </details>
-
 <details>
 <summary><strong>m_GetStationNoMovers</strong> → BOOL</summary>
 
 Get station no movers
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_nStationNr` | `INT` | INPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_GetStationNumber</strong> → INT</summary>
 
 Get station number
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_nStationIndex` | `INT` | INPUT |  |
-
 #### Returns
 **INT**
-
 </details>
-
 <details>
 <summary><strong>m_GetStationStatus</strong> → E_XTS_StationStatus</summary>
 
 Get station status
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_nStationNr` | `INT` | INPUT |  |
-
 #### Returns
 **E_XTS_StationStatus**
-
 </details>
-
 <details>
 <summary><strong>m_Main</strong></summary>
 
 Main method of the FB
-
 </details>
-
 <details>
 <summary><strong>m_SetMoverArrivedAtStation</strong></summary>
 
 Set mover arrived at station
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_nMoverNr` | `INT` | INPUT |  |
 | `i_nStationNr` | `INT` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_SetMoverAtStationToNextDestination</strong> → BOOL</summary>
 
 Set mover at station to next destination
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_nStationNr` | `INT` | INPUT |  |
 | `i_nNextDestination` | `INT` | INPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_SetMoverNewDestination</strong> → BOOL</summary>
 
 Set mover new destination
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_nMoverNr` | `INT` | INPUT |  |
 | `i_nNextStation` | `INT` | INPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-

@@ -8,14 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/HMI/HMI_Base/FB_HMI_Base.TcPOU](GBL/POUs/5_Auxiliary/HMI/HMI_Base/FB_HMI_Base.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
-- [Inputs](#inputs)
-- [Methods](#methods)
-
+- [Inputs](#inputs)- [Methods](#methods)
 ## Class Diagram
 
 ```mermaid
@@ -40,6 +37,7 @@ classDiagram
     FB_HMI_Base ..|> ITF_Hmi_Base : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -58,7 +56,9 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_itfModule` |`ITF_Hmi_ModuleBase`| `` | Interface of the linked CM, EM, unit or other function which has ITF_Hmi_ModuleBase implemented |
+| `i_itfModule` | `ITF_Hmi_ModuleBase` | `` | Interface of the linked CM, EM, unit or other function which has ITF_Hmi_ModuleBase implemented |
+
+
 
 
 ## Methods
@@ -67,20 +67,14 @@ classDiagram
 <summary><strong>m_HmiControl</strong></summary>
 
 Process inputs from HMI (e.g., buttons). If applicable, apply limitations and conversion to local variables.
-
 </details>
-
 <details>
 <summary><strong>m_HmiUpdateStates</strong></summary>
 
 Write relevant status/data towards HMI.
-
 </details>
-
 <details>
 <summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
 
 Main method of the FB
-
 </details>
-

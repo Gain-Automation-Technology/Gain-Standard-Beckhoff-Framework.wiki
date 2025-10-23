@@ -8,13 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/PackML/F_PackML_CntrlBitsToCntrlCmd.TcPOU](GBL/POUs/5_Auxiliary/PackML/F_PackML_CntrlBitsToCntrlCmd.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
-
 ## Class Diagram
 
 ```mermaid
@@ -27,11 +25,14 @@ classDiagram
 
 
 
+
 ## Inputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_stCntrlBits` |[ST_PackML_CntrlCmdBits](ST_PackML_CntrlCmdBits-%28DUT%29-GBL)| `` |  |
-| `i_eActState` |[E_PackML_State](E_PackML_State-%28DUT%29-GBL)| `` |  |
+| `i_stCntrlBits` | [ST_PackML_CntrlCmdBits](ST_PackML_CntrlCmdBits-%28DUT%29-GBL) | `` |  |
+| `i_eActState` | [E_PackML_State](E_PackML_State-%28DUT%29-GBL) | `` |  |
+
+
 
 

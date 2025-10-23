@@ -8,7 +8,6 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/_DUTs/FB_CM_MotorVFD_Lenze_i5xx_Statistics.TcPOU](GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/_DUTs/FB_CM_MotorVFD_Lenze_i5xx_Statistics.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
@@ -41,6 +40,7 @@ classDiagram
     FB_CM_MotorVFD_Lenze_i5xx_Statistics ..|> ITF_CM_MotorVFD_Lenze_i5xx_Statistics : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -60,26 +60,23 @@ classDiagram
 
 - Extends: [FB_CM_MotorVFD_Base_Statistics](FB_CM_MotorVFD_Base_Statistics-%28POU%29-GBL)
 
+
+
+
 ## Methods
 
 <details>
 <summary><strong>m_IncCntFaults <em>(inherited from FB_CM_Base_Statistics)</em></strong></summary>
 
 Inc cnt faults
-
 </details>
-
 <details>
 <summary><strong>m_Reset <em>(inherited from FB_CM_Base_Statistics)</em></strong></summary>
 
 Reset state
-
 </details>
-
 <details>
 <summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
 
 Main method of the FB
-
 </details>
-

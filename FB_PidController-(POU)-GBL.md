@@ -8,15 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/PID/FB_PidController.TcPOU](GBL/POUs/5_Auxiliary/PID/FB_PidController.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [Methods](#methods)
-
+- [Inputs](#inputs)- [Outputs](#outputs)- [Methods](#methods)
 ## Class Diagram
 
 ```mermaid
@@ -45,6 +41,7 @@ classDiagram
     FB_PidController --|> FB_Base : extends
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -61,24 +58,25 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_bEnable` |`BOOL`| `` | Enable |
-| `i_fMinOutputValue` |`LREAL`| `` | Minimal limit for output value |
-| `i_fMaxOutputValue` |`LREAL`| `` | Maximum limit for output value |
-| `i_fOutputOffsetValue` |`LREAL`| `` | Output offset |
-| `i_fSetpoint` |`LREAL`| `` | Setpoint value, target value |
-| `i_fProcesValue` |`LREAL`| `` | Proces value, actual value |
-| `i_fDeadbandWidthSetpointRatio` |`LREAL`| `` | ratio : 1.0 = 100% , 0.0 = 0% |
-| `i_fKp` |`LREAL`| `` | Proportional gain constant |
-| `i_fKi` |`LREAL`| `` | Integral gain constant |
-| `i_fKd` |`LREAL`| `` | Derivative gain constant |
-| `i_tmDt` |`TIME`| `` | PID cycle time |
+| `i_bEnable` | `BOOL` | `` | Enable |
+| `i_fMinOutputValue` | `LREAL` | `` | Minimal limit for output value |
+| `i_fMaxOutputValue` | `LREAL` | `` | Maximum limit for output value |
+| `i_fOutputOffsetValue` | `LREAL` | `` | Output offset |
+| `i_fSetpoint` | `LREAL` | `` | Setpoint value, target value |
+| `i_fProcesValue` | `LREAL` | `` | Proces value, actual value |
+| `i_fDeadbandWidthSetpointRatio` | `LREAL` | `` | ratio : 1.0 = 100% , 0.0 = 0% |
+| `i_fKp` | `LREAL` | `` | Proportional gain constant |
+| `i_fKi` | `LREAL` | `` | Integral gain constant |
+| `i_fKd` | `LREAL` | `` | Derivative gain constant |
+| `i_tmDt` | `TIME` | `` | PID cycle time |
 
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_fStaOutput` |`LREAL`| `` | Output value |
-| `q_fErrorValue` |`LREAL`| `` | Error value |
+| `q_fStaOutput` | `LREAL` | `` | Output value |
+| `q_fErrorValue` | `LREAL` | `` | Error value |
+
 
 
 ## Methods
@@ -87,6 +85,4 @@ classDiagram
 <summary><strong>m_Main</strong></summary>
 
 Main method of the FB
-
 </details>
-

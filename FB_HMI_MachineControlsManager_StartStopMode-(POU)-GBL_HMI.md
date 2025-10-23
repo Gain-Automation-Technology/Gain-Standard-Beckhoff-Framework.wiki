@@ -8,14 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL_HMI](GBL_HMI-library)
 
 Source: [GBL_HMI/POUs/1_Management_Layer/MachineControlsManagement/FB_HMI_MachineControlsManager_StartStopMode.TcPOU](GBL_HMI/POUs/1_Management_Layer/MachineControlsManagement/FB_HMI_MachineControlsManager_StartStopMode.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
-- [Outputs](#outputs)
-- [Methods](#methods)
-
+- [Outputs](#outputs)- [Methods](#methods)
 ## Class Diagram
 
 ```mermaid
@@ -31,6 +28,7 @@ classDiagram
     FB_HMI_MachineControlsManager_StartStopMode --|> FB_HMI_Base : extends
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -42,11 +40,13 @@ classDiagram
 ### Inheritance/Extension
 
 - Extends: `FB_HMI_Base`
+
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_bReqReset` |`BOOL`| `` |  |
+| `q_bReqReset` | `BOOL` | `` |  |
+
 
 
 ## Methods
@@ -55,6 +55,4 @@ classDiagram
 <summary><strong>m_HmiControl</strong></summary>
 
 Process inputs from HMI (e.g., buttons). If applicable, apply limitations and conversion to local variables.
-
 </details>
-

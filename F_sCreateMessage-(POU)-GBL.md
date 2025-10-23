@@ -8,14 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/TcpIp/TcpIpResponder/F_sCreateMessage.TcPOU](GBL/POUs/5_Auxiliary/TcpIp/TcpIpResponder/F_sCreateMessage.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
-- [Inputs](#inputs)
-- [InOuts](#inouts)
-
+- [Inputs](#inputs)- [InOuts](#inouts)
 ## Class Diagram
 
 ```mermaid
@@ -31,19 +28,21 @@ classDiagram
 
 
 
+
 ## Inputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_sMessageType` |`STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)`| `` |  |
-| `i_sStartCharacters` |`STRING`| `` |  |
-| `i_sStopCharacters` |`STRING`| `` |  |
-| `i_sSeperationCharacters` |`STRING`| `` |  |
+| `i_sMessageType` | `STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)` | `` |  |
+| `i_sStartCharacters` | `STRING` | `` |  |
+| `i_sStopCharacters` | `STRING` | `` |  |
+| `i_sSeperationCharacters` | `STRING` | `` |  |
+
 
 ## InOuts
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `iq_asMessageSegments` |`ARRAY[1..GVL_TcpIpResponder.c_nMaxMessageSeqments-2] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)`| `` |  |
+| `iq_asMessageSegments` | `ARRAY[1..GVL_TcpIpResponder.c_nMaxMessageSeqments-2] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)` | `` |  |
 
 

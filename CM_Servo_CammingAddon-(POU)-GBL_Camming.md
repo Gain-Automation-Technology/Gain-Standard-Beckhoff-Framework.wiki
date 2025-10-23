@@ -8,14 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL_Camming](GBL_Camming-library)
 
 Source: [GBL_Camming/POUs/4_Control_Modules/CM_Servo_Camming/CM_Servo_CammingAddon.TcPOU](GBL_Camming/POUs/4_Control_Modules/CM_Servo_Camming/CM_Servo_CammingAddon.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
-- [Outputs](#outputs)
-- [Methods](#methods)
-
+- [Outputs](#outputs)- [Methods](#methods)
 ## Class Diagram
 
 ```mermaid
@@ -41,6 +38,7 @@ classDiagram
     CM_Servo_CammingAddon ..|> ITF_CM_ServoAddOn : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -56,11 +54,13 @@ classDiagram
 ### Inheritance/Extension
 
 - Extends: `FB_Base`
+
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_bCamInSync` |`BOOL`| `` | CAM IN in sync &gt; axis is coupled and cam is queued |
+| `q_bCamInSync` | `BOOL` | `` | CAM IN in sync &gt; axis is coupled and cam is queued |
+
 
 
 ## Methods
@@ -69,7 +69,6 @@ classDiagram
 <summary><strong>FB_init</strong> → BOOL</summary>
 
 Module initialization, set initial data, set interface connection to base CM.
-
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -77,19 +76,15 @@ Module initialization, set initial data, set interface connection to base CM.
 | `bInitRetains` | `BOOL` | INPUT |  |
 | `bInCopyCode` | `BOOL` | INPUT |  |
 | `i_itfCM_Encoder` | `ITF_CM_Encoder` | INPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_CamIn</strong></summary>
 
 Activates a master-slave coupling (by a cam-table coupling).
 Uses the Beckhoff library function MC_CamIn_V2 
 Returns TRUE if cam-coupling was succesful
-
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -110,16 +105,13 @@ Returns TRUE if cam-coupling was succesful
 | `i_mcMasterScalingMode` | `MC_CamScalingMode` | INPUT |  |
 | `i_mcSlaveScalingMode` | `MC_CamScalingMode` | INPUT |  |
 | `i_itfMaster` | `ITF_CM_Encoder` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_CamScale</strong></summary>
 
 Set new scale and/or offset for an active coupling by cam-table.
 Uses the Beckhoff library function MC_CamScaling_V2 
 Returns TRUE if scale adjustment was succesful
-
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -136,13 +128,9 @@ Returns TRUE if scale adjustment was succesful
 | `i_mcCamActivationMode` | `MC_CamActivationMode` | INPUT |  |
 | `i_mcMasterScalingMode` | `MC_CamScalingMode` | INPUT |  |
 | `i_mcSlaveScalingMode` | `MC_CamScalingMode` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_Main</strong></summary>
 
 Main method of the AddOn Control Module
-
 </details>
-

@@ -8,14 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/StackLight/FB_StackLights.TcPOU](GBL/POUs/5_Auxiliary/StackLight/FB_StackLights.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
-- [Inputs](#inputs)
-- [Methods](#methods)
-
+- [Inputs](#inputs)- [Methods](#methods)
 ## Class Diagram
 
 ```mermaid
@@ -50,6 +47,7 @@ classDiagram
     FB_StackLights ..|> ITF_StackLights : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -67,18 +65,20 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_bCmdHornOn_Continuous` |`BOOL`| `` |  |
-| `i_bCmdHornOn_Flashing` |`BOOL`| `` |  |
-| `i_bCmdRedLightOn_Continuous` |`BOOL`| `` |  |
-| `i_bCmdOrangeLightOn_Continuous` |`BOOL`| `` |  |
-| `i_bCmdBlueLightOn_Continuous` |`BOOL`| `` |  |
-| `i_bCmdGreenLightOn_Continuous` |`BOOL`| `` |  |
-| `i_bCmdWhiteLightOn_Continuous` |`BOOL`| `` |  |
-| `i_bCmdRedLightOn_Flashing` |`BOOL`| `` |  |
-| `i_bCmdOrangeLightOn_Flashing` |`BOOL`| `` |  |
-| `i_bCmdBlueLightOn_Flashing` |`BOOL`| `` |  |
-| `i_bCmdGreenLightOn_Flashing` |`BOOL`| `` |  |
-| `i_bCmdWhiteLightOn_Flashing` |`BOOL`| `` |  |
+| `i_bCmdHornOn_Continuous` | `BOOL` | `` |  |
+| `i_bCmdHornOn_Flashing` | `BOOL` | `` |  |
+| `i_bCmdRedLightOn_Continuous` | `BOOL` | `` |  |
+| `i_bCmdOrangeLightOn_Continuous` | `BOOL` | `` |  |
+| `i_bCmdBlueLightOn_Continuous` | `BOOL` | `` |  |
+| `i_bCmdGreenLightOn_Continuous` | `BOOL` | `` |  |
+| `i_bCmdWhiteLightOn_Continuous` | `BOOL` | `` |  |
+| `i_bCmdRedLightOn_Flashing` | `BOOL` | `` |  |
+| `i_bCmdOrangeLightOn_Flashing` | `BOOL` | `` |  |
+| `i_bCmdBlueLightOn_Flashing` | `BOOL` | `` |  |
+| `i_bCmdGreenLightOn_Flashing` | `BOOL` | `` |  |
+| `i_bCmdWhiteLightOn_Flashing` | `BOOL` | `` |  |
+
+
 
 
 ## Methods
@@ -87,6 +87,4 @@ classDiagram
 <summary><strong>m_Main</strong></summary>
 
 Main method of the FB
-
 </details>
-

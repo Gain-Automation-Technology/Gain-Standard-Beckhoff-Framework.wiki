@@ -8,7 +8,6 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Base/_Config/FB_BaseExt_Config.TcPOU](GBL/POUs/5_Auxiliary/Base/_Config/FB_BaseExt_Config.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
@@ -35,6 +34,7 @@ classDiagram
     FB_BaseExt_Config ..|> ITF_BaseExt_Config : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -48,12 +48,13 @@ classDiagram
 
 - Extends: [FB_Base](FB_Base-%28POU%29-GBL)
 
+
+
+
 ## Methods
 
 <details>
 <summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
 
 Main method of the FB
-
 </details>
-

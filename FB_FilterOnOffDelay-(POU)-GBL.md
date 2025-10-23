@@ -8,14 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Filters/FB_FilterOnOffDelay.TcPOU](GBL/POUs/5_Auxiliary/Filters/FB_FilterOnOffDelay.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-
+- [Inputs](#inputs)- [Outputs](#outputs)
 ## Class Diagram
 
 ```mermaid
@@ -30,18 +27,20 @@ classDiagram
 
 
 
+
 ## Inputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_bValue` |`BOOL`| `` | Unfiltered input value |
-| `i_tmOnDelay` |`TIME`| `` | Delay time on |
-| `i_tmOffDelay` |`TIME`| `` | Delay time off |
+| `i_bValue` | `BOOL` | `` | Unfiltered input value |
+| `i_tmOnDelay` | `TIME` | `` | Delay time on |
+| `i_tmOffDelay` | `TIME` | `` | Delay time off |
 
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_bValueFiltered` |`BOOL`| `` | Filtered output value |
+| `q_bValueFiltered` | `BOOL` | `` | Filtered output value |
+
 
 

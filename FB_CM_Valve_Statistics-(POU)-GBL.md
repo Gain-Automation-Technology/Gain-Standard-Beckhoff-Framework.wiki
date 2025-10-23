@@ -8,13 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve/_Statistics/FB_CM_Valve_Statistics.TcPOU](GBL/POUs/4_Control_Modules/Valve/CM_Valve/_Statistics/FB_CM_Valve_Statistics.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
-
 ## Class Diagram
 
 ```mermaid
@@ -49,6 +47,7 @@ classDiagram
     FB_CM_Valve_Statistics ..|> ITF_CM_Valve_Statistics : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -75,73 +74,58 @@ classDiagram
 
 - Extends: [FB_CM_Valve_Base_Statistics](FB_CM_Valve_Base_Statistics-%28POU%29-GBL)
 
+
+
+
 ## Methods
 
 <details>
 <summary><strong>m_Reset</strong></summary>
 
 Reset state
-
 </details>
-
 <details>
 <summary><strong>m_SetMoveOffTime</strong></summary>
 
 Set move off time
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_tmTime` | `TIME` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_SetMoveOnTime</strong></summary>
 
 Set move on time
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_tmTime` | `TIME` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_IncOff <em>(inherited from FB_CM_Valve_Base_Statistics)</em></strong></summary>
 
 Inc off
-
 </details>
-
 <details>
 <summary><strong>m_IncOn <em>(inherited from FB_CM_Valve_Base_Statistics)</em></strong></summary>
 
 Inc on
-
 </details>
-
 <details>
 <summary><strong>m_IncRelease <em>(inherited from FB_CM_Valve_Base_Statistics)</em></strong></summary>
 
 Inc release
-
 </details>
-
 <details>
 <summary><strong>m_IncCntFaults <em>(inherited from FB_CM_Base_Statistics)</em></strong></summary>
 
 Inc cnt faults
-
 </details>
-
 <details>
 <summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
 
 Main method of the FB
-
 </details>
-

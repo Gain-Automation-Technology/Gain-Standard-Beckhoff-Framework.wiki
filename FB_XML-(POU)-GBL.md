@@ -8,14 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/XML/FB_XML.TcPOU](GBL/POUs/5_Auxiliary/XML/FB_XML.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
-- [Outputs](#outputs)
-- [Methods](#methods)
-
+- [Outputs](#outputs)- [Methods](#methods)
 ## Class Diagram
 
 ```mermaid
@@ -40,6 +37,7 @@ classDiagram
     FB_XML --|> FB_Base : extends
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -57,14 +55,16 @@ classDiagram
 ### Inheritance/Extension
 
 - Extends: [FB_Base](FB_Base-%28POU%29-GBL)
+
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_bStaReading` |`BOOL`| `` | Busy reading XML |
-| `q_bStaWriting` |`BOOL`| `` | Busy writing XML |
-| `q_bStaError` |`BOOL`| `` | Error status |
-| `q_nErrorCode` |`UDINT`| `` | TC3 XML error code |
+| `q_bStaReading` | `BOOL` | `` | Busy reading XML |
+| `q_bStaWriting` | `BOOL` | `` | Busy writing XML |
+| `q_bStaError` | `BOOL` | `` | Error status |
+| `q_nErrorCode` | `UDINT` | `` | TC3 XML error code |
+
 
 
 ## Methods
@@ -73,46 +73,34 @@ classDiagram
 <summary><strong>m_Main</strong></summary>
 
 Main method of the FB
-
 </details>
-
 <details>
 <summary><strong>m_Read</strong></summary>
 
 Method to read data from a XML-file and initialise the PLC variable (identified by address and size) with this data. 
 Returns TRUE when XML is successfully read
-
 </details>
-
 <details>
 <summary><strong>m_ReadByName</strong></summary>
 
 Method to read data from an XML-file and initialise the PLC variable (identified by symbolic name) with this data. 
 Returns TRUE when XML is successfully read
-
 </details>
-
 <details>
 <summary><strong>m_ResetError</strong></summary>
 
 Method to reset the error status (error is also automaticly resetted on new read/write command). 
 Returns TRUE when an error is resetted
-
 </details>
-
 <details>
 <summary><strong>m_Write</strong></summary>
 
 Method to write the value of a PLC variable (identified by address and size) to a XML-file. 
 Returns TRUE when XML is successfully written
-
 </details>
-
 <details>
 <summary><strong>m_WriteByName</strong></summary>
 
 Method to write the value of a PLC variable (identified by symbolic name) to a XML-file. 
 Returns TRUE when XML is successfully written
-
 </details>
-

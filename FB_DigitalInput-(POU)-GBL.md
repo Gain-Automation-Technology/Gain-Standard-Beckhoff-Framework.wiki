@@ -8,13 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/IO/DigitalInput/FB_DigitalInput.TcPOU](GBL/POUs/5_Auxiliary/IO/DigitalInput/FB_DigitalInput.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
-
 ## Class Diagram
 
 ```mermaid
@@ -45,6 +43,7 @@ classDiagram
     FB_DigitalInput ..|> ITF_DigitalInput : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -67,6 +66,9 @@ classDiagram
 
 - Extends: [FB_BaseExt](FB_BaseExt-%28POU%29-GBL)
 
+
+
+
 ## Methods
 
 <details>
@@ -76,34 +78,26 @@ Filter the input value by shift, on-delay and off-delay times
 Returns filtered value 
 NOTE: When the Shift time is set to, for example, 60s, then only the first osr and osf signal during the shift time is used. 
 The other osr and osf signals during the 60s are ignored! Loss of signals is possible!
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_bValue` | `BOOL` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_Main</strong></summary>
 
 Main method of the FB
-
 </details>
-
 <details>
 <summary><strong>m_Simulation</strong></summary>
 
 Method to turn the simulation on and set simulation value with i_bValue.
 Returns TRUE if simulation is turned ON.
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_bSimulate` | `BOOL` | INPUT |  |
 | `i_bValue` | `BOOL` | INPUT |  |
-
 </details>
-

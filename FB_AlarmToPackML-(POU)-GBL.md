@@ -8,13 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/PackML/FB_AlarmToPackML.TcPOU](GBL/POUs/5_Auxiliary/PackML/FB_AlarmToPackML.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
-
 ## Class Diagram
 
 ```mermaid
@@ -31,6 +29,7 @@ classDiagram
 ```
 
 
+
 ## Relationships
 
 ### Inheritance/Extension
@@ -40,7 +39,9 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_eAlarmState` |[E_Alarm_Severity](E_Alarm_Severity-%28DUT%29-GBL)| `` | Severity statusses of all connected alarm handlers |
-| `i_itfPackML_Command` |`ITF_PackML_Command`| `` |  |
+| `i_eAlarmState` | [E_Alarm_Severity](E_Alarm_Severity-%28DUT%29-GBL) | `` | Severity statusses of all connected alarm handlers |
+| `i_itfPackML_Command` | `ITF_PackML_Command` | `` |  |
+
+
 
 

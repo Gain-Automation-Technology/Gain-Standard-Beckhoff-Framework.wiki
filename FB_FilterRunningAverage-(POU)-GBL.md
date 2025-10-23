@@ -8,14 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Filters/FB_FilterRunningAverage.TcPOU](GBL/POUs/5_Auxiliary/Filters/FB_FilterRunningAverage.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-
+- [Inputs](#inputs)- [Outputs](#outputs)
 ## Class Diagram
 
 ```mermaid
@@ -29,17 +26,19 @@ classDiagram
 
 
 
+
 ## Inputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_fValue` |`LREAL`| `` | Unfiltered input value |
-| `i_tmFilterTime` |`TIME`| `` | Filtertime in ms |
+| `i_fValue` | `LREAL` | `` | Unfiltered input value |
+| `i_tmFilterTime` | `TIME` | `` | Filtertime in ms |
 
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_fValueFiltered` |`LREAL`| `` | Filtered output value |
+| `q_fValueFiltered` | `LREAL` | `` | Filtered output value |
+
 
 

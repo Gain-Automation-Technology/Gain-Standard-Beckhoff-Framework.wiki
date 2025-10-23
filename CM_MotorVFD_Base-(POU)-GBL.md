@@ -8,13 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Base/CM_MotorVFD_Base.TcPOU](GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Base/CM_MotorVFD_Base.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
-
 ## Class Diagram
 
 ```mermaid
@@ -44,6 +42,7 @@ classDiagram
     CM_MotorVFD_Base ..|> ITF_CM_MotorVFD_Base : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -65,6 +64,9 @@ classDiagram
 
 - Extends: `FB_CM_MotorDOL_Base`
 
+
+
+
 ## Methods
 
 <details>
@@ -73,62 +75,48 @@ classDiagram
 Method to jog the motor, should be actively called to keep jogging.
 Stops immediately when no longer called. 
 Returns TRUE if motor is running at wanted speed AND in the wanted direction
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_bCmdFast` | `BOOL` | INPUT |  |
 | `i_bCmdReverse` | `BOOL` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_Main</strong></summary>
 
 Main method of the FB
-
 </details>
-
 <details>
 <summary><strong>m_StartFwd</strong></summary>
 
 Method to move the motor. Call once to start, use m_Stop to stop.
 Returns TRUE if motor is running at wanted speed AND in the wanted direction (Forward).
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_fCfgSpeed` | `LREAL` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_StartRev</strong></summary>
 
 Method to, if allowed, reverse the motor. Call once to start, use m_Stop to stop.
 Returns TRUE if motor is running AT wanted speed AND in the wanted direction (Reverse).
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_fCfgSpeed` | `LREAL` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_Stop</strong></summary>
 
 Method to stop the motor, enables brake and returns true when velocity is zero.
 Returns TRUE if motorspeed is equal to zero.
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_bCfgQuickStop` | `BOOL` | INPUT |  |
-
 </details>
-

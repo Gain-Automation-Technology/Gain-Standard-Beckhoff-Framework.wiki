@@ -8,15 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Sequence/FB_SeqTimer.TcPOU](GBL/POUs/5_Auxiliary/Sequence/FB_SeqTimer.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [Methods](#methods)
-
+- [Inputs](#inputs)- [Outputs](#outputs)- [Methods](#methods)
 ## Class Diagram
 
 ```mermaid
@@ -35,6 +31,7 @@ classDiagram
     FB_SeqTimer --|> FB_Base : extends
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -51,14 +48,15 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_nSeq` |`INT`| `` | Current Sequencer state |
+| `i_nSeq` | `INT` | `` | Current Sequencer state |
 
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_tmStepTime` |`TIME`| `` | Step active time |
-| `q_bEntry` |`BOOL`| `` | 1st time step active (Entry) |
+| `q_tmStepTime` | `TIME` | `` | Step active time |
+| `q_bEntry` | `BOOL` | `` | 1st time step active (Entry) |
+
 
 
 ## Methods
@@ -67,6 +65,4 @@ classDiagram
 <summary><strong>m_Main</strong></summary>
 
 Main method of the FB.
-
 </details>
-

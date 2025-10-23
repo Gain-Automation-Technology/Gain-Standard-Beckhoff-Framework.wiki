@@ -8,14 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Calc Math/F_CalcQuadraticEquation.TcPOU](GBL/POUs/5_Auxiliary/Calc%20Math/F_CalcQuadraticEquation.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-
+- [Inputs](#inputs)- [Outputs](#outputs)
 ## Class Diagram
 
 ```mermaid
@@ -31,19 +28,21 @@ classDiagram
 
 
 
+
 ## Inputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_fa` |`LREAL`| `` |  |
-| `i_fb` |`LREAL`| `` |  |
-| `i_fc` |`LREAL`| `` |  |
+| `i_fa` | `LREAL` | `` |  |
+| `i_fb` | `LREAL` | `` |  |
+| `i_fc` | `LREAL` | `` |  |
 
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_stx` |[ST_ComplexValue](ST_ComplexValue-%28DUT%29-GBL)| `` |  |
-| `q_stx2` |[ST_ComplexValue](ST_ComplexValue-%28DUT%29-GBL)| `` |  |
+| `q_stx` | [ST_ComplexValue](ST_ComplexValue-%28DUT%29-GBL) | `` |  |
+| `q_stx2` | [ST_ComplexValue](ST_ComplexValue-%28DUT%29-GBL) | `` |  |
+
 
 

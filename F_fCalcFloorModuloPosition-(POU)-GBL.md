@@ -8,13 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Calc Motion Functions/F_fCalcFloorModuloPosition.TcPOU](GBL/POUs/5_Auxiliary/Calc%20Motion%20Functions/F_fCalcFloorModuloPosition.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
-
 ## Class Diagram
 
 ```mermaid
@@ -27,11 +25,14 @@ classDiagram
 
 
 
+
 ## Inputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_fActualPosition` |`LREAL`| `` |  |
-| `i_fMod` |`LREAL`| `` |  |
+| `i_fActualPosition` | `LREAL` | `` |  |
+| `i_fMod` | `LREAL` | `` |  |
+
+
 
 

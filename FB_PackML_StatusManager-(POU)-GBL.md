@@ -8,14 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/1_Management_Layer/PackMLManagement/PackMLStatusManager/FB_PackML_StatusManager.TcPOU](GBL/POUs/1_Management_Layer/PackMLManagement/PackMLStatusManager/FB_PackML_StatusManager.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
-- [Outputs](#outputs)
-- [Methods](#methods)
-
+- [Outputs](#outputs)- [Methods](#methods)
 ## Class Diagram
 
 ```mermaid
@@ -41,6 +38,7 @@ classDiagram
     FB_PackML_StatusManager ..|> ITF_PackML_StatusManager : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -56,11 +54,13 @@ classDiagram
 ### Inheritance/Extension
 
 - Extends: [FB_Base](FB_Base-%28POU%29-GBL)
+
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_astPackML_status` |`ARRAY[1..Param_packML.c_nMaxNrOfChildren] OF ST_PackML_Status`| `` | Array with PackML statusses per FB_PackML |
+| `q_astPackML_status` | `ARRAY[1..Param_packML.c_nMaxNrOfChildren] OF ST_PackML_Status` | `` | Array with PackML statusses per FB_PackML |
+
 
 
 ## Methods
@@ -69,22 +69,16 @@ classDiagram
 <summary><strong>m_AddChild</strong> → BOOL</summary>
 
 Add child
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_itfChild` | `ITF_PackML_Child` | INPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_Main</strong></summary>
 
 Main method of the FB
-
 </details>
-

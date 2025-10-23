@@ -8,15 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/1_Management_Layer/MachineControlsManagement/FB_MachineControlsManager.TcPOU](GBL/POUs/1_Management_Layer/MachineControlsManagement/FB_MachineControlsManager.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [Methods](#methods)
-
+- [Inputs](#inputs)- [Outputs](#outputs)- [Methods](#methods)
 ## Class Diagram
 
 ```mermaid
@@ -53,6 +49,7 @@ classDiagram
     FB_MachineControlsManager ..|> ITF_MachineControlsManager : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -76,19 +73,20 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_eCfgCtrlType` |[E_MachineControlsManager_Type](E_MachineControlsManager_Type-%28DUT%29-GBL)| `` | Mode manage type, selection by enum E_ModeManager_Type |
-| `i_astPackML_Status` |`ARRAY[1..Param_Machine.c_nMaxNrOfUnits] OF ST_PackML_Status`| `` |  |
-| `i_nCfgNrOfUsedUnits` |`INT`| `` |  |
-| `i_stStackLightPackML_Status` |[ST_PackML_Status](ST_PackML_Status-%28DUT%29-GBL)| `` | PackML status to control the stack-light |
-| `i_bStaDownStream_NotRunning` |`BOOL`| `` | Status needed to control the stack-light |
-| `i_bStaUpStream_NotRunning` |`BOOL`| `` | Status needed to control the stack-light |
-| `i_bStaLowOnMaterials` |`BOOL`| `` | Status needed to control the stack-light |
+| `i_eCfgCtrlType` | [E_MachineControlsManager_Type](E_MachineControlsManager_Type-%28DUT%29-GBL) | `` | Mode manage type, selection by enum E_ModeManager_Type |
+| `i_astPackML_Status` | `ARRAY[1..Param_Machine.c_nMaxNrOfUnits] OF ST_PackML_Status` | `` |  |
+| `i_nCfgNrOfUsedUnits` | `INT` | `` |  |
+| `i_stStackLightPackML_Status` | [ST_PackML_Status](ST_PackML_Status-%28DUT%29-GBL) | `` | PackML status to control the stack-light |
+| `i_bStaDownStream_NotRunning` | `BOOL` | `` | Status needed to control the stack-light |
+| `i_bStaUpStream_NotRunning` | `BOOL` | `` | Status needed to control the stack-light |
+| `i_bStaLowOnMaterials` | `BOOL` | `` | Status needed to control the stack-light |
 
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_stPackML_Command` |[ST_PackML_Command](ST_PackML_Command-%28DUT%29-GBL)| `` |  |
+| `q_stPackML_Command` | [ST_PackML_Command](ST_PackML_Command-%28DUT%29-GBL) | `` |  |
+
 
 
 ## Methods
@@ -97,22 +95,16 @@ classDiagram
 <summary><strong>m_AddHmi</strong> → BOOL</summary>
 
 Method to add HMI
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_itfHmi` | `ITF_Hmi_Base` | INPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_Main</strong></summary>
 
 Main method of the Manager.
-
 </details>
-

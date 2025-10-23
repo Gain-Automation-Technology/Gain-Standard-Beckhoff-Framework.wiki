@@ -8,13 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Logging/FB_LoggerCore.TcPOU](GBL/POUs/5_Auxiliary/Logging/FB_LoggerCore.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
-
 ## Class Diagram
 
 ```mermaid
@@ -55,6 +53,7 @@ classDiagram
     FB_LoggerCore ..|> ITF_FB_Logger : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -87,6 +86,9 @@ classDiagram
 
 - Extends: [FB_Base](FB_Base-%28POU%29-GBL)
 
+
+
+
 ## Methods
 
 <details>
@@ -94,84 +96,67 @@ classDiagram
 
 Method to add BOOL parameter to logger.
 Takes parameter name and value as input.
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_sParamName` | `T_MaxString` | INPUT |  |
 | `i_bValue` | `BOOL` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_AddIntParam</strong></summary>
 
 Method to add INT parameter to logger.
 Takes parameter name and value as input.
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_sParamName` | `T_MaxString` | INPUT |  |
 | `i_nValue` | `LINT` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_AddLogger</strong> → BOOL</summary>
 
 Add logger
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_itfLogger` | `ITF_FB_LogWriter` | INPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_AddParam</strong></summary>
 
 Method to add parameters to logger.
 Takes parameters name and value as input.
 Returns TRUE when parameters is added.
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_sParamName` | `T_MaxString` | INPUT |  |
 | `i_Value` | `ANY` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_AddRealParam</strong></summary>
 
 Method to add REAL parameter to logger.
 Takes parameter name and value as input.
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_sParamName` | `T_MaxString` | INPUT |  |
 | `i_fValue` | `LREAL` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_AddRealParamRound</strong></summary>
 
 Method to add rounded REAL parameter to logger.
 Takes parameter name, parameters value and number of decimals parameter has to be rounded to as input.
-
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -179,60 +164,48 @@ Takes parameter name, parameters value and number of decimals parameter has to b
 | `i_sParamName` | `T_MaxString` | INPUT |  |
 | `i_fValue` | `LREAL` | INPUT |  |
 | `i_nNumerOfDecimals` | `INT` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_AddStringParam</strong></summary>
 
 Method to add STRING parameter to logger.
 Takes parameter name and value as input.
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_sParamName` | `T_MaxString` | INPUT |  |
 | `i_sValue` | `T_MaxString` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_AddUIntParam</strong></summary>
 
 Method to add UINT parameter to logger.
 Takes parameter name and value as input.
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_sParamName` | `T_MaxString` | INPUT |  |
 | `i_nValue` | `ULINT` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_AddWordParam</strong></summary>
 
 Method to add WORD parameter to logger.
 Takes parameter name and value as input.
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_sParamName` | `T_MaxString` | INPUT |  |
 | `i_nValue` | `LWORD` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_Direct</strong></summary>
 
 Method that logs the message directly, it only writes the header of the logger without parameters.
 As input it takes the severity of the message, the instance name, the method name, function name and a description.
-
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -242,71 +215,53 @@ As input it takes the severity of the message, the instance name, the method nam
 | `i_sPouName` | `T_MaxString` | INPUT |  |
 | `i_sInstance` | `T_MaxString` | INPUT |  |
 | `i_sDescription` | `T_MaxString` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_Finish</strong></summary>
 
 Method to write the log string containing the header and possible parameters. 
 Takes the severity as input.
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_eSeverity` | `E_LogSeverity` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_FinishDebug</strong></summary>
 
 Method to write the log string containing the header and possible parameters.
-
 </details>
-
 <details>
 <summary><strong>m_FinishError</strong></summary>
 
 Method to write the log string containing the header and possible parameters.
-
 </details>
-
 <details>
 <summary><strong>m_FinishFatal</strong></summary>
 
 Method to write the log string containing the header and possible parameters.
-
 </details>
-
 <details>
 <summary><strong>m_FinishInfo</strong></summary>
 
 Method to write the log string containing the header and possible parameters.
-
 </details>
-
 <details>
 <summary><strong>m_FinishTrace</strong></summary>
 
 Method to write the log string containing the header and possible parameters.
-
 </details>
-
 <details>
 <summary><strong>m_FinishWarn</strong></summary>
 
 Method to write the log string containing the header and possible parameters.
-
 </details>
-
 <details>
 <summary><strong>m_InitLog</strong></summary>
 
 Method to add the header to the logger.
 Takes as input the instance name, the method name, function name and a description.
-
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -315,13 +270,9 @@ Takes as input the instance name, the method name, function name and a descripti
 | `i_sPouName` | `T_MaxString` | INPUT |  |
 | `i_sInstance` | `T_MaxString` | INPUT |  |
 | `i_sDescription` | `T_MaxString` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_Main</strong></summary>
 
 Main method of the FB.
-
 </details>
-

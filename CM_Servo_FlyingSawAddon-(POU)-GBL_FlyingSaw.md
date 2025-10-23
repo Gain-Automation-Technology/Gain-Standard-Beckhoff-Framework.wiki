@@ -8,13 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL_FlyingSaw](GBL_FlyingSaw-library)
 
 Source: [GBL_FlyingSaw/POUs/4_Control_Modules/CM_Servo_FlyingSaw/CM_Servo_FlyingSawAddon.TcPOU](GBL_FlyingSaw/POUs/4_Control_Modules/CM_Servo_FlyingSaw/CM_Servo_FlyingSawAddon.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
-
 ## Class Diagram
 
 ```mermaid
@@ -39,6 +37,7 @@ classDiagram
     CM_Servo_FlyingSawAddon ..|> ITF_CM_ServoAddOn : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -55,13 +54,15 @@ classDiagram
 
 - Extends: `FB_Base`
 
+
+
+
 ## Methods
 
 <details>
 <summary><strong>FB_init</strong> → BOOL</summary>
 
 Module initialization, set initial data, set interface connection to base CM.
-
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -69,19 +70,15 @@ Module initialization, set initial data, set interface connection to base CM.
 | `bInitRetains` | `BOOL` | INPUT |  |
 | `bInCopyCode` | `BOOL` | INPUT |  |
 | `i_itfCM_Encoder` | `ITF_CM_Encoder` | INPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_GearInPos</strong></summary>
 
 Couples the slave (at a set position) to the master (at a set position).
 Uses the Beckhoff library function MC_GearInPos 
 Returns TRUE if coupling was succesful
-
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -97,16 +94,13 @@ Returns TRUE if coupling was succesful
 | `i_fRatioNumerator` | `LREAL` | INPUT |  |
 | `i_nRatioDenominator` | `UINT` | INPUT |  |
 | `i_itfMaster` | `ITF_CM_Encoder` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_GearInSpeed</strong></summary>
 
 Couples the slave (at a set speed) to the master (at a set speed).
 Uses the Beckhoff library function MC_GearInVelo 
 Returns TRUE if coupling was succesful
-
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -120,13 +114,9 @@ Returns TRUE if coupling was succesful
 | `i_fRatioNumerator` | `LREAL` | INPUT |  |
 | `i_nRatioDenominator` | `UINT` | INPUT |  |
 | `i_itfMaster` | `ITF_CM_Encoder` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_Main</strong></summary>
 
 Main method of the AddOn Control Module
-
 </details>
-

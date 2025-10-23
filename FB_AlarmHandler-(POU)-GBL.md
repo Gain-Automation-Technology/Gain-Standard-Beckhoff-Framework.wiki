@@ -8,14 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/1_Management_Layer/AlarmManagement/AlarmHandler/FB_AlarmHandler.TcPOU](GBL/POUs/1_Management_Layer/AlarmManagement/AlarmHandler/FB_AlarmHandler.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
-- [Inputs](#inputs)
-- [Methods](#methods)
-
+- [Inputs](#inputs)- [Methods](#methods)
 ## Class Diagram
 
 ```mermaid
@@ -54,6 +51,7 @@ classDiagram
     FB_AlarmHandler ..|> ITF_AlarmHandler : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -84,9 +82,11 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_bCmdRaise` |`BOOL`| `` | True: Raise message after delay time |
-| `i_sMessage` |`STRING(Param_Alarms.c_nMaxMessageLength)`| `` | Aditional alarm variable/text |
-| `i_itfAlarmCollector` |`ITF_AlarmCollector`| `` | Connection to alarm collector |
+| `i_bCmdRaise` | `BOOL` | `` | True: Raise message after delay time |
+| `i_sMessage` | `STRING(Param_Alarms.c_nMaxMessageLength)` | `` | Aditional alarm variable/text |
+| `i_itfAlarmCollector` | `ITF_AlarmCollector` | `` | Connection to alarm collector |
+
+
 
 
 ## Methods
@@ -97,56 +97,42 @@ classDiagram
 Add a extension to the alarm handler
 Returns TRUE when extension is added or is already added
 Returns FALSE when extension buffer is full
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_ItfExtension` | `ITF_AlarmHandlerExtension` | INPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_CmdClear</strong></summary>
 
 Methode to reset the alarm
-
 </details>
-
 <details>
 <summary><strong>m_CmdRaise</strong></summary>
 
 Methode to set the alarm with optional message texts, with adjustable delay time
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_sMessage` | `STRING(Param_Alarms.c_nMaxMessageLength)` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_Main</strong></summary>
 
 Main method of the Alarm handler
-
 </details>
-
 <details>
 <summary><strong>m_Update</strong></summary>
 
 Set value
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_bCmdRaise` | `BOOL` | INPUT |  |
 | `i_sMessage` | `STRING(Param_Alarms.c_nMaxMessageLength)` | INPUT |  |
-
 </details>
-

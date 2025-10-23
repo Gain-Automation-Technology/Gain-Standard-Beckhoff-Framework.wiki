@@ -8,13 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL_XTS](GBL_XTS-library)
 
 Source: [GBL_XTS/POUs/4_Control_Modules/CM_Servo_CA/CM_Servo_CaAddon.TcPOU](GBL_XTS/POUs/4_Control_Modules/CM_Servo_CA/CM_Servo_CaAddon.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
-
 ## Class Diagram
 
 ```mermaid
@@ -50,6 +48,7 @@ classDiagram
     CM_Servo_CaAddon ..|> ITF_CM_Servo_CA_Addon : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -71,13 +70,15 @@ classDiagram
 
 - Extends: `FB_Base`
 
+
+
+
 ## Methods
 
 <details>
 <summary><strong>m_AddAxisToGroup</strong> → BOOL</summary>
 
 Add axis to group
-
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -85,19 +86,15 @@ Add axis to group
 | `i_bCmdExecute` | `BOOL` | INPUT |  |
 | `i_tIdentInGroup` | `IDENT_IN_GROUP_REF` | INPUT |  |
 | `i_rAxesGroupRef` | `REFERENCE TO AXES_GROUP_REF` | INPUT |  |
-
 #### Returns
 **BOOL**
-
 </details>
-
 <details>
 <summary><strong>m_GearInPosCA</strong></summary>
 
 Couples the slave (at a set position) to the master (at a set position).
 Uses the Beckhoff library function MC_GearInPos 
 Returns TRUE if coupling was succesful
-
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -114,16 +111,13 @@ Returns TRUE if coupling was succesful
 | `i_fSlaveScale` | `LREAL` | INPUT |  |
 | `i_fMasterScale` | `LREAL` | INPUT |  |
 | `i_itfMaster` | `ITF_CM_Encoder` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_HaltCA</strong></summary>
 
 Stops an axis with a defined braking ramp. 
 Uses the Beckhoff library function MC_HaltCA
 Returns TRUE if axis is stopped.
-
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -132,16 +126,12 @@ Returns TRUE if axis is stopped.
 | `i_fDeceleration` | `LREAL` | INPUT |  |
 | `i_fJerk` | `LREAL` | INPUT |  |
 | `i_fGap` | `LREAL` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_Main</strong></summary>
 
 Main method of the AddOn Control Module
-
 </details>
-
 <details>
 <summary><strong>m_MoveAbsoluteCA</strong></summary>
 
@@ -149,7 +139,6 @@ Start absolute movement. Give acceleration, deceleration, jerk, speed and positi
 Uses the Beckhoff library function MC_MoveAbsoluteCA  
 Can only be used when axis is added to AXES_GROUP_REF. 
 Returns TRUE when movement is started
-
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -163,13 +152,9 @@ Returns TRUE when movement is started
 | `i_fGap` | `LREAL` | INPUT |  |
 | `i_eBufferMode` | `MC_BUFFER_MODE` | INPUT |  |
 | `i_sLogHint` | `STRING` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_UpdateAxisState</strong></summary>
 
 Set axis state
-
 </details>
-

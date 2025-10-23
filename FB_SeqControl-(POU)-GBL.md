@@ -8,14 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Sequence/FB_SeqControl.TcPOU](GBL/POUs/5_Auxiliary/Sequence/FB_SeqControl.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
-- [Inputs](#inputs)
-- [Methods](#methods)
-
+- [Inputs](#inputs)- [Methods](#methods)
 ## Class Diagram
 
 ```mermaid
@@ -50,6 +47,7 @@ classDiagram
     FB_SeqControl ..|> ITF_FB_SeqControl : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -76,9 +74,11 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_bReqStart` |`BOOL`| `` | Request go to start step at rising edge |
-| `i_rnActSeqStep` |`REFERENCE TO INT`| `` |  |
-| `i_sActSeqStep` |`STRING`| `` | String value of requested step, only used for stephistory. Use {attribute &#39;to_string&#39;} by ENUM of sequencesteps |
+| `i_bReqStart` | `BOOL` | `` | Request go to start step at rising edge |
+| `i_rnActSeqStep` | `REFERENCE TO INT` | `` |  |
+| `i_sActSeqStep` | `STRING` | `` | String value of requested step, only used for stephistory. Use {attribute &#39;to_string&#39;} by ENUM of sequencesteps |
+
+
 
 
 ## Methods
@@ -89,51 +89,39 @@ classDiagram
 Update the sequencer and get an interface to the sequencer
 Call this method after te CASE structure
 The interface can be uses as result of a procedure call
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_sActSeqStep` | `STRING` | INPUT |  |
 | `i_bDisableLogger` | `BOOL` | INPUT |  |
-
 #### Returns
 **ITF_FB_SeqControl**
-
 </details>
-
 <details>
 <summary><strong>m_Main</strong></summary>
 
 Main method of the FB.
-
 </details>
-
 <details>
 <summary><strong>m_ReqStep</strong></summary>
 
 Method for changing actual step to requested step.
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_nStep` | `INT` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_Update</strong></summary>
 
 Update the logger
 Call this method after te CASE structure
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_sActSeqStep` | `STRING` | INPUT |  |
 | `i_bDisableLogger` | `BOOL` | INPUT |  |
-
 </details>
-

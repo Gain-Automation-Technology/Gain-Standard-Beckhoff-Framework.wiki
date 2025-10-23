@@ -8,13 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Calc Motion Functions/F_tCalcTravelTime.TcPOU](GBL/POUs/5_Auxiliary/Calc%20Motion%20Functions/F_tCalcTravelTime.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
-
 ## Class Diagram
 
 ```mermaid
@@ -29,13 +27,16 @@ classDiagram
 
 
 
+
 ## Inputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_fVelocity` |`LREAL`| `` | Mandatory value |
-| `i_fDistance` |`LREAL`| `` | Mandatory value |
-| `i_fAcceleration` |`LREAL`| `` | If not avaliable set to zero |
-| `i_fJerk` |`LREAL`| `` | if not avaliable set to zero |
+| `i_fVelocity` | `LREAL` | `` | Mandatory value |
+| `i_fDistance` | `LREAL` | `` | Mandatory value |
+| `i_fAcceleration` | `LREAL` | `` | If not avaliable set to zero |
+| `i_fJerk` | `LREAL` | `` | if not avaliable set to zero |
+
+
 
 

@@ -8,14 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Calc Math/F_CalcLinearFunctionFrom2Points.TcPOU](GBL/POUs/5_Auxiliary/Calc%20Math/F_CalcLinearFunctionFrom2Points.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-
+- [Inputs](#inputs)- [Outputs](#outputs)
 ## Class Diagram
 
 ```mermaid
@@ -32,20 +29,22 @@ classDiagram
 
 
 
+
 ## Inputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_fx1` |`LREAL`| `` |  |
-| `i_fy1` |`LREAL`| `` |  |
-| `i_fx2` |`LREAL`| `` |  |
-| `i_fy2` |`LREAL`| `` |  |
+| `i_fx1` | `LREAL` | `` |  |
+| `i_fy1` | `LREAL` | `` |  |
+| `i_fx2` | `LREAL` | `` |  |
+| `i_fy2` | `LREAL` | `` |  |
 
 ## Outputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_fa` |`LREAL`| `` |  |
-| `q_fb` |`LREAL`| `` |  |
+| `q_fa` | `LREAL` | `` |  |
+| `q_fb` | `LREAL` | `` |  |
+
 
 

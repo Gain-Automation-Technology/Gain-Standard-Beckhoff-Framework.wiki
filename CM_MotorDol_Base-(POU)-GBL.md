@@ -8,13 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_Base/CM_MotorDol_Base.TcPOU](GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_Base/CM_MotorDol_Base.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
 - [Methods](#methods)
-
 ## Class Diagram
 
 ```mermaid
@@ -48,6 +46,7 @@ classDiagram
     CM_MotorDol_Base ..|> ITF_CM_MotorDol_Base : implements
 ```
 
+
 ## Total Members Overview
 
 | Inherited from | Name | Type | Description |
@@ -73,6 +72,9 @@ classDiagram
 
 - Extends: [FB_CM_Base](FB_CM_Base-%28POU%29-GBL)
 
+
+
+
 ## Methods
 
 <details>
@@ -80,43 +82,32 @@ classDiagram
 
 Start moving the motor forward.
 Returns TRUE when motor is running forward
-
 </details>
-
 <details>
 <summary><strong>m_StartRev</strong></summary>
 
 Start moving the motor in reverse
 Returns TRUE if motor is running in reverse
-
 </details>
-
 <details>
 <summary><strong>m_Stop</strong></summary>
 
 Stop the motor. 
 Returns TRUE if motor has stopped.
-
 </details>
-
 <details>
 <summary><strong>m_AddHmi <em>(inherited from FB_CM_Base)</em></strong></summary>
 
 Method to add HMI.
 Returns TRUE if HMI is added.
-
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_itfHmi` | `ITF_Hmi_Base` | INPUT |  |
-
 </details>
-
 <details>
 <summary><strong>m_Main <em>(inherited from FB_CM_Base)</em></strong></summary>
 
 Main method of the FB
-
 </details>
-

@@ -8,13 +8,11 @@
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/F_bInWindow.TcPOU](GBL/POUs/5_Auxiliary/F_bInWindow.TcPOU)
-
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Total Members Overview](#total-members-overview)
 - [Inputs](#inputs)
-
 ## Class Diagram
 
 ```mermaid
@@ -28,12 +26,15 @@ classDiagram
 
 
 
+
 ## Inputs
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_fCmdValue` |`LREAL`| `` | Commanded value |
-| `i_fActValue` |`LREAL`| `` | Actual value |
-| `i_fWindowSize` |`LREAL`| `` | Window size |
+| `i_fCmdValue` | `LREAL` | `` | Commanded value |
+| `i_fActValue` | `LREAL` | `` | Actual value |
+| `i_fWindowSize` | `LREAL` | `` | Window size |
+
+
 
 
