@@ -15,7 +15,7 @@
 
 
 
-#Introduction
+# Introduction
 To use a library in a project the following steps has to be done:
 - Add licence GUID to project
 - Copy the Library template files to the twincat folder
@@ -27,9 +27,9 @@ To use a library in a project the following steps has to be done:
 ```Pascal
 // License required input
 GVL_GBL_License.g_sFingerPrintGUID := '89A9F3FE-957D-B436-ACA1-E91C8DD62B8F';		// Code gain
-```structured-text
+```
 
-#Copy the Library template files to the twincat folder
+# Copy the Library template files to the twincat folder
 The license templates files (.tmc) must be copies to the directory:
 C:\TwinCAT\3.1\CustomConfig\Licenses
 When the directory not exist create it.
