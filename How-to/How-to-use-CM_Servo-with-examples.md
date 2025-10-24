@@ -13,107 +13,110 @@
 
 <div style="max-width: 900px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;">
 
-## METHOD PROTECTED _m_AutoStarting ##
+```Pascal
+METHOD PROTECTED _m_ServoLoop
+VAR_INST
+	s_fbVirtualServo		: CM_ServoAX8000; 
+	s_hmiVirtualServoHmi		: HMI_CM_ServoAX8000;
+ 
+	s_bReqEnable			: BOOL; 
+	s_bReqDisable			: BOOL; 
+	s_bReqMoveVel			: BOOL; 
+	s_bReqReset			: BOOL; 
+	s_bReqSimulationOn		: BOOL;
+	
+	s_fAcceleration			: REAL := 100.0; 
+	s_fDeceleration			: REAL := 100.0; 
+	s_fJerk				: REAL := 100.0; 
+	s_fSpeed			: REAL := 100.0; 
+	s_fOverride			: REAL := 100.0; 
+	
+	s_fbSeqControl			: FB_SeqControl; 
+	s_eSeqStep			: E_Test_ServoVirtual_Seq;
+END_VAR
 
+s_fbVirtualServo(
+	i_bEmrStopOk 	:= TRUE, 
+	i_bReqEnable 	:= s_bReqEnable, 
+	i_bReqReset 	:= s_bReqReset, 
+	i_bDisableAxis 	:= s_bReqDisable,
+	i_bReqSimulation:= s_bReqSimulationOn, 
+	i_fOverride 	:= s_fOverride);
+
+s_hmiVirtualServoHmi(i_itfModule:=s_fbVirtualServo, i_eCfgMoveAbs:=E_HMI_CM_SERVO_MoveAbsMode_Direction.MoveToAbsPosition);
+
+//Exception handling
+IF s_fbVirtualServo.p_eAlarmState >= E_Alarm_Severity.Error THEN 
+	s_fbSeqControl.m_ReqStep(E_Test_ServoVirtual_Seq.Error); 
+END_IF
+	
+//Sequencer
 s_fbSeqControl(
-	i_bcmdReset		:= i_bCmdReset,
-	i_bStaError		:= i_bStaError,
-	i_nSeqStep		:= s_eStartingSequence,
-	i_sStepName		:= TO_STRING(s_eStartingSequence),
-	q_eActState		=> _m_AutoStarting);
+	i_bReqStart 	:= s_bReqEnable, 
+	i_rnActSeqStep 	:= s_eSeqStep,
+	i_sActSeqStep 	:= TO_STRING(s_eSeqStep)); 
 	
-CASE s_eStartingSequence OF
-	
-	E_MOD_Drum_AutoStarting.Idle:
-		;
+CASE s_eSeqStep OF 
+	E_Test_ServoVirtual_Seq.Idle: 
+		s_fbSeqControl.m_ReqStep(E_Test_ServoVirtual_Seq.Start); 
 		
-	E_MOD_Drum_AutoStarting.Start:
-		s_eStartingSequence := E_MOD_Drum_AutoStarting.EnableAxes;
-		
-	E_MOD_Drum_AutoStarting.EnableAxes:
-		IF s_devServoDrum.m_Enable() THEN
-			s_eStartingSequence := E_MOD_Drum_AutoStarting.ReferenceAxes;
+	E_Test_ServoVirtual_Seq.Start: 
+		IF s_bReqEnable THEN 
+			s_fbVirtualServo.m_PowerOn(); 
 		END_IF
 		
-	E_MOD_Drum_AutoStarting.ReferenceAxes:
-		IF s_devServoDrum.m_ReferenceDrive(
-								i_bCmdReset 		:= s_fbSeqControl.q_bStaEntry,
-								i_bForceReference 	:= FALSE)
-		THEN
-			s_eStartingSequence := E_MOD_Drum_AutoStarting.SetModuleVmPos;
-		END_IF		
-
-	E_MOD_Drum_AutoStarting.SetModuleVmPos:
-		IF p_nSingleCycleSize = 0 THEN
-			_p_Log.m_SetForce();
-			_p_Log.m_AddText('p_nSingleCycleSize = 0, cannot calculate VM position.');
-			_p_Log.m_WriteToLog(i_eLogSeverity := E_LogSeverity.Error);
+		IF s_fbVirtualServo.p_bStaEnable THEN 
+			s_fbSeqControl.m_ReqStep(E_Test_ServoVirtual_Seq.ServoIdle); 
+		END_IF
+		
+	E_Test_ServoVirtual_Seq.ServoIdle:
+		IF s_bReqMoveVel THEN 
+			s_fbSeqControl.m_ReqStep(E_Test_ServoVirtual_Seq.ServoMoveVelWait); 
+		ELSIF NOT s_bReqEnable THEN 
+			s_fbSeqControl.m_ReqStep(E_Test_ServoVirtual_Seq.ServoDisable); 
+		END_IF; 
 			
-			s_eStartingSequence := E_MOD_Drum_AutoStarting.Error;
-			RETURN;
+	E_Test_ServoVirtual_Seq.ServoMoveVelWait:
+		IF s_fbVirtualServo.m_MoveVelocity(
+			i_bCmdExecute := s_fbSeqControl.p_bStaEntry, 
+			i_fAcceleration := s_fAcceleration, 
+			i_fDeceleration := s_fDeceleration, 
+			i_fJerk 		:= s_fJerk, 
+			i_fSpeed 		:= s_fSpeed, 
+			i_eDirection	:= MC_Direction.MC_Positive_Direction,
+			i_ebuffermode	:= MC_BufferMode.MC_BlendingNext,
+			i_sLogHint		:= 'Move Vel') 
+		THEN 
+			s_fbSeqControl.m_ReqStep(E_Test_ServoVirtual_Seq.ServoMoveVel); 
 		END_IF
-	
-		IF s_devServoModuleVm.m_SetActualPosition(
-			i_bCmdReset := s_fbSeqControl.q_bStaEntry,
-			i_fPosition := s_iMachineStatus.p_iMasterAxisRef.p_stAxisRef.NcToPlc.ModuloActPos / p_nSingleCycleSize)
-		THEN
-			s_eStartingSequence := E_MOD_Drum_AutoStarting.CoupleDrumToLocalVm;
-		END_IF
-		
-	E_MOD_Drum_AutoStarting.CoupleDrumToLocalVm:
-		IF s_devServoDrum.m_GearInStatic(
-				i_bCmdReset		:= s_fbSeqControl.q_bStaEntry,
-				i_fAcceleration	:= s_devServoDrum.q_stParameterSet.fAcceleration,
-				i_fDeceleration	:= s_devServoDrum.q_stParameterSet.fDeceleration,
-				i_fJerk			:= s_devServoDrum.q_stParameterSet.fJerk,
-				i_fMasterScale	:= p_fRowSize,
-				i_fSlaveScale	:= s_iMachineStatus.p_iMasterAxisRef.p_stAxisParameters.fEncModuloFactor,
-				i_iMaster		:= s_devServoModuleVm)
-		THEN
-			s_eStartingSequence := E_MOD_Drum_AutoStarting.CoupleLocalVmToMaster;
-		END_IF
-		
-	E_MOD_Drum_AutoStarting.CoupleLocalVmToMaster:
-		IF s_devServoModuleVm.m_GearInStatic(
-				i_bCmdReset		:= s_fbSeqControl.q_bStaEntry,
-				i_fAcceleration	:= s_devServoModuleVm.q_stParameterSet.fAcceleration,
-				i_fDeceleration	:= s_devServoModuleVm.q_stParameterSet.fDeceleration,
-				i_fJerk			:= s_devServoModuleVm.q_stParameterSet.fJerk,
-				i_fMasterScale	:= p_nSingleCycleSize,
-				i_fSlaveScale	:= 1,
-				i_iMaster		:= s_iMachineStatus.p_iMasterAxisRef)
-		THEN
-			s_eStartingSequence := E_MOD_Drum_AutoStarting.Ready;
-		END_IF
-	
-	E_MOD_Drum_AutoStarting.Ready:
-		;
-END_CASE
 
-## _m_ManualStarting ##
-s_fbSeqControl(
-	i_bcmdReset		:= i_bCmdReset,
-	i_bStaError		:= i_bStaError,
-	i_nSeqStep		:= s_eManualStartingSeq,
-	i_sStepName		:= TO_STRING(s_eManualStartingSeq),
-	q_eActState		=> _m_ManualStarting);
-	
-CASE s_eManualStartingSeq OF
-	E_ModuleSeqBase.Idle:
-		;
-		
-	E_ModuleSeqBase.Start:
-		IF s_devServoDrum.m_Enable() THEN
-			s_eManualStartingSeq := E_ModuleSeqBase.Ready;
+	E_Test_ServoVirtual_Seq.ServoMoveVel:
+		IF NOT s_bReqMoveVel OR NOT s_bReqEnable THEN 
+			s_bReqMoveVel := FALSE; 
+			s_fbSeqControl.m_ReqStep(E_Test_ServoVirtual_Seq.ServoStoppingWait);
+		END_IF; 
+ 
+	E_Test_ServoVirtual_Seq.ServoStoppingWait:
+		IF s_fbVirtualServo.m_Stop(
+				i_bCmdExecute := s_fbSeqControl.p_bStaEntry, 
+				i_fDeceleration := s_fDeceleration, 
+				i_fJerk := s_fJerk)
+		THEN 
+			s_fbSeqControl.m_ReqStep(E_Test_ServoVirtual_Seq.ServoIdle);  
+		END_IF
+			
+	E_Test_ServoVirtual_Seq.ServoDisable: 
+		IF s_fbVirtualServo.m_PowerOff() THEN  
+			s_bReqEnable := FALSE; 
+			s_fbSeqControl.m_ReqStep(E_Test_ServoVirtual_Seq.Idle);  
 		END_IF
 	
-	E_ModuleSeqBase.Ready:
-		;
-		
-	E_ModuleSeqBase.Error:
-		;
+	E_Test_ServoVirtual_Seq.Error: 
+		IF NOT s_fbVirtualServo.p_eAlarmState >= E_Alarm_Severity.Error THEN 
+			s_fbSeqControl.m_ReqStep(E_Test_ServoVirtual_Seq.Idle);
+		END_IF
 END_CASE
-	
+```
 
 </div>
 

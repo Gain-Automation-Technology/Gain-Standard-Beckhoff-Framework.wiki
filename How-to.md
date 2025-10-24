@@ -21,7 +21,13 @@
 
 ### [How to build a standard sequencer](How-to-build-a-standard-sequencer)
 
-3.4 KB
+9.4 KB
+
+---
+
+### [How to use the logger](How-to-use-the-logger)
+
+6.1 KB
 
 ---
 
@@ -31,12 +37,6 @@
 ### [How to license the GBL libraries](How-to-license-the-GBL-libraries)
 
 6.5 KB
-
----
-
-### [How to use CM Servo with examples](How-to-use-CM_Servo-with-examples)
-
-3.1 KB
 
 ---
 
@@ -88,6 +88,12 @@
 
 ---
 
+### [How to use CM Servo with examples](How-to-use-CM_Servo-with-examples)
+
+3.1 KB
+
+---
+
 
 ## Licensing
 
@@ -101,7 +107,7 @@
 
 <div style="margin-top: 48px; padding-top: 24px; border-top: 2px solid #e1e5e9; text-align: center; color: #8b949e;">
   <p style="margin: 0; font-size: 14px;">
-    <em>Generated: 23-10-2025 15:43 UTC +02:00</em> • 
+    <em>Generated: 24-10-2025 13:11 UTC +02:00</em> • 
     <a href="https://github.com/Gain-Automation-Technology/Gain-Beckhoff-Library-V2" style="color: #0969da; text-decoration: none;">View Repository</a>
   </p>
 </div>
