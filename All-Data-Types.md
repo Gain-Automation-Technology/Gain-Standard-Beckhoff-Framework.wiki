@@ -62,6 +62,12 @@
 - [ST_ProgramError](ST_ProgramError-(DUT)-GBL)
 - [ST_TCP_SendVariables](ST_TCP_SendVariables-(DUT)-GBL)
 
+## GBL_Base
+- [E_FB_License_ShutDown](E_FB_License_ShutDown-(DUT)-GBL_Base)
+- [E_LicenseNotValidAction](E_LicenseNotValidAction-(DUT)-GBL_Base)
+- [ST_FingerPrint](ST_FingerPrint-(DUT)-GBL_Base)
+- [ST_OemLicense](ST_OemLicense-(DUT)-GBL_Base)
+
 ## GBL_HMI
 - [E_HMI_CM_Servo_MoveAbsMode_Direction](E_HMI_CM_Servo_MoveAbsMode_Direction-(DUT)-GBL_HMI)
 - [E_HMI_CM_Servo_Seq_Buttons](E_HMI_CM_Servo_Seq_Buttons-(DUT)-GBL_HMI)
@@ -84,14 +90,3 @@
 
 ## GBL_Camming
 - [E_CalcMasterPos](E_CalcMasterPos-(DUT)-GBL_Camming)
-
-## GBL_XTS
-- [E_CM_MotionGroup_Base_Seq_Base](E_CM_MotionGroup_Base_Seq_Base-(DUT)-GBL_XTS)
-- [E_CM_XTS_Mover_Status](E_CM_XTS_Mover_Status-(DUT)-GBL_XTS)
-- [E_FB_XTS_Environment_Seq_Base](E_FB_XTS_Environment_Seq_Base-(DUT)-GBL_XTS)
-- [E_FB_XTS_Environment_Seq_Main](E_FB_XTS_Environment_Seq_Main-(DUT)-GBL_XTS)
-- [E_XTS_MoverToPosition_Seq](E_XTS_MoverToPosition_Seq-(DUT)-GBL_XTS)
-- [E_XTS_StationStatus](E_XTS_StationStatus-(DUT)-GBL_XTS)
-- [ST_CM_MotionGroup_Base_Config](ST_CM_MotionGroup_Base_Config-(DUT)-GBL_XTS)
-- [ST_FB_XTS_Environment_Config](ST_FB_XTS_Environment_Config-(DUT)-GBL_XTS)
-- [ST_FB_XTS_Station_Base_Config](ST_FB_XTS_Station_Base_Config-(DUT)-GBL_XTS)

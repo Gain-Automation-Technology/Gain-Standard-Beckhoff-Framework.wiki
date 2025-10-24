@@ -1218,6 +1218,66 @@
 
 
 <details>
+<summary>📁 GBL_Base</summary>
+
+  - [📄 GBL_Base Overview](GBL_Base-library)
+
+<details>
+<summary>  📁 POUs</summary>
+
+<details>
+<summary>  📁 <a href="1_Management_Layer-GBL_Base">1_Management_Layer</a></summary>
+
+
+<details>
+<summary>    📁 <a href="1_Management_Layer-LicenseManagement-GBL_Base">LicenseManagement</a></summary>
+
+      - [📄 FB_LicenseManager](FB_LicenseManager-(POU)-GBL_Base)
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>  📁 Data Types</summary>
+
+<details>
+<summary>  📁 <a href="DUTs">DUTs</a></summary>
+
+    - [📄 E_FB_License_ShutDown](E_FB_License_ShutDown-(DUT)-GBL_Base)
+    - [📄 E_LicenseNotValidAction](E_LicenseNotValidAction-(DUT)-GBL_Base)
+    - [📄 ST_FingerPrint](ST_FingerPrint-(DUT)-GBL_Base)
+    - [📄 ST_OemLicense](ST_OemLicense-(DUT)-GBL_Base)
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>  📁 Global Variables</summary>
+
+    - [Global Variables (GBL_Base)](GVLs-GBL_Base)
+
+</details>
+
+<details>
+<summary>  📁 Interfaces</summary>
+
+    - [Interfaces (GBL_Base)](Interfaces-GBL_Base)
+
+</details>
+
+</details>
+
+
+<details>
 <summary>📁 GBL_HMI</summary>
 
   - [📄 GBL_HMI Overview](GBL_HMI-library)
@@ -1466,145 +1526,6 @@
 </details>
 
 
-<details>
-<summary>📁 GBL_XTS</summary>
-
-  - [📄 GBL_XTS Overview](GBL_XTS-library)
-
-<details>
-<summary>  📁 POUs</summary>
-
-<details>
-<summary>  📁 <a href="4_Control_Modules-GBL_XTS">4_Control_Modules</a></summary>
-
-
-<details>
-<summary>    📁 <a href="4_Control_Modules-CM_MotionGroup_Base-GBL_XTS">CM_MotionGroup_Base</a></summary>
-
-      - [📄 CM_MotionGroup_Base](CM_MotionGroup_Base-(POU)-GBL_XTS)
-
-
-</details>
-
-<details>
-<summary>    📁 <a href="4_Control_Modules-CM_Servo_CA-GBL_XTS">CM_Servo_CA</a></summary>
-
-      - [📄 CM_Servo_CaAddon](CM_Servo_CaAddon-(POU)-GBL_XTS)
-
-
-</details>
-
-<details>
-<summary>    📁 <a href="4_Control_Modules-CM_XTS_Mover-GBL_XTS">CM_XTS_Mover</a></summary>
-
-      - [📄 CM_XTS_Mover](CM_XTS_Mover-(POU)-GBL_XTS)
-
-
-</details>
-
-
-</details>
-
-<details>
-<summary>  📁 <a href="5_Auxiliary-GBL_XTS">5_Auxiliary</a></summary>
-
-
-<details>
-<summary>    📁 <a href="5_Auxiliary-XTS-GBL_XTS">XTS</a></summary>
-
-
-<details>
-<summary>      📁 <a href="5_Auxiliary-XTS-XTS_Environment-GBL_XTS">XTS_Environment</a></summary>
-
-        - [📄 FB_XTS_Environment](FB_XTS_Environment-(POU)-GBL_XTS)
-
-
-</details>
-
-<details>
-<summary>      📁 <a href="5_Auxiliary-XTS-XTS_Manager-GBL_XTS">XTS_Manager</a></summary>
-
-        - [📄 FB_XTS_Manager](FB_XTS_Manager-(POU)-GBL_XTS)
-
-
-</details>
-
-<details>
-<summary>      📁 <a href="5_Auxiliary-XTS-XTS_Station-GBL_XTS">XTS_Station</a></summary>
-
-        - [📄 FB_XTS_Station_Base](FB_XTS_Station_Base-(POU)-GBL_XTS)
-
-
-</details>
-
-
-</details>
-
-
-</details>
-
-
-</details>
-
-<details>
-<summary>  📁 Data Types</summary>
-
-<details>
-<summary>  📁 <a href="DUTs">DUTs</a></summary>
-
-    - [📄 E_CM_MotionGroup_Base_Seq_Base](E_CM_MotionGroup_Base_Seq_Base-(DUT)-GBL_XTS)
-    - [📄 E_CM_XTS_Mover_Status](E_CM_XTS_Mover_Status-(DUT)-GBL_XTS)
-    - [📄 E_FB_XTS_Environment_Seq_Base](E_FB_XTS_Environment_Seq_Base-(DUT)-GBL_XTS)
-    - [📄 E_FB_XTS_Environment_Seq_Main](E_FB_XTS_Environment_Seq_Main-(DUT)-GBL_XTS)
-    - [📄 E_XTS_MoverToPosition_Seq](E_XTS_MoverToPosition_Seq-(DUT)-GBL_XTS)
-    - [📄 E_XTS_StationStatus](E_XTS_StationStatus-(DUT)-GBL_XTS)
-    - [📄 ST_CM_MotionGroup_Base_Config](ST_CM_MotionGroup_Base_Config-(DUT)-GBL_XTS)
-    - [📄 ST_FB_XTS_Environment_Config](ST_FB_XTS_Environment_Config-(DUT)-GBL_XTS)
-    - [📄 ST_FB_XTS_Station_Base_Config](ST_FB_XTS_Station_Base_Config-(DUT)-GBL_XTS)
-
-
-</details>
-
-
-</details>
-
-<details>
-<summary>  📁 Global Variables</summary>
-
-<details>
-<summary>  📁 <a href="GVLs">GVLs</a></summary>
-
-    - [📄 Param_XTS](Param_XTS-(GVL)-GBL_XTS)
-
-
-</details>
-
-
-</details>
-
-<details>
-<summary>  📁 Interfaces</summary>
-
-<details>
-<summary>  📁 <a href="Interfaces">Interfaces</a></summary>
-
-    - [📄 ITF_CM_MotionGroup_Base](ITF_CM_MotionGroup_Base-(ITF)-GBL_XTS)
-    - [📄 ITF_CM_Servo_CA_Addon](ITF_CM_Servo_CA_Addon-(ITF)-GBL_XTS)
-    - [📄 ITF_CM_XTS_Mover](ITF_CM_XTS_Mover-(ITF)-GBL_XTS)
-    - [📄 ITF_CM_XTS_MoverStation](ITF_CM_XTS_MoverStation-(ITF)-GBL_XTS)
-    - [📄 ITF_XTS_Environment](ITF_XTS_Environment-(ITF)-GBL_XTS)
-    - [📄 ITF_XTS_Manager](ITF_XTS_Manager-(ITF)-GBL_XTS)
-    - [📄 ITF_XTS_Station_Base](ITF_XTS_Station_Base-(ITF)-GBL_XTS)
-
-
-</details>
-
-
-</details>
-
-</details>
-
-
 
 ---
-*Generated: 24-10-2025 14:01 UTC+02:00*
+*Generated: 24-10-2025 14:37 UTC+02:00*

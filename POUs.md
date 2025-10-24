@@ -377,6 +377,13 @@
 - Function Blocks
   - [FB_ProgramBase](FB_ProgramBase-%28POU%29-GBL)
 
+## GBL_Base
+
+- 1. Management Layer
+  - License Management
+    - Function Blocks
+      - [FB_LicenseManager](FB_LicenseManager-%28POU%29-GBL_Base)
+
 ## GBL_HMI
 
 - 1. Management Layer
@@ -423,27 +430,3 @@
     - Function Blocks
       - [FB_CalcMasterPosFromCamTable](FB_CalcMasterPosFromCamTable-%28POU%29-GBL_Camming)
       - [FB_CamTableCalcMasterPosition](FB_CamTableCalcMasterPosition-%28POU%29-GBL_Camming)
-
-## GBL_XTS
-
-- 4. Control Modules
-  - CM Motion Group Base
-    - Function Blocks
-      - [CM_MotionGroup_Base](CM_MotionGroup_Base-%28POU%29-GBL_XTS)
-  - CM Servo CA
-    - Function Blocks
-      - [CM_Servo_CaAddon](CM_Servo_CaAddon-%28POU%29-GBL_XTS)
-  - CM XTS Mover
-    - Function Blocks
-      - [CM_XTS_Mover](CM_XTS_Mover-%28POU%29-GBL_XTS)
-- 5. Auxiliary
-  - XTS
-    - XTS Environment
-      - Function Blocks
-        - [FB_XTS_Environment](FB_XTS_Environment-%28POU%29-GBL_XTS)
-    - XTS Manager
-      - Function Blocks
-        - [FB_XTS_Manager](FB_XTS_Manager-%28POU%29-GBL_XTS)
-    - XTS Station
-      - Function Blocks
-        - [FB_XTS_Station_Base](FB_XTS_Station_Base-%28POU%29-GBL_XTS)

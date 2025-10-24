@@ -147,6 +147,10 @@
 - [F_tmTaskCycleTime](F_tmTaskCycleTime-(POU)-GBL)
 - [F_tmTaskCycleTimeLong](F_tmTaskCycleTimeLong-(POU)-GBL)
 
+## GBL_Base
+### Function Blocks
+- [FB_LicenseManager](FB_LicenseManager-(POU)-GBL_Base)
+
 ## GBL_HMI
 ### Function Blocks
 - [FB_HMI_MachineControlsManager_StartStopMode](FB_HMI_MachineControlsManager_StartStopMode-(POU)-GBL_HMI)
@@ -166,12 +170,3 @@
 - [CM_Servo_CammingAddon](CM_Servo_CammingAddon-(POU)-GBL_Camming)
 - [FB_CalcMasterPosFromCamTable](FB_CalcMasterPosFromCamTable-(POU)-GBL_Camming)
 - [FB_CamTableCalcMasterPosition](FB_CamTableCalcMasterPosition-(POU)-GBL_Camming)
-
-## GBL_XTS
-### Function Blocks
-- [CM_MotionGroup_Base](CM_MotionGroup_Base-(POU)-GBL_XTS)
-- [CM_Servo_CaAddon](CM_Servo_CaAddon-(POU)-GBL_XTS)
-- [CM_XTS_Mover](CM_XTS_Mover-(POU)-GBL_XTS)
-- [FB_XTS_Environment](FB_XTS_Environment-(POU)-GBL_XTS)
-- [FB_XTS_Manager](FB_XTS_Manager-(POU)-GBL_XTS)
-- [FB_XTS_Station_Base](FB_XTS_Station_Base-(POU)-GBL_XTS)

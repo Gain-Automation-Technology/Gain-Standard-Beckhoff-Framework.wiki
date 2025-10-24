@@ -38,7 +38,6 @@ The following libraries depend on this library:
 - **GBL_HMI**
 - **GBL_FlyingSaw**
 - **GBL_Camming**
-- **GBL_XTS**
 
 
 ---

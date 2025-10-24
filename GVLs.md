@@ -11,10 +11,12 @@
 - [Param_SequenceControl](Param_SequenceControl-%28GVL%29-GBL)
 - [Param_System](Param_System-%28GVL%29-GBL)
 
+## GBL_Base
+
+- [GVL_Constants](GVL_Constants-%28GVL%29-GBL_Base)
+- [GVL_GBL_License](GVL_GBL_License-%28GVL%29-GBL_Base)
+- [GVL_License](GVL_License-%28GVL%29-GBL_Base)
+
 ## GBL_HMI
 
 - [Param_GBL_AlarmHmi](Param_GBL_AlarmHmi-%28GVL%29-GBL_HMI)
-
-## GBL_XTS
-
-- [Param_XTS](Param_XTS-%28GVL%29-GBL_XTS)

@@ -13,6 +13,11 @@ Below are the available libraries. Click a card to browse its documentation.
   <strong>GBL</strong>
 </div>
 </a>
+<a href="GBL_Base-library" style="flex:1 1 260px; text-decoration:none;">
+<div style="border:1px solid #ddd; border-radius:8px; padding:16px;">
+  <strong>GBL_Base</strong>
+</div>
+</a>
 <a href="GBL_HMI-library" style="flex:1 1 260px; text-decoration:none;">
 <div style="border:1px solid #ddd; border-radius:8px; padding:16px;">
   <strong>GBL_HMI</strong>
@@ -26,11 +31,6 @@ Below are the available libraries. Click a card to browse its documentation.
 <a href="GBL_Camming-library" style="flex:1 1 260px; text-decoration:none;">
 <div style="border:1px solid #ddd; border-radius:8px; padding:16px;">
   <strong>GBL_Camming</strong>
-</div>
-</a>
-<a href="GBL_XTS-library" style="flex:1 1 260px; text-decoration:none;">
-<div style="border:1px solid #ddd; border-radius:8px; padding:16px;">
-  <strong>GBL_XTS</strong>
 </div>
 </a>
 </div>
