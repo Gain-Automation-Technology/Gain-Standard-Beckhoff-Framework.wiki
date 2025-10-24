@@ -3,7 +3,17 @@
   
 </p>
 
+
 # Welcome to Gain Beckhoff Library
+
+> **💬 Want to discuss something?**
+>
+> Please use the [GitHub Discussions tab](https://github.com/Gain-Automation-Technology/Public-Gain-Beckhoff-Library/discussions) for questions, ideas, or general conversation.
+>
+> **🐞 Found a bug or want to request a feature?**
+>
+> Please use the [GitHub Issues tab](https://github.com/Gain-Automation-Technology/Public-Gain-Beckhoff-Library/issues) to report bugs or request new features.
+
 
 <div style="display:flex; gap:16px; flex-wrap:wrap;">
 <a href="Gain-PLC-Standard" style="flex:1 1 240px; text-decoration:none;">
@@ -44,4 +54,4 @@ This documentation uses standard TwinCAT terminology:
 
 ---
 
-<!-- generated: 24-10-2025 13:11 UTC +02:00 -->
+<!-- generated: 24-10-2025 13:53 UTC +02:00 -->
