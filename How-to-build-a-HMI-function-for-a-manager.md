@@ -53,7 +53,7 @@ VAR_INPUT
 END_VAR
 s_itfHmi := i_itfHmi;
 m_AddHmi := s_itfHmi = i_itfHmi;
-```structured-text
+```
 - Implementation of _m_Main_. Call the HMI methods.
 For example:
 ```Pascal
@@ -65,7 +65,7 @@ END_IF
 IF s_itfHmi <> 0 THEN
 	s_itfHmi.m_HmiUpdateStates();
 END_IF
-```structured-text
+```
 
 ## HMI function
 - Create a new function block, which extends _FB_HMI_Base_. Name it, for example, _HMI_CM_MotorDol_Gain_.
@@ -82,7 +82,7 @@ END_IF
 	s_fbLedRun		: FB_HmiLed;	// HMI Led run
 	// Hmi Alarms
 	s_fbAlarmHandlersHmi	: ARRAY[1..c_nMaxHandlersPerCollector] OF FB_AlarmHandler_HmiGain; // HMI Alarm handlers
-```structured-text
+```
 - First upgrade the interface from the manager and then call the base function at the function block it self. For example:
 ```Pascal
 // Upgrade the base-interface
@@ -92,7 +92,7 @@ END_IF
 
 // Call base function
 SUPER^();
-```structured-text
+```
 - Write control statements at _m_HmiControl_. 
   - Note that the interface connection must be checked first. 
   - Note that _i_bAlwControl_ is active when _i_bAlwManualCtrl_ AND _i_bReqEnable_ are active at the manager (when using a GBL library base function, such as _FB_CM_Base_, FB_EM_Base or _FB_UN_Base_.
@@ -134,7 +134,7 @@ ELSIF s_fbBtnStartFwd.q_bStateOsr THEN
 ELSIF s_fbBtnStatisticsReset.q_bStateOsr THEN
 	s_itfCM_MotorDol.m_StatisticsReset();
 END_IF
-```structured-text
+```
 
 - Write status statements at _m_HmiUpdateStates_. Note that the interface connection must be checked first. 
 For example:
@@ -160,7 +160,7 @@ FOR s_nIndex := 1 TO s_itfCM_MotorDol.p_itfAlarmCollector.p_nStaNrOfAlarmHandler
 		s_fbAlarmHandlersHmi[s_nIndex](i_itfAlarmHandler := s_itfCM_MotorDol.p_itfAlarmCollector.p_itfAlarmHandlers[s_nIndex]);
 	END_IF
 END_FOR
-```structured-text
+```
 ## Call of HMI function
 - Call the HMI function after the call of the manager.
 Example:
@@ -168,18 +168,9 @@ Example:
 // Machine controls manager - HMI
 GVL_Area100.g_fbHmiMachCtrlsManager(
 	i_itfModule	:= GVL_Area100.g_fbMachCtrlsManager, 
-```structured-text
+```
 
 
 </div>
 
 ---
-
-<div style="background: #f1f8ff; border: 1px solid #c5d6e8; border-radius: 6px; padding: 16px; margin-top: 32px;">
-  <strong>📖 Need more help?</strong><br>
-  <ul style="margin: 8px 0 0 0; padding-left: 20px;">
-    <li>Check other <a href="../How-to.md">How-to guides</a></li>
-    <li>Browse the <a href="../Home.md">library documentation</a></li>
-    <li>Review the <a href="../Gain-PLC-Standard.md">PLC standards</a></li>
-  </ul>
-</div>

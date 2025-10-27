@@ -56,7 +56,7 @@ Example declaration:
 // Alarms
 	s_AlmFailure1		: FB_AlarmHandler;
 	s_AlmFailure2		: FB_AlarmHandler;
-```structured-text
+```
 
 ## DUTs
 ### ITF_EM_xxx
@@ -80,7 +80,7 @@ For example:
 ```pascal
 // Allow manual control from HMI when the actual mode is 'Manual' and actual state is 'Execute'
 s_bAlwManualControl := s_fbPackML.p_eActMode = E_PackML_Mode.Manual AND s_fbPackML.p_eActState = E_PackML_State.Execute;
-```structured-text
+```
 
 ## Enable of the EM
 An EM can be enabled/disabled by _s_bStaEnable_, which is set by _i_bReqEnable_. This input does nothing by default, but can be used to:
@@ -94,7 +94,7 @@ s_bReqAlarmCollector_Enable := s_bStaEnable;
 
 // Allow PackML when module is enabled. 
 s_fbPackML.p_bCfgEnabled := s_bStaEnable;
-```structured-text
+```
 
 ## Disable all alarms at once
 Write 's_bReqAlarmCollector_Enable', so the alarm collector can disable all alarm handlers when this variable is inactive. Preferred location is at the method _m_Logic. Default value of 's_bReqAlarmCollector_Enable' is TRUE;
@@ -102,7 +102,7 @@ For example:
 ```pascal
 // Disable all alarm handlers when the EM is disabled.
 s_bReqAlarmCollector_Enable:= s_bStaEnable;
-```structured-text
+```
 
 ## Simulation
 To implement simulation use the following variables:
@@ -128,7 +128,7 @@ s_AlmFailure1(
 				AND s_bStaStateOfSomething,
 	i_rstConfig	:= s_stConfig.stAlmFailure1,
 	i_itfAlarmCollector := s_fbAlarmCollector);
-```structured-text
+```
 or for example:
 ```pascal
 // Failure 1 - Alarm is set at a sequencer by m_CmdSet.
@@ -154,7 +154,7 @@ For example:
 	// Sensor at position 1
 	s_stConfig.stDiSensorPos1.bCfgInvert	:= TRUE; // This setting is not accessible from HMI
 	s_stConfig.stDiSensorPos1.tmOnDelay	:= T#50MS; // This setting is not accessible from HMI
-```structured-text
+```
 **NOTE:** This method must call the base _m_Init. So add at the first line: `SUPER^._m_Init();`
 
 ### &#95;m_Inputs
@@ -165,7 +165,7 @@ A specific action of a module inputs is copying it to a local variable. For exam
 ```pascal
 // Status Next door is locked
 s_bStaNextDoor_Locked := i_stComm_FromEmNextDoor.Status.bStaLocked;
-```structured-text
+```
 
 #### Hardware inputs
 All calls of digital and analog inputs are executed at this method, including simulation.
@@ -182,7 +182,7 @@ END_IF
 s_stConfig.stDiSensorPos1.bCfgInvert	:= TRUE; // This setting is not accessible from HMI
 s_stConfig.stDiSensorPos1.tmOnDelay	:= T#50MS; // This setting is not accessible from HMI
 s_fbDiSensorPos1(i_rstConfig := s_stConfig.stDiSensorPos1);
-```structured-text
+```
 **NOTE:** This method must call the base _m_Inputs. So add at the first line: `SUPER^._m_Inputs();`
 
 ### &#95;m_Outputs
@@ -193,7 +193,7 @@ A specific action of a module outputs is copying it from a local variable. For e
 ```pascal
 // Status Door is locked
 q_stComm_ToEmPreviousDoor.Status.bStaLocked := s_bStaDoor_Locked;
-```structured-text
+```
 
 #### Hardware outputs
 All calls of digital and analog outputs are executed at this method.
@@ -211,7 +211,7 @@ s_stConfig.stDoMachineX_Start.bCfgInvert := FALSE;
 s_fbDoMachineX_Start(
 	//i_bReqOutput	:= , // Set at sequencers 
 	i_rstConfig	:= s_stConfig.stDoMachineX_Start);
-```structured-text
+```
 **NOTE:** This method must call the base _m_Outputs. So add at the first line: `SUPER^._m_Outputs();`
 
 ### &#95;m_Modules
@@ -246,7 +246,7 @@ s_cmMotorDolAF1(
 	i_bReqSimulationOn	:= s_bStaSimulationOn,
 	i_rstConfig		:= s_stConfig.stCmMotorDolAF1.stCmMotorDol,
 	i_rstConfig_AF		:= s_stConfig.stCmMotorDolAF1);	
-```structured-text
+```
 **NOTE:** This method must call the base _m_Modules. So add at the first line: `SUPER^._m_Modules();`
 
 ### &#95;m_Statistics
@@ -259,7 +259,7 @@ For example:
 s_fbRunningTime_MotorDol1(
 	i_bCmdReset	:= s_bCmdResetStatistics,
 	i_bStaRunning	:= NOT s_cmMotorDol1.q_bStaStandstill);
-```structured-text
+```
 **NOTE:** This method must call the base _m_Statistics . So add at the first line: `SUPER^._m_Statistics ();`
 
 ### &#95;m_Logic
@@ -274,7 +274,7 @@ s_bAlwManualControl	:= s_fbPackML.p_eActMode = E_PackML_Mode.Manual
 // Status updated in every mode and every state
 s_bStaStateOfSomething := s_cmValve1.q_bStaOff AND s_cmAxis1.q_bStaInPos;
 s_osrStateOfSomething(CLK := s_bStaStateOfSomething);
-```structured-text
+```
 **NOTE:** This method must call the base _m_Logic, otherwise the PackML states are not working. So add at the first line: `SUPER^._m_Logic ();`
 
 ## Usage of (PackML) methods of EM_xxx
@@ -319,7 +319,7 @@ F_SeqControl_PackMLCommands(
 	q_bStaFinished	=> s_fbPackML.p_bStateComplete,
 	q_bStaIdle	=> ,
 	q_bStaError	=> );
-```structured-text
+```
 - If there are sequences for multiple modes in a single state needed, then create for each mode (per state) a method, for example _m_Execute_Production and _m_Execute_Maintenance. These methods are called from the method _m_Execute like this:
 ```pascal
 // Execute only when in a specific mode
@@ -333,7 +333,7 @@ CASE s_fbPackML.p_eActMode OF
 ELSE
 	s_fbPackML.p_bStateComplete:= TRUE;
 END_IF
-```structured-text
+```
 - Make sure that _s_fbPackML.p_bStateComplete_ is written at every mode.
 
 
@@ -341,12 +341,3 @@ END_IF
 </div>
 
 ---
-
-<div style="background: #f1f8ff; border: 1px solid #c5d6e8; border-radius: 6px; padding: 16px; margin-top: 32px;">
-  <strong>📖 Need more help?</strong><br>
-  <ul style="margin: 8px 0 0 0; padding-left: 20px;">
-    <li>Check other <a href="../How-to.md">How-to guides</a></li>
-    <li>Browse the <a href="../Home.md">library documentation</a></li>
-    <li>Review the <a href="../Gain-PLC-Standard.md">PLC standards</a></li>
-  </ul>
-</div>

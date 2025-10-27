@@ -30,12 +30,3 @@ Constants are used in a library. Some of the constant needs a new value in de pr
 </div>
 
 ---
-
-<div style="background: #f1f8ff; border: 1px solid #c5d6e8; border-radius: 6px; padding: 16px; margin-top: 32px;">
-  <strong>📖 Need more help?</strong><br>
-  <ul style="margin: 8px 0 0 0; padding-left: 20px;">
-    <li>Check other <a href="../How-to.md">How-to guides</a></li>
-    <li>Browse the <a href="../Home.md">library documentation</a></li>
-    <li>Review the <a href="../Gain-PLC-Standard.md">PLC standards</a></li>
-  </ul>
-</div>

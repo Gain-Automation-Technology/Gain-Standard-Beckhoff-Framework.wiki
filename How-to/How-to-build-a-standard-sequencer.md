@@ -58,7 +58,7 @@ s_fbSeqControl.m_Update(TO_STRING(s_eSeq));
 // Results
 s_bTestReadyResult := s_fbSeqControl.p_bStaReady;
 s_bTestErrorResult := s_fbSeqControl.p_bStaError;
-```structured-text
+```
 ___
 # Declarations needed
 - Declare s_fbSeqControl as FB_SeqControl.
@@ -80,7 +80,7 @@ VAR_INST
 	s_eSeq		: E_Test_Seq;
 	s_fbSeqControl	: FB_SeqControl;
 END_VAR
-```structured-text
+```
 ## Step enum
 ```Pascal
 {attribute 'qualified_only'}
@@ -96,7 +96,7 @@ TYPE E_Test_Seq :
 	Error		:= c_nSeqError		// Sequence is in error step.
 );
 END_TYPE
-```structured-text
+```
 Its important that the enum starts with the steps Idle and Start. Finished with the steps Ready and Error. Use for these steps the standard constants as showed in the example above.
 
 ## Example of sequence exceptions
@@ -116,7 +116,7 @@ IF s_eSeq = E_SeqBase.Step2
 THEN
 	s_fbSeqControl.m_ReqStep(E_SeqBase.Step1);
 END_IF
-```structured-text
+```
 
 ## Example of a call of the Sequence control (in a none PackML method)
 ```Pascal
@@ -125,7 +125,7 @@ s_fbSeqControl(
 	i_bReqStart	:= i_bReqRestartSequence,
 	i_rnActSeqStep	:= s_eSeq,
 	i_sActSeqStep	:= TO_STRING(s_eSeq));
-```structured-text
+```
 
 ## Example of a call of the Sequence control (in a PackML method)
 ```Pascal
@@ -134,7 +134,7 @@ s_fbSeqControl(
 	i_bReqStart	:= s_fbPackML.p_bStateEntry,
 	i_rnActSeqStep	:= s_eSeq,
 	i_sActSeqStep	:= TO_STRING(s_eSeq));
-```structured-text
+```
 
 ## Example of a sequence
 ```Pascal
@@ -164,17 +164,17 @@ END_CASE
 
 //Update sequencer
 s_fbSeqControl.m_Update(TO_STRING(s_eSeq));
-```structured-text
+```
 
 ## Example of sequence state to local state
 ```Pascal
 s_bTestReadyResult := s_fbSeqControl.p_bStaReady;
 s_bTestErrorResult := s_fbSeqControl.p_bStaError;
-```structured-text
+```
 ## Example of sequence state to PackML state complete
 ```Pascal
 s_fbPackML.p_bStateComplete	:= s_fbSeqControl.p_bStaReady;
-```structured-text
+```
 ___
 # Calling a method with a subsequencer
 It's easy possible to call sub sequencers from a main sequencer. In this case the main sequencer calls in a step another sequencer, in a method, and wait till this subsequencer is finished. When it's finished the main sequencers steps to the next step.
@@ -232,7 +232,7 @@ END_CASE
 
 //Finish and give the sequencer as method result
 _m_SubSequencer := s_fbSeqControl.m_getResult(TO_STRING(s_eSeq));
-```structured-text
+```
 ### Main sequencer
 ```Pascal
 PROGRAM P_Test_Seq
@@ -301,7 +301,7 @@ s_fbSeqControl.m_Update(TO_STRING(s_eSeq),FALSE);
 s_bTestReadyResult := s_fbSeqControl.p_bStaReady;
 s_bTestErrorResult := s_fbSeqControl.p_bStaError;
 
-```structured-text
+```
 ___
 # Notes
 
@@ -315,7 +315,7 @@ The property p_bStaEntry is one cycle high after changing the step. This can bee
 			s_Timer(IN:=FALSE);
 		END_IF
 		s_Timer(IN:=TRUE);
-```structured-text
+```
 
 This property can also been used to trigger a method with a subsequencer. Important is that there is no condition with an IF statement around the method call.
 
@@ -329,7 +329,7 @@ This property can also been used to trigger a method with a subsequencer. Import
 				s_fbSeqControl.m_ReqStep(E_Test_Seq.Step2);
 			END_IF
 		END_IF
-```structured-text
+```
 
 The property entry is updated after calling the main program of FB_SeqControl. When you check the Entry state after the CASE it takes 1 cycle before it's is TRUE.
 
@@ -346,7 +346,7 @@ The property entry is updated after calling the main program of FB_SeqControl. W
 	//s_eSeq = E_Test_Seq.Step3, s_fbSeqControl.p_bStaEntry = FALSE
 	//s_eSeq = E_Test_Seq.Step3, s_fbSeqControl.p_bStaEntry = TRUE
 	//s_eSeq = E_Test_Seq.Step3, s_fbSeqControl.p_bStaEntry = FALSE
-```structured-text
+```
 
 ## Debugging
 The function block FB_SeqControl has a property _s_asSeqStepHistory_. This is an array with information of the last 10 steps of the sequencer.
@@ -369,12 +369,3 @@ The first line is the youngest step. The information is as follow:
 </div>
 
 ---
-
-<div style="background: #f1f8ff; border: 1px solid #c5d6e8; border-radius: 6px; padding: 16px; margin-top: 32px;">
-  <strong>📖 Need more help?</strong><br>
-  <ul style="margin: 8px 0 0 0; padding-left: 20px;">
-    <li>Check other <a href="../How-to.md">How-to guides</a></li>
-    <li>Browse the <a href="../Home.md">library documentation</a></li>
-    <li>Review the <a href="../Gain-PLC-Standard.md">PLC standards</a></li>
-  </ul>
-</div>

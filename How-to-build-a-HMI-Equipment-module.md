@@ -37,7 +37,7 @@ VAR
 	s_fbHmiLedRun		: FB_HmiLed;
 	s_fbHmiBtnStart		: FB_HmiButton;
 END_VAR
-```structured-text
+```
 
 ## Calls
 ### CMs
@@ -55,7 +55,7 @@ s_hmiCmWaterInlet(i_itfModule := s_cmWaterInlet);
 
 // MotorDOL - Belt motor
 s_hmiCmBelt(i_itfModule:= s_cmBelt);
-```structured-text
+```
 ### Other HMI functions
 Call the declared other HMI functions such as FB_HmiButton and FB_HmiLed.
 
@@ -70,7 +70,7 @@ s_fbBtnStart(
 IF s_fbBtnStart.q_bStateOsr THEN
 	s_cmBelt.m_StartFwd();	
 END_IF
-```structured-text
+```
 
 Example FB_HmiLed
 ```Pascal
@@ -85,12 +85,3 @@ s_fbLedRun(
 </div>
 
 ---
-
-<div style="background: #f1f8ff; border: 1px solid #c5d6e8; border-radius: 6px; padding: 16px; margin-top: 32px;">
-  <strong>📖 Need more help?</strong><br>
-  <ul style="margin: 8px 0 0 0; padding-left: 20px;">
-    <li>Check other <a href="../How-to.md">How-to guides</a></li>
-    <li>Browse the <a href="../Home.md">library documentation</a></li>
-    <li>Review the <a href="../Gain-PLC-Standard.md">PLC standards</a></li>
-  </ul>
-</div>

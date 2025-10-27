@@ -27,7 +27,7 @@ To use a library in a project the following steps has to be done:
 ```Pascal
 // License required input
 GVL_GBL_License.g_sFingerPrintGUID := '89A9F3FE-957D-B436-ACA1-E91C8DD62B8F';		// Code gain
-```structured-text
+```
 
 # Copy the Library template files to the twincat folder
 The license templates files (.tmc) must be copies to the directory:
@@ -76,12 +76,3 @@ Ask a license response file from the responsible person. After receiving this fi
 </div>
 
 ---
-
-<div style="background: #f1f8ff; border: 1px solid #c5d6e8; border-radius: 6px; padding: 16px; margin-top: 32px;">
-  <strong>📖 Need more help?</strong><br>
-  <ul style="margin: 8px 0 0 0; padding-left: 20px;">
-    <li>Check other <a href="../How-to.md">How-to guides</a></li>
-    <li>Browse the <a href="../Home.md">library documentation</a></li>
-    <li>Review the <a href="../Gain-PLC-Standard.md">PLC standards</a></li>
-  </ul>
-</div>

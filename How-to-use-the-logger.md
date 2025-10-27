@@ -31,7 +31,7 @@ TYPE E_LogSeverity :
 	Trace	:= 6
 );
 END_TYPE
-```structured-text
+```
 It's possible to route the logger information to files, Twincat output window or the Event logger. Each output can have a different maximal severity level. For example: levels _Error_ and _Fatal_ can be logged to a file and all levels can be logged to the Twincat output window.
 
 ## Working principle
@@ -42,7 +42,7 @@ flowchart TD
     A[Program] -->|Message to log| B[g_fbGBL_Logger<br>_FB_LoggerCore_]
     B --> C[File logger<br>_FB_LoggerToFile_]
     B --> D[Output logger<br>_FB_LoggerToOutput_]
-```structured-text
+```
 
 # Using the logger
 The logger has an internal string builder to build a message to send. To send some log information to the logger can be done:
@@ -64,7 +64,7 @@ g_fbGBL_Logger.m_AddStringParam('PrevStepTime[s]',TIME_TO_STRING(s_tmPrevLogStep
 //Finish string builder and write information to the output logger
 g_fbGBL_Logger.m_Finish(i_eSeverity := E_LogSeverity.Debug);
 
-```structured-text
+```
 
 It's also possible to use the logger without the string builder:
 ```pascal
@@ -75,7 +75,7 @@ g_fbGBL_Logger.m_Direct(
 			i_eSeverity := E_LogSeverity.Debug,
 			i_sDescription 	:= 'This is a message');
 
-```structured-text
+```
 __POSITION and __POUNAME are new Twincat version 4026 functions. In a 4024 version type a string value.
 
 <font size=5>⚠️</font>Do not write log information every plc cycle. This will overload the Beckhoff system. It's possible to write multiple message in 1 plc scan, but not to many. 
@@ -93,7 +93,7 @@ END_VAR
 //g_fbGBL_Logger call internally the addons
 GVL_Logger.g_fbGBL_Logger.m_AddLogger(s_fbOutput_Logger);
 GVL_Logger.g_fbGBL_Logger();
-```structured-text
+```
 ## File logger
 The file logger write the logging to a file. It's possible to create every day, week or month a new file. Old files are automatically removed after xx days.
 ### Example
@@ -115,7 +115,7 @@ s_fbFile_Logger.p_sCfgFileName := 'Logging'; // Name is automatically extend wit
 s_fbFile_Logger.p_sCfgSeparationChars := ';';// Separation between parameters
 
 GVL_Logger.g_fbGBL_Logger.m_AddLogger(s_fbFile_Logger);
-```structured-text
+```
 ## Output logger
 The output logger write log information to the Error list window of Twincat.
 ### Example
@@ -135,7 +135,7 @@ s_fbOutput_Logger.p_eSeverityLevel := E_LogSeverity.Debug;
 s_fbOutput_Logger.p_sCfgSeparationChars := ';';
 
 GVL_Logger.g_fbGBL_Logger.m_AddLogger(s_fbOutput_Logger);
-```structured-text
+```
 ## Event logger
 The event logger write log information to the Twincat event logger.
 ### Example
@@ -155,7 +155,7 @@ s_fbTcEvent_Logger.p_eSeverityLevel := E_LogSeverity.Debug;
 s_fbTcEvent_Logger.p_sCfgSeparationChars := ',';
 
 GVL_Logger.g_fbGBL_Logger.m_AddLogger(s_fbTcEvent_Logger);
-```structured-text
+```
 
 # Severity
 The maximum severity can be set for each logger and the core logger. The severity can be changed in the cycle of the program. This use full to log only debug data for a specific piece of code.
@@ -187,19 +187,10 @@ g_fbGBL_Logger.m_Direct(i_eSeverity := E_LogSeverity.Error)
 //Change global severity level back to Trace
 /////////////////////////////////////
 GVL_Logger.g_fbGBL_Logger.p_eSeverityLevel := E_LogSeverity.Trace;
-```structured-text
+```
 
 
 
 </div>
 
 ---
-
-<div style="background: #f1f8ff; border: 1px solid #c5d6e8; border-radius: 6px; padding: 16px; margin-top: 32px;">
-  <strong>📖 Need more help?</strong><br>
-  <ul style="margin: 8px 0 0 0; padding-left: 20px;">
-    <li>Check other <a href="../How-to.md">How-to guides</a></li>
-    <li>Browse the <a href="../Home.md">library documentation</a></li>
-    <li>Review the <a href="../Gain-PLC-Standard.md">PLC standards</a></li>
-  </ul>
-</div>

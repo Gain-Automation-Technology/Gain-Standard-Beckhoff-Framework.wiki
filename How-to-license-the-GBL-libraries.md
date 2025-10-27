@@ -77,18 +77,9 @@ It is possible to use the GBL libraries at a running machine for a limited time.
 For example at the _MAIN_:
 ```Pascal
 GVL_GBL_License.g_sFingerPrintGUID := '12345678-ABCD-EF12-1234-123456789ABC'; // Your company fingerprint
-```structured-text
+```
 Note that the GUID format must be according the example code.
 
 </div>
 
 ---
-
-<div style="background: #f1f8ff; border: 1px solid #c5d6e8; border-radius: 6px; padding: 16px; margin-top: 32px;">
-  <strong>📖 Need more help?</strong><br>
-  <ul style="margin: 8px 0 0 0; padding-left: 20px;">
-    <li>Check other <a href="../How-to.md">How-to guides</a></li>
-    <li>Browse the <a href="../Home.md">library documentation</a></li>
-    <li>Review the <a href="../Gain-PLC-Standard.md">PLC standards</a></li>
-  </ul>
-</div>
