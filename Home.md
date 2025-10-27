@@ -4,8 +4,12 @@
 </p>
 
 
+
 # Welcome to Gain Beckhoff Library
 
+Gain Automation Technology is a leading provider of advanced automation solutions, specializing in Beckhoff TwinCAT PLC systems and industrial software. Our mission is to empower machine builders and system integrators with robust, modular, and scalable automation libraries that accelerate development and ensure reliability in demanding industrial environments.
+
+This documentation is your gateway to the Gain Beckhoff Library. A comprehensive suite of reusable PLC components, HMI controls, and automation tools designed to streamline your engineering workflow.
 
 > **💬 Have a question or want to start a discussion?**  
 > Please use the [GitHub Discussions tab](https://github.com/Gain-Automation-Technology/Public-Gain-Beckhoff-Library/discussions) to ask questions, share ideas, or connect with the community.
@@ -15,6 +19,12 @@
 
 ---
 ## 📚 Quick Reference
+
+### About Gain Automation Technology
+
+Gain Automation Technology delivers innovative automation solutions for machine builders, OEMs, and industrial end-users. With a focus on quality, support, and continuous improvement, we help our partners achieve faster time-to-market and long-term operational excellence.
+
+- Website: [gain.nl](https://www.gain.nl/)
 
 ### Terminology
 This documentation uses standard TwinCAT terminology:
