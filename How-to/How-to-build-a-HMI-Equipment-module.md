@@ -80,9 +80,7 @@ s_fbLedRun(
 	i_bInvisible	:= FALSE,
 	i_eLedColor	:= SEL(s_itfCM_Belt.p_bStaMovingFwd,E_Hmi_Color.DarkGrey,E_Hmi_Color.Green),
 	q_nHmiLed	=> );
-```structured-text
-
-
+```
 
 </div>
 
