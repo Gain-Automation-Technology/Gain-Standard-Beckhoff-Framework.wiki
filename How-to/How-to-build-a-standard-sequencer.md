@@ -351,7 +351,6 @@ The property entry is updated after calling the main program of FB_SeqControl. W
 ## Debugging
 The function block FB_SeqControl has a property _s_asSeqStepHistory_. This is an array with information of the last 10 steps of the sequencer.
 ### Example
-
 <div style="background: #fff3cd; border: 1px solid #ffeaa7; border-radius: 6px; padding: 12px; margin: 16px 0;">
   📷 <strong>Image Reference</strong><br>
   <em>This guide contains visual content from the original documentation.<br>

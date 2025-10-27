@@ -28,7 +28,6 @@ Check the alarm manager (declared at a GVL). While online do the following:
 - Unfold the _FB_AlarmManager_ (g_fbAlarmManager)
 - Check how many alarms are active by the number at _s_nIndexList_.
 - Unfold the _q_astList_
-
 <div style="background: #fff3cd; border: 1px solid #ffeaa7; border-radius: 6px; padding: 12px; margin: 16px 0;">
   📷 <strong>Image Reference</strong><br>
   <em>This guide contains visual content from the original documentation.<br>
@@ -47,7 +46,6 @@ The easiest way to find out which alarms are active in a module is by do the fol
 - At declaration table, Unfold the _s_fbAlarmCollector_.
 - Check how many alarms are active by the number at _s_nIndexList_.
 - Unfold the _q_asStaAlarmsActiveList_.
-
 <div style="background: #fff3cd; border: 1px solid #ffeaa7; border-radius: 6px; padding: 12px; margin: 16px 0;">
   📷 <strong>Image Reference</strong><br>
   <em>This guide contains visual content from the original documentation.<br>
@@ -66,7 +64,6 @@ The easiest way to find out in which mode and/or state a module is by doing the 
 - Open the module (while online)
 - At declaration table, Unfold the _s_fbPackML_.
 - Check the properties _p_xxxxx_.
-
 <div style="background: #fff3cd; border: 1px solid #ffeaa7; border-radius: 6px; padding: 12px; margin: 16px 0;">
   📷 <strong>Image Reference</strong><br>
   <em>This guide contains visual content from the original documentation.<br>
@@ -80,7 +77,6 @@ Check the PackML status manager (declared at a GVL). While online do the followi
 - Check how many PackML modules are active by unfolding _s_aitfPackMLinterface_List_.
 - Unfold the _q_astPackML_InstancePath_ to now which index is which module.
 - Unfold the _q_astPackML_status_ to get the status information
-
 <div style="background: #fff3cd; border: 1px solid #ffeaa7; border-radius: 6px; padding: 12px; margin: 16px 0;">
   📷 <strong>Image Reference</strong><br>
   <em>This guide contains visual content from the original documentation.<br>

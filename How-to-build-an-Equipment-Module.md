@@ -62,7 +62,6 @@ Example declaration:
 ### ITF_EM_xxx
 Add properties to the EM-interface needed at the HMI_EM_xxx_Gain block, so it can be showed at the HMI. This usually includes the interfaces of all CMs.
 Example:
-
 <div style="background: #fff3cd; border: 1px solid #ffeaa7; border-radius: 6px; padding: 12px; margin: 16px 0;">
   📷 <strong>Image Reference</strong><br>
   <em>This guide contains visual content from the original documentation.<br>
