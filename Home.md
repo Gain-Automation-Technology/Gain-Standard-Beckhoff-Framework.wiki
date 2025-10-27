@@ -13,6 +13,18 @@
 > **🐞 Found a bug or want to request a feature?**  
 > Please use the [GitHub Issues tab](https://github.com/Gain-Automation-Technology/Public-Gain-Beckhoff-Library/issues) to report bugs or suggest new features.
 
+---
+## 📚 Quick Reference
+
+### Terminology
+This documentation uses standard TwinCAT terminology:
+
+- **POU** (Program Organization Unit): Function Blocks (FB), Functions (FUN), Programs (PRG)
+- **DUT** (Data Unit Type): Enums, Structs, Unions, Aliases  
+- **GVL** (Global Variable List): Global variables and parameters
+- **ITF** (Interface): Contracts for Function Block implementation
+
+📖 **See the [Glossary](Glossary) for complete terminology reference, naming conventions, and abbreviations.**
 
 ---
 
@@ -40,19 +52,3 @@
 </div>
 
 ---
-
-## 📚 Quick Reference
-
-### Terminology
-This documentation uses standard TwinCAT terminology:
-
-- **POU** (Program Organization Unit): Function Blocks (FB), Functions (FUN), Programs (PRG)
-- **DUT** (Data Unit Type): Enums, Structs, Unions, Aliases  
-- **GVL** (Global Variable List): Global variables and parameters
-- **ITF** (Interface): Contracts for Function Block implementation
-
-📖 **See the [Glossary](Glossary) for complete terminology reference, naming conventions, and abbreviations.**
-
----
-
-<!-- generated: 27-10-2025 10:12 UTC +02:00 -->
