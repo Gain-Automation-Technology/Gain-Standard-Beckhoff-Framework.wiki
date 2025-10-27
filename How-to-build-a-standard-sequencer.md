@@ -18,8 +18,7 @@ ___
 ___
 # Introduction
 To create a standardized sequence, the following blocks are needed:
-- [FB_SeqControl](/PLC-Library-documentation/GBL-library/POUs/5_Auxiliary/Sequence/FB_SeqControl-\(FB\))
-- [F_SeqControl_Status](/PLC-Library-documentation/GBL-library/POUs/5_Auxiliary/Sequence/F_SeqControl_Status-\(FUN\)) (Optional)
+- [FB_SeqControl](/FB_SeqControl-(POU)-GBL)
 
 ## Best practices
 - Put sequence exceptions above the call of the FB_SeqControl.
@@ -351,7 +350,7 @@ The property entry is updated after calling the main program of FB_SeqControl. W
 
 ## Debugging
 The function block FB_SeqControl has a property _s_asSeqStepHistory_. This is an array with information of the last 10 steps of the sequencer.
-###Example
+### Example
 
 <div style="background: #fff3cd; border: 1px solid #ffeaa7; border-radius: 6px; padding: 12px; margin: 16px 0;">
   📷 <strong>Image Reference</strong><br>

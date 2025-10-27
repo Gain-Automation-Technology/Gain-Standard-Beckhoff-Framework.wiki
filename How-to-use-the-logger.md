@@ -37,13 +37,13 @@ It's possible to route the logger information to files, Twincat output window or
 ## Working principle
 The logger exists of a logger core function block _FB_LoggerCore_ this FB is used to send logdata to a an addon who handles the output of the logger. It's possible to add multiple addons to the core logger.
 
-::: mermaid
+```mermaid
 flowchart TD
     A[Program] -->|Message to log| B[g_fbGBL_Logger<br>_FB_LoggerCore_]
     B --> C[File logger<br>_FB_LoggerToFile_]
     B --> D[Output logger<br>_FB_LoggerToOutput_]
-:::
----
+```structured-text
+
 # Using the logger
 The logger has an internal string builder to build a message to send. To send some log information to the logger can be done:
 ```pascal
@@ -80,7 +80,7 @@ __POSITION and __POUNAME are new Twincat version 4026 functions. In a 4024 versi
 
 <font size=5>⚠️</font>Do not write log information every plc cycle. This will overload the Beckhoff system. It's possible to write multiple message in 1 plc scan, but not to many. 
 
-#Adding addons
+# Adding addons
 When the library is used with the default settings, there is no output logger added as addon. With the method _m_AddLogger_ output loggers can be added.
 
 ```pascal
@@ -94,9 +94,9 @@ END_VAR
 GVL_Logger.g_fbGBL_Logger.m_AddLogger(s_fbOutput_Logger);
 GVL_Logger.g_fbGBL_Logger();
 ```structured-text
-##File logger
+## File logger
 The file logger write the logging to a file. It's possible to create every day, week or month a new file. Old files are automatically removed after xx days.
-###Example
+### Example
 ```pascal
 VAR
 	s_fbFile_Logger		: FB_LoggerToFile;
@@ -116,9 +116,9 @@ s_fbFile_Logger.p_sCfgSeparationChars := ';';// Separation between parameters
 
 GVL_Logger.g_fbGBL_Logger.m_AddLogger(s_fbFile_Logger);
 ```structured-text
-##Output logger
+## Output logger
 The output logger write log information to the Error list window of Twincat.
-###Example
+### Example
 
 <div style="background: #fff3cd; border: 1px solid #ffeaa7; border-radius: 6px; padding: 12px; margin: 16px 0;">
   📷 <strong>Image Reference</strong><br>
@@ -136,9 +136,9 @@ s_fbOutput_Logger.p_sCfgSeparationChars := ';';
 
 GVL_Logger.g_fbGBL_Logger.m_AddLogger(s_fbOutput_Logger);
 ```structured-text
-##Event logger
+## Event logger
 The event logger write log information to the Twincat event logger.
-###Example
+### Example
 
 <div style="background: #fff3cd; border: 1px solid #ffeaa7; border-radius: 6px; padding: 12px; margin: 16px 0;">
   📷 <strong>Image Reference</strong><br>
@@ -157,10 +157,10 @@ s_fbTcEvent_Logger.p_sCfgSeparationChars := ',';
 GVL_Logger.g_fbGBL_Logger.m_AddLogger(s_fbTcEvent_Logger);
 ```structured-text
 
-#Severity
+# Severity
 The maximum severity can be set for each logger and the core logger. The severity can be changed in the cycle of the program. This use full to log only debug data for a specific piece of code.
 
-##Example
+## Example
 ```pascal
 s_fbOutput_Logger.p_eSeverityLevel := E_LogSeverity.Debug;
 s_fbFile_Logger.p_eSeverityLevel := E_LogSeverity.Error;

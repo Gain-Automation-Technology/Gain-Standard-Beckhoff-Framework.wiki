@@ -299,7 +299,7 @@ _m_Unsuspending
 These methods should contain only statements which needs to be executed in a specific state (and mode). 
 Some best practices:
 - These methods should NOT call their base method.
-- Often a sequencer is best practice. More info on how to build a sequence? Check [this](/PLC-Library-documentation/GBL-library/POUs/5_Auxiliary/Sequence). 
+- Often a sequencer is best practice. More info on how to build a sequence? Check [this](/5_Auxiliary-Sequence-GBL). 
 Example call of the sequencer in PackML methods:
 ```pascal
 // Sequence controler

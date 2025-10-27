@@ -23,7 +23,7 @@ ___
 ## Declarations
 Declare the following at equipment declaration table:
 - HMI part of Control Modules (HMI_CMs) (these are of a type which starts with 'HMI_CM_'). Check the EM for the list of CMs.
-- Other variables which you want to show on the HMI. Declare these as HMI functions (See for full list of HMI functions at [HMI](/PLC-Library-documentation/GBL_HMI-library)).
+- Other variables which you want to show on the HMI. Declare these as HMI functions (See for full list of HMI functions at [HMI](GBL_HMI-library)).
 
 Example declarations at equipment:
 ```Pascal
