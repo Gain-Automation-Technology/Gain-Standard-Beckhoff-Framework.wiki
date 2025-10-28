@@ -1,4 +1,5 @@
 
+
 <div style="margin-bottom: 12px;">
 	<a href="PLC-Library-documentation" style="text-decoration:none;">⬅️ Back to PLC Library documentation</a>
 </div>
@@ -9,6 +10,13 @@
 
 
 ---
+
+<div style="display: flex; gap: 12px; margin-bottom: 18px; flex-wrap: wrap;">
+	<a href="POUs-GBL_Camming.md" style="background: #667eea; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">POUs (GBL_Camming)</a>
+	<a href="Data-Types-GBL_Camming.md" style="background: #764ba2; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">Data Types (GBL_Camming)</a>
+	<a href="GVLs-GBL_Camming.md" style="background: #28a745; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">Global Variables (GBL_Camming)</a>
+	<a href="Interfaces-GBL_Camming.md" style="background: #17a2b8; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">Interfaces (GBL_Camming)</a>
+</div>
 
 ## � Dependencies
 

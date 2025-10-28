@@ -1,6 +1,8 @@
 
-<div style="margin-bottom: 12px;">
-	<a href="GBL_Camming-library" style="text-decoration:none;">⬅️ Back to GBL_Camming Library</a>
+
+<div style="display: flex; gap: 12px; margin-bottom: 18px; flex-wrap: wrap;">
+	<a href="GBL_Camming-library" style="background: #667eea; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">⬅️ Back to GBL_Camming Library</a>
+	<a href="POUs-GBL_Camming.md" style="background: #764ba2; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">POUs (GBL_Camming)</a>
 </div>
 
 # FB_CamTableCalcMasterPosition (FUNCTION_BLOCK)

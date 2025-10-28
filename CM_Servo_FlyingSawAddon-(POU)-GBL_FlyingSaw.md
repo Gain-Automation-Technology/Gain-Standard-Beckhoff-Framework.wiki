@@ -1,6 +1,8 @@
 
-<div style="margin-bottom: 12px;">
-	<a href="GBL_FlyingSaw-library" style="text-decoration:none;">⬅️ Back to GBL_FlyingSaw Library</a>
+
+<div style="display: flex; gap: 12px; margin-bottom: 18px; flex-wrap: wrap;">
+	<a href="GBL_FlyingSaw-library" style="background: #667eea; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">⬅️ Back to GBL_FlyingSaw Library</a>
+	<a href="POUs-GBL_FlyingSaw.md" style="background: #764ba2; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">POUs (GBL_FlyingSaw)</a>
 </div>
 
 # CM_Servo_FlyingSawAddon (FUNCTION_BLOCK)
