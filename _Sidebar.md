@@ -1,5 +1,5 @@
 
-- # 📁 Home
+# 📁 Home
 - [🏠 Home](Home)
 - [📋 Gain PLC Standard](Gain-PLC-Standard)
 - [📖 PLC Library Documentation](PLC-Library-documentation)
@@ -7,24 +7,23 @@
 - [📚 How to Guides](How-to)
 - [� Glossary](Glossary)
 - [�📝 Release Notes](ReleaseNotes)
----
-- # 📁 Documentation
+
+# 📁 Documentation
 - [📄 All POUs](All-POUs)
 - [📄 All Data Types](All-Data-Types)
 - [📄 All Interfaces](All-Interfaces)
----
-- # 📁 Libraries
+
+# 📁 Libraries
 
 <details>
 <summary>📁 GBL</summary>
 
   - [📄 GBL Overview](GBL-library)
 
-  
-  <details>
-  <summary>📁 POUs</summary>
+<details>
+<summary>  📁 POUs</summary>
 
-    <details>
+<details>
 <summary>  📁 <a href="1_Management_Layer-GBL">1_Management_Layer</a></summary>
 
 
@@ -111,7 +110,7 @@
 
 </details>
 
-    <details>
+<details>
 <summary>  📁 <a href="2_Units-GBL">2_Units</a></summary>
 
 
@@ -126,7 +125,7 @@
 
 </details>
 
-    <details>
+<details>
 <summary>  📁 <a href="3_Equipment_Modules-GBL">3_Equipment_Modules</a></summary>
 
 
@@ -141,7 +140,7 @@
 
 </details>
 
-    <details>
+<details>
 <summary>  📁 <a href="4_Control_Modules-GBL">4_Control_Modules</a></summary>
 
 
@@ -609,7 +608,7 @@
 
 </details>
 
-    <details>
+<details>
 <summary>  📁 <a href="5_Auxiliary-GBL">5_Auxiliary</a></summary>
 
     - [📄 F_bInRange](F_bInRange-(POU)-GBL)
@@ -1022,12 +1021,12 @@
 </details>
 
 
-  </details>
-  
-  <details>
-  <summary>📁 Data Types</summary>
+</details>
 
-    <details>
+<details>
+<summary>  📁 Data Types</summary>
+
+<details>
 <summary>  📁 <a href="DUTs">DUTs</a></summary>
 
     - [📄 E_Alarm_Severity](E_Alarm_Severity-(DUT)-GBL)
@@ -1095,19 +1094,19 @@
 </details>
 
 
-  </details>
-  
-  <details>
-  <summary>📁 Global Variables</summary>
+</details>
+
+<details>
+<summary>  📁 Global Variables</summary>
 
     - [Global Variables (GBL)](GVLs-GBL)
 
-  </details>
-  
-  <details>
-  <summary>📁 Interfaces</summary>
+</details>
 
-    <details>
+<details>
+<summary>  📁 Interfaces</summary>
+
+<details>
 <summary>  📁 <a href="Interfaces">Interfaces</a></summary>
 
     - [📄 ITF_AlarmCollector](ITF_AlarmCollector-(ITF)-GBL)
@@ -1213,8 +1212,8 @@
 </details>
 
 
-  </details>
-  ---
+</details>
+
 </details>
 
 
@@ -1223,11 +1222,10 @@
 
   - [📄 GBL_Base Overview](GBL_Base-library)
 
-  
-  <details>
-  <summary>📁 POUs</summary>
+<details>
+<summary>  📁 POUs</summary>
 
-    <details>
+<details>
 <summary>  📁 <a href="1_Management_Layer-GBL_Base">1_Management_Layer</a></summary>
 
 
@@ -1243,12 +1241,12 @@
 </details>
 
 
-  </details>
-  
-  <details>
-  <summary>📁 Data Types</summary>
+</details>
 
-    <details>
+<details>
+<summary>  📁 Data Types</summary>
+
+<details>
 <summary>  📁 <a href="DUTs">DUTs</a></summary>
 
     - [📄 E_FB_License_ShutDown](E_FB_License_ShutDown-(DUT)-GBL_Base)
@@ -1260,22 +1258,22 @@
 </details>
 
 
-  </details>
-  
-  <details>
-  <summary>📁 Global Variables</summary>
+</details>
+
+<details>
+<summary>  📁 Global Variables</summary>
 
     - [Global Variables (GBL_Base)](GVLs-GBL_Base)
 
-  </details>
-  
-  <details>
-  <summary>📁 Interfaces</summary>
+</details>
+
+<details>
+<summary>  📁 Interfaces</summary>
 
     - [Interfaces (GBL_Base)](Interfaces-GBL_Base)
 
-  </details>
-  ---
+</details>
+
 </details>
 
 
@@ -1284,11 +1282,10 @@
 
   - [📄 GBL_HMI Overview](GBL_HMI-library)
 
-  
-  <details>
-  <summary>📁 POUs</summary>
+<details>
+<summary>  📁 POUs</summary>
 
-    <details>
+<details>
 <summary>  📁 <a href="1_Management_Layer-GBL_HMI">1_Management_Layer</a></summary>
 
 
@@ -1303,7 +1300,7 @@
 
 </details>
 
-    <details>
+<details>
 <summary>  📁 <a href="4_Control_Modules-GBL_HMI">4_Control_Modules</a></summary>
 
 
@@ -1342,7 +1339,7 @@
 
 </details>
 
-    <details>
+<details>
 <summary>  📁 <a href="5_Auxiliary-GBL_HMI">5_Auxiliary</a></summary>
 
 
@@ -1373,19 +1370,19 @@
 </details>
 
 
-  </details>
-  
-  <details>
-  <summary>📁 Data Types</summary>
+</details>
+
+<details>
+<summary>  📁 Data Types</summary>
 
     - [Data Types (GBL_HMI)](Data-Types-GBL_HMI)
 
-  </details>
-  
-  <details>
-  <summary>📁 Global Variables</summary>
+</details>
 
-    <details>
+<details>
+<summary>  📁 Global Variables</summary>
+
+<details>
 <summary>  📁 <a href="GVLs">GVLs</a></summary>
 
     - [📄 Param_GBL_AlarmHmi](Param_GBL_AlarmHmi-(GVL)-GBL_HMI)
@@ -1394,15 +1391,15 @@
 </details>
 
 
-  </details>
-  
-  <details>
-  <summary>📁 Interfaces</summary>
+</details>
+
+<details>
+<summary>  📁 Interfaces</summary>
 
     - [Interfaces (GBL_HMI)](Interfaces-GBL_HMI)
 
-  </details>
-  ---
+</details>
+
 </details>
 
 
@@ -1411,11 +1408,10 @@
 
   - [📄 GBL_FlyingSaw Overview](GBL_FlyingSaw-library)
 
-  
-  <details>
-  <summary>📁 POUs</summary>
+<details>
+<summary>  📁 POUs</summary>
 
-    <details>
+<details>
 <summary>  📁 <a href="4_Control_Modules-GBL_FlyingSaw">4_Control_Modules</a></summary>
 
 
@@ -1431,29 +1427,29 @@
 </details>
 
 
-  </details>
-  
-  <details>
-  <summary>📁 Data Types</summary>
+</details>
+
+<details>
+<summary>  📁 Data Types</summary>
 
     - [Data Types (GBL_FlyingSaw)](Data-Types-GBL_FlyingSaw)
 
-  </details>
-  
-  <details>
-  <summary>📁 Global Variables</summary>
+</details>
+
+<details>
+<summary>  📁 Global Variables</summary>
 
     - [Global Variables (GBL_FlyingSaw)](GVLs-GBL_FlyingSaw)
 
-  </details>
-  
-  <details>
-  <summary>📁 Interfaces</summary>
+</details>
+
+<details>
+<summary>  📁 Interfaces</summary>
 
     - [Interfaces (GBL_FlyingSaw)](Interfaces-GBL_FlyingSaw)
 
-  </details>
-  ---
+</details>
+
 </details>
 
 
@@ -1462,11 +1458,10 @@
 
   - [📄 GBL_Camming Overview](GBL_Camming-library)
 
-  
-  <details>
-  <summary>📁 POUs</summary>
+<details>
+<summary>  📁 POUs</summary>
 
-    <details>
+<details>
 <summary>  📁 <a href="4_Control_Modules-GBL_Camming">4_Control_Modules</a></summary>
 
 
@@ -1481,7 +1476,7 @@
 
 </details>
 
-    <details>
+<details>
 <summary>  📁 <a href="5_Auxiliary-GBL_Camming">5_Auxiliary</a></summary>
 
 
@@ -1498,12 +1493,12 @@
 </details>
 
 
-  </details>
-  
-  <details>
-  <summary>📁 Data Types</summary>
+</details>
 
-    <details>
+<details>
+<summary>  📁 Data Types</summary>
+
+<details>
 <summary>  📁 <a href="DUTs">DUTs</a></summary>
 
     - [📄 E_CalcMasterPos](E_CalcMasterPos-(DUT)-GBL_Camming)
@@ -1512,25 +1507,25 @@
 </details>
 
 
-  </details>
-  
-  <details>
-  <summary>📁 Global Variables</summary>
+</details>
+
+<details>
+<summary>  📁 Global Variables</summary>
 
     - [Global Variables (GBL_Camming)](GVLs-GBL_Camming)
 
-  </details>
-  
-  <details>
-  <summary>📁 Interfaces</summary>
+</details>
+
+<details>
+<summary>  📁 Interfaces</summary>
 
     - [Interfaces (GBL_Camming)](Interfaces-GBL_Camming)
 
-  </details>
-  ---
+</details>
+
 </details>
 
 
 
 ---
-*Generated: 28-10-2025 12:21 UTC+02:00*
+*Generated: 28-10-2025 12:28 UTC+02:00*
