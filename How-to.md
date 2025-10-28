@@ -84,7 +84,7 @@
 
 ### [How to debug a PLC project with GBL libraries](How-to-debug-a-PLC-project-with-GBL-libraries)
 
-2.9 KB
+3.0 KB
 
 ---
 
@@ -99,7 +99,7 @@
 
 ### [How to license with a Gain license](How-to-license-with-a-Gain-license)
 
-1.8 KB
+1.9 KB
 
 ---
 
@@ -107,7 +107,7 @@
 
 <div style="margin-top: 48px; padding-top: 24px; border-top: 2px solid #e1e5e9; text-align: center; color: #8b949e;">
   <p style="margin: 0; font-size: 14px;">
-    <em>Generated: 28-10-2025 10:21 UTC +02:00</em> • 
+    <em>Generated: 28-10-2025 10:47 UTC +02:00</em> • 
     <a href="https://github.com/Gain-Automation-Technology/Gain-Beckhoff-Library-V2" style="color: #0969da; text-decoration: none;">View Repository</a>
   </p>
 </div>

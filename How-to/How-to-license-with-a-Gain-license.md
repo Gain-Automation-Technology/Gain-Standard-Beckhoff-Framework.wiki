@@ -39,11 +39,11 @@ Currently the following are available:
 # Configure the license
 After starting of TwinCAT the license is visible in the 'Management license' list
 
-![image.png](/.attachments/image-38de1ba7-f729-4ff9-9b30-afdc96bc6009.png)
+![image.png](/.attachments/Images/image-38de1ba7-f729-4ff9-9b30-afdc96bc6009.png)
 
 The license can be selected in the tab 'Add License'. The license is added to the 'Order information' list
 
-![image.png](/.attachments/image-1bad1084-1c18-43dc-941e-19d39f2eef0d.png)
+![image.png](/.attachments/Images/image-1bad1084-1c18-43dc-941e-19d39f2eef0d.png)
 
 Without activation of the license TwinCAT will run for xx time. After this time you get a message and
 TwinCAT goes to configuration mode.
@@ -53,7 +53,7 @@ is not possible on a laptop.
 # Create a license request file
 To create a license request file select the right provider 'Gain Projects B.V.' and press the 'Generate File' Button.
 
-![image.png](/.attachments/image-02fe87b4-fabe-4c50-afcc-44d6a2ebf36b.png)
+![image.png](/.attachments/Images/image-02fe87b4-fabe-4c50-afcc-44d6a2ebf36b.png)
 
 # Active the license response file
 Ask a license response file from the responsible person. After receiving this file load the file with the button

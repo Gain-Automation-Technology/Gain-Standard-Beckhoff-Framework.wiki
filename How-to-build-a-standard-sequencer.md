@@ -351,7 +351,7 @@ The property entry is updated after calling the main program of FB_SeqControl. W
 ## Debugging
 The function block FB_SeqControl has a property _s_asSeqStepHistory_. This is an array with information of the last 10 steps of the sequencer.
 ### Example
-![image.png](/.attachments/image-01021cfd-5d49-4ec4-b2a3-0730f37f266c.png)
+![image.png](/.attachments/Images/image-01021cfd-5d49-4ec4-b2a3-0730f37f266c.png)
 The first line is the youngest step. The information is as follow:
 - Time and date step is changed in UTC
 - Duration previous step

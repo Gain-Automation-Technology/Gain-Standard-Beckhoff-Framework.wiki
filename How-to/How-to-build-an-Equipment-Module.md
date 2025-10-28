@@ -62,7 +62,7 @@ Example declaration:
 ### ITF_EM_xxx
 Add properties to the EM-interface needed at the HMI_EM_xxx_Gain block, so it can be showed at the HMI. This usually includes the interfaces of all CMs.
 Example:
-![image.png](/.attachments/image-8d40dc56-4d65-49fa-84e5-99de70e28d07.png)
+![image.png](/.attachments/Images/image-8d40dc56-4d65-49fa-84e5-99de70e28d07.png)
 
 ### ST_EM_xxx_Config
 Add configuration variables and structs which:
