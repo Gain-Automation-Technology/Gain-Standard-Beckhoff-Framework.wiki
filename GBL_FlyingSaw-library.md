@@ -14,8 +14,8 @@
 <div style="display: flex; gap: 12px; margin-bottom: 18px; flex-wrap: wrap;">
 	<a href="POUs-GBL_FlyingSaw.md" style="background: #667eea; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">POUs (GBL_FlyingSaw)</a>
 	<a href="Data-Types-GBL_FlyingSaw.md" style="background: #764ba2; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">Data Types (GBL_FlyingSaw)</a>
-	<a href="GVLs-GBL_FlyingSaw.md" style="background: #28a745; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">Global Variables (GBL_FlyingSaw)</a>
-	<a href="Interfaces-GBL_FlyingSaw.md" style="background: #17a2b8; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">Interfaces (GBL_FlyingSaw)</a>
+	<a href="GVLs.md#GBL_FlyingSaw" style="background: #28a745; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">Global Variables (GBL_FlyingSaw)</a>
+	<a href="Interfaces.md#GBL_FlyingSaw" style="background: #17a2b8; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">Interfaces (GBL_FlyingSaw)</a>
 </div>
 
 ## � Dependencies
