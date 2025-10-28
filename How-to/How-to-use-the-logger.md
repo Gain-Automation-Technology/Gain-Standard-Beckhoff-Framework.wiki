@@ -120,12 +120,7 @@ GVL_Logger.g_fbGBL_Logger.m_AddLogger(s_fbFile_Logger);
 The output logger write log information to the Error list window of Twincat.
 ### Example
 
-<div style="background: #fff3cd; border: 1px solid #ffeaa7; border-radius: 6px; padding: 12px; margin: 16px 0;">
-  📷 <strong>Image Reference</strong><br>
-  <em>This guide contains visual content from the original documentation.<br>
-  Please refer to the TwinCAT project or contact the development team for screenshots.</em>
-</div>
-
+![image.png](/.attachments/image-c6471451-3804-4d1c-a9ef-58196a0bca61.png)
 ```pascal
 VAR
 	s_fbOutput_Logger	: FB_LoggerToOutput;
@@ -139,12 +134,7 @@ GVL_Logger.g_fbGBL_Logger.m_AddLogger(s_fbOutput_Logger);
 ## Event logger
 The event logger write log information to the Twincat event logger.
 ### Example
-<div style="background: #fff3cd; border: 1px solid #ffeaa7; border-radius: 6px; padding: 12px; margin: 16px 0;">
-  📷 <strong>Image Reference</strong><br>
-  <em>This guide contains visual content from the original documentation.<br>
-  Please refer to the TwinCAT project or contact the development team for screenshots.</em>
-</div>
-
+![image.png](/.attachments/image-19b244e0-333a-42f3-a672-699fc68ace59.png)
 ```pascal
 VAR
 	s_fbTcEvent_Logger	: FB_LoggerToTcEvent;

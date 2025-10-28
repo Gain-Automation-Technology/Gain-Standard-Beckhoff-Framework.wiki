@@ -28,17 +28,8 @@ Check the alarm manager (declared at a GVL). While online do the following:
 - Unfold the _FB_AlarmManager_ (g_fbAlarmManager)
 - Check how many alarms are active by the number at _s_nIndexList_.
 - Unfold the _q_astList_
-<div style="background: #fff3cd; border: 1px solid #ffeaa7; border-radius: 6px; padding: 12px; margin: 16px 0;">
-  📷 <strong>Image Reference</strong><br>
-  <em>This guide contains visual content from the original documentation.<br>
-  Please refer to the TwinCAT project or contact the development team for screenshots.</em>
-</div>
-
-<div style="background: #fff3cd; border: 1px solid #ffeaa7; border-radius: 6px; padding: 12px; margin: 16px 0;">
-  📷 <strong>Image Reference</strong><br>
-  <em>This guide contains visual content from the original documentation.<br>
-  Please refer to the TwinCAT project or contact the development team for screenshots.</em>
-</div>
+![image.png](/.attachments/image-4b18d673-e533-4f04-8648-1d4b630fd4df.png)
+![image.png](/.attachments/image-ee9fc9d6-e94b-4e9f-87fe-7b68027aa087.png)
 
 #### Module specific
 The easiest way to find out which alarms are active in a module is by do the following:
@@ -46,11 +37,7 @@ The easiest way to find out which alarms are active in a module is by do the fol
 - At declaration table, Unfold the _s_fbAlarmCollector_.
 - Check how many alarms are active by the number at _s_nIndexList_.
 - Unfold the _q_asStaAlarmsActiveList_.
-<div style="background: #fff3cd; border: 1px solid #ffeaa7; border-radius: 6px; padding: 12px; margin: 16px 0;">
-  📷 <strong>Image Reference</strong><br>
-  <em>This guide contains visual content from the original documentation.<br>
-  Please refer to the TwinCAT project or contact the development team for screenshots.</em>
-</div>
+![image.png](/.attachments/image-818ec891-b17d-4b67-af67-78b44601e1ea.png)
 
 ### How to reset all alarms from PLC?
 To reset all alarms at once do the following:
@@ -64,11 +51,7 @@ The easiest way to find out in which mode and/or state a module is by doing the 
 - Open the module (while online)
 - At declaration table, Unfold the _s_fbPackML_.
 - Check the properties _p_xxxxx_.
-<div style="background: #fff3cd; border: 1px solid #ffeaa7; border-radius: 6px; padding: 12px; margin: 16px 0;">
-  📷 <strong>Image Reference</strong><br>
-  <em>This guide contains visual content from the original documentation.<br>
-  Please refer to the TwinCAT project or contact the development team for screenshots.</em>
-</div>
+![image.png](/.attachments/image-cb4df539-30d3-4599-a5d1-45f0dda54e73.png)
 
 ### In which state and mode are all modules (of an Unit)?
 Check the PackML status manager (declared at a GVL). While online do the following:
@@ -77,23 +60,9 @@ Check the PackML status manager (declared at a GVL). While online do the followi
 - Check how many PackML modules are active by unfolding _s_aitfPackMLinterface_List_.
 - Unfold the _q_astPackML_InstancePath_ to now which index is which module.
 - Unfold the _q_astPackML_status_ to get the status information
-<div style="background: #fff3cd; border: 1px solid #ffeaa7; border-radius: 6px; padding: 12px; margin: 16px 0;">
-  📷 <strong>Image Reference</strong><br>
-  <em>This guide contains visual content from the original documentation.<br>
-  Please refer to the TwinCAT project or contact the development team for screenshots.</em>
-</div>
-
-<div style="background: #fff3cd; border: 1px solid #ffeaa7; border-radius: 6px; padding: 12px; margin: 16px 0;">
-  📷 <strong>Image Reference</strong><br>
-  <em>This guide contains visual content from the original documentation.<br>
-  Please refer to the TwinCAT project or contact the development team for screenshots.</em>
-</div>
-
-<div style="background: #fff3cd; border: 1px solid #ffeaa7; border-radius: 6px; padding: 12px; margin: 16px 0;">
-  📷 <strong>Image Reference</strong><br>
-  <em>This guide contains visual content from the original documentation.<br>
-  Please refer to the TwinCAT project or contact the development team for screenshots.</em>
-</div>
+![image.png](/.attachments/image-540bed1d-d2eb-4c51-a98b-474e19de42f7.png)
+![image.png](/.attachments/image-3681c30a-8f2d-4d4a-8794-1a97807bd4d0.png)
+![image.png](/.attachments/image-5c227856-633a-4e95-bf45-be02208f231e.png)
 
 ## Sequencers
 ### Which were the last 10 active sequence steps?
