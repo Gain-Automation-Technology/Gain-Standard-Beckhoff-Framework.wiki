@@ -8,14 +8,11 @@
 
 **Version:** 1.3.4.0
 
-
----
-
-<div style="display: flex; gap: 12px; margin-bottom: 18px; flex-wrap: wrap;">
-	<a href="POUs-GBL_HMI.md" style="background: #667eea; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">POUs (GBL_HMI)</a>
 	<a href="Data-Types-GBL_HMI.md" style="background: #764ba2; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">Data Types (GBL_HMI)</a>
-	<a href="GVLs.md#GBL_HMI" style="background: #28a745; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">Global Variables (GBL_HMI)</a>
-	<a href="Interfaces.md#GBL_HMI" style="background: #17a2b8; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">Interfaces (GBL_HMI)</a>
+
+		<a href="GVLs-Other-GBL_HMI.md" style="background: #28a745; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">Other</a>
+
+<a href="Interfaces.md#GBL_HMI" style="background: #17a2b8; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">Interfaces (GBL_HMI)</a>
 </div>
 
 ## � Dependencies
