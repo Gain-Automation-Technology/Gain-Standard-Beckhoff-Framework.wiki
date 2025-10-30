@@ -1,8 +1,6 @@
 
-
-<div style="display: flex; gap: 12px; margin-bottom: 18px; flex-wrap: wrap;">
-	<a href="GBL-library" style="background: #667eea; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">⬅️ Back to GBL Library</a>
-	<a href="POUs-GBL.md" style="background: #764ba2; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">POUs (GBL)</a>
+<div style="margin-bottom: 12px;">
+	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
 # CM_MotorDol_Base (FUNCTION_BLOCK)
@@ -51,22 +49,22 @@ classDiagram
 
 ## Total Members Overview
 
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| CM_MotorDol_Base | m_StartFwd | Method | Start moving the motor forward. Returns TRUE when motor is running forward |
-| CM_MotorDol_Base | m_StartRev | Method | Start moving the motor in reverse Returns TRUE if motor is running in reverse |
-| CM_MotorDol_Base | m_Stop | Method | Stop the motor.  Returns TRUE if motor has stopped. |
-| CM_MotorDol_Base | p_bStaReady | Property |  |
-| CM_MotorDol_Base | p_bStaRunningFwd | Property |  |
-| CM_MotorDol_Base | p_bStaRunningRev | Property |  |
-| CM_MotorDol_Base | p_bStaStandstill | Property |  |
-| FB_CM_Base | m_AddHmi | Method | Method to add HMI. Returns TRUE if HMI is added. |
-| FB_CM_Base | m_Main | Method | Main method of the FB |
-| FB_CM_Base | p_bAlwManualCtrl | Property |  |
-| FB_CM_Base | p_bStaEnable | Property |  |
-| FB_CM_Base | p_eAlarmState | Property |  |
-| FB_CM_Base | p_itfAlarmCollector | Property |  |
-| FB_Base | p_sInstancePath | Property |  |
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| m_StartFwd | Method |  | CM_MotorDol_Base | Start moving the motor forward. Returns TRUE when motor is running forward |
+| m_StartRev | Method |  | CM_MotorDol_Base | Start moving the motor in reverse Returns TRUE if motor is running in reverse |
+| m_Stop | Method |  | CM_MotorDol_Base | Stop the motor.  Returns TRUE if motor has stopped. |
+| p_bStaReady | Property |  | CM_MotorDol_Base |  |
+| p_bStaRunningFwd | Property |  | CM_MotorDol_Base |  |
+| p_bStaRunningRev | Property |  | CM_MotorDol_Base |  |
+| p_bStaStandstill | Property |  | CM_MotorDol_Base |  |
+| m_AddHmi | Method | ITF_Hmi_Base | FB_CM_Base | Method to add HMI. Returns TRUE if HMI is added. |
+| m_Main | Method |  | FB_CM_Base | Main method of the FB |
+| p_bAlwManualCtrl | Property |  | FB_CM_Base |  |
+| p_bStaEnable | Property |  | FB_CM_Base |  |
+| p_eAlarmState | Property |  | FB_CM_Base |  |
+| p_itfAlarmCollector | Property |  | FB_CM_Base |  |
+| p_sInstancePath | Property |  | FB_Base |  |
 
 ## Relationships
 
@@ -98,7 +96,7 @@ Stop the motor.
 Returns TRUE if motor has stopped.
 </details>
 <details>
-<summary><strong>m_AddHmi <em>(inherited from FB_CM_Base)</em></strong></summary>
+<summary><strong>m_AddHmi <em>(inherited from FB_CM_Base)</em></strong> → ITF_Hmi_Base</summary>
 
 Method to add HMI.
 Returns TRUE if HMI is added.
@@ -107,6 +105,8 @@ Returns TRUE if HMI is added.
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_itfHmi` | `ITF_Hmi_Base` | INPUT |  |
+#### Returns
+**ITF_Hmi_Base**
 </details>
 <details>
 <summary><strong>m_Main <em>(inherited from FB_CM_Base)</em></strong></summary>

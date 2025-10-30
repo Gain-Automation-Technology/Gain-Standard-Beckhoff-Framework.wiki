@@ -33,10 +33,10 @@ classDiagram
         +p_nStaNCErrorCode : UDINT
         +m_AddAddOn()
         +m_CalculateBiasOffset() BOOL
-        +m_NCReadParam() BOOL;
+        +m_NCReadParam() BOOL
         +m_NCWriteBoolParam() BOOL
         +m_NCWriteParam() BOOL
-        +m_ResetCalibration() BOOL;
+        +m_ResetCalibration() BOOL
         +m_SetHomed() BOOL
         +m_SetPosition() BOOL
         +m_SetServoCommandError()
@@ -80,7 +80,7 @@ Calibrate the axis
 </details>
 
 <details>
-<summary><strong>m_NCReadParam</strong> → BOOL;</summary>
+<summary><strong>m_NCReadParam</strong> → BOOL</summary>
 
 Reads the parameter indicated by the parameter number
 
@@ -94,7 +94,7 @@ Reads the parameter indicated by the parameter number
 | `q_bError` | `BOOL` | OUTPUT |  |
 
 #### Returns
-**BOOL;**
+**BOOL**
 </details>
 
 <details>
@@ -134,7 +134,7 @@ Writes the value given as input to the parameter indicated by the parameter numb
 </details>
 
 <details>
-<summary><strong>m_ResetCalibration</strong> → BOOL;</summary>
+<summary><strong>m_ResetCalibration</strong> → BOOL</summary>
 
 Reset the reference
 
@@ -145,7 +145,7 @@ Reset the reference
 | `i_bCmdExecute` | `BOOL` | INPUT |  |
 
 #### Returns
-**BOOL;**
+**BOOL**
 </details>
 
 <details>

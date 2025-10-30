@@ -1,8 +1,6 @@
 
-
-<div style="display: flex; gap: 12px; margin-bottom: 18px; flex-wrap: wrap;">
-	<a href="GBL-library" style="background: #667eea; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">⬅️ Back to GBL Library</a>
-	<a href="POUs-GBL.md" style="background: #764ba2; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">POUs (GBL)</a>
+<div style="margin-bottom: 12px;">
+	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
 # FB_CM_MotorDol_Config (FUNCTION_BLOCK)
@@ -54,25 +52,25 @@ classDiagram
 
 ## Total Members Overview
 
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| FB_CM_MotorDol_Config | p_itfAlmFeedbackFwd | Property |  |
-| FB_CM_MotorDol_Config | p_itfAlmFeedbackRev | Property |  |
-| FB_CM_MotorDol_Config | p_itfAlmThermal | Property |  |
-| FB_CM_MotorDol_Config | p_itfFbForward | Property |  |
-| FB_CM_MotorDol_Config | p_itfFbReverse | Property |  |
-| FB_CM_MotorDol_Config | p_itfForward | Property |  |
-| FB_CM_MotorDol_Config | p_itfReverse | Property |  |
-| FB_CM_MotorDol_Config | p_itfStart | Property |  |
-| FB_CM_MotorDol_Config | p_itfThThermOk | Property |  |
-| FB_Base | m_Main | Method | Main method of the FB |
-| FB_CM_MotorDol_Base_Config | p_bCfgEnableReverse | Property |  |
-| FB_CM_MotorDol_Base_Config | p_tmCfgOutputStartDelay | Property |  |
-| FB_CM_MotorDol_Base_Config | p_tmCfgReversingDelay | Property |  |
-| FB_CM_MotorDol_Base_Config | p_tmCfgStartDelay | Property |  |
-| FB_CM_Base_Config | p_bCfgEnable | Property |  |
-| FB_CM_Base_Config | p_stCfgEventEntry | Property |  |
-| FB_Base | p_sInstancePath | Property |  |
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| p_itfAlmFeedbackFwd | Property |  | FB_CM_MotorDol_Config |  |
+| p_itfAlmFeedbackRev | Property |  | FB_CM_MotorDol_Config |  |
+| p_itfAlmThermal | Property |  | FB_CM_MotorDol_Config |  |
+| p_itfFbForward | Property |  | FB_CM_MotorDol_Config |  |
+| p_itfFbReverse | Property |  | FB_CM_MotorDol_Config |  |
+| p_itfForward | Property |  | FB_CM_MotorDol_Config |  |
+| p_itfReverse | Property |  | FB_CM_MotorDol_Config |  |
+| p_itfStart | Property |  | FB_CM_MotorDol_Config |  |
+| p_itfThThermOk | Property |  | FB_CM_MotorDol_Config |  |
+| m_Main | Method |  | FB_Base | Main method of the FB |
+| p_bCfgEnableReverse | Property |  | FB_CM_MotorDol_Base_Config |  |
+| p_tmCfgOutputStartDelay | Property |  | FB_CM_MotorDol_Base_Config |  |
+| p_tmCfgReversingDelay | Property |  | FB_CM_MotorDol_Base_Config |  |
+| p_tmCfgStartDelay | Property |  | FB_CM_MotorDol_Base_Config |  |
+| p_bCfgEnable | Property |  | FB_CM_Base_Config |  |
+| p_stCfgEventEntry | Property |  | FB_CM_Base_Config |  |
+| p_sInstancePath | Property |  | FB_Base |  |
 
 ## Relationships
 

@@ -1,8 +1,6 @@
 
-
-<div style="display: flex; gap: 12px; margin-bottom: 18px; flex-wrap: wrap;">
-	<a href="GBL-library" style="background: #667eea; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">⬅️ Back to GBL Library</a>
-	<a href="POUs-GBL.md" style="background: #764ba2; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">POUs (GBL)</a>
+<div style="margin-bottom: 12px;">
+	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
 # FB_DigitalOutput (FUNCTION_BLOCK)
@@ -43,14 +41,14 @@ classDiagram
 
 ## Total Members Overview
 
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| FB_DigitalOutput | m_ForceOff | Method | Turn force value off and reset the force value. Returns TRUE if forcing is not turned off. |
-| FB_DigitalOutput | m_ForceOn | Method | Turn force value on and set the value with i_bValue. Returns TRUE if forcing is turned on. |
-| FB_DigitalOutput | m_Main | Method | Main method of the FB |
-| FB_DigitalOutput | p_bValue | Property |  |
-| FB_DigitalOutput | p_itfConfig | Property |  |
-| FB_Base | p_sInstancePath | Property |  |
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| m_ForceOff | Method |  | FB_DigitalOutput | Turn force value off and reset the force value. Returns TRUE if forcing is not turned off. |
+| m_ForceOn | Method |  | FB_DigitalOutput | Turn force value on and set the value with i_bValue. Returns TRUE if forcing is turned on. |
+| m_Main | Method |  | FB_DigitalOutput | Main method of the FB |
+| p_bValue | Property |  | FB_DigitalOutput |  |
+| p_itfConfig | Property |  | FB_DigitalOutput |  |
+| p_sInstancePath | Property |  | FB_Base |  |
 
 ## Relationships
 

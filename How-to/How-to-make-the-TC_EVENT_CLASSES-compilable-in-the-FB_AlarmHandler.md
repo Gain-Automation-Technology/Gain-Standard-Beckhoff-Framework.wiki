@@ -23,5 +23,5 @@ At this tab select in the tree the NewEventClass. At Name type 'ecLocation'. Sav
 Thats it!!
 
 </div>
-
+---
 ---

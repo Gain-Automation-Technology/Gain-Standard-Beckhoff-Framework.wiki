@@ -1,8 +1,6 @@
 
-
-<div style="display: flex; gap: 12px; margin-bottom: 18px; flex-wrap: wrap;">
-	<a href="GBL-library" style="background: #667eea; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">⬅️ Back to GBL Library</a>
-	<a href="POUs-GBL.md" style="background: #764ba2; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">POUs (GBL)</a>
+<div style="margin-bottom: 12px;">
+	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
 # FB_DigitalInput (FUNCTION_BLOCK)
@@ -48,19 +46,19 @@ classDiagram
 
 ## Total Members Overview
 
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| FB_DigitalInput | m_Filter | Method | Filter the input value by shift, on-delay and off-delay times  Returns filtered value  NOTE: When the Shift time is set to, for example, 60s, then only the first osr and osf signal during the shift time is used.  The other osr and osf signals during the 60s are ignored! Loss of signals is possible! |
-| FB_DigitalInput | m_Main | Method | Main method of the FB |
-| FB_DigitalInput | m_Simulation | Method | Method to turn the simulation on and set simulation value with i_bValue. Returns TRUE if simulation is turned ON. |
-| FB_DigitalInput | p_bStaValue | Property |  |
-| FB_DigitalInput | p_bStaValueOsf | Property |  |
-| FB_DigitalInput | p_bStaValueOsr | Property |  |
-| FB_DigitalInput | p_bStaValueRaw | Property |  |
-| FB_DigitalInput | p_bStaValueRawOsf | Property |  |
-| FB_DigitalInput | p_bStaValueRawOsr | Property |  |
-| FB_DigitalInput | p_itfConfig | Property |  |
-| FB_Base | p_sInstancePath | Property |  |
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| m_Filter | Method |  | FB_DigitalInput | Filter the input value by shift, on-delay and off-delay times  Returns filtered value  NOTE: When the Shift time is set to, for example, 60s, then only the first osr and osf signal during the shift time is used.  The other osr and osf signals during the 60s are ignored! Loss of signals is possible! |
+| m_Main | Method |  | FB_DigitalInput | Main method of the FB |
+| m_Simulation | Method |  | FB_DigitalInput | Method to turn the simulation on and set simulation value with i_bValue. Returns TRUE if simulation is turned ON. |
+| p_bStaValue | Property |  | FB_DigitalInput |  |
+| p_bStaValueOsf | Property |  | FB_DigitalInput |  |
+| p_bStaValueOsr | Property |  | FB_DigitalInput |  |
+| p_bStaValueRaw | Property |  | FB_DigitalInput |  |
+| p_bStaValueRawOsf | Property |  | FB_DigitalInput |  |
+| p_bStaValueRawOsr | Property |  | FB_DigitalInput |  |
+| p_itfConfig | Property |  | FB_DigitalInput |  |
+| p_sInstancePath | Property |  | FB_Base |  |
 
 ## Relationships
 

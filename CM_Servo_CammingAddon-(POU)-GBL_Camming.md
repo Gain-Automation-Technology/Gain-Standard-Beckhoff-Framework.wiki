@@ -1,8 +1,6 @@
 
-
-<div style="display: flex; gap: 12px; margin-bottom: 18px; flex-wrap: wrap;">
-	<a href="GBL_Camming-library" style="background: #667eea; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">⬅️ Back to GBL_Camming Library</a>
-	<a href="POUs-GBL_Camming.md" style="background: #764ba2; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">POUs (GBL_Camming)</a>
+<div style="margin-bottom: 12px;">
+	<a href="GBL_Camming-library" style="text-decoration:none;">⬅️ Back to GBL_Camming Library</a>
 </div>
 
 # CM_Servo_CammingAddon (FUNCTION_BLOCK)
@@ -43,13 +41,13 @@ classDiagram
 
 ## Total Members Overview
 
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| CM_Servo_CammingAddon | FB_init | Method | Module initialization, set initial data, set interface connection to base CM. |
-| CM_Servo_CammingAddon | m_CamIn | Method | Activates a master-slave coupling (by a cam-table coupling). Uses the Beckhoff library function MC_CamIn_V2  Returns TRUE if cam-coupling was succesful |
-| CM_Servo_CammingAddon | m_CamScale | Method | Set new scale and/or offset for an active coupling by cam-table. Uses the Beckhoff library function MC_CamScaling_V2  Returns TRUE if scale adjustment was succesful |
-| CM_Servo_CammingAddon | m_Main | Method | Main method of the AddOn Control Module |
-| CM_Servo_CammingAddon | p_itfAxis | Property |  |
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| FB_init | Method | BOOL | CM_Servo_CammingAddon | Module initialization, set initial data, set interface connection to base CM. |
+| m_CamIn | Method |  | CM_Servo_CammingAddon | Activates a master-slave coupling (by a cam-table coupling). Uses the Beckhoff library function MC_CamIn_V2  Returns TRUE if cam-coupling was succesful |
+| m_CamScale | Method |  | CM_Servo_CammingAddon | Set new scale and/or offset for an active coupling by cam-table. Uses the Beckhoff library function MC_CamScaling_V2  Returns TRUE if scale adjustment was succesful |
+| m_Main | Method |  | CM_Servo_CammingAddon | Main method of the AddOn Control Module |
+| p_itfAxis | Property |  | CM_Servo_CammingAddon |  |
 
 ## Relationships
 

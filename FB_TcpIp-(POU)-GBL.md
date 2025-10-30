@@ -1,8 +1,6 @@
 
-
-<div style="display: flex; gap: 12px; margin-bottom: 18px; flex-wrap: wrap;">
-	<a href="GBL-library" style="background: #667eea; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">⬅️ Back to GBL Library</a>
-	<a href="POUs-GBL.md" style="background: #764ba2; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">POUs (GBL)</a>
+<div style="margin-bottom: 12px;">
+	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
 # FB_TcpIp (FUNCTION_BLOCK)
@@ -48,14 +46,14 @@ classDiagram
 
 ## Total Members Overview
 
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| FB_TcpIp | m_AcknowledgeNewDataInBuffer | Method | This method resets the &#39;new data in buffer&#39; flag. The method should be called each time the buffer is evaluated since then the the &#39;new data in buffer&#39; flag can be used to know when the buffer should again be re-evaluated. Returns TRUE when acknowledged that the method completed succesfully. |
-| FB_TcpIp | m_Main | Method | Main method of the FB |
-| FB_TcpIp | m_Send | Method | This method is used to send a message. When it returns true the sending of the message is initiated. Actual sending and delivering can take longer. If a delivery acknowledgment is required, set input &#39;i_bRequireAcknowledgement&#39; to TRUE and query the acknowledgement using method &#39;m_SendAcknowledgeReceived&#39;. The acknowledgment must be queried until detected or else the acknowledgement flag will not be reset. 	 If the method returns false, another sending request is in progress. This method must must be called until it returns true. Then the sending of this message is initiated. |
-| FB_TcpIp | m_SendAcknowledgeReceived | Method | This method queries if an acknowledgement of the send message is already received. If so, this acknowledgement flag is automatically reset and this method returns TRUE. Note, for the acknowledgement flag to be set, the send command must be initiated with the parameter &#39;i_bRequireAcknowledgement&#39; set to TRUE. |
-| FB_TcpIp | m_SendReset | Method | This method resets the send sequencer. Typically call THIS METHOD in e.g. &#39;starting_auto&#39; TO ensure a clean start. Method returns TRUE when the send sequencer is reset. |
-| FB_Base | p_sInstancePath | Property |  |
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| m_AcknowledgeNewDataInBuffer | Method |  | FB_TcpIp | This method resets the &#39;new data in buffer&#39; flag. The method should be called each time the buffer is evaluated since then the the &#39;new data in buffer&#39; flag can be used to know when the buffer should again be re-evaluated. Returns TRUE when acknowledged that the method completed succesfully. |
+| m_Main | Method |  | FB_TcpIp | Main method of the FB |
+| m_Send | Method |  | FB_TcpIp | This method is used to send a message. When it returns true the sending of the message is initiated. Actual sending and delivering can take longer. If a delivery acknowledgment is required, set input &#39;i_bRequireAcknowledgement&#39; to TRUE and query the acknowledgement using method &#39;m_SendAcknowledgeReceived&#39;. The acknowledgment must be queried until detected or else the acknowledgement flag will not be reset. 	 If the method returns false, another sending request is in progress. This method must must be called until it returns true. Then the sending of this message is initiated. |
+| m_SendAcknowledgeReceived | Method |  | FB_TcpIp | This method queries if an acknowledgement of the send message is already received. If so, this acknowledgement flag is automatically reset and this method returns TRUE. Note, for the acknowledgement flag to be set, the send command must be initiated with the parameter &#39;i_bRequireAcknowledgement&#39; set to TRUE. |
+| m_SendReset | Method |  | FB_TcpIp | This method resets the send sequencer. Typically call THIS METHOD in e.g. &#39;starting_auto&#39; TO ensure a clean start. Method returns TRUE when the send sequencer is reset. |
+| p_sInstancePath | Property |  | FB_Base |  |
 
 ## Relationships
 

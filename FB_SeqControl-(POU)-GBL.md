@@ -1,8 +1,6 @@
 
-
-<div style="display: flex; gap: 12px; margin-bottom: 18px; flex-wrap: wrap;">
-	<a href="GBL-library" style="background: #667eea; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">⬅️ Back to GBL Library</a>
-	<a href="POUs-GBL.md" style="background: #764ba2; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">POUs (GBL)</a>
+<div style="margin-bottom: 12px;">
+	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
 # FB_SeqControl (FUNCTION_BLOCK)
@@ -52,20 +50,20 @@ classDiagram
 
 ## Total Members Overview
 
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| FB_SeqControl | m_getResult | Method | Update the sequencer and get an interface to the sequencer Call this method after te CASE structure The interface can be uses as result of a procedure call |
-| FB_SeqControl | m_Main | Method | Main method of the FB. |
-| FB_SeqControl | m_ReqStep | Method | Method for changing actual step to requested step. |
-| FB_SeqControl | m_Update | Method | Update the logger Call this method after te CASE structure |
-| FB_SeqControl | p_bStaEntry | Property |  |
-| FB_SeqControl | p_bStaError | Property |  |
-| FB_SeqControl | p_bStaReady | Property |  |
-| FB_SeqControl | p_nActStep | Property |  |
-| FB_SeqControl | p_rstaHistory | Property |  |
-| FB_SeqControl | p_sActStep | Property |  |
-| FB_SeqControl | p_tmStepTime | Property |  |
-| FB_Base | p_sInstancePath | Property |  |
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| m_getResult | Method | ITF_FB_SeqControl | FB_SeqControl | Update the sequencer and get an interface to the sequencer Call this method after te CASE structure The interface can be uses as result of a procedure call |
+| m_Main | Method |  | FB_SeqControl | Main method of the FB. |
+| m_ReqStep | Method |  | FB_SeqControl | Method for changing actual step to requested step. |
+| m_Update | Method |  | FB_SeqControl | Update the logger Call this method after te CASE structure |
+| p_bStaEntry | Property |  | FB_SeqControl |  |
+| p_bStaError | Property |  | FB_SeqControl |  |
+| p_bStaReady | Property |  | FB_SeqControl |  |
+| p_nActStep | Property |  | FB_SeqControl |  |
+| p_rstaHistory | Property |  | FB_SeqControl |  |
+| p_sActStep | Property |  | FB_SeqControl |  |
+| p_tmStepTime | Property |  | FB_SeqControl |  |
+| p_sInstancePath | Property |  | FB_Base |  |
 
 ## Relationships
 

@@ -1,8 +1,6 @@
 
-
-<div style="display: flex; gap: 12px; margin-bottom: 18px; flex-wrap: wrap;">
-	<a href="GBL-library" style="background: #667eea; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">⬅️ Back to GBL Library</a>
-	<a href="POUs-GBL.md" style="background: #764ba2; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">POUs (GBL)</a>
+<div style="margin-bottom: 12px;">
+	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
 # FB_AnalogInput (FUNCTION_BLOCK)
@@ -47,18 +45,18 @@ classDiagram
 
 ## Total Members Overview
 
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| FB_AnalogInput | m_Filter | Method | Filter the scaled value by as filtertime |
-| FB_AnalogInput | m_Main | Method | Main method of the FB |
-| FB_AnalogInput | m_Simulation | Method | Method to turn the simulation on and set simulation value with i_fValue. |
-| FB_AnalogInput | p_bStaError | Property |  |
-| FB_AnalogInput | p_bStaOverrange | Property |  |
-| FB_AnalogInput | p_bStaUnderrange | Property |  |
-| FB_AnalogInput | p_fStaValue | Property |  |
-| FB_AnalogInput | p_fStaValueRaw | Property |  |
-| FB_AnalogInput | p_itfConfig | Property |  |
-| FB_Base | p_sInstancePath | Property |  |
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| m_Filter | Method | LREAL // Filtered value used at q_fStaValue and p_fStaValue | FB_AnalogInput | Filter the scaled value by as filtertime |
+| m_Main | Method |  | FB_AnalogInput | Main method of the FB |
+| m_Simulation | Method | BOOL | FB_AnalogInput | Method to turn the simulation on and set simulation value with i_fValue. |
+| p_bStaError | Property |  | FB_AnalogInput |  |
+| p_bStaOverrange | Property |  | FB_AnalogInput |  |
+| p_bStaUnderrange | Property |  | FB_AnalogInput |  |
+| p_fStaValue | Property |  | FB_AnalogInput |  |
+| p_fStaValueRaw | Property |  | FB_AnalogInput |  |
+| p_itfConfig | Property |  | FB_AnalogInput |  |
+| p_sInstancePath | Property |  | FB_Base |  |
 
 ## Relationships
 

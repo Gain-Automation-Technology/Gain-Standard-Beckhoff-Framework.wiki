@@ -1,8 +1,6 @@
 
-
-<div style="display: flex; gap: 12px; margin-bottom: 18px; flex-wrap: wrap;">
-	<a href="GBL-library" style="background: #667eea; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">⬅️ Back to GBL Library</a>
-	<a href="POUs-GBL.md" style="background: #764ba2; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">POUs (GBL)</a>
+<div style="margin-bottom: 12px;">
+	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
 # FB_AlarmCollector (FUNCTION_BLOCK)
@@ -56,21 +54,21 @@ classDiagram
 
 ## Total Members Overview
 
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| FB_AlarmCollector | m_AddAlarmCollector | Method | Method to assign a child alarm collector to the list of child alarm collectors at the alarm collector |
-| FB_AlarmCollector | m_AddAlarmHandler | Method | Method to assign an alarm handler to the list of alarm handlers at the alarm collector |
-| FB_AlarmCollector | m_CmdClear | Method | Methode to clear all the raised alarms |
-| FB_AlarmCollector | m_GetActiveAlarms | Method | Get all alarms with a higher or same severity level as i_eMinSeverity |
-| FB_AlarmCollector | m_GetCfgEventEntries | Method | Get cfg event entries |
-| FB_AlarmCollector | m_Main | Method | Main method of the Alarm collector |
-| FB_AlarmCollector | p_bStaDisabled | Property |  |
-| FB_AlarmCollector | p_bStaRaised | Property |  |
-| FB_AlarmCollector | p_eAlarmState | Property |  |
-| FB_AlarmCollector | p_nStaNrOfAlarmHandlers | Property |  |
-| FB_AlarmCollector | p_raitfAlarmHandlers | Property |  |
-| FB_AlarmCollector | p_stCfgEventEntry | Property |  |
-| FB_Base | p_sInstancePath | Property |  |
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| m_AddAlarmCollector | Method | BOOL | FB_AlarmCollector | Method to assign a child alarm collector to the list of child alarm collectors at the alarm collector |
+| m_AddAlarmHandler | Method | BOOL | FB_AlarmCollector | Method to assign an alarm handler to the list of alarm handlers at the alarm collector |
+| m_CmdClear | Method |  | FB_AlarmCollector | Methode to clear all the raised alarms |
+| m_GetActiveAlarms | Method | UINT | FB_AlarmCollector | Get all alarms with a higher or same severity level as i_eMinSeverity |
+| m_GetCfgEventEntries | Method | ARRAY[1..10] OF TcEventEntry | FB_AlarmCollector | Get cfg event entries |
+| m_Main | Method |  | FB_AlarmCollector | Main method of the Alarm collector |
+| p_bStaDisabled | Property |  | FB_AlarmCollector |  |
+| p_bStaRaised | Property |  | FB_AlarmCollector |  |
+| p_eAlarmState | Property |  | FB_AlarmCollector |  |
+| p_nStaNrOfAlarmHandlers | Property |  | FB_AlarmCollector |  |
+| p_raitfAlarmHandlers | Property |  | FB_AlarmCollector |  |
+| p_stCfgEventEntry | Property |  | FB_AlarmCollector |  |
+| p_sInstancePath | Property |  | FB_Base |  |
 
 ## Relationships
 

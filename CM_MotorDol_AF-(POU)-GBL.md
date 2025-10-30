@@ -1,8 +1,6 @@
 
-
-<div style="display: flex; gap: 12px; margin-bottom: 18px; flex-wrap: wrap;">
-	<a href="GBL-library" style="background: #667eea; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">⬅️ Back to GBL Library</a>
-	<a href="POUs-GBL.md" style="background: #764ba2; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">POUs (GBL)</a>
+<div style="margin-bottom: 12px;">
+	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
 # CM_MotorDol_AF (FUNCTION_BLOCK)
@@ -63,31 +61,31 @@ classDiagram
 
 ## Total Members Overview
 
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| CM_MotorDol_AF | m_Main | Method | Main method of the Control Module |
-| CM_MotorDol_AF | m_MoveToPosition | Method | Move the motor to a specific position  Returns TRUE if motor is in requested position |
-| CM_MotorDol_AF | m_SetPosition | Method | Set the actual position of the motor. Formula: fOffset = Actual hardware position - i_fActPosition  Returns TRUE if offset is written to the configuration struct. |
-| CM_MotorDol_AF | m_Stop | Method | Stop the motor. Returns TRUE if motor has stopped. |
-| CM_MotorDol_AF | p_bStaInPosition | Property |  |
-| CM_MotorDol_AF | p_fStaPosition | Property |  |
-| CM_MotorDol_AF | p_rstConfigAF | Property |  |
-| CM_MotorDol_Base | m_StartFwd | Method | Start moving the motor forward. Returns TRUE when motor is running forward |
-| CM_MotorDol_Base | m_StartRev | Method | Start moving the motor in reverse Returns TRUE if motor is running in reverse |
-| FB_CM_Base | m_AddHmi | Method | Method to add HMI. Returns TRUE if HMI is added. |
-| CM_MotorDol | p_itfAlarms | Property |  |
-| CM_MotorDol | p_itfConfig | Property |  |
-| CM_MotorDol | p_itfHardware | Property |  |
-| CM_MotorDol | p_itfStatistics | Property |  |
-| CM_MotorDol_Base | p_bStaReady | Property |  |
-| CM_MotorDol_Base | p_bStaRunningFwd | Property |  |
-| CM_MotorDol_Base | p_bStaRunningRev | Property |  |
-| CM_MotorDol_Base | p_bStaStandstill | Property |  |
-| FB_CM_Base | p_bAlwManualCtrl | Property |  |
-| FB_CM_Base | p_bStaEnable | Property |  |
-| FB_CM_Base | p_eAlarmState | Property |  |
-| FB_CM_Base | p_itfAlarmCollector | Property |  |
-| FB_Base | p_sInstancePath | Property |  |
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| m_Main | Method |  | CM_MotorDol_AF | Main method of the Control Module |
+| m_MoveToPosition | Method |  | CM_MotorDol_AF | Move the motor to a specific position  Returns TRUE if motor is in requested position |
+| m_SetPosition | Method |  | CM_MotorDol_AF | Set the actual position of the motor. Formula: fOffset = Actual hardware position - i_fActPosition  Returns TRUE if offset is written to the configuration struct. |
+| m_Stop | Method |  | CM_MotorDol_AF | Stop the motor. Returns TRUE if motor has stopped. |
+| p_bStaInPosition | Property |  | CM_MotorDol_AF |  |
+| p_fStaPosition | Property |  | CM_MotorDol_AF |  |
+| p_rstConfigAF | Property |  | CM_MotorDol_AF |  |
+| m_StartFwd | Method |  | CM_MotorDol_Base | Start moving the motor forward. Returns TRUE when motor is running forward |
+| m_StartRev | Method |  | CM_MotorDol_Base | Start moving the motor in reverse Returns TRUE if motor is running in reverse |
+| m_AddHmi | Method | ITF_Hmi_Base | FB_CM_Base | Method to add HMI. Returns TRUE if HMI is added. |
+| p_itfAlarms | Property |  | CM_MotorDol |  |
+| p_itfConfig | Property |  | CM_MotorDol |  |
+| p_itfHardware | Property |  | CM_MotorDol |  |
+| p_itfStatistics | Property |  | CM_MotorDol |  |
+| p_bStaReady | Property |  | CM_MotorDol_Base |  |
+| p_bStaRunningFwd | Property |  | CM_MotorDol_Base |  |
+| p_bStaRunningRev | Property |  | CM_MotorDol_Base |  |
+| p_bStaStandstill | Property |  | CM_MotorDol_Base |  |
+| p_bAlwManualCtrl | Property |  | FB_CM_Base |  |
+| p_bStaEnable | Property |  | FB_CM_Base |  |
+| p_eAlarmState | Property |  | FB_CM_Base |  |
+| p_itfAlarmCollector | Property |  | FB_CM_Base |  |
+| p_sInstancePath | Property |  | FB_Base |  |
 
 ## Relationships
 
@@ -158,7 +156,7 @@ Start moving the motor in reverse
 Returns TRUE if motor is running in reverse
 </details>
 <details>
-<summary><strong>m_AddHmi <em>(inherited from FB_CM_Base)</em></strong></summary>
+<summary><strong>m_AddHmi <em>(inherited from FB_CM_Base)</em></strong> → ITF_Hmi_Base</summary>
 
 Method to add HMI.
 Returns TRUE if HMI is added.
@@ -167,4 +165,6 @@ Returns TRUE if HMI is added.
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_itfHmi` | `ITF_Hmi_Base` | INPUT |  |
+#### Returns
+**ITF_Hmi_Base**
 </details>

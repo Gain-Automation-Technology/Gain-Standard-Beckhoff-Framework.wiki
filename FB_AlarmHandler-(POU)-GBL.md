@@ -1,8 +1,6 @@
 
-
-<div style="display: flex; gap: 12px; margin-bottom: 18px; flex-wrap: wrap;">
-	<a href="GBL-library" style="background: #667eea; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">⬅️ Back to GBL Library</a>
-	<a href="POUs-GBL.md" style="background: #764ba2; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">POUs (GBL)</a>
+<div style="margin-bottom: 12px;">
+	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
 # FB_AlarmHandler (FUNCTION_BLOCK)
@@ -56,24 +54,24 @@ classDiagram
 
 ## Total Members Overview
 
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| FB_AlarmHandler | m_AddExtension | Method | Add a extension to the alarm handler Returns TRUE when extension is added or is already added Returns FALSE when extension buffer is full |
-| FB_AlarmHandler | m_CmdClear | Method | Methode to reset the alarm |
-| FB_AlarmHandler | m_CmdRaise | Method | Methode to set the alarm with optional message texts, with adjustable delay time |
-| FB_AlarmHandler | m_Main | Method | Main method of the Alarm handler |
-| FB_AlarmHandler | m_Update | Method | Set value |
-| FB_AlarmHandler | p_bStaClearable | Property |  |
-| FB_AlarmHandler | p_bStaEnabled | Property |  |
-| FB_AlarmHandler | p_bStaRaised | Property |  |
-| FB_AlarmHandler | p_eAlarmState | Property |  |
-| FB_AlarmHandler | p_itfAlarmCollector | Property |  |
-| FB_AlarmHandler | p_itfConfig | Property |  |
-| FB_AlarmHandler | p_sEventText | Property |  |
-| FB_AlarmHandler | p_stIpSourceInfo | Property |  |
-| FB_AlarmHandler | p_tmTimeCleared | Property |  |
-| FB_AlarmHandler | p_tmTimeRaised | Property |  |
-| FB_Base | p_sInstancePath | Property |  |
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| m_AddExtension | Method | BOOL | FB_AlarmHandler | Add a extension to the alarm handler Returns TRUE when extension is added or is already added Returns FALSE when extension buffer is full |
+| m_CmdClear | Method |  | FB_AlarmHandler | Methode to reset the alarm |
+| m_CmdRaise | Method |  | FB_AlarmHandler | Methode to set the alarm with optional message texts, with adjustable delay time |
+| m_Main | Method |  | FB_AlarmHandler | Main method of the Alarm handler |
+| m_Update | Method |  | FB_AlarmHandler | Set value |
+| p_bStaClearable | Property |  | FB_AlarmHandler |  |
+| p_bStaEnabled | Property |  | FB_AlarmHandler |  |
+| p_bStaRaised | Property |  | FB_AlarmHandler |  |
+| p_eAlarmState | Property |  | FB_AlarmHandler |  |
+| p_itfAlarmCollector | Property |  | FB_AlarmHandler |  |
+| p_itfConfig | Property |  | FB_AlarmHandler |  |
+| p_sEventText | Property |  | FB_AlarmHandler |  |
+| p_stIpSourceInfo | Property |  | FB_AlarmHandler |  |
+| p_tmTimeCleared | Property |  | FB_AlarmHandler |  |
+| p_tmTimeRaised | Property |  | FB_AlarmHandler |  |
+| p_sInstancePath | Property |  | FB_Base |  |
 
 ## Relationships
 

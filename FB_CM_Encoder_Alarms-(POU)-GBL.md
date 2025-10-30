@@ -1,8 +1,6 @@
 
-
-<div style="display: flex; gap: 12px; margin-bottom: 18px; flex-wrap: wrap;">
-	<a href="GBL-library" style="background: #667eea; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">⬅️ Back to GBL Library</a>
-	<a href="POUs-GBL.md" style="background: #764ba2; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">POUs (GBL)</a>
+<div style="margin-bottom: 12px;">
+	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
 # FB_CM_Encoder_Alarms (FUNCTION_BLOCK)
@@ -42,13 +40,13 @@ classDiagram
 
 ## Total Members Overview
 
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| FB_Base | m_Main | Method | Main method of the FB |
-| FB_CM_Encoder_Base_Alarms | p_itfAlmAxis | Property |  |
-| FB_CM_Encoder_Base_Alarms | p_itfAlmServoCommand | Property |  |
-| FB_CM_Encoder_Base_Alarms | p_itfAlmWriteEncoderOffset | Property |  |
-| FB_Base | p_sInstancePath | Property |  |
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| m_Main | Method |  | FB_Base | Main method of the FB |
+| p_itfAlmAxis | Property |  | FB_CM_Encoder_Base_Alarms |  |
+| p_itfAlmServoCommand | Property |  | FB_CM_Encoder_Base_Alarms |  |
+| p_itfAlmWriteEncoderOffset | Property |  | FB_CM_Encoder_Base_Alarms |  |
+| p_sInstancePath | Property |  | FB_Base |  |
 
 ## Relationships
 

@@ -1,8 +1,6 @@
 
-
-<div style="display: flex; gap: 12px; margin-bottom: 18px; flex-wrap: wrap;">
-	<a href="GBL-library" style="background: #667eea; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">⬅️ Back to GBL Library</a>
-	<a href="POUs-GBL.md" style="background: #764ba2; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">POUs (GBL)</a>
+<div style="margin-bottom: 12px;">
+	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
 # FB_PackML (FUNCTION_BLOCK)
@@ -90,40 +88,40 @@ classDiagram
 
 ## Total Members Overview
 
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| FB_PackML | m_AddChild | Method | Add child |
-| FB_PackML | m_Main | Method | PackML control and handling. Handles - External commands - mode requests,  - state control,  - alarm actions to PackML commands - and PackML commands of the child EMs |
-| FB_PackML | m_ReqAbort | Method | Method to request abort state. Returns TRUE if actual state is Aborting or Aborted. |
-| FB_PackML | m_ReqClear | Method | Method to request clear state. Returns TRUE if actual state is NOT Aborting and NOT Aborted. |
-| FB_PackML | m_ReqComplete | Method | Method to request complete state. Returns TRUE if actual state is Completing or Completed. |
-| FB_PackML | m_ReqHold | Method | Method to request hold state. Returns TRUE if actual state is Holding or Held. |
-| FB_PackML | m_ReqMode | Method | Method to request a PackML mode. Returns TRUE if actual mode is equal to requested mode. |
-| FB_PackML | m_ReqReset | Method | Method to request reset state. Returns TRUE if actual state is Resetting or IDLE. |
-| FB_PackML | m_ReqStart | Method | Method to request execute state. Returns TRUE if actual state is Starting or Execute. |
-| FB_PackML | m_ReqStop | Method | Method to request stop state from the modules logic. Returns TRUE if actual state is Stopping or Stopped. |
-| FB_PackML | m_ReqSuspend | Method | Method to request suspend state. Returns TRUE if actual state is Suspending or Suspended. |
-| FB_PackML | m_ReqUnhold | Method | Method to request unhold state. Returns TRUE if actual state is NOT Holding and NOT Held. |
-| FB_PackML | m_ReqUnsuspend | Method | Method to request unsuspend state. Returns TRUE if actual state is NOT Suspending and NOT Suspended. |
-| FB_PackML | m_SetChildCommand | Method | Set child command |
-| FB_PackML | m_UpdateStatus | Method | PackML status for an EM or unit.  Gets the PackML status of the child EMs |
-| FB_PackML | p_bAlwStateChange | Property |  |
-| FB_PackML | p_bCfgEnable | Property |  |
-| FB_PackML | p_bStaEnabled | Property |  |
-| FB_PackML | p_bStateComplete | Property |  |
-| FB_PackML | p_bStateEntry | Property |  |
-| FB_PackML | p_bSubStateEntry | Property |  |
-| FB_PackML | p_eActCntrlCmd | Property |  |
-| FB_PackML | p_eActMode | Property |  |
-| FB_PackML | p_eActReqMode | Property |  |
-| FB_PackML | p_eActReqState | Property |  |
-| FB_PackML | p_eActState | Property |  |
-| FB_PackML | p_eReqMode | Property |  |
-| FB_PackML | p_itfStatusManager | Property |  |
-| FB_PackML | p_nActReqSubState | Property |  |
-| FB_PackML | p_nActSubState | Property |  |
-| FB_PackML | p_tmStateTime | Property |  |
-| FB_Base | p_sInstancePath | Property |  |
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| m_AddChild | Method | BOOL | FB_PackML | Add child |
+| m_Main | Method |  | FB_PackML | PackML control and handling. Handles - External commands - mode requests,  - state control,  - alarm actions to PackML commands - and PackML commands of the child EMs |
+| m_ReqAbort | Method |  | FB_PackML | Method to request abort state. Returns TRUE if actual state is Aborting or Aborted. |
+| m_ReqClear | Method |  | FB_PackML | Method to request clear state. Returns TRUE if actual state is NOT Aborting and NOT Aborted. |
+| m_ReqComplete | Method |  | FB_PackML | Method to request complete state. Returns TRUE if actual state is Completing or Completed. |
+| m_ReqHold | Method |  | FB_PackML | Method to request hold state. Returns TRUE if actual state is Holding or Held. |
+| m_ReqMode | Method |  | FB_PackML | Method to request a PackML mode. Returns TRUE if actual mode is equal to requested mode. |
+| m_ReqReset | Method |  | FB_PackML | Method to request reset state. Returns TRUE if actual state is Resetting or IDLE. |
+| m_ReqStart | Method |  | FB_PackML | Method to request execute state. Returns TRUE if actual state is Starting or Execute. |
+| m_ReqStop | Method |  | FB_PackML | Method to request stop state from the modules logic. Returns TRUE if actual state is Stopping or Stopped. |
+| m_ReqSuspend | Method |  | FB_PackML | Method to request suspend state. Returns TRUE if actual state is Suspending or Suspended. |
+| m_ReqUnhold | Method |  | FB_PackML | Method to request unhold state. Returns TRUE if actual state is NOT Holding and NOT Held. |
+| m_ReqUnsuspend | Method |  | FB_PackML | Method to request unsuspend state. Returns TRUE if actual state is NOT Suspending and NOT Suspended. |
+| m_SetChildCommand | Method | BOOL | FB_PackML | Set child command |
+| m_UpdateStatus | Method |  | FB_PackML | PackML status for an EM or unit.  Gets the PackML status of the child EMs |
+| p_bAlwStateChange | Property |  | FB_PackML |  |
+| p_bCfgEnable | Property |  | FB_PackML |  |
+| p_bStaEnabled | Property |  | FB_PackML |  |
+| p_bStateComplete | Property |  | FB_PackML |  |
+| p_bStateEntry | Property |  | FB_PackML |  |
+| p_bSubStateEntry | Property |  | FB_PackML |  |
+| p_eActCntrlCmd | Property |  | FB_PackML |  |
+| p_eActMode | Property |  | FB_PackML |  |
+| p_eActReqMode | Property |  | FB_PackML |  |
+| p_eActReqState | Property |  | FB_PackML |  |
+| p_eActState | Property |  | FB_PackML |  |
+| p_eReqMode | Property |  | FB_PackML |  |
+| p_itfStatusManager | Property |  | FB_PackML |  |
+| p_nActReqSubState | Property |  | FB_PackML |  |
+| p_nActSubState | Property |  | FB_PackML |  |
+| p_tmStateTime | Property |  | FB_PackML |  |
+| p_sInstancePath | Property |  | FB_Base |  |
 
 ## Relationships
 

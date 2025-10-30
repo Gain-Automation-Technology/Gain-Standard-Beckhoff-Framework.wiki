@@ -1,8 +1,6 @@
 
-
-<div style="display: flex; gap: 12px; margin-bottom: 18px; flex-wrap: wrap;">
-	<a href="GBL-library" style="background: #667eea; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">⬅️ Back to GBL Library</a>
-	<a href="POUs-GBL.md" style="background: #764ba2; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">POUs (GBL)</a>
+<div style="margin-bottom: 12px;">
+	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
 # FB_LoggerToFile (FUNCTION_BLOCK)
@@ -56,27 +54,27 @@ classDiagram
 
 ## Total Members Overview
 
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| FB_LoggerToFile | FB_Init | Method | FB_Init is always available implicitly and it is used primarily for initialization. The return value is not evaluated. For a specific influence, you can also declare the methods explicitly and provide additional code there with the standard initialization code. You can evaluate the return value. |
-| FB_LoggerToFile | m_AddParam | Method | Method to add parameters to logger. Takes parameters name and value as input. Returns TRUE when parameters is added. |
-| FB_LoggerToFile | m_Finish | Method | Method to write the log string containing the header and possible parameters.  Takes the severity as input. Returns TRUE if string is written to DB. |
-| FB_LoggerToFile | m_InitLog | Method | Method to add the header to the logger. Takes as input the instance name, the method name, function name and a description. |
-| FB_LoggerToFile | m_Main | Method | Main method of the FB |
-| FB_LoggerToFile | p_bCfgAddColumn_Instance | Property |  |
-| FB_LoggerToFile | p_bCfgAddColumn_Position | Property |  |
-| FB_LoggerToFile | p_bCfgAddColumn_PouName | Property |  |
-| FB_LoggerToFile | p_eCfgFileInterval | Property |  |
-| FB_LoggerToFile | p_eSeverityLevel | Property |  |
-| FB_LoggerToFile | p_nCfgFileLifeTime | Property |  |
-| FB_LoggerToFile | p_nCfgMaxBufferFlushIntervalMs | Property |  |
-| FB_LoggerToFile | p_nIsErrorCode | Property |  |
-| FB_LoggerToFile | p_rasCfgHeaderParamNames | Property |  |
-| FB_LoggerToFile | p_sCfgDirectory | Property |  |
-| FB_LoggerToFile | p_sCfgFileExtension | Property |  |
-| FB_LoggerToFile | p_sCfgFileName | Property |  |
-| FB_LoggerToFile | p_sCfgSeperationChars | Property |  |
-| FB_Base | p_sInstancePath | Property |  |
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| FB_Init | Method | BOOL | FB_LoggerToFile | FB_Init is always available implicitly and it is used primarily for initialization. The return value is not evaluated. For a specific influence, you can also declare the methods explicitly and provide additional code there with the standard initialization code. You can evaluate the return value. |
+| m_AddParam | Method |  | FB_LoggerToFile | Method to add parameters to logger. Takes parameters name and value as input. Returns TRUE when parameters is added. |
+| m_Finish | Method |  | FB_LoggerToFile | Method to write the log string containing the header and possible parameters.  Takes the severity as input. Returns TRUE if string is written to DB. |
+| m_InitLog | Method |  | FB_LoggerToFile | Method to add the header to the logger. Takes as input the instance name, the method name, function name and a description. |
+| m_Main | Method |  | FB_LoggerToFile | Main method of the FB |
+| p_bCfgAddColumn_Instance | Property |  | FB_LoggerToFile |  |
+| p_bCfgAddColumn_Position | Property |  | FB_LoggerToFile |  |
+| p_bCfgAddColumn_PouName | Property |  | FB_LoggerToFile |  |
+| p_eCfgFileInterval | Property |  | FB_LoggerToFile |  |
+| p_eSeverityLevel | Property |  | FB_LoggerToFile |  |
+| p_nCfgFileLifeTime | Property |  | FB_LoggerToFile |  |
+| p_nCfgMaxBufferFlushIntervalMs | Property |  | FB_LoggerToFile |  |
+| p_nIsErrorCode | Property |  | FB_LoggerToFile |  |
+| p_rasCfgHeaderParamNames | Property |  | FB_LoggerToFile |  |
+| p_sCfgDirectory | Property |  | FB_LoggerToFile |  |
+| p_sCfgFileExtension | Property |  | FB_LoggerToFile |  |
+| p_sCfgFileName | Property |  | FB_LoggerToFile |  |
+| p_sCfgSeperationChars | Property |  | FB_LoggerToFile |  |
+| p_sInstancePath | Property |  | FB_Base |  |
 
 ## Relationships
 

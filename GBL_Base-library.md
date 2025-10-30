@@ -1,5 +1,4 @@
 
-
 <div style="margin-bottom: 12px;">
 	<a href="PLC-Library-documentation" style="text-decoration:none;">⬅️ Back to PLC Library documentation</a>
 </div>
@@ -8,12 +7,8 @@
 
 **Version:** 1.4.1.0
 
-	<a href="Data-Types-GBL_Base.md" style="background: #764ba2; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">Data Types (GBL_Base)</a>
 
-		<a href="GVLs-Other-GBL_Base.md" style="background: #28a745; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">Other</a>
-
-<a href="Interfaces.md#GBL_Base" style="background: #17a2b8; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">Interfaces (GBL_Base)</a>
-</div>
+---
 
 ## � Dependencies
 

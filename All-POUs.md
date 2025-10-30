@@ -1,6 +1,7 @@
 # All POUs
 
 ## GBL
+### Function Blocks
 - [AMSNETID_TO_T_AmsNetID](AMSNETID_TO_T_AmsNetID-(POU)-GBL)
 - [CM_Encoder](CM_Encoder-(POU)-GBL)
 - [CM_Encoder_Base](CM_Encoder_Base-(POU)-GBL)
@@ -147,9 +148,11 @@
 - [F_tmTaskCycleTimeLong](F_tmTaskCycleTimeLong-(POU)-GBL)
 
 ## GBL_Base
+### Function Blocks
 - [FB_LicenseManager](FB_LicenseManager-(POU)-GBL_Base)
 
 ## GBL_HMI
+### Function Blocks
 - [FB_HMI_MachineControlsManager_StartStopMode](FB_HMI_MachineControlsManager_StartStopMode-(POU)-GBL_HMI)
 - [FB_HmiButton](FB_HmiButton-(POU)-GBL_HMI)
 - [FB_HmiLed](FB_HmiLed-(POU)-GBL_HMI)
@@ -159,9 +162,11 @@
 - [HMI_CM_Valve](HMI_CM_Valve-(POU)-GBL_HMI)
 
 ## GBL_FlyingSaw
+### Function Blocks
 - [CM_Servo_FlyingSawAddon](CM_Servo_FlyingSawAddon-(POU)-GBL_FlyingSaw)
 
 ## GBL_Camming
+### Function Blocks
 - [CM_Servo_CammingAddon](CM_Servo_CammingAddon-(POU)-GBL_Camming)
 - [FB_CalcMasterPosFromCamTable](FB_CalcMasterPosFromCamTable-(POU)-GBL_Camming)
 - [FB_CamTableCalcMasterPosition](FB_CamTableCalcMasterPosition-(POU)-GBL_Camming)

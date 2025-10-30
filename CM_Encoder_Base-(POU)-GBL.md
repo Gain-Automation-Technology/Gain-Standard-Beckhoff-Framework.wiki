@@ -1,8 +1,6 @@
 
-
-<div style="display: flex; gap: 12px; margin-bottom: 18px; flex-wrap: wrap;">
-	<a href="GBL-library" style="background: #667eea; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">⬅️ Back to GBL Library</a>
-	<a href="POUs-GBL.md" style="background: #764ba2; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">POUs (GBL)</a>
+<div style="margin-bottom: 12px;">
+	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
 # CM_Encoder_Base (FUNCTION_BLOCK)
@@ -72,43 +70,43 @@ classDiagram
 
 ## Total Members Overview
 
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| CM_Encoder_Base | m_AddAddOn | Method | Add AddOn (I_CM_ServoAddOn) |
-| CM_Encoder_Base | m_CalculateBiasOffset | Method | Calibrate the axis  Returns TRUE when calculation is ready. |
-| CM_Encoder_Base | m_FastTask | Method | Call all the fast task function blocks inside this method.  Returns TRUE when method is called |
-| CM_Encoder_Base | m_Main | Method | Main method of the Control Module |
-| CM_Encoder_Base | m_NCReadParam | Method | Reads the parameter indicated by the parameter number. Uses the Beckhoff library function MC_ReadParameter Returns TRUE when parameter is read. |
-| CM_Encoder_Base | m_NCWriteBoolParam | Method | Writes the value given as input to the BOOL-parameter indicated by the parameter number. Uses the Beckhoff library function MC_WriteBoolParameter Returns TRUE when BOOL parameter is written. |
-| CM_Encoder_Base | m_NCWriteParam | Method | Writes the value given as input to the parameter indicated by the parameter number. Uses the Beckhoff library function MC_WriteParameter Returns TRUE when parameter is written. |
-| CM_Encoder_Base | m_ResetCalibration | Method | Reset the reference without performing any motion or changing the position. Uses the Beckhoff library function MC_Home Returns TRUE when calibration/reference is reset. |
-| CM_Encoder_Base | m_SetHomed | Method | Set the reference without performing any motion or changing position. Uses the Beckhoff library function MC_Home  Returns TRUE if reference is set. |
-| CM_Encoder_Base | m_SetPosition | Method | Set the actual Position with i_fPosition. Uses the Beckhoff library function MC_SetPosition Returns TRUE if actual position is set with i_fPosition |
-| CM_Encoder_Base | m_SetServoCommandError | Method | Set Servo Command Error with i_sValue as Error value |
-| CM_Encoder_Base | m_UpdateAxisState | Method | Update the axis state. |
-| CM_Encoder_Base | m_WritePositionBias | Method | Write position bias.  Uses the Beckhoff library function MC_Home. Write the bias (&#39;AxisEncoderOffset&#39;) from &#39;i_stConfig.fSetReferencePos)&#39; to the axis.  Returns TRUE if servo is referenced AND ready to move. |
-| CM_Encoder_Base | p_anActiveCamTables | Property |  |
-| CM_Encoder_Base | p_astCamtableState | Property |  |
-| CM_Encoder_Base | p_bStaHomed | Property |  |
-| CM_Encoder_Base | p_bStaReady | Property |  |
-| CM_Encoder_Base | p_fStaActAcc | Property |  |
-| CM_Encoder_Base | p_fStaActPos | Property |  |
-| CM_Encoder_Base | p_fStaActSpeed | Property |  |
-| CM_Encoder_Base | p_fStaActTorque | Property |  |
-| CM_Encoder_Base | p_fStaModuloActPos | Property |  |
-| CM_Encoder_Base | p_nStaModuloActTurns | Property |  |
-| CM_Encoder_Base | p_nStaNCErrorCode | Property |  |
-| CM_Encoder_Base | p_pIQAxis | Property |  |
-| CM_Encoder_Base | p_rstAxisParameterSet | Property |  |
-| CM_Encoder_Base | p_rstAxisRef | Property |  |
-| CM_Encoder_Base | p_rstAxisStatus | Property |  |
-| CM_Encoder_Base | p_stNcToPlc | Property |  |
-| FB_CM_Base | m_AddHmi | Method | Method to add HMI. Returns TRUE if HMI is added. |
-| FB_CM_Base | p_bAlwManualCtrl | Property |  |
-| FB_CM_Base | p_bStaEnable | Property |  |
-| FB_CM_Base | p_eAlarmState | Property |  |
-| FB_CM_Base | p_itfAlarmCollector | Property |  |
-| FB_Base | p_sInstancePath | Property |  |
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| m_AddAddOn | Method |  | CM_Encoder_Base | Add AddOn (I_CM_ServoAddOn) |
+| m_CalculateBiasOffset | Method |  | CM_Encoder_Base | Calibrate the axis  Returns TRUE when calculation is ready. |
+| m_FastTask | Method |  | CM_Encoder_Base | Call all the fast task function blocks inside this method.  Returns TRUE when method is called |
+| m_Main | Method |  | CM_Encoder_Base | Main method of the Control Module |
+| m_NCReadParam | Method |  | CM_Encoder_Base | Reads the parameter indicated by the parameter number. Uses the Beckhoff library function MC_ReadParameter Returns TRUE when parameter is read. |
+| m_NCWriteBoolParam | Method |  | CM_Encoder_Base | Writes the value given as input to the BOOL-parameter indicated by the parameter number. Uses the Beckhoff library function MC_WriteBoolParameter Returns TRUE when BOOL parameter is written. |
+| m_NCWriteParam | Method |  | CM_Encoder_Base | Writes the value given as input to the parameter indicated by the parameter number. Uses the Beckhoff library function MC_WriteParameter Returns TRUE when parameter is written. |
+| m_ResetCalibration | Method |  | CM_Encoder_Base | Reset the reference without performing any motion or changing the position. Uses the Beckhoff library function MC_Home Returns TRUE when calibration/reference is reset. |
+| m_SetHomed | Method |  | CM_Encoder_Base | Set the reference without performing any motion or changing position. Uses the Beckhoff library function MC_Home  Returns TRUE if reference is set. |
+| m_SetPosition | Method |  | CM_Encoder_Base | Set the actual Position with i_fPosition. Uses the Beckhoff library function MC_SetPosition Returns TRUE if actual position is set with i_fPosition |
+| m_SetServoCommandError | Method |  | CM_Encoder_Base | Set Servo Command Error with i_sValue as Error value |
+| m_UpdateAxisState | Method |  | CM_Encoder_Base | Update the axis state. |
+| m_WritePositionBias | Method |  | CM_Encoder_Base | Write position bias.  Uses the Beckhoff library function MC_Home. Write the bias (&#39;AxisEncoderOffset&#39;) from &#39;i_stConfig.fSetReferencePos)&#39; to the axis.  Returns TRUE if servo is referenced AND ready to move. |
+| p_anActiveCamTables | Property |  | CM_Encoder_Base |  |
+| p_astCamtableState | Property |  | CM_Encoder_Base |  |
+| p_bStaHomed | Property |  | CM_Encoder_Base |  |
+| p_bStaReady | Property |  | CM_Encoder_Base |  |
+| p_fStaActAcc | Property |  | CM_Encoder_Base |  |
+| p_fStaActPos | Property |  | CM_Encoder_Base |  |
+| p_fStaActSpeed | Property |  | CM_Encoder_Base |  |
+| p_fStaActTorque | Property |  | CM_Encoder_Base |  |
+| p_fStaModuloActPos | Property |  | CM_Encoder_Base |  |
+| p_nStaModuloActTurns | Property |  | CM_Encoder_Base |  |
+| p_nStaNCErrorCode | Property |  | CM_Encoder_Base |  |
+| p_pIQAxis | Property |  | CM_Encoder_Base |  |
+| p_rstAxisParameterSet | Property |  | CM_Encoder_Base |  |
+| p_rstAxisRef | Property |  | CM_Encoder_Base |  |
+| p_rstAxisStatus | Property |  | CM_Encoder_Base |  |
+| p_stNcToPlc | Property |  | CM_Encoder_Base |  |
+| m_AddHmi | Method | ITF_Hmi_Base | FB_CM_Base | Method to add HMI. Returns TRUE if HMI is added. |
+| p_bAlwManualCtrl | Property |  | FB_CM_Base |  |
+| p_bStaEnable | Property |  | FB_CM_Base |  |
+| p_eAlarmState | Property |  | FB_CM_Base |  |
+| p_itfAlarmCollector | Property |  | FB_CM_Base |  |
+| p_sInstancePath | Property |  | FB_Base |  |
 
 ## Relationships
 
@@ -267,7 +265,7 @@ Returns TRUE if servo is referenced AND ready to move.
 | `i_bForceReference` | `BOOL` | INPUT |  |
 </details>
 <details>
-<summary><strong>m_AddHmi <em>(inherited from FB_CM_Base)</em></strong></summary>
+<summary><strong>m_AddHmi <em>(inherited from FB_CM_Base)</em></strong> → ITF_Hmi_Base</summary>
 
 Method to add HMI.
 Returns TRUE if HMI is added.
@@ -276,4 +274,6 @@ Returns TRUE if HMI is added.
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_itfHmi` | `ITF_Hmi_Base` | INPUT |  |
+#### Returns
+**ITF_Hmi_Base**
 </details>

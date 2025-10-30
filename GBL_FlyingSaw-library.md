@@ -1,5 +1,4 @@
 
-
 <div style="margin-bottom: 12px;">
 	<a href="PLC-Library-documentation" style="text-decoration:none;">⬅️ Back to PLC Library documentation</a>
 </div>
@@ -8,12 +7,8 @@
 
 **Version:** 1.3.4.1
 
-	<a href="Data-Types-GBL_FlyingSaw.md" style="background: #764ba2; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">Data Types (GBL_FlyingSaw)</a>
 
-	<a href="GVLs.md#GBL_FlyingSaw" style="background: #28a745; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">Global Variables (GBL_FlyingSaw)</a>
-
-<a href="Interfaces.md#GBL_FlyingSaw" style="background: #17a2b8; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">Interfaces (GBL_FlyingSaw)</a>
-</div>
+---
 
 ## � Dependencies
 

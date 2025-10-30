@@ -1,8 +1,6 @@
 
-
-<div style="display: flex; gap: 12px; margin-bottom: 18px; flex-wrap: wrap;">
-	<a href="GBL-library" style="background: #667eea; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">⬅️ Back to GBL Library</a>
-	<a href="POUs-GBL.md" style="background: #764ba2; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">POUs (GBL)</a>
+<div style="margin-bottom: 12px;">
+	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
 # FB_CM_Valve_Config (FUNCTION_BLOCK)
@@ -51,22 +49,22 @@ classDiagram
 
 ## Total Members Overview
 
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| FB_CM_Valve_Config | p_itfCfgAlmFeedbackBothOn | Property |  |
-| FB_CM_Valve_Config | p_itfCfgAlmFeedbackOff | Property |  |
-| FB_CM_Valve_Config | p_itfCfgAlmFeedbackOn | Property |  |
-| FB_CM_Valve_Config | p_ItfFeedbackOff | Property |  |
-| FB_CM_Valve_Config | p_ItfFeedbackOn | Property |  |
-| FB_CM_Valve_Config | p_itfVvOff | Property |  |
-| FB_CM_Valve_Config | p_itfVvOn | Property |  |
-| FB_Base | m_Main | Method | Main method of the FB |
-| FB_CM_Valve_Base_Config | p_bCfgBiStable | Property |  |
-| FB_CM_Valve_Base_Config | p_bCfgStateOnError | Property |  |
-| FB_CM_Valve_Base_Config | p_tmCfgBiStableDelay | Property |  |
-| FB_CM_Base_Config | p_bCfgEnable | Property |  |
-| FB_CM_Base_Config | p_stCfgEventEntry | Property |  |
-| FB_Base | p_sInstancePath | Property |  |
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| p_itfCfgAlmFeedbackBothOn | Property |  | FB_CM_Valve_Config |  |
+| p_itfCfgAlmFeedbackOff | Property |  | FB_CM_Valve_Config |  |
+| p_itfCfgAlmFeedbackOn | Property |  | FB_CM_Valve_Config |  |
+| p_ItfFeedbackOff | Property |  | FB_CM_Valve_Config |  |
+| p_ItfFeedbackOn | Property |  | FB_CM_Valve_Config |  |
+| p_itfVvOff | Property |  | FB_CM_Valve_Config |  |
+| p_itfVvOn | Property |  | FB_CM_Valve_Config |  |
+| m_Main | Method |  | FB_Base | Main method of the FB |
+| p_bCfgBiStable | Property |  | FB_CM_Valve_Base_Config |  |
+| p_bCfgStateOnError | Property |  | FB_CM_Valve_Base_Config |  |
+| p_tmCfgBiStableDelay | Property |  | FB_CM_Valve_Base_Config |  |
+| p_bCfgEnable | Property |  | FB_CM_Base_Config |  |
+| p_stCfgEventEntry | Property |  | FB_CM_Base_Config |  |
+| p_sInstancePath | Property |  | FB_Base |  |
 
 ## Relationships
 

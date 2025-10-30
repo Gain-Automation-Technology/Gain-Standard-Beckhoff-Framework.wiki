@@ -1,8 +1,6 @@
 
-
-<div style="display: flex; gap: 12px; margin-bottom: 18px; flex-wrap: wrap;">
-	<a href="GBL_HMI-library" style="background: #667eea; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">⬅️ Back to GBL_HMI Library</a>
-	<a href="POUs-GBL_HMI.md" style="background: #764ba2; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">POUs (GBL_HMI)</a>
+<div style="margin-bottom: 12px;">
+	<a href="GBL_HMI-library" style="text-decoration:none;">⬅️ Back to GBL_HMI Library</a>
 </div>
 
 # HMI_CM_Valve (FUNCTION_BLOCK)
@@ -33,10 +31,10 @@ classDiagram
 
 ## Total Members Overview
 
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| HMI_CM_Valve | m_HmiControl | Method | Hmi control |
-| HMI_CM_Valve | m_HmiUpdateStates | Method | Hmi update states |
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| m_HmiControl | Method |  | HMI_CM_Valve | Hmi control |
+| m_HmiUpdateStates | Method |  | HMI_CM_Valve | Hmi update states |
 
 ## Relationships
 

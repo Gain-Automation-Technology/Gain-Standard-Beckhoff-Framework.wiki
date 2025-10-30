@@ -1,8 +1,6 @@
 
-
-<div style="display: flex; gap: 12px; margin-bottom: 18px; flex-wrap: wrap;">
-	<a href="GBL-library" style="background: #667eea; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">⬅️ Back to GBL Library</a>
-	<a href="POUs-GBL.md" style="background: #764ba2; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">POUs (GBL)</a>
+<div style="margin-bottom: 12px;">
+	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
 # FB_CM_MotorVFD_Base_Config (FUNCTION_BLOCK)
@@ -42,19 +40,19 @@ classDiagram
 
 ## Total Members Overview
 
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| FB_CM_MotorVFD_Base_Config | p_bCfgAlwReverse | Property |  |
-| FB_CM_MotorVFD_Base_Config | p_bCfgInvertRotation | Property |  |
-| FB_CM_MotorVFD_Base_Config | p_fCfgJogSpeed_Fast | Property |  |
-| FB_CM_MotorVFD_Base_Config | p_fCfgJogSpeed_Slow | Property |  |
-| FB_CM_MotorVFD_Base_Config | p_fCfgVelocityWindowSize | Property |  |
-| FB_CM_MotorVFD_Base_Config | p_rstCfgAlmInvalidVelocity | Property |  |
-| FB_CM_MotorVFD_Base_Config | p_rstCfgAlmReverseNotAllowed | Property |  |
-| FB_Base | m_Main | Method | Main method of the FB |
-| FB_CM_Base_Config | p_bCfgEnable | Property |  |
-| FB_CM_Base_Config | p_stCfgEventEntry | Property |  |
-| FB_Base | p_sInstancePath | Property |  |
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| p_bCfgAlwReverse | Property |  | FB_CM_MotorVFD_Base_Config |  |
+| p_bCfgInvertRotation | Property |  | FB_CM_MotorVFD_Base_Config |  |
+| p_fCfgJogSpeed_Fast | Property |  | FB_CM_MotorVFD_Base_Config |  |
+| p_fCfgJogSpeed_Slow | Property |  | FB_CM_MotorVFD_Base_Config |  |
+| p_fCfgVelocityWindowSize | Property |  | FB_CM_MotorVFD_Base_Config |  |
+| p_rstCfgAlmInvalidVelocity | Property |  | FB_CM_MotorVFD_Base_Config |  |
+| p_rstCfgAlmReverseNotAllowed | Property |  | FB_CM_MotorVFD_Base_Config |  |
+| m_Main | Method |  | FB_Base | Main method of the FB |
+| p_bCfgEnable | Property |  | FB_CM_Base_Config |  |
+| p_stCfgEventEntry | Property |  | FB_CM_Base_Config |  |
+| p_sInstancePath | Property |  | FB_Base |  |
 
 ## Relationships
 

@@ -1,8 +1,6 @@
 
-
-<div style="display: flex; gap: 12px; margin-bottom: 18px; flex-wrap: wrap;">
-	<a href="GBL-library" style="background: #667eea; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">⬅️ Back to GBL Library</a>
-	<a href="POUs-GBL.md" style="background: #764ba2; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">POUs (GBL)</a>
+<div style="margin-bottom: 12px;">
+	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
 # FB_PackML_StatusManager (FUNCTION_BLOCK)
@@ -43,13 +41,13 @@ classDiagram
 
 ## Total Members Overview
 
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| FB_PackML_StatusManager | m_AddChild | Method | Add child |
-| FB_PackML_StatusManager | m_Main | Method | Main method of the FB |
-| FB_PackML_StatusManager | p_bStaEnabled | Property |  |
-| FB_PackML_StatusManager | p_itfStatusManager | Property |  |
-| FB_Base | p_sInstancePath | Property |  |
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| m_AddChild | Method | BOOL | FB_PackML_StatusManager | Add child |
+| m_Main | Method |  | FB_PackML_StatusManager | Main method of the FB |
+| p_bStaEnabled | Property |  | FB_PackML_StatusManager |  |
+| p_itfStatusManager | Property |  | FB_PackML_StatusManager |  |
+| p_sInstancePath | Property |  | FB_Base |  |
 
 ## Relationships
 

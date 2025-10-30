@@ -1,8 +1,6 @@
 
-
-<div style="display: flex; gap: 12px; margin-bottom: 18px; flex-wrap: wrap;">
-	<a href="GBL-library" style="background: #667eea; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">⬅️ Back to GBL Library</a>
-	<a href="POUs-GBL.md" style="background: #764ba2; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">POUs (GBL)</a>
+<div style="margin-bottom: 12px;">
+	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
 # FB_XML (FUNCTION_BLOCK)
@@ -42,15 +40,15 @@ classDiagram
 
 ## Total Members Overview
 
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| FB_XML | m_Main | Method | Main method of the FB |
-| FB_XML | m_Read | Method | Method to read data from a XML-file and initialise the PLC variable (identified by address and size) with this data.  Returns TRUE when XML is successfully read |
-| FB_XML | m_ReadByName | Method | Method to read data from an XML-file and initialise the PLC variable (identified by symbolic name) with this data.  Returns TRUE when XML is successfully read |
-| FB_XML | m_ResetError | Method | Method to reset the error status (error is also automaticly resetted on new read/write command).  Returns TRUE when an error is resetted |
-| FB_XML | m_Write | Method | Method to write the value of a PLC variable (identified by address and size) to a XML-file.  Returns TRUE when XML is successfully written |
-| FB_XML | m_WriteByName | Method | Method to write the value of a PLC variable (identified by symbolic name) to a XML-file.  Returns TRUE when XML is successfully written |
-| FB_Base | p_sInstancePath | Property |  |
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| m_Main | Method |  | FB_XML | Main method of the FB |
+| m_Read | Method |  | FB_XML | Method to read data from a XML-file and initialise the PLC variable (identified by address and size) with this data.  Returns TRUE when XML is successfully read |
+| m_ReadByName | Method |  | FB_XML | Method to read data from an XML-file and initialise the PLC variable (identified by symbolic name) with this data.  Returns TRUE when XML is successfully read |
+| m_ResetError | Method |  | FB_XML | Method to reset the error status (error is also automaticly resetted on new read/write command).  Returns TRUE when an error is resetted |
+| m_Write | Method |  | FB_XML | Method to write the value of a PLC variable (identified by address and size) to a XML-file.  Returns TRUE when XML is successfully written |
+| m_WriteByName | Method |  | FB_XML | Method to write the value of a PLC variable (identified by symbolic name) to a XML-file.  Returns TRUE when XML is successfully written |
+| p_sInstancePath | Property |  | FB_Base |  |
 
 ## Relationships
 

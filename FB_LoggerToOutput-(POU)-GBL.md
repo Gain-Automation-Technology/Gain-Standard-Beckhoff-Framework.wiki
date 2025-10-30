@@ -1,8 +1,6 @@
 
-
-<div style="display: flex; gap: 12px; margin-bottom: 18px; flex-wrap: wrap;">
-	<a href="GBL-library" style="background: #667eea; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">⬅️ Back to GBL Library</a>
-	<a href="POUs-GBL.md" style="background: #764ba2; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">POUs (GBL)</a>
+<div style="margin-bottom: 12px;">
+	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
 # FB_LoggerToOutput (FUNCTION_BLOCK)
@@ -44,15 +42,15 @@ classDiagram
 
 ## Total Members Overview
 
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| FB_LoggerToOutput | m_AddParam | Method | Method to add parameters to logger. Takes parameters name and value as input. Returns TRUE when parameters is added. |
-| FB_LoggerToOutput | m_Finish | Method | Method to write the log string containing the header and possible parameters.  Takes the severity as input. Returns TRUE if string is written to systems output. |
-| FB_LoggerToOutput | m_InitLog | Method | Method to add the header to the logger. Takes as input the instance name, the method name, function name and a description. |
-| FB_LoggerToOutput | m_Main | Method | Main method of the FB |
-| FB_LoggerToOutput | p_eSeverityLevel | Property |  |
-| FB_LoggerToOutput | p_sCfgSeperationChars | Property |  |
-| FB_Base | p_sInstancePath | Property |  |
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| m_AddParam | Method |  | FB_LoggerToOutput | Method to add parameters to logger. Takes parameters name and value as input. Returns TRUE when parameters is added. |
+| m_Finish | Method |  | FB_LoggerToOutput | Method to write the log string containing the header and possible parameters.  Takes the severity as input. Returns TRUE if string is written to systems output. |
+| m_InitLog | Method |  | FB_LoggerToOutput | Method to add the header to the logger. Takes as input the instance name, the method name, function name and a description. |
+| m_Main | Method |  | FB_LoggerToOutput | Main method of the FB |
+| p_eSeverityLevel | Property |  | FB_LoggerToOutput |  |
+| p_sCfgSeperationChars | Property |  | FB_LoggerToOutput |  |
+| p_sInstancePath | Property |  | FB_Base |  |
 
 ## Relationships
 

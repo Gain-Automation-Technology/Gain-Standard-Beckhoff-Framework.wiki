@@ -1,8 +1,6 @@
 
-
-<div style="display: flex; gap: 12px; margin-bottom: 18px; flex-wrap: wrap;">
-	<a href="GBL-library" style="background: #667eea; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">⬅️ Back to GBL Library</a>
-	<a href="POUs-GBL.md" style="background: #764ba2; color: white; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold;">POUs (GBL)</a>
+<div style="margin-bottom: 12px;">
+	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
 # FB_System (FUNCTION_BLOCK)
@@ -53,30 +51,30 @@ classDiagram
 
 ## Total Members Overview
 
-| Inherited from | Name | Type | Description |
-|---------------|------|------|-------------|
-| FB_System | m_Main | Method | Main method of the FB |
-| FB_System | p_anEcMasterCfgSlaveCount | Property |  |
-| FB_System | p_anEcMasterDeviceId | Property |  |
-| FB_System | p_asEcMasterAmsNetId | Property |  |
-| FB_System | p_bLicense_Valid | Property |  |
-| FB_System | p_bPulse1Hz | Property |  |
-| FB_System | p_bPulse2Hz | Property |  |
-| FB_System | p_bPulse4Hz | Property |  |
-| FB_System | p_bPulse500mHz | Property |  |
-| FB_System | p_bTriggerOsr1Hz | Property |  |
-| FB_System | p_bTriggerOsr2Hz | Property |  |
-| FB_System | p_bTriggerOsr4Hz | Property |  |
-| FB_System | p_bTriggerOsr500mHz | Property |  |
-| FB_System | p_bTriggerOsrMinute | Property |  |
-| FB_System | p_dtLocalSystemTime | Property |  |
-| FB_System | p_sHmiFormatDateTime | Property |  |
-| FB_System | p_sLocalDateYYYYMMDD | Property |  |
-| FB_System | p_sLocalTimeHHMMSS | Property |  |
-| FB_System | p_stLocalTime | Property |  |
-| FB_System | p_tmLicense_TimeTillShutDown | Property |  |
-| FB_System | p_tmTaskCycleTime | Property |  |
-| FB_Base | p_sInstancePath | Property |  |
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| m_Main | Method |  | FB_System | Main method of the FB |
+| p_anEcMasterCfgSlaveCount | Property |  | FB_System |  |
+| p_anEcMasterDeviceId | Property |  | FB_System |  |
+| p_asEcMasterAmsNetId | Property |  | FB_System |  |
+| p_bLicense_Valid | Property |  | FB_System |  |
+| p_bPulse1Hz | Property |  | FB_System |  |
+| p_bPulse2Hz | Property |  | FB_System |  |
+| p_bPulse4Hz | Property |  | FB_System |  |
+| p_bPulse500mHz | Property |  | FB_System |  |
+| p_bTriggerOsr1Hz | Property |  | FB_System |  |
+| p_bTriggerOsr2Hz | Property |  | FB_System |  |
+| p_bTriggerOsr4Hz | Property |  | FB_System |  |
+| p_bTriggerOsr500mHz | Property |  | FB_System |  |
+| p_bTriggerOsrMinute | Property |  | FB_System |  |
+| p_dtLocalSystemTime | Property |  | FB_System |  |
+| p_sHmiFormatDateTime | Property |  | FB_System |  |
+| p_sLocalDateYYYYMMDD | Property |  | FB_System |  |
+| p_sLocalTimeHHMMSS | Property |  | FB_System |  |
+| p_stLocalTime | Property |  | FB_System |  |
+| p_tmLicense_TimeTillShutDown | Property |  | FB_System |  |
+| p_tmTaskCycleTime | Property |  | FB_System |  |
+| p_sInstancePath | Property |  | FB_Base |  |
 
 ## Relationships
 
