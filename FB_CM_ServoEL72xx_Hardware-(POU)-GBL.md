@@ -42,11 +42,11 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| m_Main | Method |  | FB_Base | Main method of the FB |
 | p_itfDtReference | Property |  | FB_CM_ServoEL72xx_Hardware |  |
 | p_nDriveDiagCode | Property |  | FB_CM_ServoEL72xx_Hardware |  |
 | p_nSetTorque | Property |  | FB_CM_ServoEL72xx_Hardware |  |
-| m_Main | Method |  | FB_Base | Main method of the FB |
-| p_sInstancePath | Property |  | FB_Base |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships
 

@@ -56,13 +56,13 @@ classDiagram
 | m_Main | Method |  | FB_LoggerToTcEvent | Main method of the FB |
 | p_eSeverityLevel | Property |  | FB_LoggerToTcEvent |  |
 | p_sCfgSeperationChars | Property |  | FB_LoggerToTcEvent |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 | p_stDebugEventEntry | Property |  | FB_LoggerToTcEvent |  |
 | p_stErrorEventEntry | Property |  | FB_LoggerToTcEvent |  |
 | p_stFatalEventEntry | Property |  | FB_LoggerToTcEvent |  |
 | p_stInfoEventEntry | Property |  | FB_LoggerToTcEvent |  |
 | p_stTraceEventEntry | Property |  | FB_LoggerToTcEvent |  |
 | p_stWarningEventEntry | Property |  | FB_LoggerToTcEvent |  |
-| p_sInstancePath | Property |  | FB_Base |  |
 
 ## Relationships
 

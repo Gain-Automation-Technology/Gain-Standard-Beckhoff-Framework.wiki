@@ -39,7 +39,7 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_FlashPulse | Main method of the FB |
-| p_sInstancePath | Property |  | FB_Base |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships
 

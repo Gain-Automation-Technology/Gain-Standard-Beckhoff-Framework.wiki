@@ -50,7 +50,7 @@ classDiagram
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_PushButtonLight | Main method of the FB |
 | p_itfConfig | Property |  | FB_PushButtonLight |  |
-| p_sInstancePath | Property |  | FB_Base |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships
 

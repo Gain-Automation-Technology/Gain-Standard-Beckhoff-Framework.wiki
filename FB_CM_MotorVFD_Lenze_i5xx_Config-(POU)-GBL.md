@@ -64,33 +64,33 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
-| p_fCfgvelocityScaling_HmiMax | Property |  | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
-| p_fCfgvelocityScaling_HmiMin | Property |  | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
-| p_fCfgvelocityScaling_RpmMax | Property |  | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
-| p_fCfgvelocityScaling_RpmMin | Property |  | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
-| p_rastCfgDriveParameters | Property |  | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
-| p_rastCfgMotorParameter | Property |  | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
-| p_rstCfgAlmCommFault | Property |  | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
-| p_rstCfgAlmDriveError | Property |  | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
-| p_rstCfgAlmDriveInitFault | Property |  | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
-| p_rstCfgAlmDriveNotReady | Property |  | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
-| p_rstCfgAlmDriveWarning | Property |  | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
-| p_rstCfgAlmParamRangeFault | Property |  | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
-| p_rstCfgAlmParamReadFault | Property |  | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
-| p_rstCfgAlmParamWriteFault | Property |  | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
-| p_rstCfgAlmSlaveStateFault | Property |  | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
-| p_tmCfgDriveStartUpTime | Property |  | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_bCfgAlwReverse | Property |  | FB_CM_MotorVFD_Base_Config |  |
-| p_bCfgInvertRotation | Property |  | FB_CM_MotorVFD_Base_Config |  |
-| p_fCfgJogSpeed_Fast | Property |  | FB_CM_MotorVFD_Base_Config |  |
-| p_fCfgJogSpeed_Slow | Property |  | FB_CM_MotorVFD_Base_Config |  |
-| p_fCfgVelocityWindowSize | Property |  | FB_CM_MotorVFD_Base_Config |  |
-| p_rstCfgAlmInvalidVelocity | Property |  | FB_CM_MotorVFD_Base_Config |  |
-| p_rstCfgAlmReverseNotAllowed | Property |  | FB_CM_MotorVFD_Base_Config |  |
+| p_bCfgAlwReverse | Property | BOOL | FB_CM_MotorVFD_Base_Config |  |
 | p_bCfgEnable | Property |  | FB_CM_Base_Config |  |
+| p_bCfgInvertRotation | Property | BOOL | FB_CM_MotorVFD_Base_Config |  |
+| p_fCfgJogSpeed_Fast | Property | LREAL | FB_CM_MotorVFD_Base_Config |  |
+| p_fCfgJogSpeed_Slow | Property | LREAL | FB_CM_MotorVFD_Base_Config |  |
+| p_fCfgVelocityWindowSize | Property | LREAL | FB_CM_MotorVFD_Base_Config |  |
+| p_fCfgvelocityScaling_HmiMax | Property | LREAL | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
+| p_fCfgvelocityScaling_HmiMin | Property | LREAL | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
+| p_fCfgvelocityScaling_RpmMax | Property | LREAL | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
+| p_fCfgvelocityScaling_RpmMin | Property | LREAL | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
+| p_rastCfgDriveParameters | Property | REFERENCE TO ARRAY[0..Param_Machine.c_nCmMotorVfdLenzeI5xx_NrOfDriveParams - 1] OF ST_CM_MotorVFD_Lenze_i5xx_CoE_ServiceDataObject | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
+| p_rastCfgMotorParameter | Property | REFERENCE TO ARRAY[0..Param_Machine.c_nCmMotorVfdLenzeI5xx_NrOfMotorParams - 1] OF ST_CM_MotorVFD_Lenze_i5xx_Parameter | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
+| p_rstCfgAlmCommFault | Property | REFERENCE TO ST_AlarmHandler_Config | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
+| p_rstCfgAlmDriveError | Property | REFERENCE TO ST_AlarmHandler_Config | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
+| p_rstCfgAlmDriveInitFault | Property | REFERENCE TO ST_AlarmHandler_Config | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
+| p_rstCfgAlmDriveNotReady | Property | REFERENCE TO ST_AlarmHandler_Config | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
+| p_rstCfgAlmDriveWarning | Property | REFERENCE TO ST_AlarmHandler_Config | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
+| p_rstCfgAlmInvalidVelocity | Property | REFERENCE TO ST_AlarmHandler_Config | FB_CM_MotorVFD_Base_Config |  |
+| p_rstCfgAlmParamRangeFault | Property | REFERENCE TO ST_AlarmHandler_Config | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
+| p_rstCfgAlmParamReadFault | Property | REFERENCE TO ST_AlarmHandler_Config | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
+| p_rstCfgAlmParamWriteFault | Property | REFERENCE TO ST_AlarmHandler_Config | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
+| p_rstCfgAlmReverseNotAllowed | Property | REFERENCE TO ST_AlarmHandler_Config | FB_CM_MotorVFD_Base_Config |  |
+| p_rstCfgAlmSlaveStateFault | Property | REFERENCE TO ST_AlarmHandler_Config | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 | p_stCfgEventEntry | Property |  | FB_CM_Base_Config |  |
-| p_sInstancePath | Property |  | FB_Base |  |
+| p_tmCfgDriveStartUpTime | Property | TIME | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
 
 ## Relationships
 

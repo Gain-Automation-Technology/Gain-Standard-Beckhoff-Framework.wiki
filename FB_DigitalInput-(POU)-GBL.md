@@ -58,7 +58,7 @@ classDiagram
 | p_bStaValueRawOsf | Property |  | FB_DigitalInput |  |
 | p_bStaValueRawOsr | Property |  | FB_DigitalInput |  |
 | p_itfConfig | Property |  | FB_DigitalInput |  |
-| p_sInstancePath | Property |  | FB_Base |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships
 

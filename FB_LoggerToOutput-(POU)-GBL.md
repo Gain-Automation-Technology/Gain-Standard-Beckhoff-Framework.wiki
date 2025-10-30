@@ -50,7 +50,7 @@ classDiagram
 | m_Main | Method |  | FB_LoggerToOutput | Main method of the FB |
 | p_eSeverityLevel | Property |  | FB_LoggerToOutput |  |
 | p_sCfgSeperationChars | Property |  | FB_LoggerToOutput |  |
-| p_sInstancePath | Property |  | FB_Base |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships
 

@@ -48,17 +48,17 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| m_IncCntFaults | Method |  | FB_CM_Base_Statistics | Inc cnt faults |
 | m_IncOff | Method |  | FB_CM_Valve_Base_Statistics | Inc off |
 | m_IncOn | Method |  | FB_CM_Valve_Base_Statistics | Inc on |
 | m_IncRelease | Method |  | FB_CM_Valve_Base_Statistics | Inc release |
-| m_Reset | Method |  | FB_CM_Valve_Base_Statistics | Reset state |
-| p_nCntOff | Property |  | FB_CM_Valve_Base_Statistics |  |
-| p_nCntOn | Property |  | FB_CM_Valve_Base_Statistics |  |
-| p_nCntRelease | Property |  | FB_CM_Valve_Base_Statistics |  |
-| m_IncCntFaults | Method |  | FB_CM_Base_Statistics | Inc cnt faults |
 | m_Main | Method |  | FB_Base | Main method of the FB |
+| m_Reset | Method |  | FB_CM_Valve_Base_Statistics | Reset state |
 | p_nCntFaults | Property |  | FB_CM_Base_Statistics |  |
-| p_sInstancePath | Property |  | FB_Base |  |
+| p_nCntOff | Property | = &#39;call&#39;} | FB_CM_Valve_Base_Statistics |  |
+| p_nCntOn | Property | = &#39;call&#39;} | FB_CM_Valve_Base_Statistics |  |
+| p_nCntRelease | Property | = &#39;call&#39;} | FB_CM_Valve_Base_Statistics |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships
 

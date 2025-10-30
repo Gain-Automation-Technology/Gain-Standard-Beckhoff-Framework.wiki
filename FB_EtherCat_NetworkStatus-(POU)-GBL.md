@@ -40,7 +40,7 @@ classDiagram
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_EtherCat_NetworkStatus | Main method implementation |
 | p_itfConfig | Property |  | FB_EtherCat_NetworkStatus |  |
-| p_sInstancePath | Property |  | FB_Base |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships
 

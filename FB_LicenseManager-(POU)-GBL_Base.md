@@ -33,8 +33,8 @@ classDiagram
 |------|------|----------|---------------|-------------|
 | FB_init | Method | BOOL | FB_LicenseManager | Fb init |
 | m_Main | Method |  | FB_LicenseManager | Main method implementation |
-| p_bValid | Property |  | FB_LicenseManager |  |
-| p_tmRemainingShutDownTime | Property |  | FB_LicenseManager |  |
+| p_bValid | Property | BOOL | FB_LicenseManager |  |
+| p_tmRemainingShutDownTime | Property | TIME | FB_LicenseManager |  |
 
 
 

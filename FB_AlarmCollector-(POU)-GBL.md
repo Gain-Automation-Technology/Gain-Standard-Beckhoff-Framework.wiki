@@ -67,8 +67,8 @@ classDiagram
 | p_eAlarmState | Property |  | FB_AlarmCollector |  |
 | p_nStaNrOfAlarmHandlers | Property |  | FB_AlarmCollector |  |
 | p_raitfAlarmHandlers | Property |  | FB_AlarmCollector |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 | p_stCfgEventEntry | Property |  | FB_AlarmCollector |  |
-| p_sInstancePath | Property |  | FB_Base |  |
 
 ## Relationships
 

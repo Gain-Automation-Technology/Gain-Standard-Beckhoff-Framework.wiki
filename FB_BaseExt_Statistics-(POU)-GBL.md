@@ -40,9 +40,9 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
-| m_Reset | Method |  | FB_BaseExt_Statistics | Reset state |
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_sInstancePath | Property |  | FB_Base |  |
+| m_Reset | Method |  | FB_BaseExt_Statistics | Reset state |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships
 

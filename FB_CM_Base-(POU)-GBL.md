@@ -55,7 +55,7 @@ classDiagram
 | p_bStaEnable | Property |  | FB_CM_Base |  |
 | p_eAlarmState | Property |  | FB_CM_Base |  |
 | p_itfAlarmCollector | Property |  | FB_CM_Base |  |
-| p_sInstancePath | Property |  | FB_Base |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships
 

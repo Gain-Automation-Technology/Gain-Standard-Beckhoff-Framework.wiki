@@ -48,7 +48,7 @@ classDiagram
 | m_Main | Method |  | FB_DigitalOutput | Main method of the FB |
 | p_bValue | Property |  | FB_DigitalOutput |  |
 | p_itfConfig | Property |  | FB_DigitalOutput |  |
-| p_sInstancePath | Property |  | FB_Base |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships
 

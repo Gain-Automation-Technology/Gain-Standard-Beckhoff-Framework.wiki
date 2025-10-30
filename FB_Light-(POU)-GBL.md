@@ -45,7 +45,7 @@ classDiagram
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Light | Main method of the FB |
 | p_itfConfig | Property |  | FB_Light |  |
-| p_sInstancePath | Property |  | FB_Base |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships
 

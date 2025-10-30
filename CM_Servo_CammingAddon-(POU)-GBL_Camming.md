@@ -47,7 +47,7 @@ classDiagram
 | m_CamIn | Method |  | CM_Servo_CammingAddon | Activates a master-slave coupling (by a cam-table coupling). Uses the Beckhoff library function MC_CamIn_V2  Returns TRUE if cam-coupling was succesful |
 | m_CamScale | Method |  | CM_Servo_CammingAddon | Set new scale and/or offset for an active coupling by cam-table. Uses the Beckhoff library function MC_CamScaling_V2  Returns TRUE if scale adjustment was succesful |
 | m_Main | Method |  | CM_Servo_CammingAddon | Main method of the AddOn Control Module |
-| p_itfAxis | Property |  | CM_Servo_CammingAddon |  |
+| p_itfAxis | Property | GBL.ITF_CM_Encoder_Base | CM_Servo_CammingAddon |  |
 
 ## Relationships
 

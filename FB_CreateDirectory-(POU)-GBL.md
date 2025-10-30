@@ -36,7 +36,7 @@ classDiagram
 |------|------|----------|---------------|-------------|
 | m_CreateDirectory | Method | BOOL | FB_CreateDirectory | Create directory |
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_sInstancePath | Property |  | FB_Base |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships
 

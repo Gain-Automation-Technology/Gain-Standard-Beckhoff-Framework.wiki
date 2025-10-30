@@ -45,14 +45,14 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| m_Main | Method |  | FB_Base | Main method of the FB |
 | p_bCfgAutoReset | Property |  | FB_AlarmHandler_Config |  |
 | p_bCfgEnable | Property |  | FB_AlarmHandler_Config |  |
-| p_eCfgSeverity | Property |  | FB_AlarmHandler_Config |  |
+| p_eCfgSeverity | Property | = &#39;call&#39;} | FB_AlarmHandler_Config |  |
 | p_nCfgId | Property |  | FB_AlarmHandler_Config |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 | p_stCfgEventEntry | Property |  | FB_AlarmHandler_Config |  |
 | p_tmCfgDelay | Property |  | FB_AlarmHandler_Config |  |
-| m_Main | Method |  | FB_Base | Main method of the FB |
-| p_sInstancePath | Property |  | FB_Base |  |
 
 ## Relationships
 

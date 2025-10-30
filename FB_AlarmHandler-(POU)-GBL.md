@@ -68,10 +68,10 @@ classDiagram
 | p_itfAlarmCollector | Property |  | FB_AlarmHandler |  |
 | p_itfConfig | Property |  | FB_AlarmHandler |  |
 | p_sEventText | Property |  | FB_AlarmHandler |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 | p_stIpSourceInfo | Property |  | FB_AlarmHandler |  |
 | p_tmTimeCleared | Property |  | FB_AlarmHandler |  |
 | p_tmTimeRaised | Property |  | FB_AlarmHandler |  |
-| p_sInstancePath | Property |  | FB_Base |  |
 
 ## Relationships
 

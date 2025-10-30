@@ -61,20 +61,20 @@ classDiagram
 | m_Finish | Method |  | FB_LoggerToFile | Method to write the log string containing the header and possible parameters.  Takes the severity as input. Returns TRUE if string is written to DB. |
 | m_InitLog | Method |  | FB_LoggerToFile | Method to add the header to the logger. Takes as input the instance name, the method name, function name and a description. |
 | m_Main | Method |  | FB_LoggerToFile | Main method of the FB |
-| p_bCfgAddColumn_Instance | Property |  | FB_LoggerToFile |  |
-| p_bCfgAddColumn_Position | Property |  | FB_LoggerToFile |  |
-| p_bCfgAddColumn_PouName | Property |  | FB_LoggerToFile |  |
+| p_bCfgAddColumn_Instance | Property | Add column to logfile *) | FB_LoggerToFile |  |
+| p_bCfgAddColumn_Position | Property | Add column to logfile *) | FB_LoggerToFile |  |
+| p_bCfgAddColumn_PouName | Property | Add column to logfile *) | FB_LoggerToFile |  |
 | p_eCfgFileInterval | Property |  | FB_LoggerToFile |  |
 | p_eSeverityLevel | Property |  | FB_LoggerToFile |  |
 | p_nCfgFileLifeTime | Property |  | FB_LoggerToFile |  |
 | p_nCfgMaxBufferFlushIntervalMs | Property |  | FB_LoggerToFile |  |
 | p_nIsErrorCode | Property |  | FB_LoggerToFile |  |
 | p_rasCfgHeaderParamNames | Property |  | FB_LoggerToFile |  |
-| p_sCfgDirectory | Property |  | FB_LoggerToFile |  |
+| p_sCfgDirectory | Property | \Log\&#39; *) | FB_LoggerToFile |  |
 | p_sCfgFileExtension | Property |  | FB_LoggerToFile |  |
 | p_sCfgFileName | Property |  | FB_LoggerToFile |  |
 | p_sCfgSeperationChars | Property |  | FB_LoggerToFile |  |
-| p_sInstancePath | Property |  | FB_Base |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships
 

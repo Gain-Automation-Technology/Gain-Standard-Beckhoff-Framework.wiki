@@ -76,11 +76,8 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
-| p_itfAlarms | Property |  | CM_Encoder |  |
-| p_itfConfig | Property |  | CM_Encoder |  |
-| p_itfHardware | Property |  | CM_Encoder |  |
-| p_itfStatistics | Property |  | CM_Encoder |  |
 | m_AddAddOn | Method | ITF_CM_ServoAddOn | CM_Encoder_Base | Add AddOn (I_CM_ServoAddOn) |
+| m_AddHmi | Method | ITF_Hmi_Base | FB_CM_Base | Method to add HMI. Returns TRUE if HMI is added. |
 | m_CalculateBiasOffset | Method | LREAL | CM_Encoder_Base | Calibrate the axis  Returns TRUE when calculation is ready. |
 | m_FastTask | Method | BOOL | CM_Encoder_Base | Call all the fast task function blocks inside this method.  Returns TRUE when method is called |
 | m_Main | Method | INT | CM_Encoder_Base | Main method of the Control Module |
@@ -93,28 +90,31 @@ classDiagram
 | m_SetServoCommandError | Method | STRING | CM_Encoder_Base | Set Servo Command Error with i_sValue as Error value |
 | m_UpdateAxisState | Method |  | CM_Encoder_Base | Update the axis state. |
 | m_WritePositionBias | Method | BOOL | CM_Encoder_Base | Write position bias.  Uses the Beckhoff library function MC_Home. Write the bias (&#39;AxisEncoderOffset&#39;) from &#39;i_stConfig.fSetReferencePos)&#39; to the axis.  Returns TRUE if servo is referenced AND ready to move. |
-| m_AddHmi | Method | ITF_Hmi_Base | FB_CM_Base | Method to add HMI. Returns TRUE if HMI is added. |
 | p_anActiveCamTables | Property |  | CM_Encoder_Base |  |
 | p_astCamtableState | Property |  | CM_Encoder_Base |  |
+| p_bAlwManualCtrl | Property |  | FB_CM_Base |  |
+| p_bStaEnable | Property |  | FB_CM_Base |  |
 | p_bStaHomed | Property |  | CM_Encoder_Base |  |
 | p_bStaReady | Property |  | CM_Encoder_Base |  |
+| p_eAlarmState | Property |  | FB_CM_Base |  |
 | p_fStaActAcc | Property |  | CM_Encoder_Base |  |
 | p_fStaActPos | Property |  | CM_Encoder_Base |  |
 | p_fStaActSpeed | Property |  | CM_Encoder_Base |  |
 | p_fStaActTorque | Property |  | CM_Encoder_Base |  |
 | p_fStaModuloActPos | Property |  | CM_Encoder_Base |  |
+| p_itfAlarmCollector | Property |  | FB_CM_Base |  |
+| p_itfAlarms | Property |  | CM_Encoder |  |
+| p_itfConfig | Property |  | CM_Encoder |  |
+| p_itfHardware | Property |  | CM_Encoder |  |
+| p_itfStatistics | Property |  | CM_Encoder |  |
 | p_nStaModuloActTurns | Property |  | CM_Encoder_Base |  |
 | p_nStaNCErrorCode | Property |  | CM_Encoder_Base |  |
-| p_pIQAxis | Property |  | CM_Encoder_Base |  |
+| p_pIQAxis | Property | POINTER TO AXIS_REF | CM_Encoder_Base |  |
 | p_rstAxisParameterSet | Property |  | CM_Encoder_Base |  |
 | p_rstAxisRef | Property |  | CM_Encoder_Base |  |
 | p_rstAxisStatus | Property |  | CM_Encoder_Base |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 | p_stNcToPlc | Property |  | CM_Encoder_Base |  |
-| p_bAlwManualCtrl | Property |  | FB_CM_Base |  |
-| p_bStaEnable | Property |  | FB_CM_Base |  |
-| p_eAlarmState | Property |  | FB_CM_Base |  |
-| p_itfAlarmCollector | Property |  | FB_CM_Base |  |
-| p_sInstancePath | Property |  | FB_Base |  |
 
 ## Relationships
 

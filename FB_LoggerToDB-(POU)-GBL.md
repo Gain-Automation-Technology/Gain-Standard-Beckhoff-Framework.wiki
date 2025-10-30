@@ -52,7 +52,7 @@ classDiagram
 | p_eSeverityLevel | Property |  | FB_LoggerToDB |  |
 | p_nCfgMaxBufferFlushIntervalMs | Property |  | FB_LoggerToDB |  |
 | p_sCfgSeperationChars | Property |  | FB_LoggerToDB |  |
-| p_sInstancePath | Property |  | FB_Base |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships
 

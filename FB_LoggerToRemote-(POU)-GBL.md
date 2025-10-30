@@ -55,8 +55,8 @@ classDiagram
 | p_nId | Property |  | FB_LoggerToRemote |  |
 | p_nIdReaded | Property |  | FB_LoggerToRemote |  |
 | p_sCfgSeperationChars | Property |  | FB_LoggerToRemote |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 | p_stLogData | Property |  | FB_LoggerToRemote |  |
-| p_sInstancePath | Property |  | FB_Base |  |
 
 ## Relationships
 

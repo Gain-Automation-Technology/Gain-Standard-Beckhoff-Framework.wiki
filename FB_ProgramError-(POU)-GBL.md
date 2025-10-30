@@ -50,8 +50,8 @@ classDiagram
 | m_CmdSet | Method |  | FB_ProgramError | Methode to set a program error and write to the logs |
 | m_Main | Method |  | FB_ProgramError | Main method of the FB |
 | p_bStaError | Property |  | FB_ProgramError |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 | p_stLastErrorData | Property |  | FB_ProgramError |  |
-| p_sInstancePath | Property |  | FB_Base |  |
 
 ## Relationships
 

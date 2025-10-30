@@ -52,17 +52,17 @@ classDiagram
 |------|------|----------|---------------|-------------|
 | m_AddRunTimeFwd | Method |  | FB_CM_MotorDol_Base_Statistics | Add run time fwd |
 | m_AddRunTimeRev | Method |  | FB_CM_MotorDol_Base_Statistics | Add run time rev |
+| m_IncCntFaults | Method |  | FB_CM_Base_Statistics | Inc cnt faults |
 | m_IncStartFwd | Method |  | FB_CM_MotorDol_Base_Statistics | Inc start fwd |
 | m_IncStartRev | Method |  | FB_CM_MotorDol_Base_Statistics | Inc start rev |
-| m_Reset | Method |  | FB_CM_MotorDol_Base_Statistics | Reset state |
-| p_nCntStartFwd | Property |  | FB_CM_MotorDol_Base_Statistics |  |
-| p_nCntStartRev | Property |  | FB_CM_MotorDol_Base_Statistics |  |
-| p_tmRunTimeFwd | Property |  | FB_CM_MotorDol_Base_Statistics |  |
-| p_tmRunTimeRev | Property |  | FB_CM_MotorDol_Base_Statistics |  |
-| m_IncCntFaults | Method |  | FB_CM_Base_Statistics | Inc cnt faults |
 | m_Main | Method |  | FB_Base | Main method of the FB |
+| m_Reset | Method |  | FB_CM_MotorDol_Base_Statistics | Reset state |
 | p_nCntFaults | Property |  | FB_CM_Base_Statistics |  |
-| p_sInstancePath | Property |  | FB_Base |  |
+| p_nCntStartFwd | Property | = &#39;call&#39;} | FB_CM_MotorDol_Base_Statistics |  |
+| p_nCntStartRev | Property | = &#39;call&#39;} | FB_CM_MotorDol_Base_Statistics |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
+| p_tmRunTimeFwd | Property | = &#39;call&#39;} | FB_CM_MotorDol_Base_Statistics |  |
+| p_tmRunTimeRev | Property | = &#39;call&#39;} | FB_CM_MotorDol_Base_Statistics |  |
 
 ## Relationships
 

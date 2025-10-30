@@ -50,7 +50,7 @@ classDiagram
 | p_fInMin | Property |  | FB_Analog_Config |  |
 | p_fOutMax | Property |  | FB_Analog_Config |  |
 | p_fOutMin | Property |  | FB_Analog_Config |  |
-| p_sInstancePath | Property |  | FB_Base |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships
 

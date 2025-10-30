@@ -51,20 +51,20 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| m_Main | Method |  | FB_Base | Main method of the FB |
+| p_ItfFeedbackOff | Property |  | FB_CM_Valve_Config |  |
+| p_ItfFeedbackOn | Property |  | FB_CM_Valve_Config |  |
+| p_bCfgBiStable | Property |  | FB_CM_Valve_Base_Config |  |
+| p_bCfgEnable | Property |  | FB_CM_Base_Config |  |
+| p_bCfgStateOnError | Property |  | FB_CM_Valve_Base_Config |  |
 | p_itfCfgAlmFeedbackBothOn | Property |  | FB_CM_Valve_Config |  |
 | p_itfCfgAlmFeedbackOff | Property |  | FB_CM_Valve_Config |  |
 | p_itfCfgAlmFeedbackOn | Property |  | FB_CM_Valve_Config |  |
-| p_ItfFeedbackOff | Property |  | FB_CM_Valve_Config |  |
-| p_ItfFeedbackOn | Property |  | FB_CM_Valve_Config |  |
 | p_itfVvOff | Property |  | FB_CM_Valve_Config |  |
 | p_itfVvOn | Property |  | FB_CM_Valve_Config |  |
-| m_Main | Method |  | FB_Base | Main method of the FB |
-| p_bCfgBiStable | Property |  | FB_CM_Valve_Base_Config |  |
-| p_bCfgStateOnError | Property |  | FB_CM_Valve_Base_Config |  |
-| p_tmCfgBiStableDelay | Property |  | FB_CM_Valve_Base_Config |  |
-| p_bCfgEnable | Property |  | FB_CM_Base_Config |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 | p_stCfgEventEntry | Property |  | FB_CM_Base_Config |  |
-| p_sInstancePath | Property |  | FB_Base |  |
+| p_tmCfgBiStableDelay | Property |  | FB_CM_Valve_Base_Config |  |
 
 ## Relationships
 

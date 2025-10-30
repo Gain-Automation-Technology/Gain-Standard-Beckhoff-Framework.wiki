@@ -56,13 +56,13 @@ classDiagram
 |------|------|----------|---------------|-------------|
 | m_AddHmi | Method | BOOL | FB_MachineControlsManager | Method to add HMI |
 | m_Main | Method |  | FB_MachineControlsManager | Main method of the Manager. |
-| p_bReqStart | Property |  | FB_MachineControlsManager |  |
-| p_bReqStop | Property |  | FB_MachineControlsManager |  |
-| p_eActMode | Property |  | FB_MachineControlsManager |  |
-| p_eActState | Property |  | FB_MachineControlsManager |  |
-| p_eReqMode | Property |  | FB_MachineControlsManager |  |
+| p_bReqStart | Property | = &#39;call&#39;} | FB_MachineControlsManager |  |
+| p_bReqStop | Property | = &#39;call&#39;} | FB_MachineControlsManager |  |
+| p_eActMode | Property | = &#39;call&#39;} | FB_MachineControlsManager |  |
+| p_eActState | Property | = &#39;call&#39;} | FB_MachineControlsManager |  |
+| p_eReqMode | Property | = &#39;call&#39;} | FB_MachineControlsManager |  |
 | p_itfConfig | Property |  | FB_MachineControlsManager |  |
-| p_sInstancePath | Property |  | FB_Base |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships
 

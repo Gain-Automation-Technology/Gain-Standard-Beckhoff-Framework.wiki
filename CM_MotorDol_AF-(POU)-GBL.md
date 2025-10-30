@@ -63,29 +63,29 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| m_AddHmi | Method | ITF_Hmi_Base | FB_CM_Base | Method to add HMI. Returns TRUE if HMI is added. |
 | m_Main | Method |  | CM_MotorDol_AF | Main method of the Control Module |
 | m_MoveToPosition | Method |  | CM_MotorDol_AF | Move the motor to a specific position  Returns TRUE if motor is in requested position |
 | m_SetPosition | Method |  | CM_MotorDol_AF | Set the actual position of the motor. Formula: fOffset = Actual hardware position - i_fActPosition  Returns TRUE if offset is written to the configuration struct. |
-| m_Stop | Method |  | CM_MotorDol_AF | Stop the motor. Returns TRUE if motor has stopped. |
-| p_bStaInPosition | Property |  | CM_MotorDol_AF |  |
-| p_fStaPosition | Property |  | CM_MotorDol_AF |  |
-| p_rstConfigAF | Property |  | CM_MotorDol_AF |  |
 | m_StartFwd | Method |  | CM_MotorDol_Base | Start moving the motor forward. Returns TRUE when motor is running forward |
 | m_StartRev | Method |  | CM_MotorDol_Base | Start moving the motor in reverse Returns TRUE if motor is running in reverse |
-| m_AddHmi | Method | ITF_Hmi_Base | FB_CM_Base | Method to add HMI. Returns TRUE if HMI is added. |
-| p_itfAlarms | Property |  | CM_MotorDol |  |
-| p_itfConfig | Property |  | CM_MotorDol |  |
-| p_itfHardware | Property |  | CM_MotorDol |  |
-| p_itfStatistics | Property |  | CM_MotorDol |  |
+| m_Stop | Method |  | CM_MotorDol_AF | Stop the motor. Returns TRUE if motor has stopped. |
+| p_bAlwManualCtrl | Property |  | FB_CM_Base |  |
+| p_bStaEnable | Property |  | FB_CM_Base |  |
+| p_bStaInPosition | Property |  | CM_MotorDol_AF |  |
 | p_bStaReady | Property |  | CM_MotorDol_Base |  |
 | p_bStaRunningFwd | Property |  | CM_MotorDol_Base |  |
 | p_bStaRunningRev | Property |  | CM_MotorDol_Base |  |
 | p_bStaStandstill | Property |  | CM_MotorDol_Base |  |
-| p_bAlwManualCtrl | Property |  | FB_CM_Base |  |
-| p_bStaEnable | Property |  | FB_CM_Base |  |
 | p_eAlarmState | Property |  | FB_CM_Base |  |
+| p_fStaPosition | Property |  | CM_MotorDol_AF |  |
 | p_itfAlarmCollector | Property |  | FB_CM_Base |  |
-| p_sInstancePath | Property |  | FB_Base |  |
+| p_itfAlarms | Property |  | CM_MotorDol |  |
+| p_itfConfig | Property |  | CM_MotorDol |  |
+| p_itfHardware | Property |  | CM_MotorDol |  |
+| p_itfStatistics | Property |  | CM_MotorDol |  |
+| p_rstConfigAF | Property |  | CM_MotorDol_AF |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships
 

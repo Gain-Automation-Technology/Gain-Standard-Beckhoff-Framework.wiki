@@ -45,14 +45,14 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| m_Main | Method |  | FB_Base | Main method of the FB |
 | p_aItfDiBtnStart | Property |  | FB_MachineControlsManager_Config |  |
 | p_aItfDiBtnStop | Property |  | FB_MachineControlsManager_Config |  |
 | p_itfDoStartButtonLight | Property |  | FB_MachineControlsManager_Config |  |
 | p_itfDoStopButtonLight | Property |  | FB_MachineControlsManager_Config |  |
 | p_itfStackLight | Property |  | FB_MachineControlsManager_Config |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 | p_tmStartButtonLight_FlashTime | Property |  | FB_MachineControlsManager_Config |  |
-| m_Main | Method |  | FB_Base | Main method of the FB |
-| p_sInstancePath | Property |  | FB_Base |  |
 
 ## Relationships
 

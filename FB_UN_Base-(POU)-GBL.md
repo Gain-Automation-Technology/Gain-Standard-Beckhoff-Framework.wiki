@@ -54,11 +54,11 @@ classDiagram
 |------|------|----------|---------------|-------------|
 | m_AddHmi | Method |  | FB_UN_Base | Method to add HMI. Returns TRUE if HMI is added. |
 | m_Main | Method |  | FB_UN_Base | Main method of the FB |
-| p_bStaEnable | Property |  | FB_UN_Base |  |
-| p_bStaSimulation_On | Property |  | FB_UN_Base |  |
+| p_bStaEnable | Property | BOOL | FB_UN_Base |  |
+| p_bStaSimulation_On | Property | BOOL | FB_UN_Base |  |
 | p_itfAlarmCollector | Property |  | FB_UN_Base |  |
-| p_rstStaPackML | Property |  | FB_UN_Base |  |
-| p_sInstancePath | Property |  | FB_Base |  |
+| p_rstStaPackML | Property | REFERENCE TO ST_PackML_Status | FB_UN_Base |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships
 

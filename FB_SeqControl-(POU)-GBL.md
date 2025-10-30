@@ -52,18 +52,18 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
-| m_getResult | Method | ITF_FB_SeqControl | FB_SeqControl | Update the sequencer and get an interface to the sequencer Call this method after te CASE structure The interface can be uses as result of a procedure call |
 | m_Main | Method |  | FB_SeqControl | Main method of the FB. |
 | m_ReqStep | Method |  | FB_SeqControl | Method for changing actual step to requested step. |
 | m_Update | Method |  | FB_SeqControl | Update the logger Call this method after te CASE structure |
+| m_getResult | Method | ITF_FB_SeqControl | FB_SeqControl | Update the sequencer and get an interface to the sequencer Call this method after te CASE structure The interface can be uses as result of a procedure call |
 | p_bStaEntry | Property |  | FB_SeqControl |  |
 | p_bStaError | Property |  | FB_SeqControl |  |
 | p_bStaReady | Property |  | FB_SeqControl |  |
 | p_nActStep | Property |  | FB_SeqControl |  |
 | p_rstaHistory | Property |  | FB_SeqControl |  |
 | p_sActStep | Property |  | FB_SeqControl |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 | p_tmStepTime | Property |  | FB_SeqControl |  |
-| p_sInstancePath | Property |  | FB_Base |  |
 
 ## Relationships
 

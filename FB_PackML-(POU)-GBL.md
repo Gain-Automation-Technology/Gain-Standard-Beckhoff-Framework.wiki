@@ -105,23 +105,23 @@ classDiagram
 | m_ReqUnsuspend | Method |  | FB_PackML | Method to request unsuspend state. Returns TRUE if actual state is NOT Suspending and NOT Suspended. |
 | m_SetChildCommand | Method | BOOL | FB_PackML | Set child command |
 | m_UpdateStatus | Method |  | FB_PackML | PackML status for an EM or unit.  Gets the PackML status of the child EMs |
-| p_bAlwStateChange | Property |  | FB_PackML |  |
-| p_bCfgEnable | Property |  | FB_PackML |  |
-| p_bStaEnabled | Property |  | FB_PackML |  |
-| p_bStateComplete | Property |  | FB_PackML |  |
-| p_bStateEntry | Property |  | FB_PackML |  |
-| p_bSubStateEntry | Property |  | FB_PackML |  |
-| p_eActCntrlCmd | Property |  | FB_PackML |  |
-| p_eActMode | Property |  | FB_PackML |  |
-| p_eActReqMode | Property |  | FB_PackML |  |
-| p_eActReqState | Property |  | FB_PackML |  |
-| p_eActState | Property |  | FB_PackML |  |
-| p_eReqMode | Property |  | FB_PackML |  |
-| p_itfStatusManager | Property |  | FB_PackML |  |
-| p_nActReqSubState | Property |  | FB_PackML |  |
-| p_nActSubState | Property |  | FB_PackML |  |
-| p_tmStateTime | Property |  | FB_PackML |  |
-| p_sInstancePath | Property |  | FB_Base |  |
+| p_bAlwStateChange | Property | = &#39;call&#39;} | FB_PackML |  |
+| p_bCfgEnable | Property | = &#39;call&#39;} | FB_PackML |  |
+| p_bStaEnabled | Property | = &#39;call&#39;} | FB_PackML |  |
+| p_bStateComplete | Property | = &#39;call&#39;} | FB_PackML |  |
+| p_bStateEntry | Property | = &#39;call&#39;} | FB_PackML |  |
+| p_bSubStateEntry | Property | = &#39;call&#39;} | FB_PackML |  |
+| p_eActCntrlCmd | Property | = &#39;call&#39;} | FB_PackML |  |
+| p_eActMode | Property | = &#39;call&#39;} | FB_PackML |  |
+| p_eActReqMode | Property | = &#39;call&#39;} | FB_PackML |  |
+| p_eActReqState | Property | = &#39;call&#39;} | FB_PackML |  |
+| p_eActState | Property | = &#39;call&#39;} | FB_PackML |  |
+| p_eReqMode | Property | = &#39;call&#39;} | FB_PackML |  |
+| p_itfStatusManager | Property | ITF_PackML_StatusManager | FB_PackML |  |
+| p_nActReqSubState | Property | = &#39;call&#39;} | FB_PackML |  |
+| p_nActSubState | Property | = &#39;call&#39;} | FB_PackML |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
+| p_tmStateTime | Property | = &#39;call&#39;} | FB_PackML |  |
 
 ## Relationships
 

@@ -78,7 +78,7 @@ classDiagram
 | m_InitLog | Method |  | FB_LoggerCore | Method to add the header to the logger. Takes as input the instance name, the method name, function name and a description. |
 | m_Main | Method |  | FB_LoggerCore | Main method of the FB. |
 | p_eSeverityLevel | Property |  | FB_LoggerCore |  |
-| p_sInstancePath | Property |  | FB_Base |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships
 

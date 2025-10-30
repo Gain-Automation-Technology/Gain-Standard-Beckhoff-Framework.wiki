@@ -69,12 +69,12 @@ classDiagram
 | p_bTriggerOsrMinute | Property |  | FB_System |  |
 | p_dtLocalSystemTime | Property |  | FB_System |  |
 | p_sHmiFormatDateTime | Property |  | FB_System |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 | p_sLocalDateYYYYMMDD | Property |  | FB_System |  |
 | p_sLocalTimeHHMMSS | Property |  | FB_System |  |
 | p_stLocalTime | Property |  | FB_System |  |
 | p_tmLicense_TimeTillShutDown | Property |  | FB_System |  |
 | p_tmTaskCycleTime | Property |  | FB_System |  |
-| p_sInstancePath | Property |  | FB_Base |  |
 
 ## Relationships
 

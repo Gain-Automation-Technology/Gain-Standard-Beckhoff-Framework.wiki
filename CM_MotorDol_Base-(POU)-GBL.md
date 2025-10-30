@@ -51,20 +51,20 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| m_AddHmi | Method | ITF_Hmi_Base | FB_CM_Base | Method to add HMI. Returns TRUE if HMI is added. |
+| m_Main | Method |  | FB_CM_Base | Main method of the FB |
 | m_StartFwd | Method |  | CM_MotorDol_Base | Start moving the motor forward. Returns TRUE when motor is running forward |
 | m_StartRev | Method |  | CM_MotorDol_Base | Start moving the motor in reverse Returns TRUE if motor is running in reverse |
 | m_Stop | Method |  | CM_MotorDol_Base | Stop the motor.  Returns TRUE if motor has stopped. |
+| p_bAlwManualCtrl | Property |  | FB_CM_Base |  |
+| p_bStaEnable | Property |  | FB_CM_Base |  |
 | p_bStaReady | Property |  | CM_MotorDol_Base |  |
 | p_bStaRunningFwd | Property |  | CM_MotorDol_Base |  |
 | p_bStaRunningRev | Property |  | CM_MotorDol_Base |  |
 | p_bStaStandstill | Property |  | CM_MotorDol_Base |  |
-| m_AddHmi | Method | ITF_Hmi_Base | FB_CM_Base | Method to add HMI. Returns TRUE if HMI is added. |
-| m_Main | Method |  | FB_CM_Base | Main method of the FB |
-| p_bAlwManualCtrl | Property |  | FB_CM_Base |  |
-| p_bStaEnable | Property |  | FB_CM_Base |  |
 | p_eAlarmState | Property |  | FB_CM_Base |  |
 | p_itfAlarmCollector | Property |  | FB_CM_Base |  |
-| p_sInstancePath | Property |  | FB_Base |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships
 

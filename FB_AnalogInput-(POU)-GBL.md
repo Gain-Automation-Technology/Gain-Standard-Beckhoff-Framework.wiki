@@ -56,7 +56,7 @@ classDiagram
 | p_fStaValue | Property |  | FB_AnalogInput |  |
 | p_fStaValueRaw | Property |  | FB_AnalogInput |  |
 | p_itfConfig | Property |  | FB_AnalogInput |  |
-| p_sInstancePath | Property |  | FB_Base |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships
 

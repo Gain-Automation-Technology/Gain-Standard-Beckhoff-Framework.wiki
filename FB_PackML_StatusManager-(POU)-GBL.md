@@ -45,9 +45,9 @@ classDiagram
 |------|------|----------|---------------|-------------|
 | m_AddChild | Method | BOOL | FB_PackML_StatusManager | Add child |
 | m_Main | Method |  | FB_PackML_StatusManager | Main method of the FB |
-| p_bStaEnabled | Property |  | FB_PackML_StatusManager |  |
-| p_itfStatusManager | Property |  | FB_PackML_StatusManager |  |
-| p_sInstancePath | Property |  | FB_Base |  |
+| p_bStaEnabled | Property | = &#39;call&#39;} | FB_PackML_StatusManager |  |
+| p_itfStatusManager | Property | ITF_PackML_StatusManager | FB_PackML_StatusManager |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships
 

@@ -54,23 +54,23 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| m_AddHmi | Method | ITF_Hmi_Base | FB_CM_Base | Method to add HMI. Returns TRUE if HMI is added. |
+| m_Main | Method |  | FB_CM_Base | Main method of the FB |
+| m_Off | Method |  | CM_Valve_Base | Switch the valve off.  Returns TRUE if Valvue is in OFF position |
+| m_On | Method |  | CM_Valve_Base | Switch the valve on.  Returns TRUE IF Valvue is in ON position. |
+| m_Release | Method |  | CM_Valve_Base | Release the valve, the commands s_bCmdOn and s_bCmdOff will both be set to FALSE.   Returns TRUE if valve is in released or unknown position |
+| p_bAlwManualCtrl | Property |  | FB_CM_Base |  |
+| p_bStaEnable | Property |  | FB_CM_Base |  |
+| p_bStaPosOff | Property |  | CM_Valve_Base |  |
+| p_bStaPosOn | Property |  | CM_Valve_Base |  |
+| p_bStaPosReleased | Property |  | CM_Valve_Base |  |
+| p_eAlarmState | Property |  | FB_CM_Base |  |
+| p_itfAlarmCollector | Property |  | FB_CM_Base |  |
 | p_itfAlarms | Property |  | CM_Valve |  |
 | p_itfConfig | Property |  | CM_Valve |  |
 | p_itfHardware | Property |  | CM_Valve |  |
 | p_itfStatistics | Property |  | CM_Valve |  |
-| m_Off | Method |  | CM_Valve_Base | Switch the valve off.  Returns TRUE if Valvue is in OFF position |
-| m_On | Method |  | CM_Valve_Base | Switch the valve on.  Returns TRUE IF Valvue is in ON position. |
-| m_Release | Method |  | CM_Valve_Base | Release the valve, the commands s_bCmdOn and s_bCmdOff will both be set to FALSE.   Returns TRUE if valve is in released or unknown position |
-| m_AddHmi | Method | ITF_Hmi_Base | FB_CM_Base | Method to add HMI. Returns TRUE if HMI is added. |
-| m_Main | Method |  | FB_CM_Base | Main method of the FB |
-| p_bStaPosOff | Property |  | CM_Valve_Base |  |
-| p_bStaPosOn | Property |  | CM_Valve_Base |  |
-| p_bStaPosReleased | Property |  | CM_Valve_Base |  |
-| p_bAlwManualCtrl | Property |  | FB_CM_Base |  |
-| p_bStaEnable | Property |  | FB_CM_Base |  |
-| p_eAlarmState | Property |  | FB_CM_Base |  |
-| p_itfAlarmCollector | Property |  | FB_CM_Base |  |
-| p_sInstancePath | Property |  | FB_Base |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships
 

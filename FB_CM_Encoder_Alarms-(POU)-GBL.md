@@ -46,7 +46,7 @@ classDiagram
 | p_itfAlmAxis | Property |  | FB_CM_Encoder_Base_Alarms |  |
 | p_itfAlmServoCommand | Property |  | FB_CM_Encoder_Base_Alarms |  |
 | p_itfAlmWriteEncoderOffset | Property |  | FB_CM_Encoder_Base_Alarms |  |
-| p_sInstancePath | Property |  | FB_Base |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships
 

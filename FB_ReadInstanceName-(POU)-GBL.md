@@ -27,7 +27,7 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
-| p_sPath | Property |  | FB_ReadInstanceName |  |
+| p_sPath | Property | = &#39;call&#39;} | FB_ReadInstanceName |  |
 
 
 

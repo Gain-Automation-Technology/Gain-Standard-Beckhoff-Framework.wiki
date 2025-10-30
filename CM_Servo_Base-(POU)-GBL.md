@@ -107,6 +107,9 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| m_AddAddOn | Method | ITF_CM_ServoAddOn | CM_Encoder_Base | Add AddOn (I_CM_ServoAddOn) |
+| m_AddHmi | Method | ITF_Hmi_Base | FB_CM_Base | Method to add HMI. Returns TRUE if HMI is added. |
+| m_CalculateBiasOffset | Method | LREAL | CM_Encoder_Base | Calibrate the axis  Returns TRUE when calculation is ready. |
 | m_EmrStop | Method |  | CM_Servo_Base | Emergency Stop, stop the axis. Uses the Beckhoff library function MC_Stop Returns TRUE if axis is stopped. |
 | m_FastTask | Method |  | CM_Servo_Base | Call all the fast task function blocks inside this method. Returns TRUE when METHOD is called |
 | m_GearIn | Method |  | CM_Servo_Base | Activates a linear master-slave coupling (gear coupling). The gear ratio is fixed.  Uses the Beckhoff library function MC_GearIn  Returns TRUE if coupling was succesful |
@@ -122,19 +125,35 @@ classDiagram
 | m_MoveRelative | Method |  | CM_Servo_Base | Start relative movement. Give acceleration, deceleration, jerk, speed and position as input. Uses the Beckhoff library function MC_MoveRelative    Returns TRUE when movement is started |
 | m_MoveSuperImposed | Method |  | CM_Servo_Base | Starts a relative superimposed movement while the axis is already moving.  Uses the Beckhoff library function MC_MoveSuperImposed  Returns TRUE if superimposed movement was succesfully completed. |
 | m_MoveVelocity | Method |  | CM_Servo_Base | Start forwards movement. Give acceleration, deceleration, jerk, and speed as input. Uses the Beckhoff library function MC_MoveVelocity   Returns TRUE when the action is started. |
+| m_NCReadParam | Method | BOOL | CM_Encoder_Base | Reads the parameter indicated by the parameter number. Uses the Beckhoff library function MC_ReadParameter Returns TRUE when parameter is read. |
+| m_NCWriteBoolParam | Method | BOOL | CM_Encoder_Base | Writes the value given as input to the BOOL-parameter indicated by the parameter number. Uses the Beckhoff library function MC_WriteBoolParameter Returns TRUE when BOOL parameter is written. |
+| m_NCWriteParam | Method | BOOL | CM_Encoder_Base | Writes the value given as input to the parameter indicated by the parameter number. Uses the Beckhoff library function MC_WriteParameter Returns TRUE when parameter is written. |
 | m_PowerOff | Method |  | CM_Servo_Base | Power off Axis.  Uses the Beckhoff library function MC_Power Returns TRUE if servo is disabled/not ready to move. |
 | m_PowerOn | Method |  | CM_Servo_Base | Power on Axis.  Uses the Beckhoff library function MC_Power Returns TRUE if servo is enabled/ready to move |
+| m_ResetCalibration | Method | BOOL | CM_Encoder_Base | Reset the reference without performing any motion or changing the position. Uses the Beckhoff library function MC_Home Returns TRUE when calibration/reference is reset. |
+| m_SetHomed | Method | BOOL | CM_Encoder_Base | Set the reference without performing any motion or changing position. Uses the Beckhoff library function MC_Home  Returns TRUE if reference is set. |
+| m_SetPosition | Method | BOOL | CM_Encoder_Base | Set the actual Position with i_fPosition. Uses the Beckhoff library function MC_SetPosition Returns TRUE if actual position is set with i_fPosition |
+| m_SetServoCommandError | Method | STRING | CM_Encoder_Base | Set Servo Command Error with i_sValue as Error value |
 | m_Stop | Method |  | CM_Servo_Base | Stops an axis with a defined braking ramp and locks it against other motion commands. Uses the Beckhoff library function MC_Stop    Returns TRUE if axis has stopped. |
 | m_UpdateAxisState | Method |  | CM_Servo_Base | Update the axis state. |
+| m_WritePositionBias | Method | BOOL | CM_Encoder_Base | Write position bias.  Uses the Beckhoff library function MC_Home. Write the bias (&#39;AxisEncoderOffset&#39;) from &#39;i_stConfig.fSetReferencePos)&#39; to the axis.  Returns TRUE if servo is referenced AND ready to move. |
 | p_anActiveCamTables | Property |  | CM_Servo_Base |  |
 | p_astCamtableState | Property |  | CM_Servo_Base |  |
+| p_bAlwManualCtrl | Property |  | FB_CM_Base |  |
 | p_bStaAxisPowerOn | Property |  | CM_Servo_Base |  |
+| p_bStaEnable | Property |  | FB_CM_Base |  |
+| p_bStaHomed | Property |  | CM_Encoder_Base |  |
 | p_bStaInPos | Property |  | CM_Servo_Base |  |
 | p_bStaInPositionTolerance | Property |  | CM_Servo_Base |  |
 | p_bStaInSynchronizedMotion | Property |  | CM_Servo_Base |  |
 | p_bStaReady | Property |  | CM_Servo_Base |  |
+| p_eAlarmState | Property |  | FB_CM_Base |  |
 | p_eStaCoupleState | Property |  | CM_Servo_Base |  |
+| p_fStaActAcc | Property |  | CM_Encoder_Base |  |
+| p_fStaActPos | Property |  | CM_Encoder_Base |  |
+| p_fStaActSpeed | Property |  | CM_Encoder_Base |  |
 | p_fStaActTorque | Property |  | CM_Servo_Base |  |
+| p_fStaModuloActPos | Property |  | CM_Encoder_Base |  |
 | p_fStaModuloSetPos | Property |  | CM_Servo_Base |  |
 | p_fStaPosDiff | Property |  | CM_Servo_Base |  |
 | p_fStaReqPosition | Property |  | CM_Servo_Base |  |
@@ -142,35 +161,16 @@ classDiagram
 | p_fStaSetJerk | Property |  | CM_Servo_Base |  |
 | p_fStaSetPos | Property |  | CM_Servo_Base |  |
 | p_fStaSetVelo | Property |  | CM_Servo_Base |  |
+| p_itfAlarmCollector | Property |  | FB_CM_Base |  |
 | p_nModuloSetTurns | Property |  | CM_Servo_Base |  |
-| m_AddAddOn | Method | ITF_CM_ServoAddOn | CM_Encoder_Base | Add AddOn (I_CM_ServoAddOn) |
-| m_CalculateBiasOffset | Method | LREAL | CM_Encoder_Base | Calibrate the axis  Returns TRUE when calculation is ready. |
-| m_NCReadParam | Method | BOOL | CM_Encoder_Base | Reads the parameter indicated by the parameter number. Uses the Beckhoff library function MC_ReadParameter Returns TRUE when parameter is read. |
-| m_NCWriteBoolParam | Method | BOOL | CM_Encoder_Base | Writes the value given as input to the BOOL-parameter indicated by the parameter number. Uses the Beckhoff library function MC_WriteBoolParameter Returns TRUE when BOOL parameter is written. |
-| m_NCWriteParam | Method | BOOL | CM_Encoder_Base | Writes the value given as input to the parameter indicated by the parameter number. Uses the Beckhoff library function MC_WriteParameter Returns TRUE when parameter is written. |
-| m_ResetCalibration | Method | BOOL | CM_Encoder_Base | Reset the reference without performing any motion or changing the position. Uses the Beckhoff library function MC_Home Returns TRUE when calibration/reference is reset. |
-| m_SetHomed | Method | BOOL | CM_Encoder_Base | Set the reference without performing any motion or changing position. Uses the Beckhoff library function MC_Home  Returns TRUE if reference is set. |
-| m_SetPosition | Method | BOOL | CM_Encoder_Base | Set the actual Position with i_fPosition. Uses the Beckhoff library function MC_SetPosition Returns TRUE if actual position is set with i_fPosition |
-| m_SetServoCommandError | Method | STRING | CM_Encoder_Base | Set Servo Command Error with i_sValue as Error value |
-| m_WritePositionBias | Method | BOOL | CM_Encoder_Base | Write position bias.  Uses the Beckhoff library function MC_Home. Write the bias (&#39;AxisEncoderOffset&#39;) from &#39;i_stConfig.fSetReferencePos)&#39; to the axis.  Returns TRUE if servo is referenced AND ready to move. |
-| m_AddHmi | Method | ITF_Hmi_Base | FB_CM_Base | Method to add HMI. Returns TRUE if HMI is added. |
-| p_bStaHomed | Property |  | CM_Encoder_Base |  |
-| p_fStaActAcc | Property |  | CM_Encoder_Base |  |
-| p_fStaActPos | Property |  | CM_Encoder_Base |  |
-| p_fStaActSpeed | Property |  | CM_Encoder_Base |  |
-| p_fStaModuloActPos | Property |  | CM_Encoder_Base |  |
 | p_nStaModuloActTurns | Property |  | CM_Encoder_Base |  |
 | p_nStaNCErrorCode | Property |  | CM_Encoder_Base |  |
-| p_pIQAxis | Property |  | CM_Encoder_Base |  |
+| p_pIQAxis | Property | POINTER TO AXIS_REF | CM_Encoder_Base |  |
 | p_rstAxisParameterSet | Property |  | CM_Encoder_Base |  |
 | p_rstAxisRef | Property |  | CM_Encoder_Base |  |
 | p_rstAxisStatus | Property |  | CM_Encoder_Base |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 | p_stNcToPlc | Property |  | CM_Encoder_Base |  |
-| p_bAlwManualCtrl | Property |  | FB_CM_Base |  |
-| p_bStaEnable | Property |  | FB_CM_Base |  |
-| p_eAlarmState | Property |  | FB_CM_Base |  |
-| p_itfAlarmCollector | Property |  | FB_CM_Base |  |
-| p_sInstancePath | Property |  | FB_Base |  |
 
 ## Relationships
 

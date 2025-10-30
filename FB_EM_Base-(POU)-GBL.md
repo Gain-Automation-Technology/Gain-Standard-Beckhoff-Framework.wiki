@@ -55,10 +55,10 @@ classDiagram
 | m_AddHmi | Method |  | FB_EM_Base | Method to add HMI. Returns TRUE if HMI is added. |
 | m_Main | Method |  | FB_EM_Base | Main method of the FB |
 | p_bStaEnable | Property |  | FB_EM_Base |  |
-| p_bStaSimulation_On | Property |  | FB_EM_Base |  |
+| p_bStaSimulation_On | Property | BOOL | FB_EM_Base |  |
 | p_itfAlarmCollector | Property |  | FB_EM_Base |  |
-| p_rstStaPackML | Property |  | FB_EM_Base |  |
-| p_sInstancePath | Property |  | FB_Base |  |
+| p_rstStaPackML | Property | REFERENCE TO ST_PackML_Status | FB_EM_Base |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships
 

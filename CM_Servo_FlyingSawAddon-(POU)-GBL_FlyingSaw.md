@@ -46,7 +46,7 @@ classDiagram
 | m_GearInPos | Method |  | CM_Servo_FlyingSawAddon | Couples the slave (at a set position) to the master (at a set position). Uses the Beckhoff library function MC_GearInPos  Returns TRUE if coupling was succesful |
 | m_GearInSpeed | Method |  | CM_Servo_FlyingSawAddon | Couples the slave (at a set speed) to the master (at a set speed). Uses the Beckhoff library function MC_GearInVelo  Returns TRUE if coupling was succesful |
 | m_Main | Method |  | CM_Servo_FlyingSawAddon | Main method of the AddOn Control Module |
-| p_itfAxis | Property |  | CM_Servo_FlyingSawAddon |  |
+| p_itfAxis | Property | GBL.ITF_CM_Encoder_Base | CM_Servo_FlyingSawAddon |  |
 
 ## Relationships
 

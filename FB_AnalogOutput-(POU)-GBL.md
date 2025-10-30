@@ -50,7 +50,7 @@ classDiagram
 | p_fStaValueRaw | Property |  | FB_AnalogOutput |  |
 | p_fValue | Property |  | FB_AnalogOutput |  |
 | p_itfConfig | Property |  | FB_AnalogOutput |  |
-| p_sInstancePath | Property |  | FB_Base |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships
 

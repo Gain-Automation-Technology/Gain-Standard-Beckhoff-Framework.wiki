@@ -45,14 +45,14 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
-| p_tmFilterTime | Property |  | FB_AnalogInput_Config |  |
 | m_Main | Method |  | FB_Base | Main method of the FB |
 | p_bLimitValToMinMax | Property |  | FB_Analog_Config |  |
 | p_fInMax | Property |  | FB_Analog_Config |  |
 | p_fInMin | Property |  | FB_Analog_Config |  |
 | p_fOutMax | Property |  | FB_Analog_Config |  |
 | p_fOutMin | Property |  | FB_Analog_Config |  |
-| p_sInstancePath | Property |  | FB_Base |  |
+| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
+| p_tmFilterTime | Property |  | FB_AnalogInput_Config |  |
 
 ## Relationships
 
