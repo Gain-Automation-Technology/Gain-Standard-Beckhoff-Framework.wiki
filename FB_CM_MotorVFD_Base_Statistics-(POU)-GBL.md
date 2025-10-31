@@ -45,7 +45,7 @@ classDiagram
 | m_IncCntFaults | Method |  | FB_CM_Base_Statistics | Inc cnt faults |
 | m_Main | Method |  | FB_Base | Main method of the FB |
 | m_Reset | Method |  | FB_CM_Base_Statistics | Reset state |
-| p_nCntFaults | Property |  | FB_CM_Base_Statistics |  |
+| p_nCntFaults | Property |  | FB_CM_Base_Statistics | Get/Set configuration |
 | p_nCntStartFwd | Property | ULINT | FB_CM_MotorVFD_Base_Statistics |  |
 | p_nCntStartRev | Property | ULINT | FB_CM_MotorVFD_Base_Statistics |  |
 | p_nCntStop | Property | ULINT | FB_CM_MotorVFD_Base_Statistics |  |

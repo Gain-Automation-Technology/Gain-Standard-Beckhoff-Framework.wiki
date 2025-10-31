@@ -63,9 +63,9 @@ classDiagram
 | m_Finish | Method |  | FB_LoggerToDB | Method to write the log string containing the header and possible parameters.  Takes the severity as input. Returns TRUE if string is written to DB. |
 | m_InitLog | Method |  | FB_LoggerToDB | Method to add the header to the logger. Takes as input the instance name, the method name, function name and a description. |
 | m_Main | Method |  | FB_LoggerToDB | Main method of the FB |
-| p_eSeverityLevel | Property |  | FB_LoggerToDB |  |
-| p_nCfgMaxBufferFlushIntervalMs | Property |  | FB_LoggerToDB |  |
-| p_sCfgSeperationChars | Property |  | FB_LoggerToDB |  |
+| p_eSeverityLevel | Property |  | FB_LoggerToDB | minimum Severity level to log |
+| p_nCfgMaxBufferFlushIntervalMs | Property |  | FB_LoggerToDB | Maximum time data stays in buffers in ms |
+| p_sCfgSeperationChars | Property |  | FB_LoggerToDB | Seperation chars between variables. Example &#39;, &#39; |
 | p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships

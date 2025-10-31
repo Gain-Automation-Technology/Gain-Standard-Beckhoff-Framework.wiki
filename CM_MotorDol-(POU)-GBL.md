@@ -66,18 +66,18 @@ classDiagram
 | m_StartFwd | Method |  | CM_MotorDol_Base | Start moving the motor forward. Returns TRUE when motor is running forward |
 | m_StartRev | Method |  | CM_MotorDol_Base | Start moving the motor in reverse Returns TRUE if motor is running in reverse |
 | m_Stop | Method |  | CM_MotorDol_Base | Stop the motor.  Returns TRUE if motor has stopped. |
-| p_bAlwManualCtrl | Property |  | FB_CM_Base |  |
-| p_bStaEnable | Property |  | FB_CM_Base |  |
-| p_bStaReady | Property |  | CM_MotorDol_Base |  |
-| p_bStaRunningFwd | Property |  | CM_MotorDol_Base |  |
-| p_bStaRunningRev | Property |  | CM_MotorDol_Base |  |
-| p_bStaStandstill | Property |  | CM_MotorDol_Base |  |
-| p_eAlarmState | Property |  | FB_CM_Base |  |
-| p_itfAlarmCollector | Property |  | FB_CM_Base |  |
-| p_itfAlarms | Property |  | CM_MotorDol |  |
-| p_itfConfig | Property |  | CM_MotorDol |  |
-| p_itfHardware | Property |  | CM_MotorDol |  |
-| p_itfStatistics | Property |  | CM_MotorDol |  |
+| p_bAlwManualCtrl | Property |  | FB_CM_Base | Get &#39;Allow Manual Control&#39;  status |
+| p_bStaEnable | Property |  | FB_CM_Base | Get &#39;Enabled&#39;  status |
+| p_bStaReady | Property |  | CM_MotorDol_Base | Get a BOOLEAN indicating whether the motor is ready or not |
+| p_bStaRunningFwd | Property |  | CM_MotorDol_Base | Get a BOOLEAN indicating whether the motor is moving forward or not |
+| p_bStaRunningRev | Property |  | CM_MotorDol_Base | Get a BOOLEAN indicating whether the motor is moving in reverse or not |
+| p_bStaStandstill | Property |  | CM_MotorDol_Base | Get a BOOLEAN indicating whether the motor is in standstill or not |
+| p_eAlarmState | Property |  | FB_CM_Base | Highest active alarm state |
+| p_itfAlarmCollector | Property |  | FB_CM_Base | Status of the Alarm Collector |
+| p_itfAlarms | Property |  | CM_MotorDol | Gets the interface to the alarms |
+| p_itfConfig | Property |  | CM_MotorDol | Gets the interface to the configuration |
+| p_itfHardware | Property |  | CM_MotorDol | Gets the interface to the hardware |
+| p_itfStatistics | Property |  | CM_MotorDol | Gets the interface to the Statistics |
 | p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships

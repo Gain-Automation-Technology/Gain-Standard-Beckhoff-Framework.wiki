@@ -72,13 +72,13 @@ classDiagram
 | m_GetActiveAlarms | Method | UINT | FB_AlarmCollector | Get all alarms with a higher or same severity level as i_eMinSeverity |
 | m_GetCfgEventEntries | Method | ARRAY[1..10] OF TcEventEntry | FB_AlarmCollector | Get cfg event entries |
 | m_Main | Method |  | FB_AlarmCollector | Main method of the Alarm collector |
-| p_bStaDisabled | Property |  | FB_AlarmCollector |  |
-| p_bStaRaised | Property |  | FB_AlarmCollector |  |
-| p_eAlarmState | Property |  | FB_AlarmCollector |  |
-| p_nStaNrOfAlarmHandlers | Property |  | FB_AlarmCollector |  |
-| p_raitfAlarmHandlers | Property |  | FB_AlarmCollector |  |
+| p_bStaDisabled | Property |  | FB_AlarmCollector | If true, the alarmcollector is disabled. |
+| p_bStaRaised | Property |  | FB_AlarmCollector | An alarm is raised |
+| p_eAlarmState | Property |  | FB_AlarmCollector | Highest active alarm state |
+| p_nStaNrOfAlarmHandlers | Property |  | FB_AlarmCollector | Actual number of assigned alarm handlers to the list of alarm handlers |
+| p_raitfAlarmHandlers | Property |  | FB_AlarmCollector | Reference to list of interfaces of alarm handlers |
 | p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
-| p_stCfgEventEntry | Property |  | FB_AlarmCollector |  |
+| p_stCfgEventEntry | Property |  | FB_AlarmCollector | Optional. Event entry |
 
 ## Relationships
 

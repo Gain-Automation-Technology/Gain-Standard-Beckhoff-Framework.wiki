@@ -59,10 +59,10 @@ classDiagram
 |------|------|----------|---------------|-------------|
 | m_AddHmi | Method |  | FB_CM_Base | Method to add HMI. Returns TRUE if HMI is added. |
 | m_Main | Method |  | FB_CM_Base | Main method of the FB |
-| p_bAlwManualCtrl | Property |  | FB_CM_Base |  |
-| p_bStaEnable | Property |  | FB_CM_Base |  |
-| p_eAlarmState | Property |  | FB_CM_Base |  |
-| p_itfAlarmCollector | Property |  | FB_CM_Base |  |
+| p_bAlwManualCtrl | Property |  | FB_CM_Base | Get &#39;Allow Manual Control&#39;  status |
+| p_bStaEnable | Property |  | FB_CM_Base | Get &#39;Enabled&#39;  status |
+| p_eAlarmState | Property |  | FB_CM_Base | Highest active alarm state |
+| p_itfAlarmCollector | Property |  | FB_CM_Base | Status of the Alarm Collector |
 | p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships

@@ -57,7 +57,7 @@ classDiagram
 | m_IncRelease | Method |  | FB_CM_Valve_Base_Statistics | Inc release |
 | m_Main | Method |  | FB_Base | Main method of the FB |
 | m_Reset | Method |  | FB_CM_Valve_Base_Statistics | Reset state |
-| p_nCntFaults | Property |  | FB_CM_Base_Statistics |  |
+| p_nCntFaults | Property |  | FB_CM_Base_Statistics | Get/Set configuration |
 | p_nCntOff | Property | = &#39;call&#39;} | FB_CM_Valve_Base_Statistics |  |
 | p_nCntOn | Property | = &#39;call&#39;} | FB_CM_Valve_Base_Statistics |  |
 | p_nCntRelease | Property | = &#39;call&#39;} | FB_CM_Valve_Base_Statistics |  |

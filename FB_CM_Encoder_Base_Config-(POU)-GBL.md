@@ -54,15 +54,15 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_bCfgEnable | Property |  | FB_CM_Base_Config |  |
-| p_bEnableCalibration | Property |  | FB_CM_Encoder_Base_Config |  |
-| p_eAxisType | Property |  | FB_CM_Encoder_Base_Config |  |
-| p_fSetReferencePos | Property |  | FB_CM_Encoder_Base_Config |  |
-| p_itfAlmAxis | Property |  | FB_CM_Encoder_Base_Config |  |
-| p_itfAlmServoCommand | Property |  | FB_CM_Encoder_Base_Config |  |
-| p_itfAlmWriteEncoderOffset | Property |  | FB_CM_Encoder_Base_Config |  |
+| p_bCfgEnable | Property |  | FB_CM_Base_Config | Get/Set configuration |
+| p_bEnableCalibration | Property |  | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| p_eAxisType | Property |  | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| p_fSetReferencePos | Property |  | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| p_itfAlmAxis | Property |  | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| p_itfAlmServoCommand | Property |  | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| p_itfAlmWriteEncoderOffset | Property |  | FB_CM_Encoder_Base_Config | Get/Set configuration |
 | p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
-| p_stCfgEventEntry | Property |  | FB_CM_Base_Config |  |
+| p_stCfgEventEntry | Property |  | FB_CM_Base_Config | Optional. Event entry |
 
 ## Relationships
 

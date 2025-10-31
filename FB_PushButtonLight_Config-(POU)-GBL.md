@@ -44,8 +44,8 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_itfLight | Property |  | FB_PushButtonLight_Config |  |
-| p_itfPushButton | Property |  | FB_PushButtonLight_Config |  |
+| p_itfLight | Property |  | FB_PushButtonLight_Config | Get/Set configuration |
+| p_itfPushButton | Property |  | FB_PushButtonLight_Config | Get/Set configuration |
 | p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships

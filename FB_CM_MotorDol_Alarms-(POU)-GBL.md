@@ -46,9 +46,9 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_itfAlmFeedbackFwd | Property |  | FB_CM_MotorDol_Alarms |  |
-| p_itfAlmFeedbackRev | Property |  | FB_CM_MotorDol_Alarms |  |
-| p_itfAlmThermal | Property |  | FB_CM_MotorDol_Alarms |  |
+| p_itfAlmFeedbackFwd | Property |  | FB_CM_MotorDol_Alarms | Get/Set alarm interface |
+| p_itfAlmFeedbackRev | Property |  | FB_CM_MotorDol_Alarms | Get/Set alarm interface |
+| p_itfAlmThermal | Property |  | FB_CM_MotorDol_Alarms | Get/Set alarm interface |
 | p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships

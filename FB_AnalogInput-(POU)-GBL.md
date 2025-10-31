@@ -64,12 +64,12 @@ classDiagram
 | m_Filter | Method | LREAL // Filtered value used at q_fStaValue and p_fStaValue | FB_AnalogInput | Filter the scaled value by as filtertime |
 | m_Main | Method |  | FB_AnalogInput | Main method of the FB |
 | m_Simulation | Method | BOOL | FB_AnalogInput | Method to turn the simulation on and set simulation value with i_fValue. |
-| p_bStaError | Property |  | FB_AnalogInput |  |
-| p_bStaOverrange | Property |  | FB_AnalogInput |  |
-| p_bStaUnderrange | Property |  | FB_AnalogInput |  |
-| p_fStaValue | Property |  | FB_AnalogInput |  |
-| p_fStaValueRaw | Property |  | FB_AnalogInput |  |
-| p_itfConfig | Property |  | FB_AnalogInput |  |
+| p_bStaError | Property |  | FB_AnalogInput | Analogue input error status from hardware |
+| p_bStaOverrange | Property |  | FB_AnalogInput | Status overrange analogue input |
+| p_bStaUnderrange | Property |  | FB_AnalogInput | Status underrange analogue input |
+| p_fStaValue | Property |  | FB_AnalogInput | Scaled  value of analogue input in engineering units |
+| p_fStaValueRaw | Property |  | FB_AnalogInput | Raw value of analogue input |
+| p_itfConfig | Property |  | FB_AnalogInput | Gets the interface to the configuration |
 | p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships

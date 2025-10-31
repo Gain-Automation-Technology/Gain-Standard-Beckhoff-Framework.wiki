@@ -45,7 +45,7 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_EtherCat_NetworkStatus | Main method implementation |
-| p_itfConfig | Property |  | FB_EtherCat_NetworkStatus |  |
+| p_itfConfig | Property |  | FB_EtherCat_NetworkStatus | Gets the interface to the configuration |
 | p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships

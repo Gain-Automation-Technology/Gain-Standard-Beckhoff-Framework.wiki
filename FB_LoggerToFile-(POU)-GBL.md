@@ -89,19 +89,19 @@ classDiagram
 | m_Finish | Method |  | FB_LoggerToFile | Method to write the log string containing the header and possible parameters.  Takes the severity as input. Returns TRUE if string is written to DB. |
 | m_InitLog | Method |  | FB_LoggerToFile | Method to add the header to the logger. Takes as input the instance name, the method name, function name and a description. |
 | m_Main | Method |  | FB_LoggerToFile | Main method of the FB |
-| p_bCfgAddColumn_Instance | Property | Add column to logfile *) | FB_LoggerToFile |  |
-| p_bCfgAddColumn_Position | Property | Add column to logfile *) | FB_LoggerToFile |  |
-| p_bCfgAddColumn_PouName | Property | Add column to logfile *) | FB_LoggerToFile |  |
-| p_eCfgFileInterval | Property |  | FB_LoggerToFile |  |
-| p_eSeverityLevel | Property |  | FB_LoggerToFile |  |
-| p_nCfgFileLifeTime | Property |  | FB_LoggerToFile |  |
-| p_nCfgMaxBufferFlushIntervalMs | Property |  | FB_LoggerToFile |  |
-| p_nIsErrorCode | Property |  | FB_LoggerToFile |  |
-| p_rasCfgHeaderParamNames | Property |  | FB_LoggerToFile |  |
-| p_sCfgDirectory | Property | \Log\&#39; *) | FB_LoggerToFile |  |
-| p_sCfgFileExtension | Property |  | FB_LoggerToFile |  |
-| p_sCfgFileName | Property |  | FB_LoggerToFile |  |
-| p_sCfgSeperationChars | Property |  | FB_LoggerToFile |  |
+| p_bCfgAddColumn_Instance | Property | Add column to logfile *) | FB_LoggerToFile | Configuration: Add column to logfile |
+| p_bCfgAddColumn_Position | Property | Add column to logfile *) | FB_LoggerToFile | Configuration: Add column to logfile |
+| p_bCfgAddColumn_PouName | Property | Add column to logfile *) | FB_LoggerToFile | Configuration: Add column to logfile |
+| p_eCfgFileInterval | Property |  | FB_LoggerToFile | Interval on which a new file is created |
+| p_eSeverityLevel | Property |  | FB_LoggerToFile | minimum Severity level to log |
+| p_nCfgFileLifeTime | Property |  | FB_LoggerToFile | File life time in days, when a file lifes after the file-life-time then it is deleted. 0 = Do not delete files |
+| p_nCfgMaxBufferFlushIntervalMs | Property |  | FB_LoggerToFile | Maximum time data stays in buffers in ms |
+| p_nIsErrorCode | Property |  | FB_LoggerToFile | Errorcode write command |
+| p_rasCfgHeaderParamNames | Property |  | FB_LoggerToFile | Name of the parameter header names. Example &#39;Parameter1&#39; |
+| p_sCfgDirectory | Property | \Log\&#39; *) | FB_LoggerToFile | Name of the directory. Example &#39;C:\Log\&#39; |
+| p_sCfgFileExtension | Property |  | FB_LoggerToFile | File name extension Example &#39;csv&#39; |
+| p_sCfgFileName | Property |  | FB_LoggerToFile | Set the file name without extension and path |
+| p_sCfgSeperationChars | Property |  | FB_LoggerToFile | Seperation chars between variables. Example &#39;, &#39; |
 | p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships

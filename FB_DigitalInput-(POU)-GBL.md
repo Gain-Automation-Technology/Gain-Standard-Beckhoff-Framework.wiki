@@ -69,13 +69,13 @@ classDiagram
 | m_Filter | Method |  | FB_DigitalInput | Filter the input value by shift, on-delay and off-delay times  Returns filtered value  NOTE: When the Shift time is set to, for example, 60s, then only the first osr and osf signal during the shift time is used.  The other osr and osf signals during the 60s are ignored! Loss of signals is possible! |
 | m_Main | Method |  | FB_DigitalInput | Main method of the FB |
 | m_Simulation | Method |  | FB_DigitalInput | Method to turn the simulation on and set simulation value with i_bValue. Returns TRUE if simulation is turned ON. |
-| p_bStaValue | Property |  | FB_DigitalInput |  |
-| p_bStaValueOsf | Property |  | FB_DigitalInput |  |
-| p_bStaValueOsr | Property |  | FB_DigitalInput |  |
-| p_bStaValueRaw | Property |  | FB_DigitalInput |  |
-| p_bStaValueRawOsf | Property |  | FB_DigitalInput |  |
-| p_bStaValueRawOsr | Property |  | FB_DigitalInput |  |
-| p_itfConfig | Property |  | FB_DigitalInput |  |
+| p_bStaValue | Property |  | FB_DigitalInput | Filtered value input (can be inverted) |
+| p_bStaValueOsf | Property |  | FB_DigitalInput | Filtered value input (can be inverted) one shot falling edge value input |
+| p_bStaValueOsr | Property |  | FB_DigitalInput | Filtered value input (can be inverted) one shot rising edge value input |
+| p_bStaValueRaw | Property |  | FB_DigitalInput | Unfiltered value input (can be inverted) |
+| p_bStaValueRawOsf | Property |  | FB_DigitalInput | Unfiltered value input (can be inverted) one shot falling edge raw value input |
+| p_bStaValueRawOsr | Property |  | FB_DigitalInput | Unfiltered value input (can be inverted) one shot rising edge raw value input |
+| p_itfConfig | Property |  | FB_DigitalInput | Gets the interface to the configuration |
 | p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships

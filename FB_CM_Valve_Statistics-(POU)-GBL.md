@@ -62,7 +62,7 @@ classDiagram
 | m_Reset | Method |  | FB_CM_Valve_Statistics | Reset state |
 | m_SetMoveOffTime | Method |  | FB_CM_Valve_Statistics | Set move off time |
 | m_SetMoveOnTime | Method |  | FB_CM_Valve_Statistics | Set move on time |
-| p_nCntFaults | Property |  | FB_CM_Base_Statistics |  |
+| p_nCntFaults | Property |  | FB_CM_Base_Statistics | Get/Set configuration |
 | p_nCntOff | Property | = &#39;call&#39;} | FB_CM_Valve_Base_Statistics |  |
 | p_nCntOn | Property | = &#39;call&#39;} | FB_CM_Valve_Base_Statistics |  |
 | p_nCntRelease | Property | = &#39;call&#39;} | FB_CM_Valve_Base_Statistics |  |

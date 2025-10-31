@@ -66,7 +66,7 @@ classDiagram
 | m_Main | Method |  | FB_UN_Base | Main method of the FB |
 | p_bStaEnable | Property | BOOL | FB_UN_Base |  |
 | p_bStaSimulation_On | Property | BOOL | FB_UN_Base |  |
-| p_itfAlarmCollector | Property |  | FB_UN_Base |  |
+| p_itfAlarmCollector | Property |  | FB_UN_Base | Property to get Alarm Collector status |
 | p_rstStaPackML | Property | REFERENCE TO ST_PackML_Status | FB_UN_Base |  |
 | p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 

@@ -46,9 +46,9 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_itfAlmFeedbackBothOn | Property |  | FB_CM_Valve_Alarms |  |
-| p_itfAlmFeedbackOff | Property |  | FB_CM_Valve_Alarms |  |
-| p_itfAlmFeedbackOn | Property |  | FB_CM_Valve_Alarms |  |
+| p_itfAlmFeedbackBothOn | Property |  | FB_CM_Valve_Alarms | Get Alarm |
+| p_itfAlmFeedbackOff | Property |  | FB_CM_Valve_Alarms | Get Alarm |
+| p_itfAlmFeedbackOn | Property |  | FB_CM_Valve_Alarms | Get Alarm |
 | p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships

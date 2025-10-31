@@ -42,7 +42,7 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_bCfgInvert | Property |  | FB_DigitalOutput_Config |  |
+| p_bCfgInvert | Property |  | FB_DigitalOutput_Config | Get/Set configuration |
 | p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships

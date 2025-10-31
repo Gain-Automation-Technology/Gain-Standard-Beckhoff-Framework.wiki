@@ -73,29 +73,29 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_bCfgEnable | Property |  | FB_CM_Base_Config |  |
-| p_bEnableCalibration | Property |  | FB_CM_Encoder_Base_Config |  |
-| p_bEnableManualForward | Property |  | FB_CM_Servo_Base_Config |  |
-| p_bEnableManualReference | Property |  | FB_CM_ServoStepper_Config |  |
-| p_bEnableManualReverse | Property |  | FB_CM_Servo_Base_Config |  |
-| p_bReqPosAfterReference | Property |  | FB_CM_ServoStepper_Config |  |
-| p_eAxisType | Property |  | FB_CM_Encoder_Base_Config |  |
-| p_eSetReferencetype | Property |  | FB_CM_ServoStepper_Config |  |
-| p_fReqPosAfterReference | Property |  | FB_CM_ServoStepper_Config |  |
-| p_fSetMaxRefDistance | Property |  | FB_CM_ServoStepper_Config |  |
-| p_fSetReferencePos | Property |  | FB_CM_Encoder_Base_Config |  |
-| p_itfAlmAxis | Property |  | FB_CM_Encoder_Base_Config |  |
-| p_itfAlmNotReady | Property |  | FB_CM_Servo_Base_Config |  |
-| p_itfAlmNotRef | Property |  | FB_CM_ServoStepper_Config |  |
-| p_itfAlmRefRunning | Property |  | FB_CM_ServoStepper_Config |  |
-| p_itfAlmRefToLong | Property |  | FB_CM_ServoStepper_Config |  |
-| p_itfAlmServoCommand | Property |  | FB_CM_Encoder_Base_Config |  |
-| p_itfAlmServoDrive | Property |  | FB_CM_ServoStepper_Config |  |
-| p_itfAlmWriteEncoderOffset | Property |  | FB_CM_Encoder_Base_Config |  |
-| p_itfDtReference | Property |  | FB_CM_ServoStepper_Config |  |
+| p_bCfgEnable | Property |  | FB_CM_Base_Config | Get/Set configuration |
+| p_bEnableCalibration | Property |  | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| p_bEnableManualForward | Property |  | FB_CM_Servo_Base_Config | Get/Set configuration |
+| p_bEnableManualReference | Property |  | FB_CM_ServoStepper_Config | Get/Set configuration |
+| p_bEnableManualReverse | Property |  | FB_CM_Servo_Base_Config | Get/Set configuration |
+| p_bReqPosAfterReference | Property |  | FB_CM_ServoStepper_Config | Get/Set configuration |
+| p_eAxisType | Property |  | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| p_eSetReferencetype | Property |  | FB_CM_ServoStepper_Config | Get/Set configuration |
+| p_fReqPosAfterReference | Property |  | FB_CM_ServoStepper_Config | Get/Set configuration |
+| p_fSetMaxRefDistance | Property |  | FB_CM_ServoStepper_Config | Get/Set configuration |
+| p_fSetReferencePos | Property |  | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| p_itfAlmAxis | Property |  | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| p_itfAlmNotReady | Property |  | FB_CM_Servo_Base_Config | Get/Set configuration |
+| p_itfAlmNotRef | Property |  | FB_CM_ServoStepper_Config | Get/Set configuration |
+| p_itfAlmRefRunning | Property |  | FB_CM_ServoStepper_Config | Get/Set configuration |
+| p_itfAlmRefToLong | Property |  | FB_CM_ServoStepper_Config | Get/Set configuration |
+| p_itfAlmServoCommand | Property |  | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| p_itfAlmServoDrive | Property |  | FB_CM_ServoStepper_Config | Get/Set configuration |
+| p_itfAlmWriteEncoderOffset | Property |  | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| p_itfDtReference | Property |  | FB_CM_ServoStepper_Config | Get/Set configuration |
 | p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
-| p_stCfgEventEntry | Property |  | FB_CM_Base_Config |  |
-| p_tmReferenceTimeOut | Property |  | FB_CM_ServoStepper_Config |  |
+| p_stCfgEventEntry | Property |  | FB_CM_Base_Config | Optional. Event entry |
+| p_tmReferenceTimeOut | Property |  | FB_CM_ServoStepper_Config | Get/Set configuration |
 
 ## Relationships
 

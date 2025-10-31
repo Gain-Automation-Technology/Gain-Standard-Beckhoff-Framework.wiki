@@ -53,8 +53,8 @@ classDiagram
 | m_ForceOff | Method |  | FB_DigitalOutput | Turn force value off and reset the force value. Returns TRUE if forcing is not turned off. |
 | m_ForceOn | Method |  | FB_DigitalOutput | Turn force value on and set the value with i_bValue. Returns TRUE if forcing is turned on. |
 | m_Main | Method |  | FB_DigitalOutput | Main method of the FB |
-| p_bValue | Property |  | FB_DigitalOutput |  |
-| p_itfConfig | Property |  | FB_DigitalOutput |  |
+| p_bValue | Property |  | FB_DigitalOutput | Requested value for output (can be inverted) |
+| p_itfConfig | Property |  | FB_DigitalOutput | Gets the interface to the configuration |
 | p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships

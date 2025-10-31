@@ -45,10 +45,10 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_itfAlmAxis | Property |  | FB_CM_Encoder_Base_Alarms |  |
-| p_itfAlmNotReady | Property |  | FB_CM_Servo_Base_Alarms |  |
-| p_itfAlmServoCommand | Property |  | FB_CM_Encoder_Base_Alarms |  |
-| p_itfAlmWriteEncoderOffset | Property |  | FB_CM_Encoder_Base_Alarms |  |
+| p_itfAlmAxis | Property |  | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
+| p_itfAlmNotReady | Property |  | FB_CM_Servo_Base_Alarms | Get/Set alarm interface |
+| p_itfAlmServoCommand | Property |  | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
+| p_itfAlmWriteEncoderOffset | Property |  | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
 | p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships

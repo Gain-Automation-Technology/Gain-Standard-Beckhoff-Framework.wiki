@@ -89,14 +89,14 @@ classDiagram
 | m_StartRev | Method |  | CM_MotorVFD_Lenze_i5xx | Method to, if allowed, reverse the motor. Call once to start, use M_Halt to stop. Returns TRUE if motor is running AT wanted speed AND in the wanted direction (Reverse). |
 | m_Stop | Method |  | CM_MotorVFD_Base | Method to stop the motor, enables brake and returns true when velocity is zero. Returns TRUE if motorspeed is equal to zero. |
 | m_WriteParameters | Method |  | CM_MotorVFD_Lenze_i5xx | Method to Load all configured servicedata parameters to the inverter and give the command to store them.  Items will be retrieved FROM stServiceData.astParameter[x].rLocalPar. Returns TRUE if parameters are written or has failed to write all parameters. |
-| p_bStaMovingFwd | Property |  | CM_MotorVFD_Base |  |
-| p_bStaMovingRev | Property |  | CM_MotorVFD_Base |  |
-| p_bStaReady | Property |  | CM_MotorVFD_Lenze_i5xx |  |
-| p_bStaRunAtVelocity | Property |  | CM_MotorVFD_Base |  |
-| p_bStaStandstill | Property |  | CM_MotorVFD_Base |  |
-| p_fStaActSpeed | Property |  | CM_MotorVFD_Base |  |
-| p_itfConfig | Property |  | CM_MotorVFD_Lenze_i5xx |  |
-| p_itfStatistics | Property |  | CM_MotorVFD_Lenze_i5xx |  |
+| p_bStaMovingFwd | Property |  | CM_MotorVFD_Base | Get a BOOLEAN indicating whether the motor is moving forward or not |
+| p_bStaMovingRev | Property |  | CM_MotorVFD_Base | Get a BOOLEAN indicating whether the motor is moving in reverse or not |
+| p_bStaReady | Property |  | CM_MotorVFD_Lenze_i5xx | Get a BOOLEAN indicating whether the motor is ready or not |
+| p_bStaRunAtVelocity | Property |  | CM_MotorVFD_Base | Property that returns BOOL whether the motor runs at commanded velocity |
+| p_bStaStandstill | Property |  | CM_MotorVFD_Base | Get a BOOLEAN indicating whether the motor is in standstill or not |
+| p_fStaActSpeed | Property |  | CM_MotorVFD_Base | Property that returns LREAL with the actual speed of the motor |
+| p_itfConfig | Property |  | CM_MotorVFD_Lenze_i5xx | Gets the interface to the configuration |
+| p_itfStatistics | Property |  | CM_MotorVFD_Lenze_i5xx | Gets the interface to the Statistics |
 
 ## Relationships
 

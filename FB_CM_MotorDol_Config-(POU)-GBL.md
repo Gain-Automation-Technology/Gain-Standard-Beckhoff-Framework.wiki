@@ -64,22 +64,22 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_bCfgEnable | Property |  | FB_CM_Base_Config |  |
-| p_bCfgEnableReverse | Property |  | FB_CM_MotorDol_Base_Config |  |
-| p_itfAlmFeedbackFwd | Property |  | FB_CM_MotorDol_Config |  |
-| p_itfAlmFeedbackRev | Property |  | FB_CM_MotorDol_Config |  |
-| p_itfAlmThermal | Property |  | FB_CM_MotorDol_Config |  |
-| p_itfFbForward | Property |  | FB_CM_MotorDol_Config |  |
-| p_itfFbReverse | Property |  | FB_CM_MotorDol_Config |  |
-| p_itfForward | Property |  | FB_CM_MotorDol_Config |  |
-| p_itfReverse | Property |  | FB_CM_MotorDol_Config |  |
-| p_itfStart | Property |  | FB_CM_MotorDol_Config |  |
-| p_itfThThermOk | Property |  | FB_CM_MotorDol_Config |  |
+| p_bCfgEnable | Property |  | FB_CM_Base_Config | Get/Set configuration |
+| p_bCfgEnableReverse | Property |  | FB_CM_MotorDol_Base_Config | Get/Set configuration |
+| p_itfAlmFeedbackFwd | Property |  | FB_CM_MotorDol_Config | Get/Set configuration |
+| p_itfAlmFeedbackRev | Property |  | FB_CM_MotorDol_Config | Get/Set configuration |
+| p_itfAlmThermal | Property |  | FB_CM_MotorDol_Config | Get/Set configuration |
+| p_itfFbForward | Property |  | FB_CM_MotorDol_Config | Get/Set configuration |
+| p_itfFbReverse | Property |  | FB_CM_MotorDol_Config | Get/Set configuration |
+| p_itfForward | Property |  | FB_CM_MotorDol_Config | Get/Set configuration |
+| p_itfReverse | Property |  | FB_CM_MotorDol_Config | Get/Set configuration |
+| p_itfStart | Property |  | FB_CM_MotorDol_Config | Get/Set configuration |
+| p_itfThThermOk | Property |  | FB_CM_MotorDol_Config | Get/Set configuration |
 | p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
-| p_stCfgEventEntry | Property |  | FB_CM_Base_Config |  |
-| p_tmCfgOutputStartDelay | Property |  | FB_CM_MotorDol_Base_Config |  |
-| p_tmCfgReversingDelay | Property |  | FB_CM_MotorDol_Base_Config |  |
-| p_tmCfgStartDelay | Property |  | FB_CM_MotorDol_Base_Config |  |
+| p_stCfgEventEntry | Property |  | FB_CM_Base_Config | Optional. Event entry |
+| p_tmCfgOutputStartDelay | Property |  | FB_CM_MotorDol_Base_Config | Get/Set configuration |
+| p_tmCfgReversingDelay | Property |  | FB_CM_MotorDol_Base_Config | Get/Set configuration |
+| p_tmCfgStartDelay | Property |  | FB_CM_MotorDol_Base_Config | Get/Set configuration |
 
 ## Relationships
 

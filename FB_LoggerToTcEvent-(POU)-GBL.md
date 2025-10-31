@@ -73,15 +73,15 @@ classDiagram
 | m_Finish | Method |  | FB_LoggerToTcEvent | Method to write the log string containing the header and possible parameters.  Takes the severity as input. Returns TRUE if string is written to systems output. |
 | m_InitLog | Method |  | FB_LoggerToTcEvent | Method to add the header to the logger. Takes as input the instance name, the method name, function name and a description. |
 | m_Main | Method |  | FB_LoggerToTcEvent | Main method of the FB |
-| p_eSeverityLevel | Property |  | FB_LoggerToTcEvent |  |
-| p_sCfgSeperationChars | Property |  | FB_LoggerToTcEvent |  |
+| p_eSeverityLevel | Property |  | FB_LoggerToTcEvent | minimum Severity level to log |
+| p_sCfgSeperationChars | Property |  | FB_LoggerToTcEvent | Seperation chars between variables. Example &#39;, &#39; |
 | p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
-| p_stDebugEventEntry | Property |  | FB_LoggerToTcEvent |  |
-| p_stErrorEventEntry | Property |  | FB_LoggerToTcEvent |  |
-| p_stFatalEventEntry | Property |  | FB_LoggerToTcEvent |  |
-| p_stInfoEventEntry | Property |  | FB_LoggerToTcEvent |  |
-| p_stTraceEventEntry | Property |  | FB_LoggerToTcEvent |  |
-| p_stWarningEventEntry | Property |  | FB_LoggerToTcEvent |  |
+| p_stDebugEventEntry | Property |  | FB_LoggerToTcEvent | Set Debug event entry |
+| p_stErrorEventEntry | Property |  | FB_LoggerToTcEvent | Set Error event entry |
+| p_stFatalEventEntry | Property |  | FB_LoggerToTcEvent | Set Fatal event entry |
+| p_stInfoEventEntry | Property |  | FB_LoggerToTcEvent | Set Info event entry |
+| p_stTraceEventEntry | Property |  | FB_LoggerToTcEvent | Set Trace event entry |
+| p_stWarningEventEntry | Property |  | FB_LoggerToTcEvent | Set Warning event entry |
 
 ## Relationships
 

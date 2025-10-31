@@ -55,9 +55,9 @@ classDiagram
 | m_ForceOff | Method |  | FB_AnalogOutput | Turn force value off and reset the force value. Returns TRUE if forcing is not turned off. |
 | m_ForceOn | Method |  | FB_AnalogOutput | Turn force value on and set the value with i_fValue. Returns TRUE if forcing is turned on. |
 | m_Main | Method |  | FB_AnalogOutput | Main method of the FB |
-| p_fStaValueRaw | Property |  | FB_AnalogOutput |  |
-| p_fValue | Property |  | FB_AnalogOutput |  |
-| p_itfConfig | Property |  | FB_AnalogOutput |  |
+| p_fStaValueRaw | Property |  | FB_AnalogOutput | Raw value of analogue output |
+| p_fValue | Property |  | FB_AnalogOutput | Output data value in engineering units |
+| p_itfConfig | Property |  | FB_AnalogOutput | Gets the interface to the configuration |
 | p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships

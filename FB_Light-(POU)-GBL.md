@@ -53,7 +53,7 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Light | Main method of the FB |
-| p_itfConfig | Property |  | FB_Light |  |
+| p_itfConfig | Property |  | FB_Light | Gets the interface to the configuration |
 | p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships

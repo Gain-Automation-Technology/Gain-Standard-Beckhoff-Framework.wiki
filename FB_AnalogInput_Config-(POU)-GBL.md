@@ -47,13 +47,13 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_bLimitValToMinMax | Property |  | FB_Analog_Config |  |
-| p_fInMax | Property |  | FB_Analog_Config |  |
-| p_fInMin | Property |  | FB_Analog_Config |  |
-| p_fOutMax | Property |  | FB_Analog_Config |  |
-| p_fOutMin | Property |  | FB_Analog_Config |  |
+| p_bLimitValToMinMax | Property |  | FB_Analog_Config | Get/Set configuration |
+| p_fInMax | Property |  | FB_Analog_Config | Get/Set configuration |
+| p_fInMin | Property |  | FB_Analog_Config | Get/Set configuration |
+| p_fOutMax | Property |  | FB_Analog_Config | Get/Set configuration |
+| p_fOutMin | Property |  | FB_Analog_Config | Get/Set configuration |
 | p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
-| p_tmFilterTime | Property |  | FB_AnalogInput_Config |  |
+| p_tmFilterTime | Property |  | FB_AnalogInput_Config | Get/Set configuration |
 
 ## Relationships
 

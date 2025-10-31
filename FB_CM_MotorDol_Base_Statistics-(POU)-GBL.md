@@ -61,7 +61,7 @@ classDiagram
 | m_IncStartRev | Method |  | FB_CM_MotorDol_Base_Statistics | Inc start rev |
 | m_Main | Method |  | FB_Base | Main method of the FB |
 | m_Reset | Method |  | FB_CM_MotorDol_Base_Statistics | Reset state |
-| p_nCntFaults | Property |  | FB_CM_Base_Statistics |  |
+| p_nCntFaults | Property |  | FB_CM_Base_Statistics | Get/Set configuration |
 | p_nCntStartFwd | Property | = &#39;call&#39;} | FB_CM_MotorDol_Base_Statistics |  |
 | p_nCntStartRev | Property | = &#39;call&#39;} | FB_CM_MotorDol_Base_Statistics |  |
 | p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |

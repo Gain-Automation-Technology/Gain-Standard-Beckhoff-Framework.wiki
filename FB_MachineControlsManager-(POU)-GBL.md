@@ -81,7 +81,7 @@ classDiagram
 | p_eActMode | Property | = &#39;call&#39;} | FB_MachineControlsManager |  |
 | p_eActState | Property | = &#39;call&#39;} | FB_MachineControlsManager |  |
 | p_eReqMode | Property | = &#39;call&#39;} | FB_MachineControlsManager |  |
-| p_itfConfig | Property |  | FB_MachineControlsManager |  |
+| p_itfConfig | Property |  | FB_MachineControlsManager | Gets the interface to the configuration |
 | p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships

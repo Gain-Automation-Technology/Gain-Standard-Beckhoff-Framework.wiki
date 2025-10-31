@@ -63,7 +63,7 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_StackLights | Main method of the FB |
-| p_itfConfig | Property |  | FB_StackLights |  |
+| p_itfConfig | Property |  | FB_StackLights | Gets the interface to the configuration |
 | p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships

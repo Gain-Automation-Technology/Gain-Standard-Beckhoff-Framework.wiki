@@ -73,17 +73,17 @@ classDiagram
 | m_CmdRaise | Method |  | FB_AlarmHandler | Methode to set the alarm with optional message texts, with adjustable delay time |
 | m_Main | Method |  | FB_AlarmHandler | Main method of the Alarm handler |
 | m_Update | Method |  | FB_AlarmHandler | Set value |
-| p_bStaClearable | Property |  | FB_AlarmHandler |  |
-| p_bStaEnabled | Property |  | FB_AlarmHandler |  |
-| p_bStaRaised | Property |  | FB_AlarmHandler |  |
-| p_eAlarmState | Property |  | FB_AlarmHandler |  |
-| p_itfAlarmCollector | Property |  | FB_AlarmHandler |  |
-| p_itfConfig | Property |  | FB_AlarmHandler |  |
-| p_sEventText | Property |  | FB_AlarmHandler |  |
+| p_bStaClearable | Property |  | FB_AlarmHandler | Alarm can be cleared |
+| p_bStaEnabled | Property |  | FB_AlarmHandler | Alarm is enabled |
+| p_bStaRaised | Property |  | FB_AlarmHandler | Alarm is raised |
+| p_eAlarmState | Property |  | FB_AlarmHandler | Active alarm state |
+| p_itfAlarmCollector | Property |  | FB_AlarmHandler | Gets the interface to the configuration |
+| p_itfConfig | Property |  | FB_AlarmHandler | Gets the interface to the configuration |
+| p_sEventText | Property |  | FB_AlarmHandler | Additional event text of the alarm |
 | p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
-| p_stIpSourceInfo | Property |  | FB_AlarmHandler |  |
-| p_tmTimeCleared | Property |  | FB_AlarmHandler |  |
-| p_tmTimeRaised | Property |  | FB_AlarmHandler |  |
+| p_stIpSourceInfo | Property |  | FB_AlarmHandler | Interface to the alarm source |
+| p_tmTimeCleared | Property |  | FB_AlarmHandler | Tiime when alarm is cleared |
+| p_tmTimeRaised | Property |  | FB_AlarmHandler | Time when alarm is raised |
 
 ## Relationships
 

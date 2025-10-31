@@ -97,31 +97,31 @@ classDiagram
 | m_SetServoCommandError | Method | STRING | CM_Encoder_Base | Set Servo Command Error with i_sValue as Error value |
 | m_UpdateAxisState | Method |  | CM_Encoder_Base | Update the axis state. |
 | m_WritePositionBias | Method | BOOL | CM_Encoder_Base | Write position bias.  Uses the Beckhoff library function MC_Home. Write the bias (&#39;AxisEncoderOffset&#39;) from &#39;i_stConfig.fSetReferencePos)&#39; to the axis.  Returns TRUE if servo is referenced AND ready to move. |
-| p_anActiveCamTables | Property |  | CM_Encoder_Base |  |
-| p_astCamtableState | Property |  | CM_Encoder_Base |  |
-| p_bAlwManualCtrl | Property |  | FB_CM_Base |  |
-| p_bStaEnable | Property |  | FB_CM_Base |  |
-| p_bStaHomed | Property |  | CM_Encoder_Base |  |
-| p_bStaReady | Property |  | CM_Encoder_Base |  |
-| p_eAlarmState | Property |  | FB_CM_Base |  |
-| p_fStaActAcc | Property |  | CM_Encoder_Base |  |
-| p_fStaActPos | Property |  | CM_Encoder_Base |  |
-| p_fStaActSpeed | Property |  | CM_Encoder_Base |  |
-| p_fStaActTorque | Property |  | CM_Encoder_Base |  |
-| p_fStaModuloActPos | Property |  | CM_Encoder_Base |  |
-| p_itfAlarmCollector | Property |  | FB_CM_Base |  |
-| p_itfAlarms | Property |  | CM_Encoder |  |
-| p_itfConfig | Property |  | CM_Encoder |  |
-| p_itfHardware | Property |  | CM_Encoder |  |
-| p_itfStatistics | Property |  | CM_Encoder |  |
-| p_nStaModuloActTurns | Property |  | CM_Encoder_Base |  |
-| p_nStaNCErrorCode | Property |  | CM_Encoder_Base |  |
+| p_anActiveCamTables | Property |  | CM_Encoder_Base | // Active cam tables |
+| p_astCamtableState | Property |  | CM_Encoder_Base | Couple state of each active cam table |
+| p_bAlwManualCtrl | Property |  | FB_CM_Base | Get &#39;Allow Manual Control&#39;  status |
+| p_bStaEnable | Property |  | FB_CM_Base | Get &#39;Enabled&#39;  status |
+| p_bStaHomed | Property |  | CM_Encoder_Base | Get the status of the axis reference. TRUE = Axis is referenced, FALSE = Axis is not referenced. |
+| p_bStaReady | Property |  | CM_Encoder_Base | Get status servo is ready to move |
+| p_eAlarmState | Property |  | FB_CM_Base | Highest active alarm state |
+| p_fStaActAcc | Property |  | CM_Encoder_Base | Get actual acceleration |
+| p_fStaActPos | Property |  | CM_Encoder_Base | Get actual position |
+| p_fStaActSpeed | Property |  | CM_Encoder_Base | Get actual velocity |
+| p_fStaActTorque | Property |  | CM_Encoder_Base | Get fActualTorque |
+| p_fStaModuloActPos | Property |  | CM_Encoder_Base | Get actual position modulo |
+| p_itfAlarmCollector | Property |  | FB_CM_Base | Status of the Alarm Collector |
+| p_itfAlarms | Property |  | CM_Encoder | Gets the interface to the alarms |
+| p_itfConfig | Property |  | CM_Encoder | Gets the interface to the configuration |
+| p_itfHardware | Property |  | CM_Encoder | Gets the interface to the hardware |
+| p_itfStatistics | Property |  | CM_Encoder | Gets the interface to the Statistics |
+| p_nStaModuloActTurns | Property |  | CM_Encoder_Base | Get turns modulo |
+| p_nStaNCErrorCode | Property |  | CM_Encoder_Base | Get s_nNCError |
 | p_pIQAxis | Property | POINTER TO AXIS_REF | CM_Encoder_Base |  |
-| p_rstAxisParameterSet | Property |  | CM_Encoder_Base |  |
-| p_rstAxisRef | Property |  | CM_Encoder_Base |  |
-| p_rstAxisStatus | Property |  | CM_Encoder_Base |  |
+| p_rstAxisParameterSet | Property |  | CM_Encoder_Base | Get reference of s_stParameterSet |
+| p_rstAxisRef | Property |  | CM_Encoder_Base | Get reference of IQ_Axis |
+| p_rstAxisStatus | Property |  | CM_Encoder_Base | Get reference of IQ_Axis.Status |
 | p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
-| p_stNcToPlc | Property |  | CM_Encoder_Base |  |
+| p_stNcToPlc | Property |  | CM_Encoder_Base | Get values of NCTOPLC |
 
 ## Relationships
 

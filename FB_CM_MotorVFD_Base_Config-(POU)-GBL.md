@@ -51,7 +51,7 @@ classDiagram
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
 | p_bCfgAlwReverse | Property | BOOL | FB_CM_MotorVFD_Base_Config |  |
-| p_bCfgEnable | Property |  | FB_CM_Base_Config |  |
+| p_bCfgEnable | Property |  | FB_CM_Base_Config | Get/Set configuration |
 | p_bCfgInvertRotation | Property | BOOL | FB_CM_MotorVFD_Base_Config |  |
 | p_fCfgJogSpeed_Fast | Property | LREAL | FB_CM_MotorVFD_Base_Config |  |
 | p_fCfgJogSpeed_Slow | Property | LREAL | FB_CM_MotorVFD_Base_Config |  |
@@ -59,7 +59,7 @@ classDiagram
 | p_rstCfgAlmInvalidVelocity | Property | REFERENCE TO ST_AlarmHandler_Config | FB_CM_MotorVFD_Base_Config |  |
 | p_rstCfgAlmReverseNotAllowed | Property | REFERENCE TO ST_AlarmHandler_Config | FB_CM_MotorVFD_Base_Config |  |
 | p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
-| p_stCfgEventEntry | Property |  | FB_CM_Base_Config |  |
+| p_stCfgEventEntry | Property |  | FB_CM_Base_Config | Optional. Event entry |
 
 ## Relationships
 

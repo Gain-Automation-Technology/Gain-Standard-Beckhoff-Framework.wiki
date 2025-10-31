@@ -52,13 +52,13 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_aItfDiBtnStart | Property |  | FB_MachineControlsManager_Config |  |
-| p_aItfDiBtnStop | Property |  | FB_MachineControlsManager_Config |  |
-| p_itfDoStartButtonLight | Property |  | FB_MachineControlsManager_Config |  |
-| p_itfDoStopButtonLight | Property |  | FB_MachineControlsManager_Config |  |
-| p_itfStackLight | Property |  | FB_MachineControlsManager_Config |  |
+| p_aItfDiBtnStart | Property |  | FB_MachineControlsManager_Config | Get/Set configuration |
+| p_aItfDiBtnStop | Property |  | FB_MachineControlsManager_Config | Get/Set configuration |
+| p_itfDoStartButtonLight | Property |  | FB_MachineControlsManager_Config | Get/Set configuration |
+| p_itfDoStopButtonLight | Property |  | FB_MachineControlsManager_Config | Get/Set configuration |
+| p_itfStackLight | Property |  | FB_MachineControlsManager_Config | Get/Set configuration |
 | p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
-| p_tmStartButtonLight_FlashTime | Property |  | FB_MachineControlsManager_Config |  |
+| p_tmStartButtonLight_FlashTime | Property |  | FB_MachineControlsManager_Config | Get/Set configuration |
 
 ## Relationships
 

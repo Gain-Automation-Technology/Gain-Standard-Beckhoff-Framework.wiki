@@ -52,12 +52,12 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_itfFbForward | Property |  | FB_CM_MotorDol_Hardware |  |
-| p_itfFbReverse | Property |  | FB_CM_MotorDol_Hardware |  |
-| p_itfForward | Property |  | FB_CM_MotorDol_Hardware |  |
-| p_itfReverse | Property |  | FB_CM_MotorDol_Hardware |  |
-| p_itfStart | Property |  | FB_CM_MotorDol_Hardware |  |
-| p_itfThThermOk | Property |  | FB_CM_MotorDol_Hardware |  |
+| p_itfFbForward | Property |  | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
+| p_itfFbReverse | Property |  | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
+| p_itfForward | Property |  | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
+| p_itfReverse | Property |  | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
+| p_itfStart | Property |  | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
+| p_itfThThermOk | Property |  | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
 | p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
 
 ## Relationships
