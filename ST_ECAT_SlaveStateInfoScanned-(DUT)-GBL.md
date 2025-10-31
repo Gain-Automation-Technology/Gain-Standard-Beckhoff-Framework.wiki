@@ -33,12 +33,12 @@ classDiagram
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
 | `nIndex` |`DINT`| `` |  |
-| `sName` |`STRING`| `` |  |
-| `sType` |`STRING`| `` |  |
-| `nECAddr` |`UINT`| `` |  |
-| `bDifferentName` |`BOOL`| `` |  |
-| `bDifferentType` |`BOOL`| `` |  |
-| `bDifferentAddr` |`BOOL`| `` |  |
+| `sName` |`STRING`| `` | name of slave given in System Manager |
+| `sType` |`STRING`| `` | type of slave, e.g. EK1100 |
+| `nECAddr` |`UINT`| `` | EtherCAT Slave Addr |
+| `bDifferentName` |`BOOL`| `` | Name of Scanned configuration differs from Configured configuration |
+| `bDifferentType` |`BOOL`| `` | Type Of Scanned configuration differs from Configured configuration |
+| `bDifferentAddr` |`BOOL`| `` | EcAddress of Scanned configuration differs from Configured configuration |
 
 ## Declaration
 

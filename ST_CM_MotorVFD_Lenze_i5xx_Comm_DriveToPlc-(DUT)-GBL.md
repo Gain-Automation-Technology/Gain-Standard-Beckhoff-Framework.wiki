@@ -29,10 +29,10 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `nStatusWord` |`WORD`| `` |  |
-| `nActVelo` |`WORD`| `` |  |
-| `eErrorCode` |[E_CM_MotorVFD_Lenze_i5xx_ErrorList](E_CM_MotorVFD_Lenze_i5xx_ErrorList-%28DUT%29-GBL)| `` |  |
-| `stAdsAddr` |`AMSADDR`| `` |  |
+| `nStatusWord` |`WORD`| `` | NetWordOUT1 |
+| `nActVelo` |`WORD`| `` | Motor Speed |
+| `eErrorCode` |[E_CM_MotorVFD_Lenze_i5xx_ErrorList](E_CM_MotorVFD_Lenze_i5xx_ErrorList-%28DUT%29-GBL)| `` | Error Code |
+| `stAdsAddr` |`AMSADDR`| `` | Ads address of Freq. Drive, link to InfoData.AdsAddr |
 
 ## Declaration
 

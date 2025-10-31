@@ -26,7 +26,7 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `bEnabled` |`BOOL`| `TRUE` |  |
+| `bEnabled` |`BOOL`| `TRUE` | Enable PackML. |
 
 ## Declaration
 

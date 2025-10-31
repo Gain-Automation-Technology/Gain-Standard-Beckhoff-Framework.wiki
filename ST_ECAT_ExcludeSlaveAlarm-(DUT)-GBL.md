@@ -27,7 +27,7 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `nECAddr` |`UINT`| `` |  |
+| `nECAddr` |`UINT`| `` | EtherCAT Slave Addr |
 | `bDisablealarm` |`BOOL`| `` |  |
 
 ## Declaration

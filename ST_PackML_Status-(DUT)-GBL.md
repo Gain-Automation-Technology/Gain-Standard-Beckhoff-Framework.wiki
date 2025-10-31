@@ -40,14 +40,14 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `sPackML_InstancePath` |`STRING`| `` | Local &amp; Children |
+| `sPackML_InstancePath` |`STRING`| `` |  |
 | `eActMode` |[E_PackML_Mode](E_PackML_Mode-%28DUT%29-GBL)| `E_PackML_Mode.Production` |  |
 | `eReqMode` |[E_PackML_Mode](E_PackML_Mode-%28DUT%29-GBL)| `E_PackML_Mode.Production` |  |
 | `eActState` |[E_PackML_State](E_PackML_State-%28DUT%29-GBL)| `` |  |
 | `eReqState` |[E_PackML_State](E_PackML_State-%28DUT%29-GBL)| `` |  |
-| `bStateComplete` |`BOOL`| `` |  |
+| `bStateComplete` |`BOOL`| `` | SC; Local state and children have state complete (to parent) |
 | `nActSubState` |`INT`| `` |  |
-| `bAlwStateChange` |`BOOL`| `` |  |
+| `bAlwStateChange` |`BOOL`| `` | From parent |
 | `bModeChangeInProcess` |`BOOL`| `` |  |
 | `stReqCntrlCmd` |[ST_PackML_CntrlCmdBits](ST_PackML_CntrlCmdBits-%28DUT%29-GBL)| `` |  |
 | `eActCntrlCmd` |[E_PackML_CntrlCmd](E_PackML_CntrlCmd-%28DUT%29-GBL)| `` |  |

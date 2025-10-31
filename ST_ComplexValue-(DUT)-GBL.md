@@ -28,9 +28,9 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `fr` |`LREAL`| `` |  |
-| `fi` |`LREAL`| `` |  |
-| `bValid` |`BOOL`| `` |  |
+| `fr` |`LREAL`| `` | Real part first result |
+| `fi` |`LREAL`| `` | Imaginair part first result |
+| `bValid` |`BOOL`| `` | Value is valid |
 
 ## Declaration
 

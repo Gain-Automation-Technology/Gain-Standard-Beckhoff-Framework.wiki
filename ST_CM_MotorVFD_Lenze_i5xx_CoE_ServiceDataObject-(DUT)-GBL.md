@@ -29,10 +29,10 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `nCode` |`WORD`| `` |  |
-| `nSubcode` |`BYTE`| `` |  |
-| `nSize` |`BYTE`| `` |  |
-| `nData` |`DINT`| `` |  |
+| `nCode` |`WORD`| `` | Parameter number in drive |
+| `nSubcode` |`BYTE`| `` | Parameter sub-number in drive |
+| `nSize` |`BYTE`| `` | Size of the parameter value in number of bytes |
+| `nData` |`DINT`| `` | The value of the parameter |
 
 ## Declaration
 

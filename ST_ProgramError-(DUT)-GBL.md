@@ -30,9 +30,9 @@ classDiagram
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
 | `sInstancePath` |`T_MaxString`| `` |  |
-| `sMsgVar1` |`T_MaxString`| `` |  |
-| `sMsgVar2` |`T_MaxString`| `` |  |
-| `sMsgVar3` |`T_MaxString`| `` |  |
+| `sMsgVar1` |`T_MaxString`| `` | 1th aditional alarm variable/text |
+| `sMsgVar2` |`T_MaxString`| `` | 2nd aditional alarm variable/text |
+| `sMsgVar3` |`T_MaxString`| `` | 3rd aditional alarm variable/text |
 
 ## Declaration
 

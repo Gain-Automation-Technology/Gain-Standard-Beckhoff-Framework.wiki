@@ -28,8 +28,8 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `nValue` |`INT`| `` | / value of the parameter |
-| `nMinValue` |`INT`| `` | / limits of the parameter |
+| `nValue` |`INT`| `` |  |
+| `nMinValue` |`INT`| `` |  |
 | `nMaxValue` |`INT`| `` |  |
 
 ## Declaration

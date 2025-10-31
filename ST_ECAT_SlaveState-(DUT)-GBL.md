@@ -38,12 +38,12 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `eEcState` |[E_ECAT_CommState](E_ECAT_CommState-%28DUT%29-GBL)| `` |  |
+| `eEcState` |[E_ECAT_CommState](E_ECAT_CommState-%28DUT%29-GBL)| `` | slave state |
 | `nReserved` |`UINT`| `` |  |
 | `bError` |`BOOL`| `` |  |
 | `bInvalidVPRS` |`BOOL`| `` |  |
 | `nReserved2` |`UINT`| `` |  |
-| `bNoCommToSlave` |`BOOL`| `` |  |
+| `bNoCommToSlave` |`BOOL`| `` | link state |
 | `bLinkError` |`BOOL`| `` |  |
 | `bMissingLink` |`BOOL`| `` |  |
 | `bUnexpectedLink` |`BOOL`| `` |  |

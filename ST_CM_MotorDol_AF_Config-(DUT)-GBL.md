@@ -40,21 +40,21 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `stCmMotorDol` |`ST_CM_MotorDol_Config`| `` | Base CM&#39;s |
-| `stFbPosition` |`ST_AnalogInput_Config`| `` | Analog inputs |
-| `stAlmNotInPosition` |`ST_AlarmHandler_Config`| `(nIDnr := 10, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorDol_AF_AlmNotInPosition)` | Alarms |
-| `stAlmFeedbackPosition` |`ST_AlarmHandler_Config`| `(nIDnr := 11, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorDol_AF_AlmFeedbackPosition)` |  |
-| `stAlmSoftLimitFwd` |`ST_AlarmHandler_Config`| `(nIDnr := 12, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorDol_AF_AlmSoftLimitFwd)` |  |
-| `stAlmSoftLimitRev` |`ST_AlarmHandler_Config`| `(nIDnr := 13, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorDol_AF_AlmSoftLimitRev)` |  |
-| `fPositionOffset` |`LREAL`| `0.0` | Others |
-| `fPositionLimitMax` |`LREAL`| `999999.0` |  |
-| `fPositionLimitMin` |`LREAL`| `-999999.0` |  |
-| `fStopDistance_Fwd` |`LREAL`| `1.0` |  |
-| `fStopDistance_Rev` |`LREAL`| `1.0` |  |
-| `tmMaxTimeRampDown` |`TIME`| `T#5S` |  |
-| `fInPositionWindow` |`LREAL`| `1.0` |  |
-| `tmMaxTimePositioning` |`TIME`| `T#10S` |  |
-| `fFeedbackPositionDeviation` |`LREAL`| `0.1` |  |
+| `stCmMotorDol` |`ST_CM_MotorDol_Config`| `` |  |
+| `stFbPosition` |`ST_AnalogInput_Config`| `` | Analog Input feedback position |
+| `stAlmNotInPosition` |`ST_AlarmHandler_Config`| `(nIDnr := 10, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorDol_AF_AlmNotInPosition)` | Alarm not in position |
+| `stAlmFeedbackPosition` |`ST_AlarmHandler_Config`| `(nIDnr := 11, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorDol_AF_AlmFeedbackPosition)` | Alarm feedback position |
+| `stAlmSoftLimitFwd` |`ST_AlarmHandler_Config`| `(nIDnr := 12, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorDol_AF_AlmSoftLimitFwd)` | Alarm actual position is above the limit max |
+| `stAlmSoftLimitRev` |`ST_AlarmHandler_Config`| `(nIDnr := 13, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorDol_AF_AlmSoftLimitRev)` | Alarm actual position is below the limit min |
+| `fPositionOffset` |`LREAL`| `0.0` | Offset at the hardware position |
+| `fPositionLimitMax` |`LREAL`| `999999.0` | Soft limit maximum / forward direction |
+| `fPositionLimitMin` |`LREAL`| `-999999.0` | Soft limit minimum / reverse direction |
+| `fStopDistance_Fwd` |`LREAL`| `1.0` | Positioning stop hysteresis |
+| `fStopDistance_Rev` |`LREAL`| `1.0` | Positioning stop hysteresis |
+| `tmMaxTimeRampDown` |`TIME`| `T#5S` | Maximum time from stop command to standing still |
+| `fInPositionWindow` |`LREAL`| `1.0` | In position Window |
+| `tmMaxTimePositioning` |`TIME`| `T#10S` | Maximum time for positioning movement |
+| `fFeedbackPositionDeviation` |`LREAL`| `0.1` | Minimal distance the motor is allowed to run in 100ms |
 
 ## Declaration
 

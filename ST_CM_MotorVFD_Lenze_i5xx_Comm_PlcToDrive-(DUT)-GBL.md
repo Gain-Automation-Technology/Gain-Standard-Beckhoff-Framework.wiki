@@ -27,8 +27,8 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `nControlWord` |`WORD`| `` |  |
-| `nTargetVelo` |`WORD`| `` |  |
+| `nControlWord` |`WORD`| `` | NetWordIN1 |
+| `nTargetVelo` |`WORD`| `` | Motor speed setpoint |
 
 ## Declaration
 

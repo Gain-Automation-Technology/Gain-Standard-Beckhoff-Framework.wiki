@@ -26,7 +26,7 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `fReqPosition` |`LREAL`| `` | Parameters from HMI |
+| `fReqPosition` |`LREAL`| `` | Position for position move |
 
 ## Declaration
 

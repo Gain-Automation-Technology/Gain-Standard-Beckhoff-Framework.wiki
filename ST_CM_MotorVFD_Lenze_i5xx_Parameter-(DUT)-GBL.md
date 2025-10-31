@@ -33,12 +33,12 @@ classDiagram
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
 | `sName` |`STRING`| `` |  |
-| `fLocalPar` |`REAL`| `` |  |
-| `fMaxValue` |`REAL`| `` |  |
-| `fMinValue` |`REAL`| `` |  |
-| `fDrivePar` |`REAL`| `` |  |
-| `stCoE_Sdo` |[ST_CM_MotorVFD_Lenze_i5xx_CoE_ServiceDataObject](ST_CM_MotorVFD_Lenze_i5xx_CoE_ServiceDataObject-%28DUT%29-GBL)| `` |  |
-| `nScalingFactor` |`UINT`| `` |  |
+| `fLocalPar` |`REAL`| `` | Parameter value to drive / Wanted parameter value |
+| `fMaxValue` |`REAL`| `` | Maximum allowed parameter value |
+| `fMinValue` |`REAL`| `` | Minimum allowed parameter value |
+| `fDrivePar` |`REAL`| `` | Parameter value from drive / Actual parameter value |
+| `stCoE_Sdo` |[ST_CM_MotorVFD_Lenze_i5xx_CoE_ServiceDataObject](ST_CM_MotorVFD_Lenze_i5xx_CoE_ServiceDataObject-%28DUT%29-GBL)| `` | Parameter data as needed for communication with drive |
+| `nScalingFactor` |`UINT`| `` | Scaling factor from fLocalPar to CoE_Sdo.nData |
 
 ## Declaration
 

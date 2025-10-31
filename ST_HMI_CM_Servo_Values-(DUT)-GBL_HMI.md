@@ -26,7 +26,7 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `fActualPos` |`LREAL`| `` | Values to HMI |
+| `fActualPos` |`LREAL`| `` | Actual servo position |
 
 ## Declaration
 

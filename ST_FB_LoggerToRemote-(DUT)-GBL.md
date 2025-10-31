@@ -32,13 +32,13 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `nId` |`UDINT`| `` |  |
-| `sTime` |`STRING(30)`| `` |  |
+| `nId` |`UDINT`| `` | Following number |
+| `sTime` |`STRING(30)`| `` | Time in UTC in ns notation (100ns precision) |
 | `eSeverity` |[E_LogSeverity](E_LogSeverity-%28DUT%29-GBL)| `` |  |
-| `sInstance` |`T_MaxString`| `` |  |
-| `sPouName` |`T_MaxString`| `` |  |
-| `sPosition` |`STRING(50)`| `` |  |
-| `sDescription` |`T_MaxString`| `` |  |
+| `sInstance` |`T_MaxString`| `` | Instance that writes the logging |
+| `sPouName` |`T_MaxString`| `` | Method or property that writes te logging |
+| `sPosition` |`STRING(50)`| `` | Location in code |
+| `sDescription` |`T_MaxString`| `` | Logging description |
 
 ## Declaration
 

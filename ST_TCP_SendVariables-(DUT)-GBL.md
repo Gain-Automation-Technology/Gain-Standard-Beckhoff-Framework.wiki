@@ -28,9 +28,9 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `sDataToSend` |`STRING(255)`| `` |  |
-| `bRequireAcknowledgement` |`BOOL`| `` |  |
-| `bSendAcknowledgementReceived` |`BOOL`| `` |  |
+| `sDataToSend` |`STRING(255)`| `` | Buffer with the data to send. |
+| `bRequireAcknowledgement` |`BOOL`| `` | Should the send sequenc wait untill the send acknowledge is seen by the user code. |
+| `bSendAcknowledgementReceived` |`BOOL`| `` | Flag indicating the acknowledgement of the send message is received. |
 
 ## Declaration
 
