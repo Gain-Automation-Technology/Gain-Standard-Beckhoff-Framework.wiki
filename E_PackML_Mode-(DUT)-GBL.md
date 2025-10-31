@@ -15,7 +15,7 @@ Source: [GBL/POUs/5_Auxiliary/PackML/_DUTs/E_PackML_Mode.TcDUT](https://github.c
 classDiagram
     class E_PackML_Mode {
         &lt;&lt;enumeration&gt;&gt;
-        Undefined = 0,	// Init/Invalid, not a valid PML mode
+        Undefined = 0
         Production = 1
         Maintenance = 2
         Manual = 3
@@ -36,7 +36,7 @@ classDiagram
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
-| `Undefined` |``| `0,	// Init/Invalid, not a valid PML mode` |  |
+| `Undefined` |``| `0` | Init/Invalid, not a valid PML mode |
 | `Production` |``| `1` |  |
 | `Maintenance` |``| `2` |  |
 | `Manual` |``| `3` |  |

@@ -15,13 +15,13 @@ Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_AnalogPosition
 classDiagram
     class E_CM_MotorDol_AF_Seq_MoveToPos {
         &lt;&lt;enumeration&gt;&gt;
-        Idle = c_nSeqIdle,		// Idle step, do nothing
-        Start = c_nSeqStart,		// First step executed after a reset of the sequence
+        Idle = c_nSeqIdle
+        Start = c_nSeqStart
         Move_Fwd
         Move_Rev
         InPosition
-        Ready = c_nSeqReady,	// Module is ready, ready step is only executed once
-        Error = c_nSeqError	// Module has an error, error step is only executed once
+        Ready = c_nSeqReady
+        Error = c_nSeqError
     }
 
     %% Styling
@@ -33,13 +33,13 @@ classDiagram
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
-| `Idle` |``| `c_nSeqIdle,		// Idle step, do nothing` |  |
-| `Start` |``| `c_nSeqStart,		// First step executed after a reset of the sequence` |  |
+| `Idle` |``| `c_nSeqIdle` | Idle step, do nothing |
+| `Start` |``| `c_nSeqStart` | First step executed after a reset of the sequence |
 | `Move_Fwd` |``| `` |  |
 | `Move_Rev` |``| `` |  |
 | `InPosition` |``| `` |  |
-| `Ready` |``| `c_nSeqReady,	// Module is ready, ready step is only executed once` |  |
-| `Error` |``| `c_nSeqError	// Module has an error, error step is only executed once` |  |
+| `Ready` |``| `c_nSeqReady` | Module is ready, ready step is only executed once |
+| `Error` |``| `c_nSeqError` | Module has an error, error step is only executed once |
 
 ## Declaration
 

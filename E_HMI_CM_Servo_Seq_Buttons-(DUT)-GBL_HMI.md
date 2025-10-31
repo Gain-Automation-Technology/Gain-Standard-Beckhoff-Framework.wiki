@@ -15,8 +15,8 @@ Source: [GBL_HMI/POUs/4_Control_Modules/HMI_CM_Servo/DUT/E_HMI_CM_Servo_Seq_Butt
 classDiagram
     class E_HMI_CM_Servo_Seq_Buttons {
         &lt;&lt;enumeration&gt;&gt;
-        Idle = c_nSeqIdle,		// Idle step, do nothing
-        Start = c_nSeqStart,		// First step executed after a reset of the sequence
+        Idle = c_nSeqIdle
+        Start = c_nSeqStart
         Busy
         JogToPos
         JogToPosBusy
@@ -36,8 +36,8 @@ classDiagram
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
-| `Idle` |``| `c_nSeqIdle,		// Idle step, do nothing` |  |
-| `Start` |``| `c_nSeqStart,		// First step executed after a reset of the sequence` |  |
+| `Idle` |``| `c_nSeqIdle` | Idle step, do nothing |
+| `Start` |``| `c_nSeqStart` | First step executed after a reset of the sequence |
 | `Busy` |``| `` |  |
 | `JogToPos` |``| `` |  |
 | `JogToPosBusy` |``| `` |  |
@@ -51,8 +51,8 @@ classDiagram
 | `Stop` |``| `` |  |
 | `SetReferenceToPos` |``| `` |  |
 | `SetReferenceToPosWait` |``| `` |  |
-| `Ready` |``| `c_nSeqReady,	// Module is ready, ready step is only executed once` |  |
-| `Error` |``| `c_nSeqError	// Module has an error, error step is only executed once` |  |
+| `Ready` |``| `c_nSeqReady` | Module is ready, ready step is only executed once |
+| `Error` |``| `c_nSeqError` | Module has an error, error step is only executed once |
 
 ## Declaration
 

@@ -28,8 +28,8 @@ classDiagram
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
-| `fValue` |`LREAL`| `` |  |
-| `fMinValue` |`LREAL`| `` |  |
+| `fValue` |`LREAL`| `` | / value of the parameter |
+| `fMinValue` |`LREAL`| `` | / limits of the parameter |
 | `fMaxValue` |`LREAL`| `` |  |
 
 ## Declaration

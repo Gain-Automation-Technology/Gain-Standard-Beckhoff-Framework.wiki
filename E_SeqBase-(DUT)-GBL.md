@@ -15,10 +15,10 @@ Source: [GBL/POUs/5_Auxiliary/Sequence/_DUTs/E_SeqBase.TcDUT](https://github.com
 classDiagram
     class E_SeqBase {
         &lt;&lt;enumeration&gt;&gt;
-        Idle = c_nSeqIdle,		// Idle step, do nothing
-        Start = c_nSeqStart,		// First step executed after a start osr of the sequence
-        Ready = c_nSeqReady,		// Sequence is ready.
-        Error = c_nSeqError		// Sequence is in error step.
+        Idle = c_nSeqIdle
+        Start = c_nSeqStart
+        Ready = c_nSeqReady
+        Error = c_nSeqError
     }
 
     %% Styling
@@ -30,10 +30,10 @@ classDiagram
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
-| `Idle` |``| `c_nSeqIdle,		// Idle step, do nothing` |  |
-| `Start` |``| `c_nSeqStart,		// First step executed after a start osr of the sequence` |  |
-| `Ready` |``| `c_nSeqReady,		// Sequence is ready.` |  |
-| `Error` |``| `c_nSeqError		// Sequence is in error step.` |  |
+| `Idle` |``| `c_nSeqIdle` | Idle step, do nothing |
+| `Start` |``| `c_nSeqStart` | First step executed after a start osr of the sequence |
+| `Ready` |``| `c_nSeqReady` | Sequence is ready. |
+| `Error` |``| `c_nSeqError` | Sequence is in error step. |
 
 ## Declaration
 

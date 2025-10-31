@@ -15,9 +15,9 @@ Source: [GBL/POUs/5_Auxiliary/TcpIp/_DUTs/E_TCP_SeqSend.TcDUT](https://github.co
 classDiagram
     class E_TCP_SeqSend {
         &lt;&lt;enumeration&gt;&gt;
-        Init = 0,		// Init
-        Start = 1,		// Start
-        Ready = 10		// Ready
+        Init = 0
+        Start = 1
+        Ready = 10
     }
 
     %% Styling
@@ -29,9 +29,9 @@ classDiagram
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
-| `Init` |``| `0,		// Init` |  |
-| `Start` |``| `1,		// Start` |  |
-| `Ready` |``| `10		// Ready` |  |
+| `Init` |``| `0` | Init |
+| `Start` |``| `1` | Start |
+| `Ready` |``| `10` | Ready |
 
 ## Declaration
 

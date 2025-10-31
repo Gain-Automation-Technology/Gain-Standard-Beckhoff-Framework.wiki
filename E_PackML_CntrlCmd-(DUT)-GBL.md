@@ -15,7 +15,7 @@ Source: [GBL/POUs/5_Auxiliary/PackML/_DUTs/E_PackML_CntrlCmd.TcDUT](https://gith
 classDiagram
     class E_PackML_CntrlCmd {
         &lt;&lt;enumeration&gt;&gt;
-        Undefined = 0,  // No PackML command set
+        Undefined = 0
         Reset = 1
         Start = 2
         Stop = 3
@@ -36,7 +36,7 @@ classDiagram
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
-| `Undefined` |``| `0,  // No PackML command set` |  |
+| `Undefined` |``| `0` | No PackML command set |
 | `Reset` |``| `1` |  |
 | `Start` |``| `2` |  |
 | `Stop` |``| `3` |  |

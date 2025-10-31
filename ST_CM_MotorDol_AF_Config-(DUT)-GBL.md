@@ -40,13 +40,13 @@ classDiagram
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
-| `stCmMotorDol` |`ST_CM_MotorDol_Config`| `` |  |
-| `stFbPosition` |`ST_AnalogInput_Config`| `` | Analog Input feedback position |
-| `stAlmNotInPosition` |`ST_AlarmHandler_Config`| `(nIDnr := 10, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorDol_AF_AlmNotInPosition)` | Alarm not in position |
+| `stCmMotorDol` |`ST_CM_MotorDol_Config`| `` | Base CM&#39;s |
+| `stFbPosition` |`ST_AnalogInput_Config`| `` | Digital inputs. n.a.. Analog inputs; Analog Input feedback position |
+| `stAlmNotInPosition` |`ST_AlarmHandler_Config`| `(nIDnr := 10, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorDol_AF_AlmNotInPosition)` | Digital outputs. n.a.. Alarms; Alarm not in position |
 | `stAlmFeedbackPosition` |`ST_AlarmHandler_Config`| `(nIDnr := 11, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorDol_AF_AlmFeedbackPosition)` | Alarm feedback position |
 | `stAlmSoftLimitFwd` |`ST_AlarmHandler_Config`| `(nIDnr := 12, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorDol_AF_AlmSoftLimitFwd)` | Alarm actual position is above the limit max |
 | `stAlmSoftLimitRev` |`ST_AlarmHandler_Config`| `(nIDnr := 13, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorDol_AF_AlmSoftLimitRev)` | Alarm actual position is below the limit min |
-| `fPositionOffset` |`LREAL`| `0.0` | Offset at the hardware position |
+| `fPositionOffset` |`LREAL`| `0.0` | Others; Offset at the hardware position |
 | `fPositionLimitMax` |`LREAL`| `999999.0` | Soft limit maximum / forward direction |
 | `fPositionLimitMin` |`LREAL`| `-999999.0` | Soft limit minimum / reverse direction |
 | `fStopDistance_Fwd` |`LREAL`| `1.0` | Positioning stop hysteresis |

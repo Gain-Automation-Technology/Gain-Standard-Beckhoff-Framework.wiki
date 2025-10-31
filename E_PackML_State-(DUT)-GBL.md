@@ -15,7 +15,7 @@ Source: [GBL/POUs/5_Auxiliary/PackML/_DUTs/E_PackML_State.TcDUT](https://github.
 classDiagram
     class E_PackML_State {
         &lt;&lt;enumeration&gt;&gt;
-        Undefined = 0, // Init/Invalid, not a valid PML state
+        Undefined = 0
         Clearing = 1
         Stopped = 2
         Starting = 3
@@ -36,7 +36,7 @@ classDiagram
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
-| `Undefined` |``| `0, // Init/Invalid, not a valid PML state` |  |
+| `Undefined` |``| `0` | Init/Invalid, not a valid PML state |
 | `Clearing` |``| `1` |  |
 | `Stopped` |``| `2` |  |
 | `Starting` |``| `3` |  |

@@ -15,11 +15,11 @@ Source: [GBL/POUs/4_Control_Modules/Motion/_DUTs/E_CM_Servo_Seq_Base.TcDUT](http
 classDiagram
     class E_CM_Servo_Seq_Base {
         &lt;&lt;enumeration&gt;&gt;
-        Idle = c_nSeqIdle,		// Idle step, do nothing
-        Start = c_nSeqStart,		// First step executed after a reset of the sequence
+        Idle = c_nSeqIdle
+        Start = c_nSeqStart
         Busy
-        Ready = c_nSeqReady,	// Module is ready, ready step is only executed once
-        Error = c_nSeqError	// Module has an error, error step is only executed once
+        Ready = c_nSeqReady
+        Error = c_nSeqError
     }
 
     %% Styling
@@ -31,11 +31,11 @@ classDiagram
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
-| `Idle` |``| `c_nSeqIdle,		// Idle step, do nothing` |  |
-| `Start` |``| `c_nSeqStart,		// First step executed after a reset of the sequence` |  |
+| `Idle` |``| `c_nSeqIdle` | Idle step, do nothing |
+| `Start` |``| `c_nSeqStart` | First step executed after a reset of the sequence |
 | `Busy` |``| `` |  |
-| `Ready` |``| `c_nSeqReady,	// Module is ready, ready step is only executed once` |  |
-| `Error` |``| `c_nSeqError	// Module has an error, error step is only executed once` |  |
+| `Ready` |``| `c_nSeqReady` | Module is ready, ready step is only executed once |
+| `Error` |``| `c_nSeqError` | Module has an error, error step is only executed once |
 
 ## Declaration
 

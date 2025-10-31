@@ -15,15 +15,15 @@ Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/_DU
 classDiagram
     class E_CM_MotorVFD_Lenze_i5x_DriveInit {
         &lt;&lt;enumeration&gt;&gt;
-        Idle = c_nSeqIdle,		// Idle step, do nothing
-        Start = c_nSeqStart,		// First step executed after a reset of the sequence
+        Idle = c_nSeqIdle
+        Start = c_nSeqStart
         WaitForConnection
         ReadParameters
         FactoryReset
         WriteParameters
         SaveParameters
-        Ready = c_nSeqReady,	// Module is ready, ready step is only executed once
-        Error = c_nSeqError	// Module has an error, error step is only executed once
+        Ready = c_nSeqReady
+        Error = c_nSeqError
     }
 
     %% Styling
@@ -35,15 +35,15 @@ classDiagram
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
-| `Idle` |``| `c_nSeqIdle,		// Idle step, do nothing` |  |
-| `Start` |``| `c_nSeqStart,		// First step executed after a reset of the sequence` |  |
+| `Idle` |``| `c_nSeqIdle` | Idle step, do nothing |
+| `Start` |``| `c_nSeqStart` | First step executed after a reset of the sequence |
 | `WaitForConnection` |``| `` |  |
 | `ReadParameters` |``| `` |  |
 | `FactoryReset` |``| `` |  |
 | `WriteParameters` |``| `` |  |
 | `SaveParameters` |``| `` |  |
-| `Ready` |``| `c_nSeqReady,	// Module is ready, ready step is only executed once` |  |
-| `Error` |``| `c_nSeqError	// Module has an error, error step is only executed once` |  |
+| `Ready` |``| `c_nSeqReady` | Module is ready, ready step is only executed once |
+| `Error` |``| `c_nSeqError` | Module has an error, error step is only executed once |
 
 ## Declaration
 

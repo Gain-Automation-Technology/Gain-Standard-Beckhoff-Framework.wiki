@@ -15,8 +15,8 @@ Source: [GBL/POUs/1_Management_Layer/MachineControlsManagement/_DUTs/E_MachineCo
 classDiagram
     class E_MachineControlsManager_Type {
         &lt;&lt;enumeration&gt;&gt;
-        UserDefined = 0,	// Mode manager type: undefined by default. Create a sequence in _m_ControlUserDefined
-        StartBtnAndStopBtn = 1,	// Mode manage type: Control by Start button(Run in production mode
+        UserDefined = 0
+        StartBtnAndStopBtn = 1
     }
 
     %% Styling
@@ -28,8 +28,8 @@ classDiagram
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
-| `UserDefined` |``| `0,	// Mode manager type: undefined by default. Create a sequence in _m_ControlUserDefined` |  |
-| `StartBtnAndStopBtn` |``| `1,	// Mode manage type: Control by Start button(Run in production mode` |  |
+| `UserDefined` |``| `0` | Mode manager type: undefined by default. Create a sequence in _m_ControlUserDefined |
+| `StartBtnAndStopBtn` |``| `1` | Mode manage type: Control by Start button(Run in production mode |
 
 ## Declaration
 
