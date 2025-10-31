@@ -3,11 +3,12 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-# FB_LoggerToRemote (FUNCTION_BLOCK)
-
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Logging/FB_LoggerToRemote.TcPOU](GBL/POUs/5_Auxiliary/Logging/FB_LoggerToRemote.TcPOU)
+
+# FB_LoggerToRemote (FUNCTION_BLOCK)
+
 ## Contents
 
 - [Class Diagram](#class-diagram)

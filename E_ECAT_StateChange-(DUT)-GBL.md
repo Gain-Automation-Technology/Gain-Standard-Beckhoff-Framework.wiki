@@ -31,7 +31,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `SC_INIT` |``| `0` |  |
 | `SC_START` |``| `1` |  |

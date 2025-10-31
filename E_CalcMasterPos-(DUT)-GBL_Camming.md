@@ -30,7 +30,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `SETUP_CAMTABLE` |``| `0` |  |
 | `READ_CAMTABLE` |``| `10` |  |

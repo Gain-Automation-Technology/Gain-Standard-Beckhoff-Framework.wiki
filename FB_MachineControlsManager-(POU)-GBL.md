@@ -3,11 +3,12 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-# FB_MachineControlsManager (FUNCTION_BLOCK)
-
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/1_Management_Layer/MachineControlsManagement/FB_MachineControlsManager.TcPOU](GBL/POUs/1_Management_Layer/MachineControlsManagement/FB_MachineControlsManager.TcPOU)
+
+# FB_MachineControlsManager (FUNCTION_BLOCK)
+
 ## Contents
 
 - [Class Diagram](#class-diagram)

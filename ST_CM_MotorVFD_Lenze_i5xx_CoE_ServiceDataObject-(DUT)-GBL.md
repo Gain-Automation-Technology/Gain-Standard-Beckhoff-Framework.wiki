@@ -27,7 +27,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `nCode` |`WORD`| `` | Parameter number in drive |
 | `nSubcode` |`BYTE`| `` | Parameter sub-number in drive |

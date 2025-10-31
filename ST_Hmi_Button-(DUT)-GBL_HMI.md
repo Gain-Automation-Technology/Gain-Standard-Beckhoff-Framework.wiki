@@ -25,7 +25,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `stToHmi` |[ST_ToHmi](ST_ToHmi-%28DUT%29-GBL_HMI)| `` |  |
 | `stFromHmi` |[ST_FromHmi](ST_FromHmi-%28DUT%29-GBL_HMI)| `` |  |

@@ -3,11 +3,12 @@
 	<a href="GBL_Base-library" style="text-decoration:none;">⬅️ Back to GBL_Base Library</a>
 </div>
 
-# FB_LicenseManager (FUNCTION_BLOCK)
-
 [Home](Home) · [POUs](POUs) · [GBL_Base](GBL_Base-library)
 
 Source: [GBL_Base/POUs/1_Management_Layer/LicenseManagement/FB_LicenseManager.TcPOU](GBL_Base/POUs/1_Management_Layer/LicenseManagement/FB_LicenseManager.TcPOU)
+
+# FB_LicenseManager (FUNCTION_BLOCK)
+
 ## Contents
 
 - [Class Diagram](#class-diagram)

@@ -3,11 +3,12 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-# FB_BaseExt_Config (FUNCTION_BLOCK)
-
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Base/_Config/FB_BaseExt_Config.TcPOU](GBL/POUs/5_Auxiliary/Base/_Config/FB_BaseExt_Config.TcPOU)
+
+# FB_BaseExt_Config (FUNCTION_BLOCK)
+
 ## Contents
 
 - [Class Diagram](#class-diagram)

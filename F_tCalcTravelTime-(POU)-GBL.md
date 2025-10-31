@@ -3,11 +3,12 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-# F_tCalcTravelTime (FUNCTION)
-
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Calc Motion Functions/F_tCalcTravelTime.TcPOU](GBL/POUs/5_Auxiliary/Calc%20Motion%20Functions/F_tCalcTravelTime.TcPOU)
+
+# F_tCalcTravelTime (FUNCTION)
+
 ## Contents
 
 - [Class Diagram](#class-diagram)

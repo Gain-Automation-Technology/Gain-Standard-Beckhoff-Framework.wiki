@@ -3,11 +3,12 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-# CM_Valve (FUNCTION_BLOCK)
-
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve/CM_Valve.TcPOU](GBL/POUs/4_Control_Modules/Valve/CM_Valve/CM_Valve.TcPOU)
+
+# CM_Valve (FUNCTION_BLOCK)
+
 ## Contents
 
 - [Class Diagram](#class-diagram)

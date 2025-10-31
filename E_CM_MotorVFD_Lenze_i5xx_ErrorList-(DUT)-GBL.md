@@ -34,7 +34,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `INV_NO_ERROR` |``| `0` |  |
 | `INV_POWERMODULE_OVER_CURRENT` |``| `8976` |  |

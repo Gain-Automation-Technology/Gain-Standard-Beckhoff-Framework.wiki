@@ -33,7 +33,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `RatedPower` |``| `0` |  |
 | `RatedMotorSpeed` |``| `1` |  |

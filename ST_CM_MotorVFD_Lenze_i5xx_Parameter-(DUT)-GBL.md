@@ -30,7 +30,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `sName` |`STRING`| `` |  |
 | `fLocalPar` |`REAL`| `` | Parameter value to drive / Wanted parameter value |

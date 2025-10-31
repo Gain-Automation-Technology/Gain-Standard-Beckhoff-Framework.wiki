@@ -3,11 +3,12 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-# FB_FilterRunningAverage (FUNCTION_BLOCK)
-
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Filters/FB_FilterRunningAverage.TcPOU](GBL/POUs/5_Auxiliary/Filters/FB_FilterRunningAverage.TcPOU)
+
+# FB_FilterRunningAverage (FUNCTION_BLOCK)
+
 ## Contents
 
 - [Class Diagram](#class-diagram)

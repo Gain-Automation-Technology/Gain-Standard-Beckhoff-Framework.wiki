@@ -38,7 +38,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `sPackML_InstancePath` |`STRING`| `` |  |
 | `eActMode` |[E_PackML_Mode](E_PackML_Mode-%28DUT%29-GBL)| `E_PackML_Mode.Production` |  |

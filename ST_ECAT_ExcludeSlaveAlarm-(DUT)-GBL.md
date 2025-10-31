@@ -25,7 +25,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `nECAddr` |`UINT`| `` | EtherCAT Slave Addr |
 | `bDisablealarm` |`BOOL`| `` |  |

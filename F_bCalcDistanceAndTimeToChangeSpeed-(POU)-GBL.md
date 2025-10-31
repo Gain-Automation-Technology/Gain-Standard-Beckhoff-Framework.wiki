@@ -3,11 +3,12 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-# F_bCalcDistanceAndTimeToChangeSpeed (FUNCTION)
-
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Calc Motion Functions/F_bCalcDistanceAndTimeToChangeSpeed.TcPOU](GBL/POUs/5_Auxiliary/Calc%20Motion%20Functions/F_bCalcDistanceAndTimeToChangeSpeed.TcPOU)
+
+# F_bCalcDistanceAndTimeToChangeSpeed (FUNCTION)
+
 ## Contents
 
 - [Class Diagram](#class-diagram)

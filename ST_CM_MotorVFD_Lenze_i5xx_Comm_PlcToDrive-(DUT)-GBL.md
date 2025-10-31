@@ -25,7 +25,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `nControlWord` |`WORD`| `` | NetWordIN1 |
 | `nTargetVelo` |`WORD`| `` | Motor speed setpoint |

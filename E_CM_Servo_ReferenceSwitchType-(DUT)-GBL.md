@@ -27,7 +27,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `TORQUE,			//Move till torque is higher than 90% of the maximum reference torque setting. Change direction and move till torque lower than 70%.` |``| `` |  |
 | `ENDSWITCH,		//Move till the endswitch or home sensor.` |``| `` |  |

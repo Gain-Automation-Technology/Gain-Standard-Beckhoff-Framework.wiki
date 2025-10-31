@@ -28,7 +28,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `CS_SINGLE` |``| `0` |  |
 | `CS_MASTER` |``| `1` |  |

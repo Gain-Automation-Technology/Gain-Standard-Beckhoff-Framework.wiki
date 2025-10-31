@@ -3,11 +3,12 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-# FB_CM_ServoEL72xx_Alarms (FUNCTION_BLOCK)
-
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoEL72xx/_Alarms/FB_CM_ServoEL72xx_Alarms.TcPOU](GBL/POUs/4_Control_Modules/Motion/CM_ServoEL72xx/_Alarms/FB_CM_ServoEL72xx_Alarms.TcPOU)
+
+# FB_CM_ServoEL72xx_Alarms (FUNCTION_BLOCK)
+
 ## Contents
 
 - [Class Diagram](#class-diagram)

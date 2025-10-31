@@ -26,7 +26,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `fr` |`LREAL`| `` | Real part first result |
 | `fi` |`LREAL`| `` | Imaginair part first result |

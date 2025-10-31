@@ -30,7 +30,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `Idle` |``| `c_nSeqIdle,		// Idle step, do nothing` |  |
 | `Start` |``| `c_nSeqStart,		// First step executed after a reset of the sequence` |  |

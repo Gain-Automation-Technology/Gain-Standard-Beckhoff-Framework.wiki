@@ -29,7 +29,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `iOwnPhysicalAddr` |`UINT`| `` |  |
 | `iOwnAutoIncAddr` |`UINT`| `` |  |

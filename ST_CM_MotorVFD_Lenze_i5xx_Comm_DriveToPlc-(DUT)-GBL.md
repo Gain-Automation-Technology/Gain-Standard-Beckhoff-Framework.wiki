@@ -27,7 +27,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `nStatusWord` |`WORD`| `` | NetWordOUT1 |
 | `nActVelo` |`WORD`| `` | Motor Speed |

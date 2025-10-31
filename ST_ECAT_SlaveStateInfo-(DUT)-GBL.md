@@ -32,7 +32,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `nIndex` |`DINT`| `` |  |
 | `sName` |`STRING`| `` | name of slave given in System Manager |

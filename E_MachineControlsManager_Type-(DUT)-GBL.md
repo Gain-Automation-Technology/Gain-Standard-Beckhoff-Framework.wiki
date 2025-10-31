@@ -26,7 +26,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `UserDefined` |``| `0,	// Mode manager type: undefined by default. Create a sequence in _m_ControlUserDefined` |  |
 | `StartBtnAndStopBtn` |``| `1,	// Mode manage type: Control by Start button(Run in production mode` |  |

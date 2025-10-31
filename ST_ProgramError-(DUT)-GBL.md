@@ -27,7 +27,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `sInstancePath` |`T_MaxString`| `` |  |
 | `sMsgVar1` |`T_MaxString`| `` | 1th aditional alarm variable/text |

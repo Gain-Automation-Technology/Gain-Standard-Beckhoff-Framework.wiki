@@ -25,7 +25,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `fReqPosition` |`LREAL`| `` | Position for position move (bit 6,7) |
 | `fReqOffset` |`LREAL`| `` | Offset for offset moves (bit 0,1,2,3) negative for negative moves !! |

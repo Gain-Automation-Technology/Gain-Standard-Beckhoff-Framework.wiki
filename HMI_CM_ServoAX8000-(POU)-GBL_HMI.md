@@ -3,11 +3,12 @@
 	<a href="GBL_HMI-library" style="text-decoration:none;">⬅️ Back to GBL_HMI Library</a>
 </div>
 
-# HMI_CM_ServoAX8000 (FUNCTION_BLOCK)
-
 [Home](Home) · [POUs](POUs) · [GBL_HMI](GBL_HMI-library)
 
 Source: [GBL_HMI/POUs/4_Control_Modules/HMI_CM_Servo/HMI_CM_ServoAX8000.TcPOU](GBL_HMI/POUs/4_Control_Modules/HMI_CM_Servo/HMI_CM_ServoAX8000.TcPOU)
+
+# HMI_CM_ServoAX8000 (FUNCTION_BLOCK)
+
 ## Contents
 
 - [Class Diagram](#class-diagram)

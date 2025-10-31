@@ -34,7 +34,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `Undefined` |``| `0,  // No PackML command set` |  |
 | `Reset` |``| `1` |  |

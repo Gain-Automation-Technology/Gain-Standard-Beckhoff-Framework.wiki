@@ -25,7 +25,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `nColor` |`BYTE`| `` |  |
 | `stStatus` |[ST_HmiLedStatus](ST_HmiLedStatus-%28DUT%29-GBL_HMI)| `` |  |

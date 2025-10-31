@@ -25,7 +25,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `sInstanceName` |`T_MaxString`| `` |  |
 | `iftChild` |`ITF_PackML_Child`| `` |  |

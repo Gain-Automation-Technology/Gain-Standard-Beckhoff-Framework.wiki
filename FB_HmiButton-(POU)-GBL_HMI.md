@@ -3,11 +3,12 @@
 	<a href="GBL_HMI-library" style="text-decoration:none;">⬅️ Back to GBL_HMI Library</a>
 </div>
 
-# FB_HmiButton (FUNCTION_BLOCK)
-
 [Home](Home) · [POUs](POUs) · [GBL_HMI](GBL_HMI-library)
 
 Source: [GBL_HMI/POUs/5_Auxiliary/HMI/Hmi_Button/FB_HmiButton.TcPOU](GBL_HMI/POUs/5_Auxiliary/HMI/Hmi_Button/FB_HmiButton.TcPOU)
+
+# FB_HmiButton (FUNCTION_BLOCK)
+
 ## Contents
 
 - [Class Diagram](#class-diagram)

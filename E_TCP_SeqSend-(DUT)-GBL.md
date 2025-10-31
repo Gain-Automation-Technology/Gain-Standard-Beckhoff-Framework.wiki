@@ -27,7 +27,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `Init` |``| `0,		// Init` |  |
 | `Start` |``| `1,		// Start` |  |

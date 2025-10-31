@@ -26,7 +26,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `nValue` |`INT`| `` |  |
 | `nMinValue` |`INT`| `` |  |

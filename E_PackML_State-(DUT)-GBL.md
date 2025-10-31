@@ -34,7 +34,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `Undefined` |``| `0, // Init/Invalid, not a valid PML state` |  |
 | `Clearing` |``| `1` |  |

@@ -24,7 +24,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `fReqPosition` |`LREAL`| `` | Position for position move |
 

@@ -3,11 +3,12 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-# FB_PidController (FUNCTION_BLOCK)
-
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/PID/FB_PidController.TcPOU](GBL/POUs/5_Auxiliary/PID/FB_PidController.TcPOU)
+
+# FB_PidController (FUNCTION_BLOCK)
+
 ## Contents
 
 - [Class Diagram](#class-diagram)

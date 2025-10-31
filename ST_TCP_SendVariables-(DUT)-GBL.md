@@ -26,7 +26,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `sDataToSend` |`STRING(255)`| `` | Buffer with the data to send. |
 | `bRequireAcknowledgement` |`BOOL`| `` | Should the send sequenc wait untill the send acknowledge is seen by the user code. |

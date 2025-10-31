@@ -3,11 +3,12 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-# F_CalcLinearFunctionFrom2Points (FUNCTION)
-
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Calc Math/F_CalcLinearFunctionFrom2Points.TcPOU](GBL/POUs/5_Auxiliary/Calc%20Math/F_CalcLinearFunctionFrom2Points.TcPOU)
+
+# F_CalcLinearFunctionFrom2Points (FUNCTION)
+
 ## Contents
 
 - [Class Diagram](#class-diagram)

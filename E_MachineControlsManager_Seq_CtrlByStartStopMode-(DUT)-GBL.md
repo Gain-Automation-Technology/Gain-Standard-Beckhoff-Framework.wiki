@@ -30,7 +30,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `Idle` |``| `c_nSeqIdle` |  |
 | `Start` |``| `c_nSeqStart` |  |

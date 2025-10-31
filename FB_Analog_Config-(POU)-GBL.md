@@ -3,11 +3,12 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-# FB_Analog_Config (FUNCTION_BLOCK)
-
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/IO/_DUTs/FB_Analog_Config.TcPOU](GBL/POUs/5_Auxiliary/IO/_DUTs/FB_Analog_Config.TcPOU)
+
+# FB_Analog_Config (FUNCTION_BLOCK)
+
 ## Contents
 
 - [Class Diagram](#class-diagram)

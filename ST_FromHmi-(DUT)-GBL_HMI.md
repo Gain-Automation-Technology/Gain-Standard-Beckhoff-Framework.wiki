@@ -31,7 +31,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `bPressed` |`BOOL`| `` |  |
 | `bSpare1` |`BOOL`| `` |  |

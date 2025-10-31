@@ -3,11 +3,12 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-# FB_LoggerToTcEvent (FUNCTION_BLOCK)
-
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Logging/FB_LoggerToTcEvent.TcPOU](GBL/POUs/5_Auxiliary/Logging/FB_LoggerToTcEvent.TcPOU)
+
+# FB_LoggerToTcEvent (FUNCTION_BLOCK)
+
 ## Contents
 
 - [Class Diagram](#class-diagram)

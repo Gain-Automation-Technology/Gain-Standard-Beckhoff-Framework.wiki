@@ -28,7 +28,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `None` |``| `0` |  |
 | `PushButton` |``| `10` |  |

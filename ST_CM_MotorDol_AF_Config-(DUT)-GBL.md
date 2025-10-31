@@ -38,7 +38,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `stCmMotorDol` |`ST_CM_MotorDol_Config`| `` |  |
 | `stFbPosition` |`ST_AnalogInput_Config`| `` | Analog Input feedback position |

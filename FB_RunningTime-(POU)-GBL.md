@@ -3,11 +3,12 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-# FB_RunningTime (FUNCTION_BLOCK)
-
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Statistics/FB_RunningTime.TcPOU](GBL/POUs/5_Auxiliary/Statistics/FB_RunningTime.TcPOU)
+
+# FB_RunningTime (FUNCTION_BLOCK)
+
 ## Contents
 
 - [Class Diagram](#class-diagram)

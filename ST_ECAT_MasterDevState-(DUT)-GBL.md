@@ -33,7 +33,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `eEcState` |[E_ECAT_CommState](E_ECAT_CommState-%28DUT%29-GBL)| `` |  |
 | `nReserved` |`ARRAY[0..2] OF UINT`| `` |  |

@@ -27,7 +27,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `sId` |`STRING(36)`| `&#39;00000000-0000-0000-0000-000000000000&#39;` |  |
 | `tmActionDelay` |`TIME`| `T#1D` |  |

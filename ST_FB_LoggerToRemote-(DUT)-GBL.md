@@ -30,7 +30,7 @@ classDiagram
 
 ## Members
 
-| Name | Type | Init | Description |
+| Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `nId` |`UDINT`| `` | Following number |
 | `sTime` |`STRING(30)`| `` | Time in UTC in ns notation (100ns precision) |
