@@ -5,7 +5,7 @@
 
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoEL72xx/_Hardware/FB_CM_ServoEL72xx_Hardware.TcPOU](GBL/POUs/4_Control_Modules/Motion/CM_ServoEL72xx/_Hardware/FB_CM_ServoEL72xx_Hardware.TcPOU)
+Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoEL72xx/_Hardware/FB_CM_ServoEL72xx_Hardware.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_ServoEL72xx/_Hardware/FB_CM_ServoEL72xx_Hardware.TcPOU)
 
 # FB_CM_ServoEL72xx_Hardware (FUNCTION_BLOCK)
 

@@ -5,7 +5,7 @@
 
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/IO/AnalogInput/FB_AnalogInput.TcPOU](GBL/POUs/5_Auxiliary/IO/AnalogInput/FB_AnalogInput.TcPOU)
+Source: [GBL/POUs/5_Auxiliary/IO/AnalogInput/FB_AnalogInput.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/IO/AnalogInput/FB_AnalogInput.TcPOU)
 
 # FB_AnalogInput (FUNCTION_BLOCK)
 

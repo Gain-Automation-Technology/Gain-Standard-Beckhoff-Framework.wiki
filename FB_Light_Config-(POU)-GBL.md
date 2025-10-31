@@ -5,7 +5,7 @@
 
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/IO/Light/_Config/FB_Light_Config.TcPOU](GBL/POUs/5_Auxiliary/IO/Light/_Config/FB_Light_Config.TcPOU)
+Source: [GBL/POUs/5_Auxiliary/IO/Light/_Config/FB_Light_Config.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/IO/Light/_Config/FB_Light_Config.TcPOU)
 
 # FB_Light_Config (FUNCTION_BLOCK)
 

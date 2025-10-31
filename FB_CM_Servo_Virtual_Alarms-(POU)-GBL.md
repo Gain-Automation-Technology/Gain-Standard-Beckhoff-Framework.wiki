@@ -5,7 +5,7 @@
 
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motion/CM_Servo_Virtual/_Alarms/FB_CM_Servo_Virtual_Alarms.TcPOU](GBL/POUs/4_Control_Modules/Motion/CM_Servo_Virtual/_Alarms/FB_CM_Servo_Virtual_Alarms.TcPOU)
+Source: [GBL/POUs/4_Control_Modules/Motion/CM_Servo_Virtual/_Alarms/FB_CM_Servo_Virtual_Alarms.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_Servo_Virtual/_Alarms/FB_CM_Servo_Virtual_Alarms.TcPOU)
 
 # FB_CM_Servo_Virtual_Alarms (FUNCTION_BLOCK)
 

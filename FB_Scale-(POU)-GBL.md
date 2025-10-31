@@ -5,7 +5,7 @@
 
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/Filters/FB_Scale.TcPOU](GBL/POUs/5_Auxiliary/Filters/FB_Scale.TcPOU)
+Source: [GBL/POUs/5_Auxiliary/Filters/FB_Scale.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Filters/FB_Scale.TcPOU)
 
 # FB_Scale (FUNCTION_BLOCK)
 

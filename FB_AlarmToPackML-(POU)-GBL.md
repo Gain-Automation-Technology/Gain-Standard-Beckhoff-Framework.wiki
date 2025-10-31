@@ -5,7 +5,7 @@
 
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/PackML/FB_AlarmToPackML.TcPOU](GBL/POUs/5_Auxiliary/PackML/FB_AlarmToPackML.TcPOU)
+Source: [GBL/POUs/5_Auxiliary/PackML/FB_AlarmToPackML.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/PackML/FB_AlarmToPackML.TcPOU)
 
 # FB_AlarmToPackML (FUNCTION_BLOCK)
 

@@ -5,7 +5,7 @@
 
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/F_tmTaskCycleTime.TcPOU](GBL/POUs/5_Auxiliary/F_tmTaskCycleTime.TcPOU)
+Source: [GBL/POUs/5_Auxiliary/F_tmTaskCycleTime.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/F_tmTaskCycleTime.TcPOU)
 
 # F_tmTaskCycleTime (FUNCTION)
 

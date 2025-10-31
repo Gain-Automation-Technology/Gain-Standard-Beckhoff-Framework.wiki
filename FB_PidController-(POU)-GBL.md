@@ -5,7 +5,7 @@
 
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/PID/FB_PidController.TcPOU](GBL/POUs/5_Auxiliary/PID/FB_PidController.TcPOU)
+Source: [GBL/POUs/5_Auxiliary/PID/FB_PidController.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/PID/FB_PidController.TcPOU)
 
 # FB_PidController (FUNCTION_BLOCK)
 

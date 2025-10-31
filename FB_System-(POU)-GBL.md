@@ -5,7 +5,7 @@
 
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/1_Management_Layer/System/FB_System.TcPOU](GBL/POUs/1_Management_Layer/System/FB_System.TcPOU)
+Source: [GBL/POUs/1_Management_Layer/System/FB_System.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/1_Management_Layer/System/FB_System.TcPOU)
 
 # FB_System (FUNCTION_BLOCK)
 

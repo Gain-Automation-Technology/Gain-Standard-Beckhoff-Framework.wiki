@@ -5,7 +5,7 @@
 
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/InstancePath/FB_ReadInstanceName.TcPOU](GBL/POUs/5_Auxiliary/InstancePath/FB_ReadInstanceName.TcPOU)
+Source: [GBL/POUs/5_Auxiliary/InstancePath/FB_ReadInstanceName.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/InstancePath/FB_ReadInstanceName.TcPOU)
 
 # FB_ReadInstanceName (FUNCTION_BLOCK)
 

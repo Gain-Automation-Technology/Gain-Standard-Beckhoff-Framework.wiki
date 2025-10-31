@@ -5,7 +5,7 @@
 
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoAX5000/_Config/FB_CM_ServoAX5000_Config.TcPOU](GBL/POUs/4_Control_Modules/Motion/CM_ServoAX5000/_Config/FB_CM_ServoAX5000_Config.TcPOU)
+Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoAX5000/_Config/FB_CM_ServoAX5000_Config.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_ServoAX5000/_Config/FB_CM_ServoAX5000_Config.TcPOU)
 
 # FB_CM_ServoAX5000_Config (FUNCTION_BLOCK)
 

@@ -5,7 +5,7 @@
 
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/Sequence/FB_SeqControl.TcPOU](GBL/POUs/5_Auxiliary/Sequence/FB_SeqControl.TcPOU)
+Source: [GBL/POUs/5_Auxiliary/Sequence/FB_SeqControl.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Sequence/FB_SeqControl.TcPOU)
 
 # FB_SeqControl (FUNCTION_BLOCK)
 

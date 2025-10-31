@@ -5,7 +5,7 @@
 
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/Calc Math/F_CalcLinearFunctionFrom2Points.TcPOU](GBL/POUs/5_Auxiliary/Calc%20Math/F_CalcLinearFunctionFrom2Points.TcPOU)
+Source: [GBL/POUs/5_Auxiliary/Calc%20Math/F_CalcLinearFunctionFrom2Points.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Calc%20Math/F_CalcLinearFunctionFrom2Points.TcPOU)
 
 # F_CalcLinearFunctionFrom2Points (FUNCTION)
 

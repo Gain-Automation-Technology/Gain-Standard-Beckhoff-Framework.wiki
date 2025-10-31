@@ -5,7 +5,7 @@
 
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/XML/FB_XML.TcPOU](GBL/POUs/5_Auxiliary/XML/FB_XML.TcPOU)
+Source: [GBL/POUs/5_Auxiliary/XML/FB_XML.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/XML/FB_XML.TcPOU)
 
 # FB_XML (FUNCTION_BLOCK)
 

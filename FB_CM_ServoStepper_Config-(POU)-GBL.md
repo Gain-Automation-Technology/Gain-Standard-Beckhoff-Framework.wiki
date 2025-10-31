@@ -5,7 +5,7 @@
 
 [Home](Home) · [POUs](POUs) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoStepper/_Config/FB_CM_ServoStepper_Config.TcPOU](GBL/POUs/4_Control_Modules/Motion/CM_ServoStepper/_Config/FB_CM_ServoStepper_Config.TcPOU)
+Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoStepper/_Config/FB_CM_ServoStepper_Config.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_ServoStepper/_Config/FB_CM_ServoStepper_Config.TcPOU)
 
 # FB_CM_ServoStepper_Config (FUNCTION_BLOCK)
 

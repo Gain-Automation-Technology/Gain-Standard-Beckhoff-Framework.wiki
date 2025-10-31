@@ -5,7 +5,7 @@
 
 [Home](Home) · [POUs](POUs) · [GBL_Camming](GBL_Camming-library)
 
-Source: [GBL_Camming/POUs/5_Auxiliary/NC functions/FB_CamTableCalcMasterPosition.TcPOU](GBL_Camming/POUs/5_Auxiliary/NC%20functions/FB_CamTableCalcMasterPosition.TcPOU)
+Source: [GBL_Camming/POUs/5_Auxiliary/NC%20functions/FB_CamTableCalcMasterPosition.TcPOU](https://github.com/Gain-Automation-Technology/GBL_Camming/blob/main/GBL_Camming/POUs/5_Auxiliary/NC%20functions/FB_CamTableCalcMasterPosition.TcPOU)
 
 # FB_CamTableCalcMasterPosition (FUNCTION_BLOCK)
 
