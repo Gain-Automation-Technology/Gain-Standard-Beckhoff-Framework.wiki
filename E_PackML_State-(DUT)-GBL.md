@@ -58,9 +58,9 @@ classDiagram
 ## Declaration
 
 ```st
-{attribute &#39;qualified_only&#39;}
-{attribute &#39;strict&#39;}
-{attribute &#39;to_string&#39;}
+{attribute 'qualified_only'}
+{attribute 'strict'}
+{attribute 'to_string'}
 TYPE E_PackML_State :
 (
 	Undefined			:= 0, // Init/Invalid, not a valid PML state

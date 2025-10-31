@@ -39,9 +39,9 @@ classDiagram
 
 ```st
 (* Enumeration that is used for sequencers. *)
-{attribute &#39;qualified_only&#39;}
-{attribute &#39;strict&#39;}
-{attribute &#39;to_string&#39;}
+{attribute 'qualified_only'}
+{attribute 'strict'}
+{attribute 'to_string'}
 TYPE E_SeqBase :
 (
 	Idle		:= c_nSeqIdle,		// Idle step, do nothing

@@ -62,7 +62,7 @@ classDiagram
 (* Struct for CM_MotorDol_AF configurations *)
 TYPE ST_CM_MotorDol_AF_Config :
 STRUCT
-	// Base CM&#39;s
+	// Base CM's
 	stCmMotorDol					: ST_CM_MotorDol_Config;
 	
 	// Digital inputs

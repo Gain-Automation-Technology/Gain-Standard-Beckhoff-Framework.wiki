@@ -43,9 +43,9 @@ classDiagram
 
 ```st
 (* Enumeration for sequencer for writing parameters of a Lenze i5xx VFD. *)
-{attribute &#39;qualified_only&#39;}
-{attribute &#39;strict&#39;}
-{attribute &#39;to_string&#39;}
+{attribute 'qualified_only'}
+{attribute 'strict'}
+{attribute 'to_string'}
 TYPE E_CM_MotorVFD_Lenze_i5x_WriteParam :
 (
 	Idle				:= c_nSeqIdle,		// Idle step, do nothing

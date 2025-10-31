@@ -63,7 +63,7 @@ classDiagram
 ```st
 TYPE ST_PackML_Status :
 STRUCT
-// Local &amp; Children
+// Local & Children
 	sPackML_InstancePath	: STRING;
 	
 	eActMode				: E_PackML_Mode :=  E_PackML_Mode.Production;

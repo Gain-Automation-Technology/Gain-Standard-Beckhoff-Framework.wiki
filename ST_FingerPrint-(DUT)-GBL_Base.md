@@ -36,13 +36,13 @@ classDiagram
 ## Declaration
 
 ```st
-{attribute &#39;qualified_only&#39;}
-{attribute &#39;strict&#39;}
-{attribute &#39;conditionalshow&#39;}
-{attribute &#39;conditionalshow_all_locals&#39;}
+{attribute 'qualified_only'}
+{attribute 'strict'}
+{attribute 'conditionalshow'}
+{attribute 'conditionalshow_all_locals'}
 TYPE ST_FingerPrint :
 STRUCT
-	sId					: STRING(36) := &#39;00000000-0000-0000-0000-000000000000&#39;;						 
+	sId					: STRING(36) := '00000000-0000-0000-0000-000000000000';						 
 	tmActionDelay		: TIME := T#1D;	
 	eNotValidAction		: E_LicenseNotValidAction := E_LicenseNotValidAction.Invalid;
 END_STRUCT

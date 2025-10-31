@@ -45,8 +45,8 @@ classDiagram
 
 ```st
 (* Enum for CM_MotorDol_AF sequencer *)
-{attribute &#39;qualified_only&#39;}
-{attribute &#39;strict&#39;}
+{attribute 'qualified_only'}
+{attribute 'strict'}
 TYPE E_CM_MotorDol_AF_Seq_MoveToPos :
 (
 	Idle				:= c_nSeqIdle,		// Idle step, do nothing

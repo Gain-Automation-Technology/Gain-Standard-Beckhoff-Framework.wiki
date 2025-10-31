@@ -57,8 +57,8 @@ classDiagram
 ## Declaration
 
 ```st
-{attribute &#39;qualified_only&#39;}
-{attribute &#39;strict&#39;}
+{attribute 'qualified_only'}
+{attribute 'strict'}
 TYPE E_HMI_CM_Servo_Seq_Buttons :
 (
 	Idle				:= c_nSeqIdle,		// Idle step, do nothing

@@ -39,9 +39,9 @@ classDiagram
 
 ```st
 (* Enumeration used for HMI buttons, type of button (Push, Toggle, Maintained) *)
-{attribute &#39;qualified_only&#39;}
-{attribute &#39;strict&#39;}
-{attribute &#39;to_string&#39;}
+{attribute 'qualified_only'}
+{attribute 'strict'}
+{attribute 'to_string'}
 TYPE E_Hmi_ButtonType :
 (
 	None 			:= 0,

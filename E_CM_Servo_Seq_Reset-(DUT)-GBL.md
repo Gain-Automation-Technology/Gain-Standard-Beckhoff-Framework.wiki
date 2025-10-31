@@ -47,9 +47,9 @@ classDiagram
 
 ```st
 (* Enum for CM_Servo_Base, sequence for resetting Servo *)
-{attribute &#39;qualified_only&#39;}
-{attribute &#39;strict&#39;}
-{attribute &#39;to_string&#39;}
+{attribute 'qualified_only'}
+{attribute 'strict'}
+{attribute 'to_string'}
 TYPE E_CM_Servo_Seq_Reset :
 (
 	Idle				:= c_nSeqIdle,		// Idle step, do nothing

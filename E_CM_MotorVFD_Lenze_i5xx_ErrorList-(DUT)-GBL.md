@@ -146,8 +146,8 @@ classDiagram
 
 ```st
 (* Enumeration with possible errors of Lenze i5xx VFD *)
-{attribute &#39;qualified_only&#39;}
-{attribute &#39;to_string&#39;}
+{attribute 'qualified_only'}
+{attribute 'to_string'}
 TYPE E_CM_MotorVFD_Lenze_i5xx_ErrorList :
 (
 	INV_NO_ERROR:=0,

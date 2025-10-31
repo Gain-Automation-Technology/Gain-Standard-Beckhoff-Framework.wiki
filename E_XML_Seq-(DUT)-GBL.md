@@ -47,9 +47,9 @@ classDiagram
 
 ```st
 (* Enumeration for FB_XML, Sequence for XML *)
-{attribute &#39;qualified_only&#39;}
-{attribute &#39;strict&#39;}
-{attribute &#39;to_string&#39;}
+{attribute 'qualified_only'}
+{attribute 'strict'}
+{attribute 'to_string'}
 TYPE E_XML_Seq :
 (
 	Init := 0,

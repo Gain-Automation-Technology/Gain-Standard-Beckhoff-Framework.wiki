@@ -42,8 +42,8 @@ classDiagram
 ## Declaration
 
 ```st
-{attribute &#39;qualified_only&#39;}
-{attribute &#39;strict&#39;}
+{attribute 'qualified_only'}
+{attribute 'strict'}
 TYPE E_CreateDirectorySeq :
 (
 	Init := 0,

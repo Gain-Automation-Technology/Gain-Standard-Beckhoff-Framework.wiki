@@ -32,10 +32,10 @@ classDiagram
 ## Declaration
 
 ```st
-{attribute &#39;qualified_only&#39;}
-{attribute &#39;strict&#39;}
-{attribute &#39;conditionalshow&#39;}
-{attribute &#39;conditionalshow_all_locals&#39;}
+{attribute 'qualified_only'}
+{attribute 'strict'}
+{attribute 'conditionalshow'}
+{attribute 'conditionalshow_all_locals'}
 TYPE E_LicenseNotValidAction :
 (
 	Invalid,				// Default/invalid value (should not be used)

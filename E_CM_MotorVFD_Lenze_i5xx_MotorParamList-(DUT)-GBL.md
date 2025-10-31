@@ -49,9 +49,9 @@ classDiagram
 
 ```st
 (* Enumeration with the list of default motor parameters of Lenze i5xx VFD *)
-{attribute &#39;qualified_only&#39;}
-{attribute &#39;strict&#39;}
-{attribute &#39;to_string&#39;}
+{attribute 'qualified_only'}
+{attribute 'strict'}
+{attribute 'to_string'}
 TYPE E_CM_MotorVFD_Lenze_i5xx_MotorParamList :
 (
 	RatedPower			:= 0,

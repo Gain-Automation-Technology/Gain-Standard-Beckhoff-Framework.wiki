@@ -43,7 +43,7 @@ classDiagram
 ## Declaration
 
 ```st
-{attribute &#39;pack_mode&#39; := &#39;1&#39;}
+{attribute 'pack_mode' := '1'}
 TYPE ST_FB_LoggerToRemote :
 STRUCT
 	nId				: UDINT;			//Following number

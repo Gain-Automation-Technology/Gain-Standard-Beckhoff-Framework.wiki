@@ -39,7 +39,7 @@ classDiagram
 
 ```st
 (* Enum for CM_Valve_Base *)
-{attribute &#39;qualified_only&#39;}
+{attribute 'qualified_only'}
 TYPE E_CM_Valve_Base_StateOnError_Type :
 (
 	OPEN,

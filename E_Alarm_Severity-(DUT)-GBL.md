@@ -43,8 +43,8 @@ classDiagram
 
 ```st
 (* Enumeration used to qualify a HMI action to a specific alarm *)
-{attribute &#39;qualified_only&#39;}
-{attribute &#39;to_string&#39;}
+{attribute 'qualified_only'}
+{attribute 'to_string'}
 TYPE E_Alarm_Severity :
 	(
 		None			:= 0,
