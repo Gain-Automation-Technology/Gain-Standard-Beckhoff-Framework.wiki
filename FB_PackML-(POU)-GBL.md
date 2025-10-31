@@ -53,6 +53,19 @@ classDiagram
         +i_itfPackML_Parent : ITF_PackML_Parent
         +i_stPackML_Command : ST_PackML_Command
         +q_stStatus : ST_PackML_Status
+        +s_eParentReqMode : E_PackML_Mode
+        +s_stParentCntrlBits : ST_PackML_CntrlCmdBits
+        +s_eExtReqMode : E_PackML_Mode
+        +s_eExtCntrlCmd : E_PackML_CntrlCmd
+        +s_stExtCntrlBits : ST_PackML_CntrlCmdBits
+        +s_stConfig : ST_PackML_Config
+        +s_stStatus : ST_PackML_Status
+        +s_astPackML_ChildrenList : ARRAY[1..Param_PackML.c_nMaxNrOfChildrenPerParent] OF ST_PackML_Child
+        +s_bStaEnabled : BOOL
+        +s_bCfgParentless : BOOL
+        +s_nCfgNrOfChildren : INT
+        +s_fbStateCtrl : FB_SeqControl
+        +s_fbSubStateCtrl : FB_SeqControl
     }
 
     class FB_Base {

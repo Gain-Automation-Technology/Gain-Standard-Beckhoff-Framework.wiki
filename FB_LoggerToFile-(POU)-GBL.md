@@ -37,6 +37,34 @@ classDiagram
         +p_sCfgFileName
         +p_sCfgSeperationChars
         +p_sInstancePath : FB_Base
+        +s_bBufferA : BOOL
+        +s_sLogString : STRING(999)
+        +s_nBufferPointer : DWORD
+        +s_anWriteBufferA : ARRAY[0..20000] OF BYTE
+        +s_anWriteBufferB : ARRAY[0..20000] OF BYTE
+        +s_sActFileNameDate : STRING[10]
+        +s_sPrevFileNameDate : STRING[10]
+        +s_sFullPathAndFileName : T_MaxString
+        +s_sHeader : STRING(2000)
+        +s_asHeaderParamNames : ARRAY[1..20] OF T_MaxString
+        +s_sFileName_Full : T_MaxString
+        +s_bCmdCheckForOldFiles : BOOL
+        +s_nIndex : UINT
+        +s_fbGetLocalTime : NT_GetTime
+        +s_stLocalTimeStruct : TIMESTRUCT
+        +s_bCfgAddColumn_Instance : BOOL
+        +s_bCfgAddColumn_Position : BOOL
+        +s_bCfgAddColumn_PouName : BOOL
+        +s_bCfgAddColumn_Description : BOOL
+        +s_sCfgFileName : T_MaxString
+        +s_sCfgFileExtension : STRING(3)
+        +s_sCfgDirectory : T_MaxString
+        +s_sCfgSeperationChars : STRING(5)
+        +s_nCfgMaxBufferFlushIntervalMs : UINT
+        +s_nIsErrorCode : UDINT
+        +s_nCfgFileLifeTime : UDINT
+        +s_eFileInterval : E_LogToFile_FileInterval
+        +s_eSeverityLevel : E_LogSeverity
     }
 
     class FB_Base {

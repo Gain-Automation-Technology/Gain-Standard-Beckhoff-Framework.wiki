@@ -25,6 +25,10 @@ classDiagram
         +p_eSeverityLevel
         +p_sCfgSeperationChars
         +p_sInstancePath : FB_Base
+        +s_sLogString : STRING(500)
+        +s_bAddSeperator : BOOL
+        +s_sSeperationChars : STRING(5)
+        +s_eSeverityLevel : E_LogSeverity
     }
 
     class FB_Base {

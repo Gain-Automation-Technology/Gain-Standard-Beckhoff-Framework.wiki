@@ -24,6 +24,7 @@ classDiagram
         +p_itfStatusManager
         +p_sInstancePath : FB_Base
         +q_astPackML_status : ARRAY[1..Param_packML.c_nMaxNrOfChildren] OF ST_PackML_Status
+        +s_aitfPackMLinterface_List : ARRAY[1..Param_packML.c_nMaxNrOfChildren] OF ITF_PackML_Child
     }
 
     class FB_Base {

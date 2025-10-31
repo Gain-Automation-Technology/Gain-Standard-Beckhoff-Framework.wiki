@@ -21,6 +21,10 @@ classDiagram
         +i_bValue : BOOL
         +i_tmShift : TIME
         +q_bValueFiltered : BOOL
+        +s_bValueShiftPrev : BOOL
+        +s_nActTime : ULINT
+        +s_nShiftTimeStart : ULINT
+        +s_nShiftTimeEnd : ULINT
     }
 ```
 

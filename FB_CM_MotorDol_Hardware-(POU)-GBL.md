@@ -26,6 +26,12 @@ classDiagram
         +p_itfStart
         +p_itfThThermOk
         +p_sInstancePath : FB_Base
+        +s_fbThThermOk : FB_DigitalInput
+        +s_fbFbForward : FB_DigitalInput
+        +s_fbFbReverse : FB_DigitalInput
+        +s_fbStart : FB_DigitalOutput
+        +s_fbForward : FB_DigitalOutput
+        +s_fbReverse : FB_DigitalOutput
     }
 
     class FB_Base {

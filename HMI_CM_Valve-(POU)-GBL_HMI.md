@@ -20,6 +20,11 @@ classDiagram
     class HMI_CM_Valve {
         +m_HmiControl()
         +m_HmiUpdateStates()
+        +s_itfCM_Valve : ITF_CM_Valve
+        +s_fbBtnOn : FB_HmiButton
+        +s_fbBtnOff : FB_HmiButton
+        +s_fbLedOn : FB_HmiLed
+        +s_fbLedOff : FB_HmiLed
     }
 
     class FB_HMI_Base {

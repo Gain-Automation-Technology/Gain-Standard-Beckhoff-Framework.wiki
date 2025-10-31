@@ -33,6 +33,8 @@ classDiagram
         +p_nCntRelease : FB_CM_Valve_Base_Statistics
         +p_nCntFaults : FB_CM_Base_Statistics
         +p_sInstancePath : FB_Base
+        +s_tmMoveOffTime : TIME
+        +s_tmMoveOnTime : TIME
     }
 
     class FB_CM_Valve_Base_Statistics {

@@ -24,6 +24,9 @@ classDiagram
         +i_sTextSeqName : STRING(50)
         +i_sTextSeqStep : STRING(100)
         +q_bEntry : BOOL
+        +s_sTextTmp1 : STRING
+        +s_sTextTmp2 : STRING(255)
+        +s_nOldSeq : INT
     }
 
     class FB_Base {

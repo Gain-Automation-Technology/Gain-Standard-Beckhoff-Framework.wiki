@@ -23,6 +23,7 @@ classDiagram
         +m_Main() : FB_Base
         +p_nCntFaults
         +p_sInstancePath : FB_Base
+        +s_nCntFaults : ULINT
     }
 
     class FB_BaseExt_Statistics {

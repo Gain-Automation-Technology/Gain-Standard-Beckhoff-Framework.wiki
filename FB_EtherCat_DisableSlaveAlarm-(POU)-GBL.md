@@ -23,6 +23,13 @@ classDiagram
         +i_nECAddr : UINT
         +i_bDisableAlarm : BOOL
         +iq_astExcludedSlaveAddresses : ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_ExcludeSlaveAlarm
+        +s_fbGetSlaveState : FB_EcGetSlaveState
+        +s_fbSetSlaveState : FB_EcSetSlaveState
+        +s_bDisableAlarmOld : BOOL
+        +s_bDisableAlarmOsf : BOOL
+        +s_bEnableAlarm : BOOL
+        +s_nIndex : DINT
+        +s_eStatechange : E_ECAT_StateChange
     }
 ```
 

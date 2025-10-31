@@ -29,6 +29,13 @@ classDiagram
         +p_bCfgEnable : FB_CM_Base_Config
         +p_stCfgEventEntry : FB_CM_Base_Config
         +p_sInstancePath : FB_Base
+        +s_bCfgAlwReverse : BOOL
+        +s_bCfgInvertRotation : BOOL
+        +s_fCfgJogSpeed_Fast : LREAL
+        +s_fCfgJogSpeed_Slow : LREAL
+        +s_fCfgVelocityWindowSize : LREAL
+        +s_stCfgAlmInvalidVelocity : ST_AlarmHandler_Config
+        +s_stCfgAlmReverseNotAllowed : ST_AlarmHandler_Config
     }
 
     class FB_CM_Base_Config {

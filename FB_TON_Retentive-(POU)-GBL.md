@@ -25,6 +25,8 @@ classDiagram
         +i_tmPT : TIME
         +q_bQ : BOOL
         +q_tmET : TIME
+        +s_fbGetCurTaskIdx : GETCURTASKINDEX
+        +s_tmCycletime : TIME
     }
 
     class FB_Base {

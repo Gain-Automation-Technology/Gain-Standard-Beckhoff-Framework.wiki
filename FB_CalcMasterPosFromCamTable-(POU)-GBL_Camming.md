@@ -28,6 +28,20 @@ classDiagram
         +q_bError : BOOL
         +q_bReadyForReadRequest : BOOL
         +q_fMasterPosition : LREAL
+        +s_fbReadCamTable : MC_ReadMotionFunctionValues
+        +s_eStep : E_CalcMasterPos
+        +s_stCamTable : MC_CAM_REF
+        +s_afCamPoint : ARRAY[0..501, 0..1] OF LREAL
+        +s_nMasterIndexHigh : INT
+        +s_nMasterIndexLow : INT
+        +s_nMasterIndexMidle : INT
+        +s_nNewMasterIndex : INT
+        +s_fReqSlavePos : LREAL
+        +s_fSlavePosModulo : LREAL
+        +s_fSlavePosTurns : LREAL
+        +s_fMasterPos : LREAL
+        +s_nEscapeCounter : INT
+        +s_nIndex : INT
     }
 ```
 

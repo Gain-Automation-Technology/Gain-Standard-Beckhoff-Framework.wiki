@@ -26,6 +26,12 @@ classDiagram
         +p_itfStackLight
         +p_tmStartButtonLight_FlashTime
         +p_sInstancePath : FB_Base
+        +s_aItfDiBtnStart : ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStartButtons] OF ITF_DigitalInput_Config
+        +s_aItfDiBtnStop : ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStopButtons] OF ITF_DigitalInput_Config
+        +s_itfDoStartButtonLight : ITF_DigitalOutput_Config
+        +s_itfDoStopButtonLight : ITF_DigitalOutput_Config
+        +s_tmStartButtonLight_FlashTime : TIME
+        +s_itfStackLight : ITF_StackLight_Config
     }
 
     class FB_BaseExt_Config {

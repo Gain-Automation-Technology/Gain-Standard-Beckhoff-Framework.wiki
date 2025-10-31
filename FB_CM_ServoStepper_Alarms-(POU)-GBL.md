@@ -28,6 +28,10 @@ classDiagram
         +p_itfAlmServoCommand : FB_CM_Encoder_Base_Alarms
         +p_itfAlmWriteEncoderOffset : FB_CM_Encoder_Base_Alarms
         +p_sInstancePath : FB_Base
+        +s_fbAlmServoDrive : FB_AlarmHandler
+        +s_fbAlmRefToLong : FB_AlarmHandler
+        +s_fbAlmRefRunning : FB_AlarmHandler
+        +s_fbAlmNotRef : FB_AlarmHandler
     }
 
     class FB_CM_Servo_Base_Alarms {

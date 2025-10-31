@@ -25,6 +25,10 @@ classDiagram
         +q_nRunningHours : DINT
         +q_nRunningMinutes : DINT
         +q_nRunningSeconds : DINT
+        +s_nRunningHours : DINT
+        +s_nSecondCount : DINT
+        +s_nSystemTime : DINT
+        +s_nSystemTimeOld : DINT
     }
 
     class FB_Base {

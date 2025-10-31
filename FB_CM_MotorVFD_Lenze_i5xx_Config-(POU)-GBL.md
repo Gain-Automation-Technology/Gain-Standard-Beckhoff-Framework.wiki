@@ -45,6 +45,20 @@ classDiagram
         +p_bCfgEnable : FB_CM_Base_Config
         +p_stCfgEventEntry : FB_CM_Base_Config
         +p_sInstancePath : FB_Base
+        +s_stCfgAlmDriveError : ST_AlarmHandler_Config
+        +s_stCfgAlmDriveWarning : ST_AlarmHandler_Config
+        +s_stCfgAlmCommFault : ST_AlarmHandler_Config
+        +s_stCfgAlmSlaveStateFault : ST_AlarmHandler_Config
+        +s_stCfgAlmDriveInitFault : ST_AlarmHandler_Config
+        +s_stCfgAlmParamReadFault : ST_AlarmHandler_Config
+        +s_stCfgAlmParamWriteFault : ST_AlarmHandler_Config
+        +s_stCfgAlmParamRangeFault : ST_AlarmHandler_Config
+        +s_stCfgAlmDriveNotReady : ST_AlarmHandler_Config
+        +s_fCfgvelocityScaling_RpmMax : LREAL
+        +s_fCfgvelocityScaling_RpmMin : LREAL
+        +s_fCfgvelocityScaling_HmiMax : LREAL
+        +s_fCfgvelocityScaling_HmiMin : LREAL
+        +s_tmCfgDriveStartUpTime : TIME
     }
 
     class FB_CM_MotorVFD_Base_Config {

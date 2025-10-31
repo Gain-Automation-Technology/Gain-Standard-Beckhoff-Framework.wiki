@@ -28,6 +28,12 @@ classDiagram
         +p_bCfgEnable : FB_CM_Base_Config
         +p_stCfgEventEntry : FB_CM_Base_Config
         +p_sInstancePath : FB_Base
+        +s_itfAlmServoCommand : ITF_AlarmHandler_Config
+        +s_itfAlmWriteEncoderOffset : ITF_AlarmHandler_Config
+        +s_itfAlmAxis : ITF_AlarmHandler_Config
+        +s_eAxisType : E_CM_Encoder_AxisType
+        +s_bEnableCalibration : BOOL
+        +s_fSetReferencePos : LREAL
     }
 
     class FB_CM_Base_Config {

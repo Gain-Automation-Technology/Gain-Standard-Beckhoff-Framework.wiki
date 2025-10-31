@@ -22,6 +22,8 @@ classDiagram
         +i_tmOnDelay : TIME
         +i_tmOffDelay : TIME
         +q_bValueFiltered : BOOL
+        +s_tonOndelay : TON
+        +s_tofOffDelay : TOF
     }
 ```
 

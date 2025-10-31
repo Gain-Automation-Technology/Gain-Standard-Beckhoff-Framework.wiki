@@ -31,6 +31,25 @@ classDiagram
         +p_stTraceEventEntry
         +p_stWarningEventEntry
         +p_sInstancePath : FB_Base
+        +s_sLogString : STRING(500)
+        +s_sPosition : T_MaxString
+        +s_sPouName : T_MaxString
+        +s_sInstance : T_MaxString
+        +s_bAddSeperator : BOOL
+        +s_sSeperationChars : STRING(5)
+        +s_eSeverityLevel : E_LogSeverity
+        +s_fbMsgFatal : FB_TcMessage
+        +s_fbMsgError : FB_TcMessage
+        +s_fbMsgWarn : FB_TcMessage
+        +s_fbMsgInfo : FB_TcMessage
+        +s_fbMsgDebug : FB_TcMessage
+        +s_fbMsgTrace : FB_TcMessage
+        +s_stFatalEventEntry : TcEventEntry
+        +s_stErrorEventEntry : TcEventEntry
+        +s_stWarningEventEntry : TcEventEntry
+        +s_stInfoEventEntry : TcEventEntry
+        +s_stDebugEventEntry : TcEventEntry
+        +s_stTraceEventEntry : TcEventEntry
     }
 
     class FB_Base {

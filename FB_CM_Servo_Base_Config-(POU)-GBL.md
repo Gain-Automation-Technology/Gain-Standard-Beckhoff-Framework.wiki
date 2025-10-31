@@ -31,6 +31,9 @@ classDiagram
         +p_bCfgEnable : FB_CM_Base_Config
         +p_stCfgEventEntry : FB_CM_Base_Config
         +p_sInstancePath : FB_Base
+        +s_itfAlmNotReady : ITF_AlarmHandler_Config
+        +s_bEnableManualForward : BOOL
+        +s_bEnableManualReverse : BOOL
     }
 
     class FB_CM_Encoder_Base_Config {

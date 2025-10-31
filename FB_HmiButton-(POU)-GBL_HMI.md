@@ -28,6 +28,16 @@ classDiagram
         +q_bState : BOOL
         +q_bStateOsr : BOOL
         +q_bStateOsf : BOOL
+        +s_stHmi : ST_Hmi_Button
+        +s_bState : BOOL
+        +s_bStateOsr : BOOL
+        +s_bStateOsf : BOOL
+        +s_bStatePrev : BOOL
+        +s_bStaButtonDown : BOOL
+        +s_bStaButtonDownOsr : BOOL
+        +s_bStaButtonDownOsf : BOOL
+        +s_bStaButtonDownPrev : BOOL
+        +s_nClickCounter : ULINT
     }
 
     class FB_Base {

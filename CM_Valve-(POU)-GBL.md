@@ -35,6 +35,12 @@ classDiagram
         +p_eAlarmState : FB_CM_Base
         +p_itfAlarmCollector : FB_CM_Base
         +p_sInstancePath : FB_Base
+        +s_itfConfig : ITF_CM_Valve_Config
+        +s_fbConfig : FB_CM_Valve_Config
+        +s_itfStatistics : ITF_CM_Valve_Statistics
+        +s_fbStatistics : FB_CM_Valve_Statistics
+        +s_fbAlarms : FB_CM_Valve_Alarms
+        +s_fbHardware : FB_CM_Valve_Hardware
     }
 
     class CM_Valve_Base {

@@ -21,6 +21,8 @@ classDiagram
         +i_fValue : LREAL
         +i_tmFilterTime : TIME
         +q_fValueFiltered : LREAL
+        +s_fFilterFactor : LREAL
+        +s_fCalcValueF : LREAL
     }
 ```
 

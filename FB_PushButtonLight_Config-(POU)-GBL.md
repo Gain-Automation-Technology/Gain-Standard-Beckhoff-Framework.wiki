@@ -22,6 +22,8 @@ classDiagram
         +p_itfLight
         +p_itfPushButton
         +p_sInstancePath : FB_Base
+        +s_itfPushButton : ITF_DigitalInput_Config
+        +s_itfLIght : ITF_Light_Config
     }
 
     class FB_BaseExt_Config {

@@ -25,6 +25,8 @@ classDiagram
         +i_fJerk : LREAL
         +i_fModuloFactor : LREAL
         +i_fTimeDelay : LREAL
+        +s_fCalculatedTolerance : LREAL
+        +s_fCalculatedStopPosition : LREAL
     }
 ```
 

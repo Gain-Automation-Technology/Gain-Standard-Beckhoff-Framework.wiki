@@ -32,6 +32,24 @@ classDiagram
         +p_eAlarmState : FB_CM_Base
         +p_itfAlarmCollector : FB_CM_Base
         +p_sInstancePath : FB_Base
+        +s_itfConfig_Base : ITF_CM_MotorDol_Base_Config
+        +s_fbConfig_Base : FB_CM_MotorDol_Base_Config
+        +s_itfStatistics_Base : ITF_CM_MotorDol_Base_Statistics
+        +s_fbStatistics_Base : FB_CM_MotorDol_Base_Statistics
+        +s_tofForwardBusy : TOF
+        +s_tofReverseBusy : TOF
+        +s_tonStartDelayFwd : TON
+        +s_tonStartDelayRev : TON
+        +s_tonOutputStartDelay : TON
+        +s_bCmdFwd : BOOL
+        +s_bCmdRev : BOOL
+        +s_bCmdOutput_Start : BOOL
+        +s_bCmdOutput_Fwd : BOOL
+        +s_bCmdOutput_Rev : BOOL
+        +s_bStaReady : BOOL
+        +s_bStaRunningFwd : BOOL
+        +s_bStaRunningRev : BOOL
+        +s_bStaStandstill : BOOL
     }
 
     class FB_CM_Base {

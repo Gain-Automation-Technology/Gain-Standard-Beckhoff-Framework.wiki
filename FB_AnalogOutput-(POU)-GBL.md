@@ -25,6 +25,14 @@ classDiagram
         +p_fValue
         +p_itfConfig
         +p_sInstancePath : FB_Base
+        +s_itfConfig : ITF_AnalogOutput_config
+        +s_fbConfig : FB_AnalogOutput_Config
+        +s_itfStatistics : ITF_BaseExt_Statistics
+        +s_fbStatistics : FB_BaseExt_Statistics
+        +s_fValue : LREAL
+        +s_fbScaleOutput : FB_Scale
+        +s_bStaForce_On : BOOL
+        +s_fActForce_Value : LREAL
     }
 
     class FB_BaseExt {

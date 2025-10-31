@@ -20,6 +20,12 @@ classDiagram
     class FB_HMI_MachineControlsManager_StartStopMode {
         +m_HmiControl()
         +q_bReqReset : BOOL
+        +s_itfUnMachine : ITF_MachineControlsManager
+        +s_fbBtnReqStart : FB_HmiButton
+        +s_fbBtnReqStop : FB_HmiButton
+        +s_fbBtnReqReset : FB_HmiButton
+        +s_fbBtnReqManual : FB_HmiButton
+        +s_fbBtnReqProduction : FB_HmiButton
     }
 
     class FB_HMI_Base {

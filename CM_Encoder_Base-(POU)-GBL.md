@@ -53,6 +53,26 @@ classDiagram
         +p_eAlarmState : FB_CM_Base
         +p_itfAlarmCollector : FB_CM_Base
         +p_sInstancePath : FB_Base
+        +s_stParameterSet : ST_AxisParameterSet
+        +s_bHomed : BOOL
+        +s_fSetReferencePosPrev : LREAL
+        +s_nNCError : UDINT
+        +s_aitfAddOn : ARRAY[1..10] OF ITF_CM_ServoAddOn
+        +s_nNrOffAddons : INT
+        +s_itfConfigEncoder_Base : ITF_CM_Encoder_Base_Config
+        +s_fbConfigEncoder_Base : FB_CM_Encoder_Base_Config
+        +s_itfStatisticsEncoder_Base : ITF_CM_Base_Statistics
+        +s_fbStatisticsEncoder_Base : FB_CM_Base_Statistics
+        +s_itfAlarmsEncoder_Base : ITF_CM_Encoder_Base_Alarms
+        +s_fbAlarmsEncoder_Base : FB_CM_Encoder_Base_Alarms
+        +s_fbReset : MC_Reset
+        +s_fbSetPosition : MC_SetPosition
+        +s_fbHome : MC_Home
+        +s_fbReadParam : MC_ReadParameter
+        +s_fbReadParamSet : MC_ReadParameterSet
+        +s_fbWriteParam : MC_WriteParameter
+        +s_fbWriteBoolParam : MC_WriteBoolParameter
+        +s_stAxisParam : ST_AxisParameterSet
     }
 
     class FB_CM_Base {

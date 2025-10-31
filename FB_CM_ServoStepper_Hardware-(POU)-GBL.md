@@ -22,6 +22,7 @@ classDiagram
         +p_itfDtReference
         +p_nDriveDiagCode
         +p_sInstancePath : FB_Base
+        +s_DtReference : FB_DigitalInput
     }
 
     class FB_Base {

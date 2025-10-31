@@ -31,6 +31,19 @@ classDiagram
         +p_eAlarmState : FB_CM_Base
         +p_itfAlarmCollector : FB_CM_Base
         +p_sInstancePath : FB_Base
+        +s_itfConfig_Base : ITF_CM_Valve_Base_Config
+        +s_fbConfig_Base : FB_CM_Valve_Base_Config
+        +s_itfStatistics_Base : ITF_CM_Valve_Base_Statistics
+        +s_fbStatistics_Base : FB_CM_Valve_Base_Statistics
+        +s_bStaOn : BOOL
+        +s_bStaOff : BOOL
+        +s_bStaReleased : BOOL
+        +s_bCmdOn : BOOL
+        +s_bCmdOff : BOOL
+        +s_bCmdOutput_On : BOOL
+        +s_bCmdOutput_Off : BOOL
+        +s_tonBiStableDelayOn : TON
+        +s_tonBiStableDelayOff : TON
     }
 
     class FB_CM_Base {

@@ -26,6 +26,20 @@ classDiagram
         +p_nCfgMaxBufferFlushIntervalMs
         +p_sCfgSeperationChars
         +p_sInstancePath : FB_Base
+        +s_bAddSeperator : BOOL
+        +s_nCycleCnt : UDINT
+        +s_tonTimeOutHandShake : TON
+        +s_nBufferPointer : DWORD
+        +s_bBufferA : BOOL
+        +s_sLogString : STRING(999)
+        +s_anToHmiWriteBufferA : ARRAY[0..20000] OF BYTE
+        +s_anToHmiWriteBufferB : ARRAY[0..20000] OF BYTE
+        +s_nToHmiBufferToWrite : INT
+        +s_nToHmiWriteSize : DWORD
+        +s_nFromHmiBufferWriteDone : INT
+        +s_sSeperationChars : STRING(5)
+        +s_nMaxBufferFlushIntervalMs : UINT
+        +s_eSeverityLevel : E_LogSeverity
     }
 
     class FB_Base {

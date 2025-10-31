@@ -33,6 +33,16 @@ classDiagram
         +i_itfAlarmCollector_Parent : ITF_AlarmCollector
         +q_bStaEnabled : BOOL
         +q_stStaPackML : ST_PackML_Status
+        +s_bStaEnable : BOOL
+        +s_itfHmi : ITF_Hmi_Base
+        +s_bAlwManualControl : BOOL
+        +s_fbAlarmCollector : FB_AlarmCollector
+        +s_fbAlarmToPackML : FB_AlarmToPackML
+        +s_fbPackML : FB_PackML
+        +s_bCmdLogging_OverrideDefaultSeverity : BOOL
+        +s_eLogging_SeverityLocal : E_LogSeverity
+        +s_eLogging_SeverityDefault : E_LogSeverity
+        +s_fbSimulation : FB_Simulation
     }
 
     class FB_BaseExt {

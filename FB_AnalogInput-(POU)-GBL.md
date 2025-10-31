@@ -28,6 +28,20 @@ classDiagram
         +p_fStaValueRaw
         +p_itfConfig
         +p_sInstancePath : FB_Base
+        +s_itfConfig : ITF_AnalogInput_Config
+        +s_fbConfig : FB_AnalogInput_Config
+        +s_itfStatistics : ITF_BaseExt_Statistics
+        +s_fbStatistics : FB_BaseExt_Statistics
+        +s_fStaValue : LREAL
+        +s_fStaValueRaw : LREAL
+        +s_bStaOverrange : BOOL
+        +s_bStaUnderrange : BOOL
+        +s_bStaError : BOOL
+        +s_fbScaleInput : FB_Scale
+        +s_fStaValueScaled : LREAL
+        +s_fStaValueFiltered : LREAL
+        +s_bStaSimulation_On : BOOL
+        +s_fActSimulation_Value : LREAL
     }
 
     class FB_BaseExt {

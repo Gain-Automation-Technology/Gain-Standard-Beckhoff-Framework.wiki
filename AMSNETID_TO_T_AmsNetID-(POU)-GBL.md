@@ -18,6 +18,7 @@ Source: [GBL/POUs/5_Auxiliary/Convertors/AMSNETID_TO_T_AmsNetID.TcPOU](GBL/POUs/
 ```mermaid
 classDiagram
     class AMSNETID_TO_T_AmsNetID {
+        +s_sAmsNetID : T_AmsNetID
     }
 ```
 

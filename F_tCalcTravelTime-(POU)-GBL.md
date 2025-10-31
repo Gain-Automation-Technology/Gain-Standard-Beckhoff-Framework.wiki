@@ -22,6 +22,14 @@ classDiagram
         +i_fDistance : LREAL
         +i_fAcceleration : LREAL
         +i_fJerk : LREAL
+        +s_stValue1 : ST_ComplexValue
+        +s_stValue2 : ST_ComplexValue
+        +s_stValue3 : ST_ComplexValue
+        +s_fa : LREAL
+        +s_fb : LREAL
+        +s_fc : LREAL
+        +s_fd : LREAL
+        +s_fTime : LREAL
     }
 ```
 

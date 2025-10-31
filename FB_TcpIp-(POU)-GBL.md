@@ -35,6 +35,20 @@ classDiagram
         +q_nSocketHandle : t_HSOCKET
         +q_bNewDataInBuffer : BOOL
         +iq_sReceiveBuffer : STRING(255)
+        +s_fbConnect : FB_ClientServerConnection
+        +s_fbReceive : FB_SocketReceive
+        +s_fbSend : FB_SocketSend
+        +s_sReceivedData : STRING(255)
+        +s_eSeqTcpSend : E_TCP_SeqSend
+        +s_stTcpSendVariables : ST_TCP_SendVariables
+        +s_nErrorIdConnect : UDINT
+        +s_osrErrorConnect : R_TRIG
+        +s_bErrorConnect : BOOL
+        +s_nErrorIdReceive : UDINT
+        +s_osrErrorReceive : R_TRIG
+        +s_bErrorReceive : BOOL
+        +s_nErrorIdSend : UDINT
+        +s_tonDisconnected : TON
     }
 
     class FB_Base {

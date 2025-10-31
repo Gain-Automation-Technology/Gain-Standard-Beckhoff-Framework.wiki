@@ -23,6 +23,14 @@ classDiagram
         +i_bCmdResetError : BOOL
         +q_bValueFiltered : BOOL
         +q_bErrTooManyPulses : BOOL
+        +s_bStaStartedSet : BOOL
+        +s_bStaShiftValue : BOOL
+        +s_nActTime : ULINT
+        +s_nShiftTimeStart : ARRAY[0..c_nArraySize] OF ULINT
+        +s_nShiftTimeEnd : ARRAY[0..c_nArraySize] OF ULINT
+        +s_nShiftState : ARRAY[0..c_nArraySize] OF INT
+        +s_nIndexSet : INT
+        +s_nIndexRead : INT
     }
 ```
 

@@ -24,6 +24,34 @@ classDiagram
         +q_bStaNetworkOk : BOOL
         +q_sEcMasterNetId : T_AmsNetId
         +iq_astExcludedSlaveAddresses : ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_ExcludeSlaveAlarm
+        +s_bInit : BOOL
+        +s_nResetStep : INT
+        +s_bNetworkOk : BOOL
+        +s_tonNetWorkOk : TON
+        +s_nIndex : INT
+        +s_fbECatMasterReset : IOF_DeviceReset
+        +s_fbAlmECatMaster : FB_AlarmHandler
+        +s_afbAlmECatSlaveDiag : ARRAY[0..3] OF FB_AlarmHandler
+        +s_tofDisableAlarms : TOF
+        +s_fbEtherCATFrameDiag : ARRAY[0..GVL_Network.g_nLASTETHERCATFRAMESTATE] OF FB_EtherCat_FrameDiag
+        +s_bFrameWcStateOK : ARRAY[0..GVL_Network.g_nLASTETHERCATFRAMESTATE] OF BOOL
+        +s_wReqZeroMask : ARRAY[0..GVL_Network.g_nLASTETHERCATFRAMESTATE] OF WORD
+        +s_nFrameIndex : INT
+        +s_bAllFrameWcStatesOK : BOOL
+        +s_fbEtherCATDiag : FB_EtherCat_Diag
+        +s_bEtherCATOK : BOOL
+        +s_bFrameWcStateError : BOOL
+        +s_bSlaveCountError : BOOL
+        +s_bMasterDevStateError : BOOL
+        +s_stMasterDevState : ST_ECAT_MasterDevState
+        +s_bBusy : BOOL
+        +s_bError : BOOL
+        +s_nErrorID : UDINT
+        +s_sEcMasterNetId : T_AmsNetId
+        +s_arrExcludedSlaveAddresses : ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_ExcludeSlaveAlarm
+        +s_arrDiagSlaveInfo : ARRAY[0..3] OF ST_ECAT_SlaveStateInfo
+        +s_arrDiagSlaveInfoScanned : ARRAY[0..3] OF ST_ECAT_SlaveStateInfoScanned
+        +s_nEtherCatResetErrors : UDINT
     }
 ```
 

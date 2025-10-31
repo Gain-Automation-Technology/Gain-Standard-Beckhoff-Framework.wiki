@@ -20,6 +20,19 @@ classDiagram
     class HMI_CM_ServoAX8000 {
         +m_HmiUpdateStates()
         +i_eCfgMoveAbs : E_HMI_CM_SERVO_MoveAbsMode_Direction
+        +s_itfCM_Servo : ITF_CM_ServoAX8000
+        +s_bBrakeOverrideState : BOOL
+        +s_bStaError : BOOL
+        +s_fbBtnForwardFast : FB_HmiButton
+        +s_fbBtnForwardSlow : FB_HmiButton
+        +s_fbBtnReverseFast : FB_HmiButton
+        +s_fbBtnReverseSlow : FB_HmiButton
+        +s_fbBtnStop : FB_HmiButton
+        +s_fbBtnMoveToPos : FB_HmiButton
+        +s_fbBtnBrakeToggle : FB_HmiButton
+        +s_fbBtnReferenceStart : FB_HmiButton
+        +s_stHmiParameters : ST_HMI_CM_Servo_Parameters
+        +s_stHmiValues : ST_HMI_CM_Servo_Values
     }
 
     class FB_HMI_Base {

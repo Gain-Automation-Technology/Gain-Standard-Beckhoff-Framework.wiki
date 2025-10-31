@@ -25,6 +25,12 @@ classDiagram
         +i_bSimulateEcatMasterState_Ok : BOOL
         +i_itfAlarmCollector : ITF_AlarmCollector_Connector
         +q_bStaNetworkOk : BOOL
+        +s_bSimulateEcatMasterState : BOOL
+        +s_bNetworkOk : BOOL
+        +s_tonNetWorkOk : TON
+        +s_bEnableEcatMasterDiag : ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF BOOL
+        +s_fbEcatMasterDiag : ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF FB_EtherCat_Master
+        +s_fbConfig : FB_EtherCat_NetworkStatus_Config
     }
 
     class FB_Base {

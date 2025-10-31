@@ -37,6 +37,16 @@ classDiagram
         +q_bReqReset : BOOL
         +q_bOsrReset : BOOL
         +q_bOsfReset : BOOL
+        +s_bStaRaised : BOOL
+        +s_eAlarmState : E_Alarm_Severity
+        +s_OsrCmdReset : R_TRIG
+        +s_OsfCmdReset : F_TRIG
+        +s_tpReset : TP
+        +s_aitfAlarmHandlerList : ARRAY[1..Param_Alarms.c_nMaxHandlersPerCollector] OF ITF_AlarmHandler
+        +s_nAlarmHandlerList_Nr : UINT
+        +s_aitfAlarmCollectorList : ARRAY[1..Param_Alarms.c_nMaxChildCollectorsPerCollector] OF ITF_AlarmCollector
+        +s_nAlarmCollectorList_Nr : UINT
+        +s_stCfgEventEntry : TcEventEntry
     }
 
     class FB_BaseExt {

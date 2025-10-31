@@ -20,6 +20,8 @@ classDiagram
     class FB_Base {
         +m_Main()
         +p_sInstancePath
+        +s_bInitDone : BOOL
+        +s_fbInstancePath : FB_ReadInstanceName
     }
 
     class ITF_Base {

@@ -40,6 +40,32 @@ classDiagram
         +p_tmLicense_TimeTillShutDown
         +p_tmTaskCycleTime
         +p_sInstancePath : FB_Base
+        +s_nIndex : INT
+        +s_fbCurTaskIndex : GETCURTASKINDEX
+        +s_fbGETSYSTEMTIME : GETSYSTEMTIME
+        +s_tFileTime : T_FileTime
+        +s_nTaskIndex : BYTE
+        +s_fbFlashPulse500mHz : FB_FlashPulse
+        +s_fbFlashPulse1Hz : FB_FlashPulse
+        +s_fbFlashPulse2Hz : FB_FlashPulse
+        +s_fbFlashPulse4Hz : FB_FlashPulse
+        +s_wLastMinute : WORD
+        +s_nSecondsSinceStart : UDINT
+        +s_tmTaskCycleTime : TIME
+        +s_dtLocalSystemTime : DT
+        +s_stLocalTime : TIMESTRUCT
+        +s_sLocalDateYYYYMMDD : STRING
+        +s_sLocalTimeHHMMSS : STRING
+        +s_sHmiFormatDateTime : STRING
+        +s_bPulse500mHz : BOOL
+        +s_bPulse1Hz : BOOL
+        +s_bPulse2Hz : BOOL
+        +s_bPulse4Hz : BOOL
+        +s_bOsrMinute : BOOL
+        +s_bOsr500mHz : BOOL
+        +s_bOsr1Hz : BOOL
+        +s_bOsr2Hz : BOOL
+        +s_bOsr4Hz : BOOL
     }
 
     class FB_Base {

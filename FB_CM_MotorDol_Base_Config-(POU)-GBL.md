@@ -26,6 +26,10 @@ classDiagram
         +p_bCfgEnable : FB_CM_Base_Config
         +p_stCfgEventEntry : FB_CM_Base_Config
         +p_sInstancePath : FB_Base
+        +s_bCfgEnableReverse : BOOL
+        +s_tmCfgOutputStartDelay : TIME
+        +s_tmCfgReversingDelay : TIME
+        +s_tmCfgStartDelay : TIME
     }
 
     class FB_CM_Base_Config {

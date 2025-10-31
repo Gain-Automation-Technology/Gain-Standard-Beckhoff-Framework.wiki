@@ -42,6 +42,17 @@ classDiagram
         +p_bCfgEnable : FB_CM_Base_Config
         +p_stCfgEventEntry : FB_CM_Base_Config
         +p_sInstancePath : FB_Base
+        +s_itfDtReference : ITF_DigitalInput_Config
+        +s_itfAlmServoDrive : ITF_AlarmHandler_Config
+        +s_itfAlmRefToLong : ITF_AlarmHandler_Config
+        +s_itfAlmRefRunning : ITF_AlarmHandler_Config
+        +s_itfAlmNotRef : ITF_AlarmHandler_Config
+        +s_fSetMaxRefDistance : LREAL
+        +s_tmReferenceTimeOut : TIME
+        +s_bReqPosAfterReference : BOOL
+        +s_fReqPosAfterReference : LREAL
+        +s_eSetReferencetype : E_CM_Servo_ReferenceSwitchType
+        +s_bEnableManualReference : BOOL
     }
 
     class FB_CM_Servo_Base_Config {

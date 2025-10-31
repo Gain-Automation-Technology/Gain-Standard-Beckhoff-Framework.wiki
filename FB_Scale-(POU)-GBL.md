@@ -27,6 +27,7 @@ classDiagram
         +i_fScaledMaxValue : LREAL
         +i_bCfgLimitValToMinMax : BOOL
         +q_fOutputValue : LREAL
+        +s_fScaleFactor : LREAL
     }
 
     class FB_Base {

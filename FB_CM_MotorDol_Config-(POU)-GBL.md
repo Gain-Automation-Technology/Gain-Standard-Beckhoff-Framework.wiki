@@ -35,6 +35,15 @@ classDiagram
         +p_bCfgEnable : FB_CM_Base_Config
         +p_stCfgEventEntry : FB_CM_Base_Config
         +p_sInstancePath : FB_Base
+        +s_itfThThermOk : ITF_DigitalInput_Config
+        +s_itfFbForward : ITF_DigitalInput_Config
+        +s_itfFbReverse : ITF_DigitalInput_Config
+        +s_itfStart : ITF_DigitalOutput_Config
+        +s_itfForward : ITF_DigitalOutput_Config
+        +s_itfReverse : ITF_DigitalOutput_Config
+        +s_itfAlmThermal : ITF_AlarmHandler_Config
+        +s_itfAlmFeedbackFwd : ITF_AlarmHandler_Config
+        +s_itfAlmFeedbackRev : ITF_AlarmHandler_Config
     }
 
     class FB_CM_MotorDol_Base_Config {

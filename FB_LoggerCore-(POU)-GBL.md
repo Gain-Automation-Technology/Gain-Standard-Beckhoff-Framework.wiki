@@ -39,6 +39,10 @@ classDiagram
         +m_Main()
         +p_eSeverityLevel
         +p_sInstancePath : FB_Base
+        +s_nMAXLOGGERS : UINT
+        +s_aitfLoggers : ARRAY[0..s_nMAXLOGGERS] OF ITF_FB_LogWriter
+        +s_nLoggers : UINT
+        +s_eSeverityLevel : E_LogSeverity
     }
 
     class FB_Base {

@@ -28,6 +28,16 @@ classDiagram
         +p_sCfgSeperationChars
         +p_stLogData
         +p_sInstancePath : FB_Base
+        +s_bAddSeperator : BOOL
+        +s_astBuffer : ARRAY[0..99] OF ST_FB_LoggerToRemote
+        +s_stLogInfo : ST_FB_LoggerToRemote
+        +s_nReadIndex : UINT
+        +s_nWriteIndex : UINT
+        +s_nId : UDINT
+        +s_sSeperationChars : STRING(5)
+        +s_stLogData : ST_FB_LoggerToRemote
+        +s_nIdReaded : UDINT
+        +s_eSeverityLevel : E_LogSeverity
     }
 
     class FB_Base {

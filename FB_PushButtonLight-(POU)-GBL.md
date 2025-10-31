@@ -29,6 +29,12 @@ classDiagram
         +q_bStaInputOsf : BOOL
         +q_bStaInputRawOsr : BOOL
         +q_bStaInputRawOsf : BOOL
+        +s_itfConfig : ITF_PushButtonLight_Config
+        +s_fbConfig : FB_PushButtonLight_Config
+        +s_itfStatistics : ITF_CM_Base_Statistics
+        +s_fbStatistics : FB_CM_Base_Statistics
+        +s_fbPushButton : FB_DigitalInput
+        +s_fbLight : FB_Light
     }
 
     class FB_BaseExt {

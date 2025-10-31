@@ -24,6 +24,8 @@ classDiagram
         +i_fDeceleration : LREAL
         +i_fJerk : LREAL
         +i_fTolerance : LREAL
+        +s_fCalculatedStopDistance : LREAL
+        +s_fCalculatedStopTime : LREAL
     }
 ```
 

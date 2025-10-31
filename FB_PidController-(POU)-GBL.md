@@ -33,6 +33,17 @@ classDiagram
         +i_tmDt : TIME
         +q_fStaOutput : LREAL
         +q_fErrorValue : LREAL
+        +s_osrTrigger : R_TRIG
+        +s_fErrorValue : LREAL
+        +s_fErrorValuePrev : LREAL
+        +s_fPartKP : LREAL
+        +s_fPartKI : LREAL
+        +s_fPartKD : LREAL
+        +s_tmDt : TIME
+        +s_fDt : LREAL
+        +s_tonTrigger : TON
+        +s_fCv : LREAL
+        +s_fStaOutput : LREAL
     }
 
     class FB_Base {

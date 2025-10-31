@@ -28,6 +28,25 @@ classDiagram
         +p_bStaRunAtVelocity
         +p_bStaStandstill
         +p_fStaActSpeed
+        +s_itfConfig_Base : ITF_CM_MotorVFD_Base_Config
+        +s_fbConfig_Base : FB_CM_MotorVFD_Base_Config
+        +s_bStaMovingFwd : BOOL
+        +s_bStaMovingRev : BOOL
+        +s_bStaRunAtVelocity : BOOL
+        +s_bStaStandstill : BOOL
+        +s_bStaReversedDirection : BOOL
+        +s_fActSpeed : LREAL
+        +s_fActVelocity : LREAL
+        +s_bCmdQuickStop : BOOL
+        +s_bCmdRun : BOOL
+        +s_bCmdJog : BOOL
+        +s_bCmdReverseDirection : BOOL
+        +s_fCmdSpeed : LREAL
+        +s_fCmdVelocity : LREAL
+        +s_itfStatistics_Base : ITF_CM_MotorVFD_Base_Statistics
+        +s_fbStatistics_Base : FB_CM_MotorVFD_Base_Statistics
+        +s_fbAlmReverseNotAllowed : FB_AlarmHandler
+        +s_fbAlmInvalidVelocity : FB_AlarmHandler
     }
 
     class FB_CM_MotorDOL_Base {

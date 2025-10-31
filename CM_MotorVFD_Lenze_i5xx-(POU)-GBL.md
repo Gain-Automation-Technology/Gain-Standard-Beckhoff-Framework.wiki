@@ -33,6 +33,36 @@ classDiagram
         +p_bStaRunAtVelocity : CM_MotorVFD_Base
         +p_bStaStandstill : CM_MotorVFD_Base
         +p_fStaActSpeed : CM_MotorVFD_Base
+        +s_itfConfig : ITF_CM_MotorVFD_Lenze_i5xx_Config
+        +s_fbConfig : FB_CM_MotorVFD_Lenze_i5xx_Config
+        +s_stDeviceState : ST_EcSlaveState
+        +s_tonCommTimeout : TON
+        +s_bStaCommOk : BOOL
+        +s_bStaDriveInitDone : BOOL
+        +s_bStaSlaveStateFault : BOOL
+        +s_nActSlaveStateFault_ID : UDINT
+        +s_nIndex : INT
+        +s_fbVelocityScaling : FB_Scale
+        +s_bStaReady : BOOL
+        +s_bStaDriveError : BOOL
+        +s_bStaDriveWarning : BOOL
+        +s_bStaDriveReady : BOOL
+        +s_bStaDriveEnabled : BOOL
+        +s_bStaQuickStopActive : BOOL
+        +s_bStaSafeTorqueOff : BOOL
+        +s_bCmdEnableDrive : BOOL
+        +s_bCmdResetDrive : BOOL
+        +s_itfStatistics : ITF_CM_MotorVFD_Lenze_i5xx_Statistics
+        +s_fbStatistics : FB_CM_MotorVFD_Lenze_i5xx_Statistics
+        +s_fbAlmDriveError : FB_AlarmHandler
+        +s_fbAlmDriveWarning : FB_AlarmHandler
+        +s_fbAlmCommFault : FB_AlarmHandler
+        +s_fbAlmSlaveStateFault : FB_AlarmHandler
+        +s_fbAlmDriveInitFault : FB_AlarmHandler
+        +s_fbAlmParamReadFault : FB_AlarmHandler
+        +s_fbAlmParamWriteFault : FB_AlarmHandler
+        +s_fbAlmParamRangeFault : FB_AlarmHandler
+        +s_fbAlmDriveNotReady : FB_AlarmHandler
     }
 
     class CM_MotorVFD_Base {

@@ -31,6 +31,10 @@ classDiagram
         +p_tmRunTimeRev
         +p_nCntFaults : FB_CM_Base_Statistics
         +p_sInstancePath : FB_Base
+        +s_nCntStartFwd : ULINT
+        +s_nCntStartRev : ULINT
+        +s_tmRunTimeFwd : LTIME
+        +s_tmRunTimeRev : LTIME
     }
 
     class FB_CM_Base_Statistics {

@@ -20,6 +20,10 @@ classDiagram
     class F_stMulMatrix13_33 {
         +i_stMatrix13 : ST_3DPoint
         +i_afMatrix33 : ARRAY[1..3] OF ARRAY[1..3] OF LREAL
+        +s_afTempIn : ARRAY[1..3] OF LREAL
+        +s_afTempOut : ARRAY[1..3] OF LREAL
+        +s_nLoop1 : INT
+        +s_nLoop2 : INT
     }
 ```
 

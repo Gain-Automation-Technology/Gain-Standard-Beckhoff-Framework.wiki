@@ -25,6 +25,9 @@ classDiagram
         +p_bCfgEnable : FB_CM_Base_Config
         +p_stCfgEventEntry : FB_CM_Base_Config
         +p_sInstancePath : FB_Base
+        +s_bCfgBiStable : BOOL
+        +s_tmCfgBiStableDelay : TIME
+        +s_bCfgStateOnError : E_CM_Valve_Base_StateOnError_Type
     }
 
     class FB_CM_Base_Config {

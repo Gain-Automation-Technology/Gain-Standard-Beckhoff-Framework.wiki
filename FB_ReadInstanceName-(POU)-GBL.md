@@ -19,6 +19,8 @@ Source: [GBL/POUs/5_Auxiliary/InstancePath/FB_ReadInstanceName.TcPOU](GBL/POUs/5
 classDiagram
     class FB_ReadInstanceName {
         +p_sPath
+        +s_sPathFull : T_MaxString
+        +s_sInstancePath : T_MaxString
     }
 ```
 

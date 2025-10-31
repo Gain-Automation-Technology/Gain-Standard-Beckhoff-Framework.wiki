@@ -18,6 +18,8 @@ Source: [GBL/POUs/5_Auxiliary/F_tmTaskCycleTime.TcPOU](GBL/POUs/5_Auxiliary/F_tm
 ```mermaid
 classDiagram
     class F_tmTaskCycleTime {
+        +s_fbCurTaskIndex : GETCURTASKINDEX
+        +s_nTaskIndex : BYTE
     }
 ```
 

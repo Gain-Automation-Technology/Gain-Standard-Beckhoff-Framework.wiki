@@ -23,6 +23,10 @@ classDiagram
         +i_fc : LREAL
         +q_stx : ST_ComplexValue
         +q_stx2 : ST_ComplexValue
+        +s_fa : LREAL
+        +s_fb : LREAL
+        +s_fc : LREAL
+        +s_fdisc : LREAL
     }
 ```
 

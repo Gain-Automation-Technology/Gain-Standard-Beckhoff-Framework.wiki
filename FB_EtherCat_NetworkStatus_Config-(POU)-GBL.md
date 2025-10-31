@@ -20,6 +20,8 @@ classDiagram
     class FB_EtherCat_NetworkStatus_Config {
         +p_aitfCfgAlmECatSlaveDiag
         +p_itfCfgAlmECatMaster
+        +s_aitfCfgAlmECatSlaveDiag : ARRAY[0..3] OF ITF_AlarmHandler_Config
+        +s_itfCfgAlmECatMaster : ITF_AlarmHandler_Config
     }
 
     class ITF_EtherCat_NetworkStatus_Config {

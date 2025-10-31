@@ -30,6 +30,14 @@ classDiagram
         +i_bAlwManualCtrl : BOOL
         +i_bReqSimulation : BOOL
         +i_itfAlarmCollector_Parent : ITF_AlarmCollector
+        +s_bReqResetAlarms : BOOL
+        +s_bReqSimulation : BOOL
+        +s_itfHmi : ITF_Hmi_Base
+        +s_itfConfig_CmBase : ITF_CM_Base_Config
+        +s_fbConfig_CmBase : FB_CM_Base_Config
+        +s_itfStatistics_CmBase : ITF_CM_Base_Statistics
+        +s_fbStatistics_CmBase : FB_CM_Base_Statistics
+        +s_fbAlarmCollector : FB_AlarmCollector
     }
 
     class FB_BaseExt {

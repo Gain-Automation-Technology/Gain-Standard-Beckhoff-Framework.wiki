@@ -44,6 +44,18 @@ classDiagram
         +i_stConfig_AF : ST_CM_MotorDol_AF_Config
         +q_bStaInPosition : BOOL
         +q_fStaPosition : LREAL
+        +s_tonDeltaPosCheck_Interval : TON
+        +s_fbAlmNotInPosition : FB_AlarmHandler
+        +s_fbAlmFeedbackPosition : FB_AlarmHandler
+        +s_fbAlmSoftLimitFwd : FB_AlarmHandler
+        +s_fbAlmSoftLimitRev : FB_AlarmHandler
+        +s_fDeltaPos : LREAL
+        +s_fPrevPosition : LREAL
+        +s_bCmdMoveToPosition : BOOL
+        +s_fCmdPosition : LREAL
+        +s_fActPosition : LREAL
+        +s_fbActPosition : FB_AnalogInput
+        +s_fSimValActPos : LREAL
     }
 
     class CM_MotorDol {

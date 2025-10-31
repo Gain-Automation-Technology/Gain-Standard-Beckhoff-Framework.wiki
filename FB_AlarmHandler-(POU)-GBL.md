@@ -37,6 +37,18 @@ classDiagram
         +i_bCmdRaise : BOOL
         +i_sMessage : STRING(Param_Alarms.c_nMaxMessageLength)
         +i_itfAlarmCollector : ITF_AlarmCollector
+        +s_fbConfig : FB_AlarmHandler_Config
+        +s_itfConfig : ITF_AlarmHandler_Config
+        +s_aistExtensions : ARRAY[1..Param_Alarms.c_nMaxNumberHandlerExtentions] OF ITF_AlarmHandlerExtension
+        +s_nNrOfExtensions : UINT
+        +s_fbTcAlarm : FB_TcAlarm
+        +s_stEventEntry : TcEventEntry
+        +s_itfAlarmCollector : ITF_AlarmCollector
+        +s_sEventText : STRING(Param_Alarms.c_nMaxMessageLength)
+        +s_tonRaiseDelay : TON
+        +s_bStaRaising : BOOL
+        +s_bStaClearing : BOOL
+        +s_bInitAlarmDone : BOOL
     }
 
     class FB_BaseExt {

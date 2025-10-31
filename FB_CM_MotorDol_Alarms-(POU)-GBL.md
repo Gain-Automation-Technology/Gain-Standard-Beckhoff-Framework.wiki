@@ -23,6 +23,9 @@ classDiagram
         +p_itfAlmFeedbackRev
         +p_itfAlmThermal
         +p_sInstancePath : FB_Base
+        +s_fbAlmThermal : FB_AlarmHandler
+        +s_fbAlmFeedbackFwd : FB_AlarmHandler
+        +s_fbAlmFeedbackRev : FB_AlarmHandler
     }
 
     class FB_Base {

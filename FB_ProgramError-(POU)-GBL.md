@@ -27,6 +27,8 @@ classDiagram
         +i_bReqReset : BOOL
         +q_bStaError : BOOL
         +q_bStaArrayFull : BOOL
+        +s_stLastErrorData : ST_ProgramError
+        +s_astErrorData : ARRAY[0..Param_System.c_nMaxNrOfProgramErrors-1] OF ST_ProgramError
     }
 
     class FB_Base {

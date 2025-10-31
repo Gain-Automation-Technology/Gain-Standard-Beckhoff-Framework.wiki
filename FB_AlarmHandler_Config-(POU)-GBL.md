@@ -26,6 +26,12 @@ classDiagram
         +p_stCfgEventEntry
         +p_tmCfgDelay
         +p_sInstancePath : FB_Base
+        +s_bCfgEnable : BOOL
+        +s_tmCfgDelay : TIME
+        +s_eCfgSeverity : E_Alarm_Severity
+        +s_bCfgAutoReset : BOOL
+        +s_stCfgEventEntry : TcEventEntry
+        +s_nCfgId : LINT
     }
 
     class FB_Base {

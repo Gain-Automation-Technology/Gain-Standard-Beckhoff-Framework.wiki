@@ -20,6 +20,12 @@ classDiagram
     class HMI_CM_MotorDol {
         +m_HmiControl()
         +m_HmiUpdateStates()
+        +s_itfCM_MotorDol : ITF_CM_MotorDol
+        +s_fbBtnStartFwd : FB_HmiButton
+        +s_fbBtnStartRev : FB_HmiButton
+        +s_fbBtnStop : FB_HmiButton
+        +s_fbBtnStatisticsReset : FB_HmiButton
+        +s_fbLedRun : FB_HmiLed
     }
 
     class FB_HMI_Base {

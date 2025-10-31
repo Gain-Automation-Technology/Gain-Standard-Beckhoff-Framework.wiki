@@ -23,6 +23,10 @@ classDiagram
         +m_GearInSpeed()
         +m_Main()
         +p_itfAxis
+        +s_itfMaster : ITF_CM_Encoder
+        +s_itfAxis : ITF_CM_Encoder
+        +s_fbGearInPos : MC_GearInPos
+        +s_fbGearInVelo : MC_GearInVelo
     }
 
     class FB_Base {

@@ -29,6 +29,9 @@ classDiagram
         +p_nCntRelease
         +p_nCntFaults : FB_CM_Base_Statistics
         +p_sInstancePath : FB_Base
+        +s_nCntOn : ULINT
+        +s_nCntOff : ULINT
+        +s_nCntRelease : ULINT
     }
 
     class FB_CM_Base_Statistics {

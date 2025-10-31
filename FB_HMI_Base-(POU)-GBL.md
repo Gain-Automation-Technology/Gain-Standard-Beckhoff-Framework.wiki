@@ -23,6 +23,7 @@ classDiagram
         +m_Main() : FB_Base
         +p_sInstancePath : FB_Base
         +i_itfModule : ITF_Hmi_ModuleBase
+        +s_nIndex : UINT
     }
 
     class FB_Base {

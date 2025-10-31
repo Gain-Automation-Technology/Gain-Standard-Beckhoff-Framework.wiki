@@ -29,6 +29,24 @@ classDiagram
         +p_bStaValueRawOsr
         +p_itfConfig
         +p_sInstancePath : FB_Base
+        +s_itfConfig : ITF_DigitalInput_Config
+        +s_fbConfig : FB_DigitalInput_Config
+        +s_itfStatistics : ITF_BaseExt_Statistics
+        +s_fbStatistics : FB_BaseExt_Statistics
+        +s_bStaInput : BOOL
+        +s_bStaInputFiltered : BOOL
+        +s_bStaInputRaw : BOOL
+        +s_bStaInputOsr : BOOL
+        +s_bStaInputOsf : BOOL
+        +s_bStaInputRawOsr : BOOL
+        +s_bStaInputRawOsf : BOOL
+        +s_bStaInputPrev : BOOL
+        +s_tonShiftTime : TP
+        +s_tmShiftDuration : TIME
+        +s_osrStaInputFilt : R_TRIG
+        +s_osfStaInputFilt : F_TRIG
+        +s_bStaSimulation_On : BOOL
+        +s_bActSimulation_Value : BOOL
     }
 
     class FB_BaseExt {

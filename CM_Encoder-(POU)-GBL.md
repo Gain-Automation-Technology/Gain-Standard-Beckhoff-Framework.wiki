@@ -57,6 +57,13 @@ classDiagram
         +p_eAlarmState : FB_CM_Base
         +p_itfAlarmCollector : FB_CM_Base
         +p_sInstancePath : FB_Base
+        +s_itfConfig : ITF_CM_Encoder_Config
+        +s_fbConfig : FB_CM_Encoder_Config
+        +s_itfStatistics : ITF_CM_Base_Statistics
+        +s_fbStatistics : FB_CM_Base_Statistics
+        +s_itfAlarms : ITF_CM_Encoder_Alarms
+        +s_fbAlarms : FB_CM_Encoder_Alarms
+        +s_fbHardware : FB_CM_Encoder_Hardware
     }
 
     class CM_Encoder_Base {

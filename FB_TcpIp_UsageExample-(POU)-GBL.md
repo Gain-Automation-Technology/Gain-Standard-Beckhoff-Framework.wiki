@@ -21,6 +21,17 @@ classDiagram
         +m_TcpIp_Responder()
         +m_Main() : FB_Base
         +p_sInstancePath : FB_Base
+        +s_fbTcpIp : FB_TcpIp
+        +s_sBuffer : STRING(255)
+        +s_asReceivedMessageSegments : ARRAY[1..GVL_TcpIpResponder.c_nMaxMessageSeqments] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)
+        +s_asToSendMessageSegments : ARRAY[1..GVL_TcpIpResponder.c_nMaxMessageSeqments-2] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)
+        +s_bReqTcpIpEnable : BOOL
+        +s_bReqSend : BOOL
+        +s_bRequireSendAck : BOOL
+        +s_bReqQuerySendAck : BOOL
+        +s_bReqSendReset : BOOL
+        +s_sReceivedMessage : STRING(255)
+        +s_sMessageToSend : STRING(255)
     }
 
     class FB_Base {

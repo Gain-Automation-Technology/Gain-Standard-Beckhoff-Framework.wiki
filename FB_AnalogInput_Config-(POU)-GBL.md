@@ -26,6 +26,7 @@ classDiagram
         +p_fOutMax : FB_Analog_Config
         +p_fOutMin : FB_Analog_Config
         +p_sInstancePath : FB_Base
+        +s_tmFilterTime : TIME
     }
 
     class FB_Analog_Config {

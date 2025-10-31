@@ -23,6 +23,9 @@ classDiagram
         +p_tmOffDelay
         +p_tmOnDelay
         +p_sInstancePath : FB_Base
+        +s_bCfgInvert : BOOL
+        +s_tmOnDelay : TIME
+        +s_tmOffDelay : TIME
     }
 
     class FB_BaseExt_Config {

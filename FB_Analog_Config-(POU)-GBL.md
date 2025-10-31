@@ -25,6 +25,11 @@ classDiagram
         +p_fOutMax
         +p_fOutMin
         +p_sInstancePath : FB_Base
+        +s_fInMin : LREAL
+        +s_fInMax : LREAL
+        +s_fOutMin : LREAL
+        +s_fOutMax : LREAL
+        +s_bLimitValToMinMax : BOOL
     }
 
     class FB_Base {

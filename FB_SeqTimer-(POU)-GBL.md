@@ -23,6 +23,8 @@ classDiagram
         +i_nSeq : INT
         +q_tmStepTime : TIME
         +q_bEntry : BOOL
+        +s_nOldSeq : INT
+        +s_tonSeq : TON
     }
 
     class FB_Base {

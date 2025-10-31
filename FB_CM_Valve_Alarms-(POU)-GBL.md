@@ -23,6 +23,9 @@ classDiagram
         +p_itfAlmFeedbackOff
         +p_itfAlmFeedbackOn
         +p_sInstancePath : FB_Base
+        +s_fbAlmFeedbackOn : FB_AlarmHandler
+        +s_fbAlmFeedbackOff : FB_AlarmHandler
+        +s_fbAlmFeedbackBothOn : FB_AlarmHandler
     }
 
     class FB_Base {

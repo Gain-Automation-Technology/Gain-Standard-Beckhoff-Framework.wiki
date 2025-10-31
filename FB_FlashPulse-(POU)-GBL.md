@@ -25,6 +25,8 @@ classDiagram
         +i_tmOFF : TIME
         +q_bStaActive : BOOL
         +q_bStaActiveOsr : BOOL
+        +s_tonOn : TON
+        +s_tonOff : TON
     }
 
     class FB_Base {

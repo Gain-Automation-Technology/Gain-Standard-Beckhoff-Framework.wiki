@@ -33,6 +33,18 @@ classDiagram
         +i_bReqStart : BOOL
         +i_rnActSeqStep : REFERENCE TO INT
         +i_sActSeqStep : STRING
+        +s_nPrevSeqStep : INT
+        +s_bReqStart_Done : BOOL
+        +s_bStaEntry : BOOL
+        +s_sActLogStep : T_MaxString
+        +s_sPrevLogStep : T_MaxString
+        +s_nPrevLogStep : INT
+        +s_tmPrevLogStepTime : TIME
+        +s_nActLogStep : INT
+        +s_bForceLogging : BOOL
+        +s_bRestart : BOOL
+        +s_tonSeqTimer : TON
+        +s_asSeqStepHistory : ARRAY[1..c_nSizeOfStepHistory_Index] OF T_MaxString
     }
 
     class FB_Base {

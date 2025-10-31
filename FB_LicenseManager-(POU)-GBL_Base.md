@@ -23,6 +23,18 @@ classDiagram
         +p_bValid
         +p_tmRemainingShutDownTime
         +q_bReqomacPackml_Stop : BOOL
+        +s_bOemLicenseValid : BOOL
+        +s_tmActionDelay : TIME
+        +s_eNotValidAction : E_LicenseNotValidAction
+        +s_tonNotValid : TON
+        +s_tonReadLicenses : TON
+        +s_tonShutDown_WaitPackmlState : TON
+        +s_fbGetLicenses : FB_GetLicensesEx
+        +s_fbPlcStop : PLC_Stop
+        +s_fbConfig : TC_Config
+        +s_stLocalTime : TIMESTRUCT
+        +s_nActSecond : WORD
+        +s_nPrevSecond : WORD
     }
 ```
 

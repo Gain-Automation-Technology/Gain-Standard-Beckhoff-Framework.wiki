@@ -23,6 +23,9 @@ classDiagram
         +p_tmCfgFlashTimeOff
         +p_tmCfgFlashTimeOn
         +p_sInstancePath : FB_Base
+        +s_itfLight : ITF_DigitalOutput_Config
+        +s_tmCfgFlashTimeOn : TIME
+        +s_tmCfgFlashTimeOff : TIME
     }
 
     class FB_BaseExt_Config {

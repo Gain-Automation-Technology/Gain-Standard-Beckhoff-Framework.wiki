@@ -23,6 +23,9 @@ classDiagram
         +p_itfAlmServoCommand
         +p_itfAlmWriteEncoderOffset
         +p_sInstancePath : FB_Base
+        +s_fbAlmAxis : FB_AlarmHandler
+        +s_fbAlmServoCommand : FB_AlarmHandler
+        +s_fbAlmWriteEncoderOffset : FB_AlarmHandler
     }
 
     class FB_Base {

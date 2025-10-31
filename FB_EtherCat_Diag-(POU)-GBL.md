@@ -39,6 +39,44 @@ classDiagram
         +iq_astDiagSlaveInfo : ARRAY[0..3] OF ST_ECAT_SlaveStateInfo
         +iq_astDiagSlaveInfoScanned : ARRAY[0..3] OF ST_ECAT_SlaveStateInfoScanned
         +iq_arrExcludedSlaveAddresses : ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_ExcludeSlaveAlarm
+        +s_nState : INT
+        +s_nMasterDevStatePrev : WORD
+        +s_nChangeCountPrev : UINT
+        +s_bSlaveCountErrorPrev : BOOL
+        +s_bAllFrameWcStatesOKPrev : BOOL
+        +s_bDiagReq : BOOL
+        +s_nI : DINT
+        +s_fbGetSlaveAddresses : FB_EcGetAllSlaveAddr
+        +s_arrSlaveAddresses : ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF UINT
+        +s_nNumOfSlavesRead : UINT
+        +s_fbGetConfSlaves : FB_EcGetConfSlaves
+        +s_arrEcConfSlaveInfo : ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_EcSlaveConfigData
+        +s_nNumOfConfSlavesRead : UINT
+        +s_fbGetAllSlaveStates : FB_EcGetAllSlaveStates
+        +s_arrSlaveStates : ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_EcSlaveState
+        +s_nTopologyData : UINT
+        +s_fbGetTopologyData : ADSREAD
+        +s_arrTopologyData : ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_TopologyData
+        +s_arrDiagIndex : ARRAY[0..3] OF UINT
+        +s_arrDiagPort : ARRAY[0..3] OF UINT
+        +s_nIdx : DINT
+        +s_fbEcGetScannedSlaves : FB_EcGetScannedSlaves
+        +s_arrScannedSlaveInfo : ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_EcSlaveScannedData
+        +s_nScannedSlaves : UINT
+        +s_fbGetSlaveIdentity : FB_EcGetSlaveIdentity
+        +s_stIdentity : ST_EcSlaveIdentity
+        +s_fbGetSlaveName : IOF_GetBoxNameByAddr
+        +s_sName : STRING
+        +s_arrSlaveInfo : ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_SlaveStateInfo
+        +s_arrSlaveInfoScanned : ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_SlaveStateInfoScanned
+        +s_osrExtDiagReq : R_TRIG
+        +s_nTest : INT
+        +s_eSeqResetSlave : E_ECAT_SeqResetSlaves
+        +s_fbSeqResetSlaveTimer : FB_SeqTimer
+        +s_nSlaveIndex : INT
+        +s_fbSetSlaveState : FB_EcSetSlaveState
+        +s_bErrorActive : BOOL
+        +s_nSlaveState : WORD
     }
 ```
 

@@ -26,6 +26,28 @@ classDiagram
         +i_fJerk : LREAL
         +q_fDistance : LREAL
         +q_tTime : LREAL
+        +s_ft0 : LREAL
+        +s_ft1 : LREAL
+        +s_ft2 : LREAL
+        +s_ft3 : LREAL
+        +s_ft4 : LREAL
+        +s_fv0 : LREAL
+        +s_fv1 : LREAL
+        +s_fv2 : LREAL
+        +s_fv3 : LREAL
+        +s_fv4 : LREAL
+        +s_fp0 : LREAL
+        +s_fp1 : LREAL
+        +s_fp2 : LREAL
+        +s_fp3 : LREAL
+        +s_fp4 : LREAL
+        +s_fV : LREAL
+        +s_fA : LREAL
+        +s_fAStart : LREAL
+        +s_fJ : LREAL
+        +s_fCheckV : LREAL
+        +s_fVJerk : LREAL
+        +s_fVTop : LREAL
     }
 ```
 

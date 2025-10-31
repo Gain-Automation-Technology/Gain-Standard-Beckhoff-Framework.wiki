@@ -33,6 +33,16 @@ classDiagram
         +i_bCmdBlueLightOn_Flashing : BOOL
         +i_bCmdGreenLightOn_Flashing : BOOL
         +i_bCmdWhiteLightOn_Flashing : BOOL
+        +s_itfConfig : ITF_StackLight_Config
+        +s_fbConfig : FB_StackLight_Config
+        +s_itfStatistics : ITF_BaseExt_Statistics
+        +s_fbStatistics : FB_BaseExt_Statistics
+        +s_fbDoHorn : FB_DigitalOutput
+        +s_fbDoStackLight_Red : FB_DigitalOutput
+        +s_fbDoStackLight_Orange : FB_DigitalOutput
+        +s_fbDoStackLight_Blue : FB_DigitalOutput
+        +s_fbDoStackLight_Green : FB_DigitalOutput
+        +s_fbDoStackLight_White : FB_DigitalOutput
     }
 
     class FB_BaseExt {

@@ -35,6 +35,26 @@ classDiagram
         +i_bStaUpStream_NotRunning : BOOL
         +i_bStaLowOnMaterials : BOOL
         +q_stPackML_Command : ST_PackML_Command
+        +s_itfConfig : ITF_MachineControlsManager_Config
+        +s_fbConfig : FB_MachineControlsManager_Config
+        +s_itfStatistics : ITF_BaseExt_Statistics
+        +s_fbStatistics : FB_BaseExt_Statistics
+        +s_bReqStartFromItf : BOOL
+        +s_bReqStopFromItf : BOOL
+        +s_eReqModeFromItf : E_PackML_Mode
+        +s_itfHmi : ITF_Hmi_Base
+        +s_afbDiBtnStart : ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStartButtons] OF FB_DigitalInput
+        +s_afbDiBtnStop : ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStopButtons] OF FB_DigitalInput
+        +s_fbDoStartButtonLight : FB_DigitalOutput
+        +s_fbDoStopButtonLight : FB_DigitalOutput
+        +s_fbStackLight : FB_StackLights
+        +s_bReqStart : BOOL
+        +s_bReqStop : BOOL
+        +s_nIndex : INT
+        +s_osrReqStart : R_TRIG
+        +s_osrReqStop : R_TRIG
+        +s_eReqModeFromHmiPrev : E_PackML_Mode
+        +s_nCfgNrOfUsedUnits : INT
     }
 
     class FB_BaseExt {

@@ -27,6 +27,13 @@ classDiagram
         +p_itfDoStackLight_White
         +p_tmStackLight_FlashTime
         +p_sInstancePath : FB_Base
+        +s_itfDoStackLight_Red : ITF_DigitalOutput_Config
+        +s_itfDoStackLight_Orange : ITF_DigitalOutput_Config
+        +s_itfDoStackLight_Blue : ITF_DigitalOutput_Config
+        +s_itfDoStackLight_Green : ITF_DigitalOutput_Config
+        +s_itfDoStackLight_White : ITF_DigitalOutput_Config
+        +s_itfDoHorn : ITF_DigitalOutput_Config
+        +s_tmStackLight_FlashTime : TIME
     }
 
     class FB_BaseExt_Config {

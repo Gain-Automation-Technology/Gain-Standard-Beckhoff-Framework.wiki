@@ -22,6 +22,8 @@ classDiagram
         +p_bCfgEnable
         +p_stCfgEventEntry
         +p_sInstancePath : FB_Base
+        +s_bCfgEnable : BOOL
+        +s_stCfgEventEntry : TcEventEntry
     }
 
     class FB_BaseExt_Config {

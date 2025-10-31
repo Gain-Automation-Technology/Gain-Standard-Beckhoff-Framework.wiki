@@ -26,6 +26,9 @@ classDiagram
         +p_nCntStop
         +p_nCntFaults : FB_CM_Base_Statistics
         +p_sInstancePath : FB_Base
+        +s_nCntStartFwd : ULINT
+        +s_nCntStartRev : ULINT
+        +s_nCntStop : ULINT
     }
 
     class FB_CM_Base_Statistics {

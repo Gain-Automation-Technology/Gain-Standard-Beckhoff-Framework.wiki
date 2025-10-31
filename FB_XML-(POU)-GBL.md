@@ -29,6 +29,19 @@ classDiagram
         +q_bStaWriting : BOOL
         +q_bStaError : BOOL
         +q_nErrorCode : UDINT
+        +s_fbSeqTimer : FB_SeqTimer
+        +s_eSeqXML : E_XML_Seq
+        +s_fbRead : FB_XmlSrvRead
+        +s_fbWrite : FB_XmlSrvWrite
+        +s_fbReadByName : FB_XmlSrvReadByName
+        +s_fbWriteByName : FB_XmlSrvWriteByName
+        +s_bExeRead : BOOL
+        +s_bExeReadByName : BOOL
+        +s_bExeWrite : BOOL
+        +s_bExeWriteByName : BOOL
+        +s_nCounterError : LINT
+        +s_nCounterRead : LINT
+        +s_nCounterWrite : LINT
     }
 
     class FB_Base {

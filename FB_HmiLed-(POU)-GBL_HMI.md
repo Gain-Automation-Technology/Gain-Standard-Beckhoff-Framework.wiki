@@ -22,6 +22,7 @@ classDiagram
         +i_bEnable : BOOL
         +i_bInvisible : BOOL
         +i_eLedColor : E_Hmi_Color
+        +s_stHmi : ST_Hmi_Led
     }
 
     class FB_Base {

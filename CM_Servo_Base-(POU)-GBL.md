@@ -88,6 +88,36 @@ classDiagram
         +i_bDisableReverse : BOOL
         +i_bDisableAxis : BOOL
         +i_bExtReferenceSignal : BOOL
+        +s_itfMaster1 : ITF_CM_Encoder_Base
+        +s_itfMaster2 : ITF_CM_Encoder_Base
+        +s_itfMaster3 : ITF_CM_Encoder_Base
+        +s_itfMaster4 : ITF_CM_Encoder_Base
+        +s_bPowerAxisEnable : BOOL
+        +s_bAxisPowerOn : BOOL
+        +s_fReqPosition : LREAL
+        +s_fbPowerAxis : MC_Power
+        +s_fbMoveAbs1 : MC_MoveAbsolute
+        +s_fbMoveAbs2 : MC_MoveAbsolute
+        +s_fbMoveRelative1 : MC_MoveRelative
+        +s_fbMoveRelative2 : MC_MoveRelative
+        +s_fbMoveVelocity1 : MC_MoveVelocity
+        +s_fbMoveVelocity2 : MC_MoveVelocity
+        +s_fbMoveSuperImposed : MC_MoveSuperImposed
+        +s_fbJog : MC_Jog
+        +s_fbHaltAxis : MC_Halt
+        +s_fbStopAxis : MC_Stop
+        +s_fbGearIn : MC_GearIn
+        +s_fbGearInDyn : MC_GearInDyn
+        +s_fbGearInMultiMaster : MC_GearInMultiMaster
+        +s_fbGearOut : MC_GearOut
+        +s_fbSoEResetDrive : FB_SoEReset
+        +s_itfConfigServo_Base : ITF_CM_Servo_Base_Config
+        +s_fbConfigServo_Base : FB_CM_Servo_Base_Config
+        +s_itfStatisticsServo_Base : ITF_CM_Base_Statistics
+        +s_fbStatisticsServo_Base : FB_CM_Base_Statistics
+        +s_itfAlarmsServo_Base : ITF_CM_Servo_Base_Alarms
+        +s_fbAlarmsServo_Base : FB_CM_Servo_Base_Alarms
+        +s_bIgnoreAtPos : BOOL
     }
 
     class CM_Encoder_Base {

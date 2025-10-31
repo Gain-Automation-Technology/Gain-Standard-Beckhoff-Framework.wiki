@@ -21,6 +21,7 @@ classDiagram
         +m_Main() : FB_Base
         +p_bCfgInvert
         +p_sInstancePath : FB_Base
+        +s_bCfgInvert : BOOL
     }
 
     class FB_Base {

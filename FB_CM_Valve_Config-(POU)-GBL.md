@@ -32,6 +32,13 @@ classDiagram
         +p_bCfgEnable : FB_CM_Base_Config
         +p_stCfgEventEntry : FB_CM_Base_Config
         +p_sInstancePath : FB_Base
+        +s_itfCfgAlmFeedbackOn : ITF_AlarmHandler_Config
+        +s_itfCfgAlmFeedbackOff : ITF_AlarmHandler_Config
+        +s_itfCfgAlmFeedbackBothOn : ITF_AlarmHandler_Config
+        +s_itfFeedbackOn : ITF_DigitalInput_Config
+        +s_itfFeedbackOff : ITF_DigitalInput_Config
+        +s_itfVvOn : ITF_DigitalOutput_Config
+        +s_itfVvOff : ITF_DigitalOutput_Config
     }
 
     class FB_CM_Valve_Base_Config {

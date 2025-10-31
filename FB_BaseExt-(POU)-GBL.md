@@ -20,6 +20,11 @@ classDiagram
     class FB_BaseExt {
         +m_Main() : FB_Base
         +p_sInstancePath : FB_Base
+        +s_bInitInterfacesDone : BOOL
+        +s_itfStatistics_fbBase : ITF_BaseExt_Statistics
+        +s_fbStatistics_fbBase : FB_BaseExt_Statistics
+        +s_itfConfig_fbBase : ITF_BaseExt_Config
+        +s_fbConfig_fbBase : FB_BaseExt_Config
     }
 
     class FB_Base {

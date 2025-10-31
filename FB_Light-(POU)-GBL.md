@@ -24,6 +24,15 @@ classDiagram
         +i_bReqLightOn : BOOL
         +i_bReqFlashLight : BOOL
         +q_bStaLightOn : BOOL
+        +s_itfConfig : ITF_Light_Config
+        +s_fbConfig : FB_Light_Config
+        +s_itfStatistics : ITF_BaseExt_Statistics
+        +s_fbStatistics : FB_BaseExt_Statistics
+        +s_bReqPulseLightOn : BOOL
+        +s_bSetLightOn : BOOL
+        +s_fbLight : FB_DigitalOutput
+        +s_tonFbLightOn : TON
+        +s_tonFbLightOff : TON
     }
 
     class FB_BaseExt {

@@ -91,6 +91,16 @@ classDiagram
         +p_eAlarmState : FB_CM_Base
         +p_itfAlarmCollector : FB_CM_Base
         +p_sInstancePath : FB_Base
+        +s_itfConfig : ITF_CM_ServoEL72XX_Config
+        +s_fbConfig : FB_CM_ServoEL72XX_Config
+        +s_itfStatistics : ITF_CM_Base_Statistics
+        +s_fbStatistics : FB_CM_Base_Statistics
+        +s_itfAlarms : ITF_CM_ServoEL72xx_Alarms
+        +s_fbAlarms : FB_CM_ServoEL72xx_Alarms
+        +s_fbHardware : FB_CM_ServoEL72xx_Hardware
+        +s_bForceLockBrake : BOOL
+        +s_bForceUnLockBrake : BOOL
+        +s_bExecuteBrakeRelease : BOOL
     }
 
     class CM_Servo_Base {

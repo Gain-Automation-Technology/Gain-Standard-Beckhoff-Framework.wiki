@@ -20,6 +20,10 @@ classDiagram
     class HMI_CM_MotorDol_AF {
         +m_HmiControl()
         +m_HmiUpdateStates()
+        +s_itfCM_MotorDol_AF : ITF_CM_MotorDol_AF
+        +s_fbBtnMoveToPos : FB_HmiButton
+        +s_stHmiParametersAF : ST_HMI_CM_MotorDol_AF_Parameters
+        +s_stHmiValuesAF : ST_HMI_CM_motorDol_AF_Values
     }
 
     class HMI_CM_MotorDol {

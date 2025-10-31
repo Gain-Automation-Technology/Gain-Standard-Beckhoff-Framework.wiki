@@ -24,6 +24,10 @@ classDiagram
         +p_itfVvOff
         +p_itfVvOn
         +p_sInstancePath : FB_Base
+        +s_fbFbOn : FB_DigitalInput
+        +s_fbFbOff : FB_DigitalInput
+        +s_fbVvOn : FB_DigitalOutput
+        +s_fbVvOff : FB_DigitalOutput
     }
 
     class FB_Base {
