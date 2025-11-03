@@ -126,7 +126,7 @@ classDiagram
 | m_Halt | Method | BOOL | CM_Servo_Base | Stops an axis with a defined braking ramp.  Uses the Beckhoff library function MC_Halt  Returns TRUE if axis is stopped. |
 | m_Home | Method | BOOL | CM_Servo_Base | Move/Home to the reference position.  Uses the Beckhoff library function MC_Home. Do a reference run by using the Beckhoff library function MC_Home.  Returns TRUE if servo is referenced AND ready to move. |
 | m_Jog | Method | BOOL | CM_Servo_Base | The command is executed with rising edge, and the axis is moved in positive direction of travel.  Depending on the operation mode (see mode), the axis moves as long as the signal remains TRUE,  or it stops automatically after a specified distance. During the motion no further signal edges are accepted  (this includes the JogBackwards input). If signal edges occur simultaneously at the JogForward and JogBackwards inputs,  JogForward has priority. |
-| m_Main | Method | FB_SeqControl | CM_Servo_Base | Main method of the Control Module |
+| [m_Main](FB_SeqControl-%28POU%29-GBL) | Method | FB_SeqControl | CM_Servo_Base | Main method of the Control Module |
 | m_MoveAbsolute | Method | BOOL | CM_Servo_Base | Start absolute movement. Give acceleration, deceleration, jerk, speed and position as input. Uses the Beckhoff library function MC_MoveAbsolute   Returns TRUE when movement is started |
 | m_MoveRelative | Method | BOOL | CM_Servo_Base | Start relative movement. Give acceleration, deceleration, jerk, speed and position as input. Uses the Beckhoff library function MC_MoveRelative    Returns TRUE when movement is started |
 | m_MoveSuperImposed | Method | BOOL | CM_Servo_Base | Starts a relative superimposed movement while the axis is already moving.  Uses the Beckhoff library function MC_MoveSuperImposed  Returns TRUE if superimposed movement was succesfully completed. |
@@ -374,7 +374,7 @@ JogForward has priority.
 **BOOL**
 </details>
 <details>
-<summary><strong>m_Main <em>(inherited from CM_Servo_Base)</em></strong> → FB_SeqControl</summary>
+<summary><strong>[m_Main](FB_SeqControl-%28POU%29-GBL) <em>(inherited from CM_Servo_Base)</em></strong> → FB_SeqControl</summary>
 
 Main method of the Control Module
 #### Returns
