@@ -106,11 +106,11 @@ classDiagram
 | m_SetPosition | Method |  | CM_Encoder_Base | Set the actual Position with i_fPosition. Uses the Beckhoff library function MC_SetPosition Returns TRUE if actual position is set with i_fPosition |
 | m_SetServoCommandError | Method |  | CM_Encoder_Base | Set Servo Command Error with i_sValue as Error value |
 | m_UpdateAxisState | Method |  | CM_Encoder_Base | Update the axis state. |
-| m_WritePositionBias | Method |  | CM_Encoder_Base | Write position bias.  Uses the Beckhoff library function MC_Home. Write the bias (&#39;AxisEncoderOffset&#39;) from &#39;i_stConfig.fSetReferencePos)&#39; to the axis.  Returns TRUE if servo is referenced AND ready to move. |
+| m_WritePositionBias | Method |  | CM_Encoder_Base | Write position bias.  Uses the Beckhoff library function MC_Home. Write the bias ('AxisEncoderOffset') from 'i_stConfig.fSetReferencePos)' to the axis.  Returns TRUE if servo is referenced AND ready to move. |
 | p_anActiveCamTables | Property | ARRAY [0..7] OF UINT | CM_Encoder_Base | // Active cam tables |
 | p_astCamtableState | Property | ARRAY[0..7] OF NCTOPLC_AXIS_REF_CAMCOUPLINGSTATE | CM_Encoder_Base | Couple state of each active cam table |
-| p_bAlwManualCtrl | Property | bool | FB_CM_Base | Get &#39;Allow Manual Control&#39;  status |
-| p_bStaEnable | Property | BOOL | FB_CM_Base | Get &#39;Enabled&#39;  status |
+| p_bAlwManualCtrl | Property | bool | FB_CM_Base | Get 'Allow Manual Control'  status |
+| p_bStaEnable | Property | BOOL | FB_CM_Base | Get 'Enabled'  status |
 | p_bStaHomed | Property | BOOL | CM_Encoder_Base | Get the status of the axis reference. TRUE = Axis is referenced, FALSE = Axis is not referenced. |
 | p_bStaReady | Property | BOOL | CM_Encoder_Base | Get status servo is ready to move |
 | [p_eAlarmState](E_Alarm_Severity-%28DUT%29-GBL) | Property | E_Alarm_Severity | FB_CM_Base | Highest active alarm state |
@@ -275,7 +275,7 @@ Update the axis state.
 
 Write position bias. 
 Uses the Beckhoff library function MC_Home.
-Write the bias (&#39;AxisEncoderOffset&#39;) from &#39;i_stConfig.fSetReferencePos)&#39; to the axis.
+Write the bias ('AxisEncoderOffset') from 'i_stConfig.fSetReferencePos)' to the axis.
 
 Returns TRUE if servo is referenced AND ready to move.
 #### Parameters
@@ -286,7 +286,7 @@ Returns TRUE if servo is referenced AND ready to move.
 | `i_bForceReference` | `BOOL` | INPUT |  |
 </details>
 <details>
-<summary><strong>[m_AddHmi](ITF_Hmi_Base-%28ITF%29-GBL) <em>(inherited from FB_CM_Base)</em></strong> → ITF_Hmi_Base</summary>
+<summary><strong>m_AddHmi <em>(inherited from FB_CM_Base)</em></strong> → <a href="ITF_Hmi_Base-%28ITF%29-GBL">ITF_Hmi_Base</a></summary>
 
 Method to add HMI.
 Returns TRUE if HMI is added.

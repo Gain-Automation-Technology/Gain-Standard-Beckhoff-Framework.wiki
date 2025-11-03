@@ -66,8 +66,8 @@ classDiagram
 | m_Off | Method |  | CM_Valve_Base | Switch the valve off.  Returns TRUE if Valvue is in OFF position |
 | m_On | Method |  | CM_Valve_Base | Switch the valve on.  Returns TRUE IF Valvue is in ON position. |
 | m_Release | Method |  | CM_Valve_Base | Release the valve, the commands s_bCmdOn and s_bCmdOff will both be set to FALSE.   Returns TRUE if valve is in released or unknown position |
-| p_bAlwManualCtrl | Property | bool | FB_CM_Base | Get &#39;Allow Manual Control&#39;  status |
-| p_bStaEnable | Property | BOOL | FB_CM_Base | Get &#39;Enabled&#39;  status |
+| p_bAlwManualCtrl | Property | bool | FB_CM_Base | Get 'Allow Manual Control'  status |
+| p_bStaEnable | Property | BOOL | FB_CM_Base | Get 'Enabled'  status |
 | p_bStaPosOff | Property | BOOL | CM_Valve_Base | Get the status of the valve when in OFF position. Returns TRUE when valve in OFF position, return FALSE when valve is not in OFF Position |
 | p_bStaPosOn | Property | BOOL | CM_Valve_Base | Get the status of the valve when in ON position. Returns TRUE when valve in ON position, return FALSE when valve is not in ON Position |
 | p_bStaPosReleased | Property | BOOL | CM_Valve_Base | Get the status of the valve when released. Returns TRUE when valve is released, return FALSE when valve is not released |
@@ -109,7 +109,7 @@ Release the valve, the commands s_bCmdOn and s_bCmdOff will both be set to FALSE
  Returns TRUE if valve is in released or unknown position
 </details>
 <details>
-<summary><strong>[m_AddHmi](ITF_Hmi_Base-%28ITF%29-GBL) <em>(inherited from FB_CM_Base)</em></strong> → ITF_Hmi_Base</summary>
+<summary><strong>m_AddHmi <em>(inherited from FB_CM_Base)</em></strong> → <a href="ITF_Hmi_Base-%28ITF%29-GBL">ITF_Hmi_Base</a></summary>
 
 Method to add HMI.
 Returns TRUE if HMI is added.

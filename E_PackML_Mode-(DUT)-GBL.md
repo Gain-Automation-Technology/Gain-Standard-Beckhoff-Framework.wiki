@@ -14,7 +14,7 @@ Source: [GBL/POUs/5_Auxiliary/PackML/_DUTs/E_PackML_Mode.TcDUT](https://github.c
 ```mermaid
 classDiagram
     class E_PackML_Mode {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         Undefined = 0
         Production = 1
         Maintenance = 2

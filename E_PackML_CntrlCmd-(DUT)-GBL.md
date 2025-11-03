@@ -14,7 +14,7 @@ Source: [GBL/POUs/5_Auxiliary/PackML/_DUTs/E_PackML_CntrlCmd.TcDUT](https://gith
 ```mermaid
 classDiagram
     class E_PackML_CntrlCmd {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         Undefined = 0
         Reset = 1
         Start = 2

@@ -11,9 +11,9 @@
 The virtual servo are mainly used to control other servo motors. This motor has no hardware.
 
 # Hardware #
-Set in MOTION -&gt; NC-Task 1 SAF -&gt; Axes -&gt; Your axis -&gt; Drive, Settings Tab, Axis type =&gt; Standard (Mapping via encoder and drive).
+Set in MOTION -> NC-Task 1 SAF -> Axes -> Your axis -> Drive, Settings Tab, Axis type => Standard (Mapping via encoder and drive).
 
-Link the axis to the hardware and to the software at MOTION -&gt; NC-Task 1 SAF -&gt; Axes -&gt; Your axis, Settings Tab, Link to IO (keep empty) and Link to PLC (Select the desired axes from the popup).
+Link the axis to the hardware and to the software at MOTION -> NC-Task 1 SAF -> Axes -> Your axis, Settings Tab, Link to IO (keep empty) and Link to PLC (Select the desired axes from the popup).
 
 # How to implement this function #
 See [CM_Servo_Base](4_Control_Modules-CM_Servo-CM_Servo_Base-GBL) for information.### Function Blocks

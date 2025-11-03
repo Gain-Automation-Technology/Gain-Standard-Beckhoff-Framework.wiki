@@ -9,13 +9,13 @@
 📖 **Related POU:** [CM_Servo_FlyingSawAddon](CM_Servo_FlyingSawAddon-(POU)-GBL_FlyingSaw)
 ___
 # Introduction
-The CM_Servo_FlyingSaw is an &#39;AddOn&#39; of the [CM_Servo_Base](4_Control_Modules-Motion-CM_Servo_Base-GBL).
+The CM_Servo_FlyingSaw is an 'AddOn' of the [CM_Servo_Base](4_Control_Modules-Motion-CM_Servo_Base-GBL).
 
-This implementation-documentation is an &#39;AddOn&#39; of the [Motion](4_Control_Modules-Motion-GBL) wiki-page.
+This implementation-documentation is an 'AddOn' of the [Motion](4_Control_Modules-Motion-GBL) wiki-page.
 
 Implement this function when flying-saw functions are needed for a motion axes.
 
-The flying-saw functionality are put in an &#39;AddOn&#39; to save on license costs.
+The flying-saw functionality are put in an 'AddOn' to save on license costs.
 ___
 # How to implement this function
 ## Declaration and Call

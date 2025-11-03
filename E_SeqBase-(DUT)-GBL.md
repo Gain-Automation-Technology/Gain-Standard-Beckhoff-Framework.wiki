@@ -14,7 +14,7 @@ Source: [GBL/POUs/5_Auxiliary/Sequence/_DUTs/E_SeqBase.TcDUT](https://github.com
 ```mermaid
 classDiagram
     class E_SeqBase {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         Idle = c_nSeqIdle
         Start = c_nSeqStart
         Ready = c_nSeqReady

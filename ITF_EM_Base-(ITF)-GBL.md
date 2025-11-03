@@ -36,7 +36,7 @@ classDiagram
 <details>
 <summary><strong>p_bStaEnable</strong></summary>
 
-Get &#39;Enabled&#39;  status
+Get 'Enabled'  status
 
 ```st
 PROPERTY p_bStaEnable : BOOL

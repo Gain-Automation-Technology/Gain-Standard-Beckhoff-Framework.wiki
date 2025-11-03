@@ -167,12 +167,12 @@ classDiagram
 | m_SetServoCommandError | Method | STRING | CM_Encoder_Base | Set Servo Command Error with i_sValue as Error value |
 | m_Stop | Method |  | CM_Servo_Base | Stops an axis with a defined braking ramp and locks it against other motion commands. Uses the Beckhoff library function MC_Stop    Returns TRUE if axis has stopped. |
 | m_UpdateAxisState | Method |  | CM_Servo_Base | Update the axis state. |
-| m_WritePositionBias | Method | BOOL | CM_Encoder_Base | Write position bias.  Uses the Beckhoff library function MC_Home. Write the bias (&#39;AxisEncoderOffset&#39;) from &#39;i_stConfig.fSetReferencePos)&#39; to the axis.  Returns TRUE if servo is referenced AND ready to move. |
+| m_WritePositionBias | Method | BOOL | CM_Encoder_Base | Write position bias.  Uses the Beckhoff library function MC_Home. Write the bias ('AxisEncoderOffset') from 'i_stConfig.fSetReferencePos)' to the axis.  Returns TRUE if servo is referenced AND ready to move. |
 | p_anActiveCamTables | Property | ARRAY [0..7] OF UINT | CM_Servo_Base | // Active cam tables |
 | p_astCamtableState | Property | ARRAY[0..7] OF NCTOPLC_AXIS_REF_CAMCOUPLINGSTATE | CM_Servo_Base | Couple state of each active cam table |
-| p_bAlwManualCtrl | Property | bool | FB_CM_Base | Get &#39;Allow Manual Control&#39;  status |
+| p_bAlwManualCtrl | Property | bool | FB_CM_Base | Get 'Allow Manual Control'  status |
 | p_bStaAxisPowerOn | Property | BOOL | CM_Servo_Base | Get the status of the Axis. TRUE = enabled, FALSE = disabled. |
-| p_bStaEnable | Property | BOOL | FB_CM_Base | Get &#39;Enabled&#39;  status |
+| p_bStaEnable | Property | BOOL | FB_CM_Base | Get 'Enabled'  status |
 | p_bStaHomed | Property | BOOL | CM_Encoder_Base | Get the status of the axis reference. TRUE = Axis is referenced, FALSE = Axis is not referenced. |
 | p_bStaInPos | Property | BOOL | CM_Servo_Base | Get the status of the position of the axis. TRUE = in position, FALSE = not in position. |
 | p_bStaInPositionTolerance | Property | BOOL | CM_Servo_Base | Get the status of the position of the axis with tolerance. TRUE = in position, FALSE = not in position. |
@@ -498,7 +498,7 @@ Returns TRUE if axis has stopped.
 Update the axis state.
 </details>
 <details>
-<summary><strong>[m_AddAddOn](ITF_CM_ServoAddOn-%28ITF%29-GBL) <em>(inherited from CM_Encoder_Base)</em></strong> → ITF_CM_ServoAddOn</summary>
+<summary><strong>m_AddAddOn <em>(inherited from CM_Encoder_Base)</em></strong> → <a href="ITF_CM_ServoAddOn-%28ITF%29-GBL">ITF_CM_ServoAddOn</a></summary>
 
 Add AddOn (I_CM_ServoAddOn)
 #### Parameters
@@ -634,7 +634,7 @@ Set Servo Command Error with i_sValue as Error value
 
 Write position bias. 
 Uses the Beckhoff library function MC_Home.
-Write the bias (&#39;AxisEncoderOffset&#39;) from &#39;i_stConfig.fSetReferencePos)&#39; to the axis.
+Write the bias ('AxisEncoderOffset') from 'i_stConfig.fSetReferencePos)' to the axis.
 
 Returns TRUE if servo is referenced AND ready to move.
 #### Parameters
@@ -647,7 +647,7 @@ Returns TRUE if servo is referenced AND ready to move.
 **BOOL**
 </details>
 <details>
-<summary><strong>[m_AddHmi](ITF_Hmi_Base-%28ITF%29-GBL) <em>(inherited from FB_CM_Base)</em></strong> → ITF_Hmi_Base</summary>
+<summary><strong>m_AddHmi <em>(inherited from FB_CM_Base)</em></strong> → <a href="ITF_Hmi_Base-%28ITF%29-GBL">ITF_Hmi_Base</a></summary>
 
 Method to add HMI.
 Returns TRUE if HMI is added.

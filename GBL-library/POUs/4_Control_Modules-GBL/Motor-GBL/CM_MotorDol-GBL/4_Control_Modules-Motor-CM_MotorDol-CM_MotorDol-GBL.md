@@ -30,13 +30,13 @@ This CM is connected to hardware by the following IO:
 ## Motor start signals
 Most direct online motors are controlled by two hardware outputs, but can vary in two methods:
 - A start signal and a (reverse) direction signal. 
-Connect the digital outputs &#39;Start&#39; and &#39;Reverse&#39;.
+Connect the digital outputs 'Start' and 'Reverse'.
 Behavior:
   - When only the start signal is active the motor starts running in the forward direction.
   - When only the reverse or forward signal is active then the motor will _not_ run.
   - When the start and reverse signals are active then the motor starts running in the reverse direction
 - A forward start signal and a reverse start signal.
-Connect the digital outputs &#39;Forward&#39; and &#39;Reverse&#39;.
+Connect the digital outputs 'Forward' and 'Reverse'.
 Behavior:
   - When only the forward signal is active, then the motor starts running in the forward direction.
   - When only the reverse signal is active, then the motor starts running in the reverse direction.
@@ -68,7 +68,7 @@ Base class methods (m_Main) are available at [Base](4_Control_Modules-Base-GBL).
 ### m_StartFwd
 Use this method to start the motor in forward direction. This can be done, for example, in a sequencer.
 ```Pascal
-//Start the belt motor in forward direction, when belt motor is started =&gt; go to the next step
+//Start the belt motor in forward direction, when belt motor is started => go to the next step
 E_MOD_LogicExample1_Seq_AutoExecute.Step1:
 	IF s_cmBelt.m_StartFwd() THEN
 		s_fbSeqControl.m_ReqStep(E_MOD_LogicExample1_Seq_AutoExecute.Step2);
@@ -78,7 +78,7 @@ E_MOD_LogicExample1_Seq_AutoExecute.Step1:
 ### m_StartRev
 Use this method to start the motor in reverse direction. This can be done, for example, in a sequencer.
 ```Pascal
-//Start the belt motor in reverse direction, when belt motor is started =&gt; go to the next step
+//Start the belt motor in reverse direction, when belt motor is started => go to the next step
 E_MOD_LogicExample1_Seq_AutoExecute.Step2:
 	IF s_cmBelt.m_StartRev() THEN
 		s_fbSeqControl.m_ReqStep(E_MOD_LogicExample1_Seq_AutoExecute.Step3);
@@ -99,7 +99,7 @@ END_IF
 ### m_Stop
 Use this method to stop the motor. This can be done, for example, in a sequencer.
 ```Pascal
-//Stop the belt motor, when belt motor is stopped =&gt; go to the next step
+//Stop the belt motor, when belt motor is stopped => go to the next step
 E_MOD_LogicExample1_Seq_AutoExecute.Step3:
 	IF s_cmBelt.m_Stop() THEN
 		s_fbSeqControl.m_ReqStep(E_MOD_LogicExample1_Seq_AutoExecute.Step4);

@@ -14,7 +14,7 @@ Source: [GBL/PARAMs/Param_System.TcGVL](https://github.com/Gain-Automation-Techn
 ```mermaid
 classDiagram
     class Param_System {
-        &amp;lt;&amp;lt;GVL Parameters&amp;gt;&amp;gt;
+        &lt;&lt;GVL Parameters&gt;&gt;
         UINT c_nMaxNrOfProgramErrors = 10
         UINT c_nMaxNrOfChilds = 100
     }

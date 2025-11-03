@@ -14,7 +14,7 @@ Source: [GBL/POUs/5_Auxiliary/FileHandling/FB_CreateDirectory/DUTs/E_CreateDirec
 ```mermaid
 classDiagram
     class E_CreateDirectorySeq {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         Init = 0
         Start
         CreatePath

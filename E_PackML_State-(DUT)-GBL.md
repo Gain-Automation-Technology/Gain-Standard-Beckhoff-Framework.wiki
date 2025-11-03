@@ -14,7 +14,7 @@ Source: [GBL/POUs/5_Auxiliary/PackML/_DUTs/E_PackML_State.TcDUT](https://github.
 ```mermaid
 classDiagram
     class E_PackML_State {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         Undefined = 0
         Clearing = 1
         Stopped = 2

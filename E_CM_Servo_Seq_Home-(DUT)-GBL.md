@@ -14,7 +14,7 @@ Source: [GBL/POUs/4_Control_Modules/Motion/_DUTs/E_CM_Servo_Seq_Home.TcDUT](http
 ```mermaid
 classDiagram
     class E_CM_Servo_Seq_Home {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         Idle = c_nSeqIdle
         Start = c_nSeqStart
         SetPosition

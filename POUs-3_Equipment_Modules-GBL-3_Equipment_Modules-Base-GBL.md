@@ -46,7 +46,7 @@ s_stPML.stConfig.bEnabled := s_bStaEnable;
 ### Allow manual control from HMI
 Example usage of the _s_bAlwManualControl_, which is used at the HMI funcions to allow state changes of buttons and other controls. These statements should be located at __m_Logic_.
 ```Pascal
-// Allow manual control from HMI when the actual mode is &#39;Manual&#39; and actual state is &#39;Execute&#39;
+// Allow manual control from HMI when the actual mode is 'Manual' and actual state is 'Execute'
 s_bAlwManualControl := s_stPML.stStatus.eActMode = E_PackML_Mode.Manual AND s_stPML.stStatus.eActState = E_PackML_State.Execute;
 ```
 ___

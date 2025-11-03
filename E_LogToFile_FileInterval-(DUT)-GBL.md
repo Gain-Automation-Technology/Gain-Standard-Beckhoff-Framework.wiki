@@ -14,7 +14,7 @@ Source: [GBL/POUs/5_Auxiliary/Logging/_DUTs/E_LogToFile_FileInterval.TcDUT](http
 ```mermaid
 classDiagram
     class E_LogToFile_FileInterval {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         Day
         Week
         Month

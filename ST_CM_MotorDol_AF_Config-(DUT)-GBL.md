@@ -40,7 +40,7 @@ classDiagram
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
-| `stCmMotorDol` |`ST_CM_MotorDol_Config`| `` | Base CM&#39;s |
+| `stCmMotorDol` |`ST_CM_MotorDol_Config`| `` | Base CM's |
 | `stFbPosition` |`ST_AnalogInput_Config`| `` | Digital inputs. n.a.. Analog inputs; Analog Input feedback position |
 | `stAlmNotInPosition` |`ST_AlarmHandler_Config`| `(nIDnr := 10, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorDol_AF_AlmNotInPosition)` | Digital outputs. n.a.. Alarms; Alarm not in position |
 | `stAlmFeedbackPosition` |`ST_AlarmHandler_Config`| `(nIDnr := 11, stEventEntry := TC_EVENTS.ec_GBL_ControlModules.CM_MotorDol_AF_AlmFeedbackPosition)` | Alarm feedback position |

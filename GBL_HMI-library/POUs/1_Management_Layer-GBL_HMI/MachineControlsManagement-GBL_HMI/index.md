@@ -9,7 +9,7 @@
 📖 **Related POU:** [FB_HMI_MachineControlsManager_StartStopMode](FB_HMI_MachineControlsManager_StartStopMode-(POU)-GBL_HMI)
 ___
 # Introduction #
-The HMI Machine Controls Manager (2 Button Control) is used to show the controls of a [MachineControlsManagement](1_Management_Layer-ModeManagement-GBL) on a HMI, when the configured control type is &#39;StartBtnAndStopBtn&#39; (2 control buttons). This function is _NOT_ an &#39;AddOn&#39; and therefor must _NOT_ be linked by an interface to the &#39;main&#39; function.
+The HMI Machine Controls Manager (2 Button Control) is used to show the controls of a [MachineControlsManagement](1_Management_Layer-ModeManagement-GBL) on a HMI, when the configured control type is 'StartBtnAndStopBtn' (2 control buttons). This function is _NOT_ an 'AddOn' and therefor must _NOT_ be linked by an interface to the 'main' function.
 ___
 # Hardware #
 This function is part of the Gain HMI. In order for the HMI to show this function correctly, it must be able to connect to the symbols in the following HMI functions:
@@ -33,9 +33,9 @@ Call example:
 	// Machine Controls manager - HMI
 	GVL_Area100.g_fbHmiMachCtrlsManager(
 		i_itfModule	:= , 
-		q_bReqStart	=&gt; , 
-		q_bReqStop	=&gt; , 
-		q_eReqMode	=&gt; );
+		q_bReqStart	=> , 
+		q_bReqStop	=> , 
+		q_eReqMode	=> );
 
 ```
 

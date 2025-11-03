@@ -53,7 +53,7 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| m_TcpIp_Responder | Method |  | FB_TcpIp_UsageExample | Method for processing a message of type AC1, reconstruct the message and writes it a local variable of the responding function block. Method returns TRUE when method is called and FALSE when the message type is not &#39;AC1&#39;. |
+| m_TcpIp_Responder | Method |  | FB_TcpIp_UsageExample | Method for processing a message of type AC1, reconstruct the message and writes it a local variable of the responding function block. Method returns TRUE when method is called and FALSE when the message type is not 'AC1'. |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships
@@ -71,7 +71,7 @@ classDiagram
 <summary><strong>m_TcpIp_Responder</strong></summary>
 
 Method for processing a message of type AC1, reconstruct the message and writes it a local variable of the responding function block.
-Method returns TRUE when method is called and FALSE when the message type is not &#39;AC1&#39;.
+Method returns TRUE when method is called and FALSE when the message type is not 'AC1'.
 #### Parameters
 
 | Name | Type | Direction | Description |

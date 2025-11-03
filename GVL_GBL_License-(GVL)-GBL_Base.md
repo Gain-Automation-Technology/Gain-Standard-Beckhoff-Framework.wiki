@@ -16,5 +16,5 @@ Source: [GBL_Base/GVLs/GVL_GBL_License.TcGVL](https://github.com/Gain-Automation
 | ---- | ---- | ---- | ----------- | ------- |
 | `g_bLicenseValid` |`BOOL`| `` | License is validated by the license manager |-|
 | `g_tmRemainingShutDownTime` |`TIME`| `` | Remaining time before shutdown |-|
-| `g_sFingerPrintGUID` |`STRING(36)`| `` | Company OEM license fingerprint. For example &#39;abcdefgh-1234-abcd-1b3d-123456789012&#39; |-|
+| `g_sFingerPrintGUID` |`STRING(36)`| `` | Company OEM license fingerprint. For example 'abcdefgh-1234-abcd-1b3d-123456789012' |-|
 

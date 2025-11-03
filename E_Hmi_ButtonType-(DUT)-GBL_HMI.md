@@ -14,7 +14,7 @@ Source: [GBL_HMI/POUs/5_Auxiliary/HMI/Hmi_Button/DUTs/E_Hmi_ButtonType.TcDUT](ht
 ```mermaid
 classDiagram
     class E_Hmi_ButtonType {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         None = 0
         PushButton = 10
         ToggleButton = 20

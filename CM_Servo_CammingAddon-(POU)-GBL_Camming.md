@@ -68,7 +68,7 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `q_bCamInSync` | `BOOL` | `` | CAM IN in sync &gt; axis is coupled and cam is queued |
+| `q_bCamInSync` | `BOOL` | `` | CAM IN in sync > axis is coupled and cam is queued |
 
 
 

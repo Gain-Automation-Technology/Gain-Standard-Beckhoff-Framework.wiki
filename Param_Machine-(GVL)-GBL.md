@@ -14,7 +14,7 @@ Source: [GBL/PARAMs/Param_Machine.TcGVL](https://github.com/Gain-Automation-Tech
 ```mermaid
 classDiagram
     class Param_Machine {
-        &amp;lt;&amp;lt;GVL Parameters&amp;gt;&amp;gt;
+        &lt;&lt;GVL Parameters&gt;&gt;
         INT c_nMachineControlsManager_NrOfStartButtons = 1
         INT c_nMachineControlsManager_NrOfStopButtons = 1
         INT c_nNrOfEthercatMasters = 4

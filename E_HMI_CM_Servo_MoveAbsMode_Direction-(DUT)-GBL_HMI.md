@@ -14,7 +14,7 @@ Source: [GBL_HMI/POUs/4_Control_Modules/HMI_CM_Servo/DUT/E_HMI_CM_Servo_MoveAbsM
 ```mermaid
 classDiagram
     class E_HMI_CM_Servo_MoveAbsMode_Direction {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         MoveToAbsPosition,				// Move to an absolute position
         MoveToModuloPosShortestWay,		// Move to a modulo position with the shortest way (forward or reverse
     }

@@ -14,7 +14,7 @@ Source: [GBL/POUs/5_Auxiliary/XML/E_XML_Seq.TcDUT](https://github.com/Gain-Autom
 ```mermaid
 classDiagram
     class E_XML_Seq {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         Init = 0
         Idle
         Read

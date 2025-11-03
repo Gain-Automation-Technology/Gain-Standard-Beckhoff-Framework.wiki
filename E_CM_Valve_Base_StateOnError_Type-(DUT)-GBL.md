@@ -14,7 +14,7 @@ Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve_Base/_DUTs/E_CM_Valve_Base_St
 ```mermaid
 classDiagram
     class E_CM_Valve_Base_StateOnError_Type {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         OPEN
         CLOSE
         RELEASE

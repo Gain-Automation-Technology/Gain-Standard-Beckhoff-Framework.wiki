@@ -14,7 +14,7 @@ Source: [GBL_HMI/POUs/5_Auxiliary/HMI/Hmi_Button/DUTs/E_Hmi_Color.TcDUT](https:/
 ```mermaid
 classDiagram
     class E_Hmi_Color {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         Gray,			(* 0 *
     }
 

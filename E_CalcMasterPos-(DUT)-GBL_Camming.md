@@ -14,7 +14,7 @@ Source: [GBL_Camming/POUs/5_Auxiliary/NC functions/E_CalcMasterPos.TcDUT](https:
 ```mermaid
 classDiagram
     class E_CalcMasterPos {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         SETUP_CAMTABLE = 0
         READ_CAMTABLE = 10
         WAIT_FOR_READREQUEST = 20

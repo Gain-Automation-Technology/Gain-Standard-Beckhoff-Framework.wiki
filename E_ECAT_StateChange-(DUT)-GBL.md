@@ -14,7 +14,7 @@ Source: [GBL/POUs/5_Auxiliary/Ethercat/EtherCat_DisableSlaveAlarm/DUTs/E_ECAT_St
 ```mermaid
 classDiagram
     class E_ECAT_StateChange {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         SC_INIT = 0
         SC_START = 1
         SC_CHANGETOINIT = 2

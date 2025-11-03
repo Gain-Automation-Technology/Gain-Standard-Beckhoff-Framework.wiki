@@ -36,7 +36,7 @@ classDiagram
 <details>
 <summary><strong>p_bAlwManualCtrl</strong></summary>
 
-Get &#39;Allow Manual Control&#39;  status
+Get 'Allow Manual Control'  status
 
 ```st
 PROPERTY p_bAlwManualCtrl : bool
@@ -49,7 +49,7 @@ PROPERTY p_bAlwManualCtrl : bool
 <details>
 <summary><strong>p_bStaEnable</strong></summary>
 
-Get &#39;Enabled&#39;  status
+Get 'Enabled'  status
 
 ```st
 PROPERTY p_bStaEnable : BOOL

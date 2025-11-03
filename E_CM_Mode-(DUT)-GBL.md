@@ -14,7 +14,7 @@ Source: [GBL/POUs/4_Control_Modules/Base/_DUTs/E_CM_Mode.TcDUT](https://github.c
 ```mermaid
 classDiagram
     class E_CM_Mode {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         CmdIdle
         CmdAuto
         CmdManual

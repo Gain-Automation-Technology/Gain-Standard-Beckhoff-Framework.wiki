@@ -14,7 +14,7 @@ Source: [GBL/POUs/5_Auxiliary/Logging/_DUTs/E_LogToFile_Seq_DeleteFiles.TcDUT](h
 ```mermaid
 classDiagram
     class E_LogToFile_Seq_DeleteFiles {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         Idle = c_nSeqIdle
         Start = c_nSeqStart
         GetFileInfo

@@ -65,7 +65,7 @@ classDiagram
 |------|------|----------|---------------|-------------|
 | m_AddHmi | Method |  | FB_EM_Base | Method to add HMI. Returns TRUE if HMI is added. |
 | m_Main | Method |  | FB_EM_Base | Main method of the FB |
-| p_bStaEnable | Property | BOOL | FB_EM_Base | Get &#39;Enabled&#39;  status |
+| p_bStaEnable | Property | BOOL | FB_EM_Base | Get 'Enabled'  status |
 | p_bStaSimulation_On | Property | BOOL | FB_EM_Base |  |
 | [p_itfAlarmCollector](ITF_AlarmCollector-%28ITF%29-GBL) | Property | ITF_AlarmCollector | FB_EM_Base | Property to get Alarm Collector status |
 | [p_rstStaPackML](ST_PackML_Status-%28DUT%29-GBL) | Property | REFERENCE TO ST_PackML_Status | FB_EM_Base |  |

@@ -14,8 +14,8 @@ Source: [GBL_Base/POUs/1_Management_Layer/LicenseManagement/DUTs/ST_FingerPrint.
 ```mermaid
 classDiagram
     class ST_FingerPrint {
-        &lt;&lt;enumeration&gt;&gt;
-        sId = &#39;00000000-0000-0000-0000-000000000000&#39;
+        <<enumeration>>
+        sId = '00000000-0000-0000-0000-000000000000'
         tmActionDelay = T#1D
         eNotValidAction = E_LicenseNotValidAction.Invalid
     }
@@ -29,7 +29,7 @@ classDiagram
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
-| `sId` |`STRING(36)`| `&#39;00000000-0000-0000-0000-000000000000&#39;` |  |
+| `sId` |`STRING(36)`| `'00000000-0000-0000-0000-000000000000'` |  |
 | `tmActionDelay` |`TIME`| `T#1D` |  |
 | `eNotValidAction` |[E_LicenseNotValidAction](E_LicenseNotValidAction-%28DUT%29-GBL_Base)| `E_LicenseNotValidAction.Invalid` |  |
 

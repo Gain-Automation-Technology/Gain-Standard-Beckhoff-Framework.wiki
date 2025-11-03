@@ -14,7 +14,7 @@ Source: [GBL/POUs/5_Auxiliary/Ethercat/EtherCat_Diagnostics/DUTs/E_ECAT_SeqReset
 ```mermaid
 classDiagram
     class E_ECAT_SeqResetSlaves {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         INIT
         START
         CHANGETOINIT

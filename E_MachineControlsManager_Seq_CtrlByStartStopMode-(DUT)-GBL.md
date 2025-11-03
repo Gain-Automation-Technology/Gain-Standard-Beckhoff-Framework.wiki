@@ -14,7 +14,7 @@ Source: [GBL/POUs/1_Management_Layer/MachineControlsManagement/_DUTs/E_MachineCo
 ```mermaid
 classDiagram
     class E_MachineControlsManager_Seq_CtrlByStartStopMode {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         Idle = c_nSeqIdle
         Start = c_nSeqStart
         BtnStart_Cmd

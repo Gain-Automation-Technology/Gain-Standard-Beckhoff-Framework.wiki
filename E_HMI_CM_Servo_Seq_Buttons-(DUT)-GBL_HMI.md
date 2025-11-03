@@ -14,7 +14,7 @@ Source: [GBL_HMI/POUs/4_Control_Modules/HMI_CM_Servo/DUT/E_HMI_CM_Servo_Seq_Butt
 ```mermaid
 classDiagram
     class E_HMI_CM_Servo_Seq_Buttons {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         Idle = c_nSeqIdle
         Start = c_nSeqStart
         Busy

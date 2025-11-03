@@ -59,12 +59,12 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_fV1` | `LREAL` | `` | Start speed v1[&lt;0, =0, &gt;0] |
+| `i_fV1` | `LREAL` | `` | Start speed v1[<0, =0, >0] |
 | `i_fA1` | `LREAL` | `` | Start Acceleration |
-| `i_fV2` | `LREAL` | `` | End speed v2 [&lt;0, =0, &gt;0] mit v1&lt;&gt;v2 |
-| `i_fAcc` | `LREAL` | `` | Acceleration [&gt;0] |
-| `i_fDec` | `LREAL` | `` | Deceleration [&gt;0] |
-| `i_fJerk` | `LREAL` | `` | Jerk [&gt;0] |
+| `i_fV2` | `LREAL` | `` | End speed v2 [<0, =0, >0] mit v1<>v2 |
+| `i_fAcc` | `LREAL` | `` | Acceleration [>0] |
+| `i_fDec` | `LREAL` | `` | Deceleration [>0] |
+| `i_fJerk` | `LREAL` | `` | Jerk [>0] |
 
 ## Outputs
 

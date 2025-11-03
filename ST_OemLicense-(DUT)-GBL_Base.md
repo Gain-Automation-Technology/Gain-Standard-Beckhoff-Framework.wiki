@@ -14,8 +14,8 @@ Source: [GBL_Base/POUs/1_Management_Layer/LicenseManagement/DUTs/ST_OemLicense.T
 ```mermaid
 classDiagram
     class ST_OemLicense {
-        &lt;&lt;enumeration&gt;&gt;
-        sId = &#39;00000000-0000-0000-0000-000000000000&#39;
+        <<enumeration>>
+        sId = '00000000-0000-0000-0000-000000000000'
     }
 
     %% Styling
@@ -27,7 +27,7 @@ classDiagram
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
-| `sId` |`STRING(36)`| `&#39;00000000-0000-0000-0000-000000000000&#39;` |  |
+| `sId` |`STRING(36)`| `'00000000-0000-0000-0000-000000000000'` |  |
 
 ## Declaration
 

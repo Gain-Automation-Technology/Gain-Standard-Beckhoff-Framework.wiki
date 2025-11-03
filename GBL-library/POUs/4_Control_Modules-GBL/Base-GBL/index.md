@@ -44,7 +44,7 @@ i_bReqEnable := s_bStaEnable AND NOT s_bCmdSpecificCmDisabled,
 ```
 _i_bReqReset_ is used as a request to reset all alarms, if the alarming condition is inactive, via _s_bReqResetAlarms_ at __m_Logic_.
 _i_bAlwManualCtrl_ allows to enable the HMI buttons/functionality. Usually these buttons are to be enabled only when in manual mode. (See [How to build an Equipment Module](How-to-build-an-Equipment-Module) for more info.)
-_i_bReqSimulationOn_ is used as a request to enable simulation for the CM. When this is enabled then no hardware outputs are written, no hardware inouts are read. The CM will response in a &#39;happy flow&#39; to the commands. Standard the _GVL_GBL.g_bSimulationOn_ can be linked here.
+_i_bReqSimulationOn_ is used as a request to enable simulation for the CM. When this is enabled then no hardware outputs are written, no hardware inouts are read. The CM will response in a 'happy flow' to the commands. Standard the _GVL_GBL.g_bSimulationOn_ can be linked here.
 _i_itfAlarmCollector_Parent_ is the interface to the alarm collector of the EM. This to allow alarm actions take place on the EM.
 
 ## Outputs ##

@@ -9,7 +9,7 @@
 📖 **Related POU:** [HMI_CM_ServoAX8000](HMI_CM_ServoAX8000-(POU)-GBL_HMI)
 ___
 # Introduction #
-The HMI servo is used to show the controls, status and alarms of a [CM_Servo](4_Control_Modules-CM_Servo-GBL) on a HMI. This function is an &#39;AddOn&#39; and therefor must be linked by an interface to the &#39;main&#39; function.
+The HMI servo is used to show the controls, status and alarms of a [CM_Servo](4_Control_Modules-CM_Servo-GBL) on a HMI. This function is an 'AddOn' and therefor must be linked by an interface to the 'main' function.
 ___
 # Hardware #
 This function is part of the Gain HMI. In order for the HMI to show this CM correctly, it must be able to connect to the symbols in the following HMI functions:

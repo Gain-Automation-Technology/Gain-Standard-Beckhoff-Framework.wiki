@@ -14,7 +14,7 @@ Source: [GBL/POUs/1_Management_Layer/AlarmManagement/_DUTs/E_Alarm_Severity.TcDU
 ```mermaid
 classDiagram
     class E_Alarm_Severity {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         None = 0
         Verbose = Param_Alarms.c_nVerboseStart
         Info = Param_Alarms.c_nInfoStart

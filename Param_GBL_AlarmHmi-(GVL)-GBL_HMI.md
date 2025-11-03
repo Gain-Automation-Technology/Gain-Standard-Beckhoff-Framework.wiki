@@ -14,7 +14,7 @@ Source: [GBL_HMI/PARAMs/Param_GBL_AlarmHmi.TcGVL](https://github.com/Gain-Automa
 ```mermaid
 classDiagram
     class Param_GBL_AlarmHmi {
-        &amp;lt;&amp;lt;GVL Parameters&amp;gt;&amp;gt;
+        &lt;&lt;GVL Parameters&gt;&gt;
         INT c_nMaxMsgWords = 100
         INT c_nMaxMsgBits = 15
         INT c_nMaxMsgInList = 100

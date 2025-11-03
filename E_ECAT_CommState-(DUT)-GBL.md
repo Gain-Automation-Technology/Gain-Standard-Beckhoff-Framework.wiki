@@ -14,7 +14,7 @@ Source: [GBL/POUs/5_Auxiliary/Ethercat/EtherCat_Diagnostics/DUTs/E_ECAT_CommStat
 ```mermaid
 classDiagram
     class E_ECAT_CommState {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         eEcState_UNDEFINED = 0
         eEcState_INIT = 1
         eEcState_PREOP = 2

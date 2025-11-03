@@ -63,11 +63,11 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
-| m_AcknowledgeNewDataInBuffer | Method |  | FB_TcpIp | This method resets the &#39;new data in buffer&#39; flag. The method should be called each time the buffer is evaluated since then the the &#39;new data in buffer&#39; flag can be used to know when the buffer should again be re-evaluated. Returns TRUE when acknowledged that the method completed succesfully. |
+| m_AcknowledgeNewDataInBuffer | Method |  | FB_TcpIp | This method resets the 'new data in buffer' flag. The method should be called each time the buffer is evaluated since then the the 'new data in buffer' flag can be used to know when the buffer should again be re-evaluated. Returns TRUE when acknowledged that the method completed succesfully. |
 | m_Main | Method |  | FB_TcpIp | Main method of the FB |
-| m_Send | Method |  | FB_TcpIp | This method is used to send a message. When it returns true the sending of the message is initiated. Actual sending and delivering can take longer. If a delivery acknowledgment is required, set input &#39;i_bRequireAcknowledgement&#39; to TRUE and query the acknowledgement using method &#39;m_SendAcknowledgeReceived&#39;. The acknowledgment must be queried until detected or else the acknowledgement flag will not be reset. 	 If the method returns false, another sending request is in progress. This method must must be called until it returns true. Then the sending of this message is initiated. |
-| m_SendAcknowledgeReceived | Method |  | FB_TcpIp | This method queries if an acknowledgement of the send message is already received. If so, this acknowledgement flag is automatically reset and this method returns TRUE. Note, for the acknowledgement flag to be set, the send command must be initiated with the parameter &#39;i_bRequireAcknowledgement&#39; set to TRUE. |
-| m_SendReset | Method |  | FB_TcpIp | This method resets the send sequencer. Typically call THIS METHOD in e.g. &#39;starting_auto&#39; TO ensure a clean start. Method returns TRUE when the send sequencer is reset. |
+| m_Send | Method |  | FB_TcpIp | This method is used to send a message. When it returns true the sending of the message is initiated. Actual sending and delivering can take longer. If a delivery acknowledgment is required, set input 'i_bRequireAcknowledgement' to TRUE and query the acknowledgement using method 'm_SendAcknowledgeReceived'. The acknowledgment must be queried until detected or else the acknowledgement flag will not be reset. 	 If the method returns false, another sending request is in progress. This method must must be called until it returns true. Then the sending of this message is initiated. |
+| m_SendAcknowledgeReceived | Method |  | FB_TcpIp | This method queries if an acknowledgement of the send message is already received. If so, this acknowledgement flag is automatically reset and this method returns TRUE. Note, for the acknowledgement flag to be set, the send command must be initiated with the parameter 'i_bRequireAcknowledgement' set to TRUE. |
+| m_SendReset | Method |  | FB_TcpIp | This method resets the send sequencer. Typically call THIS METHOD in e.g. 'starting_auto' TO ensure a clean start. Method returns TRUE when the send sequencer is reset. |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships
@@ -79,10 +79,10 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_sSrvNetId` | `T_AmsNetID` | `&#39;&#39;` | AMS ID of TwinCAT TCP IP server. Leave blank when this is the localhost. |
-| `i_sRemoteHost` | `T_IPv4Addr` | `&#39;127.0.0.1&#39;` | IP address of remote server |
+| `i_sSrvNetId` | `T_AmsNetID` | `''` | AMS ID of TwinCAT TCP IP server. Leave blank when this is the localhost. |
+| `i_sRemoteHost` | `T_IPv4Addr` | `'127.0.0.1'` | IP address of remote server |
 | `i_nRemotePort` | `UDINT` | `260` | Remote server port |
-| `i_bEnable` | `BOOL` | `FALSE` | TRUE =&gt; Enable/connect, FALSE =&gt; Disable/disconnect |
+| `i_bEnable` | `BOOL` | `FALSE` | TRUE => Enable/connect, FALSE => Disable/disconnect |
 | `i_tmReconnect` | `TIME` | `T#45S` | Try to reconnect after this time |
 | `i_tmReceiveTimeout` | `TIME` | `T#1S` | Receive time-out. When a receive time-out occurs, the connection will be disconnected. After twice this time reconnecting is attempted at intervals of twice or three times this time. |
 | `i_tmSendTimeout` | `TIME` | `T#1S` | Send time-out. |
@@ -93,13 +93,13 @@ classDiagram
 | ---- | ---- | ---- | ----------- |
 | `q_eState` | `E_SocketConnectionState` | `eSOCKET_DISCONNECTED` | TCP/IP connection state |
 | `q_nSocketHandle` | `t_HSOCKET` | `` | Socket handle of established connection |
-| `q_bNewDataInBuffer` | `BOOL` | `` | flag indicating new data is added to the buffer. Use the method &#39;m_AcknowledgeNewDataInBuffer&#39; to reset this flag. |
+| `q_bNewDataInBuffer` | `BOOL` | `` | flag indicating new data is added to the buffer. Use the method 'm_AcknowledgeNewDataInBuffer' to reset this flag. |
 
 ## InOuts
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `iq_sReceiveBuffer` | `STRING(255)` | `` | Buffer to which received data is added. Their is no overflow protection, make sure the received message will still fit in the buffer&#39;s available space. |
+| `iq_sReceiveBuffer` | `STRING(255)` | `` | Buffer to which received data is added. Their is no overflow protection, make sure the received message will still fit in the buffer's available space. |
 
 
 ## Methods
@@ -107,9 +107,9 @@ classDiagram
 <details>
 <summary><strong>m_AcknowledgeNewDataInBuffer</strong></summary>
 
-This method resets the &#39;new data in buffer&#39; flag.
+This method resets the 'new data in buffer' flag.
 The method should be called each time the buffer is evaluated since then the
-the &#39;new data in buffer&#39; flag can be used to know when the buffer should again be re-evaluated.
+the 'new data in buffer' flag can be used to know when the buffer should again be re-evaluated.
 Returns TRUE when acknowledged that the method completed succesfully.
 </details>
 <details>
@@ -123,8 +123,8 @@ Main method of the FB
 This method is used to send a message.
 When it returns true the sending of the message is initiated. Actual sending and
 delivering can take longer. If a delivery acknowledgment is required, set input
-&#39;i_bRequireAcknowledgement&#39; to TRUE and query the acknowledgement using method
-&#39;m_SendAcknowledgeReceived&#39;. The acknowledgment must be queried until detected
+'i_bRequireAcknowledgement' to TRUE and query the acknowledgement using method
+'m_SendAcknowledgeReceived'. The acknowledgment must be queried until detected
 or else the acknowledgement flag will not be reset.
 	
 If the method returns false, another sending request is in progress. This method
@@ -143,12 +143,12 @@ initiated.
 This method queries if an acknowledgement of the send message is already received.
 If so, this acknowledgement flag is automatically reset and this method returns TRUE.
 Note, for the acknowledgement flag to be set, the send command must be initiated with
-the parameter &#39;i_bRequireAcknowledgement&#39; set to TRUE.
+the parameter 'i_bRequireAcknowledgement' set to TRUE.
 </details>
 <details>
 <summary><strong>m_SendReset</strong></summary>
 
 This method resets the send sequencer.
-Typically call THIS METHOD in e.g. &#39;starting_auto&#39; TO ensure a clean start.
+Typically call THIS METHOD in e.g. 'starting_auto' TO ensure a clean start.
 Method returns TRUE when the send sequencer is reset.
 </details>

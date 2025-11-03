@@ -14,7 +14,7 @@ Source: [GBL_Base/POUs/1_Management_Layer/LicenseManagement/DUTs/E_FB_License_Sh
 ```mermaid
 classDiagram
     class E_FB_License_ShutDown {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         Idle
         CheckForManipulation
         Wait10s

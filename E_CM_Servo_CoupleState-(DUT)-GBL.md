@@ -14,7 +14,7 @@ Source: [GBL/POUs/4_Control_Modules/Motion/_DUTs/E_CM_Servo_CoupleState.TcDUT](h
 ```mermaid
 classDiagram
     class E_CM_Servo_CoupleState {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         CS_SINGLE = 0
         CS_MASTER = 1
         CS_MASTERSLAVE = 2

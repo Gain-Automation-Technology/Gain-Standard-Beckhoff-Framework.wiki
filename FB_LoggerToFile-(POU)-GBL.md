@@ -98,11 +98,11 @@ classDiagram
 | p_nCfgFileLifeTime | Property | UDINT | FB_LoggerToFile | File life time in days, when a file lifes after the file-life-time then it is deleted. 0 = Do not delete files |
 | p_nCfgMaxBufferFlushIntervalMs | Property | UINT | FB_LoggerToFile | Maximum time data stays in buffers in ms |
 | p_nIsErrorCode | Property | UDINT | FB_LoggerToFile | Errorcode write command |
-| p_rasCfgHeaderParamNames | Property | REFERENCE TO ARRAY[1..20] OF T_MaxString | FB_LoggerToFile | Name of the parameter header names. Example &#39;Parameter1&#39; |
-| p_sCfgDirectory | Property | T_MaxString | FB_LoggerToFile | Name of the directory. Example &#39;C:\Log\&#39; |
-| p_sCfgFileExtension | Property | STRING(3) | FB_LoggerToFile | File name extension Example &#39;csv&#39; |
+| p_rasCfgHeaderParamNames | Property | REFERENCE TO ARRAY[1..20] OF T_MaxString | FB_LoggerToFile | Name of the parameter header names. Example 'Parameter1' |
+| p_sCfgDirectory | Property | T_MaxString | FB_LoggerToFile | Name of the directory. Example 'C:\Log\' |
+| p_sCfgFileExtension | Property | STRING(3) | FB_LoggerToFile | File name extension Example 'csv' |
 | p_sCfgFileName | Property | T_MaxString | FB_LoggerToFile | Set the file name without extension and path |
-| p_sCfgSeperationChars | Property | STRING(5) | FB_LoggerToFile | Seperation chars between variables. Example &#39;, &#39; |
+| p_sCfgSeperationChars | Property | STRING(5) | FB_LoggerToFile | Seperation chars between variables. Example ', ' |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships

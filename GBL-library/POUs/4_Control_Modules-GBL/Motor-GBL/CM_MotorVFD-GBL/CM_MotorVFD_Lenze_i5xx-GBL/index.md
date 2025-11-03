@@ -35,8 +35,8 @@ By default the following drive parameters are available:
 | Network Enable | 16#2631 | 37 | 1 | 1 |
 | Default Frequency setpoint (set to Network) | 16#2860 | 1 | 1 | 5 |
 | Set drive enable to TRUE instead of connected to Digital input 1 | 16#2631 | 2 | 1 | 1 |
-| Configure Control word bit 0 as &#34;Disable Inverter&#34; | 16#400E | 1 | 1 | 1 |
-| Configure Control word bit 1 as &#34;Release Holding Brake&#34; | 16#400E | 2 | 1 | 49 |
+| Configure Control word bit 0 as "Disable Inverter" | 16#400E | 1 | 1 | 1 |
+| Configure Control word bit 1 as "Release Holding Brake" | 16#400E | 2 | 1 | 49 |
 **Note:** The values are by default set that the drive is controlled by EtherCat.
 ___
 # When to use this function
@@ -44,7 +44,7 @@ Use this function when an EM haves hardware like a Lenze i5xx frequency drive.
 ___
 # Hardware
 ## Get the device description file from Lenze
-The device description files (XML&#39;s can be found on the lenze website. Search there for &#39;ESI i550&#39;. The firmware version of the drive is also in the name of the device description file.
+The device description files (XML's can be found on the lenze website. Search there for 'ESI i550'. The firmware version of the drive is also in the name of the device description file.
 
 ## Add box to I/O
 At the I/O, add a box of the correct lenze drive type. 
@@ -52,7 +52,7 @@ At the I/O, add a box of the correct lenze drive type.
 ![image.png](/.attachments/CM_MotorVFD_Lenze_i5xx_HW/CM_MotorVFD_Lenze_i5xx_HW2.png)
 
 ## Configure the box
-The &#39;Process Data&#39; of the box must be setup correctly for the inputs and outputs. Set it up as in the pictures below:
+The 'Process Data' of the box must be setup correctly for the inputs and outputs. Set it up as in the pictures below:
 ![image.png](/.attachments/CM_MotorVFD_Lenze_i5xx_HW/CM_MotorVFD_Lenze_i5xx_HW4.png)
 ![image.png](/.attachments/CM_MotorVFD_Lenze_i5xx_HW/CM_MotorVFD_Lenze_i5xx_HW3.png)
 
@@ -95,7 +95,7 @@ s_stConfig.stCmVentilator.astMotorParameter[6].fLocalPar := 3000.0;     // [rpm]
 s_stConfig.stCmVentilator.astMotorParameter[7].fLocalPar := 5.0;     // [s] Acceleration time
 s_stConfig.stCmVentilator.astMotorParameter[8].fLocalPar := 5.0;     // [s] Decceleration time
 // Drive params to drive
-s_stConfig.stCmVentilator.astDriveParameters[4].nData := 49; // Configure Control word bit 1 as &#34;Release Holding Brake&#34;
+s_stConfig.stCmVentilator.astDriveParameters[4].nData := 49; // Configure Control word bit 1 as "Release Holding Brake"
 ```
 
 ## Use of methods
@@ -108,7 +108,7 @@ Usually this method does _NOT_ needs to be called. This method is called when th
 ### m_StartFwd
 Use this method to start the motor at a specific velocity in forward direction. This can be done, for example, in a sequencer.
 ```Pascal
-//Start the ventilator motor in forward direction, when belt motor is started =&gt; go to the next step
+//Start the ventilator motor in forward direction, when belt motor is started => go to the next step
 E_MOD_LogicExample1_Seq_AutoExecute.Step1:
 	IF s_cmVentilator.m_StartFwd(i_fCfgVelocity := 1375.0) THEN
 		s_fbSeqControl.m_ReqStep(E_MOD_LogicExample1_Seq_AutoExecute.Step2);
@@ -118,7 +118,7 @@ E_MOD_LogicExample1_Seq_AutoExecute.Step1:
 ### m_StartRev
 Use this method to start the motor at a specific velocity in reverse direction. This can be done, for example, in a sequencer.
 ```Pascal
-//Start the ventilator motor in reverse direction, when belt motor is started =&gt; go to the next step
+//Start the ventilator motor in reverse direction, when belt motor is started => go to the next step
 E_MOD_LogicExample1_Seq_AutoExecute.Step2:
 	IF s_cmVentilator.m_StartRev(i_fCfgVelocity := 1375.0) THEN
 		s_fbSeqControl.m_ReqStep(E_MOD_LogicExample1_Seq_AutoExecute.Step3);
@@ -139,7 +139,7 @@ END_IF
 ### m_Stop
 Use this method to stop the motor. This can be done, for example, in a sequencer.
 ```Pascal
-//Stop the ventilator motor, when belt motor is stopped =&gt; go to the next step
+//Stop the ventilator motor, when belt motor is stopped => go to the next step
 E_MOD_LogicExample1_Seq_AutoExecute.Step3:
 	IF s_cmVentilator.m_Stop(i_bCfgQuickStop := FALSE) THEN
 		s_fbSeqControl.m_ReqStep(E_MOD_LogicExample1_Seq_AutoExecute.Step4);
@@ -147,7 +147,7 @@ E_MOD_LogicExample1_Seq_AutoExecute.Step3:
 ```
 Example when stopping the motor for safety reasons.
 ```Pascal
-//Stop the ventilator motor quickly, when belt motor is stopped =&gt; go to the next step
+//Stop the ventilator motor quickly, when belt motor is stopped => go to the next step
 E_MOD_LogicExample1_Seq_AutoExecute.Step3:
 	IF s_cmVentilator.m_Stop(i_bCfgQuickStop := TRUE) THEN
 		s_fbSeqControl.m_ReqStep(E_MOD_LogicExample1_Seq_AutoExecute.Step4);
@@ -166,7 +166,7 @@ Motor parameters:
 - fRatedFrequency	: [Hz] Rated frequency, min 1, max 1000
 
 ```Pascal
-//Write only the motor parameters to the drive, when all motor parameters are written =&gt; go to the next step
+//Write only the motor parameters to the drive, when all motor parameters are written => go to the next step
 E_MOD_LogicExample1_Seq_AutoExecute.Step3:
 	IF s_cmVentilator.m_WriteParameters THEN
 		s_fbSeqControl.m_ReqStep(E_MOD_LogicExample1_Seq_AutoExecute.Step4);
@@ -178,10 +178,10 @@ Use this method to read only all the motor parameters from the drive.
 Available motor parameters: See method m_WriteParameters
 
 ```Pascal
-//Read only the motor parameters from the drive, when all motor parameters have been read =&gt; go to the next step
+//Read only the motor parameters from the drive, when all motor parameters have been read => go to the next step
 E_MOD_LogicExample1_Seq_AutoExecute.Step3:
 	IF s_cmVentilator.m_ReadParameters THEN
-		IF s_stConfig.stCmVentilator.astMotorParameter[8].fDrivePar &gt; 25.0 THEN // DrivePar is actual value from VFD
+		IF s_stConfig.stCmVentilator.astMotorParameter[8].fDrivePar > 25.0 THEN // DrivePar is actual value from VFD
 			s_fbSeqControl.m_ReqStep(E_MOD_LogicExample1_Seq_AutoExecute.Step4);
 		ELSE
 			s_fbSeqControl.m_ReqStep(E_MOD_LogicExample1_Seq_AutoExecute.Step5);
@@ -196,7 +196,7 @@ ___
 For example:
 ```Pascal
 // fDrivePar is actual readed value from VFD, so do not write this value
-s_stConfig.stCmVentilator.astMotorParameter[7].sName := &#39;Acceleration[s]&#39;;
+s_stConfig.stCmVentilator.astMotorParameter[7].sName := 'Acceleration[s]';
 s_stConfig.stCmVentilator.astMotorParameter[7].fMinValue := 0.0;
 s_stConfig.stCmVentilator.astMotorParameter[7].fMaxValue := 100.0;
 s_stConfig.stCmVentilator.astMotorParameter[7].fLocalPar := 6.3; // Wanted value

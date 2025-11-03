@@ -14,7 +14,7 @@ Source: [GBL/POUs/4_Control_Modules/Motion/_DUTs/E_CM_Encoder_AxisType.TcDUT](ht
 ```mermaid
 classDiagram
     class E_CM_Encoder_AxisType {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         LINEAR
         ROTATION
     }

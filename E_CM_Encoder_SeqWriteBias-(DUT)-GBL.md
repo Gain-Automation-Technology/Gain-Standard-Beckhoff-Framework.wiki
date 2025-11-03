@@ -14,7 +14,7 @@ Source: [GBL/POUs/4_Control_Modules/Motion/CM_Encoder_Base/_DUTs/E_CM_Encoder_Se
 ```mermaid
 classDiagram
     class E_CM_Encoder_SeqWriteBias {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         Idle = c_nSeqIdle
         Start = c_nSeqStart
         ReInit

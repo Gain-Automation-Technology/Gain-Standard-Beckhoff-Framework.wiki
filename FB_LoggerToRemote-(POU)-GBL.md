@@ -65,7 +65,7 @@ classDiagram
 | [p_eSeverityLevel](E_LogSeverity-%28DUT%29-GBL) | Property | E_LogSeverity | FB_LoggerToRemote | minimum Severity level to log |
 | p_nId | Property | UDINT | FB_LoggerToRemote | Data readed by remote response |
 | p_nIdReaded | Property | UDINT | FB_LoggerToRemote | Data readed by remote response |
-| p_sCfgSeperationChars | Property | STRING(5) | FB_LoggerToRemote | Seperation chars between variables. Example &#39;, &#39; |
+| p_sCfgSeperationChars | Property | STRING(5) | FB_LoggerToRemote | Seperation chars between variables. Example ', ' |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
 | [p_stLogData](ST_FB_LoggerToRemote-%28DUT%29-GBL) | Property | ST_FB_LoggerToRemote | FB_LoggerToRemote | Data that can be readed by remote |
 

@@ -14,7 +14,7 @@ Source: [GBL/POUs/1_Management_Layer/MachineControlsManagement/_DUTs/E_MachineCo
 ```mermaid
 classDiagram
     class E_MachineControlsManager_Type {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         UserDefined = 0
         StartBtnAndStopBtn = 1
     }

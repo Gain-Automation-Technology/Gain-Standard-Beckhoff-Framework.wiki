@@ -82,8 +82,8 @@ classDiagram
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_System | Main method of the FB |
 | p_anEcMasterCfgSlaveCount | Property | ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF UINT | FB_System | Property to get number of configured slaves for the EtherCAT Masters. |
-| p_anEcMasterDeviceId | Property | ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF UINT | FB_System | Property to get device ID&#39;s of the EtherCAT Masters. |
-| p_asEcMasterAmsNetId | Property | ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF T_AmsNetId | FB_System | Property to get AMS net ID&#39;s of the EtherCAT Masters. |
+| p_anEcMasterDeviceId | Property | ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF UINT | FB_System | Property to get device ID's of the EtherCAT Masters. |
+| p_asEcMasterAmsNetId | Property | ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF T_AmsNetId | FB_System | Property to get AMS net ID's of the EtherCAT Masters. |
 | p_bLicense_Valid | Property | BOOL | FB_System | GBL license state. The license is valid |
 | p_bPulse1Hz | Property | BOOL | FB_System | Property to get s_bPulse1Hz (Flash pulse at 1 Hz). |
 | p_bPulse2Hz | Property | BOOL | FB_System | Property to get s_bPulse2Hz (Flash pulse at 2 Hz). |

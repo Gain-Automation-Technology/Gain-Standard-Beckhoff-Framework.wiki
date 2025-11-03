@@ -14,7 +14,7 @@ Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/_DU
 ```mermaid
 classDiagram
     class E_CM_MotorVFD_Lenze_i5x_DriveReset {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         Idle = c_nSeqIdle
         Start = c_nSeqStart
         Reset

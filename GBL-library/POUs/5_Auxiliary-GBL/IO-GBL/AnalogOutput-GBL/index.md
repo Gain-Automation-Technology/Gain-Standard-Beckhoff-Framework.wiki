@@ -73,7 +73,7 @@ END_IF
 Turns off forcing of the hardware value. Example of method implementation is available at [m_ForceOn](#m_forceon).
 
 ### m_Simulation_On
-The output value to the hardware is &#39;frozen&#39;.
+The output value to the hardware is 'frozen'.
 Example of method implementation:
 ```Pascal
 // Simulation

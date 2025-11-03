@@ -14,7 +14,7 @@ Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/_DU
 ```mermaid
 classDiagram
     class E_CM_MotorVFD_Lenze_i5xx_MotorParamList {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         RatedPower = 0
         RatedMotorSpeed = 1
         RatedCurrent = 2

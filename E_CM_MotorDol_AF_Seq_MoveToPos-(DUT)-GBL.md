@@ -14,7 +14,7 @@ Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_AnalogPosition
 ```mermaid
 classDiagram
     class E_CM_MotorDol_AF_Seq_MoveToPos {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         Idle = c_nSeqIdle
         Start = c_nSeqStart
         Move_Fwd

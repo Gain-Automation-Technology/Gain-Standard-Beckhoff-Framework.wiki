@@ -89,7 +89,7 @@ classDiagram
 | ---- | ---- | ---- | ----------- |
 | `i_bReqStart` | `BOOL` | `` | Request go to start step at rising edge |
 | `i_rnActSeqStep` | `REFERENCE TO INT` | `` |  |
-| `i_sActSeqStep` | `STRING` | `` | String value of requested step, only used for stephistory. Use {attribute &#39;to_string&#39;} by ENUM of sequencesteps |
+| `i_sActSeqStep` | `STRING` | `` | String value of requested step, only used for stephistory. Use {attribute 'to_string'} by ENUM of sequencesteps |
 
 
 
@@ -97,7 +97,7 @@ classDiagram
 ## Methods
 
 <details>
-<summary><strong>[m_getResult](ITF_FB_SeqControl-%28ITF%29-GBL)</strong> → ITF_FB_SeqControl</summary>
+<summary><strong>m_getResult</strong> → <a href="ITF_FB_SeqControl-%28ITF%29-GBL">ITF_FB_SeqControl</a></summary>
 
 Update the sequencer and get an interface to the sequencer
 Call this method after te CASE structure

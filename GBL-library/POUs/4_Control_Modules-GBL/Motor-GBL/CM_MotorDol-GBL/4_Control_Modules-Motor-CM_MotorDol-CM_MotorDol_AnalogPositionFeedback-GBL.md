@@ -49,7 +49,7 @@ Base class methods are available at [CM_MotorDol](4_Control_Modules-CM_MotorDol-
 ### m_MoveToPosition ###
 Use this method to let the motor run to a specific position. This can be done, for example, in a sequencer.
 ```Pascal
-//Start the belt motor to run to a specific position, when belt motor is in position =&gt; go to the next step
+//Start the belt motor to run to a specific position, when belt motor is in position => go to the next step
 E_MOD_LogicExample1_Seq_AutoExecute.Step2:
 	IF s_cmBelt.m_MoveToPosition(i_fPosition := 200.0) THEN
 		s_fbSeqControl.m_ReqStep(E_MOD_LogicExample1_Seq_AutoExecute.Step3);

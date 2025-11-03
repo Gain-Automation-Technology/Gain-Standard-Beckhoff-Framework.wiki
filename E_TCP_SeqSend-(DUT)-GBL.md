@@ -14,7 +14,7 @@ Source: [GBL/POUs/5_Auxiliary/TcpIp/_DUTs/E_TCP_SeqSend.TcDUT](https://github.co
 ```mermaid
 classDiagram
     class E_TCP_SeqSend {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         Init = 0
         Start = 1
         Ready = 10

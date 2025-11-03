@@ -40,7 +40,7 @@ classDiagram
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
-| `sPackML_InstancePath` |`STRING`| `` | Local &amp; Children |
+| `sPackML_InstancePath` |`STRING`| `` | Local & Children |
 | `eActMode` |[E_PackML_Mode](E_PackML_Mode-%28DUT%29-GBL)| `E_PackML_Mode.Production` |  |
 | `eReqMode` |[E_PackML_Mode](E_PackML_Mode-%28DUT%29-GBL)| `E_PackML_Mode.Production` |  |
 | `eActState` |[E_PackML_State](E_PackML_State-%28DUT%29-GBL)| `` |  |

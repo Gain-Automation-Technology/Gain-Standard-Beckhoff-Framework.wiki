@@ -14,7 +14,7 @@ Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/_DU
 ```mermaid
 classDiagram
     class E_CM_MotorVFD_Lenze_i5xx_ErrorList {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         INV_NO_ERROR = 0
         INV_POWERMODULE_OVER_CURRENT = 8976
         INV_SHORT_CIRCUIT_OR_EARTH_LEAKAGE = 8992

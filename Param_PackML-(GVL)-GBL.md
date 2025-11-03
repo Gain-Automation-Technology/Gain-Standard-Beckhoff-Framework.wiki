@@ -14,7 +14,7 @@ Source: [GBL/PARAMs/Param_PackML.TcGVL](https://github.com/Gain-Automation-Techn
 ```mermaid
 classDiagram
     class Param_PackML {
-        &amp;lt;&amp;lt;GVL Parameters&amp;gt;&amp;gt;
+        &lt;&lt;GVL Parameters&gt;&gt;
         INT c_nMaxNrOfChildrenPerParent = 5
         INT c_nMaxNrOfChildren = 20
         UINT c_nNrOfSubStates_Starting = 0
@@ -41,14 +41,14 @@ classDiagram
 | ---- | ---- | ---- | ----------- | ------- |
 | `c_nMaxNrOfChildrenPerParent` |`INT`| `5` | Maximum number of children for a module (Excluding grandchildren). |FB_PackML|
 | `c_nMaxNrOfChildren` |`INT`| `20` | Maximum number of children for a PackML Status Manager (Including grandchildren) |FB_PackML_StatusManager|
-| `c_nNrOfSubStates_Starting` |`UINT`| `0` | Number of sub states of the &#39;Starting&#39; state |-|
-| `c_nNrOfSubStates_Holding` |`UINT`| `0` | Number of sub states of the &#39;Holding&#39; state |-|
-| `c_nNrOfSubStates_Unholding` |`UINT`| `0` | Number of sub states of the &#39;Unholding&#39; state |-|
-| `c_nNrOfSubStates_Suspending` |`UINT`| `0` | Number of sub states of the &#39;Suspending&#39; state |-|
-| `c_nNrOfSubStates_Unsuspending` |`UINT`| `0` | Number of sub states of the &#39;Unsuspending&#39; state |-|
-| `c_nNrOfSubStates_Completing` |`UINT`| `0` | Number of sub states of the &#39;Completing&#39; state |-|
-| `c_nNrOfSubStates_Stopping` |`UINT`| `0` | Number of sub states of the &#39;Stopping&#39; state |-|
-| `c_nNrOfSubStates_Resetting` |`UINT`| `0` | Number of sub states of the &#39;Resetting&#39; state |-|
-| `c_nNrOfSubStates_Aborting` |`UINT`| `0` | Number of sub states of the &#39;Aborting&#39; state |-|
-| `c_nNrOfSubStates_Clearing` |`UINT`| `0` | Number of sub states of the &#39;Clearing&#39; state |-|
+| `c_nNrOfSubStates_Starting` |`UINT`| `0` | Number of sub states of the 'Starting' state |-|
+| `c_nNrOfSubStates_Holding` |`UINT`| `0` | Number of sub states of the 'Holding' state |-|
+| `c_nNrOfSubStates_Unholding` |`UINT`| `0` | Number of sub states of the 'Unholding' state |-|
+| `c_nNrOfSubStates_Suspending` |`UINT`| `0` | Number of sub states of the 'Suspending' state |-|
+| `c_nNrOfSubStates_Unsuspending` |`UINT`| `0` | Number of sub states of the 'Unsuspending' state |-|
+| `c_nNrOfSubStates_Completing` |`UINT`| `0` | Number of sub states of the 'Completing' state |-|
+| `c_nNrOfSubStates_Stopping` |`UINT`| `0` | Number of sub states of the 'Stopping' state |-|
+| `c_nNrOfSubStates_Resetting` |`UINT`| `0` | Number of sub states of the 'Resetting' state |-|
+| `c_nNrOfSubStates_Aborting` |`UINT`| `0` | Number of sub states of the 'Aborting' state |-|
+| `c_nNrOfSubStates_Clearing` |`UINT`| `0` | Number of sub states of the 'Clearing' state |-|
 

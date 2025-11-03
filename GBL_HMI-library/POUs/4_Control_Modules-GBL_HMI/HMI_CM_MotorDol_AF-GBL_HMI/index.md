@@ -9,7 +9,7 @@
 📖 **Related POU:** [HMI_CM_MotorDol_AF](HMI_CM_MotorDol_AF-(POU)-GBL_HMI)
 ___
 # Introduction #
-The HMI motor Direct-OnLine with analog position feedback is used to show the controls, status and alarms of a [CM_MotorDol_AnalogPositionFeedback](4_Control_Modules-CM_MotorDol_AnalogPositionFeedback-GBL) on a HMI. This function is an &#39;AddOn&#39; and therefor must be linked by an interface to the &#39;main&#39; function.
+The HMI motor Direct-OnLine with analog position feedback is used to show the controls, status and alarms of a [CM_MotorDol_AnalogPositionFeedback](4_Control_Modules-CM_MotorDol_AnalogPositionFeedback-GBL) on a HMI. This function is an 'AddOn' and therefor must be linked by an interface to the 'main' function.
 ___
 # Hardware #
 This function is part of the Gain HMI. In order for the HMI to show this CM correctly, it must be able to connect to the symbols in the following HMI functions:

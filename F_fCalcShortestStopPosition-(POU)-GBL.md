@@ -40,8 +40,8 @@ classDiagram
 | `i_fActualSpeed` | `LREAL` | `` | Actual speed, must be constant |
 | `i_fActualAcceleration` | `LREAL` | `` |  |
 | `i_fActualPosition` | `LREAL` | `` | Actual position |
-| `i_fDeceleration` | `LREAL` | `` | Deceleration [&gt;0] |
-| `i_fJerk` | `LREAL` | `` | Jerk [&gt;0] |
+| `i_fDeceleration` | `LREAL` | `` | Deceleration [>0] |
+| `i_fJerk` | `LREAL` | `` | Jerk [>0] |
 | `i_fTolerance` | `LREAL` | `` | Extra tolerance to avoid moving backwards |
 
 

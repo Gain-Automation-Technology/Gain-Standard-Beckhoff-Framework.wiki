@@ -14,7 +14,7 @@ Source: [GBL/POUs/5_Auxiliary/Logging/_DUTs/E_FB_Logger_Seq_Logic.TcDUT](https:/
 ```mermaid
 classDiagram
     class E_FB_Logger_Seq_Logic {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         Idle = c_nSeqIdle
         Start = c_nSeqStart
         Init

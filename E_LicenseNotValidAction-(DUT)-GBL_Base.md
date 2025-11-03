@@ -14,7 +14,7 @@ Source: [GBL_Base/POUs/1_Management_Layer/LicenseManagement/DUTs/E_LicenseNotVal
 ```mermaid
 classDiagram
     class E_LicenseNotValidAction {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         Invalid,				// Default/invalid value (should not be used
     }
 

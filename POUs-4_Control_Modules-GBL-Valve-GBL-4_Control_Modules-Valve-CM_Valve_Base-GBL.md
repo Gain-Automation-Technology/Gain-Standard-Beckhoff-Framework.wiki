@@ -55,7 +55,7 @@ Base class methods (m_Main) are available at [Base](4_Control_Modules-Base-GBL).
 ### m_On ###
 Use this method to turn on (open) the valve. This can be done, for example, in a sequencer.
 ```Pascal
-//Turn on the WaterInlet, when WaterInlet is on =&gt; go to the next step
+//Turn on the WaterInlet, when WaterInlet is on => go to the next step
 E_MOD_LogicExample1_Seq_AutoExecute.Step3:
 	IF s_cmWaterInlet.m_On() THEN
 		s_fbSeqControl.m_ReqStep(E_MOD_LogicExample1_Seq_AutoExecute.Step4);
@@ -65,7 +65,7 @@ E_MOD_LogicExample1_Seq_AutoExecute.Step3:
 ### m_Off ###
 Use this method to turn off (close) the valve. This can be done, for example, in a sequencer.
 ```Pascal
-//Turn off the WaterInlet, when WaterInlet is off =&gt; go to the next step
+//Turn off the WaterInlet, when WaterInlet is off => go to the next step
 E_MOD_LogicExample1_Seq_AutoExecute.Step3:
 	IF s_cmWaterInlet.m_Off() THEN
 		s_fbSeqControl.m_ReqStep(E_MOD_LogicExample1_Seq_AutoExecute.Step4);
@@ -86,7 +86,7 @@ END_IF
 ### m_Release ###
 Use this method to release the valve, so both the outputs on and off are turned inactive. This can be done, for example, in a sequencer.
 ```Pascal
-//Release the WaterInlet, when WaterInlet is released =&gt; go to the next step
+//Release the WaterInlet, when WaterInlet is released => go to the next step
 E_MOD_LogicExample1_Seq_AutoExecute.Step3:
 	IF s_cmWaterInlet.m_Release() THEN
 		s_fbSeqControl.m_ReqStep(E_MOD_LogicExample1_Seq_AutoExecute.Step4);

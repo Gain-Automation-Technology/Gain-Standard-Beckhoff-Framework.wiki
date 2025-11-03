@@ -66,7 +66,7 @@ classDiagram
 | m_Main | Method |  | FB_LoggerToDB | Main method of the FB |
 | [p_eSeverityLevel](E_LogSeverity-%28DUT%29-GBL) | Property | E_LogSeverity | FB_LoggerToDB | minimum Severity level to log |
 | p_nCfgMaxBufferFlushIntervalMs | Property | UINT | FB_LoggerToDB | Maximum time data stays in buffers in ms |
-| p_sCfgSeperationChars | Property | STRING(5) | FB_LoggerToDB | Seperation chars between variables. Example &#39;, &#39; |
+| p_sCfgSeperationChars | Property | STRING(5) | FB_LoggerToDB | Seperation chars between variables. Example ', ' |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships

@@ -14,7 +14,7 @@ Source: [GBL/POUs/5_Auxiliary/Logging/_DUTs/E_LogSeverity.TcDUT](https://github.
 ```mermaid
 classDiagram
     class E_LogSeverity {
-        &lt;&lt;enumeration&gt;&gt;
+        <<enumeration>>
         None = 0
         Fatal = 1
         Error = 2
