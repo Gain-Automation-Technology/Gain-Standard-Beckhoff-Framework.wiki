@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve/_DUTs/ITF_CM_Valve.TcIO](GBL/POUs/4_Control_Modules/Valve/CM_Valve/_DUTs/ITF_CM_Valve.TcIO)
+Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve/_DUTs/ITF_CM_Valve.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Valve/CM_Valve/_DUTs/ITF_CM_Valve.TcIO)
 
 ## Contents
 
@@ -20,9 +20,9 @@ Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve/_DUTs/ITF_CM_Valve.TcIO](GBL/
 classDiagram
     class ITF_CM_Valve {
         <<interface>>
-        +p_itfAlarms : ITF_CM_Valve_Alarms;
+        +p_itfAlarms : ITF_CM_Valve_Alarms
         +p_itfConfig : ITF_CM_Valve_Config
-        +p_itfHardware : ITF_CM_Valve_Hardware;
+        +p_itfHardware : ITF_CM_Valve_Hardware
         +p_itfStatistics : ITF_CM_Valve_Statistics
     }
 
@@ -34,12 +34,12 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_itfAlarms</strong></summary>
+<summary><strong>[p_itfAlarms](ITF_CM_Valve_Alarms-%28ITF%29-GBL)</strong></summary>
 
 Gets the interface to the alarms
 
 ```st
-PROPERTY p_itfAlarms : ITF_CM_Valve_Alarms;
+PROPERTY p_itfAlarms : ITF_CM_Valve_Alarms
 ```
 
 **Access:** Read
@@ -47,7 +47,7 @@ PROPERTY p_itfAlarms : ITF_CM_Valve_Alarms;
 </details>
 
 <details>
-<summary><strong>p_itfConfig</strong></summary>
+<summary><strong>[p_itfConfig](ITF_CM_Valve_Config-%28ITF%29-GBL)</strong></summary>
 
 Gets the interface to the configuration
 
@@ -60,12 +60,12 @@ PROPERTY p_itfConfig : ITF_CM_Valve_Config
 </details>
 
 <details>
-<summary><strong>p_itfHardware</strong></summary>
+<summary><strong>[p_itfHardware](ITF_CM_Valve_Hardware-%28ITF%29-GBL)</strong></summary>
 
 Gets the interface to the hardware
 
 ```st
-PROPERTY p_itfHardware : ITF_CM_Valve_Hardware;
+PROPERTY p_itfHardware : ITF_CM_Valve_Hardware
 ```
 
 **Access:** Read
@@ -73,7 +73,7 @@ PROPERTY p_itfHardware : ITF_CM_Valve_Hardware;
 </details>
 
 <details>
-<summary><strong>p_itfStatistics</strong></summary>
+<summary><strong>[p_itfStatistics](ITF_CM_Valve_Statistics-%28ITF%29-GBL)</strong></summary>
 
 Gets the interface to the configuration
 

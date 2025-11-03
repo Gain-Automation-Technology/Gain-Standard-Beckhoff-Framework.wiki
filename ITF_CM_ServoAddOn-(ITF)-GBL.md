@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motion/CM_Servo_Base/_DUTs/ITF_CM_ServoAddOn.TcIO](GBL/POUs/4_Control_Modules/Motion/CM_Servo_Base/_DUTs/ITF_CM_ServoAddOn.TcIO)
+Source: [GBL/POUs/4_Control_Modules/Motion/CM_Servo_Base/_DUTs/ITF_CM_ServoAddOn.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_Servo_Base/_DUTs/ITF_CM_ServoAddOn.TcIO)
 
 ## Contents
 
@@ -42,7 +42,7 @@ Main method implementation
 ## Properties
 
 <details>
-<summary><strong>p_itfAxis</strong></summary>
+<summary><strong>[p_itfAxis](ITF_CM_Encoder_Base-%28ITF%29-GBL)</strong></summary>
 
 ```st
 PROPERTY p_itfAxis : ITF_CM_Encoder_Base

@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motion/CM_Servo_Virtual/_DUTs/ITF_CM_Servo_Virtual.TcIO](GBL/POUs/4_Control_Modules/Motion/CM_Servo_Virtual/_DUTs/ITF_CM_Servo_Virtual.TcIO)
+Source: [GBL/POUs/4_Control_Modules/Motion/CM_Servo_Virtual/_DUTs/ITF_CM_Servo_Virtual.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_Servo_Virtual/_DUTs/ITF_CM_Servo_Virtual.TcIO)
 
 ## Contents
 
@@ -20,8 +20,8 @@ Source: [GBL/POUs/4_Control_Modules/Motion/CM_Servo_Virtual/_DUTs/ITF_CM_Servo_V
 classDiagram
     class ITF_CM_Servo_Virtual {
         <<interface>>
-        +p_itfConfig : ITF_CM_Servo_Virtual_Config;
-        +p_itfStatistics : ITF_CM_Base_Statistics;
+        +p_itfConfig : ITF_CM_Servo_Virtual_Config
+        +p_itfStatistics : ITF_CM_Base_Statistics
     }
 
     %% Styling
@@ -32,12 +32,12 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_itfConfig</strong></summary>
+<summary><strong>[p_itfConfig](ITF_CM_Servo_Virtual_Config-%28ITF%29-GBL)</strong></summary>
 
 Gets the interface to the configuration
 
 ```st
-PROPERTY p_itfConfig : ITF_CM_Servo_Virtual_Config;
+PROPERTY p_itfConfig : ITF_CM_Servo_Virtual_Config
 ```
 
 **Access:** Read
@@ -45,12 +45,12 @@ PROPERTY p_itfConfig : ITF_CM_Servo_Virtual_Config;
 </details>
 
 <details>
-<summary><strong>p_itfStatistics</strong></summary>
+<summary><strong>[p_itfStatistics](ITF_CM_Base_Statistics-%28ITF%29-GBL)</strong></summary>
 
 Gets the interface to the Statistics
 
 ```st
-PROPERTY p_itfStatistics : ITF_CM_Base_Statistics;
+PROPERTY p_itfStatistics : ITF_CM_Base_Statistics
 ```
 
 **Access:** Read

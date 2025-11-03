@@ -41,7 +41,7 @@ classDiagram
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
 | `i_eAlarmState` | [E_Alarm_Severity](E_Alarm_Severity-%28DUT%29-GBL) | `` | Severity statusses of all connected alarm handlers |
-| `i_itfPackML_Command` | `ITF_PackML_Command` | `` |  |
+| `i_itfPackML_Command` | [ITF_PackML_Command](ITF_PackML_Command-%28ITF%29-GBL) | `` |  |
 
 
 

@@ -76,7 +76,7 @@ classDiagram
 | p_bStaValueRaw | Property | BOOL | FB_DigitalInput | Unfiltered value input (can be inverted) |
 | p_bStaValueRawOsf | Property | BOOL | FB_DigitalInput | Unfiltered value input (can be inverted) one shot falling edge raw value input |
 | p_bStaValueRawOsr | Property | BOOL | FB_DigitalInput | Unfiltered value input (can be inverted) one shot rising edge raw value input |
-| p_itfConfig | Property | ITF_DigitalInput_Config | FB_DigitalInput | Gets the interface to the configuration |
+| [p_itfConfig](ITF_DigitalInput_Config-%28ITF%29-GBL) | Property | ITF_DigitalInput_Config | FB_DigitalInput | Gets the interface to the configuration |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships

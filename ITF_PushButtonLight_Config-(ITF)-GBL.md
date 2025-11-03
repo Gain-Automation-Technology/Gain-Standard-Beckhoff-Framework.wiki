@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/IO/PushButtonLight/_Config/ITF_PushButtonLight_Config.TcIO](GBL/POUs/5_Auxiliary/IO/PushButtonLight/_Config/ITF_PushButtonLight_Config.TcIO)
+Source: [GBL/POUs/5_Auxiliary/IO/PushButtonLight/_Config/ITF_PushButtonLight_Config.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/IO/PushButtonLight/_Config/ITF_PushButtonLight_Config.TcIO)
 
 ## Contents
 
@@ -32,7 +32,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_itfLight</strong></summary>
+<summary><strong>[p_itfLight](ITF_Light_Config-%28ITF%29-GBL)</strong></summary>
 
 Get/Set configuration
 
@@ -45,7 +45,7 @@ PROPERTY p_itfLight : ITF_Light_Config
 </details>
 
 <details>
-<summary><strong>p_itfPushButton</strong></summary>
+<summary><strong>[p_itfPushButton](ITF_DigitalInput_Config-%28ITF%29-GBL)</strong></summary>
 
 Get/Set configuration
 

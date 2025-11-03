@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/1_Management_Layer/AlarmManagement/AlarmHandler/_DUTs/ITF_AlarmHandler.TcIO](GBL/POUs/1_Management_Layer/AlarmManagement/AlarmHandler/_DUTs/ITF_AlarmHandler.TcIO)
+Source: [GBL/POUs/1_Management_Layer/AlarmManagement/AlarmHandler/_DUTs/ITF_AlarmHandler.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/1_Management_Layer/AlarmManagement/AlarmHandler/_DUTs/ITF_AlarmHandler.TcIO)
 
 ## Contents
 
@@ -148,7 +148,7 @@ PROPERTY p_eAlarmState : E_Alarm_Severity
 </details>
 
 <details>
-<summary><strong>p_itfAlarmCollector</strong></summary>
+<summary><strong>[p_itfAlarmCollector](ITF_AlarmCollector-%28ITF%29-GBL)</strong></summary>
 
 Gets the interface to the configuration
 
@@ -161,7 +161,7 @@ PROPERTY p_itfAlarmCollector : ITF_AlarmCollector
 </details>
 
 <details>
-<summary><strong>p_itfConfig</strong></summary>
+<summary><strong>[p_itfConfig](ITF_AlarmHandler_Config-%28ITF%29-GBL)</strong></summary>
 
 Gets the interface to the configuration
 

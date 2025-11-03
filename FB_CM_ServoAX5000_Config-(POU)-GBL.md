@@ -94,15 +94,15 @@ classDiagram
 | p_fSetMaxTorque | Property | LREAL | FB_CM_ServoAX5000_Config | Get/Set configuration |
 | p_fSetReferencePos | Property | LREAL | FB_CM_Encoder_Base_Config | Get/Set configuration |
 | p_fSetReferenceTorque | Property | LREAL | FB_CM_ServoAX5000_Config | Get/Set configuration |
-| p_itfAlmAxis | Property | ITF_AlarmHandler_Config | FB_CM_Encoder_Base_Config | Get/Set configuration |
-| p_itfAlmNotReady | Property | ITF_AlarmHandler_Config | FB_CM_Servo_Base_Config | Get/Set configuration |
-| p_itfAlmNotRef | Property | ITF_AlarmHandler_Config | FB_CM_ServoAX5000_Config | Get/Set configuration |
-| p_itfAlmRefRunning | Property | ITF_AlarmHandler_Config | FB_CM_ServoAX5000_Config | Get/Set configuration |
-| p_itfAlmRefToLong | Property | ITF_AlarmHandler_Config | FB_CM_ServoAX5000_Config | Get/Set configuration |
-| p_itfAlmServoCommand | Property | ITF_AlarmHandler_Config | FB_CM_Encoder_Base_Config | Get/Set configuration |
-| p_itfAlmServoDrive | Property | ITF_AlarmHandler_Config | FB_CM_ServoAX5000_Config | Get/Set configuration |
-| p_itfAlmWriteEncoderOffset | Property | ITF_AlarmHandler_Config | FB_CM_Encoder_Base_Config | Get/Set configuration |
-| p_itfDtReference | Property | ITF_DigitalInput_Config | FB_CM_ServoAX5000_Config | Get/Set configuration |
+| [p_itfAlmAxis](ITF_AlarmHandler_Config-%28ITF%29-GBL) | Property | ITF_AlarmHandler_Config | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| [p_itfAlmNotReady](ITF_AlarmHandler_Config-%28ITF%29-GBL) | Property | ITF_AlarmHandler_Config | FB_CM_Servo_Base_Config | Get/Set configuration |
+| [p_itfAlmNotRef](ITF_AlarmHandler_Config-%28ITF%29-GBL) | Property | ITF_AlarmHandler_Config | FB_CM_ServoAX5000_Config | Get/Set configuration |
+| [p_itfAlmRefRunning](ITF_AlarmHandler_Config-%28ITF%29-GBL) | Property | ITF_AlarmHandler_Config | FB_CM_ServoAX5000_Config | Get/Set configuration |
+| [p_itfAlmRefToLong](ITF_AlarmHandler_Config-%28ITF%29-GBL) | Property | ITF_AlarmHandler_Config | FB_CM_ServoAX5000_Config | Get/Set configuration |
+| [p_itfAlmServoCommand](ITF_AlarmHandler_Config-%28ITF%29-GBL) | Property | ITF_AlarmHandler_Config | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| [p_itfAlmServoDrive](ITF_AlarmHandler_Config-%28ITF%29-GBL) | Property | ITF_AlarmHandler_Config | FB_CM_ServoAX5000_Config | Get/Set configuration |
+| [p_itfAlmWriteEncoderOffset](ITF_AlarmHandler_Config-%28ITF%29-GBL) | Property | ITF_AlarmHandler_Config | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| [p_itfDtReference](ITF_DigitalInput_Config-%28ITF%29-GBL) | Property | ITF_DigitalInput_Config | FB_CM_ServoAX5000_Config | Get/Set configuration |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
 | p_stCfgEventEntry | Property | TcEventEntry | FB_CM_Base_Config | Optional. Event entry |
 | p_tmReferenceTimeOut | Property | TIME | FB_CM_ServoAX5000_Config | Get/Set configuration |

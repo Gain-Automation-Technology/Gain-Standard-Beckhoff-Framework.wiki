@@ -46,7 +46,7 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_EtherCat_NetworkStatus | Main method implementation |
-| p_itfConfig | Property | ITF_EtherCat_NetworkStatus_Config | FB_EtherCat_NetworkStatus | Gets the interface to the configuration |
+| [p_itfConfig](ITF_EtherCat_NetworkStatus_Config-%28ITF%29-GBL) | Property | ITF_EtherCat_NetworkStatus_Config | FB_EtherCat_NetworkStatus | Gets the interface to the configuration |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships

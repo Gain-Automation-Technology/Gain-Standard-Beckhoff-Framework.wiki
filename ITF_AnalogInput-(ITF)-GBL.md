@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/IO/AnalogInput/_DUTs/ITF_AnalogInput.TcIO](GBL/POUs/5_Auxiliary/IO/AnalogInput/_DUTs/ITF_AnalogInput.TcIO)
+Source: [GBL/POUs/5_Auxiliary/IO/AnalogInput/_DUTs/ITF_AnalogInput.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/IO/AnalogInput/_DUTs/ITF_AnalogInput.TcIO)
 
 ## Contents
 
@@ -121,7 +121,7 @@ PROPERTY p_fStaValueRaw : LREAL
 </details>
 
 <details>
-<summary><strong>p_itfConfig</strong></summary>
+<summary><strong>[p_itfConfig](ITF_AnalogInput_Config-%28ITF%29-GBL)</strong></summary>
 
 Gets the interface to the configuration
 

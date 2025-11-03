@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Base/_DUTs/ITF_CM_MotorVFD_Base.TcIO](GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Base/_DUTs/ITF_CM_MotorVFD_Base.TcIO)
+Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Base/_DUTs/ITF_CM_MotorVFD_Base.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Base/_DUTs/ITF_CM_MotorVFD_Base.TcIO)
 
 ## Contents
 
@@ -25,7 +25,7 @@ classDiagram
         +p_bStaMovingRev : BOOL
         +p_bStaRunAtVelocity : BOOL
         +p_bStaStandstill : BOOL
-        +p_fStaActSpeed : LREAL //Actual speed of the motor
+        +p_fStaActSpeed : LREAL
         +m_Jog() BOOL
         +m_StartFwd() BOOL
         +m_StartRev() BOOL
@@ -161,7 +161,7 @@ PROPERTY p_bStaStandstill : BOOL
 Property that returns LREAL with the actual speed of the motor
 
 ```st
-PROPERTY p_fStaActSpeed : LREAL //Actual speed of the motor
+PROPERTY p_fStaActSpeed : LREAL
 ```
 
 **Access:** Read

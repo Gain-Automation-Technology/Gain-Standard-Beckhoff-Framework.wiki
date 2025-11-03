@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/PackML/_DUTs/ITF_PackML_Child.TcIO](GBL/POUs/5_Auxiliary/PackML/_DUTs/ITF_PackML_Child.TcIO)
+Source: [GBL/POUs/5_Auxiliary/PackML/_DUTs/ITF_PackML_Child.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/PackML/_DUTs/ITF_PackML_Child.TcIO)
 
 ## Contents
 

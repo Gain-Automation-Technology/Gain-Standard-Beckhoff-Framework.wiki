@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Alarms/ITF_CM_MotorDol_Alarms.TcIO](GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Alarms/ITF_CM_MotorDol_Alarms.TcIO)
+Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Alarms/ITF_CM_MotorDol_Alarms.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Alarms/ITF_CM_MotorDol_Alarms.TcIO)
 
 ## Contents
 
@@ -33,7 +33,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_itfAlmFeedbackFwd</strong></summary>
+<summary><strong>[p_itfAlmFeedbackFwd](ITF_AlarmHandler-%28ITF%29-GBL)</strong></summary>
 
 Get/Set alarm interface
 
@@ -46,7 +46,7 @@ PROPERTY p_itfAlmFeedbackFwd : ITF_AlarmHandler
 </details>
 
 <details>
-<summary><strong>p_itfAlmFeedbackRev</strong></summary>
+<summary><strong>[p_itfAlmFeedbackRev](ITF_AlarmHandler-%28ITF%29-GBL)</strong></summary>
 
 Get/Set alarm interface
 
@@ -59,7 +59,7 @@ PROPERTY p_itfAlmFeedbackRev : ITF_AlarmHandler
 </details>
 
 <details>
-<summary><strong>p_itfAlmThermal</strong></summary>
+<summary><strong>[p_itfAlmThermal](ITF_AlarmHandler-%28ITF%29-GBL)</strong></summary>
 
 Get/Set alarm interface
 

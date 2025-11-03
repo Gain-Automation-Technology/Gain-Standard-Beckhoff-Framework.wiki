@@ -45,7 +45,7 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_itfDtReference | Property | ITF_DigitalInput | FB_CM_ServoEL72xx_Hardware | Get/Set hardware interface |
+| [p_itfDtReference](ITF_DigitalInput-%28ITF%29-GBL) | Property | ITF_DigitalInput | FB_CM_ServoEL72xx_Hardware | Get/Set hardware interface |
 | p_nDriveDiagCode | Property | UDINT | FB_CM_ServoEL72xx_Hardware | Get the drive diagnose from the hardware |
 | p_nSetTorque | Property | INT | FB_CM_ServoEL72xx_Hardware | Get the actual torque the hardware |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |

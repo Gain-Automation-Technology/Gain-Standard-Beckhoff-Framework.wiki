@@ -67,8 +67,8 @@ classDiagram
 | m_Main | Method |  | FB_UN_Base | Main method of the FB |
 | p_bStaEnable | Property | BOOL | FB_UN_Base |  |
 | p_bStaSimulation_On | Property | BOOL | FB_UN_Base |  |
-| p_itfAlarmCollector | Property | ITF_AlarmCollector | FB_UN_Base | Property to get Alarm Collector status |
-| p_rstStaPackML | Property | REFERENCE TO ST_PackML_Status | FB_UN_Base |  |
+| [p_itfAlarmCollector](ITF_AlarmCollector-%28ITF%29-GBL) | Property | ITF_AlarmCollector | FB_UN_Base | Property to get Alarm Collector status |
+| [p_rstStaPackML](ST_PackML_Status-%28DUT%29-GBL) | Property | REFERENCE TO ST_PackML_Status | FB_UN_Base |  |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships
@@ -83,9 +83,9 @@ classDiagram
 | `i_bReqEnable` | `BOOL` | `` |  |
 | `i_bReqReset` | `BOOL` | `` | Reset command, for example, from the FB_AlarmManager |
 | `i_bReqSimulationOn` | `BOOL` | `FALSE` | Request simulation, no hardware used/needed |
-| `i_itfAlarmManager` | `ITF_AlarmCollector` | `` | Interface of the alarm list manager |
+| `i_itfAlarmManager` | [ITF_AlarmCollector](ITF_AlarmCollector-%28ITF%29-GBL) | `` | Interface of the alarm list manager |
 | `i_stPackML_Command` | [ST_PackML_Command](ST_PackML_Command-%28DUT%29-GBL) | `` |  |
-| `i_itfPackML_StatusManager` | `ITF_PackML_StatusManager` | `` |  |
+| `i_itfPackML_StatusManager` | [ITF_PackML_StatusManager](ITF_PackML_StatusManager-%28ITF%29-GBL) | `` |  |
 
 ## Outputs
 

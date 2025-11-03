@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Hardware/ITF_CM_MotorDol_Hardware.TcIO](GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Hardware/ITF_CM_MotorDol_Hardware.TcIO)
+Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Hardware/ITF_CM_MotorDol_Hardware.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Hardware/ITF_CM_MotorDol_Hardware.TcIO)
 
 ## Contents
 
@@ -36,7 +36,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_itfFbForward</strong></summary>
+<summary><strong>[p_itfFbForward](ITF_DigitalInput-%28ITF%29-GBL)</strong></summary>
 
 Get/Set hardware interface
 
@@ -49,7 +49,7 @@ PROPERTY p_itfFbForward : ITF_DigitalInput
 </details>
 
 <details>
-<summary><strong>p_itfFbReverse</strong></summary>
+<summary><strong>[p_itfFbReverse](ITF_DigitalInput-%28ITF%29-GBL)</strong></summary>
 
 Get/Set hardware interface
 
@@ -62,7 +62,7 @@ PROPERTY p_itfFbReverse : ITF_DigitalInput
 </details>
 
 <details>
-<summary><strong>p_itfForward</strong></summary>
+<summary><strong>[p_itfForward](ITF_DigitalOutput-%28ITF%29-GBL)</strong></summary>
 
 Get/Set hardware interface
 
@@ -75,7 +75,7 @@ PROPERTY p_itfForward : ITF_DigitalOutput
 </details>
 
 <details>
-<summary><strong>p_itfReverse</strong></summary>
+<summary><strong>[p_itfReverse](ITF_DigitalOutput-%28ITF%29-GBL)</strong></summary>
 
 Get/Set hardware interface
 
@@ -88,7 +88,7 @@ PROPERTY p_itfReverse : ITF_DigitalOutput
 </details>
 
 <details>
-<summary><strong>p_itfStart</strong></summary>
+<summary><strong>[p_itfStart](ITF_DigitalOutput-%28ITF%29-GBL)</strong></summary>
 
 Get/Set hardware interface
 
@@ -101,7 +101,7 @@ PROPERTY p_itfStart : ITF_DigitalOutput
 </details>
 
 <details>
-<summary><strong>p_itfThThermOk</strong></summary>
+<summary><strong>[p_itfThThermOk](ITF_DigitalInput-%28ITF%29-GBL)</strong></summary>
 
 Get/Set hardware interface
 

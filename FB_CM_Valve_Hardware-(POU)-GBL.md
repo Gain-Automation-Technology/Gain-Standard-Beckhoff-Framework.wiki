@@ -49,10 +49,10 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_ItfFbOff | Property | ITF_DigitalInput | FB_CM_Valve_Hardware | Get/Set hardware interface |
-| p_ItfFbOn | Property | ITF_DigitalInput | FB_CM_Valve_Hardware | Get/Set hardware interface |
-| p_itfVvOff | Property | ITF_DigitalOutput | FB_CM_Valve_Hardware | Get/Set hardware interface |
-| p_itfVvOn | Property | ITF_DigitalOutput | FB_CM_Valve_Hardware | Get/Set hardware interface |
+| [p_ItfFbOff](ITF_DigitalInput-%28ITF%29-GBL) | Property | ITF_DigitalInput | FB_CM_Valve_Hardware | Get/Set hardware interface |
+| [p_ItfFbOn](ITF_DigitalInput-%28ITF%29-GBL) | Property | ITF_DigitalInput | FB_CM_Valve_Hardware | Get/Set hardware interface |
+| [p_itfVvOff](ITF_DigitalOutput-%28ITF%29-GBL) | Property | ITF_DigitalOutput | FB_CM_Valve_Hardware | Get/Set hardware interface |
+| [p_itfVvOn](ITF_DigitalOutput-%28ITF%29-GBL) | Property | ITF_DigitalOutput | FB_CM_Valve_Hardware | Get/Set hardware interface |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships

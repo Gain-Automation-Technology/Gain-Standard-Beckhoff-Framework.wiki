@@ -116,8 +116,8 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `iq_astDiagSlaveInfo` | `ARRAY[0..3] OF ST_ECAT_SlaveStateInfo` | `` |  |
-| `iq_astDiagSlaveInfoScanned` | `ARRAY[0..3] OF ST_ECAT_SlaveStateInfoScanned` | `` |  |
-| `iq_arrExcludedSlaveAddresses` | `ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_ExcludeSlaveAlarm` | `` | -- Alarm Excluded Slave Addresses |
+| `iq_astDiagSlaveInfo` | [ARRAY[0..3] OF ST_ECAT_SlaveStateInfo](ST_ECAT_SlaveStateInfo-%28DUT%29-GBL) | `` |  |
+| `iq_astDiagSlaveInfoScanned` | [ARRAY[0..3] OF ST_ECAT_SlaveStateInfoScanned](ST_ECAT_SlaveStateInfoScanned-%28DUT%29-GBL) | `` |  |
+| `iq_arrExcludedSlaveAddresses` | [ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_ExcludeSlaveAlarm](ST_ECAT_ExcludeSlaveAlarm-%28DUT%29-GBL) | `` | -- Alarm Excluded Slave Addresses |
 
 

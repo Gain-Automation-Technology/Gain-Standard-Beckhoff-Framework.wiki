@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/1_Management_Layer/MachineControlsManagement/_Config/ITF_MachineControlsManager_Config.TcIO](GBL/POUs/1_Management_Layer/MachineControlsManagement/_Config/ITF_MachineControlsManager_Config.TcIO)
+Source: [GBL/POUs/1_Management_Layer/MachineControlsManagement/_Config/ITF_MachineControlsManager_Config.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/1_Management_Layer/MachineControlsManagement/_Config/ITF_MachineControlsManager_Config.TcIO)
 
 ## Contents
 
@@ -36,7 +36,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_aItfDiBtnStart</strong></summary>
+<summary><strong>[p_aItfDiBtnStart](ITF_DigitalInput_Config-%28ITF%29-GBL)</strong></summary>
 
 ```st
 PROPERTY p_aItfDiBtnStart : ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStartButtons] OF ITF_DigitalInput_Config
@@ -47,7 +47,7 @@ PROPERTY p_aItfDiBtnStart : ARRAY[1..Param_Machine.c_nMachineControlsManager_NrO
 </details>
 
 <details>
-<summary><strong>p_aItfDiBtnStop</strong></summary>
+<summary><strong>[p_aItfDiBtnStop](ITF_DigitalInput_Config-%28ITF%29-GBL)</strong></summary>
 
 ```st
 PROPERTY p_aItfDiBtnStop : ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStopButtons] OF ITF_DigitalInput_Config
@@ -58,7 +58,7 @@ PROPERTY p_aItfDiBtnStop : ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOf
 </details>
 
 <details>
-<summary><strong>p_itfDoStartButtonLight</strong></summary>
+<summary><strong>[p_itfDoStartButtonLight](ITF_DigitalOutput_Config-%28ITF%29-GBL)</strong></summary>
 
 Get/Set configuration
 
@@ -71,7 +71,7 @@ PROPERTY p_itfDoStartButtonLight : ITF_DigitalOutput_Config
 </details>
 
 <details>
-<summary><strong>p_itfDoStopButtonLight</strong></summary>
+<summary><strong>[p_itfDoStopButtonLight](ITF_DigitalOutput_Config-%28ITF%29-GBL)</strong></summary>
 
 Get/Set configuration
 
@@ -84,7 +84,7 @@ PROPERTY p_itfDoStopButtonLight : ITF_DigitalOutput_Config
 </details>
 
 <details>
-<summary><strong>p_itfStackLight</strong></summary>
+<summary><strong>[p_itfStackLight](ITF_StackLight_Config-%28ITF%29-GBL)</strong></summary>
 
 Get/Set configuration
 

@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/_DUTs/ITF_CM_MotorVFD_Lenze_i5xx_Config.TcIO](GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/_DUTs/ITF_CM_MotorVFD_Lenze_i5xx_Config.TcIO)
+Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/_DUTs/ITF_CM_MotorVFD_Lenze_i5xx_Config.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/_DUTs/ITF_CM_MotorVFD_Lenze_i5xx_Config.TcIO)
 
 ## Contents
 
@@ -84,7 +84,7 @@ PROPERTY p_fCfgvelocityScaling_RpmMin : LREAL
 </details>
 
 <details>
-<summary><strong>p_rastCfgDriveParameters</strong></summary>
+<summary><strong>[p_rastCfgDriveParameters](ST_CM_MotorVFD_Lenze_i5xx_CoE_ServiceDataObject-%28DUT%29-GBL)</strong></summary>
 
 ```st
 PROPERTY p_rastCfgDriveParameters : REFERENCE TO ARRAY[0..Param_Machine.c_nCmMotorVfdLenzeI5xx_NrOfDriveParams - 1] OF ST_CM_MotorVFD_Lenze_i5xx_CoE_ServiceDataObject
@@ -95,7 +95,7 @@ PROPERTY p_rastCfgDriveParameters : REFERENCE TO ARRAY[0..Param_Machine.c_nCmMot
 </details>
 
 <details>
-<summary><strong>p_rastCfgMotorParameter</strong></summary>
+<summary><strong>[p_rastCfgMotorParameter](ST_CM_MotorVFD_Lenze_i5xx_Parameter-%28DUT%29-GBL)</strong></summary>
 
 ```st
 PROPERTY p_rastCfgMotorParameter : REFERENCE TO ARRAY[0..Param_Machine.c_nCmMotorVfdLenzeI5xx_NrOfMotorParams - 1] OF ST_CM_MotorVFD_Lenze_i5xx_Parameter

@@ -53,14 +53,14 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_itfAlmAxis | Property | ITF_AlarmHandler | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
-| p_itfAlmNotReady | Property | ITF_AlarmHandler | FB_CM_Servo_Base_Alarms | Get/Set alarm interface |
-| p_itfAlmNotRef | Property | ITF_AlarmHandler | FB_CM_ServoStepper_Alarms | Get/Set alarm interface |
-| p_itfAlmRefRunning | Property | ITF_AlarmHandler | FB_CM_ServoStepper_Alarms | Get/Set alarm interface |
-| p_itfAlmRefToLong | Property | ITF_AlarmHandler | FB_CM_ServoStepper_Alarms | Get/Set alarm interface |
-| p_itfAlmServoCommand | Property | ITF_AlarmHandler | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
-| p_itfAlmServoDrive | Property | ITF_AlarmHandler | FB_CM_ServoStepper_Alarms | Get/Set alarm interface |
-| p_itfAlmWriteEncoderOffset | Property | ITF_AlarmHandler | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
+| [p_itfAlmAxis](ITF_AlarmHandler-%28ITF%29-GBL) | Property | ITF_AlarmHandler | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
+| [p_itfAlmNotReady](ITF_AlarmHandler-%28ITF%29-GBL) | Property | ITF_AlarmHandler | FB_CM_Servo_Base_Alarms | Get/Set alarm interface |
+| [p_itfAlmNotRef](ITF_AlarmHandler-%28ITF%29-GBL) | Property | ITF_AlarmHandler | FB_CM_ServoStepper_Alarms | Get/Set alarm interface |
+| [p_itfAlmRefRunning](ITF_AlarmHandler-%28ITF%29-GBL) | Property | ITF_AlarmHandler | FB_CM_ServoStepper_Alarms | Get/Set alarm interface |
+| [p_itfAlmRefToLong](ITF_AlarmHandler-%28ITF%29-GBL) | Property | ITF_AlarmHandler | FB_CM_ServoStepper_Alarms | Get/Set alarm interface |
+| [p_itfAlmServoCommand](ITF_AlarmHandler-%28ITF%29-GBL) | Property | ITF_AlarmHandler | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
+| [p_itfAlmServoDrive](ITF_AlarmHandler-%28ITF%29-GBL) | Property | ITF_AlarmHandler | FB_CM_ServoStepper_Alarms | Get/Set alarm interface |
+| [p_itfAlmWriteEncoderOffset](ITF_AlarmHandler-%28ITF%29-GBL) | Property | ITF_AlarmHandler | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships

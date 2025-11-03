@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motion/CM_Servo_Base/_Config/ITF_CM_Servo_Base_Config.TcIO](GBL/POUs/4_Control_Modules/Motion/CM_Servo_Base/_Config/ITF_CM_Servo_Base_Config.TcIO)
+Source: [GBL/POUs/4_Control_Modules/Motion/CM_Servo_Base/_Config/ITF_CM_Servo_Base_Config.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_Servo_Base/_Config/ITF_CM_Servo_Base_Config.TcIO)
 
 ## Contents
 
@@ -59,7 +59,7 @@ PROPERTY p_bEnableManualReverse : BOOL
 </details>
 
 <details>
-<summary><strong>p_itfAlmNotReady</strong></summary>
+<summary><strong>[p_itfAlmNotReady](ITF_AlarmHandler_Config-%28ITF%29-GBL)</strong></summary>
 
 Get/Set configuration
 

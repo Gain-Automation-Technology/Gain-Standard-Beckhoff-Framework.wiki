@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/StackLight/_Config/ITF_StackLight_Config.TcIO](GBL/POUs/5_Auxiliary/StackLight/_Config/ITF_StackLight_Config.TcIO)
+Source: [GBL/POUs/5_Auxiliary/StackLight/_Config/ITF_StackLight_Config.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/StackLight/_Config/ITF_StackLight_Config.TcIO)
 
 ## Contents
 
@@ -37,7 +37,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_itfDoHorn</strong></summary>
+<summary><strong>[p_itfDoHorn](ITF_DigitalOutput_Config-%28ITF%29-GBL)</strong></summary>
 
 Get/Set configuration
 
@@ -50,7 +50,7 @@ PROPERTY p_itfDoHorn : ITF_DigitalOutput_Config
 </details>
 
 <details>
-<summary><strong>p_itfDoStackLight_Blue</strong></summary>
+<summary><strong>[p_itfDoStackLight_Blue](ITF_DigitalOutput_Config-%28ITF%29-GBL)</strong></summary>
 
 Get/Set configuration
 
@@ -63,7 +63,7 @@ PROPERTY p_itfDoStackLight_Blue : ITF_DigitalOutput_Config
 </details>
 
 <details>
-<summary><strong>p_itfDoStackLight_Green</strong></summary>
+<summary><strong>[p_itfDoStackLight_Green](ITF_DigitalOutput_Config-%28ITF%29-GBL)</strong></summary>
 
 Get/Set configuration
 
@@ -76,7 +76,7 @@ PROPERTY p_itfDoStackLight_Green : ITF_DigitalOutput_Config
 </details>
 
 <details>
-<summary><strong>p_itfDoStackLight_Orange</strong></summary>
+<summary><strong>[p_itfDoStackLight_Orange](ITF_DigitalOutput_Config-%28ITF%29-GBL)</strong></summary>
 
 Get/Set configuration
 
@@ -89,7 +89,7 @@ PROPERTY p_itfDoStackLight_Orange : ITF_DigitalOutput_Config
 </details>
 
 <details>
-<summary><strong>p_itfDoStackLight_Red</strong></summary>
+<summary><strong>[p_itfDoStackLight_Red](ITF_DigitalOutput_Config-%28ITF%29-GBL)</strong></summary>
 
 Get/Set configuration
 
@@ -102,7 +102,7 @@ PROPERTY p_itfDoStackLight_Red : ITF_DigitalOutput_Config
 </details>
 
 <details>
-<summary><strong>p_itfDoStackLight_White</strong></summary>
+<summary><strong>[p_itfDoStackLight_White](ITF_DigitalOutput_Config-%28ITF%29-GBL)</strong></summary>
 
 Get/Set configuration
 

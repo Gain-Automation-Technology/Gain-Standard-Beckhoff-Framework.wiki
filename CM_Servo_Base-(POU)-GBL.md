@@ -138,8 +138,8 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
-| m_AddAddOn | Method | ITF_CM_ServoAddOn | CM_Encoder_Base | Add AddOn (I_CM_ServoAddOn) |
-| m_AddHmi | Method | ITF_Hmi_Base | FB_CM_Base | Method to add HMI. Returns TRUE if HMI is added. |
+| [m_AddAddOn](ITF_CM_ServoAddOn-%28ITF%29-GBL) | Method | ITF_CM_ServoAddOn | CM_Encoder_Base | Add AddOn (I_CM_ServoAddOn) |
+| [m_AddHmi](ITF_Hmi_Base-%28ITF%29-GBL) | Method | ITF_Hmi_Base | FB_CM_Base | Method to add HMI. Returns TRUE if HMI is added. |
 | m_CalculateBiasOffset | Method | LREAL | CM_Encoder_Base | Calibrate the axis  Returns TRUE when calculation is ready. |
 | m_EmrStop | Method |  | CM_Servo_Base | Emergency Stop, stop the axis. Uses the Beckhoff library function MC_Stop Returns TRUE if axis is stopped. |
 | m_FastTask | Method |  | CM_Servo_Base | Call all the fast task function blocks inside this method. Returns TRUE when METHOD is called |
@@ -192,7 +192,7 @@ classDiagram
 | p_fStaSetJerk | Property | LREAL | CM_Servo_Base | Get commanded position |
 | p_fStaSetPos | Property | LREAL | CM_Servo_Base | Get commanded position |
 | p_fStaSetVelo | Property | LREAL | CM_Servo_Base | Get the commanded speed |
-| p_itfAlarmCollector | Property | ITF_AlarmCollector | FB_CM_Base | Status of the Alarm Collector |
+| [p_itfAlarmCollector](ITF_AlarmCollector-%28ITF%29-GBL) | Property | ITF_AlarmCollector | FB_CM_Base | Status of the Alarm Collector |
 | p_nModuloSetTurns | Property | DINT | CM_Servo_Base | Get commanded turns modulo |
 | p_nStaModuloActTurns | Property | DINT | CM_Encoder_Base | Get turns modulo |
 | p_nStaNCErrorCode | Property | UDINT | CM_Encoder_Base | Get s_nNCError |
@@ -498,7 +498,7 @@ Returns TRUE if axis has stopped.
 Update the axis state.
 </details>
 <details>
-<summary><strong>m_AddAddOn <em>(inherited from CM_Encoder_Base)</em></strong> → ITF_CM_ServoAddOn</summary>
+<summary><strong>[m_AddAddOn](ITF_CM_ServoAddOn-%28ITF%29-GBL) <em>(inherited from CM_Encoder_Base)</em></strong> → ITF_CM_ServoAddOn</summary>
 
 Add AddOn (I_CM_ServoAddOn)
 #### Parameters
@@ -647,7 +647,7 @@ Returns TRUE if servo is referenced AND ready to move.
 **BOOL**
 </details>
 <details>
-<summary><strong>m_AddHmi <em>(inherited from FB_CM_Base)</em></strong> → ITF_Hmi_Base</summary>
+<summary><strong>[m_AddHmi](ITF_Hmi_Base-%28ITF%29-GBL) <em>(inherited from FB_CM_Base)</em></strong> → ITF_Hmi_Base</summary>
 
 Method to add HMI.
 Returns TRUE if HMI is added.

@@ -96,8 +96,8 @@ classDiagram
 | p_bStaRunAtVelocity | Property | BOOL | CM_MotorVFD_Base | Property that returns BOOL whether the motor runs at commanded velocity |
 | p_bStaStandstill | Property | BOOL | CM_MotorVFD_Base | Get a BOOLEAN indicating whether the motor is in standstill or not |
 | p_fStaActSpeed | Property | LREAL | CM_MotorVFD_Base | Property that returns LREAL with the actual speed of the motor |
-| p_itfConfig | Property | ITF_CM_MotorVFD_Lenze_i5xx_Config | CM_MotorVFD_Lenze_i5xx | Gets the interface to the configuration |
-| p_itfStatistics | Property | ITF_CM_MotorVFD_Lenze_i5xx_Statistics | CM_MotorVFD_Lenze_i5xx | Gets the interface to the Statistics |
+| [p_itfConfig](ITF_CM_MotorVFD_Lenze_i5xx_Config-%28ITF%29-GBL) | Property | ITF_CM_MotorVFD_Lenze_i5xx_Config | CM_MotorVFD_Lenze_i5xx | Gets the interface to the configuration |
+| [p_itfStatistics](ITF_CM_MotorVFD_Lenze_i5xx_Statistics-%28ITF%29-GBL) | Property | ITF_CM_MotorVFD_Lenze_i5xx_Statistics | CM_MotorVFD_Lenze_i5xx | Gets the interface to the Statistics |
 
 ## Relationships
 

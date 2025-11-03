@@ -121,8 +121,8 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
-| m_AddAddOn | Method | ITF_CM_ServoAddOn | CM_Encoder_Base | Add AddOn (I_CM_ServoAddOn) |
-| m_AddHmi | Method | ITF_Hmi_Base | FB_CM_Base | Method to add HMI. Returns TRUE if HMI is added. |
+| [m_AddAddOn](ITF_CM_ServoAddOn-%28ITF%29-GBL) | Method | ITF_CM_ServoAddOn | CM_Encoder_Base | Add AddOn (I_CM_ServoAddOn) |
+| [m_AddHmi](ITF_Hmi_Base-%28ITF%29-GBL) | Method | ITF_Hmi_Base | FB_CM_Base | Method to add HMI. Returns TRUE if HMI is added. |
 | m_BrakeLock | Method |  | CM_ServoAX5000 | Locks the brake of the servo. |
 | m_BrakeUnLock | Method |  | CM_ServoAX5000 | Unlocks the brake of the servo. |
 | m_CalculateBiasOffset | Method | LREAL | CM_Encoder_Base | Calibrate the axis  Returns TRUE when calculation is ready. |
@@ -181,12 +181,12 @@ classDiagram
 | p_fStaSetJerk | Property | LREAL | CM_Servo_Base | Get commanded position |
 | p_fStaSetPos | Property | LREAL | CM_Servo_Base | Get commanded position |
 | p_fStaSetVelo | Property | LREAL | CM_Servo_Base | Get the commanded speed |
-| p_itfAlarmCollector | Property | ITF_AlarmCollector | FB_CM_Base | Status of the Alarm Collector |
-| p_itfAlarms | Property | ITF_CM_ServoAX5000_Alarms | CM_ServoAX5000 | Gets the interface to the alarms |
-| p_itfConfig | Property | ITF_CM_ServoAX5000_Config | CM_ServoAX5000 | Gets the interface to the configuration |
-| p_itfHardware | Property | ITF_CM_ServoAX5000_Hardware | CM_ServoAX5000 | Gets the interface to the hardware |
-| p_itfStaReferenceSensor | Property | ITF_DigitalInput | CM_ServoAX5000 | Get the interface of the reference sensor. |
-| p_itfStatistics | Property | ITF_CM_Base_Statistics | CM_ServoAX5000 | Gets the interface to the Statistics |
+| [p_itfAlarmCollector](ITF_AlarmCollector-%28ITF%29-GBL) | Property | ITF_AlarmCollector | FB_CM_Base | Status of the Alarm Collector |
+| [p_itfAlarms](ITF_CM_ServoAX5000_Alarms-%28ITF%29-GBL) | Property | ITF_CM_ServoAX5000_Alarms | CM_ServoAX5000 | Gets the interface to the alarms |
+| [p_itfConfig](ITF_CM_ServoAX5000_Config-%28ITF%29-GBL) | Property | ITF_CM_ServoAX5000_Config | CM_ServoAX5000 | Gets the interface to the configuration |
+| [p_itfHardware](ITF_CM_ServoAX5000_Hardware-%28ITF%29-GBL) | Property | ITF_CM_ServoAX5000_Hardware | CM_ServoAX5000 | Gets the interface to the hardware |
+| [p_itfStaReferenceSensor](ITF_DigitalInput-%28ITF%29-GBL) | Property | ITF_DigitalInput | CM_ServoAX5000 | Get the interface of the reference sensor. |
+| [p_itfStatistics](ITF_CM_Base_Statistics-%28ITF%29-GBL) | Property | ITF_CM_Base_Statistics | CM_ServoAX5000 | Gets the interface to the Statistics |
 | p_nModuloSetTurns | Property | DINT | CM_Servo_Base | Get commanded turns modulo |
 | p_nStaDriveErrorCode | Property | UDINT | CM_ServoAX5000 | Get s_nDriveError |
 | p_nStaModuloActTurns | Property | DINT | CM_Encoder_Base | Get turns modulo |
@@ -523,7 +523,7 @@ Update the axis state.
 **TON**
 </details>
 <details>
-<summary><strong>m_AddAddOn <em>(inherited from CM_Encoder_Base)</em></strong> → ITF_CM_ServoAddOn</summary>
+<summary><strong>[m_AddAddOn](ITF_CM_ServoAddOn-%28ITF%29-GBL) <em>(inherited from CM_Encoder_Base)</em></strong> → ITF_CM_ServoAddOn</summary>
 
 Add AddOn (I_CM_ServoAddOn)
 #### Parameters
@@ -672,7 +672,7 @@ Returns TRUE if servo is referenced AND ready to move.
 **BOOL**
 </details>
 <details>
-<summary><strong>m_AddHmi <em>(inherited from FB_CM_Base)</em></strong> → ITF_Hmi_Base</summary>
+<summary><strong>[m_AddHmi](ITF_Hmi_Base-%28ITF%29-GBL) <em>(inherited from FB_CM_Base)</em></strong> → ITF_Hmi_Base</summary>
 
 Method to add HMI.
 Returns TRUE if HMI is added.

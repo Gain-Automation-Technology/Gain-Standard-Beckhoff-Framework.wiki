@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/IO/Light/_Config/ITF_Light_Config.TcIO](GBL/POUs/5_Auxiliary/IO/Light/_Config/ITF_Light_Config.TcIO)
+Source: [GBL/POUs/5_Auxiliary/IO/Light/_Config/ITF_Light_Config.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/IO/Light/_Config/ITF_Light_Config.TcIO)
 
 ## Contents
 
@@ -33,7 +33,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_itfLight</strong></summary>
+<summary><strong>[p_itfLight](ITF_DigitalOutput_Config-%28ITF%29-GBL)</strong></summary>
 
 Get/Set configuration
 

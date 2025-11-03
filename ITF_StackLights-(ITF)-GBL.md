@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/StackLight/_DUTs/ITF_StackLights.TcIO](GBL/POUs/5_Auxiliary/StackLight/_DUTs/ITF_StackLights.TcIO)
+Source: [GBL/POUs/5_Auxiliary/StackLight/_DUTs/ITF_StackLights.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/StackLight/_DUTs/ITF_StackLights.TcIO)
 
 ## Contents
 
@@ -31,7 +31,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_itfConfig</strong></summary>
+<summary><strong>[p_itfConfig](ITF_StackLight_Config-%28ITF%29-GBL)</strong></summary>
 
 Gets the interface to the configuration
 

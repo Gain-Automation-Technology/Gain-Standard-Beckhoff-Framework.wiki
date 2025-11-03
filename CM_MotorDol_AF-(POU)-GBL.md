@@ -76,7 +76,7 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
-| m_AddHmi | Method | ITF_Hmi_Base | FB_CM_Base | Method to add HMI. Returns TRUE if HMI is added. |
+| [m_AddHmi](ITF_Hmi_Base-%28ITF%29-GBL) | Method | ITF_Hmi_Base | FB_CM_Base | Method to add HMI. Returns TRUE if HMI is added. |
 | m_Main | Method |  | CM_MotorDol_AF | Main method of the Control Module |
 | m_MoveToPosition | Method |  | CM_MotorDol_AF | Move the motor to a specific position  Returns TRUE if motor is in requested position |
 | m_SetPosition | Method |  | CM_MotorDol_AF | Set the actual position of the motor. Formula: fOffset = Actual hardware position - i_fActPosition  Returns TRUE if offset is written to the configuration struct. |
@@ -92,12 +92,12 @@ classDiagram
 | p_bStaStandstill | Property | BOOL | CM_MotorDol_Base | Get a BOOLEAN indicating whether the motor is in standstill or not |
 | [p_eAlarmState](E_Alarm_Severity-%28DUT%29-GBL) | Property | E_Alarm_Severity | FB_CM_Base | Highest active alarm state |
 | p_fStaPosition | Property | LREAL | CM_MotorDol_AF | Property that returns LREAL with the position of the motor |
-| p_itfAlarmCollector | Property | ITF_AlarmCollector | FB_CM_Base | Status of the Alarm Collector |
-| p_itfAlarms | Property | ITF_CM_MotorDol_Alarms | CM_MotorDol | Gets the interface to the alarms |
-| p_itfConfig | Property | ITF_CM_MotorDol_Config | CM_MotorDol | Gets the interface to the configuration |
-| p_itfHardware | Property | ITF_CM_MotorDol_Hardware | CM_MotorDol | Gets the interface to the hardware |
-| p_itfStatistics | Property | ITF_CM_MotorDol_Base_Statistics | CM_MotorDol | Gets the interface to the Statistics |
-| p_rstConfigAF | Property | REFERENCE TO ST_CM_MotorDol_AF_Config | CM_MotorDol_AF | Property that returns reference to the motors configuration (ST_CM_MotorDol_AF_Config) |
+| [p_itfAlarmCollector](ITF_AlarmCollector-%28ITF%29-GBL) | Property | ITF_AlarmCollector | FB_CM_Base | Status of the Alarm Collector |
+| [p_itfAlarms](ITF_CM_MotorDol_Alarms-%28ITF%29-GBL) | Property | ITF_CM_MotorDol_Alarms | CM_MotorDol | Gets the interface to the alarms |
+| [p_itfConfig](ITF_CM_MotorDol_Config-%28ITF%29-GBL) | Property | ITF_CM_MotorDol_Config | CM_MotorDol | Gets the interface to the configuration |
+| [p_itfHardware](ITF_CM_MotorDol_Hardware-%28ITF%29-GBL) | Property | ITF_CM_MotorDol_Hardware | CM_MotorDol | Gets the interface to the hardware |
+| [p_itfStatistics](ITF_CM_MotorDol_Base_Statistics-%28ITF%29-GBL) | Property | ITF_CM_MotorDol_Base_Statistics | CM_MotorDol | Gets the interface to the Statistics |
+| [p_rstConfigAF](ST_CM_MotorDol_AF_Config-%28DUT%29-GBL) | Property | REFERENCE TO ST_CM_MotorDol_AF_Config | CM_MotorDol_AF | Property that returns reference to the motors configuration (ST_CM_MotorDol_AF_Config) |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships
@@ -169,7 +169,7 @@ Start moving the motor in reverse
 Returns TRUE if motor is running in reverse
 </details>
 <details>
-<summary><strong>m_AddHmi <em>(inherited from FB_CM_Base)</em></strong> → ITF_Hmi_Base</summary>
+<summary><strong>[m_AddHmi](ITF_Hmi_Base-%28ITF%29-GBL) <em>(inherited from FB_CM_Base)</em></strong> → ITF_Hmi_Base</summary>
 
 Method to add HMI.
 Returns TRUE if HMI is added.

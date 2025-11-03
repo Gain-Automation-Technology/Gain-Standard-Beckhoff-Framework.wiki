@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_AnalogPositionFeedback/_DUTs/ITF_CM_MotorDol_AF.TcIO](GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_AnalogPositionFeedback/_DUTs/ITF_CM_MotorDol_AF.TcIO)
+Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_AnalogPositionFeedback/_DUTs/ITF_CM_MotorDol_AF.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_AnalogPositionFeedback/_DUTs/ITF_CM_MotorDol_AF.TcIO)
 
 ## Contents
 
@@ -94,7 +94,7 @@ PROPERTY p_fStaPosition : LREAL
 </details>
 
 <details>
-<summary><strong>p_rstConfigAF</strong></summary>
+<summary><strong>[p_rstConfigAF](ST_CM_MotorDol_AF_Config-%28DUT%29-GBL)</strong></summary>
 
 Property that returns reference to the motors configuration (ST_CM_MotorDol_AF_Config)
 

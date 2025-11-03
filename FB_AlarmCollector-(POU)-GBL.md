@@ -77,7 +77,7 @@ classDiagram
 | p_bStaRaised | Property | BOOL | FB_AlarmCollector | An alarm is raised |
 | [p_eAlarmState](E_Alarm_Severity-%28DUT%29-GBL) | Property | E_Alarm_Severity | FB_AlarmCollector | Highest active alarm state |
 | p_nStaNrOfAlarmHandlers | Property | UINT | FB_AlarmCollector | Actual number of assigned alarm handlers to the list of alarm handlers |
-| p_raitfAlarmHandlers | Property | REFERENCE TO ARRAY[1..Param_Alarms.c_nMaxHandlersPerCollector] OF ITF_AlarmHandler | FB_AlarmCollector | Reference to list of interfaces of alarm handlers |
+| [p_raitfAlarmHandlers](ITF_AlarmHandler-%28ITF%29-GBL) | Property | REFERENCE TO ARRAY[1..Param_Alarms.c_nMaxHandlersPerCollector] OF ITF_AlarmHandler | FB_AlarmCollector | Reference to list of interfaces of alarm handlers |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
 | p_stCfgEventEntry | Property | TcEventEntry | FB_AlarmCollector | Optional. Event entry |
 
@@ -92,7 +92,7 @@ classDiagram
 | ---- | ---- | ---- | ----------- |
 | `i_bReqEnable` | `BOOL` | `TRUE` | Enable (1 = enabled) |
 | `i_bReqReset` | `BOOL` | `` | Reset message (1 = reset) |
-| `i_itfAlarmCollector_Parent` | `ITF_AlarmCollector` | `` | Interface to parent alarm collector |
+| `i_itfAlarmCollector_Parent` | [ITF_AlarmCollector](ITF_AlarmCollector-%28ITF%29-GBL) | `` | Interface to parent alarm collector |
 
 ## Outputs
 

@@ -64,7 +64,7 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_StackLights | Main method of the FB |
-| p_itfConfig | Property | ITF_StackLight_Config | FB_StackLights | Gets the interface to the configuration |
+| [p_itfConfig](ITF_StackLight_Config-%28ITF%29-GBL) | Property | ITF_StackLight_Config | FB_StackLights | Gets the interface to the configuration |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships

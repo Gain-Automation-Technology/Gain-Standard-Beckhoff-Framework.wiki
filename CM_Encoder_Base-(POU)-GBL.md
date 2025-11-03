@@ -94,7 +94,7 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_AddAddOn | Method |  | CM_Encoder_Base | Add AddOn (I_CM_ServoAddOn) |
-| m_AddHmi | Method | ITF_Hmi_Base | FB_CM_Base | Method to add HMI. Returns TRUE if HMI is added. |
+| [m_AddHmi](ITF_Hmi_Base-%28ITF%29-GBL) | Method | ITF_Hmi_Base | FB_CM_Base | Method to add HMI. Returns TRUE if HMI is added. |
 | m_CalculateBiasOffset | Method |  | CM_Encoder_Base | Calibrate the axis  Returns TRUE when calculation is ready. |
 | m_FastTask | Method |  | CM_Encoder_Base | Call all the fast task function blocks inside this method.  Returns TRUE when method is called |
 | m_Main | Method |  | CM_Encoder_Base | Main method of the Control Module |
@@ -119,7 +119,7 @@ classDiagram
 | p_fStaActSpeed | Property | LREAL | CM_Encoder_Base | Get actual velocity |
 | p_fStaActTorque | Property | LREAL | CM_Encoder_Base | Get fActualTorque |
 | p_fStaModuloActPos | Property | LREAL | CM_Encoder_Base | Get actual position modulo |
-| p_itfAlarmCollector | Property | ITF_AlarmCollector | FB_CM_Base | Status of the Alarm Collector |
+| [p_itfAlarmCollector](ITF_AlarmCollector-%28ITF%29-GBL) | Property | ITF_AlarmCollector | FB_CM_Base | Status of the Alarm Collector |
 | p_nStaModuloActTurns | Property | DINT | CM_Encoder_Base | Get turns modulo |
 | p_nStaNCErrorCode | Property | UDINT | CM_Encoder_Base | Get s_nNCError |
 | p_pIQAxis | Property | POINTER TO AXIS_REF | CM_Encoder_Base |  |
@@ -286,7 +286,7 @@ Returns TRUE if servo is referenced AND ready to move.
 | `i_bForceReference` | `BOOL` | INPUT |  |
 </details>
 <details>
-<summary><strong>m_AddHmi <em>(inherited from FB_CM_Base)</em></strong> → ITF_Hmi_Base</summary>
+<summary><strong>[m_AddHmi](ITF_Hmi_Base-%28ITF%29-GBL) <em>(inherited from FB_CM_Base)</em></strong> → ITF_Hmi_Base</summary>
 
 Method to add HMI.
 Returns TRUE if HMI is added.

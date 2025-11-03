@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve/_Hardware/ITF_CM_Valve_Hardware.TcIO](GBL/POUs/4_Control_Modules/Valve/CM_Valve/_Hardware/ITF_CM_Valve_Hardware.TcIO)
+Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve/_Hardware/ITF_CM_Valve_Hardware.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Valve/CM_Valve/_Hardware/ITF_CM_Valve_Hardware.TcIO)
 
 ## Contents
 
@@ -20,8 +20,8 @@ Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve/_Hardware/ITF_CM_Valve_Hardwa
 classDiagram
     class ITF_CM_Valve_Hardware {
         <<interface>>
-        +p_ItfFbOff : ITF_DigitalInput;
-        +p_ItfFbOn : ITF_DigitalInput;
+        +p_ItfFbOff : ITF_DigitalInput
+        +p_ItfFbOn : ITF_DigitalInput
         +p_itfVvOff : ITF_DigitalOutput
         +p_itfVvOn : ITF_DigitalOutput
     }
@@ -34,12 +34,12 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_ItfFbOff</strong></summary>
+<summary><strong>[p_ItfFbOff](ITF_DigitalInput-%28ITF%29-GBL)</strong></summary>
 
 Get/Set hardware interface
 
 ```st
-PROPERTY p_ItfFbOff : ITF_DigitalInput;
+PROPERTY p_ItfFbOff : ITF_DigitalInput
 ```
 
 **Access:** Read
@@ -47,12 +47,12 @@ PROPERTY p_ItfFbOff : ITF_DigitalInput;
 </details>
 
 <details>
-<summary><strong>p_ItfFbOn</strong></summary>
+<summary><strong>[p_ItfFbOn](ITF_DigitalInput-%28ITF%29-GBL)</strong></summary>
 
 Get/Set hardware interface
 
 ```st
-PROPERTY p_ItfFbOn : ITF_DigitalInput;
+PROPERTY p_ItfFbOn : ITF_DigitalInput
 ```
 
 **Access:** Read
@@ -60,7 +60,7 @@ PROPERTY p_ItfFbOn : ITF_DigitalInput;
 </details>
 
 <details>
-<summary><strong>p_itfVvOff</strong></summary>
+<summary><strong>[p_itfVvOff](ITF_DigitalOutput-%28ITF%29-GBL)</strong></summary>
 
 Get/Set hardware interface
 
@@ -73,7 +73,7 @@ PROPERTY p_itfVvOff : ITF_DigitalOutput
 </details>
 
 <details>
-<summary><strong>p_itfVvOn</strong></summary>
+<summary><strong>[p_itfVvOn](ITF_DigitalOutput-%28ITF%29-GBL)</strong></summary>
 
 Get/Set hardware interface
 

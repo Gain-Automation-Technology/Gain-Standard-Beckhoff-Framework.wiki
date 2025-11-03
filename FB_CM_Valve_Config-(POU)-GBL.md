@@ -60,16 +60,16 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_ItfFeedbackOff | Property | ITF_DigitalInput_Config | FB_CM_Valve_Config | Get/Set configuration |
-| p_ItfFeedbackOn | Property | ITF_DigitalInput_Config | FB_CM_Valve_Config | Get/Set configuration |
+| [p_ItfFeedbackOff](ITF_DigitalInput_Config-%28ITF%29-GBL) | Property | ITF_DigitalInput_Config | FB_CM_Valve_Config | Get/Set configuration |
+| [p_ItfFeedbackOn](ITF_DigitalInput_Config-%28ITF%29-GBL) | Property | ITF_DigitalInput_Config | FB_CM_Valve_Config | Get/Set configuration |
 | p_bCfgBiStable | Property | BOOL | FB_CM_Valve_Base_Config | Get/Set configuration |
 | p_bCfgEnable | Property | BOOL | FB_CM_Base_Config | Get/Set configuration |
 | [p_bCfgStateOnError](E_CM_Valve_Base_StateOnError_Type-%28DUT%29-GBL) | Property | E_CM_Valve_Base_StateOnError_Type | FB_CM_Valve_Base_Config | Get/Set configuration |
-| p_itfCfgAlmFeedbackBothOn | Property | ITF_AlarmHandler_Config | FB_CM_Valve_Config | Get/Set configuration |
-| p_itfCfgAlmFeedbackOff | Property | ITF_AlarmHandler_Config | FB_CM_Valve_Config | Get/Set configuration |
-| p_itfCfgAlmFeedbackOn | Property | ITF_AlarmHandler_Config | FB_CM_Valve_Config | Get/Set configuration |
-| p_itfVvOff | Property | ITF_DigitalOutput_Config | FB_CM_Valve_Config | Get/Set configuration |
-| p_itfVvOn | Property | ITF_DigitalOutput_Config | FB_CM_Valve_Config | Get/Set configuration |
+| [p_itfCfgAlmFeedbackBothOn](ITF_AlarmHandler_Config-%28ITF%29-GBL) | Property | ITF_AlarmHandler_Config | FB_CM_Valve_Config | Get/Set configuration |
+| [p_itfCfgAlmFeedbackOff](ITF_AlarmHandler_Config-%28ITF%29-GBL) | Property | ITF_AlarmHandler_Config | FB_CM_Valve_Config | Get/Set configuration |
+| [p_itfCfgAlmFeedbackOn](ITF_AlarmHandler_Config-%28ITF%29-GBL) | Property | ITF_AlarmHandler_Config | FB_CM_Valve_Config | Get/Set configuration |
+| [p_itfVvOff](ITF_DigitalOutput_Config-%28ITF%29-GBL) | Property | ITF_DigitalOutput_Config | FB_CM_Valve_Config | Get/Set configuration |
+| [p_itfVvOn](ITF_DigitalOutput_Config-%28ITF%29-GBL) | Property | ITF_DigitalOutput_Config | FB_CM_Valve_Config | Get/Set configuration |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
 | p_stCfgEventEntry | Property | TcEventEntry | FB_CM_Base_Config | Optional. Event entry |
 | p_tmCfgBiStableDelay | Property | TIME | FB_CM_Valve_Base_Config | Get/Set configuration |

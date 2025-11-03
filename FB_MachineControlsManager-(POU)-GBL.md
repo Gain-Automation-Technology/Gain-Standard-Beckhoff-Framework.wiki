@@ -82,7 +82,7 @@ classDiagram
 | [p_eActMode](E_PackML_Mode-%28DUT%29-GBL) | Property | E_PackML_Mode | FB_MachineControlsManager |  |
 | [p_eActState](E_PackML_State-%28DUT%29-GBL) | Property | E_PackML_State | FB_MachineControlsManager |  |
 | [p_eReqMode](E_PackML_Mode-%28DUT%29-GBL) | Property | E_PackML_Mode | FB_MachineControlsManager |  |
-| p_itfConfig | Property | ITF_MachineControlsManager_Config | FB_MachineControlsManager | Gets the interface to the configuration |
+| [p_itfConfig](ITF_MachineControlsManager_Config-%28ITF%29-GBL) | Property | ITF_MachineControlsManager_Config | FB_MachineControlsManager | Gets the interface to the configuration |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships
@@ -95,7 +95,7 @@ classDiagram
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
 | `i_eCfgCtrlType` | [E_MachineControlsManager_Type](E_MachineControlsManager_Type-%28DUT%29-GBL) | `` | Mode manage type, selection by enum E_ModeManager_Type |
-| `i_astPackML_Status` | `ARRAY[1..Param_Machine.c_nMaxNrOfUnits] OF ST_PackML_Status` | `` |  |
+| `i_astPackML_Status` | [ARRAY[1..Param_Machine.c_nMaxNrOfUnits] OF ST_PackML_Status](ST_PackML_Status-%28DUT%29-GBL) | `` |  |
 | `i_nCfgNrOfUsedUnits` | `INT` | `` |  |
 | `i_stStackLightPackML_Status` | [ST_PackML_Status](ST_PackML_Status-%28DUT%29-GBL) | `` | PackML status to control the stack-light |
 | `i_bStaDownStream_NotRunning` | `BOOL` | `` | Status needed to control the stack-light |

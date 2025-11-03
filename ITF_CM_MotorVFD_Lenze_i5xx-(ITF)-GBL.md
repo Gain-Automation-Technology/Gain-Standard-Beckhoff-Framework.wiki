@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/_DUTs/ITF_CM_MotorVFD_Lenze_i5xx.TcIO](GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/_DUTs/ITF_CM_MotorVFD_Lenze_i5xx.TcIO)
+Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/_DUTs/ITF_CM_MotorVFD_Lenze_i5xx.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/_DUTs/ITF_CM_MotorVFD_Lenze_i5xx.TcIO)
 
 ## Contents
 
@@ -70,7 +70,7 @@ PROPERTY p_bStaReady : BOOL
 </details>
 
 <details>
-<summary><strong>p_itfConfig</strong></summary>
+<summary><strong>[p_itfConfig](ITF_CM_MotorVFD_Lenze_i5xx_Config-%28ITF%29-GBL)</strong></summary>
 
 Gets the interface to the configuration
 
@@ -83,7 +83,7 @@ PROPERTY p_itfConfig : ITF_CM_MotorVFD_Lenze_i5xx_Config
 </details>
 
 <details>
-<summary><strong>p_itfStatistics</strong></summary>
+<summary><strong>[p_itfStatistics](ITF_CM_MotorVFD_Lenze_i5xx_Statistics-%28ITF%29-GBL)</strong></summary>
 
 Gets the interface to the Statistics
 

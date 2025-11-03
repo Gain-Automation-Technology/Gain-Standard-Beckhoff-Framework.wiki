@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motion/CM_Encoder_Base/_Alarms/ITF_CM_Encoder_Base_Alarms.TcIO](GBL/POUs/4_Control_Modules/Motion/CM_Encoder_Base/_Alarms/ITF_CM_Encoder_Base_Alarms.TcIO)
+Source: [GBL/POUs/4_Control_Modules/Motion/CM_Encoder_Base/_Alarms/ITF_CM_Encoder_Base_Alarms.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_Encoder_Base/_Alarms/ITF_CM_Encoder_Base_Alarms.TcIO)
 
 ## Contents
 
@@ -33,7 +33,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_itfAlmAxis</strong></summary>
+<summary><strong>[p_itfAlmAxis](ITF_AlarmHandler-%28ITF%29-GBL)</strong></summary>
 
 Get/Set alarm interface
 
@@ -46,7 +46,7 @@ PROPERTY p_itfAlmAxis : ITF_AlarmHandler
 </details>
 
 <details>
-<summary><strong>p_itfAlmServoCommand</strong></summary>
+<summary><strong>[p_itfAlmServoCommand](ITF_AlarmHandler-%28ITF%29-GBL)</strong></summary>
 
 Get/Set alarm interface
 
@@ -59,7 +59,7 @@ PROPERTY p_itfAlmServoCommand : ITF_AlarmHandler
 </details>
 
 <details>
-<summary><strong>p_itfAlmWriteEncoderOffset</strong></summary>
+<summary><strong>[p_itfAlmWriteEncoderOffset](ITF_AlarmHandler-%28ITF%29-GBL)</strong></summary>
 
 Get/Set alarm interface
 

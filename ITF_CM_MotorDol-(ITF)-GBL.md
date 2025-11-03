@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_DUTs/ITF_CM_MotorDol.TcIO](GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_DUTs/ITF_CM_MotorDol.TcIO)
+Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_DUTs/ITF_CM_MotorDol.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_DUTs/ITF_CM_MotorDol.TcIO)
 
 ## Contents
 
@@ -20,10 +20,10 @@ Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_DUTs/ITF_CM_M
 classDiagram
     class ITF_CM_MotorDol {
         <<interface>>
-        +p_itfAlarms : ITF_CM_MotorDol_Alarms;
-        +p_itfConfig : ITF_CM_MotorDol_Config;
-        +p_itfHardware : ITF_CM_MotorDol_Hardware;
-        +p_itfStatistics : ITF_CM_MotorDol_Base_Statistics;
+        +p_itfAlarms : ITF_CM_MotorDol_Alarms
+        +p_itfConfig : ITF_CM_MotorDol_Config
+        +p_itfHardware : ITF_CM_MotorDol_Hardware
+        +p_itfStatistics : ITF_CM_MotorDol_Base_Statistics
     }
 
     %% Styling
@@ -34,12 +34,12 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_itfAlarms</strong></summary>
+<summary><strong>[p_itfAlarms](ITF_CM_MotorDol_Alarms-%28ITF%29-GBL)</strong></summary>
 
 Gets the interface to the alarms
 
 ```st
-PROPERTY p_itfAlarms : ITF_CM_MotorDol_Alarms;
+PROPERTY p_itfAlarms : ITF_CM_MotorDol_Alarms
 ```
 
 **Access:** Read
@@ -47,12 +47,12 @@ PROPERTY p_itfAlarms : ITF_CM_MotorDol_Alarms;
 </details>
 
 <details>
-<summary><strong>p_itfConfig</strong></summary>
+<summary><strong>[p_itfConfig](ITF_CM_MotorDol_Config-%28ITF%29-GBL)</strong></summary>
 
 Gets the interface to the configuration
 
 ```st
-PROPERTY p_itfConfig : ITF_CM_MotorDol_Config;
+PROPERTY p_itfConfig : ITF_CM_MotorDol_Config
 ```
 
 **Access:** Read
@@ -60,12 +60,12 @@ PROPERTY p_itfConfig : ITF_CM_MotorDol_Config;
 </details>
 
 <details>
-<summary><strong>p_itfHardware</strong></summary>
+<summary><strong>[p_itfHardware](ITF_CM_MotorDol_Hardware-%28ITF%29-GBL)</strong></summary>
 
 Gets the interface to the hardware
 
 ```st
-PROPERTY p_itfHardware : ITF_CM_MotorDol_Hardware;
+PROPERTY p_itfHardware : ITF_CM_MotorDol_Hardware
 ```
 
 **Access:** Read
@@ -73,12 +73,12 @@ PROPERTY p_itfHardware : ITF_CM_MotorDol_Hardware;
 </details>
 
 <details>
-<summary><strong>p_itfStatistics</strong></summary>
+<summary><strong>[p_itfStatistics](ITF_CM_MotorDol_Base_Statistics-%28ITF%29-GBL)</strong></summary>
 
 Gets the interface to the Statistics
 
 ```st
-PROPERTY p_itfStatistics : ITF_CM_MotorDol_Base_Statistics;
+PROPERTY p_itfStatistics : ITF_CM_MotorDol_Base_Statistics
 ```
 
 **Access:** Read

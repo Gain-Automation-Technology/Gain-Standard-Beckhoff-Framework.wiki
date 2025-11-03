@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Base/_DUTs/ITF_CM_Base.TcIO](GBL/POUs/4_Control_Modules/Base/_DUTs/ITF_CM_Base.TcIO)
+Source: [GBL/POUs/4_Control_Modules/Base/_DUTs/ITF_CM_Base.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Base/_DUTs/ITF_CM_Base.TcIO)
 
 ## Contents
 
@@ -73,7 +73,7 @@ PROPERTY p_eAlarmState : E_Alarm_Severity
 </details>
 
 <details>
-<summary><strong>p_itfAlarmCollector</strong></summary>
+<summary><strong>[p_itfAlarmCollector](ITF_AlarmCollector-%28ITF%29-GBL)</strong></summary>
 
 Get/Set configuration
 

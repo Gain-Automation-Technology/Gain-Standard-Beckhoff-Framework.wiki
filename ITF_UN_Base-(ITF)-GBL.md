@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/2_Units/Base/_DUTs/ITF_UN_Base.TcIO](GBL/POUs/2_Units/Base/_DUTs/ITF_UN_Base.TcIO)
+Source: [GBL/POUs/2_Units/Base/_DUTs/ITF_UN_Base.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/2_Units/Base/_DUTs/ITF_UN_Base.TcIO)
 
 ## Contents
 
@@ -56,7 +56,7 @@ PROPERTY p_bStaSimulation_On : BOOL
 </details>
 
 <details>
-<summary><strong>p_itfAlarmCollector</strong></summary>
+<summary><strong>[p_itfAlarmCollector](ITF_AlarmCollector-%28ITF%29-GBL)</strong></summary>
 
 Property to get Alarm Collector status
 
@@ -69,7 +69,7 @@ PROPERTY p_itfAlarmCollector : ITF_AlarmCollector
 </details>
 
 <details>
-<summary><strong>p_rstStaPackML</strong></summary>
+<summary><strong>[p_rstStaPackML](ST_PackML_Status-%28DUT%29-GBL)</strong></summary>
 
 ```st
 PROPERTY p_rstStaPackML : REFERENCE TO ST_PackML_Status

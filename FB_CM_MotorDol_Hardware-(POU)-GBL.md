@@ -53,12 +53,12 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_itfFbForward | Property | ITF_DigitalInput | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
-| p_itfFbReverse | Property | ITF_DigitalInput | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
-| p_itfForward | Property | ITF_DigitalOutput | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
-| p_itfReverse | Property | ITF_DigitalOutput | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
-| p_itfStart | Property | ITF_DigitalOutput | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
-| p_itfThThermOk | Property | ITF_DigitalInput | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
+| [p_itfFbForward](ITF_DigitalInput-%28ITF%29-GBL) | Property | ITF_DigitalInput | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
+| [p_itfFbReverse](ITF_DigitalInput-%28ITF%29-GBL) | Property | ITF_DigitalInput | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
+| [p_itfForward](ITF_DigitalOutput-%28ITF%29-GBL) | Property | ITF_DigitalOutput | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
+| [p_itfReverse](ITF_DigitalOutput-%28ITF%29-GBL) | Property | ITF_DigitalOutput | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
+| [p_itfStart](ITF_DigitalOutput-%28ITF%29-GBL) | Property | ITF_DigitalOutput | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
+| [p_itfThThermOk](ITF_DigitalInput-%28ITF%29-GBL) | Property | ITF_DigitalInput | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships

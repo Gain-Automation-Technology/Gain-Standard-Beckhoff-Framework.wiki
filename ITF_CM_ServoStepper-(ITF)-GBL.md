@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoStepper/_DUTs/ITF_CM_ServoStepper.TcIO](GBL/POUs/4_Control_Modules/Motion/CM_ServoStepper/_DUTs/ITF_CM_ServoStepper.TcIO)
+Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoStepper/_DUTs/ITF_CM_ServoStepper.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_ServoStepper/_DUTs/ITF_CM_ServoStepper.TcIO)
 
 ## Contents
 
@@ -20,7 +20,7 @@ Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoStepper/_DUTs/ITF_CM_ServoSte
 classDiagram
     class ITF_CM_ServoStepper {
         <<interface>>
-        +p_itfConfig : ITF_CM_ServoStepper_Config;
+        +p_itfConfig : ITF_CM_ServoStepper_Config
     }
 
     %% Styling
@@ -31,12 +31,12 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_itfConfig</strong></summary>
+<summary><strong>[p_itfConfig](ITF_CM_ServoStepper_Config-%28ITF%29-GBL)</strong></summary>
 
 Gets the interface to the configuration
 
 ```st
-PROPERTY p_itfConfig : ITF_CM_ServoStepper_Config;
+PROPERTY p_itfConfig : ITF_CM_ServoStepper_Config
 ```
 
 **Access:** Read

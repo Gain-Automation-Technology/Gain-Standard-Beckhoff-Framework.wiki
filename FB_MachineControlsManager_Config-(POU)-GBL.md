@@ -53,11 +53,11 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_aItfDiBtnStart | Property | ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStartButtons] OF ITF_DigitalInput_Config | FB_MachineControlsManager_Config | Get/Set configuration |
-| p_aItfDiBtnStop | Property | ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStopButtons] OF ITF_DigitalInput_Config | FB_MachineControlsManager_Config | Get/Set configuration |
-| p_itfDoStartButtonLight | Property | ITF_DigitalOutput_Config | FB_MachineControlsManager_Config | Get/Set configuration |
-| p_itfDoStopButtonLight | Property | ITF_DigitalOutput_Config | FB_MachineControlsManager_Config | Get/Set configuration |
-| p_itfStackLight | Property | ITF_StackLight_Config | FB_MachineControlsManager_Config | Get/Set configuration |
+| [p_aItfDiBtnStart](ITF_DigitalInput_Config-%28ITF%29-GBL) | Property | ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStartButtons] OF ITF_DigitalInput_Config | FB_MachineControlsManager_Config | Get/Set configuration |
+| [p_aItfDiBtnStop](ITF_DigitalInput_Config-%28ITF%29-GBL) | Property | ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStopButtons] OF ITF_DigitalInput_Config | FB_MachineControlsManager_Config | Get/Set configuration |
+| [p_itfDoStartButtonLight](ITF_DigitalOutput_Config-%28ITF%29-GBL) | Property | ITF_DigitalOutput_Config | FB_MachineControlsManager_Config | Get/Set configuration |
+| [p_itfDoStopButtonLight](ITF_DigitalOutput_Config-%28ITF%29-GBL) | Property | ITF_DigitalOutput_Config | FB_MachineControlsManager_Config | Get/Set configuration |
+| [p_itfStackLight](ITF_StackLight_Config-%28ITF%29-GBL) | Property | ITF_StackLight_Config | FB_MachineControlsManager_Config | Get/Set configuration |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
 | p_tmStartButtonLight_FlashTime | Property | TIME | FB_MachineControlsManager_Config | Get/Set configuration |
 

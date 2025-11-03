@@ -131,7 +131,7 @@ classDiagram
 | [p_eActReqState](E_PackML_State-%28DUT%29-GBL) | Property | E_PackML_State | FB_PackML |  |
 | [p_eActState](E_PackML_State-%28DUT%29-GBL) | Property | E_PackML_State | FB_PackML |  |
 | [p_eReqMode](E_PackML_Mode-%28DUT%29-GBL) | Property | E_PackML_Mode | FB_PackML |  |
-| p_itfStatusManager | Property | ITF_PackML_StatusManager | FB_PackML |  |
+| [p_itfStatusManager](ITF_PackML_StatusManager-%28ITF%29-GBL) | Property | ITF_PackML_StatusManager | FB_PackML |  |
 | p_nActReqSubState | Property | INT | FB_PackML |  |
 | p_nActSubState | Property | INT | FB_PackML |  |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
@@ -146,7 +146,7 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_itfPackML_Parent` | `ITF_PackML_Parent` | `` | Interface to the parent Omac PackML |
+| `i_itfPackML_Parent` | [ITF_PackML_Parent](ITF_PackML_Parent-%28ITF%29-GBL) | `` | Interface to the parent Omac PackML |
 | `i_stPackML_Command` | [ST_PackML_Command](ST_PackML_Command-%28DUT%29-GBL) | `` | Commands from a manager (Unit only) |
 
 ## Outputs

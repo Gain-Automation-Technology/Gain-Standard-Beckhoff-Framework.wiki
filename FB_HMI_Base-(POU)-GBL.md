@@ -58,7 +58,7 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `i_itfModule` | `ITF_Hmi_ModuleBase` | `` | Interface of the linked CM, EM, unit or other function which has ITF_Hmi_ModuleBase implemented |
+| `i_itfModule` | [ITF_Hmi_ModuleBase](ITF_Hmi_ModuleBase-%28ITF%29-GBL) | `` | Interface of the linked CM, EM, unit or other function which has ITF_Hmi_ModuleBase implemented |
 
 
 

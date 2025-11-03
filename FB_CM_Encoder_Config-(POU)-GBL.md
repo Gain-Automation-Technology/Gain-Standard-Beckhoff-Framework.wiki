@@ -53,9 +53,9 @@ classDiagram
 | p_bEnableCalibration | Property | BOOL | FB_CM_Encoder_Base_Config | Get/Set configuration |
 | [p_eAxisType](E_CM_Encoder_AxisType-%28DUT%29-GBL) | Property | E_CM_Encoder_AxisType | FB_CM_Encoder_Base_Config | Get/Set configuration |
 | p_fSetReferencePos | Property | LREAL | FB_CM_Encoder_Base_Config | Get/Set configuration |
-| p_itfAlmAxis | Property | ITF_AlarmHandler_Config | FB_CM_Encoder_Base_Config | Get/Set configuration |
-| p_itfAlmServoCommand | Property | ITF_AlarmHandler_Config | FB_CM_Encoder_Base_Config | Get/Set configuration |
-| p_itfAlmWriteEncoderOffset | Property | ITF_AlarmHandler_Config | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| [p_itfAlmAxis](ITF_AlarmHandler_Config-%28ITF%29-GBL) | Property | ITF_AlarmHandler_Config | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| [p_itfAlmServoCommand](ITF_AlarmHandler_Config-%28ITF%29-GBL) | Property | ITF_AlarmHandler_Config | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| [p_itfAlmWriteEncoderOffset](ITF_AlarmHandler_Config-%28ITF%29-GBL) | Property | ITF_AlarmHandler_Config | FB_CM_Encoder_Base_Config | Get/Set configuration |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
 | p_stCfgEventEntry | Property | TcEventEntry | FB_CM_Base_Config | Optional. Event entry |
 

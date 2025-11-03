@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoAX5000/_Hardware/ITF_CM_ServoAX5000_Hardware.TcIO](GBL/POUs/4_Control_Modules/Motion/CM_ServoAX5000/_Hardware/ITF_CM_ServoAX5000_Hardware.TcIO)
+Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoAX5000/_Hardware/ITF_CM_ServoAX5000_Hardware.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_ServoAX5000/_Hardware/ITF_CM_ServoAX5000_Hardware.TcIO)
 
 ## Contents
 
@@ -34,7 +34,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_itfDtReference</strong></summary>
+<summary><strong>[p_itfDtReference](ITF_DigitalInput-%28ITF%29-GBL)</strong></summary>
 
 Get/Set hardware interface
 

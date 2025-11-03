@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/Ethercat/EtherCat_NetworkStatus/DUTs/ITF_EtherCat_NetworkStatus_Config.TcIO](GBL/POUs/5_Auxiliary/Ethercat/EtherCat_NetworkStatus/DUTs/ITF_EtherCat_NetworkStatus_Config.TcIO)
+Source: [GBL/POUs/5_Auxiliary/Ethercat/EtherCat_NetworkStatus/DUTs/ITF_EtherCat_NetworkStatus_Config.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Ethercat/EtherCat_NetworkStatus/DUTs/ITF_EtherCat_NetworkStatus_Config.TcIO)
 
 ## Contents
 
@@ -32,7 +32,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_aitfCfgAlmECatSlaveDiag</strong></summary>
+<summary><strong>[p_aitfCfgAlmECatSlaveDiag](ITF_AlarmHandler_Config-%28ITF%29-GBL)</strong></summary>
 
 ```st
 PROPERTY p_aitfCfgAlmECatSlaveDiag : ARRAY[0..3] OF ITF_AlarmHandler_Config
@@ -43,7 +43,7 @@ PROPERTY p_aitfCfgAlmECatSlaveDiag : ARRAY[0..3] OF ITF_AlarmHandler_Config
 </details>
 
 <details>
-<summary><strong>p_itfCfgAlmECatMaster</strong></summary>
+<summary><strong>[p_itfCfgAlmECatMaster](ITF_AlarmHandler_Config-%28ITF%29-GBL)</strong></summary>
 
 ```st
 PROPERTY p_itfCfgAlmECatMaster : ITF_AlarmHandler_Config

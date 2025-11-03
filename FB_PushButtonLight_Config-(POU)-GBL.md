@@ -45,8 +45,8 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_itfLight | Property | ITF_Light_Config | FB_PushButtonLight_Config | Get/Set configuration |
-| p_itfPushButton | Property | ITF_DigitalInput_Config | FB_PushButtonLight_Config | Get/Set configuration |
+| [p_itfLight](ITF_Light_Config-%28ITF%29-GBL) | Property | ITF_Light_Config | FB_PushButtonLight_Config | Get/Set configuration |
+| [p_itfPushButton](ITF_DigitalInput_Config-%28ITF%29-GBL) | Property | ITF_DigitalInput_Config | FB_PushButtonLight_Config | Get/Set configuration |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships

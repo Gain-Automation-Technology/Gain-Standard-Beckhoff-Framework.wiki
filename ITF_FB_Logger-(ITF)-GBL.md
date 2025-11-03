@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/Logging/_DUTs/ITF_FB_Logger.TcIO](GBL/POUs/5_Auxiliary/Logging/_DUTs/ITF_FB_Logger.TcIO)
+Source: [GBL/POUs/5_Auxiliary/Logging/_DUTs/ITF_FB_Logger.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Logging/_DUTs/ITF_FB_Logger.TcIO)
 
 ## Contents
 
@@ -48,7 +48,7 @@ classDiagram
 ## Methods
 
 <details>
-<summary><strong>m_AddBoolParam</strong> → ITF_FB_Logger</summary>
+<summary><strong>[m_AddBoolParam](ITF_FB_Logger-%28ITF%29-GBL)</strong> → ITF_FB_Logger</summary>
 
 Add bool param
 
@@ -64,7 +64,7 @@ Add bool param
 </details>
 
 <details>
-<summary><strong>m_AddIntParam</strong> → ITF_FB_Logger</summary>
+<summary><strong>[m_AddIntParam](ITF_FB_Logger-%28ITF%29-GBL)</strong> → ITF_FB_Logger</summary>
 
 Add int param
 
@@ -95,7 +95,7 @@ Add logger
 </details>
 
 <details>
-<summary><strong>m_AddParam</strong> → ITF_FB_Logger</summary>
+<summary><strong>[m_AddParam](ITF_FB_Logger-%28ITF%29-GBL)</strong> → ITF_FB_Logger</summary>
 
 Add param
 
@@ -111,7 +111,7 @@ Add param
 </details>
 
 <details>
-<summary><strong>m_AddRealParam</strong> → ITF_FB_Logger</summary>
+<summary><strong>[m_AddRealParam](ITF_FB_Logger-%28ITF%29-GBL)</strong> → ITF_FB_Logger</summary>
 
 Add real param
 
@@ -127,7 +127,7 @@ Add real param
 </details>
 
 <details>
-<summary><strong>m_AddRealParamRound</strong> → ITF_FB_Logger</summary>
+<summary><strong>[m_AddRealParamRound](ITF_FB_Logger-%28ITF%29-GBL)</strong> → ITF_FB_Logger</summary>
 
 Add real param round
 
@@ -144,7 +144,7 @@ Add real param round
 </details>
 
 <details>
-<summary><strong>m_AddStringParam</strong> → ITF_FB_Logger</summary>
+<summary><strong>[m_AddStringParam](ITF_FB_Logger-%28ITF%29-GBL)</strong> → ITF_FB_Logger</summary>
 
 Add string param
 
@@ -160,7 +160,7 @@ Add string param
 </details>
 
 <details>
-<summary><strong>m_AddUIntParam</strong> → ITF_FB_Logger</summary>
+<summary><strong>[m_AddUIntParam](ITF_FB_Logger-%28ITF%29-GBL)</strong> → ITF_FB_Logger</summary>
 
 Add u int param
 
@@ -176,7 +176,7 @@ Add u int param
 </details>
 
 <details>
-<summary><strong>m_AddWordParam</strong> → ITF_FB_Logger</summary>
+<summary><strong>[m_AddWordParam](ITF_FB_Logger-%28ITF%29-GBL)</strong> → ITF_FB_Logger</summary>
 
 Add word param
 
@@ -264,7 +264,7 @@ Method to write the log string containing the header and possible parameters.
 </details>
 
 <details>
-<summary><strong>m_InitLog</strong> → ITF_FB_Logger</summary>
+<summary><strong>[m_InitLog](ITF_FB_Logger-%28ITF%29-GBL)</strong> → ITF_FB_Logger</summary>
 
 Initialize log
 

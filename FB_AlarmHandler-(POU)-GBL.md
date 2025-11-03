@@ -78,8 +78,8 @@ classDiagram
 | p_bStaEnabled | Property | BOOL | FB_AlarmHandler | Alarm is enabled |
 | p_bStaRaised | Property | BOOL | FB_AlarmHandler | Alarm is raised |
 | [p_eAlarmState](E_Alarm_Severity-%28DUT%29-GBL) | Property | E_Alarm_Severity | FB_AlarmHandler | Active alarm state |
-| p_itfAlarmCollector | Property | ITF_AlarmCollector | FB_AlarmHandler | Gets the interface to the configuration |
-| p_itfConfig | Property | ITF_AlarmHandler_Config | FB_AlarmHandler | Gets the interface to the configuration |
+| [p_itfAlarmCollector](ITF_AlarmCollector-%28ITF%29-GBL) | Property | ITF_AlarmCollector | FB_AlarmHandler | Gets the interface to the configuration |
+| [p_itfConfig](ITF_AlarmHandler_Config-%28ITF%29-GBL) | Property | ITF_AlarmHandler_Config | FB_AlarmHandler | Gets the interface to the configuration |
 | p_sEventText | Property | STRING(255) | FB_AlarmHandler | Additional event text of the alarm |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
 | p_stIpSourceInfo | Property | I_TcSourceInfo | FB_AlarmHandler | Interface to the alarm source |
@@ -97,7 +97,7 @@ classDiagram
 | ---- | ---- | ---- | ----------- |
 | `i_bCmdRaise` | `BOOL` | `` | True: Raise message after delay time |
 | `i_sMessage` | `STRING(Param_Alarms.c_nMaxMessageLength)` | `` | Aditional alarm variable/text |
-| `i_itfAlarmCollector` | `ITF_AlarmCollector` | `` | Connection to alarm collector |
+| `i_itfAlarmCollector` | [ITF_AlarmCollector](ITF_AlarmCollector-%28ITF%29-GBL) | `` | Connection to alarm collector |
 
 
 

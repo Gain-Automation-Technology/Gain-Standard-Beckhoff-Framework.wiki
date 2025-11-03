@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/Logging/_DUTs/ITF_FB_LoggerToRemote.TcIO](GBL/POUs/5_Auxiliary/Logging/_DUTs/ITF_FB_LoggerToRemote.TcIO)
+Source: [GBL/POUs/5_Auxiliary/Logging/_DUTs/ITF_FB_LoggerToRemote.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Logging/_DUTs/ITF_FB_LoggerToRemote.TcIO)
 
 ## Contents
 
@@ -20,9 +20,9 @@ Source: [GBL/POUs/5_Auxiliary/Logging/_DUTs/ITF_FB_LoggerToRemote.TcIO](GBL/POUs
 classDiagram
     class ITF_FB_LoggerToRemote {
         <<interface>>
-        +p_nId : UDINT;
-        +p_nIdReaded : UDINT;
-        +p_stLogData : ST_FB_LoggerToRemote;
+        +p_nId : UDINT
+        +p_nIdReaded : UDINT
+        +p_stLogData : ST_FB_LoggerToRemote
     }
 
     %% Styling
@@ -38,7 +38,7 @@ classDiagram
 Data readed by remote response
 
 ```st
-PROPERTY p_nId : UDINT;
+PROPERTY p_nId : UDINT
 ```
 
 **Access:** Read
@@ -51,7 +51,7 @@ PROPERTY p_nId : UDINT;
 Data readed by remote response
 
 ```st
-PROPERTY p_nIdReaded : UDINT;
+PROPERTY p_nIdReaded : UDINT
 ```
 
 **Access:** Read/Write
@@ -59,12 +59,12 @@ PROPERTY p_nIdReaded : UDINT;
 </details>
 
 <details>
-<summary><strong>p_stLogData</strong></summary>
+<summary><strong>[p_stLogData](ST_FB_LoggerToRemote-%28DUT%29-GBL)</strong></summary>
 
 Data that can be readed by remote
 
 ```st
-PROPERTY p_stLogData : ST_FB_LoggerToRemote;
+PROPERTY p_stLogData : ST_FB_LoggerToRemote
 ```
 
 **Access:** Read/Write

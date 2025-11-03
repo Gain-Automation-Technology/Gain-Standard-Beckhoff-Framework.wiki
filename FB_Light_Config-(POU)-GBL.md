@@ -47,7 +47,7 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_itfLight | Property | ITF_DigitalOutput_Config | FB_Light_Config | Get/Set configuration |
+| [p_itfLight](ITF_DigitalOutput_Config-%28ITF%29-GBL) | Property | ITF_DigitalOutput_Config | FB_Light_Config | Get/Set configuration |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
 | p_tmCfgFlashTimeOff | Property | TIME | FB_Light_Config | Get/Set configuration |
 | p_tmCfgFlashTimeOn | Property | TIME | FB_Light_Config | Get/Set configuration |

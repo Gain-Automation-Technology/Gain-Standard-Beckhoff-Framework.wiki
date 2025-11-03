@@ -68,7 +68,7 @@ classDiagram
 | m_Main | Method |  | FB_SeqControl | Main method of the FB. |
 | m_ReqStep | Method |  | FB_SeqControl | Method for changing actual step to requested step. |
 | m_Update | Method |  | FB_SeqControl | Update the logger Call this method after te CASE structure |
-| m_getResult | Method | ITF_FB_SeqControl | FB_SeqControl | Update the sequencer and get an interface to the sequencer Call this method after te CASE structure The interface can be uses as result of a procedure call |
+| [m_getResult](ITF_FB_SeqControl-%28ITF%29-GBL) | Method | ITF_FB_SeqControl | FB_SeqControl | Update the sequencer and get an interface to the sequencer Call this method after te CASE structure The interface can be uses as result of a procedure call |
 | p_bStaEntry | Property | BOOL | FB_SeqControl | Entry of step is active, First pc scan a sequencer step is called |
 | p_bStaError | Property | BOOL | FB_SeqControl | Error step is active |
 | p_bStaReady | Property | BOOL | FB_SeqControl | Ready step is active |
@@ -97,7 +97,7 @@ classDiagram
 ## Methods
 
 <details>
-<summary><strong>m_getResult</strong> → ITF_FB_SeqControl</summary>
+<summary><strong>[m_getResult](ITF_FB_SeqControl-%28ITF%29-GBL)</strong> → ITF_FB_SeqControl</summary>
 
 Update the sequencer and get an interface to the sequencer
 Call this method after te CASE structure

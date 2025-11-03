@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoAX5000/_DUTs/ITF_CM_ServoAX5000.TcIO](GBL/POUs/4_Control_Modules/Motion/CM_ServoAX5000/_DUTs/ITF_CM_ServoAX5000.TcIO)
+Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoAX5000/_DUTs/ITF_CM_ServoAX5000.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_ServoAX5000/_DUTs/ITF_CM_ServoAX5000.TcIO)
 
 ## Contents
 
@@ -21,8 +21,8 @@ Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoAX5000/_DUTs/ITF_CM_ServoAX50
 classDiagram
     class ITF_CM_ServoAX5000 {
         <<interface>>
-        +p_itfConfig : ITF_CM_ServoAX5000_Config;
-        +p_itfStatistics : ITF_CM_Base_Statistics;
+        +p_itfConfig : ITF_CM_ServoAX5000_Config
+        +p_itfStatistics : ITF_CM_Base_Statistics
         +m_BrakeLock()
         +m_BrakeUnLock()
         +m_Home() BOOL
@@ -72,12 +72,12 @@ Home
 ## Properties
 
 <details>
-<summary><strong>p_itfConfig</strong></summary>
+<summary><strong>[p_itfConfig](ITF_CM_ServoAX5000_Config-%28ITF%29-GBL)</strong></summary>
 
 Gets the interface to the configuration
 
 ```st
-PROPERTY p_itfConfig : ITF_CM_ServoAX5000_Config;
+PROPERTY p_itfConfig : ITF_CM_ServoAX5000_Config
 ```
 
 **Access:** Read
@@ -85,12 +85,12 @@ PROPERTY p_itfConfig : ITF_CM_ServoAX5000_Config;
 </details>
 
 <details>
-<summary><strong>p_itfStatistics</strong></summary>
+<summary><strong>[p_itfStatistics](ITF_CM_Base_Statistics-%28ITF%29-GBL)</strong></summary>
 
 Gets the interface to the Statistics
 
 ```st
-PROPERTY p_itfStatistics : ITF_CM_Base_Statistics;
+PROPERTY p_itfStatistics : ITF_CM_Base_Statistics
 ```
 
 **Access:** Read

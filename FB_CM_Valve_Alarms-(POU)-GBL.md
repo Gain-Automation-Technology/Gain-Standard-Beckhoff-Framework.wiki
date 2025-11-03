@@ -47,9 +47,9 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_itfAlmFeedbackBothOn | Property | ITF_AlarmHandler | FB_CM_Valve_Alarms | Get Alarm |
-| p_itfAlmFeedbackOff | Property | ITF_AlarmHandler | FB_CM_Valve_Alarms | Get Alarm |
-| p_itfAlmFeedbackOn | Property | ITF_AlarmHandler | FB_CM_Valve_Alarms | Get Alarm |
+| [p_itfAlmFeedbackBothOn](ITF_AlarmHandler-%28ITF%29-GBL) | Property | ITF_AlarmHandler | FB_CM_Valve_Alarms | Get Alarm |
+| [p_itfAlmFeedbackOff](ITF_AlarmHandler-%28ITF%29-GBL) | Property | ITF_AlarmHandler | FB_CM_Valve_Alarms | Get Alarm |
+| [p_itfAlmFeedbackOn](ITF_AlarmHandler-%28ITF%29-GBL) | Property | ITF_AlarmHandler | FB_CM_Valve_Alarms | Get Alarm |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships

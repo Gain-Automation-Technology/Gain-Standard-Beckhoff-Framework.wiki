@@ -67,8 +67,8 @@ classDiagram
 | m_Main | Method |  | FB_EM_Base | Main method of the FB |
 | p_bStaEnable | Property | BOOL | FB_EM_Base | Get &#39;Enabled&#39;  status |
 | p_bStaSimulation_On | Property | BOOL | FB_EM_Base |  |
-| p_itfAlarmCollector | Property | ITF_AlarmCollector | FB_EM_Base | Property to get Alarm Collector status |
-| p_rstStaPackML | Property | REFERENCE TO ST_PackML_Status | FB_EM_Base |  |
+| [p_itfAlarmCollector](ITF_AlarmCollector-%28ITF%29-GBL) | Property | ITF_AlarmCollector | FB_EM_Base | Property to get Alarm Collector status |
+| [p_rstStaPackML](ST_PackML_Status-%28DUT%29-GBL) | Property | REFERENCE TO ST_PackML_Status | FB_EM_Base |  |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships
@@ -84,8 +84,8 @@ classDiagram
 | `i_bReqReset` | `BOOL` | `` | Request reset of all alarms etc.. |
 | `i_bStaSafetyOk` | `BOOL` | `` | Emergencystops are Ok |
 | `i_bReqSimulationOn` | `BOOL` | `FALSE` | Request simulation, no hardware used/needed |
-| `i_itfPackML_Parent` | `ITF_PackML_Parent` | `` | Interface to the parent Omac PackML |
-| `i_itfAlarmCollector_Parent` | `ITF_AlarmCollector` | `` | Interface of the parent alarm collector |
+| `i_itfPackML_Parent` | [ITF_PackML_Parent](ITF_PackML_Parent-%28ITF%29-GBL) | `` | Interface to the parent Omac PackML |
+| `i_itfAlarmCollector_Parent` | [ITF_AlarmCollector](ITF_AlarmCollector-%28ITF%29-GBL) | `` | Interface of the parent alarm collector |
 
 ## Outputs
 

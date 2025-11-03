@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/1_Management_Layer/AlarmManagement/AlarmCollector/_DUTs/ITF_AlarmCollector.TcIO](GBL/POUs/1_Management_Layer/AlarmManagement/AlarmCollector/_DUTs/ITF_AlarmCollector.TcIO)
+Source: [GBL/POUs/1_Management_Layer/AlarmManagement/AlarmCollector/_DUTs/ITF_AlarmCollector.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/1_Management_Layer/AlarmManagement/AlarmCollector/_DUTs/ITF_AlarmCollector.TcIO)
 
 ## Contents
 
@@ -158,7 +158,7 @@ PROPERTY p_nStaNrOfAlarmHandlers : UINT
 </details>
 
 <details>
-<summary><strong>p_raitfAlarmHandlers</strong></summary>
+<summary><strong>[p_raitfAlarmHandlers](ITF_AlarmHandler-%28ITF%29-GBL)</strong></summary>
 
 Reference to list of interfaces of alarm handlers
 

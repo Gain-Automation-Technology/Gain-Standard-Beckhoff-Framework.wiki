@@ -84,8 +84,8 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
-| m_AddAddOn | Method | ITF_CM_ServoAddOn | CM_Encoder_Base | Add AddOn (I_CM_ServoAddOn) |
-| m_AddHmi | Method | ITF_Hmi_Base | FB_CM_Base | Method to add HMI. Returns TRUE if HMI is added. |
+| [m_AddAddOn](ITF_CM_ServoAddOn-%28ITF%29-GBL) | Method | ITF_CM_ServoAddOn | CM_Encoder_Base | Add AddOn (I_CM_ServoAddOn) |
+| [m_AddHmi](ITF_Hmi_Base-%28ITF%29-GBL) | Method | ITF_Hmi_Base | FB_CM_Base | Method to add HMI. Returns TRUE if HMI is added. |
 | m_CalculateBiasOffset | Method | LREAL | CM_Encoder_Base | Calibrate the axis  Returns TRUE when calculation is ready. |
 | m_FastTask | Method | BOOL | CM_Encoder_Base | Call all the fast task function blocks inside this method.  Returns TRUE when method is called |
 | m_Main | Method | INT | CM_Encoder_Base | Main method of the Control Module |
@@ -110,11 +110,11 @@ classDiagram
 | p_fStaActSpeed | Property | LREAL | CM_Encoder_Base | Get actual velocity |
 | p_fStaActTorque | Property | LREAL | CM_Encoder_Base | Get fActualTorque |
 | p_fStaModuloActPos | Property | LREAL | CM_Encoder_Base | Get actual position modulo |
-| p_itfAlarmCollector | Property | ITF_AlarmCollector | FB_CM_Base | Status of the Alarm Collector |
-| p_itfAlarms | Property | ITF_CM_Encoder_Alarms | CM_Encoder | Gets the interface to the alarms |
-| p_itfConfig | Property | ITF_CM_Encoder_Config | CM_Encoder | Gets the interface to the configuration |
-| p_itfHardware | Property | ITF_CM_Encoder_Hardware | CM_Encoder | Gets the interface to the hardware |
-| p_itfStatistics | Property | ITF_CM_Base_Statistics | CM_Encoder | Gets the interface to the Statistics |
+| [p_itfAlarmCollector](ITF_AlarmCollector-%28ITF%29-GBL) | Property | ITF_AlarmCollector | FB_CM_Base | Status of the Alarm Collector |
+| [p_itfAlarms](ITF_CM_Encoder_Alarms-%28ITF%29-GBL) | Property | ITF_CM_Encoder_Alarms | CM_Encoder | Gets the interface to the alarms |
+| [p_itfConfig](ITF_CM_Encoder_Config-%28ITF%29-GBL) | Property | ITF_CM_Encoder_Config | CM_Encoder | Gets the interface to the configuration |
+| [p_itfHardware](ITF_CM_Encoder_Hardware-%28ITF%29-GBL) | Property | ITF_CM_Encoder_Hardware | CM_Encoder | Gets the interface to the hardware |
+| [p_itfStatistics](ITF_CM_Base_Statistics-%28ITF%29-GBL) | Property | ITF_CM_Base_Statistics | CM_Encoder | Gets the interface to the Statistics |
 | p_nStaModuloActTurns | Property | DINT | CM_Encoder_Base | Get turns modulo |
 | p_nStaNCErrorCode | Property | UDINT | CM_Encoder_Base | Get s_nNCError |
 | p_pIQAxis | Property | POINTER TO AXIS_REF | CM_Encoder_Base |  |
@@ -136,7 +136,7 @@ classDiagram
 ## Methods
 
 <details>
-<summary><strong>m_AddAddOn <em>(inherited from CM_Encoder_Base)</em></strong> → ITF_CM_ServoAddOn</summary>
+<summary><strong>[m_AddAddOn](ITF_CM_ServoAddOn-%28ITF%29-GBL) <em>(inherited from CM_Encoder_Base)</em></strong> → ITF_CM_ServoAddOn</summary>
 
 Add AddOn (I_CM_ServoAddOn)
 #### Parameters
@@ -305,7 +305,7 @@ Returns TRUE if servo is referenced AND ready to move.
 **BOOL**
 </details>
 <details>
-<summary><strong>m_AddHmi <em>(inherited from FB_CM_Base)</em></strong> → ITF_Hmi_Base</summary>
+<summary><strong>[m_AddHmi](ITF_Hmi_Base-%28ITF%29-GBL) <em>(inherited from FB_CM_Base)</em></strong> → ITF_Hmi_Base</summary>
 
 Method to add HMI.
 Returns TRUE if HMI is added.

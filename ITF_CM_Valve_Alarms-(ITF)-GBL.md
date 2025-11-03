@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve/_Alarms/ITF_CM_Valve_Alarms.TcIO](GBL/POUs/4_Control_Modules/Valve/CM_Valve/_Alarms/ITF_CM_Valve_Alarms.TcIO)
+Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve/_Alarms/ITF_CM_Valve_Alarms.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Valve/CM_Valve/_Alarms/ITF_CM_Valve_Alarms.TcIO)
 
 ## Contents
 
@@ -33,7 +33,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_itfAlmFeedbackBothOn</strong></summary>
+<summary><strong>[p_itfAlmFeedbackBothOn](ITF_AlarmHandler-%28ITF%29-GBL)</strong></summary>
 
 Get Alarm
 
@@ -46,7 +46,7 @@ PROPERTY p_itfAlmFeedbackBothOn : ITF_AlarmHandler
 </details>
 
 <details>
-<summary><strong>p_itfAlmFeedbackOff</strong></summary>
+<summary><strong>[p_itfAlmFeedbackOff](ITF_AlarmHandler-%28ITF%29-GBL)</strong></summary>
 
 Get Alarm
 
@@ -59,7 +59,7 @@ PROPERTY p_itfAlmFeedbackOff : ITF_AlarmHandler
 </details>
 
 <details>
-<summary><strong>p_itfAlmFeedbackOn</strong></summary>
+<summary><strong>[p_itfAlmFeedbackOn](ITF_AlarmHandler-%28ITF%29-GBL)</strong></summary>
 
 Get Alarm
 

@@ -37,8 +37,8 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
-| p_aitfCfgAlmECatSlaveDiag | Property | ARRAY[0..3] OF ITF_AlarmHandler_Config | FB_EtherCat_NetworkStatus_Config |  |
-| p_itfCfgAlmECatMaster | Property | ITF_AlarmHandler_Config | FB_EtherCat_NetworkStatus_Config |  |
+| [p_aitfCfgAlmECatSlaveDiag](ITF_AlarmHandler_Config-%28ITF%29-GBL) | Property | ARRAY[0..3] OF ITF_AlarmHandler_Config | FB_EtherCat_NetworkStatus_Config |  |
+| [p_itfCfgAlmECatMaster](ITF_AlarmHandler_Config-%28ITF%29-GBL) | Property | ITF_AlarmHandler_Config | FB_EtherCat_NetworkStatus_Config |  |
 
 ## Relationships
 

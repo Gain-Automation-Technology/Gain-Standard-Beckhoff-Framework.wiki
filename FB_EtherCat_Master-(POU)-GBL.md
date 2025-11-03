@@ -64,7 +64,7 @@ classDiagram
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
 | `i_bReqEnable` | `BOOL` | `` | Enable modules and alarms |
-| `i_itfConfig` | `ITF_EtherCat_NetworkStatus_Config` | `` |  |
+| `i_itfConfig` | [ITF_EtherCat_NetworkStatus_Config](ITF_EtherCat_NetworkStatus_Config-%28ITF%29-GBL) | `` |  |
 | `i_itfAlarmCollector` | `ITF_AlarmCollector_Connector` | `` |  |
 
 ## Outputs
@@ -78,6 +78,6 @@ classDiagram
 
 | Name | Type | Init | Description |
 | ---- | ---- | ---- | ----------- |
-| `iq_astExcludedSlaveAddresses` | `ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_ExcludeSlaveAlarm` | `` |  |
+| `iq_astExcludedSlaveAddresses` | [ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_ExcludeSlaveAlarm](ST_ECAT_ExcludeSlaveAlarm-%28DUT%29-GBL) | `` |  |
 
 

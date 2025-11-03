@@ -90,8 +90,8 @@ classDiagram
 | p_fCfgvelocityScaling_HmiMin | Property | LREAL | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
 | p_fCfgvelocityScaling_RpmMax | Property | LREAL | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
 | p_fCfgvelocityScaling_RpmMin | Property | LREAL | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
-| p_rastCfgDriveParameters | Property | REFERENCE TO ARRAY[0..Param_Machine.c_nCmMotorVfdLenzeI5xx_NrOfDriveParams - 1] OF ST_CM_MotorVFD_Lenze_i5xx_CoE_ServiceDataObject | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
-| p_rastCfgMotorParameter | Property | REFERENCE TO ARRAY[0..Param_Machine.c_nCmMotorVfdLenzeI5xx_NrOfMotorParams - 1] OF ST_CM_MotorVFD_Lenze_i5xx_Parameter | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
+| [p_rastCfgDriveParameters](ST_CM_MotorVFD_Lenze_i5xx_CoE_ServiceDataObject-%28DUT%29-GBL) | Property | REFERENCE TO ARRAY[0..Param_Machine.c_nCmMotorVfdLenzeI5xx_NrOfDriveParams - 1] OF ST_CM_MotorVFD_Lenze_i5xx_CoE_ServiceDataObject | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
+| [p_rastCfgMotorParameter](ST_CM_MotorVFD_Lenze_i5xx_Parameter-%28DUT%29-GBL) | Property | REFERENCE TO ARRAY[0..Param_Machine.c_nCmMotorVfdLenzeI5xx_NrOfMotorParams - 1] OF ST_CM_MotorVFD_Lenze_i5xx_Parameter | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
 | p_rstCfgAlmCommFault | Property | REFERENCE TO ST_AlarmHandler_Config | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
 | p_rstCfgAlmDriveError | Property | REFERENCE TO ST_AlarmHandler_Config | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
 | p_rstCfgAlmDriveInitFault | Property | REFERENCE TO ST_AlarmHandler_Config | FB_CM_MotorVFD_Lenze_i5xx_Config |  |

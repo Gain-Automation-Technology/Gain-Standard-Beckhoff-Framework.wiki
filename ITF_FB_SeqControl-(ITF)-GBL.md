@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/5_Auxiliary/Sequence/_DUTs/ITF_FB_SeqControl.TcIO](GBL/POUs/5_Auxiliary/Sequence/_DUTs/ITF_FB_SeqControl.TcIO)
+Source: [GBL/POUs/5_Auxiliary/Sequence/_DUTs/ITF_FB_SeqControl.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Sequence/_DUTs/ITF_FB_SeqControl.TcIO)
 
 ## Contents
 
@@ -25,7 +25,7 @@ classDiagram
         +p_bStaError : BOOL
         +p_bStaReady : BOOL
         +p_nActStep : INT
-        +p_rstaHistory : REFERENCE TO ARRAY[1..10] OF T_MaxString;
+        +p_rstaHistory : REFERENCE TO ARRAY[1..10] OF T_MaxString
         +p_sActStep : T_MaxString
         +p_tmStepTime : TIME
         +m_getResult() ITF_FB_SeqControl
@@ -41,7 +41,7 @@ classDiagram
 ## Methods
 
 <details>
-<summary><strong>m_getResult</strong> → ITF_FB_SeqControl</summary>
+<summary><strong>[m_getResult](ITF_FB_SeqControl-%28ITF%29-GBL)</strong> → ITF_FB_SeqControl</summary>
 
 Update the sequencer and get an interface to the sequencer
 Call this method after te CASE structure
@@ -146,7 +146,7 @@ PROPERTY p_nActStep : INT
 Active step time
 
 ```st
-PROPERTY p_rstaHistory : REFERENCE TO ARRAY[1..10] OF T_MaxString;
+PROPERTY p_rstaHistory : REFERENCE TO ARRAY[1..10] OF T_MaxString
 ```
 
 **Access:** Read

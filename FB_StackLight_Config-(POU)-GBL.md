@@ -55,12 +55,12 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_itfDoHorn | Property | ITF_DigitalOutput_Config | FB_StackLight_Config | Get/Set configuration |
-| p_itfDoStackLight_Blue | Property | ITF_DigitalOutput_Config | FB_StackLight_Config | Get/Set configuration |
-| p_itfDoStackLight_Green | Property | ITF_DigitalOutput_Config | FB_StackLight_Config | Get/Set configuration |
-| p_itfDoStackLight_Orange | Property | ITF_DigitalOutput_Config | FB_StackLight_Config | Get/Set configuration |
-| p_itfDoStackLight_Red | Property | ITF_DigitalOutput_Config | FB_StackLight_Config | Get/Set configuration |
-| p_itfDoStackLight_White | Property | ITF_DigitalOutput_Config | FB_StackLight_Config | Get/Set configuration |
+| [p_itfDoHorn](ITF_DigitalOutput_Config-%28ITF%29-GBL) | Property | ITF_DigitalOutput_Config | FB_StackLight_Config | Get/Set configuration |
+| [p_itfDoStackLight_Blue](ITF_DigitalOutput_Config-%28ITF%29-GBL) | Property | ITF_DigitalOutput_Config | FB_StackLight_Config | Get/Set configuration |
+| [p_itfDoStackLight_Green](ITF_DigitalOutput_Config-%28ITF%29-GBL) | Property | ITF_DigitalOutput_Config | FB_StackLight_Config | Get/Set configuration |
+| [p_itfDoStackLight_Orange](ITF_DigitalOutput_Config-%28ITF%29-GBL) | Property | ITF_DigitalOutput_Config | FB_StackLight_Config | Get/Set configuration |
+| [p_itfDoStackLight_Red](ITF_DigitalOutput_Config-%28ITF%29-GBL) | Property | ITF_DigitalOutput_Config | FB_StackLight_Config | Get/Set configuration |
+| [p_itfDoStackLight_White](ITF_DigitalOutput_Config-%28ITF%29-GBL) | Property | ITF_DigitalOutput_Config | FB_StackLight_Config | Get/Set configuration |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
 | p_tmStackLight_FlashTime | Property | TIME | FB_StackLight_Config | Get/Set configuration |
 

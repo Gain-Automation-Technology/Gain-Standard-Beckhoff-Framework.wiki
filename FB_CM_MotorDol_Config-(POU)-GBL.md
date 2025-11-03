@@ -67,9 +67,9 @@ classDiagram
 | m_Main | Method |  | FB_Base | Main method of the FB |
 | p_bCfgEnable | Property | BOOL | FB_CM_Base_Config | Get/Set configuration |
 | p_bCfgEnableReverse | Property | BOOL | FB_CM_MotorDol_Base_Config | Get/Set configuration |
-| p_itfAlmFeedbackFwd | Property | ITF_AlarmHandler_Config | FB_CM_MotorDol_Config | Get/Set configuration |
-| p_itfAlmFeedbackRev | Property | ITF_AlarmHandler_Config | FB_CM_MotorDol_Config | Get/Set configuration |
-| p_itfAlmThermal | Property | ITF_AlarmHandler_Config | FB_CM_MotorDol_Config | Get/Set configuration |
+| [p_itfAlmFeedbackFwd](ITF_AlarmHandler_Config-%28ITF%29-GBL) | Property | ITF_AlarmHandler_Config | FB_CM_MotorDol_Config | Get/Set configuration |
+| [p_itfAlmFeedbackRev](ITF_AlarmHandler_Config-%28ITF%29-GBL) | Property | ITF_AlarmHandler_Config | FB_CM_MotorDol_Config | Get/Set configuration |
+| [p_itfAlmThermal](ITF_AlarmHandler_Config-%28ITF%29-GBL) | Property | ITF_AlarmHandler_Config | FB_CM_MotorDol_Config | Get/Set configuration |
 | p_itfFbForward | Property | itf_DigitalInput_Config | FB_CM_MotorDol_Config | Get/Set configuration |
 | p_itfFbReverse | Property | itf_DigitalInput_Config | FB_CM_MotorDol_Config | Get/Set configuration |
 | p_itfForward | Property | itf_DigitalOutput_Config | FB_CM_MotorDol_Config | Get/Set configuration |

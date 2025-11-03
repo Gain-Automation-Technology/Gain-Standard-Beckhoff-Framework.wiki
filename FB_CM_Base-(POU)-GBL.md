@@ -63,7 +63,7 @@ classDiagram
 | p_bAlwManualCtrl | Property | bool | FB_CM_Base | Get &#39;Allow Manual Control&#39;  status |
 | p_bStaEnable | Property | BOOL | FB_CM_Base | Get &#39;Enabled&#39;  status |
 | [p_eAlarmState](E_Alarm_Severity-%28DUT%29-GBL) | Property | E_Alarm_Severity | FB_CM_Base | Highest active alarm state |
-| p_itfAlarmCollector | Property | ITF_AlarmCollector | FB_CM_Base | Status of the Alarm Collector |
+| [p_itfAlarmCollector](ITF_AlarmCollector-%28ITF%29-GBL) | Property | ITF_AlarmCollector | FB_CM_Base | Status of the Alarm Collector |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships
@@ -79,7 +79,7 @@ classDiagram
 | `i_bReqReset` | `BOOL` | `` | Request reset of all alarms. |
 | `i_bAlwManualCtrl` | `BOOL` | `FALSE` | Allow manual control from HMI block |
 | `i_bReqSimulation` | `BOOL` | `FALSE` | Request simulation, no hardware used/needed |
-| `i_itfAlarmCollector_Parent` | `ITF_AlarmCollector` | `` | Interface of the parent alarm collector |
+| `i_itfAlarmCollector_Parent` | [ITF_AlarmCollector](ITF_AlarmCollector-%28ITF%29-GBL) | `` | Interface of the parent alarm collector |
 
 
 

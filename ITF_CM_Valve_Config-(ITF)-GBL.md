@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GBL](GBL-library)
 
-Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve/_Config/ITF_CM_Valve_Config.TcIO](GBL/POUs/4_Control_Modules/Valve/CM_Valve/_Config/ITF_CM_Valve_Config.TcIO)
+Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve/_Config/ITF_CM_Valve_Config.TcIO](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Valve/CM_Valve/_Config/ITF_CM_Valve_Config.TcIO)
 
 ## Contents
 
@@ -23,8 +23,8 @@ classDiagram
         +p_itfCfgAlmFeedbackBothOn : ITF_AlarmHandler_Config
         +p_itfCfgAlmFeedbackOff : ITF_AlarmHandler_Config
         +p_itfCfgAlmFeedbackOn : ITF_AlarmHandler_Config
-        +p_ItfFeedbackOff : ITF_DigitalInput_Config;
-        +p_ItfFeedbackOn : ITF_DigitalInput_Config;
+        +p_ItfFeedbackOff : ITF_DigitalInput_Config
+        +p_ItfFeedbackOn : ITF_DigitalInput_Config
         +p_itfVvOff : ITF_DigitalOutput_Config
         +p_itfVvOn : ITF_DigitalOutput_Config
     }
@@ -37,7 +37,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_itfCfgAlmFeedbackBothOn</strong></summary>
+<summary><strong>[p_itfCfgAlmFeedbackBothOn](ITF_AlarmHandler_Config-%28ITF%29-GBL)</strong></summary>
 
 Get/Set configuration
 
@@ -50,7 +50,7 @@ PROPERTY p_itfCfgAlmFeedbackBothOn : ITF_AlarmHandler_Config
 </details>
 
 <details>
-<summary><strong>p_itfCfgAlmFeedbackOff</strong></summary>
+<summary><strong>[p_itfCfgAlmFeedbackOff](ITF_AlarmHandler_Config-%28ITF%29-GBL)</strong></summary>
 
 Get/Set configuration
 
@@ -63,7 +63,7 @@ PROPERTY p_itfCfgAlmFeedbackOff : ITF_AlarmHandler_Config
 </details>
 
 <details>
-<summary><strong>p_itfCfgAlmFeedbackOn</strong></summary>
+<summary><strong>[p_itfCfgAlmFeedbackOn](ITF_AlarmHandler_Config-%28ITF%29-GBL)</strong></summary>
 
 Get/Set configuration
 
@@ -76,12 +76,12 @@ PROPERTY p_itfCfgAlmFeedbackOn : ITF_AlarmHandler_Config
 </details>
 
 <details>
-<summary><strong>p_ItfFeedbackOff</strong></summary>
+<summary><strong>[p_ItfFeedbackOff](ITF_DigitalInput_Config-%28ITF%29-GBL)</strong></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_ItfFeedbackOff : ITF_DigitalInput_Config;
+PROPERTY p_ItfFeedbackOff : ITF_DigitalInput_Config
 ```
 
 **Access:** Read/Write
@@ -89,12 +89,12 @@ PROPERTY p_ItfFeedbackOff : ITF_DigitalInput_Config;
 </details>
 
 <details>
-<summary><strong>p_ItfFeedbackOn</strong></summary>
+<summary><strong>[p_ItfFeedbackOn](ITF_DigitalInput_Config-%28ITF%29-GBL)</strong></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_ItfFeedbackOn : ITF_DigitalInput_Config;
+PROPERTY p_ItfFeedbackOn : ITF_DigitalInput_Config
 ```
 
 **Access:** Read/Write
@@ -102,7 +102,7 @@ PROPERTY p_ItfFeedbackOn : ITF_DigitalInput_Config;
 </details>
 
 <details>
-<summary><strong>p_itfVvOff</strong></summary>
+<summary><strong>[p_itfVvOff](ITF_DigitalOutput_Config-%28ITF%29-GBL)</strong></summary>
 
 Get/Set configuration
 
@@ -115,7 +115,7 @@ PROPERTY p_itfVvOff : ITF_DigitalOutput_Config
 </details>
 
 <details>
-<summary><strong>p_itfVvOn</strong></summary>
+<summary><strong>[p_itfVvOn](ITF_DigitalOutput_Config-%28ITF%29-GBL)</strong></summary>
 
 Get/Set configuration
 
