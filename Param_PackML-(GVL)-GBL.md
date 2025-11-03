@@ -14,7 +14,7 @@ Source: [GBL/PARAMs/Param_PackML.TcGVL](https://github.com/Gain-Automation-Techn
 ```mermaid
 classDiagram
     class Param_PackML {
-        &lt;&lt;GVL Parameters&gt;&gt;
+        <<GVL Parameters>>
         INT c_nMaxNrOfChildrenPerParent = 5
         INT c_nMaxNrOfChildren = 20
         UINT c_nNrOfSubStates_Starting = 0

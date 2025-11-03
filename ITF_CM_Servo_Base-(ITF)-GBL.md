@@ -1,6 +1,6 @@
 
 <div style="margin-bottom: 12px;">
-	<a href="../" style="text-decoration:none;">⬅️ Back to GBL Library</a>
+	<a href="" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
 # ITF_CM_Servo_Base (INTERFACE)

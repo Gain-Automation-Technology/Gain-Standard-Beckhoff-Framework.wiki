@@ -14,7 +14,7 @@ Source: [GBL/PARAMs/Param_Alarms.TcGVL](https://github.com/Gain-Automation-Techn
 ```mermaid
 classDiagram
     class Param_Alarms {
-        &lt;&lt;GVL Parameters&gt;&gt;
+        <<GVL Parameters>>
         INT c_nAlarmManager_MaxNrOfResetBtn = 1
         UINT c_nMaxHandlersPerCollector = 50
         UINT c_nMaxChildCollectorsPerCollector = 50

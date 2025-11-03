@@ -14,7 +14,7 @@ Source: [GBL/PARAMs/Param_SequenceControl.TcGVL](https://github.com/Gain-Automat
 ```mermaid
 classDiagram
     class Param_SequenceControl {
-        &lt;&lt;GVL Parameters&gt;&gt;
+        <<GVL Parameters>>
         INT c_nSeqIdle = 0
         INT c_nSeqStart = 1
         INT c_nSeqReady = -1
