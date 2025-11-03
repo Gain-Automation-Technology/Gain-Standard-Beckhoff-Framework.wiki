@@ -3,7 +3,7 @@
 	<a href="GBL_HMI-library" style="text-decoration:none;">⬅️ Back to GBL_HMI Library</a>
 </div>
 
-[Home](Home) · [Data Types](Data-Types) · [GBL_HMI](GBL_HMI-library)
+[Home](Home) · [Data Types](all-Data-Types) · [GBL_HMI](GBL_HMI-library)
 
 Source: [GBL_HMI/POUs/4_Control_Modules/HMI_CM_Servo/DUT/ST_HMI_CM_Servo_Values.TcDUT](https://github.com/Gain-Automation-Technology/GBL_HMI/blob/main/GBL_HMI/POUs/4_Control_Modules/HMI_CM_Servo/DUT/ST_HMI_CM_Servo_Values.TcDUT)
 

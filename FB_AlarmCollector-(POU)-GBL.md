@@ -3,7 +3,7 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+[Home](Home) · [POUs](all-POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/1_Management_Layer/AlarmManagement/AlarmCollector/FB_AlarmCollector.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/1_Management_Layer/AlarmManagement/AlarmCollector/FB_AlarmCollector.TcPOU)
 
@@ -73,13 +73,13 @@ classDiagram
 | m_GetActiveAlarms | Method | UINT | FB_AlarmCollector | Get all alarms with a higher or same severity level as i_eMinSeverity |
 | m_GetCfgEventEntries | Method | ARRAY[1..10] OF TcEventEntry | FB_AlarmCollector | Get cfg event entries |
 | m_Main | Method |  | FB_AlarmCollector | Main method of the Alarm collector |
-| p_bStaDisabled | Property |  | FB_AlarmCollector | If true, the alarmcollector is disabled. |
-| p_bStaRaised | Property |  | FB_AlarmCollector | An alarm is raised |
-| p_eAlarmState | Property |  | FB_AlarmCollector | Highest active alarm state |
-| p_nStaNrOfAlarmHandlers | Property |  | FB_AlarmCollector | Actual number of assigned alarm handlers to the list of alarm handlers |
-| p_raitfAlarmHandlers | Property |  | FB_AlarmCollector | Reference to list of interfaces of alarm handlers |
-| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
-| p_stCfgEventEntry | Property |  | FB_AlarmCollector | Optional. Event entry |
+| p_bStaDisabled | Property | BOOL | FB_AlarmCollector | If true, the alarmcollector is disabled. |
+| p_bStaRaised | Property | BOOL | FB_AlarmCollector | An alarm is raised |
+| p_eAlarmState | Property | [E_Alarm_Severity](E_Alarm_Severity-%28DUT%29-GBL) | FB_AlarmCollector | Highest active alarm state |
+| p_nStaNrOfAlarmHandlers | Property | UINT | FB_AlarmCollector | Actual number of assigned alarm handlers to the list of alarm handlers |
+| p_raitfAlarmHandlers | Property | REFERENCE TO ARRAY[1..Param_Alarms.c_nMaxHandlersPerCollector] OF ITF_AlarmHandler | FB_AlarmCollector | Reference to list of interfaces of alarm handlers |
+| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_stCfgEventEntry | Property | TcEventEntry | FB_AlarmCollector | Optional. Event entry |
 
 ## Relationships
 

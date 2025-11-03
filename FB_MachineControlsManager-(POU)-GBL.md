@@ -3,7 +3,7 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+[Home](Home) · [POUs](all-POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/1_Management_Layer/MachineControlsManagement/FB_MachineControlsManager.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/1_Management_Layer/MachineControlsManagement/FB_MachineControlsManager.TcPOU)
 
@@ -77,13 +77,13 @@ classDiagram
 |------|------|----------|---------------|-------------|
 | m_AddHmi | Method | BOOL | FB_MachineControlsManager | Method to add HMI |
 | m_Main | Method |  | FB_MachineControlsManager | Main method of the Manager. |
-| p_bReqStart | Property | = &#39;call&#39;} | FB_MachineControlsManager |  |
-| p_bReqStop | Property | = &#39;call&#39;} | FB_MachineControlsManager |  |
-| p_eActMode | Property | = &#39;call&#39;} | FB_MachineControlsManager |  |
-| p_eActState | Property | = &#39;call&#39;} | FB_MachineControlsManager |  |
-| p_eReqMode | Property | = &#39;call&#39;} | FB_MachineControlsManager |  |
-| p_itfConfig | Property |  | FB_MachineControlsManager | Gets the interface to the configuration |
-| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
+| p_bReqStart | Property | BOOL | FB_MachineControlsManager |  |
+| p_bReqStop | Property | BOOL | FB_MachineControlsManager |  |
+| p_eActMode | Property | [E_PackML_Mode](E_PackML_Mode-%28DUT%29-GBL) | FB_MachineControlsManager |  |
+| p_eActState | Property | [E_PackML_State](E_PackML_State-%28DUT%29-GBL) | FB_MachineControlsManager |  |
+| p_eReqMode | Property | [E_PackML_Mode](E_PackML_Mode-%28DUT%29-GBL) | FB_MachineControlsManager |  |
+| p_itfConfig | Property | ITF_MachineControlsManager_Config | FB_MachineControlsManager | Gets the interface to the configuration |
+| p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships
 

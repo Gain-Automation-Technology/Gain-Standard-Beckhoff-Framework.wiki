@@ -3,7 +3,7 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+[Home](Home) · [POUs](all-POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/IO/AnalogInput/FB_AnalogInput.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/IO/AnalogInput/FB_AnalogInput.TcPOU)
 
@@ -65,13 +65,13 @@ classDiagram
 | m_Filter | Method | LREAL // Filtered value used at q_fStaValue and p_fStaValue | FB_AnalogInput | Filter the scaled value by as filtertime |
 | m_Main | Method |  | FB_AnalogInput | Main method of the FB |
 | m_Simulation | Method | BOOL | FB_AnalogInput | Method to turn the simulation on and set simulation value with i_fValue. |
-| p_bStaError | Property |  | FB_AnalogInput | Analogue input error status from hardware |
-| p_bStaOverrange | Property |  | FB_AnalogInput | Status overrange analogue input |
-| p_bStaUnderrange | Property |  | FB_AnalogInput | Status underrange analogue input |
-| p_fStaValue | Property |  | FB_AnalogInput | Scaled  value of analogue input in engineering units |
-| p_fStaValueRaw | Property |  | FB_AnalogInput | Raw value of analogue input |
-| p_itfConfig | Property |  | FB_AnalogInput | Gets the interface to the configuration |
-| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
+| p_bStaError | Property | BOOL | FB_AnalogInput | Analogue input error status from hardware |
+| p_bStaOverrange | Property | BOOL | FB_AnalogInput | Status overrange analogue input |
+| p_bStaUnderrange | Property | BOOL | FB_AnalogInput | Status underrange analogue input |
+| p_fStaValue | Property | LREAL | FB_AnalogInput | Scaled  value of analogue input in engineering units |
+| p_fStaValueRaw | Property | LREAL | FB_AnalogInput | Raw value of analogue input |
+| p_itfConfig | Property | ITF_AnalogInput_Config | FB_AnalogInput | Gets the interface to the configuration |
+| p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships
 

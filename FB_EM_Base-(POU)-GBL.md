@@ -3,7 +3,7 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+[Home](Home) · [POUs](all-POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/3_Equipment_Modules/Base/FB_EM_Base.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/3_Equipment_Modules/Base/FB_EM_Base.TcPOU)
 
@@ -65,11 +65,11 @@ classDiagram
 |------|------|----------|---------------|-------------|
 | m_AddHmi | Method |  | FB_EM_Base | Method to add HMI. Returns TRUE if HMI is added. |
 | m_Main | Method |  | FB_EM_Base | Main method of the FB |
-| p_bStaEnable | Property |  | FB_EM_Base | Get &#39;Enabled&#39;  status |
+| p_bStaEnable | Property | BOOL | FB_EM_Base | Get &#39;Enabled&#39;  status |
 | p_bStaSimulation_On | Property | BOOL | FB_EM_Base |  |
-| p_itfAlarmCollector | Property |  | FB_EM_Base | Property to get Alarm Collector status |
+| p_itfAlarmCollector | Property | ITF_AlarmCollector | FB_EM_Base | Property to get Alarm Collector status |
 | p_rstStaPackML | Property | REFERENCE TO ST_PackML_Status | FB_EM_Base |  |
-| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
+| p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships
 

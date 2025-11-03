@@ -3,7 +3,7 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+[Home](Home) · [POUs](all-POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Base/CM_MotorVFD_Base.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Base/CM_MotorVFD_Base.TcPOU)
 
@@ -72,11 +72,11 @@ classDiagram
 | m_StartFwd | Method |  | CM_MotorVFD_Base | Method to move the motor. Call once to start, use m_Stop to stop. Returns TRUE if motor is running at wanted speed AND in the wanted direction (Forward). |
 | m_StartRev | Method |  | CM_MotorVFD_Base | Method to, if allowed, reverse the motor. Call once to start, use m_Stop to stop. Returns TRUE if motor is running AT wanted speed AND in the wanted direction (Reverse). |
 | m_Stop | Method |  | CM_MotorVFD_Base | Method to stop the motor, enables brake and returns true when velocity is zero. Returns TRUE if motorspeed is equal to zero. |
-| p_bStaMovingFwd | Property |  | CM_MotorVFD_Base | Get a BOOLEAN indicating whether the motor is moving forward or not |
-| p_bStaMovingRev | Property |  | CM_MotorVFD_Base | Get a BOOLEAN indicating whether the motor is moving in reverse or not |
-| p_bStaRunAtVelocity | Property |  | CM_MotorVFD_Base | Property that returns BOOL whether the motor runs at commanded velocity |
-| p_bStaStandstill | Property |  | CM_MotorVFD_Base | Get a BOOLEAN indicating whether the motor is in standstill or not |
-| p_fStaActSpeed | Property |  | CM_MotorVFD_Base | Property that returns LREAL with the actual speed of the motor |
+| p_bStaMovingFwd | Property | BOOL | CM_MotorVFD_Base | Get a BOOLEAN indicating whether the motor is moving forward or not |
+| p_bStaMovingRev | Property | BOOL | CM_MotorVFD_Base | Get a BOOLEAN indicating whether the motor is moving in reverse or not |
+| p_bStaRunAtVelocity | Property | BOOL | CM_MotorVFD_Base | Property that returns BOOL whether the motor runs at commanded velocity |
+| p_bStaStandstill | Property | BOOL | CM_MotorVFD_Base | Get a BOOLEAN indicating whether the motor is in standstill or not |
+| p_fStaActSpeed | Property | LREAL | CM_MotorVFD_Base | Property that returns LREAL with the actual speed of the motor |
 
 ## Relationships
 

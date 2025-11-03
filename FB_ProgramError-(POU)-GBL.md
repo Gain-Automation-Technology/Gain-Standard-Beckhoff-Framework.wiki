@@ -3,7 +3,7 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+[Home](Home) · [POUs](all-POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/1_Management_Layer/AlarmManagement/ProgramError/FB_ProgramError.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/1_Management_Layer/AlarmManagement/ProgramError/FB_ProgramError.TcPOU)
 
@@ -52,9 +52,9 @@ classDiagram
 | m_CmdReset | Method |  | FB_ProgramError | Methode to reset all program errors |
 | m_CmdSet | Method |  | FB_ProgramError | Methode to set a program error and write to the logs |
 | m_Main | Method |  | FB_ProgramError | Main method of the FB |
-| p_bStaError | Property |  | FB_ProgramError | If true, the alarm is active. |
-| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
-| p_stLastErrorData | Property |  | FB_ProgramError | Data of the last program error |
+| p_bStaError | Property | BOOL | FB_ProgramError | If true, the alarm is active. |
+| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_stLastErrorData | Property | [ST_ProgramError](ST_ProgramError-%28DUT%29-GBL) | FB_ProgramError | Data of the last program error |
 
 ## Relationships
 

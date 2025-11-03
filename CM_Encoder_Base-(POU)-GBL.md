@@ -3,7 +3,7 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+[Home](Home) · [POUs](all-POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/4_Control_Modules/Motion/CM_Encoder_Base/CM_Encoder_Base.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_Encoder_Base/CM_Encoder_Base.TcPOU)
 
@@ -107,27 +107,27 @@ classDiagram
 | m_SetServoCommandError | Method |  | CM_Encoder_Base | Set Servo Command Error with i_sValue as Error value |
 | m_UpdateAxisState | Method |  | CM_Encoder_Base | Update the axis state. |
 | m_WritePositionBias | Method |  | CM_Encoder_Base | Write position bias.  Uses the Beckhoff library function MC_Home. Write the bias (&#39;AxisEncoderOffset&#39;) from &#39;i_stConfig.fSetReferencePos)&#39; to the axis.  Returns TRUE if servo is referenced AND ready to move. |
-| p_anActiveCamTables | Property |  | CM_Encoder_Base | // Active cam tables |
-| p_astCamtableState | Property |  | CM_Encoder_Base | Couple state of each active cam table |
-| p_bAlwManualCtrl | Property |  | FB_CM_Base | Get &#39;Allow Manual Control&#39;  status |
-| p_bStaEnable | Property |  | FB_CM_Base | Get &#39;Enabled&#39;  status |
-| p_bStaHomed | Property |  | CM_Encoder_Base | Get the status of the axis reference. TRUE = Axis is referenced, FALSE = Axis is not referenced. |
-| p_bStaReady | Property |  | CM_Encoder_Base | Get status servo is ready to move |
-| p_eAlarmState | Property |  | FB_CM_Base | Highest active alarm state |
-| p_fStaActAcc | Property |  | CM_Encoder_Base | Get actual acceleration |
-| p_fStaActPos | Property |  | CM_Encoder_Base | Get actual position |
-| p_fStaActSpeed | Property |  | CM_Encoder_Base | Get actual velocity |
-| p_fStaActTorque | Property |  | CM_Encoder_Base | Get fActualTorque |
-| p_fStaModuloActPos | Property |  | CM_Encoder_Base | Get actual position modulo |
-| p_itfAlarmCollector | Property |  | FB_CM_Base | Status of the Alarm Collector |
-| p_nStaModuloActTurns | Property |  | CM_Encoder_Base | Get turns modulo |
-| p_nStaNCErrorCode | Property |  | CM_Encoder_Base | Get s_nNCError |
+| p_anActiveCamTables | Property | ARRAY [0..7] OF UINT | CM_Encoder_Base | // Active cam tables |
+| p_astCamtableState | Property | ARRAY[0..7] OF NCTOPLC_AXIS_REF_CAMCOUPLINGSTATE | CM_Encoder_Base | Couple state of each active cam table |
+| p_bAlwManualCtrl | Property | bool | FB_CM_Base | Get &#39;Allow Manual Control&#39;  status |
+| p_bStaEnable | Property | BOOL | FB_CM_Base | Get &#39;Enabled&#39;  status |
+| p_bStaHomed | Property | BOOL | CM_Encoder_Base | Get the status of the axis reference. TRUE = Axis is referenced, FALSE = Axis is not referenced. |
+| p_bStaReady | Property | BOOL | CM_Encoder_Base | Get status servo is ready to move |
+| p_eAlarmState | Property | [E_Alarm_Severity](E_Alarm_Severity-%28DUT%29-GBL) | FB_CM_Base | Highest active alarm state |
+| p_fStaActAcc | Property | LREAL | CM_Encoder_Base | Get actual acceleration |
+| p_fStaActPos | Property | LREAL | CM_Encoder_Base | Get actual position |
+| p_fStaActSpeed | Property | LREAL | CM_Encoder_Base | Get actual velocity |
+| p_fStaActTorque | Property | LREAL | CM_Encoder_Base | Get fActualTorque |
+| p_fStaModuloActPos | Property | LREAL | CM_Encoder_Base | Get actual position modulo |
+| p_itfAlarmCollector | Property | ITF_AlarmCollector | FB_CM_Base | Status of the Alarm Collector |
+| p_nStaModuloActTurns | Property | DINT | CM_Encoder_Base | Get turns modulo |
+| p_nStaNCErrorCode | Property | UDINT | CM_Encoder_Base | Get s_nNCError |
 | p_pIQAxis | Property | POINTER TO AXIS_REF | CM_Encoder_Base |  |
-| p_rstAxisParameterSet | Property |  | CM_Encoder_Base | Get reference of s_stParameterSet |
-| p_rstAxisRef | Property |  | CM_Encoder_Base | Get reference of IQ_Axis |
-| p_rstAxisStatus | Property |  | CM_Encoder_Base | Get reference of IQ_Axis.Status |
-| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
-| p_stNcToPlc | Property |  | CM_Encoder_Base | Get values of NCTOPLC |
+| p_rstAxisParameterSet | Property | REFERENCE TO ST_AxisParameterSet | CM_Encoder_Base | Get reference of s_stParameterSet |
+| p_rstAxisRef | Property | REFERENCE TO AXIS_REF | CM_Encoder_Base | Get reference of IQ_Axis |
+| p_rstAxisStatus | Property | REFERENCE TO ST_AxisStatus | CM_Encoder_Base | Get reference of IQ_Axis.Status |
+| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_stNcToPlc | Property | NCTOPLC_AXIS_REF | CM_Encoder_Base | Get values of NCTOPLC |
 
 ## Relationships
 

@@ -3,7 +3,7 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+[Home](Home) · [POUs](all-POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoAX5000/CM_ServoAX5000.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_ServoAX5000/CM_ServoAX5000.TcPOU)
 
@@ -153,50 +153,50 @@ classDiagram
 | m_Stop | Method | BOOL | CM_Servo_Base | Stops an axis with a defined braking ramp and locks it against other motion commands. Uses the Beckhoff library function MC_Stop    Returns TRUE if axis has stopped. |
 | m_UpdateAxisState | Method | TON | CM_Servo_Base | Update the axis state. |
 | m_WritePositionBias | Method | BOOL | CM_Encoder_Base | Write position bias.  Uses the Beckhoff library function MC_Home. Write the bias (&#39;AxisEncoderOffset&#39;) from &#39;i_stConfig.fSetReferencePos)&#39; to the axis.  Returns TRUE if servo is referenced AND ready to move. |
-| p_anActiveCamTables | Property |  | CM_Encoder_Base | // Active cam tables |
-| p_anActiveCamTables | Property |  | CM_Servo_Base | // Active cam tables |
-| p_astCamtableState | Property |  | CM_Encoder_Base | Couple state of each active cam table |
-| p_astCamtableState | Property |  | CM_Servo_Base | Couple state of each active cam table |
-| p_bAlwManualCtrl | Property |  | FB_CM_Base | Get &#39;Allow Manual Control&#39;  status |
-| p_bStaAxisPowerOn | Property |  | CM_Servo_Base | Get the status of the Axis. TRUE = enabled, FALSE = disabled. |
-| p_bStaBrakeUnlocked | Property |  | CM_ServoAX5000 | Get the status of the brake. TRUE = unlocked, FALSE = locked. |
-| p_bStaEnable | Property |  | FB_CM_Base | Get &#39;Enabled&#39;  status |
-| p_bStaHomed | Property |  | CM_Encoder_Base | Get the status of the axis reference. TRUE = Axis is referenced, FALSE = Axis is not referenced. |
-| p_bStaInPos | Property |  | CM_Servo_Base | Get the status of the position of the axis. TRUE = in position, FALSE = not in position. |
-| p_bStaInPositionTolerance | Property |  | CM_Servo_Base | Get the status of the position of the axis with tolerance. TRUE = in position, FALSE = not in position. |
-| p_bStaInSynchronizedMotion | Property |  | CM_Servo_Base | Get the status of servo is synchronised and moves synchronously |
-| p_bStaReady | Property |  | CM_Encoder_Base | Get status servo is ready to move |
-| p_bStaReady | Property |  | CM_Servo_Base | Get status servo is ready to move |
-| p_eAlarmState | Property |  | FB_CM_Base | Highest active alarm state |
-| p_eStaCoupleState | Property |  | CM_Servo_Base | Get couple state |
-| p_fStaActAcc | Property |  | CM_Encoder_Base | Get actual acceleration |
-| p_fStaActPos | Property |  | CM_Encoder_Base | Get actual position |
-| p_fStaActSpeed | Property |  | CM_Encoder_Base | Get actual velocity |
-| p_fStaActTorque | Property |  | CM_ServoAX5000 | Get fActualTorque |
-| p_fStaModuloActPos | Property |  | CM_Encoder_Base | Get actual position modulo |
-| p_fStaModuloSetPos | Property |  | CM_Servo_Base | Get the commanded position modulo |
-| p_fStaPosDiff | Property |  | CM_Servo_Base | Get actual lag distance |
-| p_fStaReqPosition | Property |  | CM_Servo_Base | Requested position at the start of a command |
-| p_fStaSetAcc | Property |  | CM_Servo_Base | Get commanded Acceleration |
-| p_fStaSetJerk | Property |  | CM_Servo_Base | Get commanded position |
-| p_fStaSetPos | Property |  | CM_Servo_Base | Get commanded position |
-| p_fStaSetVelo | Property |  | CM_Servo_Base | Get the commanded speed |
-| p_itfAlarmCollector | Property |  | FB_CM_Base | Status of the Alarm Collector |
-| p_itfAlarms | Property |  | CM_ServoAX5000 | Gets the interface to the alarms |
-| p_itfConfig | Property |  | CM_ServoAX5000 | Gets the interface to the configuration |
-| p_itfHardware | Property |  | CM_ServoAX5000 | Gets the interface to the hardware |
-| p_itfStaReferenceSensor | Property |  | CM_ServoAX5000 | Get the interface of the reference sensor. |
-| p_itfStatistics | Property |  | CM_ServoAX5000 | Gets the interface to the Statistics |
-| p_nModuloSetTurns | Property |  | CM_Servo_Base | Get commanded turns modulo |
-| p_nStaDriveErrorCode | Property |  | CM_ServoAX5000 | Get s_nDriveError |
-| p_nStaModuloActTurns | Property |  | CM_Encoder_Base | Get turns modulo |
-| p_nStaNCErrorCode | Property |  | CM_Encoder_Base | Get s_nNCError |
+| p_anActiveCamTables | Property | ARRAY [0..7] OF UINT | CM_Encoder_Base | // Active cam tables |
+| p_anActiveCamTables | Property | ARRAY [0..7] OF UINT | CM_Servo_Base | // Active cam tables |
+| p_astCamtableState | Property | ARRAY[0..7] OF NCTOPLC_AXIS_REF_CAMCOUPLINGSTATE | CM_Encoder_Base | Couple state of each active cam table |
+| p_astCamtableState | Property | ARRAY[0..7] OF NCTOPLC_AXIS_REF_CAMCOUPLINGSTATE | CM_Servo_Base | Couple state of each active cam table |
+| p_bAlwManualCtrl | Property | bool | FB_CM_Base | Get &#39;Allow Manual Control&#39;  status |
+| p_bStaAxisPowerOn | Property | BOOL | CM_Servo_Base | Get the status of the Axis. TRUE = enabled, FALSE = disabled. |
+| p_bStaBrakeUnlocked | Property | BOOL | CM_ServoAX5000 | Get the status of the brake. TRUE = unlocked, FALSE = locked. |
+| p_bStaEnable | Property | BOOL | FB_CM_Base | Get &#39;Enabled&#39;  status |
+| p_bStaHomed | Property | BOOL | CM_Encoder_Base | Get the status of the axis reference. TRUE = Axis is referenced, FALSE = Axis is not referenced. |
+| p_bStaInPos | Property | BOOL | CM_Servo_Base | Get the status of the position of the axis. TRUE = in position, FALSE = not in position. |
+| p_bStaInPositionTolerance | Property | BOOL | CM_Servo_Base | Get the status of the position of the axis with tolerance. TRUE = in position, FALSE = not in position. |
+| p_bStaInSynchronizedMotion | Property | BOOL | CM_Servo_Base | Get the status of servo is synchronised and moves synchronously |
+| p_bStaReady | Property | BOOL | CM_Encoder_Base | Get status servo is ready to move |
+| p_bStaReady | Property | BOOL | CM_Servo_Base | Get status servo is ready to move |
+| p_eAlarmState | Property | [E_Alarm_Severity](E_Alarm_Severity-%28DUT%29-GBL) | FB_CM_Base | Highest active alarm state |
+| p_eStaCoupleState | Property | [E_CM_Servo_CoupleState](E_CM_Servo_CoupleState-%28DUT%29-GBL) | CM_Servo_Base | Get couple state |
+| p_fStaActAcc | Property | LREAL | CM_Encoder_Base | Get actual acceleration |
+| p_fStaActPos | Property | LREAL | CM_Encoder_Base | Get actual position |
+| p_fStaActSpeed | Property | LREAL | CM_Encoder_Base | Get actual velocity |
+| p_fStaActTorque | Property | LREAL | CM_ServoAX5000 | Get fActualTorque |
+| p_fStaModuloActPos | Property | LREAL | CM_Encoder_Base | Get actual position modulo |
+| p_fStaModuloSetPos | Property | LREAL | CM_Servo_Base | Get the commanded position modulo |
+| p_fStaPosDiff | Property | LREAL | CM_Servo_Base | Get actual lag distance |
+| p_fStaReqPosition | Property | LREAL | CM_Servo_Base | Requested position at the start of a command |
+| p_fStaSetAcc | Property | LREAL | CM_Servo_Base | Get commanded Acceleration |
+| p_fStaSetJerk | Property | LREAL | CM_Servo_Base | Get commanded position |
+| p_fStaSetPos | Property | LREAL | CM_Servo_Base | Get commanded position |
+| p_fStaSetVelo | Property | LREAL | CM_Servo_Base | Get the commanded speed |
+| p_itfAlarmCollector | Property | ITF_AlarmCollector | FB_CM_Base | Status of the Alarm Collector |
+| p_itfAlarms | Property | ITF_CM_ServoAX5000_Alarms | CM_ServoAX5000 | Gets the interface to the alarms |
+| p_itfConfig | Property | ITF_CM_ServoAX5000_Config | CM_ServoAX5000 | Gets the interface to the configuration |
+| p_itfHardware | Property | ITF_CM_ServoAX5000_Hardware | CM_ServoAX5000 | Gets the interface to the hardware |
+| p_itfStaReferenceSensor | Property | ITF_DigitalInput | CM_ServoAX5000 | Get the interface of the reference sensor. |
+| p_itfStatistics | Property | ITF_CM_Base_Statistics | CM_ServoAX5000 | Gets the interface to the Statistics |
+| p_nModuloSetTurns | Property | DINT | CM_Servo_Base | Get commanded turns modulo |
+| p_nStaDriveErrorCode | Property | UDINT | CM_ServoAX5000 | Get s_nDriveError |
+| p_nStaModuloActTurns | Property | DINT | CM_Encoder_Base | Get turns modulo |
+| p_nStaNCErrorCode | Property | UDINT | CM_Encoder_Base | Get s_nNCError |
 | p_pIQAxis | Property | POINTER TO AXIS_REF | CM_Encoder_Base |  |
-| p_rstAxisParameterSet | Property |  | CM_Encoder_Base | Get reference of s_stParameterSet |
-| p_rstAxisRef | Property |  | CM_Encoder_Base | Get reference of IQ_Axis |
-| p_rstAxisStatus | Property |  | CM_Encoder_Base | Get reference of IQ_Axis.Status |
-| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
-| p_stNcToPlc | Property |  | CM_Encoder_Base | Get values of NCTOPLC |
+| p_rstAxisParameterSet | Property | REFERENCE TO ST_AxisParameterSet | CM_Encoder_Base | Get reference of s_stParameterSet |
+| p_rstAxisRef | Property | REFERENCE TO AXIS_REF | CM_Encoder_Base | Get reference of IQ_Axis |
+| p_rstAxisStatus | Property | REFERENCE TO ST_AxisStatus | CM_Encoder_Base | Get reference of IQ_Axis.Status |
+| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_stNcToPlc | Property | NCTOPLC_AXIS_REF | CM_Encoder_Base | Get values of NCTOPLC |
 
 ## Relationships
 

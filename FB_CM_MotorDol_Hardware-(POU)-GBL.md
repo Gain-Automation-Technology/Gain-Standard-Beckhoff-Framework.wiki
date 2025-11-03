@@ -3,7 +3,7 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+[Home](Home) · [POUs](all-POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Hardware/FB_CM_MotorDol_Hardware.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Hardware/FB_CM_MotorDol_Hardware.TcPOU)
 
@@ -53,13 +53,13 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_itfFbForward | Property |  | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
-| p_itfFbReverse | Property |  | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
-| p_itfForward | Property |  | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
-| p_itfReverse | Property |  | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
-| p_itfStart | Property |  | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
-| p_itfThThermOk | Property |  | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
-| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
+| p_itfFbForward | Property | ITF_DigitalInput | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
+| p_itfFbReverse | Property | ITF_DigitalInput | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
+| p_itfForward | Property | ITF_DigitalOutput | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
+| p_itfReverse | Property | ITF_DigitalOutput | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
+| p_itfStart | Property | ITF_DigitalOutput | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
+| p_itfThThermOk | Property | ITF_DigitalInput | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
+| p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships
 

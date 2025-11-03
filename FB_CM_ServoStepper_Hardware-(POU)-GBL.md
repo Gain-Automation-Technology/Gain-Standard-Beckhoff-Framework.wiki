@@ -3,7 +3,7 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+[Home](Home) · [POUs](all-POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/4_Control_Modules/Motion/CM_ServoStepper/_Hardware/FB_CM_ServoStepper_Hardware.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_ServoStepper/_Hardware/FB_CM_ServoStepper_Hardware.TcPOU)
 
@@ -44,9 +44,9 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_itfDtReference | Property |  | FB_CM_ServoStepper_Hardware | Get/Set hardware interface |
-| p_nDriveDiagCode | Property |  | FB_CM_ServoStepper_Hardware | Get the drive diagnose from the hardware |
-| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
+| p_itfDtReference | Property | ITF_DigitalInput | FB_CM_ServoStepper_Hardware | Get/Set hardware interface |
+| p_nDriveDiagCode | Property | UDINT | FB_CM_ServoStepper_Hardware | Get the drive diagnose from the hardware |
+| p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships
 

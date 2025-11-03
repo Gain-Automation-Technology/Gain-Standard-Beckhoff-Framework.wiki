@@ -3,7 +3,7 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+[Home](Home) · [POUs](all-POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Base/_DUTs/FB_CM_MotorVFD_Base_Statistics.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Base/_DUTs/FB_CM_MotorVFD_Base_Statistics.TcPOU)
 
@@ -46,11 +46,11 @@ classDiagram
 | m_IncCntFaults | Method |  | FB_CM_Base_Statistics | Inc cnt faults |
 | m_Main | Method |  | FB_Base | Main method of the FB |
 | m_Reset | Method |  | FB_CM_Base_Statistics | Reset state |
-| p_nCntFaults | Property |  | FB_CM_Base_Statistics | Get/Set configuration |
+| p_nCntFaults | Property | ULINT | FB_CM_Base_Statistics | Get/Set configuration |
 | p_nCntStartFwd | Property | ULINT | FB_CM_MotorVFD_Base_Statistics |  |
 | p_nCntStartRev | Property | ULINT | FB_CM_MotorVFD_Base_Statistics |  |
 | p_nCntStop | Property | ULINT | FB_CM_MotorVFD_Base_Statistics |  |
-| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
+| p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships
 

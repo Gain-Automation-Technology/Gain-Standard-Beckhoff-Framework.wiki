@@ -3,7 +3,7 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+[Home](Home) · [POUs](all-POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve/CM_Valve.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Valve/CM_Valve/CM_Valve.TcPOU)
 
@@ -66,18 +66,18 @@ classDiagram
 | m_Off | Method |  | CM_Valve_Base | Switch the valve off.  Returns TRUE if Valvue is in OFF position |
 | m_On | Method |  | CM_Valve_Base | Switch the valve on.  Returns TRUE IF Valvue is in ON position. |
 | m_Release | Method |  | CM_Valve_Base | Release the valve, the commands s_bCmdOn and s_bCmdOff will both be set to FALSE.   Returns TRUE if valve is in released or unknown position |
-| p_bAlwManualCtrl | Property |  | FB_CM_Base | Get &#39;Allow Manual Control&#39;  status |
-| p_bStaEnable | Property |  | FB_CM_Base | Get &#39;Enabled&#39;  status |
-| p_bStaPosOff | Property |  | CM_Valve_Base | Get the status of the valve when in OFF position. Returns TRUE when valve in OFF position, return FALSE when valve is not in OFF Position |
-| p_bStaPosOn | Property |  | CM_Valve_Base | Get the status of the valve when in ON position. Returns TRUE when valve in ON position, return FALSE when valve is not in ON Position |
-| p_bStaPosReleased | Property |  | CM_Valve_Base | Get the status of the valve when released. Returns TRUE when valve is released, return FALSE when valve is not released |
-| p_eAlarmState | Property |  | FB_CM_Base | Highest active alarm state |
-| p_itfAlarmCollector | Property |  | FB_CM_Base | Status of the Alarm Collector |
-| p_itfAlarms | Property |  | CM_Valve | Gets the interface to the alarms |
-| p_itfConfig | Property |  | CM_Valve | Gets the interface to the configuration |
-| p_itfHardware | Property |  | CM_Valve | Gets the interface to the hardware |
-| p_itfStatistics | Property |  | CM_Valve | Gets the interface to the Statistics |
-| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
+| p_bAlwManualCtrl | Property | bool | FB_CM_Base | Get &#39;Allow Manual Control&#39;  status |
+| p_bStaEnable | Property | BOOL | FB_CM_Base | Get &#39;Enabled&#39;  status |
+| p_bStaPosOff | Property | BOOL | CM_Valve_Base | Get the status of the valve when in OFF position. Returns TRUE when valve in OFF position, return FALSE when valve is not in OFF Position |
+| p_bStaPosOn | Property | BOOL | CM_Valve_Base | Get the status of the valve when in ON position. Returns TRUE when valve in ON position, return FALSE when valve is not in ON Position |
+| p_bStaPosReleased | Property | BOOL | CM_Valve_Base | Get the status of the valve when released. Returns TRUE when valve is released, return FALSE when valve is not released |
+| p_eAlarmState | Property | [E_Alarm_Severity](E_Alarm_Severity-%28DUT%29-GBL) | FB_CM_Base | Highest active alarm state |
+| p_itfAlarmCollector | Property | ITF_AlarmCollector | FB_CM_Base | Status of the Alarm Collector |
+| p_itfAlarms | Property | ITF_CM_Valve_Alarms | CM_Valve | Gets the interface to the alarms |
+| p_itfConfig | Property | ITF_CM_Valve_Config | CM_Valve | Gets the interface to the configuration |
+| p_itfHardware | Property | ITF_CM_Valve_Hardware | CM_Valve | Gets the interface to the hardware |
+| p_itfStatistics | Property | ITF_CM_Valve_Statistics | CM_Valve | Gets the interface to the Statistics |
+| p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships
 

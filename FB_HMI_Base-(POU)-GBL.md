@@ -3,7 +3,7 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+[Home](Home) · [POUs](all-POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/HMI/HMI_Base/FB_HMI_Base.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/HMI/HMI_Base/FB_HMI_Base.TcPOU)
 
@@ -47,7 +47,7 @@ classDiagram
 | m_HmiControl | Method |  | FB_HMI_Base | Process inputs from HMI (e.g., buttons). If applicable, apply limitations and conversion to local variables. |
 | m_HmiUpdateStates | Method |  | FB_HMI_Base | Write relevant status/data towards HMI. |
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
+| p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships
 

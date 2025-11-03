@@ -3,7 +3,7 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+[Home](Home) · [POUs](all-POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Alarms/FB_CM_MotorDol_Alarms.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Alarms/FB_CM_MotorDol_Alarms.TcPOU)
 
@@ -47,10 +47,10 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_itfAlmFeedbackFwd | Property |  | FB_CM_MotorDol_Alarms | Get/Set alarm interface |
-| p_itfAlmFeedbackRev | Property |  | FB_CM_MotorDol_Alarms | Get/Set alarm interface |
-| p_itfAlmThermal | Property |  | FB_CM_MotorDol_Alarms | Get/Set alarm interface |
-| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
+| p_itfAlmFeedbackFwd | Property | ITF_AlarmHandler | FB_CM_MotorDol_Alarms | Get/Set alarm interface |
+| p_itfAlmFeedbackRev | Property | ITF_AlarmHandler | FB_CM_MotorDol_Alarms | Get/Set alarm interface |
+| p_itfAlmThermal | Property | ITF_AlarmHandler | FB_CM_MotorDol_Alarms | Get/Set alarm interface |
+| p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships
 

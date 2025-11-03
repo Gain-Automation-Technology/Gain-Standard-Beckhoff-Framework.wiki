@@ -3,7 +3,7 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+[Home](Home) · [POUs](all-POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/IO/AnalogOutput/FB_AnalogOutput.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/IO/AnalogOutput/FB_AnalogOutput.TcPOU)
 
@@ -56,10 +56,10 @@ classDiagram
 | m_ForceOff | Method |  | FB_AnalogOutput | Turn force value off and reset the force value. Returns TRUE if forcing is not turned off. |
 | m_ForceOn | Method |  | FB_AnalogOutput | Turn force value on and set the value with i_fValue. Returns TRUE if forcing is turned on. |
 | m_Main | Method |  | FB_AnalogOutput | Main method of the FB |
-| p_fStaValueRaw | Property |  | FB_AnalogOutput | Raw value of analogue output |
-| p_fValue | Property |  | FB_AnalogOutput | Output data value in engineering units |
-| p_itfConfig | Property |  | FB_AnalogOutput | Gets the interface to the configuration |
-| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
+| p_fStaValueRaw | Property | LREAL | FB_AnalogOutput | Raw value of analogue output |
+| p_fValue | Property | LREAL | FB_AnalogOutput | Output data value in engineering units |
+| p_itfConfig | Property | ITF_AnalogOutput_Config | FB_AnalogOutput | Gets the interface to the configuration |
+| p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships
 

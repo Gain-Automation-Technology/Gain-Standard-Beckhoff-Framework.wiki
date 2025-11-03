@@ -3,7 +3,7 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+[Home](Home) · [POUs](all-POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/1_Management_Layer/MachineControlsManagement/_Config/FB_MachineControlsManager_Config.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/1_Management_Layer/MachineControlsManagement/_Config/FB_MachineControlsManager_Config.TcPOU)
 
@@ -53,13 +53,13 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_aItfDiBtnStart | Property |  | FB_MachineControlsManager_Config | Get/Set configuration |
-| p_aItfDiBtnStop | Property |  | FB_MachineControlsManager_Config | Get/Set configuration |
-| p_itfDoStartButtonLight | Property |  | FB_MachineControlsManager_Config | Get/Set configuration |
-| p_itfDoStopButtonLight | Property |  | FB_MachineControlsManager_Config | Get/Set configuration |
-| p_itfStackLight | Property |  | FB_MachineControlsManager_Config | Get/Set configuration |
-| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
-| p_tmStartButtonLight_FlashTime | Property |  | FB_MachineControlsManager_Config | Get/Set configuration |
+| p_aItfDiBtnStart | Property | ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStartButtons] OF ITF_DigitalInput_Config | FB_MachineControlsManager_Config | Get/Set configuration |
+| p_aItfDiBtnStop | Property | ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStopButtons] OF ITF_DigitalInput_Config | FB_MachineControlsManager_Config | Get/Set configuration |
+| p_itfDoStartButtonLight | Property | ITF_DigitalOutput_Config | FB_MachineControlsManager_Config | Get/Set configuration |
+| p_itfDoStopButtonLight | Property | ITF_DigitalOutput_Config | FB_MachineControlsManager_Config | Get/Set configuration |
+| p_itfStackLight | Property | ITF_StackLight_Config | FB_MachineControlsManager_Config | Get/Set configuration |
+| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_tmStartButtonLight_FlashTime | Property | TIME | FB_MachineControlsManager_Config | Get/Set configuration |
 
 ## Relationships
 

@@ -3,7 +3,7 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+[Home](Home) · [POUs](all-POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/CM_MotorVFD_Lenze_i5xx.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Lenze_i5xx/CM_MotorVFD_Lenze_i5xx.TcPOU)
 
@@ -90,14 +90,14 @@ classDiagram
 | m_StartRev | Method |  | CM_MotorVFD_Lenze_i5xx | Method to, if allowed, reverse the motor. Call once to start, use M_Halt to stop. Returns TRUE if motor is running AT wanted speed AND in the wanted direction (Reverse). |
 | m_Stop | Method |  | CM_MotorVFD_Base | Method to stop the motor, enables brake and returns true when velocity is zero. Returns TRUE if motorspeed is equal to zero. |
 | m_WriteParameters | Method |  | CM_MotorVFD_Lenze_i5xx | Method to Load all configured servicedata parameters to the inverter and give the command to store them.  Items will be retrieved FROM stServiceData.astParameter[x].rLocalPar. Returns TRUE if parameters are written or has failed to write all parameters. |
-| p_bStaMovingFwd | Property |  | CM_MotorVFD_Base | Get a BOOLEAN indicating whether the motor is moving forward or not |
-| p_bStaMovingRev | Property |  | CM_MotorVFD_Base | Get a BOOLEAN indicating whether the motor is moving in reverse or not |
-| p_bStaReady | Property |  | CM_MotorVFD_Lenze_i5xx | Get a BOOLEAN indicating whether the motor is ready or not |
-| p_bStaRunAtVelocity | Property |  | CM_MotorVFD_Base | Property that returns BOOL whether the motor runs at commanded velocity |
-| p_bStaStandstill | Property |  | CM_MotorVFD_Base | Get a BOOLEAN indicating whether the motor is in standstill or not |
-| p_fStaActSpeed | Property |  | CM_MotorVFD_Base | Property that returns LREAL with the actual speed of the motor |
-| p_itfConfig | Property |  | CM_MotorVFD_Lenze_i5xx | Gets the interface to the configuration |
-| p_itfStatistics | Property |  | CM_MotorVFD_Lenze_i5xx | Gets the interface to the Statistics |
+| p_bStaMovingFwd | Property | BOOL | CM_MotorVFD_Base | Get a BOOLEAN indicating whether the motor is moving forward or not |
+| p_bStaMovingRev | Property | BOOL | CM_MotorVFD_Base | Get a BOOLEAN indicating whether the motor is moving in reverse or not |
+| p_bStaReady | Property | BOOL | CM_MotorVFD_Lenze_i5xx | Get a BOOLEAN indicating whether the motor is ready or not |
+| p_bStaRunAtVelocity | Property | BOOL | CM_MotorVFD_Base | Property that returns BOOL whether the motor runs at commanded velocity |
+| p_bStaStandstill | Property | BOOL | CM_MotorVFD_Base | Get a BOOLEAN indicating whether the motor is in standstill or not |
+| p_fStaActSpeed | Property | LREAL | CM_MotorVFD_Base | Property that returns LREAL with the actual speed of the motor |
+| p_itfConfig | Property | ITF_CM_MotorVFD_Lenze_i5xx_Config | CM_MotorVFD_Lenze_i5xx | Gets the interface to the configuration |
+| p_itfStatistics | Property | ITF_CM_MotorVFD_Lenze_i5xx_Statistics | CM_MotorVFD_Lenze_i5xx | Gets the interface to the Statistics |
 
 ## Relationships
 

@@ -3,7 +3,7 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+[Home](Home) · [POUs](all-POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_Base/CM_MotorDol_Base.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_Base/CM_MotorDol_Base.TcPOU)
 
@@ -75,15 +75,15 @@ classDiagram
 | m_StartFwd | Method |  | CM_MotorDol_Base | Start moving the motor forward. Returns TRUE when motor is running forward |
 | m_StartRev | Method |  | CM_MotorDol_Base | Start moving the motor in reverse Returns TRUE if motor is running in reverse |
 | m_Stop | Method |  | CM_MotorDol_Base | Stop the motor.  Returns TRUE if motor has stopped. |
-| p_bAlwManualCtrl | Property |  | FB_CM_Base | Get &#39;Allow Manual Control&#39;  status |
-| p_bStaEnable | Property |  | FB_CM_Base | Get &#39;Enabled&#39;  status |
-| p_bStaReady | Property |  | CM_MotorDol_Base | Get a BOOLEAN indicating whether the motor is ready or not |
-| p_bStaRunningFwd | Property |  | CM_MotorDol_Base | Get a BOOLEAN indicating whether the motor is moving forward or not |
-| p_bStaRunningRev | Property |  | CM_MotorDol_Base | Get a BOOLEAN indicating whether the motor is moving in reverse or not |
-| p_bStaStandstill | Property |  | CM_MotorDol_Base | Get a BOOLEAN indicating whether the motor is in standstill or not |
-| p_eAlarmState | Property |  | FB_CM_Base | Highest active alarm state |
-| p_itfAlarmCollector | Property |  | FB_CM_Base | Status of the Alarm Collector |
-| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
+| p_bAlwManualCtrl | Property | bool | FB_CM_Base | Get &#39;Allow Manual Control&#39;  status |
+| p_bStaEnable | Property | BOOL | FB_CM_Base | Get &#39;Enabled&#39;  status |
+| p_bStaReady | Property | BOOL | CM_MotorDol_Base | Get a BOOLEAN indicating whether the motor is ready or not |
+| p_bStaRunningFwd | Property | BOOL | CM_MotorDol_Base | Get a BOOLEAN indicating whether the motor is moving forward or not |
+| p_bStaRunningRev | Property | BOOL | CM_MotorDol_Base | Get a BOOLEAN indicating whether the motor is moving in reverse or not |
+| p_bStaStandstill | Property | BOOL | CM_MotorDol_Base | Get a BOOLEAN indicating whether the motor is in standstill or not |
+| p_eAlarmState | Property | [E_Alarm_Severity](E_Alarm_Severity-%28DUT%29-GBL) | FB_CM_Base | Highest active alarm state |
+| p_itfAlarmCollector | Property | ITF_AlarmCollector | FB_CM_Base | Status of the Alarm Collector |
+| p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships
 

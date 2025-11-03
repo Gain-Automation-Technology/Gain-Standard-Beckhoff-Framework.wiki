@@ -3,7 +3,7 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+[Home](Home) · [POUs](all-POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/PackML/FB_PackML.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/PackML/FB_PackML.TcPOU)
 
@@ -119,23 +119,23 @@ classDiagram
 | m_ReqUnsuspend | Method |  | FB_PackML | Method to request unsuspend state. Returns TRUE if actual state is NOT Suspending and NOT Suspended. |
 | m_SetChildCommand | Method | BOOL | FB_PackML | Set child command |
 | m_UpdateStatus | Method |  | FB_PackML | PackML status for an EM or unit.  Gets the PackML status of the child EMs |
-| p_bAlwStateChange | Property | = &#39;call&#39;} | FB_PackML |  |
-| p_bCfgEnable | Property | = &#39;call&#39;} | FB_PackML |  |
-| p_bStaEnabled | Property | = &#39;call&#39;} | FB_PackML |  |
-| p_bStateComplete | Property | = &#39;call&#39;} | FB_PackML |  |
-| p_bStateEntry | Property | = &#39;call&#39;} | FB_PackML |  |
-| p_bSubStateEntry | Property | = &#39;call&#39;} | FB_PackML |  |
-| p_eActCntrlCmd | Property | = &#39;call&#39;} | FB_PackML |  |
-| p_eActMode | Property | = &#39;call&#39;} | FB_PackML |  |
-| p_eActReqMode | Property | = &#39;call&#39;} | FB_PackML |  |
-| p_eActReqState | Property | = &#39;call&#39;} | FB_PackML |  |
-| p_eActState | Property | = &#39;call&#39;} | FB_PackML |  |
-| p_eReqMode | Property | = &#39;call&#39;} | FB_PackML |  |
+| p_bAlwStateChange | Property | BOOL | FB_PackML |  |
+| p_bCfgEnable | Property | BOOL | FB_PackML |  |
+| p_bStaEnabled | Property | BOOL | FB_PackML |  |
+| p_bStateComplete | Property | BOOL | FB_PackML |  |
+| p_bStateEntry | Property | BOOL | FB_PackML |  |
+| p_bSubStateEntry | Property | BOOL | FB_PackML |  |
+| p_eActCntrlCmd | Property | [E_PackML_CntrlCmd](E_PackML_CntrlCmd-%28DUT%29-GBL) | FB_PackML |  |
+| p_eActMode | Property | [E_PackML_Mode](E_PackML_Mode-%28DUT%29-GBL) | FB_PackML |  |
+| p_eActReqMode | Property | [E_PackML_Mode](E_PackML_Mode-%28DUT%29-GBL) | FB_PackML |  |
+| p_eActReqState | Property | [E_PackML_State](E_PackML_State-%28DUT%29-GBL) | FB_PackML |  |
+| p_eActState | Property | [E_PackML_State](E_PackML_State-%28DUT%29-GBL) | FB_PackML |  |
+| p_eReqMode | Property | [E_PackML_Mode](E_PackML_Mode-%28DUT%29-GBL) | FB_PackML |  |
 | p_itfStatusManager | Property | ITF_PackML_StatusManager | FB_PackML |  |
-| p_nActReqSubState | Property | = &#39;call&#39;} | FB_PackML |  |
-| p_nActSubState | Property | = &#39;call&#39;} | FB_PackML |  |
-| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
-| p_tmStateTime | Property | = &#39;call&#39;} | FB_PackML |  |
+| p_nActReqSubState | Property | INT | FB_PackML |  |
+| p_nActSubState | Property | INT | FB_PackML |  |
+| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_tmStateTime | Property | TIME | FB_PackML |  |
 
 ## Relationships
 

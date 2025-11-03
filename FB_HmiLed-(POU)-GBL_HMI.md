@@ -3,7 +3,7 @@
 	<a href="GBL_HMI-library" style="text-decoration:none;">⬅️ Back to GBL_HMI Library</a>
 </div>
 
-[Home](Home) · [POUs](POUs) · [GBL_HMI](GBL_HMI-library)
+[Home](Home) · [POUs](all-POUs) · [GBL_HMI](GBL_HMI-library)
 
 Source: [GBL_HMI/POUs/5_Auxiliary/HMI/Hmi_Led/FB_HmiLed.TcPOU](https://github.com/Gain-Automation-Technology/GBL_HMI/blob/main/GBL_HMI/POUs/5_Auxiliary/HMI/Hmi_Led/FB_HmiLed.TcPOU)
 

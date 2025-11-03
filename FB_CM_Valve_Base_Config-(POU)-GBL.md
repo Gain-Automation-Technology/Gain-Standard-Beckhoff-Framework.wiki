@@ -3,7 +3,7 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+[Home](Home) · [POUs](all-POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve_Base/_Config/FB_CM_Valve_Base_Config.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Valve/CM_Valve_Base/_Config/FB_CM_Valve_Base_Config.TcPOU)
 
@@ -49,12 +49,12 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_bCfgBiStable | Property |  | FB_CM_Valve_Base_Config | Get/Set configuration |
-| p_bCfgEnable | Property |  | FB_CM_Base_Config | Get/Set configuration |
-| p_bCfgStateOnError | Property |  | FB_CM_Valve_Base_Config | Get/Set configuration |
-| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
-| p_stCfgEventEntry | Property |  | FB_CM_Base_Config | Optional. Event entry |
-| p_tmCfgBiStableDelay | Property |  | FB_CM_Valve_Base_Config | Get/Set configuration |
+| p_bCfgBiStable | Property | BOOL | FB_CM_Valve_Base_Config | Get/Set configuration |
+| p_bCfgEnable | Property | BOOL | FB_CM_Base_Config | Get/Set configuration |
+| p_bCfgStateOnError | Property | [E_CM_Valve_Base_StateOnError_Type](E_CM_Valve_Base_StateOnError_Type-%28DUT%29-GBL) | FB_CM_Valve_Base_Config | Get/Set configuration |
+| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_stCfgEventEntry | Property | TcEventEntry | FB_CM_Base_Config | Optional. Event entry |
+| p_tmCfgBiStableDelay | Property | TIME | FB_CM_Valve_Base_Config | Get/Set configuration |
 
 ## Relationships
 

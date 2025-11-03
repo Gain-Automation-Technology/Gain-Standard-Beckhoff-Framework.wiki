@@ -3,7 +3,7 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+[Home](Home) · [POUs](all-POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_AnalogPositionFeedback/CM_MotorDol_AF.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_AnalogPositionFeedback/CM_MotorDol_AF.TcPOU)
 
@@ -83,22 +83,22 @@ classDiagram
 | m_StartFwd | Method |  | CM_MotorDol_Base | Start moving the motor forward. Returns TRUE when motor is running forward |
 | m_StartRev | Method |  | CM_MotorDol_Base | Start moving the motor in reverse Returns TRUE if motor is running in reverse |
 | m_Stop | Method |  | CM_MotorDol_AF | Stop the motor. Returns TRUE if motor has stopped. |
-| p_bAlwManualCtrl | Property |  | FB_CM_Base | Get &#39;Allow Manual Control&#39;  status |
-| p_bStaEnable | Property |  | FB_CM_Base | Get &#39;Enabled&#39;  status |
-| p_bStaInPosition | Property |  | CM_MotorDol_AF | Property that returns BOOLEAN whether the motor is in position or not |
-| p_bStaReady | Property |  | CM_MotorDol_Base | Get a BOOLEAN indicating whether the motor is ready or not |
-| p_bStaRunningFwd | Property |  | CM_MotorDol_Base | Get a BOOLEAN indicating whether the motor is moving forward or not |
-| p_bStaRunningRev | Property |  | CM_MotorDol_Base | Get a BOOLEAN indicating whether the motor is moving in reverse or not |
-| p_bStaStandstill | Property |  | CM_MotorDol_Base | Get a BOOLEAN indicating whether the motor is in standstill or not |
-| p_eAlarmState | Property |  | FB_CM_Base | Highest active alarm state |
-| p_fStaPosition | Property |  | CM_MotorDol_AF | Property that returns LREAL with the position of the motor |
-| p_itfAlarmCollector | Property |  | FB_CM_Base | Status of the Alarm Collector |
-| p_itfAlarms | Property |  | CM_MotorDol | Gets the interface to the alarms |
-| p_itfConfig | Property |  | CM_MotorDol | Gets the interface to the configuration |
-| p_itfHardware | Property |  | CM_MotorDol | Gets the interface to the hardware |
-| p_itfStatistics | Property |  | CM_MotorDol | Gets the interface to the Statistics |
-| p_rstConfigAF | Property |  | CM_MotorDol_AF | Property that returns reference to the motors configuration (ST_CM_MotorDol_AF_Config) |
-| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
+| p_bAlwManualCtrl | Property | bool | FB_CM_Base | Get &#39;Allow Manual Control&#39;  status |
+| p_bStaEnable | Property | BOOL | FB_CM_Base | Get &#39;Enabled&#39;  status |
+| p_bStaInPosition | Property | BOOL | CM_MotorDol_AF | Property that returns BOOLEAN whether the motor is in position or not |
+| p_bStaReady | Property | BOOL | CM_MotorDol_Base | Get a BOOLEAN indicating whether the motor is ready or not |
+| p_bStaRunningFwd | Property | BOOL | CM_MotorDol_Base | Get a BOOLEAN indicating whether the motor is moving forward or not |
+| p_bStaRunningRev | Property | BOOL | CM_MotorDol_Base | Get a BOOLEAN indicating whether the motor is moving in reverse or not |
+| p_bStaStandstill | Property | BOOL | CM_MotorDol_Base | Get a BOOLEAN indicating whether the motor is in standstill or not |
+| p_eAlarmState | Property | [E_Alarm_Severity](E_Alarm_Severity-%28DUT%29-GBL) | FB_CM_Base | Highest active alarm state |
+| p_fStaPosition | Property | LREAL | CM_MotorDol_AF | Property that returns LREAL with the position of the motor |
+| p_itfAlarmCollector | Property | ITF_AlarmCollector | FB_CM_Base | Status of the Alarm Collector |
+| p_itfAlarms | Property | ITF_CM_MotorDol_Alarms | CM_MotorDol | Gets the interface to the alarms |
+| p_itfConfig | Property | ITF_CM_MotorDol_Config | CM_MotorDol | Gets the interface to the configuration |
+| p_itfHardware | Property | ITF_CM_MotorDol_Hardware | CM_MotorDol | Gets the interface to the hardware |
+| p_itfStatistics | Property | ITF_CM_MotorDol_Base_Statistics | CM_MotorDol | Gets the interface to the Statistics |
+| p_rstConfigAF | Property | REFERENCE TO ST_CM_MotorDol_AF_Config | CM_MotorDol_AF | Property that returns reference to the motors configuration (ST_CM_MotorDol_AF_Config) |
+| p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships
 

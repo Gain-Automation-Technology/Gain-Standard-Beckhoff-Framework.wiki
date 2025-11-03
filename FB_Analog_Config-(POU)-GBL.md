@@ -3,7 +3,7 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+[Home](Home) · [POUs](all-POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/IO/_DUTs/FB_Analog_Config.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/IO/_DUTs/FB_Analog_Config.TcPOU)
 
@@ -51,12 +51,12 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_bLimitValToMinMax | Property |  | FB_Analog_Config | Get/Set configuration |
-| p_fInMax | Property |  | FB_Analog_Config | Get/Set configuration |
-| p_fInMin | Property |  | FB_Analog_Config | Get/Set configuration |
-| p_fOutMax | Property |  | FB_Analog_Config | Get/Set configuration |
-| p_fOutMin | Property |  | FB_Analog_Config | Get/Set configuration |
-| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
+| p_bLimitValToMinMax | Property | Bool | FB_Analog_Config | Get/Set configuration |
+| p_fInMax | Property | LReal | FB_Analog_Config | Get/Set configuration |
+| p_fInMin | Property | LReal | FB_Analog_Config | Get/Set configuration |
+| p_fOutMax | Property | LReal | FB_Analog_Config | Get/Set configuration |
+| p_fOutMin | Property | LReal | FB_Analog_Config | Get/Set configuration |
+| p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships
 

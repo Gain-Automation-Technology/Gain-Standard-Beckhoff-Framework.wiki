@@ -3,7 +3,7 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+[Home](Home) · [POUs](all-POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/1_Management_Layer/AlarmManagement/AlarmHandler/FB_AlarmHandler.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/1_Management_Layer/AlarmManagement/AlarmHandler/FB_AlarmHandler.TcPOU)
 
@@ -74,17 +74,17 @@ classDiagram
 | m_CmdRaise | Method |  | FB_AlarmHandler | Methode to set the alarm with optional message texts, with adjustable delay time |
 | m_Main | Method |  | FB_AlarmHandler | Main method of the Alarm handler |
 | m_Update | Method |  | FB_AlarmHandler | Set value |
-| p_bStaClearable | Property |  | FB_AlarmHandler | Alarm can be cleared |
-| p_bStaEnabled | Property |  | FB_AlarmHandler | Alarm is enabled |
-| p_bStaRaised | Property |  | FB_AlarmHandler | Alarm is raised |
-| p_eAlarmState | Property |  | FB_AlarmHandler | Active alarm state |
-| p_itfAlarmCollector | Property |  | FB_AlarmHandler | Gets the interface to the configuration |
-| p_itfConfig | Property |  | FB_AlarmHandler | Gets the interface to the configuration |
-| p_sEventText | Property |  | FB_AlarmHandler | Additional event text of the alarm |
-| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
-| p_stIpSourceInfo | Property |  | FB_AlarmHandler | Interface to the alarm source |
-| p_tmTimeCleared | Property |  | FB_AlarmHandler | Tiime when alarm is cleared |
-| p_tmTimeRaised | Property |  | FB_AlarmHandler | Time when alarm is raised |
+| p_bStaClearable | Property | BOOL | FB_AlarmHandler | Alarm can be cleared |
+| p_bStaEnabled | Property | BOOL | FB_AlarmHandler | Alarm is enabled |
+| p_bStaRaised | Property | BOOL | FB_AlarmHandler | Alarm is raised |
+| p_eAlarmState | Property | [E_Alarm_Severity](E_Alarm_Severity-%28DUT%29-GBL) | FB_AlarmHandler | Active alarm state |
+| p_itfAlarmCollector | Property | ITF_AlarmCollector | FB_AlarmHandler | Gets the interface to the configuration |
+| p_itfConfig | Property | ITF_AlarmHandler_Config | FB_AlarmHandler | Gets the interface to the configuration |
+| p_sEventText | Property | STRING(255) | FB_AlarmHandler | Additional event text of the alarm |
+| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_stIpSourceInfo | Property | I_TcSourceInfo | FB_AlarmHandler | Interface to the alarm source |
+| p_tmTimeCleared | Property | LTIME | FB_AlarmHandler | Tiime when alarm is cleared |
+| p_tmTimeRaised | Property | LTIME | FB_AlarmHandler | Time when alarm is raised |
 
 ## Relationships
 

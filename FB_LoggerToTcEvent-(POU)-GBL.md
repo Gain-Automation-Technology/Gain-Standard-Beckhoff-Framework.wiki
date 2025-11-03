@@ -3,7 +3,7 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+[Home](Home) · [POUs](all-POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Logging/FB_LoggerToTcEvent.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Logging/FB_LoggerToTcEvent.TcPOU)
 
@@ -74,15 +74,15 @@ classDiagram
 | m_Finish | Method |  | FB_LoggerToTcEvent | Method to write the log string containing the header and possible parameters.  Takes the severity as input. Returns TRUE if string is written to systems output. |
 | m_InitLog | Method |  | FB_LoggerToTcEvent | Method to add the header to the logger. Takes as input the instance name, the method name, function name and a description. |
 | m_Main | Method |  | FB_LoggerToTcEvent | Main method of the FB |
-| p_eSeverityLevel | Property |  | FB_LoggerToTcEvent | minimum Severity level to log |
-| p_sCfgSeperationChars | Property |  | FB_LoggerToTcEvent | Seperation chars between variables. Example &#39;, &#39; |
-| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
-| p_stDebugEventEntry | Property |  | FB_LoggerToTcEvent | Set Debug event entry |
-| p_stErrorEventEntry | Property |  | FB_LoggerToTcEvent | Set Error event entry |
-| p_stFatalEventEntry | Property |  | FB_LoggerToTcEvent | Set Fatal event entry |
-| p_stInfoEventEntry | Property |  | FB_LoggerToTcEvent | Set Info event entry |
-| p_stTraceEventEntry | Property |  | FB_LoggerToTcEvent | Set Trace event entry |
-| p_stWarningEventEntry | Property |  | FB_LoggerToTcEvent | Set Warning event entry |
+| p_eSeverityLevel | Property | [E_LogSeverity](E_LogSeverity-%28DUT%29-GBL) | FB_LoggerToTcEvent | minimum Severity level to log |
+| p_sCfgSeperationChars | Property | STRING(5) | FB_LoggerToTcEvent | Seperation chars between variables. Example &#39;, &#39; |
+| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_stDebugEventEntry | Property | TcEventEntry | FB_LoggerToTcEvent | Set Debug event entry |
+| p_stErrorEventEntry | Property | TcEventEntry | FB_LoggerToTcEvent | Set Error event entry |
+| p_stFatalEventEntry | Property | TcEventEntry | FB_LoggerToTcEvent | Set Fatal event entry |
+| p_stInfoEventEntry | Property | TcEventEntry | FB_LoggerToTcEvent | Set Info event entry |
+| p_stTraceEventEntry | Property | TcEventEntry | FB_LoggerToTcEvent | Set Trace event entry |
+| p_stWarningEventEntry | Property | TcEventEntry | FB_LoggerToTcEvent | Set Warning event entry |
 
 ## Relationships
 

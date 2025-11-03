@@ -3,7 +3,7 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+[Home](Home) · [POUs](all-POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/4_Control_Modules/Valve/CM_Valve/_Alarms/FB_CM_Valve_Alarms.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Valve/CM_Valve/_Alarms/FB_CM_Valve_Alarms.TcPOU)
 
@@ -47,10 +47,10 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_itfAlmFeedbackBothOn | Property |  | FB_CM_Valve_Alarms | Get Alarm |
-| p_itfAlmFeedbackOff | Property |  | FB_CM_Valve_Alarms | Get Alarm |
-| p_itfAlmFeedbackOn | Property |  | FB_CM_Valve_Alarms | Get Alarm |
-| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
+| p_itfAlmFeedbackBothOn | Property | ITF_AlarmHandler | FB_CM_Valve_Alarms | Get Alarm |
+| p_itfAlmFeedbackOff | Property | ITF_AlarmHandler | FB_CM_Valve_Alarms | Get Alarm |
+| p_itfAlmFeedbackOn | Property | ITF_AlarmHandler | FB_CM_Valve_Alarms | Get Alarm |
+| p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships
 

@@ -3,7 +3,7 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+[Home](Home) · [POUs](all-POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/Sequence/FB_SeqControl.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/Sequence/FB_SeqControl.TcPOU)
 
@@ -69,14 +69,14 @@ classDiagram
 | m_ReqStep | Method |  | FB_SeqControl | Method for changing actual step to requested step. |
 | m_Update | Method |  | FB_SeqControl | Update the logger Call this method after te CASE structure |
 | m_getResult | Method | ITF_FB_SeqControl | FB_SeqControl | Update the sequencer and get an interface to the sequencer Call this method after te CASE structure The interface can be uses as result of a procedure call |
-| p_bStaEntry | Property |  | FB_SeqControl | Entry of step is active, First pc scan a sequencer step is called |
-| p_bStaError | Property |  | FB_SeqControl | Error step is active |
-| p_bStaReady | Property |  | FB_SeqControl | Ready step is active |
-| p_nActStep | Property |  | FB_SeqControl | Active step number |
-| p_rstaHistory | Property |  | FB_SeqControl | History information of the last 10 steps |
-| p_sActStep | Property |  | FB_SeqControl | Active step name |
-| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
-| p_tmStepTime | Property |  | FB_SeqControl | Active step time |
+| p_bStaEntry | Property | BOOL | FB_SeqControl | Entry of step is active, First pc scan a sequencer step is called |
+| p_bStaError | Property | BOOL | FB_SeqControl | Error step is active |
+| p_bStaReady | Property | BOOL | FB_SeqControl | Ready step is active |
+| p_nActStep | Property | INT | FB_SeqControl | Active step number |
+| p_rstaHistory | Property | REFERENCE TO ARRAY[1..10] OF T_MaxString | FB_SeqControl | History information of the last 10 steps |
+| p_sActStep | Property | T_MaxString | FB_SeqControl | Active step name |
+| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_tmStepTime | Property | TIME | FB_SeqControl | Active step time |
 
 ## Relationships
 

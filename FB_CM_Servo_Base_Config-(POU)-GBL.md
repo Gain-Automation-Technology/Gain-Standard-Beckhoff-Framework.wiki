@@ -3,7 +3,7 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+[Home](Home) · [POUs](all-POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/4_Control_Modules/Motion/CM_Servo_Base/_Config/FB_CM_Servo_Base_Config.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_Servo_Base/_Config/FB_CM_Servo_Base_Config.TcPOU)
 
@@ -55,18 +55,18 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_bCfgEnable | Property |  | FB_CM_Base_Config | Get/Set configuration |
-| p_bEnableCalibration | Property |  | FB_CM_Encoder_Base_Config | Get/Set configuration |
-| p_bEnableManualForward | Property |  | FB_CM_Servo_Base_Config | Get/Set configuration |
-| p_bEnableManualReverse | Property |  | FB_CM_Servo_Base_Config | Get/Set configuration |
-| p_eAxisType | Property |  | FB_CM_Encoder_Base_Config | Get/Set configuration |
-| p_fSetReferencePos | Property |  | FB_CM_Encoder_Base_Config | Get/Set configuration |
-| p_itfAlmAxis | Property |  | FB_CM_Encoder_Base_Config | Get/Set configuration |
-| p_itfAlmNotReady | Property |  | FB_CM_Servo_Base_Config | Get/Set configuration |
-| p_itfAlmServoCommand | Property |  | FB_CM_Encoder_Base_Config | Get/Set configuration |
-| p_itfAlmWriteEncoderOffset | Property |  | FB_CM_Encoder_Base_Config | Get/Set configuration |
-| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
-| p_stCfgEventEntry | Property |  | FB_CM_Base_Config | Optional. Event entry |
+| p_bCfgEnable | Property | BOOL | FB_CM_Base_Config | Get/Set configuration |
+| p_bEnableCalibration | Property | BOOL | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| p_bEnableManualForward | Property | BOOL | FB_CM_Servo_Base_Config | Get/Set configuration |
+| p_bEnableManualReverse | Property | BOOL | FB_CM_Servo_Base_Config | Get/Set configuration |
+| p_eAxisType | Property | [E_CM_Encoder_AxisType](E_CM_Encoder_AxisType-%28DUT%29-GBL) | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| p_fSetReferencePos | Property | LREAL | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| p_itfAlmAxis | Property | ITF_AlarmHandler_Config | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| p_itfAlmNotReady | Property | ITF_AlarmHandler_Config | FB_CM_Servo_Base_Config | Get/Set configuration |
+| p_itfAlmServoCommand | Property | ITF_AlarmHandler_Config | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| p_itfAlmWriteEncoderOffset | Property | ITF_AlarmHandler_Config | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_stCfgEventEntry | Property | TcEventEntry | FB_CM_Base_Config | Optional. Event entry |
 
 ## Relationships
 

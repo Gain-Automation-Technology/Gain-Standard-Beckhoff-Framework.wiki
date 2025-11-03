@@ -3,7 +3,7 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+[Home](Home) · [POUs](all-POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/4_Control_Modules/Motion/CM_Servo_Base/_Alarms/FB_CM_Servo_Base_Alarms.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motion/CM_Servo_Base/_Alarms/FB_CM_Servo_Base_Alarms.TcPOU)
 
@@ -46,11 +46,11 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_itfAlmAxis | Property |  | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
-| p_itfAlmNotReady | Property |  | FB_CM_Servo_Base_Alarms | Get/Set alarm interface |
-| p_itfAlmServoCommand | Property |  | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
-| p_itfAlmWriteEncoderOffset | Property |  | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
-| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
+| p_itfAlmAxis | Property | ITF_AlarmHandler | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
+| p_itfAlmNotReady | Property | ITF_AlarmHandler | FB_CM_Servo_Base_Alarms | Get/Set alarm interface |
+| p_itfAlmServoCommand | Property | ITF_AlarmHandler | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
+| p_itfAlmWriteEncoderOffset | Property | ITF_AlarmHandler | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
+| p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships
 

@@ -3,7 +3,7 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+[Home](Home) · [POUs](all-POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Config/FB_CM_MotorDol_Config.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Config/FB_CM_MotorDol_Config.TcPOU)
 
@@ -65,22 +65,22 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
-| p_bCfgEnable | Property |  | FB_CM_Base_Config | Get/Set configuration |
-| p_bCfgEnableReverse | Property |  | FB_CM_MotorDol_Base_Config | Get/Set configuration |
-| p_itfAlmFeedbackFwd | Property |  | FB_CM_MotorDol_Config | Get/Set configuration |
-| p_itfAlmFeedbackRev | Property |  | FB_CM_MotorDol_Config | Get/Set configuration |
-| p_itfAlmThermal | Property |  | FB_CM_MotorDol_Config | Get/Set configuration |
-| p_itfFbForward | Property |  | FB_CM_MotorDol_Config | Get/Set configuration |
-| p_itfFbReverse | Property |  | FB_CM_MotorDol_Config | Get/Set configuration |
-| p_itfForward | Property |  | FB_CM_MotorDol_Config | Get/Set configuration |
-| p_itfReverse | Property |  | FB_CM_MotorDol_Config | Get/Set configuration |
-| p_itfStart | Property |  | FB_CM_MotorDol_Config | Get/Set configuration |
-| p_itfThThermOk | Property |  | FB_CM_MotorDol_Config | Get/Set configuration |
-| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
-| p_stCfgEventEntry | Property |  | FB_CM_Base_Config | Optional. Event entry |
-| p_tmCfgOutputStartDelay | Property |  | FB_CM_MotorDol_Base_Config | Get/Set configuration |
-| p_tmCfgReversingDelay | Property |  | FB_CM_MotorDol_Base_Config | Get/Set configuration |
-| p_tmCfgStartDelay | Property |  | FB_CM_MotorDol_Base_Config | Get/Set configuration |
+| p_bCfgEnable | Property | BOOL | FB_CM_Base_Config | Get/Set configuration |
+| p_bCfgEnableReverse | Property | BOOL | FB_CM_MotorDol_Base_Config | Get/Set configuration |
+| p_itfAlmFeedbackFwd | Property | ITF_AlarmHandler_Config | FB_CM_MotorDol_Config | Get/Set configuration |
+| p_itfAlmFeedbackRev | Property | ITF_AlarmHandler_Config | FB_CM_MotorDol_Config | Get/Set configuration |
+| p_itfAlmThermal | Property | ITF_AlarmHandler_Config | FB_CM_MotorDol_Config | Get/Set configuration |
+| p_itfFbForward | Property | itf_DigitalInput_Config | FB_CM_MotorDol_Config | Get/Set configuration |
+| p_itfFbReverse | Property | itf_DigitalInput_Config | FB_CM_MotorDol_Config | Get/Set configuration |
+| p_itfForward | Property | itf_DigitalOutput_Config | FB_CM_MotorDol_Config | Get/Set configuration |
+| p_itfReverse | Property | itf_DigitalOutput_Config | FB_CM_MotorDol_Config | Get/Set configuration |
+| p_itfStart | Property | itf_DigitalOutput_Config | FB_CM_MotorDol_Config | Get/Set configuration |
+| p_itfThThermOk | Property | itf_DigitalInput_Config | FB_CM_MotorDol_Config | Get/Set configuration |
+| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_stCfgEventEntry | Property | TcEventEntry | FB_CM_Base_Config | Optional. Event entry |
+| p_tmCfgOutputStartDelay | Property | TIME | FB_CM_MotorDol_Base_Config | Get/Set configuration |
+| p_tmCfgReversingDelay | Property | TIME | FB_CM_MotorDol_Base_Config | Get/Set configuration |
+| p_tmCfgStartDelay | Property | TIME | FB_CM_MotorDol_Base_Config | Get/Set configuration |
 
 ## Relationships
 

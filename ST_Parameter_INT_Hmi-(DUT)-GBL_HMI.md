@@ -3,7 +3,7 @@
 	<a href="GBL_HMI-library" style="text-decoration:none;">⬅️ Back to GBL_HMI Library</a>
 </div>
 
-[Home](Home) · [Data Types](Data-Types) · [GBL_HMI](GBL_HMI-library)
+[Home](Home) · [Data Types](all-Data-Types) · [GBL_HMI](GBL_HMI-library)
 
 Source: [GBL_HMI/DUTs/ST_Parameter_INT_Hmi.TcDUT](https://github.com/Gain-Automation-Technology/GBL_HMI/blob/main/GBL_HMI/DUTs/ST_Parameter_INT_Hmi.TcDUT)
 

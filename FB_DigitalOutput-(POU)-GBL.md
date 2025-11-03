@@ -3,7 +3,7 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+[Home](Home) · [POUs](all-POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/5_Auxiliary/IO/DigitalOutput/FB_DigitalOutput.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/5_Auxiliary/IO/DigitalOutput/FB_DigitalOutput.TcPOU)
 
@@ -54,9 +54,9 @@ classDiagram
 | m_ForceOff | Method |  | FB_DigitalOutput | Turn force value off and reset the force value. Returns TRUE if forcing is not turned off. |
 | m_ForceOn | Method |  | FB_DigitalOutput | Turn force value on and set the value with i_bValue. Returns TRUE if forcing is turned on. |
 | m_Main | Method |  | FB_DigitalOutput | Main method of the FB |
-| p_bValue | Property |  | FB_DigitalOutput | Requested value for output (can be inverted) |
-| p_itfConfig | Property |  | FB_DigitalOutput | Gets the interface to the configuration |
-| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
+| p_bValue | Property | BOOL | FB_DigitalOutput | Requested value for output (can be inverted) |
+| p_itfConfig | Property | ITF_DigitalOutput_Config | FB_DigitalOutput | Gets the interface to the configuration |
+| p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships
 

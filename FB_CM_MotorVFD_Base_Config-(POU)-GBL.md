@@ -3,7 +3,7 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+[Home](Home) · [POUs](all-POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Base/_DUTs/FB_CM_MotorVFD_Base_Config.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD_Base/_DUTs/FB_CM_MotorVFD_Base_Config.TcPOU)
 
@@ -52,15 +52,15 @@ classDiagram
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Base | Main method of the FB |
 | p_bCfgAlwReverse | Property | BOOL | FB_CM_MotorVFD_Base_Config |  |
-| p_bCfgEnable | Property |  | FB_CM_Base_Config | Get/Set configuration |
+| p_bCfgEnable | Property | BOOL | FB_CM_Base_Config | Get/Set configuration |
 | p_bCfgInvertRotation | Property | BOOL | FB_CM_MotorVFD_Base_Config |  |
 | p_fCfgJogSpeed_Fast | Property | LREAL | FB_CM_MotorVFD_Base_Config |  |
 | p_fCfgJogSpeed_Slow | Property | LREAL | FB_CM_MotorVFD_Base_Config |  |
 | p_fCfgVelocityWindowSize | Property | LREAL | FB_CM_MotorVFD_Base_Config |  |
 | p_rstCfgAlmInvalidVelocity | Property | REFERENCE TO ST_AlarmHandler_Config | FB_CM_MotorVFD_Base_Config |  |
 | p_rstCfgAlmReverseNotAllowed | Property | REFERENCE TO ST_AlarmHandler_Config | FB_CM_MotorVFD_Base_Config |  |
-| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
-| p_stCfgEventEntry | Property |  | FB_CM_Base_Config | Optional. Event entry |
+| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_stCfgEventEntry | Property | TcEventEntry | FB_CM_Base_Config | Optional. Event entry |
 
 ## Relationships
 

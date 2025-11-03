@@ -3,7 +3,7 @@
 	<a href="GBL-library" style="text-decoration:none;">⬅️ Back to GBL Library</a>
 </div>
 
-[Home](Home) · [POUs](POUs) · [GBL](GBL-library)
+[Home](Home) · [POUs](all-POUs) · [GBL](GBL-library)
 
 Source: [GBL/POUs/1_Management_Layer/System/FB_System.TcPOU](https://github.com/Gain-Automation-Technology/GBL/blob/main/GBL/POUs/1_Management_Layer/System/FB_System.TcPOU)
 
@@ -81,27 +81,27 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_System | Main method of the FB |
-| p_anEcMasterCfgSlaveCount | Property |  | FB_System | Property to get number of configured slaves for the EtherCAT Masters. |
-| p_anEcMasterDeviceId | Property |  | FB_System | Property to get device ID&#39;s of the EtherCAT Masters. |
-| p_asEcMasterAmsNetId | Property |  | FB_System | Property to get AMS net ID&#39;s of the EtherCAT Masters. |
-| p_bLicense_Valid | Property |  | FB_System | GBL license state. The license is valid |
-| p_bPulse1Hz | Property |  | FB_System | Property to get s_bPulse1Hz (Flash pulse at 1 Hz). |
-| p_bPulse2Hz | Property |  | FB_System | Property to get s_bPulse2Hz (Flash pulse at 2 Hz). |
-| p_bPulse4Hz | Property |  | FB_System | Property to get s_bPulse4Hz (Flash pulse at 4 Hz). |
-| p_bPulse500mHz | Property |  | FB_System | Property to get s_bPulse500mHz (Flash pulse at 0.5 Hz). |
-| p_bTriggerOsr1Hz | Property |  | FB_System | Property to get s_bOsr1Hz (Trigger one-shot at 1 Hz). |
-| p_bTriggerOsr2Hz | Property |  | FB_System | Property to get s_bOsr2Hz (Trigger one-shot at 2 Hz). |
-| p_bTriggerOsr4Hz | Property |  | FB_System | Property to get s_bOsr4Hz (Trigger one-shot at 4 Hz). |
-| p_bTriggerOsr500mHz | Property |  | FB_System | Property to get s_bOsr500mHz (Trigger one-shot at 0.5 Hz). |
-| p_bTriggerOsrMinute | Property |  | FB_System | Property to get s_bOsrMinute(Trigger One-Shot at one minute). |
-| p_dtLocalSystemTime | Property |  | FB_System | Property to get s_dtLocalSystemTime. |
-| p_sHmiFormatDateTime | Property |  | FB_System | Property to get s_sHmiFormatDateTime. |
-| p_sInstancePath | Property | = &#39;call&#39;} | FB_Base |  |
-| p_sLocalDateYYYYMMDD | Property |  | FB_System | Property to get local date (YYYYMMDD). |
-| p_sLocalTimeHHMMSS | Property |  | FB_System | Property to get local time (HHMMSS). |
-| p_stLocalTime | Property |  | FB_System | Property to get local time (year/month/day/hour/minute/second/ms). |
-| p_tmLicense_TimeTillShutDown | Property |  | FB_System | GBL license state. When the license is invalid the this property show the remaining time until automatic stop of the CPU |
-| p_tmTaskCycleTime | Property |  | FB_System | Property to get the task cycle time. |
+| p_anEcMasterCfgSlaveCount | Property | ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF UINT | FB_System | Property to get number of configured slaves for the EtherCAT Masters. |
+| p_anEcMasterDeviceId | Property | ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF UINT | FB_System | Property to get device ID&#39;s of the EtherCAT Masters. |
+| p_asEcMasterAmsNetId | Property | ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF T_AmsNetId | FB_System | Property to get AMS net ID&#39;s of the EtherCAT Masters. |
+| p_bLicense_Valid | Property | BOOL | FB_System | GBL license state. The license is valid |
+| p_bPulse1Hz | Property | BOOL | FB_System | Property to get s_bPulse1Hz (Flash pulse at 1 Hz). |
+| p_bPulse2Hz | Property | BOOL | FB_System | Property to get s_bPulse2Hz (Flash pulse at 2 Hz). |
+| p_bPulse4Hz | Property | BOOL | FB_System | Property to get s_bPulse4Hz (Flash pulse at 4 Hz). |
+| p_bPulse500mHz | Property | BOOL | FB_System | Property to get s_bPulse500mHz (Flash pulse at 0.5 Hz). |
+| p_bTriggerOsr1Hz | Property | BOOL | FB_System | Property to get s_bOsr1Hz (Trigger one-shot at 1 Hz). |
+| p_bTriggerOsr2Hz | Property | BOOL | FB_System | Property to get s_bOsr2Hz (Trigger one-shot at 2 Hz). |
+| p_bTriggerOsr4Hz | Property | BOOL | FB_System | Property to get s_bOsr4Hz (Trigger one-shot at 4 Hz). |
+| p_bTriggerOsr500mHz | Property | BOOL | FB_System | Property to get s_bOsr500mHz (Trigger one-shot at 0.5 Hz). |
+| p_bTriggerOsrMinute | Property | BOOL | FB_System | Property to get s_bOsrMinute(Trigger One-Shot at one minute). |
+| p_dtLocalSystemTime | Property | DT | FB_System | Property to get s_dtLocalSystemTime. |
+| p_sHmiFormatDateTime | Property | STRING | FB_System | Property to get s_sHmiFormatDateTime. |
+| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_sLocalDateYYYYMMDD | Property | STRING | FB_System | Property to get local date (YYYYMMDD). |
+| p_sLocalTimeHHMMSS | Property | STRING | FB_System | Property to get local time (HHMMSS). |
+| p_stLocalTime | Property | TIMESTRUCT | FB_System | Property to get local time (year/month/day/hour/minute/second/ms). |
+| p_tmLicense_TimeTillShutDown | Property | TIME | FB_System | GBL license state. When the license is invalid the this property show the remaining time until automatic stop of the CPU |
+| p_tmTaskCycleTime | Property | TIME | FB_System | Property to get the task cycle time. |
 
 ## Relationships
 

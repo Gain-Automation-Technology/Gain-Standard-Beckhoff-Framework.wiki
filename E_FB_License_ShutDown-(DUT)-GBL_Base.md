@@ -3,7 +3,7 @@
 	<a href="GBL_Base-library" style="text-decoration:none;">⬅️ Back to GBL_Base Library</a>
 </div>
 
-[Home](Home) · [Data Types](Data-Types) · [GBL_Base](GBL_Base-library)
+[Home](Home) · [Data Types](all-Data-Types) · [GBL_Base](GBL_Base-library)
 
 Source: [GBL_Base/POUs/1_Management_Layer/LicenseManagement/DUTs/E_FB_License_ShutDown.TcDUT](https://github.com/Gain-Automation-Technology/GBL_Base/blob/main/GBL_Base/POUs/1_Management_Layer/LicenseManagement/DUTs/E_FB_License_ShutDown.TcDUT)
 
