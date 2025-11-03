@@ -79,9 +79,9 @@ classDiagram
 | m_Main | Method |  | FB_MachineControlsManager | Main method of the Manager. |
 | p_bReqStart | Property | BOOL | FB_MachineControlsManager |  |
 | p_bReqStop | Property | BOOL | FB_MachineControlsManager |  |
-| p_eActMode | Property | [E_PackML_Mode](E_PackML_Mode-%28DUT%29-GBL) | FB_MachineControlsManager |  |
-| p_eActState | Property | [E_PackML_State](E_PackML_State-%28DUT%29-GBL) | FB_MachineControlsManager |  |
-| p_eReqMode | Property | [E_PackML_Mode](E_PackML_Mode-%28DUT%29-GBL) | FB_MachineControlsManager |  |
+| [p_eActMode](E_PackML_Mode-%28DUT%29-GBL) | Property | E_PackML_Mode | FB_MachineControlsManager |  |
+| [p_eActState](E_PackML_State-%28DUT%29-GBL) | Property | E_PackML_State | FB_MachineControlsManager |  |
+| [p_eReqMode](E_PackML_Mode-%28DUT%29-GBL) | Property | E_PackML_Mode | FB_MachineControlsManager |  |
 | p_itfConfig | Property | ITF_MachineControlsManager_Config | FB_MachineControlsManager | Gets the interface to the configuration |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
 

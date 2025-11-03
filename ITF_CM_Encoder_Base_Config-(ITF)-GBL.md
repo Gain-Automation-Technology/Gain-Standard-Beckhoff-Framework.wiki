@@ -49,7 +49,7 @@ PROPERTY p_bEnableCalibration : BOOL
 </details>
 
 <details>
-<summary><strong>p_eAxisType</strong></summary>
+<summary><strong>[p_eAxisType](E_CM_Encoder_AxisType-%28DUT%29-GBL)</strong></summary>
 
 Get/Set configuration
 

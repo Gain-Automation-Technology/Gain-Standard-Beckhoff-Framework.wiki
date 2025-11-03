@@ -55,7 +55,7 @@ classDiagram
 | m_Main | Method |  | FB_Base | Main method of the FB |
 | p_bCfgAutoReset | Property | BOOL | FB_AlarmHandler_Config | If true, the alarm will reset itself when CmdRaise is inactive. |
 | p_bCfgEnable | Property | BOOL | FB_AlarmHandler_Config | If true, the alarm is enabled. |
-| p_eCfgSeverity | Property | [E_Alarm_Severity](E_Alarm_Severity-%28DUT%29-GBL) | FB_AlarmHandler_Config |  |
+| [p_eCfgSeverity](E_Alarm_Severity-%28DUT%29-GBL) | Property | E_Alarm_Severity | FB_AlarmHandler_Config |  |
 | p_nCfgId | Property | LINT | FB_AlarmHandler_Config | Optional event Id |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
 | p_stCfgEventEntry | Property | TcEventEntry | FB_AlarmHandler_Config | Optional. Event entry |

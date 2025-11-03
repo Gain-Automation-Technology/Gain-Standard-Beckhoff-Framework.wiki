@@ -62,7 +62,7 @@ classDiagram
 | m_Main | Method |  | FB_CM_Base | Main method of the FB |
 | p_bAlwManualCtrl | Property | bool | FB_CM_Base | Get &#39;Allow Manual Control&#39;  status |
 | p_bStaEnable | Property | BOOL | FB_CM_Base | Get &#39;Enabled&#39;  status |
-| p_eAlarmState | Property | [E_Alarm_Severity](E_Alarm_Severity-%28DUT%29-GBL) | FB_CM_Base | Highest active alarm state |
+| [p_eAlarmState](E_Alarm_Severity-%28DUT%29-GBL) | Property | E_Alarm_Severity | FB_CM_Base | Highest active alarm state |
 | p_itfAlarmCollector | Property | ITF_AlarmCollector | FB_CM_Base | Status of the Alarm Collector |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
 

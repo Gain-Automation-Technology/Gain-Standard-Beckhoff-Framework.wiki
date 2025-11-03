@@ -64,7 +64,7 @@ classDiagram
 | p_ItfFeedbackOn | Property | ITF_DigitalInput_Config | FB_CM_Valve_Config | Get/Set configuration |
 | p_bCfgBiStable | Property | BOOL | FB_CM_Valve_Base_Config | Get/Set configuration |
 | p_bCfgEnable | Property | BOOL | FB_CM_Base_Config | Get/Set configuration |
-| p_bCfgStateOnError | Property | [E_CM_Valve_Base_StateOnError_Type](E_CM_Valve_Base_StateOnError_Type-%28DUT%29-GBL) | FB_CM_Valve_Base_Config | Get/Set configuration |
+| [p_bCfgStateOnError](E_CM_Valve_Base_StateOnError_Type-%28DUT%29-GBL) | Property | E_CM_Valve_Base_StateOnError_Type | FB_CM_Valve_Base_Config | Get/Set configuration |
 | p_itfCfgAlmFeedbackBothOn | Property | ITF_AlarmHandler_Config | FB_CM_Valve_Config | Get/Set configuration |
 | p_itfCfgAlmFeedbackOff | Property | ITF_AlarmHandler_Config | FB_CM_Valve_Config | Get/Set configuration |
 | p_itfCfgAlmFeedbackOn | Property | ITF_AlarmHandler_Config | FB_CM_Valve_Config | Get/Set configuration |

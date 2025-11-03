@@ -87,8 +87,8 @@ classDiagram
 | p_bEnableManualReverse | Property | BOOL | FB_CM_Servo_Base_Config | Get/Set configuration |
 | p_bMotorHasBrake | Property | BOOL | FB_CM_ServoEL72XX_Config | Get/Set configuration |
 | p_bReqPosAfterReference | Property | BOOL | FB_CM_ServoEL72XX_Config | Get/Set configuration |
-| p_eAxisType | Property | [E_CM_Encoder_AxisType](E_CM_Encoder_AxisType-%28DUT%29-GBL) | FB_CM_Encoder_Base_Config | Get/Set configuration |
-| p_eSetReferencetype | Property | [E_CM_Servo_ReferenceSwitchType](E_CM_Servo_ReferenceSwitchType-%28DUT%29-GBL) | FB_CM_ServoEL72XX_Config | Get/Set configuration |
+| [p_eAxisType](E_CM_Encoder_AxisType-%28DUT%29-GBL) | Property | E_CM_Encoder_AxisType | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| [p_eSetReferencetype](E_CM_Servo_ReferenceSwitchType-%28DUT%29-GBL) | Property | E_CM_Servo_ReferenceSwitchType | FB_CM_ServoEL72XX_Config | Get/Set configuration |
 | p_fReqPosAfterReference | Property | LREAL | FB_CM_ServoEL72XX_Config | Get/Set configuration |
 | p_fSetMaxRefDistance | Property | LREAL | FB_CM_ServoEL72XX_Config | Get/Set configuration |
 | p_fSetMaxTorque | Property | LREAL | FB_CM_ServoEL72XX_Config | Get/Set configuration |

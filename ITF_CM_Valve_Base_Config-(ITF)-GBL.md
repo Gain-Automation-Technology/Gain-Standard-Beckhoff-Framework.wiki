@@ -46,7 +46,7 @@ PROPERTY p_bCfgBiStable : BOOL
 </details>
 
 <details>
-<summary><strong>p_bCfgStateOnError</strong></summary>
+<summary><strong>[p_bCfgStateOnError](E_CM_Valve_Base_StateOnError_Type-%28DUT%29-GBL)</strong></summary>
 
 Get/Set configuration
 

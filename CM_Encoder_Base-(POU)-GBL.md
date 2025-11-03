@@ -113,7 +113,7 @@ classDiagram
 | p_bStaEnable | Property | BOOL | FB_CM_Base | Get &#39;Enabled&#39;  status |
 | p_bStaHomed | Property | BOOL | CM_Encoder_Base | Get the status of the axis reference. TRUE = Axis is referenced, FALSE = Axis is not referenced. |
 | p_bStaReady | Property | BOOL | CM_Encoder_Base | Get status servo is ready to move |
-| p_eAlarmState | Property | [E_Alarm_Severity](E_Alarm_Severity-%28DUT%29-GBL) | FB_CM_Base | Highest active alarm state |
+| [p_eAlarmState](E_Alarm_Severity-%28DUT%29-GBL) | Property | E_Alarm_Severity | FB_CM_Base | Highest active alarm state |
 | p_fStaActAcc | Property | LREAL | CM_Encoder_Base | Get actual acceleration |
 | p_fStaActPos | Property | LREAL | CM_Encoder_Base | Get actual position |
 | p_fStaActSpeed | Property | LREAL | CM_Encoder_Base | Get actual velocity |

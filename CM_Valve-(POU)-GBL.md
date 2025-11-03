@@ -71,7 +71,7 @@ classDiagram
 | p_bStaPosOff | Property | BOOL | CM_Valve_Base | Get the status of the valve when in OFF position. Returns TRUE when valve in OFF position, return FALSE when valve is not in OFF Position |
 | p_bStaPosOn | Property | BOOL | CM_Valve_Base | Get the status of the valve when in ON position. Returns TRUE when valve in ON position, return FALSE when valve is not in ON Position |
 | p_bStaPosReleased | Property | BOOL | CM_Valve_Base | Get the status of the valve when released. Returns TRUE when valve is released, return FALSE when valve is not released |
-| p_eAlarmState | Property | [E_Alarm_Severity](E_Alarm_Severity-%28DUT%29-GBL) | FB_CM_Base | Highest active alarm state |
+| [p_eAlarmState](E_Alarm_Severity-%28DUT%29-GBL) | Property | E_Alarm_Severity | FB_CM_Base | Highest active alarm state |
 | p_itfAlarmCollector | Property | ITF_AlarmCollector | FB_CM_Base | Status of the Alarm Collector |
 | p_itfAlarms | Property | ITF_CM_Valve_Alarms | CM_Valve | Gets the interface to the alarms |
 | p_itfConfig | Property | ITF_CM_Valve_Config | CM_Valve | Gets the interface to the configuration |

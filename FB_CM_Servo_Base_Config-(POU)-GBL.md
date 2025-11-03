@@ -59,7 +59,7 @@ classDiagram
 | p_bEnableCalibration | Property | BOOL | FB_CM_Encoder_Base_Config | Get/Set configuration |
 | p_bEnableManualForward | Property | BOOL | FB_CM_Servo_Base_Config | Get/Set configuration |
 | p_bEnableManualReverse | Property | BOOL | FB_CM_Servo_Base_Config | Get/Set configuration |
-| p_eAxisType | Property | [E_CM_Encoder_AxisType](E_CM_Encoder_AxisType-%28DUT%29-GBL) | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| [p_eAxisType](E_CM_Encoder_AxisType-%28DUT%29-GBL) | Property | E_CM_Encoder_AxisType | FB_CM_Encoder_Base_Config | Get/Set configuration |
 | p_fSetReferencePos | Property | LREAL | FB_CM_Encoder_Base_Config | Get/Set configuration |
 | p_itfAlmAxis | Property | ITF_AlarmHandler_Config | FB_CM_Encoder_Base_Config | Get/Set configuration |
 | p_itfAlmNotReady | Property | ITF_AlarmHandler_Config | FB_CM_Servo_Base_Config | Get/Set configuration |

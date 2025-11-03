@@ -45,7 +45,7 @@ PROPERTY p_bStaError : BOOL
 </details>
 
 <details>
-<summary><strong>p_stLastErrorData</strong></summary>
+<summary><strong>[p_stLastErrorData](ST_ProgramError-%28DUT%29-GBL)</strong></summary>
 
 Data of the last program error
 

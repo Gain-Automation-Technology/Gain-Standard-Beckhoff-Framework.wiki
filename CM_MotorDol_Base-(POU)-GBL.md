@@ -81,7 +81,7 @@ classDiagram
 | p_bStaRunningFwd | Property | BOOL | CM_MotorDol_Base | Get a BOOLEAN indicating whether the motor is moving forward or not |
 | p_bStaRunningRev | Property | BOOL | CM_MotorDol_Base | Get a BOOLEAN indicating whether the motor is moving in reverse or not |
 | p_bStaStandstill | Property | BOOL | CM_MotorDol_Base | Get a BOOLEAN indicating whether the motor is in standstill or not |
-| p_eAlarmState | Property | [E_Alarm_Severity](E_Alarm_Severity-%28DUT%29-GBL) | FB_CM_Base | Highest active alarm state |
+| [p_eAlarmState](E_Alarm_Severity-%28DUT%29-GBL) | Property | E_Alarm_Severity | FB_CM_Base | Highest active alarm state |
 | p_itfAlarmCollector | Property | ITF_AlarmCollector | FB_CM_Base | Status of the Alarm Collector |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
 

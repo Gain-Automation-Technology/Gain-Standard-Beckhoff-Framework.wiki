@@ -78,7 +78,7 @@ PROPERTY p_bReqStop : BOOL
 </details>
 
 <details>
-<summary><strong>p_eActMode</strong></summary>
+<summary><strong>[p_eActMode](E_PackML_Mode-%28DUT%29-GBL)</strong></summary>
 
 ```st
 PROPERTY p_eActMode : E_PackML_Mode
@@ -89,7 +89,7 @@ PROPERTY p_eActMode : E_PackML_Mode
 </details>
 
 <details>
-<summary><strong>p_eActState</strong></summary>
+<summary><strong>[p_eActState](E_PackML_State-%28DUT%29-GBL)</strong></summary>
 
 ```st
 PROPERTY p_eActState : E_PackML_State
@@ -100,7 +100,7 @@ PROPERTY p_eActState : E_PackML_State
 </details>
 
 <details>
-<summary><strong>p_eReqMode</strong></summary>
+<summary><strong>[p_eReqMode](E_PackML_Mode-%28DUT%29-GBL)</strong></summary>
 
 ```st
 PROPERTY p_eReqMode : E_PackML_Mode

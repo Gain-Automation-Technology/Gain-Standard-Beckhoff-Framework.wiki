@@ -62,7 +62,7 @@ PROPERTY p_bCfgEnable : BOOL
 </details>
 
 <details>
-<summary><strong>p_eCfgSeverity</strong></summary>
+<summary><strong>[p_eCfgSeverity](E_Alarm_Severity-%28DUT%29-GBL)</strong></summary>
 
 ```st
 PROPERTY p_eCfgSeverity : E_Alarm_Severity

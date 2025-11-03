@@ -53,7 +53,7 @@ classDiagram
 | m_Finish | Method |  | FB_LoggerToOutput | Method to write the log string containing the header and possible parameters.  Takes the severity as input. Returns TRUE if string is written to systems output. |
 | m_InitLog | Method |  | FB_LoggerToOutput | Method to add the header to the logger. Takes as input the instance name, the method name, function name and a description. |
 | m_Main | Method |  | FB_LoggerToOutput | Main method of the FB |
-| p_eSeverityLevel | Property | [E_LogSeverity](E_LogSeverity-%28DUT%29-GBL) | FB_LoggerToOutput | minimum Severity level to log |
+| [p_eSeverityLevel](E_LogSeverity-%28DUT%29-GBL) | Property | E_LogSeverity | FB_LoggerToOutput | minimum Severity level to log |
 | p_sCfgSeperationChars | Property | STRING(5) | FB_LoggerToOutput | Seperation chars between variables. Example &#39;, &#39; |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
 

@@ -62,12 +62,12 @@ classDiagram
 | m_Finish | Method |  | FB_LoggerToRemote | Method to write the log string containing the header and possible parameters.  Takes the severity as input. Returns TRUE if string is written to DB. |
 | m_InitLog | Method |  | FB_LoggerToRemote | Method to add the header to the logger. Takes as input the instance name, the method name, function name and a description. |
 | m_Main | Method |  | FB_LoggerToRemote | Main method of the FB |
-| p_eSeverityLevel | Property | [E_LogSeverity](E_LogSeverity-%28DUT%29-GBL) | FB_LoggerToRemote | minimum Severity level to log |
+| [p_eSeverityLevel](E_LogSeverity-%28DUT%29-GBL) | Property | E_LogSeverity | FB_LoggerToRemote | minimum Severity level to log |
 | p_nId | Property | UDINT | FB_LoggerToRemote | Data readed by remote response |
 | p_nIdReaded | Property | UDINT | FB_LoggerToRemote | Data readed by remote response |
 | p_sCfgSeperationChars | Property | STRING(5) | FB_LoggerToRemote | Seperation chars between variables. Example &#39;, &#39; |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
-| p_stLogData | Property | [ST_FB_LoggerToRemote](ST_FB_LoggerToRemote-%28DUT%29-GBL) | FB_LoggerToRemote | Data that can be readed by remote |
+| [p_stLogData](ST_FB_LoggerToRemote-%28DUT%29-GBL) | Property | ST_FB_LoggerToRemote | FB_LoggerToRemote | Data that can be readed by remote |
 
 ## Relationships
 

@@ -82,7 +82,7 @@ classDiagram
 | m_FinishWarn | Method |  | FB_LoggerCore | Method to write the log string containing the header and possible parameters. |
 | m_InitLog | Method |  | FB_LoggerCore | Method to add the header to the logger. Takes as input the instance name, the method name, function name and a description. |
 | m_Main | Method |  | FB_LoggerCore | Main method of the FB. |
-| p_eSeverityLevel | Property | [E_LogSeverity](E_LogSeverity-%28DUT%29-GBL) | FB_LoggerCore | minimum Severity level to log |
+| [p_eSeverityLevel](E_LogSeverity-%28DUT%29-GBL) | Property | E_LogSeverity | FB_LoggerCore | minimum Severity level to log |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
 
 ## Relationships

@@ -93,8 +93,8 @@ classDiagram
 | p_bCfgAddColumn_Instance | Property | BOOL | FB_LoggerToFile | Configuration: Add column to logfile |
 | p_bCfgAddColumn_Position | Property | BOOL | FB_LoggerToFile | Configuration: Add column to logfile |
 | p_bCfgAddColumn_PouName | Property | BOOL | FB_LoggerToFile | Configuration: Add column to logfile |
-| p_eCfgFileInterval | Property | [E_LogToFile_FileInterval](E_LogToFile_FileInterval-%28DUT%29-GBL) | FB_LoggerToFile | Interval on which a new file is created |
-| p_eSeverityLevel | Property | [E_LogSeverity](E_LogSeverity-%28DUT%29-GBL) | FB_LoggerToFile | minimum Severity level to log |
+| [p_eCfgFileInterval](E_LogToFile_FileInterval-%28DUT%29-GBL) | Property | E_LogToFile_FileInterval | FB_LoggerToFile | Interval on which a new file is created |
+| [p_eSeverityLevel](E_LogSeverity-%28DUT%29-GBL) | Property | E_LogSeverity | FB_LoggerToFile | minimum Severity level to log |
 | p_nCfgFileLifeTime | Property | UDINT | FB_LoggerToFile | File life time in days, when a file lifes after the file-life-time then it is deleted. 0 = Do not delete files |
 | p_nCfgMaxBufferFlushIntervalMs | Property | UINT | FB_LoggerToFile | Maximum time data stays in buffers in ms |
 | p_nIsErrorCode | Property | UDINT | FB_LoggerToFile | Errorcode write command |

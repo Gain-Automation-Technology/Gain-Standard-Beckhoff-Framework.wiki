@@ -132,7 +132,7 @@ PROPERTY p_bStaRaised : BOOL
 </details>
 
 <details>
-<summary><strong>p_eAlarmState</strong></summary>
+<summary><strong>[p_eAlarmState](E_Alarm_Severity-%28DUT%29-GBL)</strong></summary>
 
 Highest active alarm state
 

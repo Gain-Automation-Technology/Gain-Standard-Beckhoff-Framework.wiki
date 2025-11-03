@@ -79,7 +79,7 @@ PROPERTY p_bReqPosAfterReference : BOOL
 </details>
 
 <details>
-<summary><strong>p_eSetReferencetype</strong></summary>
+<summary><strong>[p_eSetReferencetype](E_CM_Servo_ReferenceSwitchType-%28DUT%29-GBL)</strong></summary>
 
 Get/Set configuration
 

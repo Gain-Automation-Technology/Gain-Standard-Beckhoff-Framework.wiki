@@ -54,7 +54,7 @@ classDiagram
 | m_Main | Method |  | FB_ProgramError | Main method of the FB |
 | p_bStaError | Property | BOOL | FB_ProgramError | If true, the alarm is active. |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |
-| p_stLastErrorData | Property | [ST_ProgramError](ST_ProgramError-%28DUT%29-GBL) | FB_ProgramError | Data of the last program error |
+| [p_stLastErrorData](ST_ProgramError-%28DUT%29-GBL) | Property | ST_ProgramError | FB_ProgramError | Data of the last program error |
 
 ## Relationships
 

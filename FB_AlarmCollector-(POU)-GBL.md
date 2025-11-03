@@ -75,7 +75,7 @@ classDiagram
 | m_Main | Method |  | FB_AlarmCollector | Main method of the Alarm collector |
 | p_bStaDisabled | Property | BOOL | FB_AlarmCollector | If true, the alarmcollector is disabled. |
 | p_bStaRaised | Property | BOOL | FB_AlarmCollector | An alarm is raised |
-| p_eAlarmState | Property | [E_Alarm_Severity](E_Alarm_Severity-%28DUT%29-GBL) | FB_AlarmCollector | Highest active alarm state |
+| [p_eAlarmState](E_Alarm_Severity-%28DUT%29-GBL) | Property | E_Alarm_Severity | FB_AlarmCollector | Highest active alarm state |
 | p_nStaNrOfAlarmHandlers | Property | UINT | FB_AlarmCollector | Actual number of assigned alarm handlers to the list of alarm handlers |
 | p_raitfAlarmHandlers | Property | REFERENCE TO ARRAY[1..Param_Alarms.c_nMaxHandlersPerCollector] OF ITF_AlarmHandler | FB_AlarmCollector | Reference to list of interfaces of alarm handlers |
 | p_sInstancePath | Property | T_MaxString | FB_Base |  |

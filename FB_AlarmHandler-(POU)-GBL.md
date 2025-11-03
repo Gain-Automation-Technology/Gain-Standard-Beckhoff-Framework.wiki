@@ -77,7 +77,7 @@ classDiagram
 | p_bStaClearable | Property | BOOL | FB_AlarmHandler | Alarm can be cleared |
 | p_bStaEnabled | Property | BOOL | FB_AlarmHandler | Alarm is enabled |
 | p_bStaRaised | Property | BOOL | FB_AlarmHandler | Alarm is raised |
-| p_eAlarmState | Property | [E_Alarm_Severity](E_Alarm_Severity-%28DUT%29-GBL) | FB_AlarmHandler | Active alarm state |
+| [p_eAlarmState](E_Alarm_Severity-%28DUT%29-GBL) | Property | E_Alarm_Severity | FB_AlarmHandler | Active alarm state |
 | p_itfAlarmCollector | Property | ITF_AlarmCollector | FB_AlarmHandler | Gets the interface to the configuration |
 | p_itfConfig | Property | ITF_AlarmHandler_Config | FB_AlarmHandler | Gets the interface to the configuration |
 | p_sEventText | Property | STRING(255) | FB_AlarmHandler | Additional event text of the alarm |
