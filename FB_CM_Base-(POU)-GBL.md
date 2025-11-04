@@ -64,7 +64,7 @@ classDiagram
 | p_bStaEnable | Property | BOOL | FB_CM_Base | Get 'Enabled'  status |
 | [p_eAlarmState](E_Alarm_Severity-%28DUT%29-GBL) | Property | E_Alarm_Severity | FB_CM_Base | Highest active alarm state |
 | [p_itfAlarmCollector](ITF_AlarmCollector-%28ITF%29-GBL) | Property | ITF_AlarmCollector | FB_CM_Base | Status of the Alarm Collector |
-| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 
 ## Relationships
 

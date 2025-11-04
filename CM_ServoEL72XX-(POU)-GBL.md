@@ -121,82 +121,82 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
-| [m_AddAddOn](ITF_CM_ServoAddOn-%28ITF%29-GBL) | Method | ITF_CM_ServoAddOn | CM_Encoder_Base | Add AddOn (I_CM_ServoAddOn) |
-| [m_AddHmi](ITF_Hmi_Base-%28ITF%29-GBL) | Method | ITF_Hmi_Base | FB_CM_Base | Method to add HMI. Returns TRUE if HMI is added. |
+| [m_AddAddOn](ITF_CM_ServoAddOn-%28ITF%29-GBL) | Method | ITF_CM_ServoAddOn | [CM_Encoder_Base](CM_Encoder_Base-%28POU%29-GBL) | Add AddOn (I_CM_ServoAddOn) |
+| [m_AddHmi](ITF_Hmi_Base-%28ITF%29-GBL) | Method | ITF_Hmi_Base | [FB_CM_Base](FB_CM_Base-%28POU%29-GBL) | Method to add HMI. Returns TRUE if HMI is added. |
 | m_BrakeLock | Method |  | CM_ServoEL72XX | Locks the brake of the servo. |
 | m_BrakeUnLock | Method |  | CM_ServoEL72XX | Unlocks the brake of the servo. |
-| m_CalculateBiasOffset | Method | LREAL | CM_Encoder_Base | Calibrate the axis  Returns TRUE when calculation is ready. |
-| m_EmrStop | Method | BOOL | CM_Servo_Base | Emergency Stop, stop the axis. Uses the Beckhoff library function MC_Stop Returns TRUE if axis is stopped. |
-| m_FastTask | Method | BOOL | CM_Servo_Base | Call all the fast task function blocks inside this method. Returns TRUE when METHOD is called |
-| m_GearIn | Method | BOOL | CM_Servo_Base | Activates a linear master-slave coupling (gear coupling). The gear ratio is fixed.  Uses the Beckhoff library function MC_GearIn  Returns TRUE if coupling was succesful |
-| m_GearInDyn | Method | BOOL | CM_Servo_Base | Activates a linear master-slave coupling (gear coupling). The gear ratio can be adjusted dynamically. Uses the Beckhoff library function MC_GearInDyn  Returns TRUE if coupling was succesful |
-| m_GearInDynGearRatio | Method | LREAL | CM_Servo_Base | Set new gear ratio.  Uses the Beckhoff library function MC_GearInDyn  Returns TRUE if gear ratio was set successfully |
-| m_GearInMultiMaster | Method | BOOL | CM_Servo_Base | Activates a linear master-slave coupling (gear coupling) for up to four different master axes. The gear ratio can be adjusted dynamically.  Uses the Beckhoff library function MC_GearInMultiMaster  Returns TRUE if coupling was succesful |
-| m_GearOut | Method | BOOL | CM_Servo_Base | Deactivates a master-slave coupling.  Uses the Beckhoff library function MC_GearOut  Returns TRUE if axis was successfully uncoupled. |
-| m_Halt | Method | BOOL | CM_Servo_Base | Stops an axis with a defined braking ramp.  Uses the Beckhoff library function MC_Halt  Returns TRUE if axis is stopped. |
+| m_CalculateBiasOffset | Method | LREAL | [CM_Encoder_Base](CM_Encoder_Base-%28POU%29-GBL) | Calibrate the axis  Returns TRUE when calculation is ready. |
+| m_EmrStop | Method | BOOL | [CM_Servo_Base](CM_Servo_Base-%28POU%29-GBL) | Emergency Stop, stop the axis. Uses the Beckhoff library function MC_Stop Returns TRUE if axis is stopped. |
+| m_FastTask | Method | BOOL | [CM_Servo_Base](CM_Servo_Base-%28POU%29-GBL) | Call all the fast task function blocks inside this method. Returns TRUE when METHOD is called |
+| m_GearIn | Method | BOOL | [CM_Servo_Base](CM_Servo_Base-%28POU%29-GBL) | Activates a linear master-slave coupling (gear coupling). The gear ratio is fixed.  Uses the Beckhoff library function MC_GearIn  Returns TRUE if coupling was succesful |
+| m_GearInDyn | Method | BOOL | [CM_Servo_Base](CM_Servo_Base-%28POU%29-GBL) | Activates a linear master-slave coupling (gear coupling). The gear ratio can be adjusted dynamically. Uses the Beckhoff library function MC_GearInDyn  Returns TRUE if coupling was succesful |
+| m_GearInDynGearRatio | Method | LREAL | [CM_Servo_Base](CM_Servo_Base-%28POU%29-GBL) | Set new gear ratio.  Uses the Beckhoff library function MC_GearInDyn  Returns TRUE if gear ratio was set successfully |
+| m_GearInMultiMaster | Method | BOOL | [CM_Servo_Base](CM_Servo_Base-%28POU%29-GBL) | Activates a linear master-slave coupling (gear coupling) for up to four different master axes. The gear ratio can be adjusted dynamically.  Uses the Beckhoff library function MC_GearInMultiMaster  Returns TRUE if coupling was succesful |
+| m_GearOut | Method | BOOL | [CM_Servo_Base](CM_Servo_Base-%28POU%29-GBL) | Deactivates a master-slave coupling.  Uses the Beckhoff library function MC_GearOut  Returns TRUE if axis was successfully uncoupled. |
+| m_Halt | Method | BOOL | [CM_Servo_Base](CM_Servo_Base-%28POU%29-GBL) | Stops an axis with a defined braking ramp.  Uses the Beckhoff library function MC_Halt  Returns TRUE if axis is stopped. |
 | m_Home | Method |  | CM_ServoEL72XX | Move/Home to the reference position.  Uses the Beckhoff library function MC_Home. Do a reference run by using the Beckhoff library function MC_Home.  Returns TRUE if servo is referenced AND ready to move. |
-| m_Jog | Method | BOOL | CM_Servo_Base | The command is executed with rising edge, and the axis is moved in positive direction of travel.  Depending on the operation mode (see mode), the axis moves as long as the signal remains TRUE,  or it stops automatically after a specified distance. During the motion no further signal edges are accepted  (this includes the JogBackwards input). If signal edges occur simultaneously at the JogForward and JogBackwards inputs,  JogForward has priority. |
+| m_Jog | Method | BOOL | [CM_Servo_Base](CM_Servo_Base-%28POU%29-GBL) | The command is executed with rising edge, and the axis is moved in positive direction of travel.  Depending on the operation mode (see mode), the axis moves as long as the signal remains TRUE,  or it stops automatically after a specified distance. During the motion no further signal edges are accepted  (this includes the JogBackwards input). If signal edges occur simultaneously at the JogForward and JogBackwards inputs,  JogForward has priority. |
 | m_Main | Method |  | CM_ServoEL72XX | Main method of the Control Module |
-| m_MoveAbsolute | Method | BOOL | CM_Servo_Base | Start absolute movement. Give acceleration, deceleration, jerk, speed and position as input. Uses the Beckhoff library function MC_MoveAbsolute   Returns TRUE when movement is started |
-| m_MoveRelative | Method | BOOL | CM_Servo_Base | Start relative movement. Give acceleration, deceleration, jerk, speed and position as input. Uses the Beckhoff library function MC_MoveRelative    Returns TRUE when movement is started |
-| m_MoveSuperImposed | Method | BOOL | CM_Servo_Base | Starts a relative superimposed movement while the axis is already moving.  Uses the Beckhoff library function MC_MoveSuperImposed  Returns TRUE if superimposed movement was succesfully completed. |
-| m_MoveVelocity | Method | BOOL | CM_Servo_Base | Start forwards movement. Give acceleration, deceleration, jerk, and speed as input. Uses the Beckhoff library function MC_MoveVelocity   Returns TRUE when the action is started. |
-| m_NCReadParam | Method | BOOL | CM_Encoder_Base | Reads the parameter indicated by the parameter number. Uses the Beckhoff library function MC_ReadParameter Returns TRUE when parameter is read. |
-| m_NCWriteBoolParam | Method | BOOL | CM_Encoder_Base | Writes the value given as input to the BOOL-parameter indicated by the parameter number. Uses the Beckhoff library function MC_WriteBoolParameter Returns TRUE when BOOL parameter is written. |
-| m_NCWriteParam | Method | BOOL | CM_Encoder_Base | Writes the value given as input to the parameter indicated by the parameter number. Uses the Beckhoff library function MC_WriteParameter Returns TRUE when parameter is written. |
-| m_PowerOff | Method |  | CM_Servo_Base | Power off Axis.  Uses the Beckhoff library function MC_Power Returns TRUE if servo is disabled/not ready to move. |
-| m_PowerOn | Method |  | CM_Servo_Base | Power on Axis.  Uses the Beckhoff library function MC_Power Returns TRUE if servo is enabled/ready to move |
-| m_ResetCalibration | Method | BOOL | CM_Encoder_Base | Reset the reference without performing any motion or changing the position. Uses the Beckhoff library function MC_Home Returns TRUE when calibration/reference is reset. |
-| m_SetHomed | Method | BOOL | CM_Encoder_Base | Set the reference without performing any motion or changing position. Uses the Beckhoff library function MC_Home  Returns TRUE if reference is set. |
-| m_SetPosition | Method | BOOL | CM_Encoder_Base | Set the actual Position with i_fPosition. Uses the Beckhoff library function MC_SetPosition Returns TRUE if actual position is set with i_fPosition |
-| m_SetServoCommandError | Method | STRING | CM_Encoder_Base | Set Servo Command Error with i_sValue as Error value |
-| m_Stop | Method | BOOL | CM_Servo_Base | Stops an axis with a defined braking ramp and locks it against other motion commands. Uses the Beckhoff library function MC_Stop    Returns TRUE if axis has stopped. |
-| m_UpdateAxisState | Method | TON | CM_Servo_Base | Update the axis state. |
-| m_WritePositionBias | Method | BOOL | CM_Encoder_Base | Write position bias.  Uses the Beckhoff library function MC_Home. Write the bias ('AxisEncoderOffset') from 'i_stConfig.fSetReferencePos)' to the axis.  Returns TRUE if servo is referenced AND ready to move. |
-| p_anActiveCamTables | Property | ARRAY [0..7] OF UINT | CM_Encoder_Base | // Active cam tables |
-| p_anActiveCamTables | Property | ARRAY [0..7] OF UINT | CM_Servo_Base | // Active cam tables |
-| p_astCamtableState | Property | ARRAY[0..7] OF NCTOPLC_AXIS_REF_CAMCOUPLINGSTATE | CM_Encoder_Base | Couple state of each active cam table |
-| p_astCamtableState | Property | ARRAY[0..7] OF NCTOPLC_AXIS_REF_CAMCOUPLINGSTATE | CM_Servo_Base | Couple state of each active cam table |
-| p_bAlwManualCtrl | Property | bool | FB_CM_Base | Get 'Allow Manual Control'  status |
-| p_bStaAxisPowerOn | Property | BOOL | CM_Servo_Base | Get the status of the Axis. TRUE = enabled, FALSE = disabled. |
+| m_MoveAbsolute | Method | BOOL | [CM_Servo_Base](CM_Servo_Base-%28POU%29-GBL) | Start absolute movement. Give acceleration, deceleration, jerk, speed and position as input. Uses the Beckhoff library function MC_MoveAbsolute   Returns TRUE when movement is started |
+| m_MoveRelative | Method | BOOL | [CM_Servo_Base](CM_Servo_Base-%28POU%29-GBL) | Start relative movement. Give acceleration, deceleration, jerk, speed and position as input. Uses the Beckhoff library function MC_MoveRelative    Returns TRUE when movement is started |
+| m_MoveSuperImposed | Method | BOOL | [CM_Servo_Base](CM_Servo_Base-%28POU%29-GBL) | Starts a relative superimposed movement while the axis is already moving.  Uses the Beckhoff library function MC_MoveSuperImposed  Returns TRUE if superimposed movement was succesfully completed. |
+| m_MoveVelocity | Method | BOOL | [CM_Servo_Base](CM_Servo_Base-%28POU%29-GBL) | Start forwards movement. Give acceleration, deceleration, jerk, and speed as input. Uses the Beckhoff library function MC_MoveVelocity   Returns TRUE when the action is started. |
+| m_NCReadParam | Method | BOOL | [CM_Encoder_Base](CM_Encoder_Base-%28POU%29-GBL) | Reads the parameter indicated by the parameter number. Uses the Beckhoff library function MC_ReadParameter Returns TRUE when parameter is read. |
+| m_NCWriteBoolParam | Method | BOOL | [CM_Encoder_Base](CM_Encoder_Base-%28POU%29-GBL) | Writes the value given as input to the BOOL-parameter indicated by the parameter number. Uses the Beckhoff library function MC_WriteBoolParameter Returns TRUE when BOOL parameter is written. |
+| m_NCWriteParam | Method | BOOL | [CM_Encoder_Base](CM_Encoder_Base-%28POU%29-GBL) | Writes the value given as input to the parameter indicated by the parameter number. Uses the Beckhoff library function MC_WriteParameter Returns TRUE when parameter is written. |
+| m_PowerOff | Method |  | [CM_Servo_Base](CM_Servo_Base-%28POU%29-GBL) | Power off Axis.  Uses the Beckhoff library function MC_Power Returns TRUE if servo is disabled/not ready to move. |
+| m_PowerOn | Method |  | [CM_Servo_Base](CM_Servo_Base-%28POU%29-GBL) | Power on Axis.  Uses the Beckhoff library function MC_Power Returns TRUE if servo is enabled/ready to move |
+| m_ResetCalibration | Method | BOOL | [CM_Encoder_Base](CM_Encoder_Base-%28POU%29-GBL) | Reset the reference without performing any motion or changing the position. Uses the Beckhoff library function MC_Home Returns TRUE when calibration/reference is reset. |
+| m_SetHomed | Method | BOOL | [CM_Encoder_Base](CM_Encoder_Base-%28POU%29-GBL) | Set the reference without performing any motion or changing position. Uses the Beckhoff library function MC_Home  Returns TRUE if reference is set. |
+| m_SetPosition | Method | BOOL | [CM_Encoder_Base](CM_Encoder_Base-%28POU%29-GBL) | Set the actual Position with i_fPosition. Uses the Beckhoff library function MC_SetPosition Returns TRUE if actual position is set with i_fPosition |
+| m_SetServoCommandError | Method | STRING | [CM_Encoder_Base](CM_Encoder_Base-%28POU%29-GBL) | Set Servo Command Error with i_sValue as Error value |
+| m_Stop | Method | BOOL | [CM_Servo_Base](CM_Servo_Base-%28POU%29-GBL) | Stops an axis with a defined braking ramp and locks it against other motion commands. Uses the Beckhoff library function MC_Stop    Returns TRUE if axis has stopped. |
+| m_UpdateAxisState | Method | TON | [CM_Servo_Base](CM_Servo_Base-%28POU%29-GBL) | Update the axis state. |
+| m_WritePositionBias | Method | BOOL | [CM_Encoder_Base](CM_Encoder_Base-%28POU%29-GBL) | Write position bias.  Uses the Beckhoff library function MC_Home. Write the bias ('AxisEncoderOffset') from 'i_stConfig.fSetReferencePos)' to the axis.  Returns TRUE if servo is referenced AND ready to move. |
+| p_anActiveCamTables | Property | ARRAY [0..7] OF UINT | [CM_Encoder_Base](CM_Encoder_Base-%28POU%29-GBL) | // Active cam tables |
+| p_anActiveCamTables | Property | ARRAY [0..7] OF UINT | [CM_Servo_Base](CM_Servo_Base-%28POU%29-GBL) | // Active cam tables |
+| p_astCamtableState | Property | ARRAY[0..7] OF NCTOPLC_AXIS_REF_CAMCOUPLINGSTATE | [CM_Encoder_Base](CM_Encoder_Base-%28POU%29-GBL) | Couple state of each active cam table |
+| p_astCamtableState | Property | ARRAY[0..7] OF NCTOPLC_AXIS_REF_CAMCOUPLINGSTATE | [CM_Servo_Base](CM_Servo_Base-%28POU%29-GBL) | Couple state of each active cam table |
+| p_bAlwManualCtrl | Property | bool | [FB_CM_Base](FB_CM_Base-%28POU%29-GBL) | Get 'Allow Manual Control'  status |
+| p_bStaAxisPowerOn | Property | BOOL | [CM_Servo_Base](CM_Servo_Base-%28POU%29-GBL) | Get the status of the Axis. TRUE = enabled, FALSE = disabled. |
 | p_bStaBrakeUnlocked | Property | BOOL | CM_ServoEL72XX | Get the status of the brake. TRUE = unlocked, FALSE = locked. |
-| p_bStaEnable | Property | BOOL | FB_CM_Base | Get 'Enabled'  status |
-| p_bStaHomed | Property | BOOL | CM_Encoder_Base | Get the status of the axis reference. TRUE = Axis is referenced, FALSE = Axis is not referenced. |
-| p_bStaInPos | Property | BOOL | CM_Servo_Base | Get the status of the position of the axis. TRUE = in position, FALSE = not in position. |
-| p_bStaInPositionTolerance | Property | BOOL | CM_Servo_Base | Get the status of the position of the axis with tolerance. TRUE = in position, FALSE = not in position. |
-| p_bStaInSynchronizedMotion | Property | BOOL | CM_Servo_Base | Get the status of servo is synchronised and moves synchronously |
-| p_bStaReady | Property | BOOL | CM_Encoder_Base | Get status servo is ready to move |
-| p_bStaReady | Property | BOOL | CM_Servo_Base | Get status servo is ready to move |
-| [p_eAlarmState](E_Alarm_Severity-%28DUT%29-GBL) | Property | E_Alarm_Severity | FB_CM_Base | Highest active alarm state |
-| [p_eStaCoupleState](E_CM_Servo_CoupleState-%28DUT%29-GBL) | Property | E_CM_Servo_CoupleState | CM_Servo_Base | Get couple state |
-| p_fStaActAcc | Property | LREAL | CM_Encoder_Base | Get actual acceleration |
-| p_fStaActPos | Property | LREAL | CM_Encoder_Base | Get actual position |
-| p_fStaActSpeed | Property | LREAL | CM_Encoder_Base | Get actual velocity |
+| p_bStaEnable | Property | BOOL | [FB_CM_Base](FB_CM_Base-%28POU%29-GBL) | Get 'Enabled'  status |
+| p_bStaHomed | Property | BOOL | [CM_Encoder_Base](CM_Encoder_Base-%28POU%29-GBL) | Get the status of the axis reference. TRUE = Axis is referenced, FALSE = Axis is not referenced. |
+| p_bStaInPos | Property | BOOL | [CM_Servo_Base](CM_Servo_Base-%28POU%29-GBL) | Get the status of the position of the axis. TRUE = in position, FALSE = not in position. |
+| p_bStaInPositionTolerance | Property | BOOL | [CM_Servo_Base](CM_Servo_Base-%28POU%29-GBL) | Get the status of the position of the axis with tolerance. TRUE = in position, FALSE = not in position. |
+| p_bStaInSynchronizedMotion | Property | BOOL | [CM_Servo_Base](CM_Servo_Base-%28POU%29-GBL) | Get the status of servo is synchronised and moves synchronously |
+| p_bStaReady | Property | BOOL | [CM_Encoder_Base](CM_Encoder_Base-%28POU%29-GBL) | Get status servo is ready to move |
+| p_bStaReady | Property | BOOL | [CM_Servo_Base](CM_Servo_Base-%28POU%29-GBL) | Get status servo is ready to move |
+| [p_eAlarmState](E_Alarm_Severity-%28DUT%29-GBL) | Property | E_Alarm_Severity | [FB_CM_Base](FB_CM_Base-%28POU%29-GBL) | Highest active alarm state |
+| [p_eStaCoupleState](E_CM_Servo_CoupleState-%28DUT%29-GBL) | Property | E_CM_Servo_CoupleState | [CM_Servo_Base](CM_Servo_Base-%28POU%29-GBL) | Get couple state |
+| p_fStaActAcc | Property | LREAL | [CM_Encoder_Base](CM_Encoder_Base-%28POU%29-GBL) | Get actual acceleration |
+| p_fStaActPos | Property | LREAL | [CM_Encoder_Base](CM_Encoder_Base-%28POU%29-GBL) | Get actual position |
+| p_fStaActSpeed | Property | LREAL | [CM_Encoder_Base](CM_Encoder_Base-%28POU%29-GBL) | Get actual velocity |
 | p_fStaActTorque | Property | LREAL | CM_ServoEL72XX | Get fActualTorque |
-| p_fStaModuloActPos | Property | LREAL | CM_Encoder_Base | Get actual position modulo |
-| p_fStaModuloSetPos | Property | LREAL | CM_Servo_Base | Get the commanded position modulo |
-| p_fStaPosDiff | Property | LREAL | CM_Servo_Base | Get actual lag distance |
-| p_fStaReqPosition | Property | LREAL | CM_Servo_Base | Requested position at the start of a command |
-| p_fStaSetAcc | Property | LREAL | CM_Servo_Base | Get commanded Acceleration |
-| p_fStaSetJerk | Property | LREAL | CM_Servo_Base | Get commanded position |
-| p_fStaSetPos | Property | LREAL | CM_Servo_Base | Get commanded position |
-| p_fStaSetVelo | Property | LREAL | CM_Servo_Base | Get the commanded speed |
-| [p_itfAlarmCollector](ITF_AlarmCollector-%28ITF%29-GBL) | Property | ITF_AlarmCollector | FB_CM_Base | Status of the Alarm Collector |
+| p_fStaModuloActPos | Property | LREAL | [CM_Encoder_Base](CM_Encoder_Base-%28POU%29-GBL) | Get actual position modulo |
+| p_fStaModuloSetPos | Property | LREAL | [CM_Servo_Base](CM_Servo_Base-%28POU%29-GBL) | Get the commanded position modulo |
+| p_fStaPosDiff | Property | LREAL | [CM_Servo_Base](CM_Servo_Base-%28POU%29-GBL) | Get actual lag distance |
+| p_fStaReqPosition | Property | LREAL | [CM_Servo_Base](CM_Servo_Base-%28POU%29-GBL) | Requested position at the start of a command |
+| p_fStaSetAcc | Property | LREAL | [CM_Servo_Base](CM_Servo_Base-%28POU%29-GBL) | Get commanded Acceleration |
+| p_fStaSetJerk | Property | LREAL | [CM_Servo_Base](CM_Servo_Base-%28POU%29-GBL) | Get commanded position |
+| p_fStaSetPos | Property | LREAL | [CM_Servo_Base](CM_Servo_Base-%28POU%29-GBL) | Get commanded position |
+| p_fStaSetVelo | Property | LREAL | [CM_Servo_Base](CM_Servo_Base-%28POU%29-GBL) | Get the commanded speed |
+| [p_itfAlarmCollector](ITF_AlarmCollector-%28ITF%29-GBL) | Property | ITF_AlarmCollector | [FB_CM_Base](FB_CM_Base-%28POU%29-GBL) | Status of the Alarm Collector |
 | [p_itfAlarms](ITF_CM_ServoEL72xx_Alarms-%28ITF%29-GBL) | Property | ITF_CM_ServoEL72xx_Alarms | CM_ServoEL72XX | Gets the interface to the alarms |
 | [p_itfConfig](ITF_CM_ServoEL72XX_Config-%28ITF%29-GBL) | Property | ITF_CM_ServoEL72XX_Config | CM_ServoEL72XX | Gets the interface to the configuration |
 | [p_itfHardware](ITF_CM_ServoEL72xx_Hardware-%28ITF%29-GBL) | Property | ITF_CM_ServoEL72xx_Hardware | CM_ServoEL72XX | Gets the interface to the hardware |
 | [p_itfStaReferenceSensor](ITF_DigitalInput-%28ITF%29-GBL) | Property | ITF_DigitalInput | CM_ServoEL72XX | Get the interface of the reference sensor. |
 | [p_itfStatistics](ITF_CM_Base_Statistics-%28ITF%29-GBL) | Property | ITF_CM_Base_Statistics | CM_ServoEL72XX | Gets the interface to the Statistics |
-| p_nModuloSetTurns | Property | DINT | CM_Servo_Base | Get commanded turns modulo |
+| p_nModuloSetTurns | Property | DINT | [CM_Servo_Base](CM_Servo_Base-%28POU%29-GBL) | Get commanded turns modulo |
 | p_nStaDriveErrorCode | Property | UDINT | CM_ServoEL72XX | Get s_nDriveError |
-| p_nStaModuloActTurns | Property | DINT | CM_Encoder_Base | Get turns modulo |
-| p_nStaNCErrorCode | Property | UDINT | CM_Encoder_Base | Get s_nNCError |
-| p_pIQAxis | Property | POINTER TO AXIS_REF | CM_Encoder_Base |  |
-| p_rstAxisParameterSet | Property | REFERENCE TO ST_AxisParameterSet | CM_Encoder_Base | Get reference of s_stParameterSet |
-| p_rstAxisRef | Property | REFERENCE TO AXIS_REF | CM_Encoder_Base | Get reference of IQ_Axis |
-| p_rstAxisStatus | Property | REFERENCE TO ST_AxisStatus | CM_Encoder_Base | Get reference of IQ_Axis.Status |
-| p_sInstancePath | Property | T_MaxString | FB_Base |  |
-| p_stNcToPlc | Property | NCTOPLC_AXIS_REF | CM_Encoder_Base | Get values of NCTOPLC |
+| p_nStaModuloActTurns | Property | DINT | [CM_Encoder_Base](CM_Encoder_Base-%28POU%29-GBL) | Get turns modulo |
+| p_nStaNCErrorCode | Property | UDINT | [CM_Encoder_Base](CM_Encoder_Base-%28POU%29-GBL) | Get s_nNCError |
+| p_pIQAxis | Property | POINTER TO AXIS_REF | [CM_Encoder_Base](CM_Encoder_Base-%28POU%29-GBL) |  |
+| p_rstAxisParameterSet | Property | REFERENCE TO ST_AxisParameterSet | [CM_Encoder_Base](CM_Encoder_Base-%28POU%29-GBL) | Get reference of s_stParameterSet |
+| p_rstAxisRef | Property | REFERENCE TO AXIS_REF | [CM_Encoder_Base](CM_Encoder_Base-%28POU%29-GBL) | Get reference of IQ_Axis |
+| p_rstAxisStatus | Property | REFERENCE TO ST_AxisStatus | [CM_Encoder_Base](CM_Encoder_Base-%28POU%29-GBL) | Get reference of IQ_Axis.Status |
+| p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
+| p_stNcToPlc | Property | NCTOPLC_AXIS_REF | [CM_Encoder_Base](CM_Encoder_Base-%28POU%29-GBL) | Get values of NCTOPLC |
 
 ## Relationships
 
@@ -244,7 +244,7 @@ Returns TRUE if servo is referenced AND ready to move.
 Main method of the Control Module
 </details>
 <details>
-<summary><strong>m_EmrStop <em>(inherited from CM_Servo_Base)</em></strong> → BOOL</summary>
+<summary><strong>m_EmrStop <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GBL">CM_Servo_Base</a>)</em></strong> → BOOL</summary>
 
 Emergency Stop, stop the axis.
 Uses the Beckhoff library function MC_Stop
@@ -258,7 +258,7 @@ Returns TRUE if axis is stopped.
 **BOOL**
 </details>
 <details>
-<summary><strong>m_FastTask <em>(inherited from CM_Servo_Base)</em></strong> → BOOL</summary>
+<summary><strong>m_FastTask <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GBL">CM_Servo_Base</a>)</em></strong> → BOOL</summary>
 
 Call all the fast task function blocks inside this method.
 Returns TRUE when METHOD is called
@@ -266,7 +266,7 @@ Returns TRUE when METHOD is called
 **BOOL**
 </details>
 <details>
-<summary><strong>m_GearIn <em>(inherited from CM_Servo_Base)</em></strong> → BOOL</summary>
+<summary><strong>m_GearIn <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GBL">CM_Servo_Base</a>)</em></strong> → BOOL</summary>
 
 Activates a linear master-slave coupling (gear coupling). The gear ratio is fixed. 
 Uses the Beckhoff library function MC_GearIn 
@@ -286,7 +286,7 @@ Returns TRUE if coupling was succesful
 **BOOL**
 </details>
 <details>
-<summary><strong>m_GearInDyn <em>(inherited from CM_Servo_Base)</em></strong> → BOOL</summary>
+<summary><strong>m_GearInDyn <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GBL">CM_Servo_Base</a>)</em></strong> → BOOL</summary>
 
 Activates a linear master-slave coupling (gear coupling). The gear ratio can be adjusted dynamically.
 Uses the Beckhoff library function MC_GearInDyn 
@@ -305,7 +305,7 @@ Returns TRUE if coupling was succesful
 **BOOL**
 </details>
 <details>
-<summary><strong>m_GearInDynGearRatio <em>(inherited from CM_Servo_Base)</em></strong> → LREAL</summary>
+<summary><strong>m_GearInDynGearRatio <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GBL">CM_Servo_Base</a>)</em></strong> → LREAL</summary>
 
 Set new gear ratio. 
 Uses the Beckhoff library function MC_GearInDyn 
@@ -319,7 +319,7 @@ Returns TRUE if gear ratio was set successfully
 **LREAL**
 </details>
 <details>
-<summary><strong>m_GearInMultiMaster <em>(inherited from CM_Servo_Base)</em></strong> → BOOL</summary>
+<summary><strong>m_GearInMultiMaster <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GBL">CM_Servo_Base</a>)</em></strong> → BOOL</summary>
 
 Activates a linear master-slave coupling (gear coupling) for up to four different master axes. The gear ratio can be adjusted dynamically. 
 Uses the Beckhoff library function MC_GearInMultiMaster 
@@ -344,7 +344,7 @@ Returns TRUE if coupling was succesful
 **BOOL**
 </details>
 <details>
-<summary><strong>m_GearOut <em>(inherited from CM_Servo_Base)</em></strong> → BOOL</summary>
+<summary><strong>m_GearOut <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GBL">CM_Servo_Base</a>)</em></strong> → BOOL</summary>
 
 Deactivates a master-slave coupling. 
 Uses the Beckhoff library function MC_GearOut 
@@ -358,7 +358,7 @@ Returns TRUE if axis was successfully uncoupled.
 **BOOL**
 </details>
 <details>
-<summary><strong>m_Halt <em>(inherited from CM_Servo_Base)</em></strong> → BOOL</summary>
+<summary><strong>m_Halt <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GBL">CM_Servo_Base</a>)</em></strong> → BOOL</summary>
 
 Stops an axis with a defined braking ramp. 
 Uses the Beckhoff library function MC_Halt 
@@ -375,7 +375,7 @@ Returns TRUE if axis is stopped.
 **BOOL**
 </details>
 <details>
-<summary><strong>m_Jog <em>(inherited from CM_Servo_Base)</em></strong> → BOOL</summary>
+<summary><strong>m_Jog <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GBL">CM_Servo_Base</a>)</em></strong> → BOOL</summary>
 
 The command is executed with rising edge, and the axis is moved in positive direction of travel. 
 Depending on the operation mode (see mode), the axis moves as long as the signal remains TRUE, 
@@ -399,7 +399,7 @@ JogForward has priority.
 **BOOL**
 </details>
 <details>
-<summary><strong>m_MoveAbsolute <em>(inherited from CM_Servo_Base)</em></strong> → BOOL</summary>
+<summary><strong>m_MoveAbsolute <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GBL">CM_Servo_Base</a>)</em></strong> → BOOL</summary>
 
 Start absolute movement. Give acceleration, deceleration, jerk, speed and position as input.
 Uses the Beckhoff library function MC_MoveAbsolute  
@@ -420,7 +420,7 @@ Returns TRUE when movement is started
 **BOOL**
 </details>
 <details>
-<summary><strong>m_MoveRelative <em>(inherited from CM_Servo_Base)</em></strong> → BOOL</summary>
+<summary><strong>m_MoveRelative <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GBL">CM_Servo_Base</a>)</em></strong> → BOOL</summary>
 
 Start relative movement. Give acceleration, deceleration, jerk, speed and position as input.
 Uses the Beckhoff library function MC_MoveRelative   
@@ -441,7 +441,7 @@ Returns TRUE when movement is started
 **BOOL**
 </details>
 <details>
-<summary><strong>m_MoveSuperImposed <em>(inherited from CM_Servo_Base)</em></strong> → BOOL</summary>
+<summary><strong>m_MoveSuperImposed <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GBL">CM_Servo_Base</a>)</em></strong> → BOOL</summary>
 
 Starts a relative superimposed movement while the axis is already moving. 
 Uses the Beckhoff library function MC_MoveSuperImposed 
@@ -465,7 +465,7 @@ Returns TRUE if superimposed movement was succesfully completed.
 **BOOL**
 </details>
 <details>
-<summary><strong>m_MoveVelocity <em>(inherited from CM_Servo_Base)</em></strong> → BOOL</summary>
+<summary><strong>m_MoveVelocity <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GBL">CM_Servo_Base</a>)</em></strong> → BOOL</summary>
 
 Start forwards movement. Give acceleration, deceleration, jerk, and speed as input.
 Uses the Beckhoff library function MC_MoveVelocity  
@@ -486,21 +486,21 @@ Returns TRUE when the action is started.
 **BOOL**
 </details>
 <details>
-<summary><strong>m_PowerOff <em>(inherited from CM_Servo_Base)</em></strong></summary>
+<summary><strong>m_PowerOff <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GBL">CM_Servo_Base</a>)</em></strong></summary>
 
 Power off Axis. 
 Uses the Beckhoff library function MC_Power
 Returns TRUE if servo is disabled/not ready to move.
 </details>
 <details>
-<summary><strong>m_PowerOn <em>(inherited from CM_Servo_Base)</em></strong></summary>
+<summary><strong>m_PowerOn <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GBL">CM_Servo_Base</a>)</em></strong></summary>
 
 Power on Axis. 
 Uses the Beckhoff library function MC_Power
 Returns TRUE if servo is enabled/ready to move
 </details>
 <details>
-<summary><strong>m_Stop <em>(inherited from CM_Servo_Base)</em></strong> → BOOL</summary>
+<summary><strong>m_Stop <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GBL">CM_Servo_Base</a>)</em></strong> → BOOL</summary>
 
 Stops an axis with a defined braking ramp and locks it against other motion commands.
 Uses the Beckhoff library function MC_Stop   
@@ -516,14 +516,14 @@ Returns TRUE if axis has stopped.
 **BOOL**
 </details>
 <details>
-<summary><strong>m_UpdateAxisState <em>(inherited from CM_Servo_Base)</em></strong> → TON</summary>
+<summary><strong>m_UpdateAxisState <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GBL">CM_Servo_Base</a>)</em></strong> → TON</summary>
 
 Update the axis state.
 #### Returns
 **TON**
 </details>
 <details>
-<summary><strong>m_AddAddOn <em>(inherited from CM_Encoder_Base)</em></strong> → <a href="ITF_CM_ServoAddOn-%28ITF%29-GBL">ITF_CM_ServoAddOn</a></summary>
+<summary><strong>m_AddAddOn <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GBL">CM_Encoder_Base</a>)</em></strong> → <a href="ITF_CM_ServoAddOn-%28ITF%29-GBL">ITF_CM_ServoAddOn</a></summary>
 
 Add AddOn (I_CM_ServoAddOn)
 #### Parameters
@@ -535,7 +535,7 @@ Add AddOn (I_CM_ServoAddOn)
 **ITF_CM_ServoAddOn**
 </details>
 <details>
-<summary><strong>m_CalculateBiasOffset <em>(inherited from CM_Encoder_Base)</em></strong> → LREAL</summary>
+<summary><strong>m_CalculateBiasOffset <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GBL">CM_Encoder_Base</a>)</em></strong> → LREAL</summary>
 
 Calibrate the axis 
 Returns TRUE when calculation is ready.
@@ -548,7 +548,7 @@ Returns TRUE when calculation is ready.
 **LREAL**
 </details>
 <details>
-<summary><strong>m_NCReadParam <em>(inherited from CM_Encoder_Base)</em></strong> → BOOL</summary>
+<summary><strong>m_NCReadParam <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GBL">CM_Encoder_Base</a>)</em></strong> → BOOL</summary>
 
 Reads the parameter indicated by the parameter number.
 Uses the Beckhoff library function MC_ReadParameter
@@ -565,7 +565,7 @@ Returns TRUE when parameter is read.
 **BOOL**
 </details>
 <details>
-<summary><strong>m_NCWriteBoolParam <em>(inherited from CM_Encoder_Base)</em></strong> → BOOL</summary>
+<summary><strong>m_NCWriteBoolParam <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GBL">CM_Encoder_Base</a>)</em></strong> → BOOL</summary>
 
 Writes the value given as input to the BOOL-parameter indicated by the parameter number.
 Uses the Beckhoff library function MC_WriteBoolParameter
@@ -582,7 +582,7 @@ Returns TRUE when BOOL parameter is written.
 **BOOL**
 </details>
 <details>
-<summary><strong>m_NCWriteParam <em>(inherited from CM_Encoder_Base)</em></strong> → BOOL</summary>
+<summary><strong>m_NCWriteParam <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GBL">CM_Encoder_Base</a>)</em></strong> → BOOL</summary>
 
 Writes the value given as input to the parameter indicated by the parameter number.
 Uses the Beckhoff library function MC_WriteParameter
@@ -599,7 +599,7 @@ Returns TRUE when parameter is written.
 **BOOL**
 </details>
 <details>
-<summary><strong>m_ResetCalibration <em>(inherited from CM_Encoder_Base)</em></strong> → BOOL</summary>
+<summary><strong>m_ResetCalibration <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GBL">CM_Encoder_Base</a>)</em></strong> → BOOL</summary>
 
 Reset the reference without performing any motion or changing the position.
 Uses the Beckhoff library function MC_Home
@@ -613,7 +613,7 @@ Returns TRUE when calibration/reference is reset.
 **BOOL**
 </details>
 <details>
-<summary><strong>m_SetHomed <em>(inherited from CM_Encoder_Base)</em></strong> → BOOL</summary>
+<summary><strong>m_SetHomed <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GBL">CM_Encoder_Base</a>)</em></strong> → BOOL</summary>
 
 Set the reference without performing any motion or changing position.
 Uses the Beckhoff library function MC_Home
@@ -627,7 +627,7 @@ Uses the Beckhoff library function MC_Home
 **BOOL**
 </details>
 <details>
-<summary><strong>m_SetPosition <em>(inherited from CM_Encoder_Base)</em></strong> → BOOL</summary>
+<summary><strong>m_SetPosition <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GBL">CM_Encoder_Base</a>)</em></strong> → BOOL</summary>
 
 Set the actual Position with i_fPosition.
 Uses the Beckhoff library function MC_SetPosition
@@ -643,7 +643,7 @@ Returns TRUE if actual position is set with i_fPosition
 **BOOL**
 </details>
 <details>
-<summary><strong>m_SetServoCommandError <em>(inherited from CM_Encoder_Base)</em></strong> → STRING</summary>
+<summary><strong>m_SetServoCommandError <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GBL">CM_Encoder_Base</a>)</em></strong> → STRING</summary>
 
 Set Servo Command Error with i_sValue as Error value
 #### Parameters
@@ -655,7 +655,7 @@ Set Servo Command Error with i_sValue as Error value
 **STRING**
 </details>
 <details>
-<summary><strong>m_WritePositionBias <em>(inherited from CM_Encoder_Base)</em></strong> → BOOL</summary>
+<summary><strong>m_WritePositionBias <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GBL">CM_Encoder_Base</a>)</em></strong> → BOOL</summary>
 
 Write position bias. 
 Uses the Beckhoff library function MC_Home.
@@ -672,7 +672,7 @@ Returns TRUE if servo is referenced AND ready to move.
 **BOOL**
 </details>
 <details>
-<summary><strong>m_AddHmi <em>(inherited from FB_CM_Base)</em></strong> → <a href="ITF_Hmi_Base-%28ITF%29-GBL">ITF_Hmi_Base</a></summary>
+<summary><strong>m_AddHmi <em>(inherited from <a href="FB_CM_Base-%28POU%29-GBL">FB_CM_Base</a>)</em></strong> → <a href="ITF_Hmi_Base-%28ITF%29-GBL">ITF_Hmi_Base</a></summary>
 
 Method to add HMI.
 Returns TRUE if HMI is added.

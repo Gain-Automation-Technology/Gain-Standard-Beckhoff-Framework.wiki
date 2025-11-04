@@ -52,17 +52,17 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
-| m_IncCntFaults | Method |  | FB_CM_Base_Statistics | Inc cnt faults |
+| m_IncCntFaults | Method |  | [FB_CM_Base_Statistics](FB_CM_Base_Statistics-%28POU%29-GBL) | Inc cnt faults |
 | m_IncOff | Method |  | FB_CM_Valve_Base_Statistics | Inc off |
 | m_IncOn | Method |  | FB_CM_Valve_Base_Statistics | Inc on |
 | m_IncRelease | Method |  | FB_CM_Valve_Base_Statistics | Inc release |
-| m_Main | Method |  | FB_Base | Main method of the FB |
+| m_Main | Method |  | [FB_Base](FB_Base-%28POU%29-GBL) | Main method of the FB |
 | m_Reset | Method |  | FB_CM_Valve_Base_Statistics | Reset state |
-| p_nCntFaults | Property | ULINT | FB_CM_Base_Statistics | Get/Set configuration |
+| p_nCntFaults | Property | ULINT | [FB_CM_Base_Statistics](FB_CM_Base_Statistics-%28POU%29-GBL) | Get/Set configuration |
 | p_nCntOff | Property | ULINT | FB_CM_Valve_Base_Statistics |  |
 | p_nCntOn | Property | ULINT | FB_CM_Valve_Base_Statistics |  |
 | p_nCntRelease | Property | ULINT | FB_CM_Valve_Base_Statistics |  |
-| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 
 ## Relationships
 
@@ -96,12 +96,12 @@ Inc release
 Reset state
 </details>
 <details>
-<summary><strong>m_IncCntFaults <em>(inherited from FB_CM_Base_Statistics)</em></strong></summary>
+<summary><strong>m_IncCntFaults <em>(inherited from <a href="FB_CM_Base_Statistics-%28POU%29-GBL">FB_CM_Base_Statistics</a>)</em></strong></summary>
 
 Inc cnt faults
 </details>
 <details>
-<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
+<summary><strong>m_Main <em>(inherited from <a href="FB_Base-%28POU%29-GBL">FB_Base</a>)</em></strong></summary>
 
 Main method of the FB
 </details>

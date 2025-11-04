@@ -84,18 +84,18 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_Jog | Method |  | CM_MotorVFD_Lenze_i5xx | Method to jog the motor, should be actively called to keep jogging. Stops immediately when no longer called.  Returns TRUE if motor is running at wanted speed AND in the wanted direction |
-| m_Main | Method |  | CM_MotorVFD_Base | Main method of the FB |
+| m_Main | Method |  | [CM_MotorVFD_Base](CM_MotorVFD_Base-%28POU%29-GBL) | Main method of the FB |
 | m_ReadParameters | Method |  | CM_MotorVFD_Lenze_i5xx | Method to retrieve all configured servicedata parameters from inverter.  Items will be saved in rDrivePar. Returns TRUE if parameters are read. |
 | m_StartFwd | Method |  | CM_MotorVFD_Lenze_i5xx | Method to move the motor. Call once to start, use M_Halt to stop. Returns TRUE if motor is running at wanted speed AND in the wanted direction (Forward). |
 | m_StartRev | Method |  | CM_MotorVFD_Lenze_i5xx | Method to, if allowed, reverse the motor. Call once to start, use M_Halt to stop. Returns TRUE if motor is running AT wanted speed AND in the wanted direction (Reverse). |
-| m_Stop | Method |  | CM_MotorVFD_Base | Method to stop the motor, enables brake and returns true when velocity is zero. Returns TRUE if motorspeed is equal to zero. |
+| m_Stop | Method |  | [CM_MotorVFD_Base](CM_MotorVFD_Base-%28POU%29-GBL) | Method to stop the motor, enables brake and returns true when velocity is zero. Returns TRUE if motorspeed is equal to zero. |
 | m_WriteParameters | Method |  | CM_MotorVFD_Lenze_i5xx | Method to Load all configured servicedata parameters to the inverter and give the command to store them.  Items will be retrieved FROM stServiceData.astParameter[x].rLocalPar. Returns TRUE if parameters are written or has failed to write all parameters. |
-| p_bStaMovingFwd | Property | BOOL | CM_MotorVFD_Base | Get a BOOLEAN indicating whether the motor is moving forward or not |
-| p_bStaMovingRev | Property | BOOL | CM_MotorVFD_Base | Get a BOOLEAN indicating whether the motor is moving in reverse or not |
+| p_bStaMovingFwd | Property | BOOL | [CM_MotorVFD_Base](CM_MotorVFD_Base-%28POU%29-GBL) | Get a BOOLEAN indicating whether the motor is moving forward or not |
+| p_bStaMovingRev | Property | BOOL | [CM_MotorVFD_Base](CM_MotorVFD_Base-%28POU%29-GBL) | Get a BOOLEAN indicating whether the motor is moving in reverse or not |
 | p_bStaReady | Property | BOOL | CM_MotorVFD_Lenze_i5xx | Get a BOOLEAN indicating whether the motor is ready or not |
-| p_bStaRunAtVelocity | Property | BOOL | CM_MotorVFD_Base | Property that returns BOOL whether the motor runs at commanded velocity |
-| p_bStaStandstill | Property | BOOL | CM_MotorVFD_Base | Get a BOOLEAN indicating whether the motor is in standstill or not |
-| p_fStaActSpeed | Property | LREAL | CM_MotorVFD_Base | Property that returns LREAL with the actual speed of the motor |
+| p_bStaRunAtVelocity | Property | BOOL | [CM_MotorVFD_Base](CM_MotorVFD_Base-%28POU%29-GBL) | Property that returns BOOL whether the motor runs at commanded velocity |
+| p_bStaStandstill | Property | BOOL | [CM_MotorVFD_Base](CM_MotorVFD_Base-%28POU%29-GBL) | Get a BOOLEAN indicating whether the motor is in standstill or not |
+| p_fStaActSpeed | Property | LREAL | [CM_MotorVFD_Base](CM_MotorVFD_Base-%28POU%29-GBL) | Property that returns LREAL with the actual speed of the motor |
 | [p_itfConfig](ITF_CM_MotorVFD_Lenze_i5xx_Config-%28ITF%29-GBL) | Property | ITF_CM_MotorVFD_Lenze_i5xx_Config | CM_MotorVFD_Lenze_i5xx | Gets the interface to the configuration |
 | [p_itfStatistics](ITF_CM_MotorVFD_Lenze_i5xx_Statistics-%28ITF%29-GBL) | Property | ITF_CM_MotorVFD_Lenze_i5xx_Statistics | CM_MotorVFD_Lenze_i5xx | Gets the interface to the Statistics |
 
@@ -160,12 +160,12 @@ Items will be retrieved FROM stServiceData.astParameter[x].rLocalPar.
 Returns TRUE if parameters are written or has failed to write all parameters.
 </details>
 <details>
-<summary><strong>m_Main <em>(inherited from CM_MotorVFD_Base)</em></strong></summary>
+<summary><strong>m_Main <em>(inherited from <a href="CM_MotorVFD_Base-%28POU%29-GBL">CM_MotorVFD_Base</a>)</em></strong></summary>
 
 Main method of the FB
 </details>
 <details>
-<summary><strong>m_Stop <em>(inherited from CM_MotorVFD_Base)</em></strong></summary>
+<summary><strong>m_Stop <em>(inherited from <a href="CM_MotorVFD_Base-%28POU%29-GBL">CM_MotorVFD_Base</a>)</em></strong></summary>
 
 Method to stop the motor, enables brake and returns true when velocity is zero.
 Returns TRUE if motorspeed is equal to zero.

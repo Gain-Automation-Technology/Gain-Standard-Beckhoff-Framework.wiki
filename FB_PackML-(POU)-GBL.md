@@ -134,7 +134,7 @@ classDiagram
 | [p_itfStatusManager](ITF_PackML_StatusManager-%28ITF%29-GBL) | Property | ITF_PackML_StatusManager | FB_PackML |  |
 | p_nActReqSubState | Property | INT | FB_PackML |  |
 | p_nActSubState | Property | INT | FB_PackML |  |
-| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 | p_tmStateTime | Property | TIME | FB_PackML |  |
 
 ## Relationships

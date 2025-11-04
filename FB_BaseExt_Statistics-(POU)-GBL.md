@@ -41,9 +41,9 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
-| m_Main | Method |  | FB_Base | Main method of the FB |
+| m_Main | Method |  | [FB_Base](FB_Base-%28POU%29-GBL) | Main method of the FB |
 | m_Reset | Method |  | FB_BaseExt_Statistics | Reset state |
-| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 
 ## Relationships
 
@@ -62,7 +62,7 @@ classDiagram
 Reset state
 </details>
 <details>
-<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
+<summary><strong>m_Main <em>(inherited from <a href="FB_Base-%28POU%29-GBL">FB_Base</a>)</em></strong></summary>
 
 Main method of the FB
 </details>

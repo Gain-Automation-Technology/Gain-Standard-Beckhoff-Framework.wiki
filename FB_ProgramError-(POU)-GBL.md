@@ -53,7 +53,7 @@ classDiagram
 | m_CmdSet | Method |  | FB_ProgramError | Methode to set a program error and write to the logs |
 | m_Main | Method |  | FB_ProgramError | Main method of the FB |
 | p_bStaError | Property | BOOL | FB_ProgramError | If true, the alarm is active. |
-| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 | [p_stLastErrorData](ST_ProgramError-%28DUT%29-GBL) | Property | ST_ProgramError | FB_ProgramError | Data of the last program error |
 
 ## Relationships

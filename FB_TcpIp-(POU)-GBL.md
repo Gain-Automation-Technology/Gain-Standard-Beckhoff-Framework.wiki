@@ -68,7 +68,7 @@ classDiagram
 | m_Send | Method |  | FB_TcpIp | This method is used to send a message. When it returns true the sending of the message is initiated. Actual sending and delivering can take longer. If a delivery acknowledgment is required, set input 'i_bRequireAcknowledgement' to TRUE and query the acknowledgement using method 'm_SendAcknowledgeReceived'. The acknowledgment must be queried until detected or else the acknowledgement flag will not be reset. 	 If the method returns false, another sending request is in progress. This method must must be called until it returns true. Then the sending of this message is initiated. |
 | m_SendAcknowledgeReceived | Method |  | FB_TcpIp | This method queries if an acknowledgement of the send message is already received. If so, this acknowledgement flag is automatically reset and this method returns TRUE. Note, for the acknowledgement flag to be set, the send command must be initiated with the parameter 'i_bRequireAcknowledgement' set to TRUE. |
 | m_SendReset | Method |  | FB_TcpIp | This method resets the send sequencer. Typically call THIS METHOD in e.g. 'starting_auto' TO ensure a clean start. Method returns TRUE when the send sequencer is reset. |
-| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 
 ## Relationships
 

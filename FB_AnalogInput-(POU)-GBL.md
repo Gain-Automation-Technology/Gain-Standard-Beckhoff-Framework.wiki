@@ -71,7 +71,7 @@ classDiagram
 | p_fStaValue | Property | LREAL | FB_AnalogInput | Scaled  value of analogue input in engineering units |
 | p_fStaValueRaw | Property | LREAL | FB_AnalogInput | Raw value of analogue input |
 | [p_itfConfig](ITF_AnalogInput_Config-%28ITF%29-GBL) | Property | ITF_AnalogInput_Config | FB_AnalogInput | Gets the interface to the configuration |
-| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 
 ## Relationships
 

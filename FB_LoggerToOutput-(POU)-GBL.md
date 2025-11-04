@@ -55,7 +55,7 @@ classDiagram
 | m_Main | Method |  | FB_LoggerToOutput | Main method of the FB |
 | [p_eSeverityLevel](E_LogSeverity-%28DUT%29-GBL) | Property | E_LogSeverity | FB_LoggerToOutput | minimum Severity level to log |
 | p_sCfgSeperationChars | Property | STRING(5) | FB_LoggerToOutput | Seperation chars between variables. Example ', ' |
-| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 
 ## Relationships
 

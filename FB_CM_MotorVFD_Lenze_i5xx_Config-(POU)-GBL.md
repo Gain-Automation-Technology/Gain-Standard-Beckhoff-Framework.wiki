@@ -79,13 +79,13 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
-| m_Main | Method |  | FB_Base | Main method of the FB |
-| p_bCfgAlwReverse | Property | BOOL | FB_CM_MotorVFD_Base_Config |  |
-| p_bCfgEnable | Property | BOOL | FB_CM_Base_Config | Get/Set configuration |
-| p_bCfgInvertRotation | Property | BOOL | FB_CM_MotorVFD_Base_Config |  |
-| p_fCfgJogSpeed_Fast | Property | LREAL | FB_CM_MotorVFD_Base_Config |  |
-| p_fCfgJogSpeed_Slow | Property | LREAL | FB_CM_MotorVFD_Base_Config |  |
-| p_fCfgVelocityWindowSize | Property | LREAL | FB_CM_MotorVFD_Base_Config |  |
+| m_Main | Method |  | [FB_Base](FB_Base-%28POU%29-GBL) | Main method of the FB |
+| p_bCfgAlwReverse | Property | BOOL | [FB_CM_MotorVFD_Base_Config](FB_CM_MotorVFD_Base_Config-%28POU%29-GBL) |  |
+| p_bCfgEnable | Property | BOOL | [FB_CM_Base_Config](FB_CM_Base_Config-%28POU%29-GBL) | Get/Set configuration |
+| p_bCfgInvertRotation | Property | BOOL | [FB_CM_MotorVFD_Base_Config](FB_CM_MotorVFD_Base_Config-%28POU%29-GBL) |  |
+| p_fCfgJogSpeed_Fast | Property | LREAL | [FB_CM_MotorVFD_Base_Config](FB_CM_MotorVFD_Base_Config-%28POU%29-GBL) |  |
+| p_fCfgJogSpeed_Slow | Property | LREAL | [FB_CM_MotorVFD_Base_Config](FB_CM_MotorVFD_Base_Config-%28POU%29-GBL) |  |
+| p_fCfgVelocityWindowSize | Property | LREAL | [FB_CM_MotorVFD_Base_Config](FB_CM_MotorVFD_Base_Config-%28POU%29-GBL) |  |
 | p_fCfgvelocityScaling_HmiMax | Property | LREAL | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
 | p_fCfgvelocityScaling_HmiMin | Property | LREAL | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
 | p_fCfgvelocityScaling_RpmMax | Property | LREAL | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
@@ -97,14 +97,14 @@ classDiagram
 | p_rstCfgAlmDriveInitFault | Property | REFERENCE TO ST_AlarmHandler_Config | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
 | p_rstCfgAlmDriveNotReady | Property | REFERENCE TO ST_AlarmHandler_Config | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
 | p_rstCfgAlmDriveWarning | Property | REFERENCE TO ST_AlarmHandler_Config | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
-| p_rstCfgAlmInvalidVelocity | Property | REFERENCE TO ST_AlarmHandler_Config | FB_CM_MotorVFD_Base_Config |  |
+| p_rstCfgAlmInvalidVelocity | Property | REFERENCE TO ST_AlarmHandler_Config | [FB_CM_MotorVFD_Base_Config](FB_CM_MotorVFD_Base_Config-%28POU%29-GBL) |  |
 | p_rstCfgAlmParamRangeFault | Property | REFERENCE TO ST_AlarmHandler_Config | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
 | p_rstCfgAlmParamReadFault | Property | REFERENCE TO ST_AlarmHandler_Config | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
 | p_rstCfgAlmParamWriteFault | Property | REFERENCE TO ST_AlarmHandler_Config | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
-| p_rstCfgAlmReverseNotAllowed | Property | REFERENCE TO ST_AlarmHandler_Config | FB_CM_MotorVFD_Base_Config |  |
+| p_rstCfgAlmReverseNotAllowed | Property | REFERENCE TO ST_AlarmHandler_Config | [FB_CM_MotorVFD_Base_Config](FB_CM_MotorVFD_Base_Config-%28POU%29-GBL) |  |
 | p_rstCfgAlmSlaveStateFault | Property | REFERENCE TO ST_AlarmHandler_Config | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
-| p_sInstancePath | Property | T_MaxString | FB_Base |  |
-| p_stCfgEventEntry | Property | TcEventEntry | FB_CM_Base_Config | Optional. Event entry |
+| p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
+| p_stCfgEventEntry | Property | TcEventEntry | [FB_CM_Base_Config](FB_CM_Base_Config-%28POU%29-GBL) | Optional. Event entry |
 | p_tmCfgDriveStartUpTime | Property | TIME | FB_CM_MotorVFD_Lenze_i5xx_Config |  |
 
 ## Relationships
@@ -119,7 +119,7 @@ classDiagram
 ## Methods
 
 <details>
-<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
+<summary><strong>m_Main <em>(inherited from <a href="FB_Base-%28POU%29-GBL">FB_Base</a>)</em></strong></summary>
 
 Main method of the FB
 </details>

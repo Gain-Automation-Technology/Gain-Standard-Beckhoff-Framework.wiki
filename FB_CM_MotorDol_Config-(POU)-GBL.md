@@ -64,9 +64,9 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
-| m_Main | Method |  | FB_Base | Main method of the FB |
-| p_bCfgEnable | Property | BOOL | FB_CM_Base_Config | Get/Set configuration |
-| p_bCfgEnableReverse | Property | BOOL | FB_CM_MotorDol_Base_Config | Get/Set configuration |
+| m_Main | Method |  | [FB_Base](FB_Base-%28POU%29-GBL) | Main method of the FB |
+| p_bCfgEnable | Property | BOOL | [FB_CM_Base_Config](FB_CM_Base_Config-%28POU%29-GBL) | Get/Set configuration |
+| p_bCfgEnableReverse | Property | BOOL | [FB_CM_MotorDol_Base_Config](FB_CM_MotorDol_Base_Config-%28POU%29-GBL) | Get/Set configuration |
 | [p_itfAlmFeedbackFwd](ITF_AlarmHandler_Config-%28ITF%29-GBL) | Property | ITF_AlarmHandler_Config | FB_CM_MotorDol_Config | Get/Set configuration |
 | [p_itfAlmFeedbackRev](ITF_AlarmHandler_Config-%28ITF%29-GBL) | Property | ITF_AlarmHandler_Config | FB_CM_MotorDol_Config | Get/Set configuration |
 | [p_itfAlmThermal](ITF_AlarmHandler_Config-%28ITF%29-GBL) | Property | ITF_AlarmHandler_Config | FB_CM_MotorDol_Config | Get/Set configuration |
@@ -76,11 +76,11 @@ classDiagram
 | p_itfReverse | Property | itf_DigitalOutput_Config | FB_CM_MotorDol_Config | Get/Set configuration |
 | p_itfStart | Property | itf_DigitalOutput_Config | FB_CM_MotorDol_Config | Get/Set configuration |
 | p_itfThThermOk | Property | itf_DigitalInput_Config | FB_CM_MotorDol_Config | Get/Set configuration |
-| p_sInstancePath | Property | T_MaxString | FB_Base |  |
-| p_stCfgEventEntry | Property | TcEventEntry | FB_CM_Base_Config | Optional. Event entry |
-| p_tmCfgOutputStartDelay | Property | TIME | FB_CM_MotorDol_Base_Config | Get/Set configuration |
-| p_tmCfgReversingDelay | Property | TIME | FB_CM_MotorDol_Base_Config | Get/Set configuration |
-| p_tmCfgStartDelay | Property | TIME | FB_CM_MotorDol_Base_Config | Get/Set configuration |
+| p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
+| p_stCfgEventEntry | Property | TcEventEntry | [FB_CM_Base_Config](FB_CM_Base_Config-%28POU%29-GBL) | Optional. Event entry |
+| p_tmCfgOutputStartDelay | Property | TIME | [FB_CM_MotorDol_Base_Config](FB_CM_MotorDol_Base_Config-%28POU%29-GBL) | Get/Set configuration |
+| p_tmCfgReversingDelay | Property | TIME | [FB_CM_MotorDol_Base_Config](FB_CM_MotorDol_Base_Config-%28POU%29-GBL) | Get/Set configuration |
+| p_tmCfgStartDelay | Property | TIME | [FB_CM_MotorDol_Base_Config](FB_CM_MotorDol_Base_Config-%28POU%29-GBL) | Get/Set configuration |
 
 ## Relationships
 
@@ -94,7 +94,7 @@ classDiagram
 ## Methods
 
 <details>
-<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
+<summary><strong>m_Main <em>(inherited from <a href="FB_Base-%28POU%29-GBL">FB_Base</a>)</em></strong></summary>
 
 Main method of the FB
 </details>

@@ -45,8 +45,8 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
-| m_Main | Method |  | FB_Base | Main method of the FB |
-| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| m_Main | Method |  | [FB_Base](FB_Base-%28POU%29-GBL) | Main method of the FB |
+| p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 
 ## Relationships
 
@@ -60,7 +60,7 @@ classDiagram
 ## Methods
 
 <details>
-<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
+<summary><strong>m_Main <em>(inherited from <a href="FB_Base-%28POU%29-GBL">FB_Base</a>)</em></strong></summary>
 
 Main method of the FB
 </details>

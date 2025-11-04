@@ -62,7 +62,7 @@ classDiagram
 | m_ResetError | Method |  | FB_XML | Method to reset the error status (error is also automaticly resetted on new read/write command).  Returns TRUE when an error is resetted |
 | m_Write | Method |  | FB_XML | Method to write the value of a PLC variable (identified by address and size) to a XML-file.  Returns TRUE when XML is successfully written |
 | m_WriteByName | Method |  | FB_XML | Method to write the value of a PLC variable (identified by symbolic name) to a XML-file.  Returns TRUE when XML is successfully written |
-| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 
 ## Relationships
 

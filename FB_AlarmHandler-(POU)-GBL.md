@@ -81,7 +81,7 @@ classDiagram
 | [p_itfAlarmCollector](ITF_AlarmCollector-%28ITF%29-GBL) | Property | ITF_AlarmCollector | FB_AlarmHandler | Gets the interface to the configuration |
 | [p_itfConfig](ITF_AlarmHandler_Config-%28ITF%29-GBL) | Property | ITF_AlarmHandler_Config | FB_AlarmHandler | Gets the interface to the configuration |
 | p_sEventText | Property | STRING(255) | FB_AlarmHandler | Additional event text of the alarm |
-| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 | p_stIpSourceInfo | Property | I_TcSourceInfo | FB_AlarmHandler | Interface to the alarm source |
 | p_tmTimeCleared | Property | LTIME | FB_AlarmHandler | Tiime when alarm is cleared |
 | p_tmTimeRaised | Property | LTIME | FB_AlarmHandler | Time when alarm is raised |

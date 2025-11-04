@@ -56,7 +56,7 @@ classDiagram
 | m_Main | Method |  | FB_DigitalOutput | Main method of the FB |
 | p_bValue | Property | BOOL | FB_DigitalOutput | Requested value for output (can be inverted) |
 | [p_itfConfig](ITF_DigitalOutput_Config-%28ITF%29-GBL) | Property | ITF_DigitalOutput_Config | FB_DigitalOutput | Gets the interface to the configuration |
-| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 
 ## Relationships
 

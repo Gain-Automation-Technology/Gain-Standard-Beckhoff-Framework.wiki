@@ -57,15 +57,15 @@ classDiagram
 |------|------|----------|---------------|-------------|
 | m_AddRunTimeFwd | Method |  | FB_CM_MotorDol_Base_Statistics | Add run time fwd |
 | m_AddRunTimeRev | Method |  | FB_CM_MotorDol_Base_Statistics | Add run time rev |
-| m_IncCntFaults | Method |  | FB_CM_Base_Statistics | Inc cnt faults |
+| m_IncCntFaults | Method |  | [FB_CM_Base_Statistics](FB_CM_Base_Statistics-%28POU%29-GBL) | Inc cnt faults |
 | m_IncStartFwd | Method |  | FB_CM_MotorDol_Base_Statistics | Inc start fwd |
 | m_IncStartRev | Method |  | FB_CM_MotorDol_Base_Statistics | Inc start rev |
-| m_Main | Method |  | FB_Base | Main method of the FB |
+| m_Main | Method |  | [FB_Base](FB_Base-%28POU%29-GBL) | Main method of the FB |
 | m_Reset | Method |  | FB_CM_MotorDol_Base_Statistics | Reset state |
-| p_nCntFaults | Property | ULINT | FB_CM_Base_Statistics | Get/Set configuration |
+| p_nCntFaults | Property | ULINT | [FB_CM_Base_Statistics](FB_CM_Base_Statistics-%28POU%29-GBL) | Get/Set configuration |
 | p_nCntStartFwd | Property | ULINT | FB_CM_MotorDol_Base_Statistics |  |
 | p_nCntStartRev | Property | ULINT | FB_CM_MotorDol_Base_Statistics |  |
-| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 | p_tmRunTimeFwd | Property | LTIME | FB_CM_MotorDol_Base_Statistics |  |
 | p_tmRunTimeRev | Property | LTIME | FB_CM_MotorDol_Base_Statistics |  |
 
@@ -116,12 +116,12 @@ Inc start rev
 Reset state
 </details>
 <details>
-<summary><strong>m_IncCntFaults <em>(inherited from FB_CM_Base_Statistics)</em></strong></summary>
+<summary><strong>m_IncCntFaults <em>(inherited from <a href="FB_CM_Base_Statistics-%28POU%29-GBL">FB_CM_Base_Statistics</a>)</em></strong></summary>
 
 Inc cnt faults
 </details>
 <details>
-<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
+<summary><strong>m_Main <em>(inherited from <a href="FB_Base-%28POU%29-GBL">FB_Base</a>)</em></strong></summary>
 
 Main method of the FB
 </details>

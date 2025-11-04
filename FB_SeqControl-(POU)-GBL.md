@@ -75,7 +75,7 @@ classDiagram
 | p_nActStep | Property | INT | FB_SeqControl | Active step number |
 | p_rstaHistory | Property | REFERENCE TO ARRAY[1..10] OF T_MaxString | FB_SeqControl | History information of the last 10 steps |
 | p_sActStep | Property | T_MaxString | FB_SeqControl | Active step name |
-| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 | p_tmStepTime | Property | TIME | FB_SeqControl | Active step time |
 
 ## Relationships

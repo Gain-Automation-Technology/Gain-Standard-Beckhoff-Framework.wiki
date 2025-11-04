@@ -78,7 +78,7 @@ classDiagram
 | [p_eAlarmState](E_Alarm_Severity-%28DUT%29-GBL) | Property | E_Alarm_Severity | FB_AlarmCollector | Highest active alarm state |
 | p_nStaNrOfAlarmHandlers | Property | UINT | FB_AlarmCollector | Actual number of assigned alarm handlers to the list of alarm handlers |
 | [p_raitfAlarmHandlers](ITF_AlarmHandler-%28ITF%29-GBL) | Property | REFERENCE TO ARRAY[1..Param_Alarms.c_nMaxHandlersPerCollector] OF ITF_AlarmHandler | FB_AlarmCollector | Reference to list of interfaces of alarm handlers |
-| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 | p_stCfgEventEntry | Property | TcEventEntry | FB_AlarmCollector | Optional. Event entry |
 
 ## Relationships

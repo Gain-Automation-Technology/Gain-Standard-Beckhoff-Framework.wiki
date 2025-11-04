@@ -94,7 +94,7 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_AddAddOn | Method |  | CM_Encoder_Base | Add AddOn (I_CM_ServoAddOn) |
-| [m_AddHmi](ITF_Hmi_Base-%28ITF%29-GBL) | Method | ITF_Hmi_Base | FB_CM_Base | Method to add HMI. Returns TRUE if HMI is added. |
+| [m_AddHmi](ITF_Hmi_Base-%28ITF%29-GBL) | Method | ITF_Hmi_Base | [FB_CM_Base](FB_CM_Base-%28POU%29-GBL) | Method to add HMI. Returns TRUE if HMI is added. |
 | m_CalculateBiasOffset | Method |  | CM_Encoder_Base | Calibrate the axis  Returns TRUE when calculation is ready. |
 | m_FastTask | Method |  | CM_Encoder_Base | Call all the fast task function blocks inside this method.  Returns TRUE when method is called |
 | m_Main | Method |  | CM_Encoder_Base | Main method of the Control Module |
@@ -109,24 +109,24 @@ classDiagram
 | m_WritePositionBias | Method |  | CM_Encoder_Base | Write position bias.  Uses the Beckhoff library function MC_Home. Write the bias ('AxisEncoderOffset') from 'i_stConfig.fSetReferencePos)' to the axis.  Returns TRUE if servo is referenced AND ready to move. |
 | p_anActiveCamTables | Property | ARRAY [0..7] OF UINT | CM_Encoder_Base | // Active cam tables |
 | p_astCamtableState | Property | ARRAY[0..7] OF NCTOPLC_AXIS_REF_CAMCOUPLINGSTATE | CM_Encoder_Base | Couple state of each active cam table |
-| p_bAlwManualCtrl | Property | bool | FB_CM_Base | Get 'Allow Manual Control'  status |
-| p_bStaEnable | Property | BOOL | FB_CM_Base | Get 'Enabled'  status |
+| p_bAlwManualCtrl | Property | bool | [FB_CM_Base](FB_CM_Base-%28POU%29-GBL) | Get 'Allow Manual Control'  status |
+| p_bStaEnable | Property | BOOL | [FB_CM_Base](FB_CM_Base-%28POU%29-GBL) | Get 'Enabled'  status |
 | p_bStaHomed | Property | BOOL | CM_Encoder_Base | Get the status of the axis reference. TRUE = Axis is referenced, FALSE = Axis is not referenced. |
 | p_bStaReady | Property | BOOL | CM_Encoder_Base | Get status servo is ready to move |
-| [p_eAlarmState](E_Alarm_Severity-%28DUT%29-GBL) | Property | E_Alarm_Severity | FB_CM_Base | Highest active alarm state |
+| [p_eAlarmState](E_Alarm_Severity-%28DUT%29-GBL) | Property | E_Alarm_Severity | [FB_CM_Base](FB_CM_Base-%28POU%29-GBL) | Highest active alarm state |
 | p_fStaActAcc | Property | LREAL | CM_Encoder_Base | Get actual acceleration |
 | p_fStaActPos | Property | LREAL | CM_Encoder_Base | Get actual position |
 | p_fStaActSpeed | Property | LREAL | CM_Encoder_Base | Get actual velocity |
 | p_fStaActTorque | Property | LREAL | CM_Encoder_Base | Get fActualTorque |
 | p_fStaModuloActPos | Property | LREAL | CM_Encoder_Base | Get actual position modulo |
-| [p_itfAlarmCollector](ITF_AlarmCollector-%28ITF%29-GBL) | Property | ITF_AlarmCollector | FB_CM_Base | Status of the Alarm Collector |
+| [p_itfAlarmCollector](ITF_AlarmCollector-%28ITF%29-GBL) | Property | ITF_AlarmCollector | [FB_CM_Base](FB_CM_Base-%28POU%29-GBL) | Status of the Alarm Collector |
 | p_nStaModuloActTurns | Property | DINT | CM_Encoder_Base | Get turns modulo |
 | p_nStaNCErrorCode | Property | UDINT | CM_Encoder_Base | Get s_nNCError |
 | p_pIQAxis | Property | POINTER TO AXIS_REF | CM_Encoder_Base |  |
 | p_rstAxisParameterSet | Property | REFERENCE TO ST_AxisParameterSet | CM_Encoder_Base | Get reference of s_stParameterSet |
 | p_rstAxisRef | Property | REFERENCE TO AXIS_REF | CM_Encoder_Base | Get reference of IQ_Axis |
 | p_rstAxisStatus | Property | REFERENCE TO ST_AxisStatus | CM_Encoder_Base | Get reference of IQ_Axis.Status |
-| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 | p_stNcToPlc | Property | NCTOPLC_AXIS_REF | CM_Encoder_Base | Get values of NCTOPLC |
 
 ## Relationships
@@ -286,7 +286,7 @@ Returns TRUE if servo is referenced AND ready to move.
 | `i_bForceReference` | `BOOL` | INPUT |  |
 </details>
 <details>
-<summary><strong>m_AddHmi <em>(inherited from FB_CM_Base)</em></strong> → <a href="ITF_Hmi_Base-%28ITF%29-GBL">ITF_Hmi_Base</a></summary>
+<summary><strong>m_AddHmi <em>(inherited from <a href="FB_CM_Base-%28POU%29-GBL">FB_CM_Base</a>)</em></strong> → <a href="ITF_Hmi_Base-%28ITF%29-GBL">ITF_Hmi_Base</a></summary>
 
 Method to add HMI.
 Returns TRUE if HMI is added.

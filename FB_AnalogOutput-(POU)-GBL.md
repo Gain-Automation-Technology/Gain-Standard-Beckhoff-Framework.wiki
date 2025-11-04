@@ -59,7 +59,7 @@ classDiagram
 | p_fStaValueRaw | Property | LREAL | FB_AnalogOutput | Raw value of analogue output |
 | p_fValue | Property | LREAL | FB_AnalogOutput | Output data value in engineering units |
 | p_itfConfig | Property | ITF_AnalogOutput_Config | FB_AnalogOutput | Gets the interface to the configuration |
-| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 
 ## Relationships
 

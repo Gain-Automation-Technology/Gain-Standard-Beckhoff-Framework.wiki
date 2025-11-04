@@ -69,7 +69,7 @@ classDiagram
 | p_bStaSimulation_On | Property | BOOL | FB_UN_Base |  |
 | [p_itfAlarmCollector](ITF_AlarmCollector-%28ITF%29-GBL) | Property | ITF_AlarmCollector | FB_UN_Base | Property to get Alarm Collector status |
 | [p_rstStaPackML](ST_PackML_Status-%28DUT%29-GBL) | Property | REFERENCE TO ST_PackML_Status | FB_UN_Base |  |
-| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 
 ## Relationships
 

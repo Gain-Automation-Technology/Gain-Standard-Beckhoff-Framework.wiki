@@ -83,7 +83,7 @@ classDiagram
 | [p_eActState](E_PackML_State-%28DUT%29-GBL) | Property | E_PackML_State | FB_MachineControlsManager |  |
 | [p_eReqMode](E_PackML_Mode-%28DUT%29-GBL) | Property | E_PackML_Mode | FB_MachineControlsManager |  |
 | [p_itfConfig](ITF_MachineControlsManager_Config-%28ITF%29-GBL) | Property | ITF_MachineControlsManager_Config | FB_MachineControlsManager | Gets the interface to the configuration |
-| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 
 ## Relationships
 

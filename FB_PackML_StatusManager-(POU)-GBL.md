@@ -49,7 +49,7 @@ classDiagram
 | m_Main | Method |  | FB_PackML_StatusManager | Main method of the FB |
 | p_bStaEnabled | Property | BOOL | FB_PackML_StatusManager |  |
 | [p_itfStatusManager](ITF_PackML_StatusManager-%28ITF%29-GBL) | Property | ITF_PackML_StatusManager | FB_PackML_StatusManager |  |
-| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 
 ## Relationships
 

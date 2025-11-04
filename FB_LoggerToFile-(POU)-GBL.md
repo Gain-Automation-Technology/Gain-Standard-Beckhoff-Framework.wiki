@@ -103,7 +103,7 @@ classDiagram
 | p_sCfgFileExtension | Property | STRING(3) | FB_LoggerToFile | File name extension Example 'csv' |
 | p_sCfgFileName | Property | T_MaxString | FB_LoggerToFile | Set the file name without extension and path |
 | p_sCfgSeperationChars | Property | STRING(5) | FB_LoggerToFile | Seperation chars between variables. Example ', ' |
-| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 
 ## Relationships
 

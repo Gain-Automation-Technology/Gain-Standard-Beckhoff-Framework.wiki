@@ -96,7 +96,7 @@ classDiagram
 | p_bTriggerOsrMinute | Property | BOOL | FB_System | Property to get s_bOsrMinute(Trigger One-Shot at one minute). |
 | p_dtLocalSystemTime | Property | DT | FB_System | Property to get s_dtLocalSystemTime. |
 | p_sHmiFormatDateTime | Property | STRING | FB_System | Property to get s_sHmiFormatDateTime. |
-| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 | p_sLocalDateYYYYMMDD | Property | STRING | FB_System | Property to get local date (YYYYMMDD). |
 | p_sLocalTimeHHMMSS | Property | STRING | FB_System | Property to get local time (HHMMSS). |
 | p_stLocalTime | Property | TIMESTRUCT | FB_System | Property to get local time (year/month/day/hour/minute/second/ms). |

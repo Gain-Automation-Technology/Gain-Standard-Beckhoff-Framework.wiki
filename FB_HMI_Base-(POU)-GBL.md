@@ -46,8 +46,8 @@ classDiagram
 |------|------|----------|---------------|-------------|
 | m_HmiControl | Method |  | FB_HMI_Base | Process inputs from HMI (e.g., buttons). If applicable, apply limitations and conversion to local variables. |
 | m_HmiUpdateStates | Method |  | FB_HMI_Base | Write relevant status/data towards HMI. |
-| m_Main | Method |  | FB_Base | Main method of the FB |
-| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| m_Main | Method |  | [FB_Base](FB_Base-%28POU%29-GBL) | Main method of the FB |
+| p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 
 ## Relationships
 
@@ -76,7 +76,7 @@ Process inputs from HMI (e.g., buttons). If applicable, apply limitations and co
 Write relevant status/data towards HMI.
 </details>
 <details>
-<summary><strong>m_Main <em>(inherited from FB_Base)</em></strong></summary>
+<summary><strong>m_Main <em>(inherited from <a href="FB_Base-%28POU%29-GBL">FB_Base</a>)</em></strong></summary>
 
 Main method of the FB
 </details>

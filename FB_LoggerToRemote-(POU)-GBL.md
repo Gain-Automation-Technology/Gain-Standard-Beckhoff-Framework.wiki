@@ -66,7 +66,7 @@ classDiagram
 | p_nId | Property | UDINT | FB_LoggerToRemote | Data readed by remote response |
 | p_nIdReaded | Property | UDINT | FB_LoggerToRemote | Data readed by remote response |
 | p_sCfgSeperationChars | Property | STRING(5) | FB_LoggerToRemote | Seperation chars between variables. Example ', ' |
-| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 | [p_stLogData](ST_FB_LoggerToRemote-%28DUT%29-GBL) | Property | ST_FB_LoggerToRemote | FB_LoggerToRemote | Data that can be readed by remote |
 
 ## Relationships

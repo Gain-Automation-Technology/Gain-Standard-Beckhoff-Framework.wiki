@@ -55,7 +55,7 @@ classDiagram
 |------|------|----------|---------------|-------------|
 | m_Main | Method |  | FB_Light | Main method of the FB |
 | [p_itfConfig](ITF_Light_Config-%28ITF%29-GBL) | Property | ITF_Light_Config | FB_Light | Gets the interface to the configuration |
-| p_sInstancePath | Property | T_MaxString | FB_Base |  |
+| p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 
 ## Relationships
 
