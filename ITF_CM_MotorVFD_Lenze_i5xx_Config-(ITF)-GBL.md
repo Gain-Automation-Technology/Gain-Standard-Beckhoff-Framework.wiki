@@ -40,7 +40,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_fCfgvelocityScaling_HmiMax</strong></summary>
+<summary><strong>p_fCfgvelocityScaling_HmiMax</strong> : LREAL</summary>
 
 ```st
 PROPERTY p_fCfgvelocityScaling_HmiMax : LREAL
@@ -51,7 +51,7 @@ PROPERTY p_fCfgvelocityScaling_HmiMax : LREAL
 </details>
 
 <details>
-<summary><strong>p_fCfgvelocityScaling_HmiMin</strong></summary>
+<summary><strong>p_fCfgvelocityScaling_HmiMin</strong> : LREAL</summary>
 
 ```st
 PROPERTY p_fCfgvelocityScaling_HmiMin : LREAL
@@ -62,7 +62,7 @@ PROPERTY p_fCfgvelocityScaling_HmiMin : LREAL
 </details>
 
 <details>
-<summary><strong>p_fCfgvelocityScaling_RpmMax</strong></summary>
+<summary><strong>p_fCfgvelocityScaling_RpmMax</strong> : LREAL</summary>
 
 ```st
 PROPERTY p_fCfgvelocityScaling_RpmMax : LREAL
@@ -73,7 +73,7 @@ PROPERTY p_fCfgvelocityScaling_RpmMax : LREAL
 </details>
 
 <details>
-<summary><strong>p_fCfgvelocityScaling_RpmMin</strong></summary>
+<summary><strong>p_fCfgvelocityScaling_RpmMin</strong> : LREAL</summary>
 
 ```st
 PROPERTY p_fCfgvelocityScaling_RpmMin : LREAL
@@ -84,7 +84,7 @@ PROPERTY p_fCfgvelocityScaling_RpmMin : LREAL
 </details>
 
 <details>
-<summary><strong>[p_rastCfgDriveParameters](ST_CM_MotorVFD_Lenze_i5xx_CoE_ServiceDataObject-%28DUT%29-GBL)</strong></summary>
+<summary><strong>p_rastCfgDriveParameters</strong> : <a href="ST_CM_MotorVFD_Lenze_i5xx_CoE_ServiceDataObject-%28DUT%29-GBL">REFERENCE TO ARRAY[0..Param_Machine.c_nCmMotorVfdLenzeI5xx_NrOfDriveParams - 1] OF ST_CM_MotorVFD_Lenze_i5xx_CoE_ServiceDataObject</a></summary>
 
 ```st
 PROPERTY p_rastCfgDriveParameters : REFERENCE TO ARRAY[0..Param_Machine.c_nCmMotorVfdLenzeI5xx_NrOfDriveParams - 1] OF ST_CM_MotorVFD_Lenze_i5xx_CoE_ServiceDataObject
@@ -95,7 +95,7 @@ PROPERTY p_rastCfgDriveParameters : REFERENCE TO ARRAY[0..Param_Machine.c_nCmMot
 </details>
 
 <details>
-<summary><strong>[p_rastCfgMotorParameter](ST_CM_MotorVFD_Lenze_i5xx_Parameter-%28DUT%29-GBL)</strong></summary>
+<summary><strong>p_rastCfgMotorParameter</strong> : <a href="ST_CM_MotorVFD_Lenze_i5xx_Parameter-%28DUT%29-GBL">REFERENCE TO ARRAY[0..Param_Machine.c_nCmMotorVfdLenzeI5xx_NrOfMotorParams - 1] OF ST_CM_MotorVFD_Lenze_i5xx_Parameter</a></summary>
 
 ```st
 PROPERTY p_rastCfgMotorParameter : REFERENCE TO ARRAY[0..Param_Machine.c_nCmMotorVfdLenzeI5xx_NrOfMotorParams - 1] OF ST_CM_MotorVFD_Lenze_i5xx_Parameter
@@ -106,7 +106,7 @@ PROPERTY p_rastCfgMotorParameter : REFERENCE TO ARRAY[0..Param_Machine.c_nCmMoto
 </details>
 
 <details>
-<summary><strong>p_rstCfgAlmCommFault</strong></summary>
+<summary><strong>p_rstCfgAlmCommFault</strong> : REFERENCE TO ST_AlarmHandler_Config</summary>
 
 ```st
 PROPERTY p_rstCfgAlmCommFault : REFERENCE TO ST_AlarmHandler_Config
@@ -117,7 +117,7 @@ PROPERTY p_rstCfgAlmCommFault : REFERENCE TO ST_AlarmHandler_Config
 </details>
 
 <details>
-<summary><strong>p_rstCfgAlmDriveError</strong></summary>
+<summary><strong>p_rstCfgAlmDriveError</strong> : REFERENCE TO ST_AlarmHandler_Config</summary>
 
 ```st
 PROPERTY p_rstCfgAlmDriveError : REFERENCE TO ST_AlarmHandler_Config
@@ -128,7 +128,7 @@ PROPERTY p_rstCfgAlmDriveError : REFERENCE TO ST_AlarmHandler_Config
 </details>
 
 <details>
-<summary><strong>p_rstCfgAlmDriveInitFault</strong></summary>
+<summary><strong>p_rstCfgAlmDriveInitFault</strong> : REFERENCE TO ST_AlarmHandler_Config</summary>
 
 ```st
 PROPERTY p_rstCfgAlmDriveInitFault : REFERENCE TO ST_AlarmHandler_Config
@@ -139,7 +139,7 @@ PROPERTY p_rstCfgAlmDriveInitFault : REFERENCE TO ST_AlarmHandler_Config
 </details>
 
 <details>
-<summary><strong>p_rstCfgAlmDriveNotReady</strong></summary>
+<summary><strong>p_rstCfgAlmDriveNotReady</strong> : REFERENCE TO ST_AlarmHandler_Config</summary>
 
 ```st
 PROPERTY p_rstCfgAlmDriveNotReady : REFERENCE TO ST_AlarmHandler_Config
@@ -150,7 +150,7 @@ PROPERTY p_rstCfgAlmDriveNotReady : REFERENCE TO ST_AlarmHandler_Config
 </details>
 
 <details>
-<summary><strong>p_rstCfgAlmDriveWarning</strong></summary>
+<summary><strong>p_rstCfgAlmDriveWarning</strong> : REFERENCE TO ST_AlarmHandler_Config</summary>
 
 ```st
 PROPERTY p_rstCfgAlmDriveWarning : REFERENCE TO ST_AlarmHandler_Config
@@ -161,7 +161,7 @@ PROPERTY p_rstCfgAlmDriveWarning : REFERENCE TO ST_AlarmHandler_Config
 </details>
 
 <details>
-<summary><strong>p_rstCfgAlmParamRangeFault</strong></summary>
+<summary><strong>p_rstCfgAlmParamRangeFault</strong> : REFERENCE TO ST_AlarmHandler_Config</summary>
 
 ```st
 PROPERTY p_rstCfgAlmParamRangeFault : REFERENCE TO ST_AlarmHandler_Config
@@ -172,7 +172,7 @@ PROPERTY p_rstCfgAlmParamRangeFault : REFERENCE TO ST_AlarmHandler_Config
 </details>
 
 <details>
-<summary><strong>p_rstCfgAlmParamReadFault</strong></summary>
+<summary><strong>p_rstCfgAlmParamReadFault</strong> : REFERENCE TO ST_AlarmHandler_Config</summary>
 
 ```st
 PROPERTY p_rstCfgAlmParamReadFault : REFERENCE TO ST_AlarmHandler_Config
@@ -183,7 +183,7 @@ PROPERTY p_rstCfgAlmParamReadFault : REFERENCE TO ST_AlarmHandler_Config
 </details>
 
 <details>
-<summary><strong>p_rstCfgAlmParamWriteFault</strong></summary>
+<summary><strong>p_rstCfgAlmParamWriteFault</strong> : REFERENCE TO ST_AlarmHandler_Config</summary>
 
 ```st
 PROPERTY p_rstCfgAlmParamWriteFault : REFERENCE TO ST_AlarmHandler_Config
@@ -194,7 +194,7 @@ PROPERTY p_rstCfgAlmParamWriteFault : REFERENCE TO ST_AlarmHandler_Config
 </details>
 
 <details>
-<summary><strong>p_rstCfgAlmSlaveStateFault</strong></summary>
+<summary><strong>p_rstCfgAlmSlaveStateFault</strong> : REFERENCE TO ST_AlarmHandler_Config</summary>
 
 ```st
 PROPERTY p_rstCfgAlmSlaveStateFault : REFERENCE TO ST_AlarmHandler_Config
@@ -205,7 +205,7 @@ PROPERTY p_rstCfgAlmSlaveStateFault : REFERENCE TO ST_AlarmHandler_Config
 </details>
 
 <details>
-<summary><strong>p_tmCfgDriveStartUpTime</strong></summary>
+<summary><strong>p_tmCfgDriveStartUpTime</strong> : TIME</summary>
 
 ```st
 PROPERTY p_tmCfgDriveStartUpTime : TIME

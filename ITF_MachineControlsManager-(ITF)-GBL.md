@@ -56,7 +56,7 @@ Hmi interface
 ## Properties
 
 <details>
-<summary><strong>p_bReqStart</strong></summary>
+<summary><strong>p_bReqStart</strong> : BOOL</summary>
 
 ```st
 PROPERTY p_bReqStart : BOOL
@@ -67,7 +67,7 @@ PROPERTY p_bReqStart : BOOL
 </details>
 
 <details>
-<summary><strong>p_bReqStop</strong></summary>
+<summary><strong>p_bReqStop</strong> : BOOL</summary>
 
 ```st
 PROPERTY p_bReqStop : BOOL
@@ -78,7 +78,7 @@ PROPERTY p_bReqStop : BOOL
 </details>
 
 <details>
-<summary><strong>[p_eActMode](E_PackML_Mode-%28DUT%29-GBL)</strong></summary>
+<summary><strong>p_eActMode</strong> : <a href="E_PackML_Mode-%28DUT%29-GBL">E_PackML_Mode</a></summary>
 
 ```st
 PROPERTY p_eActMode : E_PackML_Mode
@@ -89,7 +89,7 @@ PROPERTY p_eActMode : E_PackML_Mode
 </details>
 
 <details>
-<summary><strong>[p_eActState](E_PackML_State-%28DUT%29-GBL)</strong></summary>
+<summary><strong>p_eActState</strong> : <a href="E_PackML_State-%28DUT%29-GBL">E_PackML_State</a></summary>
 
 ```st
 PROPERTY p_eActState : E_PackML_State
@@ -100,7 +100,7 @@ PROPERTY p_eActState : E_PackML_State
 </details>
 
 <details>
-<summary><strong>[p_eReqMode](E_PackML_Mode-%28DUT%29-GBL)</strong></summary>
+<summary><strong>p_eReqMode</strong> : <a href="E_PackML_Mode-%28DUT%29-GBL">E_PackML_Mode</a></summary>
 
 ```st
 PROPERTY p_eReqMode : E_PackML_Mode
@@ -111,7 +111,7 @@ PROPERTY p_eReqMode : E_PackML_Mode
 </details>
 
 <details>
-<summary><strong>[p_itfConfig](ITF_MachineControlsManager_Config-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfConfig</strong> : <a href="ITF_MachineControlsManager_Config-%28ITF%29-GBL">ITF_MachineControlsManager_Config</a></summary>
 
 Gets the interface to the configuration
 

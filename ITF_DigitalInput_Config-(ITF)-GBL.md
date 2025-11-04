@@ -33,7 +33,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_bCfgInvert</strong></summary>
+<summary><strong>p_bCfgInvert</strong> : Bool</summary>
 
 Get/Set configuration
 
@@ -46,7 +46,7 @@ PROPERTY p_bCfgInvert : Bool
 </details>
 
 <details>
-<summary><strong>p_tmOffDelay</strong></summary>
+<summary><strong>p_tmOffDelay</strong> : Time</summary>
 
 Get/Set configuration
 
@@ -59,7 +59,7 @@ PROPERTY p_tmOffDelay : Time
 </details>
 
 <details>
-<summary><strong>p_tmOnDelay</strong></summary>
+<summary><strong>p_tmOnDelay</strong> : Time</summary>
 
 Get/Set configuration
 

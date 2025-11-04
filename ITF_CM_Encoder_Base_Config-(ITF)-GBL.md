@@ -36,7 +36,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_bEnableCalibration</strong></summary>
+<summary><strong>p_bEnableCalibration</strong> : BOOL</summary>
 
 Get/Set configuration
 
@@ -49,7 +49,7 @@ PROPERTY p_bEnableCalibration : BOOL
 </details>
 
 <details>
-<summary><strong>[p_eAxisType](E_CM_Encoder_AxisType-%28DUT%29-GBL)</strong></summary>
+<summary><strong>p_eAxisType</strong> : <a href="E_CM_Encoder_AxisType-%28DUT%29-GBL">E_CM_Encoder_AxisType</a></summary>
 
 Get/Set configuration
 
@@ -62,7 +62,7 @@ PROPERTY p_eAxisType : E_CM_Encoder_AxisType
 </details>
 
 <details>
-<summary><strong>p_fSetReferencePos</strong></summary>
+<summary><strong>p_fSetReferencePos</strong> : LREAL</summary>
 
 Get/Set configuration
 
@@ -75,7 +75,7 @@ PROPERTY p_fSetReferencePos : LREAL
 </details>
 
 <details>
-<summary><strong>[p_itfAlmAxis](ITF_AlarmHandler_Config-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfAlmAxis</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GBL">ITF_AlarmHandler_Config</a></summary>
 
 Get/Set configuration
 
@@ -88,7 +88,7 @@ PROPERTY p_itfAlmAxis : ITF_AlarmHandler_Config
 </details>
 
 <details>
-<summary><strong>[p_itfAlmServoCommand](ITF_AlarmHandler_Config-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfAlmServoCommand</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GBL">ITF_AlarmHandler_Config</a></summary>
 
 Get/Set configuration
 
@@ -101,7 +101,7 @@ PROPERTY p_itfAlmServoCommand : ITF_AlarmHandler_Config
 </details>
 
 <details>
-<summary><strong>[p_itfAlmWriteEncoderOffset](ITF_AlarmHandler_Config-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfAlmWriteEncoderOffset</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GBL">ITF_AlarmHandler_Config</a></summary>
 
 Get/Set configuration
 

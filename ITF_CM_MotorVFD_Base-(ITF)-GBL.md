@@ -104,7 +104,7 @@ Method to halt the motor, enables brake and returns true when velocity is zero
 ## Properties
 
 <details>
-<summary><strong>p_bStaMovingFwd</strong></summary>
+<summary><strong>p_bStaMovingFwd</strong> : BOOL</summary>
 
 Get a BOOLEAN indicating whether the motor is moving forward or not
 
@@ -117,7 +117,7 @@ PROPERTY p_bStaMovingFwd : BOOL
 </details>
 
 <details>
-<summary><strong>p_bStaMovingRev</strong></summary>
+<summary><strong>p_bStaMovingRev</strong> : BOOL</summary>
 
 Get a BOOLEAN indicating whether the motor is moving in reverse or not
 
@@ -130,7 +130,7 @@ PROPERTY p_bStaMovingRev : BOOL
 </details>
 
 <details>
-<summary><strong>p_bStaRunAtVelocity</strong></summary>
+<summary><strong>p_bStaRunAtVelocity</strong> : BOOL</summary>
 
 Property that returns BOOL whether the motor runs at commanded velocity
 
@@ -143,7 +143,7 @@ PROPERTY p_bStaRunAtVelocity : BOOL
 </details>
 
 <details>
-<summary><strong>p_bStaStandstill</strong></summary>
+<summary><strong>p_bStaStandstill</strong> : BOOL</summary>
 
 Get a BOOLEAN indicating whether the motor is in standstill or not
 
@@ -156,7 +156,7 @@ PROPERTY p_bStaStandstill : BOOL
 </details>
 
 <details>
-<summary><strong>p_fStaActSpeed</strong></summary>
+<summary><strong>p_fStaActSpeed</strong> : LREAL</summary>
 
 Property that returns LREAL with the actual speed of the motor
 

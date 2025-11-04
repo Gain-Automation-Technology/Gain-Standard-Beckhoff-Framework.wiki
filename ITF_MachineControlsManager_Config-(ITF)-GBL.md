@@ -36,7 +36,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>[p_aItfDiBtnStart](ITF_DigitalInput_Config-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_aItfDiBtnStart</strong> : <a href="ITF_DigitalInput_Config-%28ITF%29-GBL">ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStartButtons] OF ITF_DigitalInput_Config</a></summary>
 
 ```st
 PROPERTY p_aItfDiBtnStart : ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStartButtons] OF ITF_DigitalInput_Config
@@ -47,7 +47,7 @@ PROPERTY p_aItfDiBtnStart : ARRAY[1..Param_Machine.c_nMachineControlsManager_NrO
 </details>
 
 <details>
-<summary><strong>[p_aItfDiBtnStop](ITF_DigitalInput_Config-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_aItfDiBtnStop</strong> : <a href="ITF_DigitalInput_Config-%28ITF%29-GBL">ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStopButtons] OF ITF_DigitalInput_Config</a></summary>
 
 ```st
 PROPERTY p_aItfDiBtnStop : ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStopButtons] OF ITF_DigitalInput_Config
@@ -58,7 +58,7 @@ PROPERTY p_aItfDiBtnStop : ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOf
 </details>
 
 <details>
-<summary><strong>[p_itfDoStartButtonLight](ITF_DigitalOutput_Config-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfDoStartButtonLight</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GBL">ITF_DigitalOutput_Config</a></summary>
 
 Get/Set configuration
 
@@ -71,7 +71,7 @@ PROPERTY p_itfDoStartButtonLight : ITF_DigitalOutput_Config
 </details>
 
 <details>
-<summary><strong>[p_itfDoStopButtonLight](ITF_DigitalOutput_Config-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfDoStopButtonLight</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GBL">ITF_DigitalOutput_Config</a></summary>
 
 Get/Set configuration
 
@@ -84,7 +84,7 @@ PROPERTY p_itfDoStopButtonLight : ITF_DigitalOutput_Config
 </details>
 
 <details>
-<summary><strong>[p_itfStackLight](ITF_StackLight_Config-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfStackLight</strong> : <a href="ITF_StackLight_Config-%28ITF%29-GBL">ITF_StackLight_Config</a></summary>
 
 Get/Set configuration
 
@@ -97,7 +97,7 @@ PROPERTY p_itfStackLight : ITF_StackLight_Config
 </details>
 
 <details>
-<summary><strong>p_tmStartButtonLight_FlashTime</strong></summary>
+<summary><strong>p_tmStartButtonLight_FlashTime</strong> : TIME</summary>
 
 Get/Set configuration
 

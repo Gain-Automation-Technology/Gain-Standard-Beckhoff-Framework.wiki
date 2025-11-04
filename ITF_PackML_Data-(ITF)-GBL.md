@@ -40,7 +40,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_bAlwStateChange</strong></summary>
+<summary><strong>p_bAlwStateChange</strong> : BOOL</summary>
 
 ```st
 PROPERTY p_bAlwStateChange : BOOL
@@ -51,7 +51,7 @@ PROPERTY p_bAlwStateChange : BOOL
 </details>
 
 <details>
-<summary><strong>p_bCfgEnable</strong></summary>
+<summary><strong>p_bCfgEnable</strong> : BOOL</summary>
 
 ```st
 PROPERTY p_bCfgEnable : BOOL
@@ -62,7 +62,7 @@ PROPERTY p_bCfgEnable : BOOL
 </details>
 
 <details>
-<summary><strong>p_bStateComplete</strong></summary>
+<summary><strong>p_bStateComplete</strong> : BOOL</summary>
 
 ```st
 PROPERTY p_bStateComplete : BOOL
@@ -73,7 +73,7 @@ PROPERTY p_bStateComplete : BOOL
 </details>
 
 <details>
-<summary><strong>p_bStateEntry</strong></summary>
+<summary><strong>p_bStateEntry</strong> : BOOL</summary>
 
 ```st
 PROPERTY p_bStateEntry : BOOL
@@ -84,7 +84,7 @@ PROPERTY p_bStateEntry : BOOL
 </details>
 
 <details>
-<summary><strong>p_bSubStateEntry</strong></summary>
+<summary><strong>p_bSubStateEntry</strong> : BOOL</summary>
 
 ```st
 PROPERTY p_bSubStateEntry : BOOL
@@ -95,7 +95,7 @@ PROPERTY p_bSubStateEntry : BOOL
 </details>
 
 <details>
-<summary><strong>[p_eActCntrlCmd](E_PackML_CntrlCmd-%28DUT%29-GBL)</strong></summary>
+<summary><strong>p_eActCntrlCmd</strong> : <a href="E_PackML_CntrlCmd-%28DUT%29-GBL">E_PackML_CntrlCmd</a></summary>
 
 ```st
 PROPERTY p_eActCntrlCmd : E_PackML_CntrlCmd
@@ -106,7 +106,7 @@ PROPERTY p_eActCntrlCmd : E_PackML_CntrlCmd
 </details>
 
 <details>
-<summary><strong>[p_eActMode](E_PackML_Mode-%28DUT%29-GBL)</strong></summary>
+<summary><strong>p_eActMode</strong> : <a href="E_PackML_Mode-%28DUT%29-GBL">E_PackML_Mode</a></summary>
 
 ```st
 PROPERTY p_eActMode : E_PackML_Mode
@@ -117,7 +117,7 @@ PROPERTY p_eActMode : E_PackML_Mode
 </details>
 
 <details>
-<summary><strong>[p_eActReqMode](E_PackML_Mode-%28DUT%29-GBL)</strong></summary>
+<summary><strong>p_eActReqMode</strong> : <a href="E_PackML_Mode-%28DUT%29-GBL">E_PackML_Mode</a></summary>
 
 ```st
 PROPERTY p_eActReqMode : E_PackML_Mode
@@ -128,7 +128,7 @@ PROPERTY p_eActReqMode : E_PackML_Mode
 </details>
 
 <details>
-<summary><strong>[p_eActReqState](E_PackML_State-%28DUT%29-GBL)</strong></summary>
+<summary><strong>p_eActReqState</strong> : <a href="E_PackML_State-%28DUT%29-GBL">E_PackML_State</a></summary>
 
 ```st
 PROPERTY p_eActReqState : E_PackML_State
@@ -139,7 +139,7 @@ PROPERTY p_eActReqState : E_PackML_State
 </details>
 
 <details>
-<summary><strong>[p_eActState](E_PackML_State-%28DUT%29-GBL)</strong></summary>
+<summary><strong>p_eActState</strong> : <a href="E_PackML_State-%28DUT%29-GBL">E_PackML_State</a></summary>
 
 ```st
 PROPERTY p_eActState : E_PackML_State
@@ -150,7 +150,7 @@ PROPERTY p_eActState : E_PackML_State
 </details>
 
 <details>
-<summary><strong>[p_eReqMode](E_PackML_Mode-%28DUT%29-GBL)</strong></summary>
+<summary><strong>p_eReqMode</strong> : <a href="E_PackML_Mode-%28DUT%29-GBL">E_PackML_Mode</a></summary>
 
 ```st
 PROPERTY p_eReqMode : E_PackML_Mode
@@ -161,7 +161,7 @@ PROPERTY p_eReqMode : E_PackML_Mode
 </details>
 
 <details>
-<summary><strong>p_nActReqSubState</strong></summary>
+<summary><strong>p_nActReqSubState</strong> : INT</summary>
 
 ```st
 PROPERTY p_nActReqSubState : INT
@@ -172,7 +172,7 @@ PROPERTY p_nActReqSubState : INT
 </details>
 
 <details>
-<summary><strong>p_nActSubState</strong></summary>
+<summary><strong>p_nActSubState</strong> : INT</summary>
 
 ```st
 PROPERTY p_nActSubState : INT
@@ -183,7 +183,7 @@ PROPERTY p_nActSubState : INT
 </details>
 
 <details>
-<summary><strong>p_tmStateTime</strong></summary>
+<summary><strong>p_tmStateTime</strong> : TIME</summary>
 
 ```st
 PROPERTY p_tmStateTime : TIME

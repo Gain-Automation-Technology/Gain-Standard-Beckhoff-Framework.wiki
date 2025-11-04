@@ -41,7 +41,7 @@ classDiagram
 ## Methods
 
 <details>
-<summary><strong>m_getResult</strong> → [ITF_FB_SeqControl](ITF_FB_SeqControl-%28ITF%29-GBL)</summary>
+<summary><strong>m_getResult</strong> → <a href="ITF_FB_SeqControl-%28ITF%29-GBL">ITF_FB_SeqControl</a></summary>
 
 Update the sequencer and get an interface to the sequencer
 Call this method after te CASE structure
@@ -89,7 +89,7 @@ Call this method after te CASE structure
 ## Properties
 
 <details>
-<summary><strong>p_bStaEntry</strong></summary>
+<summary><strong>p_bStaEntry</strong> : BOOL</summary>
 
 Entry of step is active, First pc scan a sequencer step is called
 
@@ -102,7 +102,7 @@ PROPERTY p_bStaEntry : BOOL
 </details>
 
 <details>
-<summary><strong>p_bStaError</strong></summary>
+<summary><strong>p_bStaError</strong> : BOOL</summary>
 
 Entry of step is active, First pc scan a sequencer step is called
 
@@ -115,7 +115,7 @@ PROPERTY p_bStaError : BOOL
 </details>
 
 <details>
-<summary><strong>p_bStaReady</strong></summary>
+<summary><strong>p_bStaReady</strong> : BOOL</summary>
 
 Entry of step is active, First pc scan a sequencer step is called
 
@@ -128,7 +128,7 @@ PROPERTY p_bStaReady : BOOL
 </details>
 
 <details>
-<summary><strong>p_nActStep</strong></summary>
+<summary><strong>p_nActStep</strong> : INT</summary>
 
 Active step number
 
@@ -141,7 +141,7 @@ PROPERTY p_nActStep : INT
 </details>
 
 <details>
-<summary><strong>p_rstaHistory</strong></summary>
+<summary><strong>p_rstaHistory</strong> : REFERENCE TO ARRAY[1..10] OF T_MaxString</summary>
 
 Active step time
 
@@ -154,7 +154,7 @@ PROPERTY p_rstaHistory : REFERENCE TO ARRAY[1..10] OF T_MaxString
 </details>
 
 <details>
-<summary><strong>p_sActStep</strong></summary>
+<summary><strong>p_sActStep</strong> : T_MaxString</summary>
 
 Active step name
 
@@ -167,7 +167,7 @@ PROPERTY p_sActStep : T_MaxString
 </details>
 
 <details>
-<summary><strong>p_tmStepTime</strong></summary>
+<summary><strong>p_tmStepTime</strong> : TIME</summary>
 
 Active step time
 

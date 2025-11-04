@@ -71,7 +71,7 @@ Set move on time
 ## Properties
 
 <details>
-<summary><strong>p_tmMoveOffTime</strong></summary>
+<summary><strong>p_tmMoveOffTime</strong> : TIME</summary>
 
 ```st
 PROPERTY p_tmMoveOffTime : TIME
@@ -82,7 +82,7 @@ PROPERTY p_tmMoveOffTime : TIME
 </details>
 
 <details>
-<summary><strong>p_tmMoveOnTime</strong></summary>
+<summary><strong>p_tmMoveOnTime</strong> : TIME</summary>
 
 ```st
 PROPERTY p_tmMoveOnTime : TIME

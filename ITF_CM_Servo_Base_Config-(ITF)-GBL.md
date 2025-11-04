@@ -33,7 +33,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_bEnableManualForward</strong></summary>
+<summary><strong>p_bEnableManualForward</strong> : BOOL</summary>
 
 Get/Set configuration
 
@@ -46,7 +46,7 @@ PROPERTY p_bEnableManualForward : BOOL
 </details>
 
 <details>
-<summary><strong>p_bEnableManualReverse</strong></summary>
+<summary><strong>p_bEnableManualReverse</strong> : BOOL</summary>
 
 Get/Set configuration
 
@@ -59,7 +59,7 @@ PROPERTY p_bEnableManualReverse : BOOL
 </details>
 
 <details>
-<summary><strong>[p_itfAlmNotReady](ITF_AlarmHandler_Config-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfAlmNotReady</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GBL">ITF_AlarmHandler_Config</a></summary>
 
 Get/Set configuration
 

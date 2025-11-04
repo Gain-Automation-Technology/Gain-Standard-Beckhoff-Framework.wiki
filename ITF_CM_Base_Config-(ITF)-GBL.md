@@ -32,7 +32,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_bCfgEnable</strong></summary>
+<summary><strong>p_bCfgEnable</strong> : BOOL</summary>
 
 Get/Set configuration
 
@@ -45,7 +45,7 @@ PROPERTY p_bCfgEnable : BOOL
 </details>
 
 <details>
-<summary><strong>p_stCfgEventEntry</strong></summary>
+<summary><strong>p_stCfgEventEntry</strong> : TcEventEntry</summary>
 
 Optional. Event entry
 

@@ -34,7 +34,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_bAlwManualCtrl</strong></summary>
+<summary><strong>p_bAlwManualCtrl</strong> : bool</summary>
 
 Get 'Allow Manual Control'  status
 
@@ -47,7 +47,7 @@ PROPERTY p_bAlwManualCtrl : bool
 </details>
 
 <details>
-<summary><strong>p_bStaEnable</strong></summary>
+<summary><strong>p_bStaEnable</strong> : BOOL</summary>
 
 Get 'Enabled'  status
 
@@ -60,7 +60,7 @@ PROPERTY p_bStaEnable : BOOL
 </details>
 
 <details>
-<summary><strong>[p_eAlarmState](E_Alarm_Severity-%28DUT%29-GBL)</strong></summary>
+<summary><strong>p_eAlarmState</strong> : <a href="E_Alarm_Severity-%28DUT%29-GBL">E_Alarm_Severity</a></summary>
 
 Highest active alarm state
 
@@ -73,7 +73,7 @@ PROPERTY p_eAlarmState : E_Alarm_Severity
 </details>
 
 <details>
-<summary><strong>[p_itfAlarmCollector](ITF_AlarmCollector-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfAlarmCollector</strong> : <a href="ITF_AlarmCollector-%28ITF%29-GBL">ITF_AlarmCollector</a></summary>
 
 Get/Set configuration
 

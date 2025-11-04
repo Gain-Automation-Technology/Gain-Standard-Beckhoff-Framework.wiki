@@ -31,7 +31,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_bCfgInvert</strong></summary>
+<summary><strong>p_bCfgInvert</strong> : Bool</summary>
 
 Get/Set configuration
 

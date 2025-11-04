@@ -33,7 +33,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>[p_itfAlmAxis](ITF_AlarmHandler-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfAlmAxis</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GBL">ITF_AlarmHandler</a></summary>
 
 Get/Set alarm interface
 
@@ -46,7 +46,7 @@ PROPERTY p_itfAlmAxis : ITF_AlarmHandler
 </details>
 
 <details>
-<summary><strong>[p_itfAlmServoCommand](ITF_AlarmHandler-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfAlmServoCommand</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GBL">ITF_AlarmHandler</a></summary>
 
 Get/Set alarm interface
 
@@ -59,7 +59,7 @@ PROPERTY p_itfAlmServoCommand : ITF_AlarmHandler
 </details>
 
 <details>
-<summary><strong>[p_itfAlmWriteEncoderOffset](ITF_AlarmHandler-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfAlmWriteEncoderOffset</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GBL">ITF_AlarmHandler</a></summary>
 
 Get/Set alarm interface
 

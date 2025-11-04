@@ -60,7 +60,7 @@ Inc release
 ## Properties
 
 <details>
-<summary><strong>p_nCntOff</strong></summary>
+<summary><strong>p_nCntOff</strong> : ULINT</summary>
 
 ```st
 PROPERTY p_nCntOff : ULINT
@@ -71,7 +71,7 @@ PROPERTY p_nCntOff : ULINT
 </details>
 
 <details>
-<summary><strong>p_nCntOn</strong></summary>
+<summary><strong>p_nCntOn</strong> : ULINT</summary>
 
 ```st
 PROPERTY p_nCntOn : ULINT
@@ -82,7 +82,7 @@ PROPERTY p_nCntOn : ULINT
 </details>
 
 <details>
-<summary><strong>p_nCntRelease</strong></summary>
+<summary><strong>p_nCntRelease</strong> : ULINT</summary>
 
 ```st
 PROPERTY p_nCntRelease : ULINT

@@ -33,7 +33,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_nCntStartFwd</strong></summary>
+<summary><strong>p_nCntStartFwd</strong> : ULINT</summary>
 
 ```st
 PROPERTY p_nCntStartFwd : ULINT
@@ -44,7 +44,7 @@ PROPERTY p_nCntStartFwd : ULINT
 </details>
 
 <details>
-<summary><strong>p_nCntStartRev</strong></summary>
+<summary><strong>p_nCntStartRev</strong> : ULINT</summary>
 
 ```st
 PROPERTY p_nCntStartRev : ULINT
@@ -55,7 +55,7 @@ PROPERTY p_nCntStartRev : ULINT
 </details>
 
 <details>
-<summary><strong>p_nCntStop</strong></summary>
+<summary><strong>p_nCntStop</strong> : ULINT</summary>
 
 ```st
 PROPERTY p_nCntStop : ULINT

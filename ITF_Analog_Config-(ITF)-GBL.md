@@ -35,7 +35,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_bLimitValToMinMax</strong></summary>
+<summary><strong>p_bLimitValToMinMax</strong> : BOOL</summary>
 
 Get/Set configuration
 
@@ -48,7 +48,7 @@ PROPERTY p_bLimitValToMinMax : BOOL
 </details>
 
 <details>
-<summary><strong>p_fInMax</strong></summary>
+<summary><strong>p_fInMax</strong> : LReal</summary>
 
 Get/Set configuration
 
@@ -61,7 +61,7 @@ PROPERTY p_fInMax : LReal
 </details>
 
 <details>
-<summary><strong>p_fInMin</strong></summary>
+<summary><strong>p_fInMin</strong> : LReal</summary>
 
 Get/Set configuration
 
@@ -74,7 +74,7 @@ PROPERTY p_fInMin : LReal
 </details>
 
 <details>
-<summary><strong>p_fOutMax</strong></summary>
+<summary><strong>p_fOutMax</strong> : LReal</summary>
 
 Get/Set configuration
 
@@ -87,7 +87,7 @@ PROPERTY p_fOutMax : LReal
 </details>
 
 <details>
-<summary><strong>p_fOutMin</strong></summary>
+<summary><strong>p_fOutMin</strong> : LReal</summary>
 
 Get/Set configuration
 

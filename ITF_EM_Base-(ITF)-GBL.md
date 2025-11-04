@@ -34,7 +34,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_bStaEnable</strong></summary>
+<summary><strong>p_bStaEnable</strong> : BOOL</summary>
 
 Get 'Enabled'  status
 
@@ -47,7 +47,7 @@ PROPERTY p_bStaEnable : BOOL
 </details>
 
 <details>
-<summary><strong>p_bStaSimulation_On</strong></summary>
+<summary><strong>p_bStaSimulation_On</strong> : BOOL</summary>
 
 ```st
 PROPERTY p_bStaSimulation_On : BOOL
@@ -58,7 +58,7 @@ PROPERTY p_bStaSimulation_On : BOOL
 </details>
 
 <details>
-<summary><strong>[p_itfAlarmCollector](ITF_AlarmCollector-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfAlarmCollector</strong> : <a href="ITF_AlarmCollector-%28ITF%29-GBL">ITF_AlarmCollector</a></summary>
 
 Property to get Alarm Collector status
 
@@ -71,7 +71,7 @@ PROPERTY p_itfAlarmCollector : ITF_AlarmCollector
 </details>
 
 <details>
-<summary><strong>[p_rstStaPackML](ST_PackML_Status-%28DUT%29-GBL)</strong></summary>
+<summary><strong>p_rstStaPackML</strong> : <a href="ST_PackML_Status-%28DUT%29-GBL">REFERENCE TO ST_PackML_Status</a></summary>
 
 ```st
 PROPERTY p_rstStaPackML : REFERENCE TO ST_PackML_Status

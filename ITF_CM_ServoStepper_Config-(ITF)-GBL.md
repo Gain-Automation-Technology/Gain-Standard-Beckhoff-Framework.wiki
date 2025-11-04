@@ -40,7 +40,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_bEnableManualReference</strong></summary>
+<summary><strong>p_bEnableManualReference</strong> : BOOL</summary>
 
 Get/Set configuration
 
@@ -53,7 +53,7 @@ PROPERTY p_bEnableManualReference : BOOL
 </details>
 
 <details>
-<summary><strong>p_bReqPosAfterReference</strong></summary>
+<summary><strong>p_bReqPosAfterReference</strong> : BOOL</summary>
 
 Get/Set configuration
 
@@ -66,7 +66,7 @@ PROPERTY p_bReqPosAfterReference : BOOL
 </details>
 
 <details>
-<summary><strong>[p_eSetReferencetype](E_CM_Servo_ReferenceSwitchType-%28DUT%29-GBL)</strong></summary>
+<summary><strong>p_eSetReferencetype</strong> : <a href="E_CM_Servo_ReferenceSwitchType-%28DUT%29-GBL">E_CM_Servo_ReferenceSwitchType</a></summary>
 
 Get/Set configuration
 
@@ -79,7 +79,7 @@ PROPERTY p_eSetReferencetype : E_CM_Servo_ReferenceSwitchType
 </details>
 
 <details>
-<summary><strong>p_fReqPosAfterReference</strong></summary>
+<summary><strong>p_fReqPosAfterReference</strong> : LREAL</summary>
 
 Get/Set configuration
 
@@ -92,7 +92,7 @@ PROPERTY p_fReqPosAfterReference : LREAL
 </details>
 
 <details>
-<summary><strong>p_fSetMaxRefDistance</strong></summary>
+<summary><strong>p_fSetMaxRefDistance</strong> : LREAL</summary>
 
 Get/Set configuration
 
@@ -105,7 +105,7 @@ PROPERTY p_fSetMaxRefDistance : LREAL
 </details>
 
 <details>
-<summary><strong>[p_itfAlmNotRef](ITF_AlarmHandler_Config-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfAlmNotRef</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GBL">ITF_AlarmHandler_Config</a></summary>
 
 Get/Set configuration
 
@@ -118,7 +118,7 @@ PROPERTY p_itfAlmNotRef : ITF_AlarmHandler_Config
 </details>
 
 <details>
-<summary><strong>[p_itfAlmRefRunning](ITF_AlarmHandler_Config-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfAlmRefRunning</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GBL">ITF_AlarmHandler_Config</a></summary>
 
 Get/Set configuration
 
@@ -131,7 +131,7 @@ PROPERTY p_itfAlmRefRunning : ITF_AlarmHandler_Config
 </details>
 
 <details>
-<summary><strong>[p_itfAlmRefToLong](ITF_AlarmHandler_Config-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfAlmRefToLong</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GBL">ITF_AlarmHandler_Config</a></summary>
 
 Get/Set configuration
 
@@ -144,7 +144,7 @@ PROPERTY p_itfAlmRefToLong : ITF_AlarmHandler_Config
 </details>
 
 <details>
-<summary><strong>[p_itfAlmServoDrive](ITF_AlarmHandler_Config-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfAlmServoDrive</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GBL">ITF_AlarmHandler_Config</a></summary>
 
 Get/Set configuration
 
@@ -157,7 +157,7 @@ PROPERTY p_itfAlmServoDrive : ITF_AlarmHandler_Config
 </details>
 
 <details>
-<summary><strong>p_itfDtReference</strong></summary>
+<summary><strong>p_itfDtReference</strong> : itf_DigitalInput_Config</summary>
 
 Get/Set configuration
 
@@ -170,7 +170,7 @@ PROPERTY p_itfDtReference : itf_DigitalInput_Config
 </details>
 
 <details>
-<summary><strong>p_tmReferenceTimeOut</strong></summary>
+<summary><strong>p_tmReferenceTimeOut</strong> : TIME</summary>
 
 Get/Set configuration
 

@@ -31,7 +31,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>[p_itfAlmNotReady](ITF_AlarmHandler-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfAlmNotReady</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GBL">ITF_AlarmHandler</a></summary>
 
 Get/Set alarm interface
 

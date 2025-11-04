@@ -53,7 +53,7 @@ Unlocks the brake of the servo.
 ## Properties
 
 <details>
-<summary><strong>p_bStaBrakeUnlocked</strong></summary>
+<summary><strong>p_bStaBrakeUnlocked</strong> : BOOL</summary>
 
 Get the status of the brake. TRUE = unlocked, FALSE = locked.
 
@@ -66,7 +66,7 @@ PROPERTY p_bStaBrakeUnlocked : BOOL
 </details>
 
 <details>
-<summary><strong>p_fStaActTorque</strong></summary>
+<summary><strong>p_fStaActTorque</strong> : LREAL</summary>
 
 Get fActualTorque
 
@@ -79,7 +79,7 @@ PROPERTY p_fStaActTorque : LREAL
 </details>
 
 <details>
-<summary><strong>[p_itfStaReferenceSensor](ITF_DigitalInput-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfStaReferenceSensor</strong> : <a href="ITF_DigitalInput-%28ITF%29-GBL">ITF_DigitalInput</a></summary>
 
 Get the interface of the reference sensor.
 
@@ -92,7 +92,7 @@ PROPERTY p_itfStaReferenceSensor : ITF_DigitalInput
 </details>
 
 <details>
-<summary><strong>p_nStaDriveErrorCode</strong></summary>
+<summary><strong>p_nStaDriveErrorCode</strong> : UDINT</summary>
 
 Get s_nDriveError
 

@@ -37,7 +37,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>[p_itfCfgAlmFeedbackBothOn](ITF_AlarmHandler_Config-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfCfgAlmFeedbackBothOn</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GBL">ITF_AlarmHandler_Config</a></summary>
 
 Get/Set configuration
 
@@ -50,7 +50,7 @@ PROPERTY p_itfCfgAlmFeedbackBothOn : ITF_AlarmHandler_Config
 </details>
 
 <details>
-<summary><strong>[p_itfCfgAlmFeedbackOff](ITF_AlarmHandler_Config-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfCfgAlmFeedbackOff</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GBL">ITF_AlarmHandler_Config</a></summary>
 
 Get/Set configuration
 
@@ -63,7 +63,7 @@ PROPERTY p_itfCfgAlmFeedbackOff : ITF_AlarmHandler_Config
 </details>
 
 <details>
-<summary><strong>[p_itfCfgAlmFeedbackOn](ITF_AlarmHandler_Config-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfCfgAlmFeedbackOn</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GBL">ITF_AlarmHandler_Config</a></summary>
 
 Get/Set configuration
 
@@ -76,7 +76,7 @@ PROPERTY p_itfCfgAlmFeedbackOn : ITF_AlarmHandler_Config
 </details>
 
 <details>
-<summary><strong>[p_ItfFeedbackOff](ITF_DigitalInput_Config-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_ItfFeedbackOff</strong> : <a href="ITF_DigitalInput_Config-%28ITF%29-GBL">ITF_DigitalInput_Config</a></summary>
 
 Get/Set configuration
 
@@ -89,7 +89,7 @@ PROPERTY p_ItfFeedbackOff : ITF_DigitalInput_Config
 </details>
 
 <details>
-<summary><strong>[p_ItfFeedbackOn](ITF_DigitalInput_Config-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_ItfFeedbackOn</strong> : <a href="ITF_DigitalInput_Config-%28ITF%29-GBL">ITF_DigitalInput_Config</a></summary>
 
 Get/Set configuration
 
@@ -102,7 +102,7 @@ PROPERTY p_ItfFeedbackOn : ITF_DigitalInput_Config
 </details>
 
 <details>
-<summary><strong>[p_itfVvOff](ITF_DigitalOutput_Config-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfVvOff</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GBL">ITF_DigitalOutput_Config</a></summary>
 
 Get/Set configuration
 
@@ -115,7 +115,7 @@ PROPERTY p_itfVvOff : ITF_DigitalOutput_Config
 </details>
 
 <details>
-<summary><strong>[p_itfVvOn](ITF_DigitalOutput_Config-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfVvOn</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GBL">ITF_DigitalOutput_Config</a></summary>
 
 Get/Set configuration
 

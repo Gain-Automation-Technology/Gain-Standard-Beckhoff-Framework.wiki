@@ -51,7 +51,7 @@ Add PackML child to list at PackML parent
 ## Properties
 
 <details>
-<summary><strong>p_bStaEnabled</strong></summary>
+<summary><strong>p_bStaEnabled</strong> : BOOL</summary>
 
 ```st
 PROPERTY p_bStaEnabled : BOOL
@@ -62,7 +62,7 @@ PROPERTY p_bStaEnabled : BOOL
 </details>
 
 <details>
-<summary><strong>[p_itfStatusManager](ITF_PackML_StatusManager-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfStatusManager</strong> : <a href="ITF_PackML_StatusManager-%28ITF%29-GBL">ITF_PackML_StatusManager</a></summary>
 
 ```st
 PROPERTY p_itfStatusManager : ITF_PackML_StatusManager

@@ -32,7 +32,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>[p_itfConfig](ITF_CM_Servo_Virtual_Config-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfConfig</strong> : <a href="ITF_CM_Servo_Virtual_Config-%28ITF%29-GBL">ITF_CM_Servo_Virtual_Config</a></summary>
 
 Gets the interface to the configuration
 
@@ -45,7 +45,7 @@ PROPERTY p_itfConfig : ITF_CM_Servo_Virtual_Config
 </details>
 
 <details>
-<summary><strong>[p_itfStatistics](ITF_CM_Base_Statistics-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfStatistics</strong> : <a href="ITF_CM_Base_Statistics-%28ITF%29-GBL">ITF_CM_Base_Statistics</a></summary>
 
 Gets the interface to the Statistics
 

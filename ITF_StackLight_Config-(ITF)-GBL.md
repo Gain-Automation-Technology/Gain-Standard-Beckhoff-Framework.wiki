@@ -37,7 +37,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>[p_itfDoHorn](ITF_DigitalOutput_Config-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfDoHorn</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GBL">ITF_DigitalOutput_Config</a></summary>
 
 Get/Set configuration
 
@@ -50,7 +50,7 @@ PROPERTY p_itfDoHorn : ITF_DigitalOutput_Config
 </details>
 
 <details>
-<summary><strong>[p_itfDoStackLight_Blue](ITF_DigitalOutput_Config-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfDoStackLight_Blue</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GBL">ITF_DigitalOutput_Config</a></summary>
 
 Get/Set configuration
 
@@ -63,7 +63,7 @@ PROPERTY p_itfDoStackLight_Blue : ITF_DigitalOutput_Config
 </details>
 
 <details>
-<summary><strong>[p_itfDoStackLight_Green](ITF_DigitalOutput_Config-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfDoStackLight_Green</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GBL">ITF_DigitalOutput_Config</a></summary>
 
 Get/Set configuration
 
@@ -76,7 +76,7 @@ PROPERTY p_itfDoStackLight_Green : ITF_DigitalOutput_Config
 </details>
 
 <details>
-<summary><strong>[p_itfDoStackLight_Orange](ITF_DigitalOutput_Config-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfDoStackLight_Orange</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GBL">ITF_DigitalOutput_Config</a></summary>
 
 Get/Set configuration
 
@@ -89,7 +89,7 @@ PROPERTY p_itfDoStackLight_Orange : ITF_DigitalOutput_Config
 </details>
 
 <details>
-<summary><strong>[p_itfDoStackLight_Red](ITF_DigitalOutput_Config-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfDoStackLight_Red</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GBL">ITF_DigitalOutput_Config</a></summary>
 
 Get/Set configuration
 
@@ -102,7 +102,7 @@ PROPERTY p_itfDoStackLight_Red : ITF_DigitalOutput_Config
 </details>
 
 <details>
-<summary><strong>[p_itfDoStackLight_White](ITF_DigitalOutput_Config-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfDoStackLight_White</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GBL">ITF_DigitalOutput_Config</a></summary>
 
 Get/Set configuration
 
@@ -115,7 +115,7 @@ PROPERTY p_itfDoStackLight_White : ITF_DigitalOutput_Config
 </details>
 
 <details>
-<summary><strong>p_tmStackLight_FlashTime</strong></summary>
+<summary><strong>p_tmStackLight_FlashTime</strong> : Time</summary>
 
 Get/Set configuration
 

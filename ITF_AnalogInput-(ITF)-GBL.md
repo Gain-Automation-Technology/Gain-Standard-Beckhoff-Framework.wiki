@@ -56,7 +56,7 @@ Simulation
 ## Properties
 
 <details>
-<summary><strong>p_bStaError</strong></summary>
+<summary><strong>p_bStaError</strong> : BOOL</summary>
 
 Analogue input error status from hardware
 
@@ -69,7 +69,7 @@ PROPERTY p_bStaError : BOOL
 </details>
 
 <details>
-<summary><strong>p_bStaOverrange</strong></summary>
+<summary><strong>p_bStaOverrange</strong> : BOOL</summary>
 
 Status overrange analogue input
 
@@ -82,7 +82,7 @@ PROPERTY p_bStaOverrange : BOOL
 </details>
 
 <details>
-<summary><strong>p_bStaUnderrange</strong></summary>
+<summary><strong>p_bStaUnderrange</strong> : BOOL</summary>
 
 Status underrange analogue input
 
@@ -95,7 +95,7 @@ PROPERTY p_bStaUnderrange : BOOL
 </details>
 
 <details>
-<summary><strong>p_fStaValue</strong></summary>
+<summary><strong>p_fStaValue</strong> : LREAL</summary>
 
 Scaled  value of analogue input in engineering units
 
@@ -108,7 +108,7 @@ PROPERTY p_fStaValue : LREAL
 </details>
 
 <details>
-<summary><strong>p_fStaValueRaw</strong></summary>
+<summary><strong>p_fStaValueRaw</strong> : LREAL</summary>
 
 Raw value of analogue input
 
@@ -121,7 +121,7 @@ PROPERTY p_fStaValueRaw : LREAL
 </details>
 
 <details>
-<summary><strong>[p_itfConfig](ITF_AnalogInput_Config-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfConfig</strong> : <a href="ITF_AnalogInput_Config-%28ITF%29-GBL">ITF_AnalogInput_Config</a></summary>
 
 Gets the interface to the configuration
 

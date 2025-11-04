@@ -36,7 +36,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_bCfgAutoReset</strong></summary>
+<summary><strong>p_bCfgAutoReset</strong> : BOOL</summary>
 
 If true, the alarm will reset itself when CmdRaise is inactive.
 
@@ -49,7 +49,7 @@ PROPERTY p_bCfgAutoReset : BOOL
 </details>
 
 <details>
-<summary><strong>p_bCfgEnable</strong></summary>
+<summary><strong>p_bCfgEnable</strong> : BOOL</summary>
 
 If true, the alarm is enabled.
 
@@ -62,7 +62,7 @@ PROPERTY p_bCfgEnable : BOOL
 </details>
 
 <details>
-<summary><strong>[p_eCfgSeverity](E_Alarm_Severity-%28DUT%29-GBL)</strong></summary>
+<summary><strong>p_eCfgSeverity</strong> : <a href="E_Alarm_Severity-%28DUT%29-GBL">E_Alarm_Severity</a></summary>
 
 ```st
 PROPERTY p_eCfgSeverity : E_Alarm_Severity
@@ -73,7 +73,7 @@ PROPERTY p_eCfgSeverity : E_Alarm_Severity
 </details>
 
 <details>
-<summary><strong>p_nCfgId</strong></summary>
+<summary><strong>p_nCfgId</strong> : LINT</summary>
 
 Optional event Id
 
@@ -86,7 +86,7 @@ PROPERTY p_nCfgId : LINT
 </details>
 
 <details>
-<summary><strong>p_stCfgEventEntry</strong></summary>
+<summary><strong>p_stCfgEventEntry</strong> : TcEventEntry</summary>
 
 Optional. Event entry
 
@@ -99,7 +99,7 @@ PROPERTY p_stCfgEventEntry : TcEventEntry
 </details>
 
 <details>
-<summary><strong>p_tmCfgDelay</strong></summary>
+<summary><strong>p_tmCfgDelay</strong> : TIME</summary>
 
 Alarm delay time
 

@@ -33,7 +33,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>[p_itfDtReference](ITF_DigitalInput-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfDtReference</strong> : <a href="ITF_DigitalInput-%28ITF%29-GBL">ITF_DigitalInput</a></summary>
 
 Get/Set hardware interface
 
@@ -46,7 +46,7 @@ PROPERTY p_itfDtReference : ITF_DigitalInput
 </details>
 
 <details>
-<summary><strong>p_nDriveDiagCode</strong></summary>
+<summary><strong>p_nDriveDiagCode</strong> : UDINT</summary>
 
 Get the drive diagnose from the hardware
 
@@ -59,7 +59,7 @@ PROPERTY p_nDriveDiagCode : UDINT
 </details>
 
 <details>
-<summary><strong>p_nSetTorque</strong></summary>
+<summary><strong>p_nSetTorque</strong> : INT</summary>
 
 Get the actual torque the hardware
 

@@ -31,7 +31,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_tmFilterTime</strong></summary>
+<summary><strong>p_tmFilterTime</strong> : Time</summary>
 
 Get/Set configuration
 

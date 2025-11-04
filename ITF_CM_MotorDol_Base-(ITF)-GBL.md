@@ -67,7 +67,7 @@ Disable functionality
 ## Properties
 
 <details>
-<summary><strong>p_bStaReady</strong></summary>
+<summary><strong>p_bStaReady</strong> : BOOL</summary>
 
 Get a BOOLEAN indicating whether the motor is ready or not
 
@@ -80,7 +80,7 @@ PROPERTY p_bStaReady : BOOL
 </details>
 
 <details>
-<summary><strong>p_bStaRunningFwd</strong></summary>
+<summary><strong>p_bStaRunningFwd</strong> : BOOL</summary>
 
 Get a BOOLEAN indicating whether the motor is moving forward or not
 
@@ -93,7 +93,7 @@ PROPERTY p_bStaRunningFwd : BOOL
 </details>
 
 <details>
-<summary><strong>p_bStaRunningRev</strong></summary>
+<summary><strong>p_bStaRunningRev</strong> : BOOL</summary>
 
 Get a BOOLEAN indicating whether the motor is moving in reverse or not
 
@@ -106,7 +106,7 @@ PROPERTY p_bStaRunningRev : BOOL
 </details>
 
 <details>
-<summary><strong>p_bStaStandstill</strong></summary>
+<summary><strong>p_bStaStandstill</strong> : BOOL</summary>
 
 Get a BOOLEAN indicating whether the motor is in standstill or not
 

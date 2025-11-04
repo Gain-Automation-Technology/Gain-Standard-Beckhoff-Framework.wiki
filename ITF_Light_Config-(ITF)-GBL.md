@@ -33,7 +33,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>[p_itfLight](ITF_DigitalOutput_Config-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfLight</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GBL">ITF_DigitalOutput_Config</a></summary>
 
 Get/Set configuration
 
@@ -46,7 +46,7 @@ PROPERTY p_itfLight : ITF_DigitalOutput_Config
 </details>
 
 <details>
-<summary><strong>p_tmCfgFlashTimeOff</strong></summary>
+<summary><strong>p_tmCfgFlashTimeOff</strong> : Time</summary>
 
 Get/Set configuration
 
@@ -59,7 +59,7 @@ PROPERTY p_tmCfgFlashTimeOff : Time
 </details>
 
 <details>
-<summary><strong>p_tmCfgFlashTimeOn</strong></summary>
+<summary><strong>p_tmCfgFlashTimeOn</strong> : Time</summary>
 
 Get/Set configuration
 

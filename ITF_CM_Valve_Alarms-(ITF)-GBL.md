@@ -33,7 +33,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>[p_itfAlmFeedbackBothOn](ITF_AlarmHandler-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfAlmFeedbackBothOn</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GBL">ITF_AlarmHandler</a></summary>
 
 Get Alarm
 
@@ -46,7 +46,7 @@ PROPERTY p_itfAlmFeedbackBothOn : ITF_AlarmHandler
 </details>
 
 <details>
-<summary><strong>[p_itfAlmFeedbackOff](ITF_AlarmHandler-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfAlmFeedbackOff</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GBL">ITF_AlarmHandler</a></summary>
 
 Get Alarm
 
@@ -59,7 +59,7 @@ PROPERTY p_itfAlmFeedbackOff : ITF_AlarmHandler
 </details>
 
 <details>
-<summary><strong>[p_itfAlmFeedbackOn](ITF_AlarmHandler-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfAlmFeedbackOn</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GBL">ITF_AlarmHandler</a></summary>
 
 Get Alarm
 

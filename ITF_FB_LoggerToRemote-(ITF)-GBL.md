@@ -33,7 +33,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_nId</strong></summary>
+<summary><strong>p_nId</strong> : UDINT</summary>
 
 Data readed by remote response
 
@@ -46,7 +46,7 @@ PROPERTY p_nId : UDINT
 </details>
 
 <details>
-<summary><strong>p_nIdReaded</strong></summary>
+<summary><strong>p_nIdReaded</strong> : UDINT</summary>
 
 Data readed by remote response
 
@@ -59,7 +59,7 @@ PROPERTY p_nIdReaded : UDINT
 </details>
 
 <details>
-<summary><strong>[p_stLogData](ST_FB_LoggerToRemote-%28DUT%29-GBL)</strong></summary>
+<summary><strong>p_stLogData</strong> : <a href="ST_FB_LoggerToRemote-%28DUT%29-GBL">ST_FB_LoggerToRemote</a></summary>
 
 Data that can be readed by remote
 

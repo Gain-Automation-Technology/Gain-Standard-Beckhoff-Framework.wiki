@@ -57,7 +57,7 @@ items will be retrieved from stServiceData.astParameter[x].rLocalPar
 ## Properties
 
 <details>
-<summary><strong>p_bStaReady</strong></summary>
+<summary><strong>p_bStaReady</strong> : BOOL</summary>
 
 Get a BOOLEAN indicating whether the motor is ready or not
 
@@ -70,7 +70,7 @@ PROPERTY p_bStaReady : BOOL
 </details>
 
 <details>
-<summary><strong>[p_itfConfig](ITF_CM_MotorVFD_Lenze_i5xx_Config-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfConfig</strong> : <a href="ITF_CM_MotorVFD_Lenze_i5xx_Config-%28ITF%29-GBL">ITF_CM_MotorVFD_Lenze_i5xx_Config</a></summary>
 
 Gets the interface to the configuration
 
@@ -83,7 +83,7 @@ PROPERTY p_itfConfig : ITF_CM_MotorVFD_Lenze_i5xx_Config
 </details>
 
 <details>
-<summary><strong>[p_itfStatistics](ITF_CM_MotorVFD_Lenze_i5xx_Statistics-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfStatistics</strong> : <a href="ITF_CM_MotorVFD_Lenze_i5xx_Statistics-%28ITF%29-GBL">ITF_CM_MotorVFD_Lenze_i5xx_Statistics</a></summary>
 
 Gets the interface to the Statistics
 

@@ -32,7 +32,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_bStaError</strong></summary>
+<summary><strong>p_bStaError</strong> : BOOL</summary>
 
 If true, the alarm is active.
 
@@ -45,7 +45,7 @@ PROPERTY p_bStaError : BOOL
 </details>
 
 <details>
-<summary><strong>[p_stLastErrorData](ST_ProgramError-%28DUT%29-GBL)</strong></summary>
+<summary><strong>p_stLastErrorData</strong> : <a href="ST_ProgramError-%28DUT%29-GBL">ST_ProgramError</a></summary>
 
 Data of the last program error
 

@@ -33,7 +33,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_bCfgBiStable</strong></summary>
+<summary><strong>p_bCfgBiStable</strong> : BOOL</summary>
 
 Get/Set configuration
 
@@ -46,7 +46,7 @@ PROPERTY p_bCfgBiStable : BOOL
 </details>
 
 <details>
-<summary><strong>[p_bCfgStateOnError](E_CM_Valve_Base_StateOnError_Type-%28DUT%29-GBL)</strong></summary>
+<summary><strong>p_bCfgStateOnError</strong> : <a href="E_CM_Valve_Base_StateOnError_Type-%28DUT%29-GBL">E_CM_Valve_Base_StateOnError_Type</a></summary>
 
 Get/Set configuration
 
@@ -59,7 +59,7 @@ PROPERTY p_bCfgStateOnError : E_CM_Valve_Base_StateOnError_Type
 </details>
 
 <details>
-<summary><strong>p_tmCfgBiStableDelay</strong></summary>
+<summary><strong>p_tmCfgBiStableDelay</strong> : TIME</summary>
 
 Get/Set configuration
 

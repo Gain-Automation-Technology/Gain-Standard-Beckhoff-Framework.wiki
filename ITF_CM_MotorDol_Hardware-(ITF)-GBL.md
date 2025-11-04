@@ -36,7 +36,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>[p_itfFbForward](ITF_DigitalInput-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfFbForward</strong> : <a href="ITF_DigitalInput-%28ITF%29-GBL">ITF_DigitalInput</a></summary>
 
 Get/Set hardware interface
 
@@ -49,7 +49,7 @@ PROPERTY p_itfFbForward : ITF_DigitalInput
 </details>
 
 <details>
-<summary><strong>[p_itfFbReverse](ITF_DigitalInput-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfFbReverse</strong> : <a href="ITF_DigitalInput-%28ITF%29-GBL">ITF_DigitalInput</a></summary>
 
 Get/Set hardware interface
 
@@ -62,7 +62,7 @@ PROPERTY p_itfFbReverse : ITF_DigitalInput
 </details>
 
 <details>
-<summary><strong>[p_itfForward](ITF_DigitalOutput-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfForward</strong> : <a href="ITF_DigitalOutput-%28ITF%29-GBL">ITF_DigitalOutput</a></summary>
 
 Get/Set hardware interface
 
@@ -75,7 +75,7 @@ PROPERTY p_itfForward : ITF_DigitalOutput
 </details>
 
 <details>
-<summary><strong>[p_itfReverse](ITF_DigitalOutput-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfReverse</strong> : <a href="ITF_DigitalOutput-%28ITF%29-GBL">ITF_DigitalOutput</a></summary>
 
 Get/Set hardware interface
 
@@ -88,7 +88,7 @@ PROPERTY p_itfReverse : ITF_DigitalOutput
 </details>
 
 <details>
-<summary><strong>[p_itfStart](ITF_DigitalOutput-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfStart</strong> : <a href="ITF_DigitalOutput-%28ITF%29-GBL">ITF_DigitalOutput</a></summary>
 
 Get/Set hardware interface
 
@@ -101,7 +101,7 @@ PROPERTY p_itfStart : ITF_DigitalOutput
 </details>
 
 <details>
-<summary><strong>[p_itfThThermOk](ITF_DigitalInput-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfThThermOk</strong> : <a href="ITF_DigitalInput-%28ITF%29-GBL">ITF_DigitalInput</a></summary>
 
 Get/Set hardware interface
 

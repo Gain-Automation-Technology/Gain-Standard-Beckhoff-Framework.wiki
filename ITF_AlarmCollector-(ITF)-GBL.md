@@ -106,7 +106,7 @@ Get cfg event entries
 ## Properties
 
 <details>
-<summary><strong>p_bStaDisabled</strong></summary>
+<summary><strong>p_bStaDisabled</strong> : bool</summary>
 
 If true, the alarmcollector is disabled.
 
@@ -119,7 +119,7 @@ PROPERTY p_bStaDisabled : bool
 </details>
 
 <details>
-<summary><strong>p_bStaRaised</strong></summary>
+<summary><strong>p_bStaRaised</strong> : BOOL</summary>
 
 An alarm is raised
 
@@ -132,7 +132,7 @@ PROPERTY p_bStaRaised : BOOL
 </details>
 
 <details>
-<summary><strong>[p_eAlarmState](E_Alarm_Severity-%28DUT%29-GBL)</strong></summary>
+<summary><strong>p_eAlarmState</strong> : <a href="E_Alarm_Severity-%28DUT%29-GBL">E_Alarm_Severity</a></summary>
 
 Highest active alarm state
 
@@ -145,7 +145,7 @@ PROPERTY p_eAlarmState : E_Alarm_Severity
 </details>
 
 <details>
-<summary><strong>p_nStaNrOfAlarmHandlers</strong></summary>
+<summary><strong>p_nStaNrOfAlarmHandlers</strong> : UINT</summary>
 
 Actual number of assigned alarm handlers to the list of alarm handlers
 
@@ -158,7 +158,7 @@ PROPERTY p_nStaNrOfAlarmHandlers : UINT
 </details>
 
 <details>
-<summary><strong>[p_raitfAlarmHandlers](ITF_AlarmHandler-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_raitfAlarmHandlers</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GBL">REFERENCE TO ARRAY[1..Param_Alarms.c_nMaxHandlersPerCollector] OF ITF_AlarmHandler</a></summary>
 
 Reference to list of interfaces of alarm handlers
 

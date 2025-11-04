@@ -37,7 +37,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_bCfgAlwReverse</strong></summary>
+<summary><strong>p_bCfgAlwReverse</strong> : BOOL</summary>
 
 ```st
 PROPERTY p_bCfgAlwReverse : BOOL
@@ -48,7 +48,7 @@ PROPERTY p_bCfgAlwReverse : BOOL
 </details>
 
 <details>
-<summary><strong>p_bCfgInvertRotation</strong></summary>
+<summary><strong>p_bCfgInvertRotation</strong> : BOOL</summary>
 
 ```st
 PROPERTY p_bCfgInvertRotation : BOOL
@@ -59,7 +59,7 @@ PROPERTY p_bCfgInvertRotation : BOOL
 </details>
 
 <details>
-<summary><strong>p_fCfgJogSpeed_Fast</strong></summary>
+<summary><strong>p_fCfgJogSpeed_Fast</strong> : LREAL</summary>
 
 ```st
 PROPERTY p_fCfgJogSpeed_Fast : LREAL
@@ -70,7 +70,7 @@ PROPERTY p_fCfgJogSpeed_Fast : LREAL
 </details>
 
 <details>
-<summary><strong>p_fCfgJogSpeed_Slow</strong></summary>
+<summary><strong>p_fCfgJogSpeed_Slow</strong> : LREAL</summary>
 
 ```st
 PROPERTY p_fCfgJogSpeed_Slow : LREAL
@@ -81,7 +81,7 @@ PROPERTY p_fCfgJogSpeed_Slow : LREAL
 </details>
 
 <details>
-<summary><strong>p_fCfgVelocityWindowSize</strong></summary>
+<summary><strong>p_fCfgVelocityWindowSize</strong> : LREAL</summary>
 
 ```st
 PROPERTY p_fCfgVelocityWindowSize : LREAL
@@ -92,7 +92,7 @@ PROPERTY p_fCfgVelocityWindowSize : LREAL
 </details>
 
 <details>
-<summary><strong>p_rstCfgAlmInvalidVelocity</strong></summary>
+<summary><strong>p_rstCfgAlmInvalidVelocity</strong> : REFERENCE TO ST_AlarmHandler_Config</summary>
 
 ```st
 PROPERTY p_rstCfgAlmInvalidVelocity : REFERENCE TO ST_AlarmHandler_Config
@@ -103,7 +103,7 @@ PROPERTY p_rstCfgAlmInvalidVelocity : REFERENCE TO ST_AlarmHandler_Config
 </details>
 
 <details>
-<summary><strong>p_rstCfgAlmReverseNotAllowed</strong></summary>
+<summary><strong>p_rstCfgAlmReverseNotAllowed</strong> : REFERENCE TO ST_AlarmHandler_Config</summary>
 
 ```st
 PROPERTY p_rstCfgAlmReverseNotAllowed : REFERENCE TO ST_AlarmHandler_Config

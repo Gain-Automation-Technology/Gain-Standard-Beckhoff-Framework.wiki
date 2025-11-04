@@ -334,7 +334,7 @@ Disable functionality
 ## Properties
 
 <details>
-<summary><strong>p_bStaAxisPowerOn</strong></summary>
+<summary><strong>p_bStaAxisPowerOn</strong> : BOOL</summary>
 
 Get the status of the Axis. TRUE = enabled, FALSE = disabled.
 
@@ -347,7 +347,7 @@ PROPERTY p_bStaAxisPowerOn : BOOL
 </details>
 
 <details>
-<summary><strong>p_bStaInPos</strong></summary>
+<summary><strong>p_bStaInPos</strong> : BOOL</summary>
 
 Get the status of the position of the axis. TRUE = in position, FALSE = not in position.
 
@@ -360,7 +360,7 @@ PROPERTY p_bStaInPos : BOOL
 </details>
 
 <details>
-<summary><strong>p_bStaInPositionTolerance</strong></summary>
+<summary><strong>p_bStaInPositionTolerance</strong> : BOOL</summary>
 
 Get the status of the position of the axis with tolerance. TRUE = in position, FALSE = not in position.
 
@@ -373,7 +373,7 @@ PROPERTY p_bStaInPositionTolerance : BOOL
 </details>
 
 <details>
-<summary><strong>p_bStaInSynchronizedMotion</strong></summary>
+<summary><strong>p_bStaInSynchronizedMotion</strong> : BOOL</summary>
 
 Get the status of servo is synchronised and moves synchronously
 
@@ -386,7 +386,7 @@ PROPERTY p_bStaInSynchronizedMotion : BOOL
 </details>
 
 <details>
-<summary><strong>[p_eStaCoupleState](E_CM_Servo_CoupleState-%28DUT%29-GBL)</strong></summary>
+<summary><strong>p_eStaCoupleState</strong> : <a href="E_CM_Servo_CoupleState-%28DUT%29-GBL">E_CM_Servo_CoupleState</a></summary>
 
 Get couple state
 
@@ -399,7 +399,7 @@ PROPERTY p_eStaCoupleState : E_CM_Servo_CoupleState
 </details>
 
 <details>
-<summary><strong>p_fStaModuloSetPos</strong></summary>
+<summary><strong>p_fStaModuloSetPos</strong> : LREAL</summary>
 
 Get the commanded position modulo
 
@@ -412,7 +412,7 @@ PROPERTY p_fStaModuloSetPos : LREAL
 </details>
 
 <details>
-<summary><strong>p_fStaPosDiff</strong></summary>
+<summary><strong>p_fStaPosDiff</strong> : LREAL</summary>
 
 Get actual lag distance
 
@@ -425,7 +425,7 @@ PROPERTY p_fStaPosDiff : LREAL
 </details>
 
 <details>
-<summary><strong>p_fStaReqPosition</strong></summary>
+<summary><strong>p_fStaReqPosition</strong> : LREAL</summary>
 
 Requested position at the start of a command
 
@@ -438,7 +438,7 @@ PROPERTY p_fStaReqPosition : LREAL
 </details>
 
 <details>
-<summary><strong>p_fStaSetAcc</strong></summary>
+<summary><strong>p_fStaSetAcc</strong> : LREAL</summary>
 
 Get commanded Acceleration
 
@@ -451,7 +451,7 @@ PROPERTY p_fStaSetAcc : LREAL
 </details>
 
 <details>
-<summary><strong>p_fStaSetJerk</strong></summary>
+<summary><strong>p_fStaSetJerk</strong> : LREAL</summary>
 
 Get commanded position
 
@@ -464,7 +464,7 @@ PROPERTY p_fStaSetJerk : LREAL
 </details>
 
 <details>
-<summary><strong>p_fStaSetPos</strong></summary>
+<summary><strong>p_fStaSetPos</strong> : LREAL</summary>
 
 Get commanded position
 
@@ -477,7 +477,7 @@ PROPERTY p_fStaSetPos : LREAL
 </details>
 
 <details>
-<summary><strong>p_fStaSetVelo</strong></summary>
+<summary><strong>p_fStaSetVelo</strong> : LREAL</summary>
 
 Get the commanded speed
 
@@ -490,7 +490,7 @@ PROPERTY p_fStaSetVelo : LREAL
 </details>
 
 <details>
-<summary><strong>p_nModuloSetTurns</strong></summary>
+<summary><strong>p_nModuloSetTurns</strong> : DINT</summary>
 
 Get commanded turns modulo
 

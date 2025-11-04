@@ -62,7 +62,7 @@ Force on
 ## Properties
 
 <details>
-<summary><strong>p_fStaValueRaw</strong></summary>
+<summary><strong>p_fStaValueRaw</strong> : LREAL</summary>
 
 Raw value of analogue output
 
@@ -75,7 +75,7 @@ PROPERTY p_fStaValueRaw : LREAL
 </details>
 
 <details>
-<summary><strong>p_fValue</strong></summary>
+<summary><strong>p_fValue</strong> : LREAL</summary>
 
 Output data value in engineering units
 
@@ -88,7 +88,7 @@ PROPERTY p_fValue : LREAL
 </details>
 
 <details>
-<summary><strong>p_itfConfig</strong></summary>
+<summary><strong>p_itfConfig</strong> : ITF_AnalogOutput_Config</summary>
 
 Gets the interface to the configuration
 

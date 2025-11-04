@@ -34,7 +34,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>[p_ItfFbOff](ITF_DigitalInput-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_ItfFbOff</strong> : <a href="ITF_DigitalInput-%28ITF%29-GBL">ITF_DigitalInput</a></summary>
 
 Get/Set hardware interface
 
@@ -47,7 +47,7 @@ PROPERTY p_ItfFbOff : ITF_DigitalInput
 </details>
 
 <details>
-<summary><strong>[p_ItfFbOn](ITF_DigitalInput-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_ItfFbOn</strong> : <a href="ITF_DigitalInput-%28ITF%29-GBL">ITF_DigitalInput</a></summary>
 
 Get/Set hardware interface
 
@@ -60,7 +60,7 @@ PROPERTY p_ItfFbOn : ITF_DigitalInput
 </details>
 
 <details>
-<summary><strong>[p_itfVvOff](ITF_DigitalOutput-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfVvOff</strong> : <a href="ITF_DigitalOutput-%28ITF%29-GBL">ITF_DigitalOutput</a></summary>
 
 Get/Set hardware interface
 
@@ -73,7 +73,7 @@ PROPERTY p_itfVvOff : ITF_DigitalOutput
 </details>
 
 <details>
-<summary><strong>[p_itfVvOn](ITF_DigitalOutput-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfVvOn</strong> : <a href="ITF_DigitalOutput-%28ITF%29-GBL">ITF_DigitalOutput</a></summary>
 
 Get/Set hardware interface
 

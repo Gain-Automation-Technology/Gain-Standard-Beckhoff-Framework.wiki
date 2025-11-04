@@ -66,7 +66,7 @@ Release
 ## Properties
 
 <details>
-<summary><strong>p_bStaPosOff</strong></summary>
+<summary><strong>p_bStaPosOff</strong> : BOOL</summary>
 
 Get the status of the valve when in OFF position. Returns TRUE when valve in OFF position, return FALSE when valve is not in OFF Position
 
@@ -79,7 +79,7 @@ PROPERTY p_bStaPosOff : BOOL
 </details>
 
 <details>
-<summary><strong>p_bStaPosOn</strong></summary>
+<summary><strong>p_bStaPosOn</strong> : BOOL</summary>
 
 Get the status of the valve when in ON position. Returns TRUE when valve in ON position, return FALSE when valve is not in ON Position
 
@@ -92,7 +92,7 @@ PROPERTY p_bStaPosOn : BOOL
 </details>
 
 <details>
-<summary><strong>p_bStaPosReleased</strong></summary>
+<summary><strong>p_bStaPosReleased</strong> : BOOL</summary>
 
 Get the status of the valve when released. Returns TRUE when valve is released, return FALSE when valve is not released
 

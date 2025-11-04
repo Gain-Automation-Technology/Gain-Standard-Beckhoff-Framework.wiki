@@ -34,7 +34,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>[p_itfAlmNotRef](ITF_AlarmHandler-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfAlmNotRef</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GBL">ITF_AlarmHandler</a></summary>
 
 Get/Set alarm interface
 
@@ -47,7 +47,7 @@ PROPERTY p_itfAlmNotRef : ITF_AlarmHandler
 </details>
 
 <details>
-<summary><strong>[p_itfAlmRefRunning](ITF_AlarmHandler-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfAlmRefRunning</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GBL">ITF_AlarmHandler</a></summary>
 
 Get/Set alarm interface
 
@@ -60,7 +60,7 @@ PROPERTY p_itfAlmRefRunning : ITF_AlarmHandler
 </details>
 
 <details>
-<summary><strong>[p_itfAlmRefToLong](ITF_AlarmHandler-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfAlmRefToLong</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GBL">ITF_AlarmHandler</a></summary>
 
 Get/Set alarm interface
 
@@ -73,7 +73,7 @@ PROPERTY p_itfAlmRefToLong : ITF_AlarmHandler
 </details>
 
 <details>
-<summary><strong>[p_itfAlmServoDrive](ITF_AlarmHandler-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfAlmServoDrive</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GBL">ITF_AlarmHandler</a></summary>
 
 Get/Set alarm interface
 

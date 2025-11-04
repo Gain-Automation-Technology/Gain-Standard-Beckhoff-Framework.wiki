@@ -68,7 +68,7 @@ Set position
 ## Properties
 
 <details>
-<summary><strong>p_bStaInPosition</strong></summary>
+<summary><strong>p_bStaInPosition</strong> : BOOL</summary>
 
 Property that returns BOOLEAN whether the motor is in position or not
 
@@ -81,7 +81,7 @@ PROPERTY p_bStaInPosition : BOOL
 </details>
 
 <details>
-<summary><strong>p_fStaPosition</strong></summary>
+<summary><strong>p_fStaPosition</strong> : LREAL</summary>
 
 Property that returns LREAL with the position of the motor
 
@@ -94,7 +94,7 @@ PROPERTY p_fStaPosition : LREAL
 </details>
 
 <details>
-<summary><strong>[p_rstConfigAF](ST_CM_MotorDol_AF_Config-%28DUT%29-GBL)</strong></summary>
+<summary><strong>p_rstConfigAF</strong> : <a href="ST_CM_MotorDol_AF_Config-%28DUT%29-GBL">REFERENCE TO ST_CM_MotorDol_AF_Config</a></summary>
 
 Property that returns reference to the motors configuration (ST_CM_MotorDol_AF_Config)
 

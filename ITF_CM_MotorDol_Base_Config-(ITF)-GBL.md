@@ -34,7 +34,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_bCfgEnableReverse</strong></summary>
+<summary><strong>p_bCfgEnableReverse</strong> : BOOL</summary>
 
 Get/Set configuration
 
@@ -47,7 +47,7 @@ PROPERTY p_bCfgEnableReverse : BOOL
 </details>
 
 <details>
-<summary><strong>p_tmCfgOutputStartDelay</strong></summary>
+<summary><strong>p_tmCfgOutputStartDelay</strong> : TIME</summary>
 
 Get/Set configuration
 
@@ -60,7 +60,7 @@ PROPERTY p_tmCfgOutputStartDelay : TIME
 </details>
 
 <details>
-<summary><strong>p_tmCfgReversingDelay</strong></summary>
+<summary><strong>p_tmCfgReversingDelay</strong> : TIME</summary>
 
 Get/Set configuration
 
@@ -73,7 +73,7 @@ PROPERTY p_tmCfgReversingDelay : TIME
 </details>
 
 <details>
-<summary><strong>p_tmCfgStartDelay</strong></summary>
+<summary><strong>p_tmCfgStartDelay</strong> : TIME</summary>
 
 Get/Set configuration
 

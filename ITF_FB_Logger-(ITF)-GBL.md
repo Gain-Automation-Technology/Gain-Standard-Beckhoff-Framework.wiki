@@ -48,7 +48,7 @@ classDiagram
 ## Methods
 
 <details>
-<summary><strong>m_AddBoolParam</strong> → [ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GBL)</summary>
+<summary><strong>m_AddBoolParam</strong> → <a href="ITF_FB_Logger-%28ITF%29-GBL">ITF_FB_Logger</a></summary>
 
 Add bool param
 
@@ -64,7 +64,7 @@ Add bool param
 </details>
 
 <details>
-<summary><strong>m_AddIntParam</strong> → [ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GBL)</summary>
+<summary><strong>m_AddIntParam</strong> → <a href="ITF_FB_Logger-%28ITF%29-GBL">ITF_FB_Logger</a></summary>
 
 Add int param
 
@@ -95,7 +95,7 @@ Add logger
 </details>
 
 <details>
-<summary><strong>m_AddParam</strong> → [ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GBL)</summary>
+<summary><strong>m_AddParam</strong> → <a href="ITF_FB_Logger-%28ITF%29-GBL">ITF_FB_Logger</a></summary>
 
 Add param
 
@@ -111,7 +111,7 @@ Add param
 </details>
 
 <details>
-<summary><strong>m_AddRealParam</strong> → [ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GBL)</summary>
+<summary><strong>m_AddRealParam</strong> → <a href="ITF_FB_Logger-%28ITF%29-GBL">ITF_FB_Logger</a></summary>
 
 Add real param
 
@@ -127,7 +127,7 @@ Add real param
 </details>
 
 <details>
-<summary><strong>m_AddRealParamRound</strong> → [ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GBL)</summary>
+<summary><strong>m_AddRealParamRound</strong> → <a href="ITF_FB_Logger-%28ITF%29-GBL">ITF_FB_Logger</a></summary>
 
 Add real param round
 
@@ -144,7 +144,7 @@ Add real param round
 </details>
 
 <details>
-<summary><strong>m_AddStringParam</strong> → [ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GBL)</summary>
+<summary><strong>m_AddStringParam</strong> → <a href="ITF_FB_Logger-%28ITF%29-GBL">ITF_FB_Logger</a></summary>
 
 Add string param
 
@@ -160,7 +160,7 @@ Add string param
 </details>
 
 <details>
-<summary><strong>m_AddUIntParam</strong> → [ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GBL)</summary>
+<summary><strong>m_AddUIntParam</strong> → <a href="ITF_FB_Logger-%28ITF%29-GBL">ITF_FB_Logger</a></summary>
 
 Add u int param
 
@@ -176,7 +176,7 @@ Add u int param
 </details>
 
 <details>
-<summary><strong>m_AddWordParam</strong> → [ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GBL)</summary>
+<summary><strong>m_AddWordParam</strong> → <a href="ITF_FB_Logger-%28ITF%29-GBL">ITF_FB_Logger</a></summary>
 
 Add word param
 
@@ -264,7 +264,7 @@ Method to write the log string containing the header and possible parameters.
 </details>
 
 <details>
-<summary><strong>m_InitLog</strong> → [ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GBL)</summary>
+<summary><strong>m_InitLog</strong> → <a href="ITF_FB_Logger-%28ITF%29-GBL">ITF_FB_Logger</a></summary>
 
 Initialize log
 

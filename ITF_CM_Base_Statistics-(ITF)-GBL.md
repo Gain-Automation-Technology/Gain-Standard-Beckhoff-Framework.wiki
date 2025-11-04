@@ -42,7 +42,7 @@ Inc cnt faults
 ## Properties
 
 <details>
-<summary><strong>p_nCntFaults</strong></summary>
+<summary><strong>p_nCntFaults</strong> : ULINT</summary>
 
 Get/Set configuration
 

@@ -34,7 +34,7 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>[p_itfAlarms](ITF_CM_MotorDol_Alarms-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfAlarms</strong> : <a href="ITF_CM_MotorDol_Alarms-%28ITF%29-GBL">ITF_CM_MotorDol_Alarms</a></summary>
 
 Gets the interface to the alarms
 
@@ -47,7 +47,7 @@ PROPERTY p_itfAlarms : ITF_CM_MotorDol_Alarms
 </details>
 
 <details>
-<summary><strong>[p_itfConfig](ITF_CM_MotorDol_Config-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfConfig</strong> : <a href="ITF_CM_MotorDol_Config-%28ITF%29-GBL">ITF_CM_MotorDol_Config</a></summary>
 
 Gets the interface to the configuration
 
@@ -60,7 +60,7 @@ PROPERTY p_itfConfig : ITF_CM_MotorDol_Config
 </details>
 
 <details>
-<summary><strong>[p_itfHardware](ITF_CM_MotorDol_Hardware-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfHardware</strong> : <a href="ITF_CM_MotorDol_Hardware-%28ITF%29-GBL">ITF_CM_MotorDol_Hardware</a></summary>
 
 Gets the interface to the hardware
 
@@ -73,7 +73,7 @@ PROPERTY p_itfHardware : ITF_CM_MotorDol_Hardware
 </details>
 
 <details>
-<summary><strong>[p_itfStatistics](ITF_CM_MotorDol_Base_Statistics-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfStatistics</strong> : <a href="ITF_CM_MotorDol_Base_Statistics-%28ITF%29-GBL">ITF_CM_MotorDol_Base_Statistics</a></summary>
 
 Gets the interface to the Statistics
 

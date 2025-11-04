@@ -219,7 +219,7 @@ Set position bias
 ## Properties
 
 <details>
-<summary><strong>p_bAlwManualCtrl</strong></summary>
+<summary><strong>p_bAlwManualCtrl</strong> : BOOL</summary>
 
 Get i_bAlwManualCtrl
 
@@ -232,7 +232,7 @@ PROPERTY p_bAlwManualCtrl : BOOL
 </details>
 
 <details>
-<summary><strong>p_bStaHomed</strong></summary>
+<summary><strong>p_bStaHomed</strong> : BOOL</summary>
 
 Get the status of the axis reference. TRUE = Axis is referenced, FALSE = Axis is not referenced.
 
@@ -245,7 +245,7 @@ PROPERTY p_bStaHomed : BOOL
 </details>
 
 <details>
-<summary><strong>p_bStaReady</strong></summary>
+<summary><strong>p_bStaReady</strong> : BOOL</summary>
 
 Get status servo is ready to move
 
@@ -258,7 +258,7 @@ PROPERTY p_bStaReady : BOOL
 </details>
 
 <details>
-<summary><strong>p_fStaActAcc</strong></summary>
+<summary><strong>p_fStaActAcc</strong> : LREAL</summary>
 
 Get actual acceleration
 
@@ -271,7 +271,7 @@ PROPERTY p_fStaActAcc : LREAL
 </details>
 
 <details>
-<summary><strong>p_fStaActPos</strong></summary>
+<summary><strong>p_fStaActPos</strong> : LREAL</summary>
 
 Get actual position
 
@@ -284,7 +284,7 @@ PROPERTY p_fStaActPos : LREAL
 </details>
 
 <details>
-<summary><strong>p_fStaActSpeed</strong></summary>
+<summary><strong>p_fStaActSpeed</strong> : LREAL</summary>
 
 Get actual velocity
 
@@ -297,7 +297,7 @@ PROPERTY p_fStaActSpeed : LREAL
 </details>
 
 <details>
-<summary><strong>p_fStaActTorque</strong></summary>
+<summary><strong>p_fStaActTorque</strong> : LREAL</summary>
 
 Get fActualTorque
 
@@ -310,7 +310,7 @@ PROPERTY p_fStaActTorque : LREAL
 </details>
 
 <details>
-<summary><strong>p_fStaModuloActPos</strong></summary>
+<summary><strong>p_fStaModuloActPos</strong> : LREAL</summary>
 
 Get actual position modulo
 
@@ -323,7 +323,7 @@ PROPERTY p_fStaModuloActPos : LREAL
 </details>
 
 <details>
-<summary><strong>p_nStaModuloActTurns</strong></summary>
+<summary><strong>p_nStaModuloActTurns</strong> : DINT</summary>
 
 Get turns modulo
 
@@ -336,7 +336,7 @@ PROPERTY p_nStaModuloActTurns : DINT
 </details>
 
 <details>
-<summary><strong>p_nStaNCErrorCode</strong></summary>
+<summary><strong>p_nStaNCErrorCode</strong> : UDINT</summary>
 
 Get s_nNCError
 
@@ -349,7 +349,7 @@ PROPERTY p_nStaNCErrorCode : UDINT
 </details>
 
 <details>
-<summary><strong>p_pIQAxis</strong></summary>
+<summary><strong>p_pIQAxis</strong> : POINTER TO AXIS_REF</summary>
 
 ```st
 PROPERTY p_pIQAxis : POINTER TO AXIS_REF
@@ -360,7 +360,7 @@ PROPERTY p_pIQAxis : POINTER TO AXIS_REF
 </details>
 
 <details>
-<summary><strong>p_rstAxisParameterSet</strong></summary>
+<summary><strong>p_rstAxisParameterSet</strong> : REFERENCE TO ST_AxisParameterSet</summary>
 
 Get reference of s_stParameterSet
 
@@ -373,7 +373,7 @@ PROPERTY p_rstAxisParameterSet : REFERENCE TO ST_AxisParameterSet
 </details>
 
 <details>
-<summary><strong>p_rstAxisRef</strong></summary>
+<summary><strong>p_rstAxisRef</strong> : REFERENCE TO AXIS_REF</summary>
 
 Get reference of IQ_Axis
 
@@ -386,7 +386,7 @@ PROPERTY p_rstAxisRef : REFERENCE TO AXIS_REF
 </details>
 
 <details>
-<summary><strong>p_rstAxisStatus</strong></summary>
+<summary><strong>p_rstAxisStatus</strong> : REFERENCE TO ST_AxisStatus</summary>
 
 Get reference of IQ_Axis.Status
 
@@ -399,7 +399,7 @@ PROPERTY p_rstAxisStatus : REFERENCE TO ST_AxisStatus
 </details>
 
 <details>
-<summary><strong>p_stNcToPlc</strong></summary>
+<summary><strong>p_stNcToPlc</strong> : NCTOPLC_AXIS_REF</summary>
 
 Get values of NCTOPLC
 

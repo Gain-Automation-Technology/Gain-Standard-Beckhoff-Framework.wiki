@@ -57,7 +57,7 @@ Simulation
 ## Properties
 
 <details>
-<summary><strong>p_bStaValue</strong></summary>
+<summary><strong>p_bStaValue</strong> : BOOL</summary>
 
 Filtered value input (can be inverted)
 
@@ -70,7 +70,7 @@ PROPERTY p_bStaValue : BOOL
 </details>
 
 <details>
-<summary><strong>p_bStaValueOsf</strong></summary>
+<summary><strong>p_bStaValueOsf</strong> : BOOL</summary>
 
 Filtered value input (can be inverted) one shot falling edge value input
 
@@ -83,7 +83,7 @@ PROPERTY p_bStaValueOsf : BOOL
 </details>
 
 <details>
-<summary><strong>p_bStaValueOsr</strong></summary>
+<summary><strong>p_bStaValueOsr</strong> : BOOL</summary>
 
 Filtered value input (can be inverted) one shot rising edge value input
 
@@ -96,7 +96,7 @@ PROPERTY p_bStaValueOsr : BOOL
 </details>
 
 <details>
-<summary><strong>p_bStaValueRaw</strong></summary>
+<summary><strong>p_bStaValueRaw</strong> : BOOL</summary>
 
 Unfiltered value input (can be inverted)
 
@@ -109,7 +109,7 @@ PROPERTY p_bStaValueRaw : BOOL
 </details>
 
 <details>
-<summary><strong>p_bStaValueRawOsf</strong></summary>
+<summary><strong>p_bStaValueRawOsf</strong> : BOOL</summary>
 
 Unfiltered value input (can be inverted) one shot falling edge raw value input
 
@@ -122,7 +122,7 @@ PROPERTY p_bStaValueRawOsf : BOOL
 </details>
 
 <details>
-<summary><strong>p_bStaValueRawOsr</strong></summary>
+<summary><strong>p_bStaValueRawOsr</strong> : BOOL</summary>
 
 Unfiltered value input (can be inverted) one shot rising edge raw value input
 
@@ -135,7 +135,7 @@ PROPERTY p_bStaValueRawOsr : BOOL
 </details>
 
 <details>
-<summary><strong>[p_itfConfig](ITF_DigitalInput_Config-%28ITF%29-GBL)</strong></summary>
+<summary><strong>p_itfConfig</strong> : <a href="ITF_DigitalInput_Config-%28ITF%29-GBL">ITF_DigitalInput_Config</a></summary>
 
 Gets the interface to the configuration
 
