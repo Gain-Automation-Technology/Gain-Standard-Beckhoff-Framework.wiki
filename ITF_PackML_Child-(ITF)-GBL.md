@@ -39,8 +39,8 @@ Set child command
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_eReqMode` | `E_PackML_Mode` | INPUT |  |
-| `i_stCntrlCmdBits` | `ST_PackML_CntrlCmdBits` | INPUT |  |
+| `i_eReqMode` | [E_PackML_Mode](E_PackML_Mode-%28DUT%29-GBL) | INPUT |  |
+| `i_stCntrlCmdBits` | [ST_PackML_CntrlCmdBits](ST_PackML_CntrlCmdBits-%28DUT%29-GBL) | INPUT |  |
 | `i_bAlwStateChange` | `BOOL` | INPUT |  |
 
 #### Returns

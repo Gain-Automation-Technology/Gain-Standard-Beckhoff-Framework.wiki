@@ -39,7 +39,7 @@ Method to add HMI
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfHmi` | `ITF_Hmi_Base` | INPUT |  |
+| `i_itfHmi` | [ITF_Hmi_Base](ITF_Hmi_Base-%28ITF%29-GBL) | INPUT | Hmi interface |
 
 #### Returns
 **BOOL**

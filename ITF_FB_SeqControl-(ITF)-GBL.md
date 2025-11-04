@@ -41,7 +41,7 @@ classDiagram
 ## Methods
 
 <details>
-<summary><strong>[m_getResult](ITF_FB_SeqControl-%28ITF%29-GBL)</strong> → ITF_FB_SeqControl</summary>
+<summary><strong>m_getResult</strong> → [ITF_FB_SeqControl](ITF_FB_SeqControl-%28ITF%29-GBL)</summary>
 
 Update the sequencer and get an interface to the sequencer
 Call this method after te CASE structure
@@ -51,11 +51,11 @@ The interface can be uses as result of a procedure call
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sActSeqStep` | `STRING` | INPUT |  |
-| `i_bDisableLogger` | `BOOL` | INPUT |  |
+| `i_sActSeqStep` | `STRING` | INPUT | String value of requested step, only used for stephistory. Use {attribute 'to_string'} by ENUM of sequencesteps |
+| `i_bDisableLogger` | `BOOL` | INPUT | Disable logging to global logger |
 
 #### Returns
-**ITF_FB_SeqControl**
+**[ITF_FB_SeqControl](ITF_FB_SeqControl-%28ITF%29-GBL)**
 </details>
 
 <details>
@@ -81,8 +81,8 @@ Call this method after te CASE structure
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sActSeqStep` | `STRING` | INPUT |  |
-| `i_bDisableLogger` | `BOOL` | INPUT |  |
+| `i_sActSeqStep` | `STRING` | INPUT | String value of requested step, only used for stephistory. Use {attribute 'to_string'} by ENUM of sequencesteps |
+| `i_bDisableLogger` | `BOOL` | INPUT | Disable logging to global logger |
 
 </details>
 

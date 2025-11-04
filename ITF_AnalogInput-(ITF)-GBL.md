@@ -46,8 +46,8 @@ Simulation
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bSimulate` | `BOOL` | INPUT |  |
-| `i_fValue` | `LREAL` | INPUT |  |
+| `i_bSimulate` | `BOOL` | INPUT | Set in simulation mode |
+| `i_fValue` | `LREAL` | INPUT | Simulation value |
 
 #### Returns
 **BOOL**

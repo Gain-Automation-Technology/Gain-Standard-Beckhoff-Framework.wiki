@@ -58,12 +58,12 @@ Home
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bCmdExecute` | `BOOL` | INPUT |  |
-| `i_bForceReference` | `BOOL` | INPUT |  |
-| `i_eHomingMode` | `MC_HomingMode` | INPUT |  |
-| `i_eBufferMode` | `MC_BufferMode` | INPUT |  |
-| `i_fPosition` | `LREAL` | INPUT |  |
-| `i_stOptions` | `ST_HomingOptions` | INPUT |  |
+| `i_bCmdExecute` | `BOOL` | INPUT | Re-start sequencer, one cycle high |
+| `i_bForceReference` | `BOOL` | INPUT | Do allways a reference also when the axis is already referenced |
+| `i_eHomingMode` | `MC_HomingMode` | INPUT | Determines how the calibration is performed. |
+| `i_eBufferMode` | `MC_BufferMode` | INPUT | Buffer Mode, currently not implemented |
+| `i_fPosition` | `LREAL` | INPUT | New position |
+| `i_stOptions` | `ST_HomingOptions` | INPUT | Data structure containing additional, rarely used parameters. The input can normally remain open. |
 
 #### Returns
 **BOOL**

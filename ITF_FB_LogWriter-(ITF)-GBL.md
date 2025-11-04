@@ -57,7 +57,7 @@ Finish
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_eSeverity` | `E_LogSeverity` | INPUT |  |
+| `i_eSeverity` | [E_LogSeverity](E_LogSeverity-%28DUT%29-GBL) | INPUT |  |
 
 #### Returns
 **BOOL**

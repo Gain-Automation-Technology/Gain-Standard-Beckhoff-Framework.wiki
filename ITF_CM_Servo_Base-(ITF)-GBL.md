@@ -64,7 +64,7 @@ Emr stop
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bCmdExecute` | `BOOL` | INPUT |  |
+| `i_bCmdExecute` | `BOOL` | INPUT | Re-start sequencer, one cycle high |
 
 #### Returns
 **BOOL**
@@ -79,13 +79,13 @@ Gear in
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bCmdExecute` | `BOOL` | INPUT |  |
-| `i_fAcceleration` | `LREAL` | INPUT |  |
-| `i_fDeceleration` | `LREAL` | INPUT |  |
-| `i_fJerk` | `LREAL` | INPUT |  |
-| `i_fSlaveScale` | `LREAL` | INPUT |  |
-| `i_fMasterScale` | `LREAL` | INPUT |  |
-| `i_itfMaster` | `ITF_CM_Encoder_Base` | INPUT |  |
+| `i_bCmdExecute` | `BOOL` | INPUT | Re-start sequencer, one cycle high |
+| `i_fAcceleration` | `LREAL` | INPUT | New acceleration |
+| `i_fDeceleration` | `LREAL` | INPUT | New deceleration |
+| `i_fJerk` | `LREAL` | INPUT | New Jerk |
+| `i_fSlaveScale` | `LREAL` | INPUT | Scale slave axis |
+| `i_fMasterScale` | `LREAL` | INPUT | Scale master axis |
+| `i_itfMaster` | [ITF_CM_Encoder_Base](ITF_CM_Encoder_Base-%28ITF%29-GBL) | INPUT | Interface ITF_CM_Encoder |
 
 #### Returns
 **BOOL**
@@ -100,12 +100,12 @@ Gear in dyn
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bCmdExecute` | `BOOL` | INPUT |  |
-| `i_fAcceleration` | `LREAL` | INPUT |  |
-| `i_fDeceleration` | `LREAL` | INPUT |  |
-| `i_fJerk` | `LREAL` | INPUT |  |
-| `i_fGearRatio` | `LREAL` | INPUT |  |
-| `i_itfMaster` | `ITF_CM_Encoder_Base` | INPUT |  |
+| `i_bCmdExecute` | `BOOL` | INPUT | Re-start sequencer, one cycle high |
+| `i_fAcceleration` | `LREAL` | INPUT | New acceleration |
+| `i_fDeceleration` | `LREAL` | INPUT | New deceleration |
+| `i_fJerk` | `LREAL` | INPUT | New Jerk |
+| `i_fGearRatio` | `LREAL` | INPUT | Gear ratio action GearInDyn |
+| `i_itfMaster` | [ITF_CM_Encoder_Base](ITF_CM_Encoder_Base-%28ITF%29-GBL) | INPUT | Interface ITF_CM_Encoder |
 
 #### Returns
 **BOOL**
@@ -120,7 +120,7 @@ Gear in dyn gear ratio
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_fGearRatio` | `LREAL` | INPUT |  |
+| `i_fGearRatio` | `LREAL` | INPUT | New gear ratio |
 
 #### Returns
 **BOOL**
@@ -135,18 +135,18 @@ Gear in multi master
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bCmdExecute` | `BOOL` | INPUT |  |
-| `i_fAcceleration` | `LREAL` | INPUT |  |
-| `i_fDeceleration` | `LREAL` | INPUT |  |
-| `i_fJerk` | `LREAL` | INPUT |  |
-| `i_fGearRatio1` | `LREAL` | INPUT |  |
-| `i_fGearRatio2` | `LREAL` | INPUT |  |
-| `i_fGearRatio3` | `LREAL` | INPUT |  |
-| `i_fGearRatio4` | `LREAL` | INPUT |  |
-| `i_itfMaster1` | `ITF_CM_Encoder_Base` | INPUT |  |
-| `i_itfMaster2` | `ITF_CM_Encoder_Base` | INPUT |  |
-| `i_itfMaster3` | `ITF_CM_Encoder_Base` | INPUT |  |
-| `i_itfMaster4` | `ITF_CM_Encoder_Base` | INPUT |  |
+| `i_bCmdExecute` | `BOOL` | INPUT | Re-start sequencer, one cycle high |
+| `i_fAcceleration` | `LREAL` | INPUT | New acceleration |
+| `i_fDeceleration` | `LREAL` | INPUT | New deceleration |
+| `i_fJerk` | `LREAL` | INPUT | New Jerk |
+| `i_fGearRatio1` | `LREAL` | INPUT | Gearing ratio master 1 |
+| `i_fGearRatio2` | `LREAL` | INPUT | Gearing ratio master 2 |
+| `i_fGearRatio3` | `LREAL` | INPUT | Gearing ratio master 3 |
+| `i_fGearRatio4` | `LREAL` | INPUT | Gearing ratio master 4 |
+| `i_itfMaster1` | [ITF_CM_Encoder_Base](ITF_CM_Encoder_Base-%28ITF%29-GBL) | INPUT | Interface ITF_CM_Encoder 1 |
+| `i_itfMaster2` | [ITF_CM_Encoder_Base](ITF_CM_Encoder_Base-%28ITF%29-GBL) | INPUT | Interface ITF_CM_Encoder 2 |
+| `i_itfMaster3` | [ITF_CM_Encoder_Base](ITF_CM_Encoder_Base-%28ITF%29-GBL) | INPUT | Interface ITF_CM_Encoder 3 |
+| `i_itfMaster4` | [ITF_CM_Encoder_Base](ITF_CM_Encoder_Base-%28ITF%29-GBL) | INPUT | Interface ITF_CM_Encoder 4 |
 
 #### Returns
 **BOOL**
@@ -161,7 +161,7 @@ Gear out
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bCmdExecute` | `BOOL` | INPUT |  |
+| `i_bCmdExecute` | `BOOL` | INPUT | Re-start sequencer, one cycle high |
 
 #### Returns
 **BOOL**
@@ -176,10 +176,10 @@ Halt
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bCmdExecute` | `BOOL` | INPUT |  |
-| `i_fDeceleration` | `LREAL` | INPUT |  |
-| `i_fJerk` | `LREAL` | INPUT |  |
-| `i_eBufferMode` | `MC_BufferMode` | INPUT |  |
+| `i_bCmdExecute` | `BOOL` | INPUT | Re-start sequencer, one cycle high |
+| `i_fDeceleration` | `LREAL` | INPUT | New deceleration |
+| `i_fJerk` | `LREAL` | INPUT | New Jerk |
+| `i_eBufferMode` | `MC_BufferMode` | INPUT | Buffer Mode |
 
 #### Returns
 **BOOL**
@@ -194,12 +194,12 @@ Home
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bCmdExecute` | `BOOL` | INPUT |  |
-| `i_bForceReference` | `BOOL` | INPUT |  |
-| `i_eHomingMode` | `MC_HomingMOde` | INPUT |  |
-| `i_eBufferMode` | `MC_BufferMode` | INPUT |  |
-| `i_fPosition` | `LREAL` | INPUT |  |
-| `i_stOptions` | `ST_HomingOptions` | INPUT |  |
+| `i_bCmdExecute` | `BOOL` | INPUT | Re-start sequencer, one cycle high |
+| `i_bForceReference` | `BOOL` | INPUT | Do allways a reference also when the axis is already referenced |
+| `i_eHomingMode` | `MC_HomingMOde` | INPUT | Determines how the calibration is performed. |
+| `i_eBufferMode` | `MC_BufferMode` | INPUT | Buffer Mode, currently not implemented |
+| `i_fPosition` | `LREAL` | INPUT | New position |
+| `i_stOptions` | `ST_HomingOptions` | INPUT | Data structure containing additional, rarely used parameters. The input can normally remain open. |
 
 #### Returns
 **BOOL**
@@ -214,14 +214,14 @@ Move absolute
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bCmdExecute` | `BOOL` | INPUT |  |
-| `i_fAcceleration` | `LREAL` | INPUT |  |
-| `i_fDeceleration` | `LREAL` | INPUT |  |
-| `i_fJerk` | `LREAL` | INPUT |  |
-| `i_fSpeed` | `LREAL` | INPUT |  |
-| `i_fPosition` | `LREAL` | INPUT |  |
-| `i_eBufferMode` | `MC_BufferMode` | INPUT |  |
-| `i_sLogHint` | `STRING` | INPUT |  |
+| `i_bCmdExecute` | `BOOL` | INPUT | Re-start sequencer, one cycle high |
+| `i_fAcceleration` | `LREAL` | INPUT | New acceleration |
+| `i_fDeceleration` | `LREAL` | INPUT | New deceleration |
+| `i_fJerk` | `LREAL` | INPUT | New Jerk |
+| `i_fSpeed` | `LREAL` | INPUT | New Speed |
+| `i_fPosition` | `LREAL` | INPUT | New end position |
+| `i_eBufferMode` | `MC_BufferMode` | INPUT | Buffer Mode |
+| `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 
 #### Returns
 **BOOL**
@@ -236,14 +236,14 @@ Move relative
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bCmdExecute` | `BOOL` | INPUT |  |
-| `i_fAcceleration` | `LREAL` | INPUT |  |
-| `i_fDeceleration` | `LREAL` | INPUT |  |
-| `i_fJerk` | `LREAL` | INPUT |  |
-| `i_fSpeed` | `LREAL` | INPUT |  |
-| `i_fPosition` | `LREAL` | INPUT |  |
-| `i_eBufferMode` | `MC_BufferMode` | INPUT |  |
-| `i_sLogHint` | `STRING` | INPUT |  |
+| `i_bCmdExecute` | `BOOL` | INPUT | Re-start sequencer, one cycle high |
+| `i_fAcceleration` | `LREAL` | INPUT | New acceleration |
+| `i_fDeceleration` | `LREAL` | INPUT | New deceleration |
+| `i_fJerk` | `LREAL` | INPUT | New Jerk |
+| `i_fSpeed` | `LREAL` | INPUT | New Speed |
+| `i_fPosition` | `LREAL` | INPUT | New end position |
+| `i_eBufferMode` | `MC_BufferMode` | INPUT | Buffer Mode |
+| `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 
 #### Returns
 **BOOL**
@@ -258,17 +258,17 @@ Move super imposed
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bCmdExecute` | `BOOL` | INPUT |  |
-| `i_eMode` | `E_SuperpositionMode` | INPUT |  |
-| `i_fAcceleration` | `LREAL` | INPUT |  |
-| `i_fDeceleration` | `LREAL` | INPUT |  |
-| `i_fJerk` | `LREAL` | INPUT |  |
-| `i_fVelocityDiff` | `LREAL` | INPUT |  |
-| `i_fVelocityProcess` | `LREAL` | INPUT |  |
-| `i_fDistance` | `LREAL` | INPUT |  |
-| `i_fLength` | `LREAL` | INPUT |  |
-| `i_eAbortOption` | `E_SuperpositionAbortOption` | INPUT |  |
-| `i_sLogHint` | `STRING` | INPUT |  |
+| `i_bCmdExecute` | `BOOL` | INPUT | Re-start sequencer, one cycle high |
+| `i_eMode` | `E_SuperpositionMode` | INPUT | Super position mode |
+| `i_fAcceleration` | `LREAL` | INPUT | Acceleration |
+| `i_fDeceleration` | `LREAL` | INPUT | Deceleration |
+| `i_fJerk` | `LREAL` | INPUT | Jerk |
+| `i_fVelocityDiff` | `LREAL` | INPUT | Maximum velocity difference to the current velocity (basic velocity) of the axis (>0) |
+| `i_fVelocityProcess` | `LREAL` | INPUT | Mean process speed in the axis (>0).If the basic velocity during superposition is constant, the set axis velocity can be specified |
+| `i_fDistance` | `LREAL` | INPUT | Relative distance to catch up, may be positive and negative |
+| `i_fLength` | `LREAL` | INPUT | Distance over which the superimposed movement is available. |
+| `i_eAbortOption` | `E_SuperpositionAbortOption` | INPUT | Superposition abort option |
+| `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 
 #### Returns
 **BOOL**
@@ -283,14 +283,14 @@ Move velocity
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bCmdExecute` | `BOOL` | INPUT |  |
-| `i_fAcceleration` | `LREAL` | INPUT |  |
-| `i_fDeceleration` | `LREAL` | INPUT |  |
-| `i_fJerk` | `LREAL` | INPUT |  |
-| `i_fSpeed` | `LREAL` | INPUT |  |
-| `i_eDirection` | `MC_Direction` | INPUT |  |
-| `i_eBufferMode` | `MC_BufferMode` | INPUT |  |
-| `i_sLogHint` | `STRING` | INPUT |  |
+| `i_bCmdExecute` | `BOOL` | INPUT | Re-start sequencer, one cycle high |
+| `i_fAcceleration` | `LREAL` | INPUT | New acceleration |
+| `i_fDeceleration` | `LREAL` | INPUT | New deceleration |
+| `i_fJerk` | `LREAL` | INPUT | New Jerk |
+| `i_fSpeed` | `LREAL` | INPUT | New Speed |
+| `i_eDirection` | `MC_Direction` | INPUT | Direction |
+| `i_eBufferMode` | `MC_BufferMode` | INPUT | Buffer Mode |
+| `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 
 #### Returns
 **BOOL**
@@ -323,9 +323,9 @@ Disable functionality
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bCmdExecute` | `BOOL` | INPUT |  |
-| `i_fDeceleration` | `LREAL` | INPUT |  |
-| `i_fJerk` | `LREAL` | INPUT |  |
+| `i_bCmdExecute` | `BOOL` | INPUT | Re-start sequencer, one cycle high |
+| `i_fDeceleration` | `LREAL` | INPUT | New deceleration |
+| `i_fJerk` | `LREAL` | INPUT | New Jerk |
 
 #### Returns
 **BOOL**

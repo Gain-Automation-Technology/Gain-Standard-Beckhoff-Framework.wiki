@@ -48,7 +48,7 @@ classDiagram
 ## Methods
 
 <details>
-<summary><strong>[m_AddBoolParam](ITF_FB_Logger-%28ITF%29-GBL)</strong> → ITF_FB_Logger</summary>
+<summary><strong>m_AddBoolParam</strong> → [ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GBL)</summary>
 
 Add bool param
 
@@ -60,11 +60,11 @@ Add bool param
 | `i_bValue` | `BOOL` | INPUT |  |
 
 #### Returns
-**ITF_FB_Logger**
+**[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GBL)**
 </details>
 
 <details>
-<summary><strong>[m_AddIntParam](ITF_FB_Logger-%28ITF%29-GBL)</strong> → ITF_FB_Logger</summary>
+<summary><strong>m_AddIntParam</strong> → [ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GBL)</summary>
 
 Add int param
 
@@ -76,7 +76,7 @@ Add int param
 | `i_nValue` | `LINT` | INPUT |  |
 
 #### Returns
-**ITF_FB_Logger**
+**[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GBL)**
 </details>
 
 <details>
@@ -88,14 +88,14 @@ Add logger
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfLogger` | `ITF_FB_LogWriter` | INPUT |  |
+| `i_itfLogger` | [ITF_FB_LogWriter](ITF_FB_LogWriter-%28ITF%29-GBL) | INPUT |  |
 
 #### Returns
 **BOOL**
 </details>
 
 <details>
-<summary><strong>[m_AddParam](ITF_FB_Logger-%28ITF%29-GBL)</strong> → ITF_FB_Logger</summary>
+<summary><strong>m_AddParam</strong> → [ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GBL)</summary>
 
 Add param
 
@@ -107,11 +107,11 @@ Add param
 | `i_Value` | `ANY` | INPUT |  |
 
 #### Returns
-**ITF_FB_Logger**
+**[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GBL)**
 </details>
 
 <details>
-<summary><strong>[m_AddRealParam](ITF_FB_Logger-%28ITF%29-GBL)</strong> → ITF_FB_Logger</summary>
+<summary><strong>m_AddRealParam</strong> → [ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GBL)</summary>
 
 Add real param
 
@@ -123,11 +123,11 @@ Add real param
 | `i_fValue` | `LREAL` | INPUT |  |
 
 #### Returns
-**ITF_FB_Logger**
+**[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GBL)**
 </details>
 
 <details>
-<summary><strong>[m_AddRealParamRound](ITF_FB_Logger-%28ITF%29-GBL)</strong> → ITF_FB_Logger</summary>
+<summary><strong>m_AddRealParamRound</strong> → [ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GBL)</summary>
 
 Add real param round
 
@@ -140,11 +140,11 @@ Add real param round
 | `i_nNumerOfDecimals` | `INT` | INPUT |  |
 
 #### Returns
-**ITF_FB_Logger**
+**[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GBL)**
 </details>
 
 <details>
-<summary><strong>[m_AddStringParam](ITF_FB_Logger-%28ITF%29-GBL)</strong> → ITF_FB_Logger</summary>
+<summary><strong>m_AddStringParam</strong> → [ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GBL)</summary>
 
 Add string param
 
@@ -156,11 +156,11 @@ Add string param
 | `i_sValue` | `T_MaxString` | INPUT |  |
 
 #### Returns
-**ITF_FB_Logger**
+**[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GBL)**
 </details>
 
 <details>
-<summary><strong>[m_AddUIntParam](ITF_FB_Logger-%28ITF%29-GBL)</strong> → ITF_FB_Logger</summary>
+<summary><strong>m_AddUIntParam</strong> → [ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GBL)</summary>
 
 Add u int param
 
@@ -172,11 +172,11 @@ Add u int param
 | `i_nValue` | `ULINT` | INPUT |  |
 
 #### Returns
-**ITF_FB_Logger**
+**[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GBL)**
 </details>
 
 <details>
-<summary><strong>[m_AddWordParam](ITF_FB_Logger-%28ITF%29-GBL)</strong> → ITF_FB_Logger</summary>
+<summary><strong>m_AddWordParam</strong> → [ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GBL)</summary>
 
 Add word param
 
@@ -188,7 +188,7 @@ Add word param
 | `i_nValue` | `LWORD` | INPUT |  |
 
 #### Returns
-**ITF_FB_Logger**
+**[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GBL)**
 </details>
 
 <details>
@@ -200,7 +200,7 @@ Direct
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_eSeverity` | `E_LogSeverity` | INPUT |  |
+| `i_eSeverity` | [E_LogSeverity](E_LogSeverity-%28DUT%29-GBL) | INPUT |  |
 | `i_sPosition` | `T_MaxString` | INPUT |  |
 | `i_sPouName` | `T_MaxString` | INPUT |  |
 | `i_sInstance` | `T_MaxString` | INPUT |  |
@@ -217,7 +217,7 @@ Finish
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_eSeverity` | `E_LogSeverity` | INPUT |  |
+| `i_eSeverity` | [E_LogSeverity](E_LogSeverity-%28DUT%29-GBL) | INPUT |  |
 
 </details>
 
@@ -264,7 +264,7 @@ Method to write the log string containing the header and possible parameters.
 </details>
 
 <details>
-<summary><strong>[m_InitLog](ITF_FB_Logger-%28ITF%29-GBL)</strong> → ITF_FB_Logger</summary>
+<summary><strong>m_InitLog</strong> → [ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GBL)</summary>
 
 Initialize log
 
@@ -278,6 +278,6 @@ Initialize log
 | `i_sDescription` | `T_MaxString` | INPUT |  |
 
 #### Returns
-**ITF_FB_Logger**
+**[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GBL)**
 </details>
 

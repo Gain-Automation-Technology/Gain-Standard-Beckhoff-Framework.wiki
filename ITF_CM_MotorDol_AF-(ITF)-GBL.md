@@ -59,7 +59,7 @@ Set position
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_fActPosition` | `LREAL` | INPUT |  |
+| `i_fActPosition` | `LREAL` | INPUT | Wanted actual position |
 
 #### Returns
 **BOOL**

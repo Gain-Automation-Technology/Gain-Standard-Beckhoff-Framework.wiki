@@ -42,7 +42,7 @@ Add PackML child to list at PackML parent
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfChild` | `ITF_PackML_Child` | INPUT |  |
+| `i_itfChild` | [ITF_PackML_Child](ITF_PackML_Child-%28ITF%29-GBL) | INPUT |  |
 
 #### Returns
 **BOOL**

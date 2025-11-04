@@ -60,7 +60,7 @@ Add AddOn (I_CM_ServoAddOn)
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfAddOn` | `ITF_CM_ServoAddOn` | INPUT |  |
+| `i_itfAddOn` | [ITF_CM_ServoAddOn](ITF_CM_ServoAddOn-%28ITF%29-GBL) | INPUT | Interface I_CM_ServoAddOn |
 
 </details>
 
@@ -88,10 +88,10 @@ Reads the parameter indicated by the parameter number
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bCmdExecute` | `BOOL` | INPUT |  |
-| `i_nParameterNumber` | `INT` | INPUT |  |
-| `q_fValue` | `LREAL` | OUTPUT |  |
-| `q_bError` | `BOOL` | OUTPUT |  |
+| `i_bCmdExecute` | `BOOL` | INPUT | Re-start sequencer, one cycle high |
+| `i_nParameterNumber` | `INT` | INPUT | Parameter number to read |
+| `q_fValue` | `LREAL` | OUTPUT | Readed parameter value |
+| `q_bError` | `BOOL` | OUTPUT | Reading error |
 
 #### Returns
 **BOOL**
@@ -106,10 +106,10 @@ Writes the value given as input to the BOOL-parameter indicated by the parameter
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bCmdExecute` | `BOOL` | INPUT |  |
-| `i_nParameterNumber` | `INT` | INPUT |  |
-| `i_bParaBoolValue` | `BOOL` | INPUT |  |
-| `q_bError` | `BOOL` | OUTPUT |  |
+| `i_bCmdExecute` | `BOOL` | INPUT | Re-start sequencer, one cycle high |
+| `i_nParameterNumber` | `INT` | INPUT | Parameter number to write |
+| `i_bParaBoolValue` | `BOOL` | INPUT | Value to write |
+| `q_bError` | `BOOL` | OUTPUT | Writing error |
 
 #### Returns
 **BOOL**
@@ -124,10 +124,10 @@ Writes the value given as input to the parameter indicated by the parameter numb
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bCmdExecute` | `BOOL` | INPUT |  |
-| `i_nParameterNumber` | `INT` | INPUT |  |
-| `i_nParaLRealValue` | `LREAL` | INPUT |  |
-| `q_bError` | `BOOL` | OUTPUT |  |
+| `i_bCmdExecute` | `BOOL` | INPUT | Re-start sequencer, one cycle high |
+| `i_nParameterNumber` | `INT` | INPUT | Parameter number to write |
+| `i_nParaLRealValue` | `LREAL` | INPUT | Value to write |
+| `q_bError` | `BOOL` | OUTPUT | Writing error |
 
 #### Returns
 **BOOL**
@@ -142,7 +142,7 @@ Reset the reference
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bCmdExecute` | `BOOL` | INPUT |  |
+| `i_bCmdExecute` | `BOOL` | INPUT | Re-start sequencer, one cycle high |
 
 #### Returns
 **BOOL**
@@ -157,7 +157,7 @@ Set the reference
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bCmdExecute` | `BOOL` | INPUT |  |
+| `i_bCmdExecute` | `BOOL` | INPUT | Re-start sequencer, one cycle high |
 
 #### Returns
 **BOOL**
@@ -172,9 +172,9 @@ Set the actual Position with i_fPosition
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bCmdExecute` | `BOOL` | INPUT |  |
-| `i_fPosition` | `LREAL` | INPUT |  |
-| `i_bMode` | `BOOL` | INPUT |  |
+| `i_bCmdExecute` | `BOOL` | INPUT | Re-start sequencer, one cycle high |
+| `i_fPosition` | `LREAL` | INPUT | New actual position |
+| `i_bMode` | `BOOL` | INPUT | Relative =True, Absolute = False(Default) |
 
 #### Returns
 **BOOL**
@@ -189,7 +189,7 @@ Set Servo Command Error wit i_sValue as Error value
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sValue` | `STRING` | INPUT |  |
+| `i_sValue` | `STRING` | INPUT | Error value |
 
 </details>
 
@@ -209,8 +209,8 @@ Set position bias
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bCmdExecute` | `BOOL` | INPUT |  |
-| `i_bForceReference` | `BOOL` | INPUT |  |
+| `i_bCmdExecute` | `BOOL` | INPUT | Re-start sequencer, one cycle high |
+| `i_bForceReference` | `BOOL` | INPUT | Do allways a reference also when the axis is already referenced |
 
 #### Returns
 **BOOL**

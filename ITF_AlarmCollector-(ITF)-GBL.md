@@ -49,7 +49,7 @@ Method to assign a child alarm collector to the list of child alarm collectors a
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfAlarmCollector` | `ITF_AlarmCollector` | INPUT |  |
+| `i_itfAlarmCollector` | [ITF_AlarmCollector](ITF_AlarmCollector-%28ITF%29-GBL) | INPUT |  |
 
 #### Returns
 **BOOL**
@@ -64,7 +64,7 @@ Method to assign an alarm handler to the list of alarm handlers at the alarm col
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfAlarmHandler` | `ITF_AlarmHandler` | INPUT |  |
+| `i_itfAlarmHandler` | [ITF_AlarmHandler](ITF_AlarmHandler-%28ITF%29-GBL) | INPUT | Hmi interface |
 
 #### Returns
 **BOOL**
@@ -86,9 +86,9 @@ Get all alarms with a higher or same severity level as i_eMinSeverity
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_eMinSeverity` | `E_Alarm_Severity` | INPUT |  |
-| `i_eMaxSeverity` | `E_Alarm_Severity` | INPUT |  |
-| `q_aitfAlarms` | `ARRAY[1..Param_Alarms.c_nMaxNrOfListEntries] OF ITF_AlarmHandler` | OUTPUT |  |
+| `i_eMinSeverity` | [E_Alarm_Severity](E_Alarm_Severity-%28DUT%29-GBL) | INPUT | Minimum serverity level of alarm to add to list |
+| `i_eMaxSeverity` | [E_Alarm_Severity](E_Alarm_Severity-%28DUT%29-GBL) | INPUT | Minimum serverity level of alarm to add to list |
+| `q_aitfAlarms` | [ARRAY[1..Param_Alarms.c_nMaxNrOfListEntries] OF ITF_AlarmHandler](ITF_AlarmHandler-%28ITF%29-GBL) | OUTPUT | Result |
 
 #### Returns
 **UINT**

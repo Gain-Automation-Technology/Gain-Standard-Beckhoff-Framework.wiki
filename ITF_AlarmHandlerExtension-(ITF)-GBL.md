@@ -49,7 +49,7 @@ Methode to set the alarm with optional message texts, with adjustable delay time
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sMessage` | `STRING(Param_Alarms.c_nMaxMessageLength)` | INPUT |  |
+| `i_sMessage` | `STRING(Param_Alarms.c_nMaxMessageLength)` | INPUT | Aditional alarm variable/text |
 
 </details>
 

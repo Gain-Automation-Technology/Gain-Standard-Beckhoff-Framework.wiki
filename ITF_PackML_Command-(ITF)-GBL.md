@@ -85,7 +85,7 @@ Req mode
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_eReqMode` | `E_PackML_Mode` | INPUT |  |
+| `i_eReqMode` | [E_PackML_Mode](E_PackML_Mode-%28DUT%29-GBL) | INPUT |  |
 
 #### Returns
 **BOOL**

@@ -53,7 +53,7 @@ Add extension
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_ItfExtension` | `ITF_AlarmHandlerExtension` | INPUT |  |
+| `i_ItfExtension` | [ITF_AlarmHandlerExtension](ITF_AlarmHandlerExtension-%28ITF%29-GBL) | INPUT |  |
 
 #### Returns
 **BOOL**
@@ -75,7 +75,7 @@ Methode to set the alarm with optional message texts, with adjustable delay time
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sMessage` | `STRING(Param_Alarms.c_nMaxMessageLength)` | INPUT |  |
+| `i_sMessage` | `STRING(Param_Alarms.c_nMaxMessageLength)` | INPUT | Aditional alarm variable/text |
 
 </details>
 
@@ -88,8 +88,8 @@ Set value
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bCmdRaise` | `BOOL` | INPUT |  |
-| `i_sMessage` | `STRING(Param_Alarms.c_nMaxMessageLength)` | INPUT |  |
+| `i_bCmdRaise` | `BOOL` | INPUT | True: Raise message after delay time |
+| `i_sMessage` | `STRING(Param_Alarms.c_nMaxMessageLength)` | INPUT | Aditional alarm variable/text |
 
 </details>
 
