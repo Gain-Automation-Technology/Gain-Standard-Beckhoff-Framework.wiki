@@ -1,6 +1,6 @@
 
 <div style="margin-bottom: 12px;">
-	<a href="../" style="text-decoration:none;">⬅️ Back to GBL_HMI Library</a>
+	<a href="GBL_HMI-library" style="text-decoration:none;">⬅️ Back to GBL_HMI Library</a>
 </div>
 
 # 4 Control Modules-GBL HMI / HMI CM Motor Dol AF-GBL HMI (GBL_HMI)

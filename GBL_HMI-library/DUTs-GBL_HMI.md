@@ -1,6 +1,6 @@
 
 <div style="margin-bottom: 12px;">
-	<a href="../" style="text-decoration:none;">⬅️ Back to GBL_HMI Library</a>
+	<a href="GBL_HMI-library" style="text-decoration:none;">⬅️ Back to GBL_HMI Library</a>
 </div>
 
 # DUTs (GBL_HMI)
