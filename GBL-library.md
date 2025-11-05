@@ -42,6 +42,15 @@ The following libraries depend on this library:
 
 ---
 
+## 📁 Major Categories
+
+### Primary Library Sections
+- [📁 1. Management Layer](POUs-1_Management_Layer-GBL)
+- [📁 2. Units](POUs-2_Units-GBL)
+- [📁 3. Equipment Modules](POUs-3_Equipment_Modules-GBL)
+- [📁 4. Control Modules](POUs-4_Control_Modules-GBL)
+- [📁 5. Auxiliary](POUs-5_Auxiliary-GBL)
+
 
 ---
 
@@ -286,17 +295,6 @@ _No other Data Types found._
 - [GVL_Network](GVL_Network-(GVL)-GBL)
 - [GVL_TcpIpResponder](GVL_TcpIpResponder-(GVL)-GBL)
 - [GVL_TwinCatChecks](GVL_TwinCatChecks-(GVL)-GBL)
-- [Param_Alarms](Param_Alarms-(GVL)-GBL)
-- [Param_Machine](Param_Machine-(GVL)-GBL)
-- [Param_PackML](Param_PackML-(GVL)-GBL)
-- [Param_SequenceControl](Param_SequenceControl-(GVL)-GBL)
-- [Param_System](Param_System-(GVL)-GBL)
-
-
----
-
-## ⚙️ Parameter Lists
-
 - [Param_Alarms](Param_Alarms-(GVL)-GBL)
 - [Param_Machine](Param_Machine-(GVL)-GBL)
 - [Param_PackML](Param_PackML-(GVL)-GBL)

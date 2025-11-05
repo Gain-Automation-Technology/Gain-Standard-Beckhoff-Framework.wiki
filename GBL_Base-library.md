@@ -30,6 +30,11 @@ The following libraries depend on this library:
 
 ---
 
+## 📁 Major Categories
+
+### Primary Library Sections
+- [📁 1. Management Layer](POUs-1_Management_Layer-GBL_Base)
+
 
 ---
 
@@ -74,9 +79,6 @@ _No other Data Types found._
 - [GVL_Constants](GVL_Constants-(GVL)-GBL_Base)
 - [GVL_GBL_License](GVL_GBL_License-(GVL)-GBL_Base)
 - [GVL_License](GVL_License-(GVL)-GBL_Base)
-
-
----
 
 
 ---

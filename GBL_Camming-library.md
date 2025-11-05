@@ -30,6 +30,12 @@ _No libraries depend on this library._
 
 ---
 
+## 📁 Major Categories
+
+### Primary Library Sections
+- [📁 4. Control Modules](POUs-4_Control_Modules-GBL_Camming)
+- [📁 5. Auxiliary](POUs-5_Auxiliary-GBL_Camming)
+
 
 ---
 
@@ -65,9 +71,6 @@ _No Unions found._
 
 ### Other Data Types
 _No other Data Types found._
-
-
----
 
 
 ---

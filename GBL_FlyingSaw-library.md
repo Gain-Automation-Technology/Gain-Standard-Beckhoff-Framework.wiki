@@ -29,6 +29,11 @@ _No libraries depend on this library._
 
 ---
 
+## 📁 Major Categories
+
+### Primary Library Sections
+- [📁 4. Control Modules](POUs-4_Control_Modules-GBL_FlyingSaw)
+
 
 ---
 
@@ -45,9 +50,6 @@ _No Programs found._
 
 ### Other POUs
 _No other POUs found._
-
-
----
 
 
 ---

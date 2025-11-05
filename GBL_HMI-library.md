@@ -39,6 +39,13 @@ _No libraries depend on this library._
 
 ---
 
+## 📁 Major Categories
+
+### Primary Library Sections
+- [📁 1. Management Layer](POUs-1_Management_Layer-GBL_HMI)
+- [📁 4. Control Modules](POUs-4_Control_Modules-GBL_HMI)
+- [📁 5. Auxiliary](POUs-5_Auxiliary-GBL_HMI)
+
 
 ---
 
@@ -99,13 +106,6 @@ _No other Data Types found._
 ---
 
 ## 🌐 Global Variable Lists (GVLs)
-
-- [Param_GBL_AlarmHmi](Param_GBL_AlarmHmi-(GVL)-GBL_HMI)
-
-
----
-
-## ⚙️ Parameter Lists
 
 - [Param_GBL_AlarmHmi](Param_GBL_AlarmHmi-(GVL)-GBL_HMI)
 
