@@ -29,6 +29,14 @@ classDiagram
 ```
 
 
+## Total Members Overview
+
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| i_bValue | Input | BOOL | FB_FilterOnOffDelay | Unfiltered input value |
+| i_tmOffDelay | Input | TIME | FB_FilterOnOffDelay | Delay time off |
+| i_tmOnDelay | Input | TIME | FB_FilterOnOffDelay | Delay time on |
+| q_bValueFiltered | Output | BOOL | FB_FilterOnOffDelay | Filtered output value |
 
 
 ## Inputs

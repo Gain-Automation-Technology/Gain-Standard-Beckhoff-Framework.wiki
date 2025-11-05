@@ -75,8 +75,16 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| [i_astPackML_Status](ST_PackML_Status-%28DUT%29-GBL) | Input | ARRAY[1..Param_Machine.c_nMaxNrOfUnits] OF ST_PackML_Status | FB_MachineControlsManager |  |
+| i_bStaDownStream_NotRunning | Input | BOOL | FB_MachineControlsManager | Status needed to control the stack-light |
+| i_bStaLowOnMaterials | Input | BOOL | FB_MachineControlsManager | Status needed to control the stack-light |
+| i_bStaUpStream_NotRunning | Input | BOOL | FB_MachineControlsManager | Status needed to control the stack-light |
+| [i_eCfgCtrlType](E_MachineControlsManager_Type-%28DUT%29-GBL) | Input | E_MachineControlsManager_Type | FB_MachineControlsManager | Mode manage type, selection by enum E_ModeManager_Type |
+| i_nCfgNrOfUsedUnits | Input | INT | FB_MachineControlsManager |  |
+| [i_stStackLightPackML_Status](ST_PackML_Status-%28DUT%29-GBL) | Input | ST_PackML_Status | FB_MachineControlsManager | PackML status to control the stack-light |
 | m_AddHmi | Method | BOOL | FB_MachineControlsManager | Method to add HMI |
 | m_Main | Method |  | FB_MachineControlsManager | Main method of the Manager. |
+| [q_stPackML_Command](ST_PackML_Command-%28DUT%29-GBL) | Output | ST_PackML_Command | FB_MachineControlsManager |  |
 | p_bReqStart | Property | BOOL | FB_MachineControlsManager |  |
 | p_bReqStop | Property | BOOL | FB_MachineControlsManager |  |
 | [p_eActMode](E_PackML_Mode-%28DUT%29-GBL) | Property | E_PackML_Mode | FB_MachineControlsManager |  |

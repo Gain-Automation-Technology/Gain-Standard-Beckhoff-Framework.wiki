@@ -47,6 +47,20 @@ classDiagram
 ```
 
 
+## Total Members Overview
+
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| i_bReadRequest | Input | BOOL | FB_CalcMasterPosFromCamTable |  |
+| i_bStart | Input | BOOL | FB_CalcMasterPosFromCamTable |  |
+| i_fMasterModuloFactor | Input | LREAL | FB_CalcMasterPosFromCamTable |  |
+| i_fSlaveModuloFactor | Input | LREAL | FB_CalcMasterPosFromCamTable |  |
+| i_fSlavePosition | Input | LREAL | FB_CalcMasterPosFromCamTable |  |
+| i_nCamId | Input | MC_CAM_ID | FB_CalcMasterPosFromCamTable |  |
+| q_bDone | Output | BOOL | FB_CalcMasterPosFromCamTable |  |
+| q_bError | Output | BOOL | FB_CalcMasterPosFromCamTable |  |
+| q_bReadyForReadRequest | Output | BOOL | FB_CalcMasterPosFromCamTable |  |
+| q_fMasterPosition | Output | LREAL | FB_CalcMasterPosFromCamTable |  |
 
 
 ## Inputs

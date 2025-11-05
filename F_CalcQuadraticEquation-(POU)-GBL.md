@@ -32,6 +32,15 @@ classDiagram
 ```
 
 
+## Total Members Overview
+
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| i_fa | Input | LREAL | F_CalcQuadraticEquation |  |
+| i_fb | Input | LREAL | F_CalcQuadraticEquation |  |
+| i_fc | Input | LREAL | F_CalcQuadraticEquation |  |
+| [q_stx](ST_ComplexValue-%28DUT%29-GBL) | Output | ST_ComplexValue | F_CalcQuadraticEquation |  |
+| [q_stx2](ST_ComplexValue-%28DUT%29-GBL) | Output | ST_ComplexValue | F_CalcQuadraticEquation |  |
 
 
 ## Inputs

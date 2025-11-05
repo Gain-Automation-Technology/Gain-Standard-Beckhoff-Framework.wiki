@@ -29,6 +29,16 @@ classDiagram
 ```
 
 
+## Total Members Overview
+
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| i_fx1 | Input | LREAL | F_CalcLinearFunctionFrom2Points |  |
+| i_fx2 | Input | LREAL | F_CalcLinearFunctionFrom2Points |  |
+| i_fy1 | Input | LREAL | F_CalcLinearFunctionFrom2Points |  |
+| i_fy2 | Input | LREAL | F_CalcLinearFunctionFrom2Points |  |
+| q_fa | Output | LREAL | F_CalcLinearFunctionFrom2Points |  |
+| q_fb | Output | LREAL | F_CalcLinearFunctionFrom2Points |  |
 
 
 ## Inputs

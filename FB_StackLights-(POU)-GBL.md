@@ -63,6 +63,18 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| i_bCmdBlueLightOn_Continuous | Input | BOOL | FB_StackLights |  |
+| i_bCmdBlueLightOn_Flashing | Input | BOOL | FB_StackLights |  |
+| i_bCmdGreenLightOn_Continuous | Input | BOOL | FB_StackLights |  |
+| i_bCmdGreenLightOn_Flashing | Input | BOOL | FB_StackLights |  |
+| i_bCmdHornOn_Continuous | Input | BOOL | FB_StackLights |  |
+| i_bCmdHornOn_Flashing | Input | BOOL | FB_StackLights |  |
+| i_bCmdOrangeLightOn_Continuous | Input | BOOL | FB_StackLights |  |
+| i_bCmdOrangeLightOn_Flashing | Input | BOOL | FB_StackLights |  |
+| i_bCmdRedLightOn_Continuous | Input | BOOL | FB_StackLights |  |
+| i_bCmdRedLightOn_Flashing | Input | BOOL | FB_StackLights |  |
+| i_bCmdWhiteLightOn_Continuous | Input | BOOL | FB_StackLights |  |
+| i_bCmdWhiteLightOn_Flashing | Input | BOOL | FB_StackLights |  |
 | m_Main | Method |  | FB_StackLights | Main method of the FB |
 | [p_itfConfig](ITF_StackLight_Config-%28ITF%29-GBL) | Property | ITF_StackLight_Config | FB_StackLights | Gets the interface to the configuration |
 | p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |

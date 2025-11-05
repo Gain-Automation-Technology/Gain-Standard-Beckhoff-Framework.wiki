@@ -30,6 +30,13 @@ classDiagram
 ```
 
 
+## Total Members Overview
+
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| i_bValue | Input | BOOL | FB_FilterShifting_SinglePulse | Unfiltered input value |
+| i_tmShift | Input | TIME | FB_FilterShifting_SinglePulse | Signal shift time |
+| q_bValueFiltered | Output | BOOL | FB_FilterShifting_SinglePulse | Filtered output value |
 
 
 ## Inputs

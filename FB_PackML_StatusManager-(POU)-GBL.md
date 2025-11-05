@@ -47,6 +47,7 @@ classDiagram
 |------|------|----------|---------------|-------------|
 | m_AddChild | Method | BOOL | FB_PackML_StatusManager | Add child |
 | m_Main | Method |  | FB_PackML_StatusManager | Main method of the FB |
+| [q_astPackML_status](ST_PackML_Status-%28DUT%29-GBL) | Output | ARRAY[1..Param_packML.c_nMaxNrOfChildren] OF ST_PackML_Status | FB_PackML_StatusManager | Array with PackML statusses per FB_PackML |
 | p_bStaEnabled | Property | BOOL | FB_PackML_StatusManager |  |
 | [p_itfStatusManager](ITF_PackML_StatusManager-%28ITF%29-GBL) | Property | ITF_PackML_StatusManager | FB_PackML_StatusManager |  |
 | p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |

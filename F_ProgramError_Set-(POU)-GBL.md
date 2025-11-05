@@ -27,6 +27,14 @@ classDiagram
 ```
 
 
+## Total Members Overview
+
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| i_sInstancePath | Input | T_MaxString | F_ProgramError_Set |  |
+| i_sMsgVar1 | Input | STRING(150) | F_ProgramError_Set | 1th aditional alarm variable/text |
+| i_sMsgVar2 | Input | STRING(150) | F_ProgramError_Set | 2nd aditional alarm variable/text |
+| i_sMsgVar3 | Input | STRING(150) | F_ProgramError_Set | 3rd aditional alarm variable/text |
 
 
 ## Inputs

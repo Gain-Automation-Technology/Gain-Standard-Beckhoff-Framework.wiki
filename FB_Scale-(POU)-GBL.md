@@ -42,7 +42,14 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| i_bCfgLimitValToMinMax | Input | BOOL | FB_Scale | Limit the scaled value to the min max scaled value |
+| i_fRawMaxValue | Input | LREAL | FB_Scale | Max value of input |
+| i_fRawMinValue | Input | LREAL | FB_Scale | Min value of input |
+| i_fRawValue | Input | LREAL | FB_Scale | Raw/Un-scaled value of analogue input in engineering units |
+| i_fScaledMaxValue | Input | LREAL | FB_Scale | Max value of output |
+| i_fScaledMinValue | Input | LREAL | FB_Scale | Min value of output |
 | m_Main | Method |  | FB_Scale | Main method of the FB |
+| q_fOutputValue | Output | LREAL | FB_Scale | Scaled value output |
 | p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 
 ## Relationships

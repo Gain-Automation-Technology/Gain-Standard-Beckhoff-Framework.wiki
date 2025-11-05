@@ -63,8 +63,16 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| i_bReqEnable | Input | BOOL | FB_UN_Base |  |
+| i_bReqReset | Input | BOOL | FB_UN_Base | Reset command, for example, from the FB_AlarmManager |
+| i_bReqSimulationOn | Input | BOOL | FB_UN_Base | Request simulation, no hardware used/needed |
+| [i_itfAlarmManager](ITF_AlarmCollector-%28ITF%29-GBL) | Input | ITF_AlarmCollector | FB_UN_Base | Interface of the alarm list manager |
+| [i_itfPackML_StatusManager](ITF_PackML_StatusManager-%28ITF%29-GBL) | Input | ITF_PackML_StatusManager | FB_UN_Base |  |
+| [i_stPackML_Command](ST_PackML_Command-%28DUT%29-GBL) | Input | ST_PackML_Command | FB_UN_Base |  |
 | m_AddHmi | Method |  | FB_UN_Base | Method to add HMI. Returns TRUE if HMI is added. |
 | m_Main | Method |  | FB_UN_Base | Main method of the FB |
+| q_bStaEnabled | Output | BOOL | FB_UN_Base |  |
+| [q_stStaPackML](ST_PackML_Status-%28DUT%29-GBL) | Output | ST_PackML_Status | FB_UN_Base | PackML |
 | p_bStaEnable | Property | BOOL | FB_UN_Base |  |
 | p_bStaSimulation_On | Property | BOOL | FB_UN_Base |  |
 | [p_itfAlarmCollector](ITF_AlarmCollector-%28ITF%29-GBL) | Property | ITF_AlarmCollector | FB_UN_Base | Property to get Alarm Collector status |

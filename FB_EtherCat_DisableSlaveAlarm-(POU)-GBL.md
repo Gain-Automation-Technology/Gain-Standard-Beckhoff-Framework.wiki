@@ -35,6 +35,15 @@ classDiagram
 ```
 
 
+## Total Members Overview
+
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| [iq_astExcludedSlaveAddresses](ST_ECAT_ExcludeSlaveAlarm-%28DUT%29-GBL) | InOut | ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_ExcludeSlaveAlarm | FB_EtherCat_DisableSlaveAlarm |  |
+| i_bDisableAlarm | Input | BOOL | FB_EtherCat_DisableSlaveAlarm | Disable alarms of the EtherCat slave |
+| i_bReqReset | Input | BOOL | FB_EtherCat_DisableSlaveAlarm | Reset from AlarmManager |
+| i_nECAddr | Input | UINT | FB_EtherCat_DisableSlaveAlarm | EtherCAT Slave Address |
+| i_sEcMasterNetID | Input | T_AmsNetId | FB_EtherCat_DisableSlaveAlarm | AmsNetId of the EtherCat master |
 
 
 ## Inputs

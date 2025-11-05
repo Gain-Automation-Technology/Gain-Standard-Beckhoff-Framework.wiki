@@ -45,7 +45,11 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| i_bReqEnable | Input | BOOL | FB_EtherCat_NetworkStatus | Enable modules and alarms |
+| i_bSimulateEcatMasterState_Ok | Input | BOOL | FB_EtherCat_NetworkStatus |  |
+| i_itfAlarmCollector | Input | ITF_AlarmCollector_Connector | FB_EtherCat_NetworkStatus |  |
 | m_Main | Method |  | FB_EtherCat_NetworkStatus | Main method implementation |
+| q_bStaNetworkOk | Output | BOOL | FB_EtherCat_NetworkStatus | Network is Ok |
 | [p_itfConfig](ITF_EtherCat_NetworkStatus_Config-%28ITF%29-GBL) | Property | ITF_EtherCat_NetworkStatus_Config | FB_EtherCat_NetworkStatus | Gets the interface to the configuration |
 | p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 

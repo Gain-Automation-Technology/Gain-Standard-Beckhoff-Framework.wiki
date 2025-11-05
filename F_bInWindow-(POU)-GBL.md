@@ -26,6 +26,13 @@ classDiagram
 ```
 
 
+## Total Members Overview
+
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| i_fActValue | Input | LREAL | F_bInWindow | Actual value |
+| i_fCmdValue | Input | LREAL | F_bInWindow | Commanded value |
+| i_fWindowSize | Input | LREAL | F_bInWindow | Window size |
 
 
 ## Inputs

@@ -36,6 +36,15 @@ classDiagram
 ```
 
 
+## Total Members Overview
+
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| i_bCmdResetError | Input | BOOL | FB_FilterShifting_MultiplePulse | Reset errors |
+| i_bValue | Input | BOOL | FB_FilterShifting_MultiplePulse | Unfiltered input value |
+| i_tmShift | Input | TIME | FB_FilterShifting_MultiplePulse | Signal shift time |
+| q_bErrTooManyPulses | Output | BOOL | FB_FilterShifting_MultiplePulse | More pulses detected than positions in array available. |
+| q_bValueFiltered | Output | BOOL | FB_FilterShifting_MultiplePulse | Filtered output value |
 
 
 ## Inputs

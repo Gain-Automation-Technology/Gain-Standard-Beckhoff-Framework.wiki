@@ -69,6 +69,9 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| i_bCmdRaise | Input | BOOL | FB_AlarmHandler | True: Raise message after delay time |
+| [i_itfAlarmCollector](ITF_AlarmCollector-%28ITF%29-GBL) | Input | ITF_AlarmCollector | FB_AlarmHandler | Connection to alarm collector |
+| i_sMessage | Input | STRING(Param_Alarms.c_nMaxMessageLength) | FB_AlarmHandler | Aditional alarm variable/text |
 | m_AddExtension | Method | BOOL | FB_AlarmHandler | Add a extension to the alarm handler Returns TRUE when extension is added or is already added Returns FALSE when extension buffer is full |
 | m_CmdClear | Method |  | FB_AlarmHandler | Methode to reset the alarm |
 | m_CmdRaise | Method |  | FB_AlarmHandler | Methode to set the alarm with optional message texts, with adjustable delay time |

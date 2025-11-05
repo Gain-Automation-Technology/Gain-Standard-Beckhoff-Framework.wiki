@@ -29,6 +29,16 @@ classDiagram
 ```
 
 
+## Total Members Overview
+
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| iq_asMessageSegments | InOut | ARRAY[1..GVL_TcpIpResponder.c_nMaxMessageSeqments] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize) | F_sParseMessage |  |
+| i_bEnableCheckMessageLength | Input | BOOL | F_sParseMessage | Enable checking the length of the message with the value found in the first segment of the message. If message length is incorrect, the message will be ignored. |
+| i_bEnableLogging | Input | BOOL | F_sParseMessage | Write some debug information to output window. |
+| [i_itfResponder](ITF_TcpIp_Responder-%28ITF%29-GBL) | Input | ITF_TcpIp_Responder | F_sParseMessage | An interface variable is always a reference, therefore the prefix 'iq_' is correct. |
+| i_sMessage | Input | STRING(255) | F_sParseMessage |  |
+| i_sSeparationCharacters | Input | STRING | F_sParseMessage |  |
 
 
 ## Inputs

@@ -28,6 +28,15 @@ classDiagram
 ```
 
 
+## Total Members Overview
+
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| iq_asMessageSegments | InOut | ARRAY[1..GVL_TcpIpResponder.c_nMaxMessageSeqments-2] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize) | F_sCreateMessage |  |
+| i_sMessageType | Input | STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize) | F_sCreateMessage |  |
+| i_sSeperationCharacters | Input | STRING | F_sCreateMessage |  |
+| i_sStartCharacters | Input | STRING | F_sCreateMessage |  |
+| i_sStopCharacters | Input | STRING | F_sCreateMessage |  |
 
 
 ## Inputs

@@ -55,7 +55,15 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| i_bReqFlashLight | Input | BOOL | FB_PushButtonLight | Request to flash light |
+| i_bReqLightOn | Input | BOOL | FB_PushButtonLight | Request light on |
 | m_Main | Method |  | FB_PushButtonLight | Main method of the FB |
+| q_bStaInput | Output | BOOL | FB_PushButtonLight | Filtered value input (can be inverted) |
+| q_bStaInputOsf | Output | BOOL | FB_PushButtonLight | one shot falling edge value input |
+| q_bStaInputOsr | Output | BOOL | FB_PushButtonLight | one shot rising edge value input |
+| q_bStaInputRaw | Output | BOOL | FB_PushButtonLight | Raw value input (can be inverted), without filtering |
+| q_bStaInputRawOsf | Output | BOOL | FB_PushButtonLight | one shot falling edge raw value input, without filtering |
+| q_bStaInputRawOsr | Output | BOOL | FB_PushButtonLight | one shot rising edge raw value input, without filtering |
 | [p_itfConfig](ITF_PushButtonLight_Config-%28ITF%29-GBL) | Property | ITF_PushButtonLight_Config | FB_PushButtonLight | Gets the interface to the configuration |
 | p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 

@@ -29,6 +29,12 @@ classDiagram
 ```
 
 
+## Total Members Overview
+
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| i_afMatrix1 | Input | ARRAY[1..3] OF ARRAY[1..3] OF LREAL | F_afMulMatrix33_33 |  |
+| i_afMatrix2 | Input | ARRAY[1..3] OF ARRAY[1..3] OF LREAL | F_afMulMatrix33_33 |  |
 
 
 ## Inputs

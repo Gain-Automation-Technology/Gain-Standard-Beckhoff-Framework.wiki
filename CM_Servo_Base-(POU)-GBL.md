@@ -138,6 +138,12 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| i_bDisableAxis | Input | BOOL | CM_Servo_Base | Used for external disableling of axis |
+| i_bDisableForward | Input | BOOL | CM_Servo_Base | Forward disabled |
+| i_bDisableReverse | Input | BOOL | CM_Servo_Base | Reverse disabled |
+| i_bEmrStopOk | Input | BOOL | CM_Servo_Base | Emergency stop OK |
+| i_bExtReferenceSignal | Input | BOOL | CM_Servo_Base | External reference signal for custom reference methodes |
+| i_fOverride | Input | LREAL | CM_Servo_Base | Override % for movement |
 | [m_AddAddOn](ITF_CM_ServoAddOn-%28ITF%29-GBL) | Method | ITF_CM_ServoAddOn | [CM_Encoder_Base](CM_Encoder_Base-%28POU%29-GBL) | Add AddOn (I_CM_ServoAddOn) |
 | [m_AddHmi](ITF_Hmi_Base-%28ITF%29-GBL) | Method | ITF_Hmi_Base | [FB_CM_Base](FB_CM_Base-%28POU%29-GBL) | Method to add HMI. Returns TRUE if HMI is added. |
 | m_CalculateBiasOffset | Method | LREAL | [CM_Encoder_Base](CM_Encoder_Base-%28POU%29-GBL) | Calibrate the axis  Returns TRUE when calculation is ready. |

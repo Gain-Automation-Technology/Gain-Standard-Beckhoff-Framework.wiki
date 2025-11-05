@@ -65,6 +65,9 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| i_bReqStart | Input | BOOL | FB_SeqControl | Request go to start step at rising edge |
+| i_rnActSeqStep | Input | REFERENCE TO INT | FB_SeqControl |  |
+| i_sActSeqStep | Input | STRING | FB_SeqControl | String value of requested step, only used for stephistory. Use {attribute 'to_string'} by ENUM of sequencesteps |
 | m_Main | Method |  | FB_SeqControl | Main method of the FB. |
 | m_ReqStep | Method |  | FB_SeqControl | Method for changing actual step to requested step. |
 | m_Update | Method |  | FB_SeqControl | Update the logger Call this method after te CASE structure |

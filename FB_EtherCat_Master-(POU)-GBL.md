@@ -57,6 +57,16 @@ classDiagram
 ```
 
 
+## Total Members Overview
+
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| [iq_astExcludedSlaveAddresses](ST_ECAT_ExcludeSlaveAlarm-%28DUT%29-GBL) | InOut | ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_ExcludeSlaveAlarm | FB_EtherCat_Master |  |
+| i_bReqEnable | Input | BOOL | FB_EtherCat_Master | Enable modules and alarms |
+| i_itfAlarmCollector | Input | ITF_AlarmCollector_Connector | FB_EtherCat_Master |  |
+| [i_itfConfig](ITF_EtherCat_NetworkStatus_Config-%28ITF%29-GBL) | Input | ITF_EtherCat_NetworkStatus_Config | FB_EtherCat_Master |  |
+| q_bStaNetworkOk | Output | BOOL | FB_EtherCat_Master | Network is Ok |
+| q_sEcMasterNetId | Output | T_AmsNetId | FB_EtherCat_Master | AMS NetId |
 
 
 ## Inputs

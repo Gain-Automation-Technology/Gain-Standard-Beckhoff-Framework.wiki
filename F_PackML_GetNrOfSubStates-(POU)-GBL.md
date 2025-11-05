@@ -24,6 +24,11 @@ classDiagram
 ```
 
 
+## Total Members Overview
+
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| [i_eState](E_PackML_State-%28DUT%29-GBL) | Input | E_PackML_State | F_PackML_GetNrOfSubStates |  |
 
 
 ## Inputs

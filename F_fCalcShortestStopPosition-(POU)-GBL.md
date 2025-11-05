@@ -31,6 +31,16 @@ classDiagram
 ```
 
 
+## Total Members Overview
+
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| i_fActualAcceleration | Input | LREAL | F_fCalcShortestStopPosition |  |
+| i_fActualPosition | Input | LREAL | F_fCalcShortestStopPosition | Actual position |
+| i_fActualSpeed | Input | LREAL | F_fCalcShortestStopPosition | Actual speed, must be constant |
+| i_fDeceleration | Input | LREAL | F_fCalcShortestStopPosition | Deceleration [>0] |
+| i_fJerk | Input | LREAL | F_fCalcShortestStopPosition | Jerk [>0] |
+| i_fTolerance | Input | LREAL | F_fCalcShortestStopPosition | Extra tolerance to avoid moving backwards |
 
 
 ## Inputs

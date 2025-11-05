@@ -26,6 +26,13 @@ classDiagram
 ```
 
 
+## Total Members Overview
+
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| wFrmXWcState | Input | WORD | FB_EtherCat_FrameDiag |  |
+| wReqZeroMask | Input | WORD | FB_EtherCat_FrameDiag | / bit TRUE: require wFrmXWcState.bit = FALSE, bit FALSE: ignore wFrmXWcState.bit |
+| bFrameWcStateOK | Output | BOOL | FB_EtherCat_FrameDiag |  |
 
 
 ## Inputs

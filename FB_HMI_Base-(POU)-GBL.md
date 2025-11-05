@@ -44,6 +44,7 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| [i_itfModule](ITF_Hmi_ModuleBase-%28ITF%29-GBL) | Input | ITF_Hmi_ModuleBase | FB_HMI_Base | Interface of the linked CM, EM, unit or other function which has ITF_Hmi_ModuleBase implemented |
 | m_HmiControl | Method |  | FB_HMI_Base | Process inputs from HMI (e.g., buttons). If applicable, apply limitations and conversion to local variables. |
 | m_HmiUpdateStates | Method |  | FB_HMI_Base | Write relevant status/data towards HMI. |
 | m_Main | Method |  | [FB_Base](FB_Base-%28POU%29-GBL) | Main method of the FB |

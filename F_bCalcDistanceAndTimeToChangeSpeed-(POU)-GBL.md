@@ -53,6 +53,18 @@ classDiagram
 ```
 
 
+## Total Members Overview
+
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| i_fA1 | Input | LREAL | F_bCalcDistanceAndTimeToChangeSpeed | Start Acceleration |
+| i_fAcc | Input | LREAL | F_bCalcDistanceAndTimeToChangeSpeed | Acceleration [>0] |
+| i_fDec | Input | LREAL | F_bCalcDistanceAndTimeToChangeSpeed | Deceleration [>0] |
+| i_fJerk | Input | LREAL | F_bCalcDistanceAndTimeToChangeSpeed | Jerk [>0] |
+| i_fV1 | Input | LREAL | F_bCalcDistanceAndTimeToChangeSpeed | Start speed v1[<0, =0, >0] |
+| i_fV2 | Input | LREAL | F_bCalcDistanceAndTimeToChangeSpeed | End speed v2 [<0, =0, >0] mit v1<>v2 |
+| q_fDistance | Output | LREAL | F_bCalcDistanceAndTimeToChangeSpeed | Calculated distance |
+| q_tTime | Output | LREAL | F_bCalcDistanceAndTimeToChangeSpeed | Calculated time |
 
 
 ## Inputs

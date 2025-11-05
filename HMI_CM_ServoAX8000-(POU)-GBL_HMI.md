@@ -47,6 +47,7 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| i_eCfgMoveAbs | Input | E_HMI_CM_SERVO_MoveAbsMode_Direction | HMI_CM_ServoAX8000 | Used move function to move to a requested position |
 | m_HmiUpdateStates | Method |  | HMI_CM_ServoAX8000 | Hmi update states |
 
 ## Relationships

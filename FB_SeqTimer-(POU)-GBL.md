@@ -39,7 +39,10 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| i_nSeq | Input | INT | FB_SeqTimer | Current Sequencer state |
 | m_Main | Method |  | FB_SeqTimer | Main method of the FB. |
+| q_bEntry | Output | BOOL | FB_SeqTimer | 1st time step active (Entry) |
+| q_tmStepTime | Output | TIME | FB_SeqTimer | Step active time |
 | p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 
 ## Relationships

@@ -76,6 +76,7 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| [i_stConfig_AF](ST_CM_MotorDol_AF_Config-%28DUT%29-GBL) | Input | ST_CM_MotorDol_AF_Config | CM_MotorDol_AF | Configuration |
 | [m_AddHmi](ITF_Hmi_Base-%28ITF%29-GBL) | Method | ITF_Hmi_Base | [FB_CM_Base](FB_CM_Base-%28POU%29-GBL) | Method to add HMI. Returns TRUE if HMI is added. |
 | m_Main | Method |  | CM_MotorDol_AF | Main method of the Control Module |
 | m_MoveToPosition | Method |  | CM_MotorDol_AF | Move the motor to a specific position  Returns TRUE if motor is in requested position |
@@ -83,6 +84,8 @@ classDiagram
 | m_StartFwd | Method |  | [CM_MotorDol_Base](CM_MotorDol_Base-%28POU%29-GBL) | Start moving the motor forward. Returns TRUE when motor is running forward |
 | m_StartRev | Method |  | [CM_MotorDol_Base](CM_MotorDol_Base-%28POU%29-GBL) | Start moving the motor in reverse Returns TRUE if motor is running in reverse |
 | m_Stop | Method |  | CM_MotorDol_AF | Stop the motor. Returns TRUE if motor has stopped. |
+| q_bStaInPosition | Output | BOOL | CM_MotorDol_AF | Motor is in position (and standing still) |
+| q_fStaPosition | Output | LREAL | CM_MotorDol_AF | Motor position |
 | p_bAlwManualCtrl | Property | bool | [FB_CM_Base](FB_CM_Base-%28POU%29-GBL) | Get 'Allow Manual Control'  status |
 | p_bStaEnable | Property | BOOL | [FB_CM_Base](FB_CM_Base-%28POU%29-GBL) | Get 'Enabled'  status |
 | p_bStaInPosition | Property | BOOL | CM_MotorDol_AF | Property that returns BOOLEAN whether the motor is in position or not |

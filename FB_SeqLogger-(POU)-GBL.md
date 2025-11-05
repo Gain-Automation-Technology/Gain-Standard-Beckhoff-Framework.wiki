@@ -41,7 +41,11 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| i_nSeq | Input | INT | FB_SeqLogger | Current Sequencer state |
+| i_sTextSeqName | Input | STRING(50) | FB_SeqLogger | text with Sequencer name to be printed within the message |
+| i_sTextSeqStep | Input | STRING(100) | FB_SeqLogger | text with Sequencer step name to be printen within the message |
 | m_Main | Method |  | FB_SeqLogger | Main method implementation |
+| q_bEntry | Output | BOOL | FB_SeqLogger | 1st time step active (Entry) |
 | p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 
 ## Relationships

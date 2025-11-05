@@ -33,6 +33,15 @@ classDiagram
 ```
 
 
+## Total Members Overview
+
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| i_bReqSimulationOn | Input | BOOL | FB_Simulation | Request simulation, no hardware used/needed |
+| q_bStaOff | Output | BOOL | FB_Simulation | Status simulation is off/inactive |
+| q_bStaOn | Output | BOOL | FB_Simulation | Status simulation is on/active |
+| q_bStaOsf | Output | BOOL | FB_Simulation | Status simulation is off/inactive in the first cycle (after it was on/active) |
+| q_bStaOsr | Output | BOOL | FB_Simulation | Status simulation is on/active in the first cycle |
 
 ## Relationships
 

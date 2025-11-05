@@ -63,8 +63,16 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| i_bReqEnable | Input | BOOL | FB_EM_Base | Request to enable the module |
+| i_bReqReset | Input | BOOL | FB_EM_Base | Request reset of all alarms etc.. |
+| i_bReqSimulationOn | Input | BOOL | FB_EM_Base | Request simulation, no hardware used/needed |
+| i_bStaSafetyOk | Input | BOOL | FB_EM_Base | Emergencystops are Ok |
+| [i_itfAlarmCollector_Parent](ITF_AlarmCollector-%28ITF%29-GBL) | Input | ITF_AlarmCollector | FB_EM_Base | Interface of the parent alarm collector |
+| [i_itfPackML_Parent](ITF_PackML_Parent-%28ITF%29-GBL) | Input | ITF_PackML_Parent | FB_EM_Base | Interface to the parent Omac PackML |
 | m_AddHmi | Method |  | FB_EM_Base | Method to add HMI. Returns TRUE if HMI is added. |
 | m_Main | Method |  | FB_EM_Base | Main method of the FB |
+| q_bStaEnabled | Output | BOOL | FB_EM_Base |  |
+| [q_stStaPackML](ST_PackML_Status-%28DUT%29-GBL) | Output | ST_PackML_Status | FB_EM_Base | PackML |
 | p_bStaEnable | Property | BOOL | FB_EM_Base | Get 'Enabled'  status |
 | p_bStaSimulation_On | Property | BOOL | FB_EM_Base |  |
 | [p_itfAlarmCollector](ITF_AlarmCollector-%28ITF%29-GBL) | Property | ITF_AlarmCollector | FB_EM_Base | Property to get Alarm Collector status |

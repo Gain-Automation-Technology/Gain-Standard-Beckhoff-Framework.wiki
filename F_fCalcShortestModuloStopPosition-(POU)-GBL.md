@@ -32,6 +32,17 @@ classDiagram
 ```
 
 
+## Total Members Overview
+
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| i_fActualAcceleration | Input | LREAL | F_fCalcShortestModuloStopPosition |  |
+| i_fActualPosition | Input | LREAL | F_fCalcShortestModuloStopPosition | Actual position |
+| i_fActualSpeed | Input | LREAL | F_fCalcShortestModuloStopPosition | Actual speed, must be constant |
+| i_fDeceleration | Input | LREAL | F_fCalcShortestModuloStopPosition | Deceleration [>0] |
+| i_fJerk | Input | LREAL | F_fCalcShortestModuloStopPosition | Jerk [>0] |
+| i_fModuloFactor | Input | LREAL | F_fCalcShortestModuloStopPosition | Modulo factor of the axis |
+| i_fTimeDelay | Input | LREAL | F_fCalcShortestModuloStopPosition | Extra tolerance to avoid moving backwards by timing difference |
 
 
 ## Inputs

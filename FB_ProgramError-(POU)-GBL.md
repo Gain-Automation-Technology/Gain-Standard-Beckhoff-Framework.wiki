@@ -49,9 +49,12 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| i_bReqReset | Input | BOOL | FB_ProgramError | Reset all program errors on rising edge |
 | m_CmdReset | Method |  | FB_ProgramError | Methode to reset all program errors |
 | m_CmdSet | Method |  | FB_ProgramError | Methode to set a program error and write to the logs |
 | m_Main | Method |  | FB_ProgramError | Main method of the FB |
+| q_bStaArrayFull | Output | BOOL | FB_ProgramError | Maximum number of program errors has been exceeded, no more errors are logged |
+| q_bStaError | Output | BOOL | FB_ProgramError | One or more program errors are active |
 | p_bStaError | Property | BOOL | FB_ProgramError | If true, the alarm is active. |
 | p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 | [p_stLastErrorData](ST_ProgramError-%28DUT%29-GBL) | Property | ST_ProgramError | FB_ProgramError | Data of the last program error |

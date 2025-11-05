@@ -46,6 +46,7 @@ classDiagram
 |------|------|----------|---------------|-------------|
 | FB_init | Method | BOOL | FB_LicenseManager | Fb init |
 | m_Main | Method |  | FB_LicenseManager | Main method implementation |
+| q_bReqomacPackml_Stop | Output | BOOL | FB_LicenseManager | Request to omac packml to go to the stop state |
 | p_bValid | Property | BOOL | FB_LicenseManager |  |
 | p_tmRemainingShutDownTime | Property | TIME | FB_LicenseManager |  |
 

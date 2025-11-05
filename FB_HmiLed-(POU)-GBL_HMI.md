@@ -37,6 +37,9 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| i_bEnable | Input | BOOL | FB_HmiLed | enable the state of the LED	(grayed-out) |
+| i_bInvisible | Input | BOOL | FB_HmiLed | make the led invisible on the HMI |
+| [i_eLedColor](E_Hmi_Color-%28DUT%29-GBL_HMI) | Input | E_Hmi_Color | FB_HmiLed | Color to be displayed on the HMI |
 | m_Main | Method |  | FB_HmiLed | Main method of the FB. |
 
 ## Relationships

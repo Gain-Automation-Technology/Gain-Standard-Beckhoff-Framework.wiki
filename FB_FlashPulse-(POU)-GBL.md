@@ -41,7 +41,12 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| i_bEnable | Input | BOOL | FB_FlashPulse | Enable |
+| i_tmOFF | Input | TIME | FB_FlashPulse | Time Q = FALSE |
+| i_tmON | Input | TIME | FB_FlashPulse | Time Q = TRUE |
 | m_Main | Method |  | FB_FlashPulse | Main method of the FB |
+| q_bStaActive | Output | BOOL | FB_FlashPulse | Output pulse on. |
+| q_bStaActiveOsr | Output | BOOL | FB_FlashPulse | One shot rising at pulse on. |
 | p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 
 ## Relationships

@@ -43,7 +43,12 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| i_bCmdReset | Input | BOOL | FB_RunningTime | Request reset running hours |
+| i_bStaRunning | Input | BOOL | FB_RunningTime | Status running (enable counting) |
 | m_Main | Method |  | FB_RunningTime | Main method of the FB |
+| q_nRunningHours | Output | DINT | FB_RunningTime | Actual running hours |
+| q_nRunningMinutes | Output | DINT | FB_RunningTime | Actual running minuts |
+| q_nRunningSeconds | Output | DINT | FB_RunningTime | Actual running seconds |
 | p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 
 ## Relationships

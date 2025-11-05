@@ -67,12 +67,18 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| i_bReqEnable | Input | BOOL | FB_AlarmCollector | Enable (1 = enabled) |
+| i_bReqReset | Input | BOOL | FB_AlarmCollector | Reset message (1 = reset) |
+| [i_itfAlarmCollector_Parent](ITF_AlarmCollector-%28ITF%29-GBL) | Input | ITF_AlarmCollector | FB_AlarmCollector | Interface to parent alarm collector |
 | m_AddAlarmCollector | Method | BOOL | FB_AlarmCollector | Method to assign a child alarm collector to the list of child alarm collectors at the alarm collector |
 | m_AddAlarmHandler | Method | BOOL | FB_AlarmCollector | Method to assign an alarm handler to the list of alarm handlers at the alarm collector |
 | m_CmdClear | Method |  | FB_AlarmCollector | Methode to clear all the raised alarms |
 | m_GetActiveAlarms | Method | UINT | FB_AlarmCollector | Get all alarms with a higher or same severity level as i_eMinSeverity |
 | m_GetCfgEventEntries | Method | ARRAY[1..10] OF TcEventEntry | FB_AlarmCollector | Get cfg event entries |
 | m_Main | Method |  | FB_AlarmCollector | Main method of the Alarm collector |
+| q_bOsfReset | Output | BOOL | FB_AlarmCollector |  |
+| q_bOsrReset | Output | BOOL | FB_AlarmCollector |  |
+| q_bReqReset | Output | BOOL | FB_AlarmCollector |  |
 | p_bStaDisabled | Property | BOOL | FB_AlarmCollector | If true, the alarmcollector is disabled. |
 | p_bStaRaised | Property | BOOL | FB_AlarmCollector | An alarm is raised |
 | [p_eAlarmState](E_Alarm_Severity-%28DUT%29-GBL) | Property | E_Alarm_Severity | FB_AlarmCollector | Highest active alarm state |

@@ -25,6 +25,12 @@ classDiagram
 ```
 
 
+## Total Members Overview
+
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| i_fActualPosition | Input | LREAL | F_fCalcFloorModuloPosition |  |
+| i_fMod | Input | LREAL | F_fCalcFloorModuloPosition |  |
 
 
 ## Inputs

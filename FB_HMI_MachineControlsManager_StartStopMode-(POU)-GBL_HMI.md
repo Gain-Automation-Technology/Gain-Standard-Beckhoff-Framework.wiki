@@ -41,6 +41,7 @@ classDiagram
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
 | m_HmiControl | Method |  | FB_HMI_MachineControlsManager_StartStopMode | Process inputs from HMI (e.g., buttons). If applicable, apply limitations and conversion to local variables. |
+| q_bReqReset | Output | BOOL | FB_HMI_MachineControlsManager_StartStopMode |  |
 
 ## Relationships
 

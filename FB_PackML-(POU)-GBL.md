@@ -104,6 +104,8 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| [i_itfPackML_Parent](ITF_PackML_Parent-%28ITF%29-GBL) | Input | ITF_PackML_Parent | FB_PackML | Interface to the parent Omac PackML |
+| [i_stPackML_Command](ST_PackML_Command-%28DUT%29-GBL) | Input | ST_PackML_Command | FB_PackML | Commands from a manager (Unit only) |
 | m_AddChild | Method | BOOL | FB_PackML | Add child |
 | m_Main | Method |  | FB_PackML | PackML control and handling. Handles - External commands - mode requests,  - state control,  - alarm actions to PackML commands - and PackML commands of the child EMs |
 | m_ReqAbort | Method |  | FB_PackML | Method to request abort state. Returns TRUE if actual state is Aborting or Aborted. |
@@ -119,6 +121,7 @@ classDiagram
 | m_ReqUnsuspend | Method |  | FB_PackML | Method to request unsuspend state. Returns TRUE if actual state is NOT Suspending and NOT Suspended. |
 | m_SetChildCommand | Method | BOOL | FB_PackML | Set child command |
 | m_UpdateStatus | Method |  | FB_PackML | PackML status for an EM or unit.  Gets the PackML status of the child EMs |
+| [q_stStatus](ST_PackML_Status-%28DUT%29-GBL) | Output | ST_PackML_Status | FB_PackML |  |
 | p_bAlwStateChange | Property | BOOL | FB_PackML |  |
 | p_bCfgEnable | Property | BOOL | FB_PackML |  |
 | p_bStaEnabled | Property | BOOL | FB_PackML |  |

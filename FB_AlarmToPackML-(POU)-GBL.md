@@ -30,6 +30,12 @@ classDiagram
 ```
 
 
+## Total Members Overview
+
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| [i_eAlarmState](E_Alarm_Severity-%28DUT%29-GBL) | Input | E_Alarm_Severity | FB_AlarmToPackML | Severity statusses of all connected alarm handlers |
+| [i_itfPackML_Command](ITF_PackML_Command-%28ITF%29-GBL) | Input | ITF_PackML_Command | FB_AlarmToPackML |  |
 
 ## Relationships
 

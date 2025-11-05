@@ -52,9 +52,16 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| i_bEnable | Input | BOOL | FB_HmiButton | enable the operation of the button |
+| i_bInvisible | Input | BOOL | FB_HmiButton | make the button invisible on the HMI |
+| i_bProcessState | Input | BOOL | FB_HmiButton | Process state of the button	(i.e. feedback contact) |
+| [i_eCfgButtonType](E_Hmi_ButtonType-%28DUT%29-GBL_HMI) | Input | E_Hmi_ButtonType | FB_HmiButton | configuration of the button: PUSHBUTTON or TOGGLEBUTTON |
 | m_Main | Method |  | FB_HmiButton | Main method of the FB |
 | m_Reset | Method |  | FB_HmiButton | Reset state |
 | m_Set | Method |  | FB_HmiButton | Method to set the state of the button to TRUE, out from the software. |
+| q_bState | Output | BOOL | FB_HmiButton | The actual status of the button: TRUE = pressed down |
+| q_bStateOsf | Output | BOOL | FB_HmiButton | Falling edge of the button state |
+| q_bStateOsr | Output | BOOL | FB_HmiButton | Rising edge of the button state |
 
 ## Relationships
 

@@ -28,6 +28,13 @@ classDiagram
 ```
 
 
+## Total Members Overview
+
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| i_fa | Input | LREAL | F_CalcLinearEquation |  |
+| i_fb | Input | LREAL | F_CalcLinearEquation |  |
+| [q_stx](ST_ComplexValue-%28DUT%29-GBL) | Output | ST_ComplexValue | F_CalcLinearEquation |  |
 
 
 ## Inputs

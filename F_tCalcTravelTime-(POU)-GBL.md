@@ -35,6 +35,14 @@ classDiagram
 ```
 
 
+## Total Members Overview
+
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| i_fAcceleration | Input | LREAL | F_tCalcTravelTime | If not avaliable set to zero |
+| i_fDistance | Input | LREAL | F_tCalcTravelTime | Mandatory value |
+| i_fJerk | Input | LREAL | F_tCalcTravelTime | if not avaliable set to zero |
+| i_fVelocity | Input | LREAL | F_tCalcTravelTime | Mandatory value |
 
 
 ## Inputs

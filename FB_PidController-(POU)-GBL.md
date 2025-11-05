@@ -58,7 +58,20 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| i_bEnable | Input | BOOL | FB_PidController | Enable |
+| i_fDeadbandWidthSetpointRatio | Input | LREAL | FB_PidController | ratio : 1.0 = 100% , 0.0 = 0% |
+| i_fKd | Input | LREAL | FB_PidController | Derivative gain constant |
+| i_fKi | Input | LREAL | FB_PidController | Integral gain constant |
+| i_fKp | Input | LREAL | FB_PidController | Proportional gain constant |
+| i_fMaxOutputValue | Input | LREAL | FB_PidController | Maximum limit for output value |
+| i_fMinOutputValue | Input | LREAL | FB_PidController | Minimal limit for output value |
+| i_fOutputOffsetValue | Input | LREAL | FB_PidController | Output offset |
+| i_fProcesValue | Input | LREAL | FB_PidController | Proces value, actual value |
+| i_fSetpoint | Input | LREAL | FB_PidController | Setpoint value, target value |
+| i_tmDt | Input | TIME | FB_PidController | PID cycle time |
 | m_Main | Method |  | FB_PidController | Main method of the FB |
+| q_fErrorValue | Output | LREAL | FB_PidController | Error value |
+| q_fStaOutput | Output | LREAL | FB_PidController | Output value |
 | p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 
 ## Relationships

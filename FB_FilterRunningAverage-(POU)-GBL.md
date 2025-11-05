@@ -28,6 +28,13 @@ classDiagram
 ```
 
 
+## Total Members Overview
+
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| i_fValue | Input | LREAL | FB_FilterRunningAverage | Unfiltered input value |
+| i_tmFilterTime | Input | TIME | FB_FilterRunningAverage | Filtertime in ms |
+| q_fValueFiltered | Output | LREAL | FB_FilterRunningAverage | Filtered output value |
 
 
 ## Inputs

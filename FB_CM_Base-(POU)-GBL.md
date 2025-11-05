@@ -58,6 +58,11 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| i_bAlwManualCtrl | Input | BOOL | FB_CM_Base | Allow manual control from HMI block |
+| i_bReqEnable | Input | BOOL | FB_CM_Base | Request to enable the module. When not enabled then all actions and alarms are disabled. |
+| i_bReqReset | Input | BOOL | FB_CM_Base | Request reset of all alarms. |
+| i_bReqSimulation | Input | BOOL | FB_CM_Base | Request simulation, no hardware used/needed |
+| [i_itfAlarmCollector_Parent](ITF_AlarmCollector-%28ITF%29-GBL) | Input | ITF_AlarmCollector | FB_CM_Base | Interface of the parent alarm collector |
 | m_AddHmi | Method |  | FB_CM_Base | Method to add HMI. Returns TRUE if HMI is added. |
 | m_Main | Method |  | FB_CM_Base | Main method of the FB |
 | p_bAlwManualCtrl | Property | bool | FB_CM_Base | Get 'Allow Manual Control'  status |

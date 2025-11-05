@@ -53,7 +53,10 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| i_bReqFlashLight | Input | BOOL | FB_Light | Request light on (flashing) |
+| i_bReqLightOn | Input | BOOL | FB_Light | Request light on |
 | m_Main | Method |  | FB_Light | Main method of the FB |
+| q_bStaLightOn | Output | BOOL | FB_Light | Status of the Light in button |
 | [p_itfConfig](ITF_Light_Config-%28ITF%29-GBL) | Property | ITF_Light_Config | FB_Light | Gets the interface to the configuration |
 | p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 

@@ -82,6 +82,31 @@ classDiagram
 ```
 
 
+## Total Members Overview
+
+| Name | Type | DataType | Inherited from | Description |
+|------|------|----------|---------------|-------------|
+| [iq_arrExcludedSlaveAddresses](ST_ECAT_ExcludeSlaveAlarm-%28DUT%29-GBL) | InOut | ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_ExcludeSlaveAlarm | FB_EtherCat_Diag | -- Alarm Excluded Slave Addresses |
+| [iq_astDiagSlaveInfo](ST_ECAT_SlaveStateInfo-%28DUT%29-GBL) | InOut | ARRAY[0..3] OF ST_ECAT_SlaveStateInfo | FB_EtherCat_Diag |  |
+| [iq_astDiagSlaveInfoScanned](ST_ECAT_SlaveStateInfoScanned-%28DUT%29-GBL) | InOut | ARRAY[0..3] OF ST_ECAT_SlaveStateInfoScanned | FB_EtherCat_Diag |  |
+| i_bAllFrameWcStatesOK | Input | BOOL | FB_EtherCat_Diag |  |
+| i_bExtDiagReq | Input | BOOL | FB_EtherCat_Diag | external diag request |
+| i_nChangeCount | Input | UINT | FB_EtherCat_Diag |  |
+| i_nMasterDevID | Input | UINT | FB_EtherCat_Diag |  |
+| i_nMasterDevState | Input | WORD | FB_EtherCat_Diag |  |
+| i_nSlaveCount | Input | UINT | FB_EtherCat_Diag |  |
+| i_nSlaveCountCfg | Input | UINT | FB_EtherCat_Diag |  |
+| i_sIPCNetID | Input | T_AmsNetId | FB_EtherCat_Diag | AmsNetId of the IPC |
+| i_sMasterNetID | Input | T_AmsNetId | FB_EtherCat_Diag | AmsNetId of the EtherCAT master device |
+| i_tmTimeout | Input | TIME | FB_EtherCat_Diag |  |
+| q_bBusy | Output | BOOL | FB_EtherCat_Diag |  |
+| q_bError | Output | BOOL | FB_EtherCat_Diag |  |
+| q_bEtherCATOK | Output | BOOL | FB_EtherCat_Diag |  |
+| q_bFrameWcStateError | Output | BOOL | FB_EtherCat_Diag |  |
+| q_bMasterDevStateError | Output | BOOL | FB_EtherCat_Diag |  |
+| q_bSlaveCountError | Output | BOOL | FB_EtherCat_Diag |  |
+| q_nErrorID | Output | UDINT | FB_EtherCat_Diag |  |
+| [q_stMasterDevState](ST_ECAT_MasterDevState-%28DUT%29-GBL) | Output | ST_ECAT_MasterDevState | FB_EtherCat_Diag |  |
 
 
 ## Inputs

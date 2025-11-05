@@ -41,7 +41,12 @@ classDiagram
 
 | Name | Type | DataType | Inherited from | Description |
 |------|------|----------|---------------|-------------|
+| i_bIN | Input | BOOL | FB_TON_Retentive | Start Timer |
+| i_bReset | Input | BOOL | FB_TON_Retentive | Reset Timer |
+| i_tmPT | Input | TIME | FB_TON_Retentive | Total delay Time |
 | m_Main | Method |  | FB_TON_Retentive | Main method of the FB |
+| q_bQ | Output | BOOL | FB_TON_Retentive | Output |
+| q_tmET | Output | TIME | FB_TON_Retentive | Time count |
 | p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 
 ## Relationships
