@@ -25,6 +25,14 @@ classDiagram
         Stopping = 7
         Aborting = 8
         Aborted = 9
+        Holding = 10
+        Held = 11
+        Unholding = 12
+        Suspending = 13
+        Unsuspending = 14
+        Resetting = 15
+        Completing = 16
+        Completed = 17
     }
 
     %% Styling

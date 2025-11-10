@@ -31,6 +31,9 @@ classDiagram
         +p_fStaReqPosition : LREAL
         +p_fStaSetAcc : LREAL
         +p_fStaSetJerk : LREAL
+        +p_fStaSetPos : LREAL
+        +p_fStaSetVelo : LREAL
+        +p_nModuloSetTurns : DINT
         +m_EmrStop() BOOL
         +m_GearIn() BOOL
         +m_GearInDyn() BOOL

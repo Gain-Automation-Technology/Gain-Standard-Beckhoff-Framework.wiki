@@ -30,6 +30,7 @@ classDiagram
         +p_itfAlmRefToLong : ITF_AlarmHandler_Config
         +p_itfAlmServoDrive : ITF_AlarmHandler_Config
         +p_itfDtReference : itf_DigitalInput_Config
+        +p_tmReferenceTimeOut : TIME
     }
 
     %% Styling

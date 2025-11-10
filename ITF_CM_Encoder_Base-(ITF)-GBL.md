@@ -31,6 +31,11 @@ classDiagram
         +p_fStaModuloActPos : LREAL
         +p_nStaModuloActTurns : DINT
         +p_nStaNCErrorCode : UDINT
+        +p_pIQAxis : POINTER TO AXIS_REF
+        +p_rstAxisParameterSet : REFERENCE TO ST_AxisParameterSet
+        +p_rstAxisRef : REFERENCE TO AXIS_REF
+        +p_rstAxisStatus : REFERENCE TO ST_AxisStatus
+        +p_stNcToPlc : NCTOPLC_AXIS_REF
         +m_AddAddOn()
         +m_CalculateBiasOffset() BOOL
         +m_NCReadParam() BOOL

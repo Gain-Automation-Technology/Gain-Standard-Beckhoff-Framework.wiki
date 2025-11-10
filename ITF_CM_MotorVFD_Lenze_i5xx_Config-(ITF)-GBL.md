@@ -30,6 +30,12 @@ classDiagram
         +p_rstCfgAlmDriveError : REFERENCE TO ST_AlarmHandler_Config
         +p_rstCfgAlmDriveInitFault : REFERENCE TO ST_AlarmHandler_Config
         +p_rstCfgAlmDriveNotReady : REFERENCE TO ST_AlarmHandler_Config
+        +p_rstCfgAlmDriveWarning : REFERENCE TO ST_AlarmHandler_Config
+        +p_rstCfgAlmParamRangeFault : REFERENCE TO ST_AlarmHandler_Config
+        +p_rstCfgAlmParamReadFault : REFERENCE TO ST_AlarmHandler_Config
+        +p_rstCfgAlmParamWriteFault : REFERENCE TO ST_AlarmHandler_Config
+        +p_rstCfgAlmSlaveStateFault : REFERENCE TO ST_AlarmHandler_Config
+        +p_tmCfgDriveStartUpTime : TIME
     }
 
     %% Styling

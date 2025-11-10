@@ -25,6 +25,8 @@ classDiagram
         WriteData
         WaitWriteData
         ClosingFile
+        Ready = c_nSeqReady
+        Error = c_nSeqError
     }
 
     %% Styling

@@ -30,6 +30,10 @@ classDiagram
         +p_fSetReferenceTorque : LREAL
         +p_itfAlmNotRef : ITF_AlarmHandler_Config
         +p_itfAlmRefRunning : ITF_AlarmHandler_Config
+        +p_itfAlmRefToLong : ITF_AlarmHandler_Config
+        +p_itfAlmServoDrive : ITF_AlarmHandler_Config
+        +p_itfDtReference : ITF_DigitalInput_Config
+        +p_tmReferenceTimeOut : TIME
     }
 
     %% Styling

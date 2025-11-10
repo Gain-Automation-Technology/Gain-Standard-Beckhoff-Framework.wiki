@@ -25,6 +25,7 @@ classDiagram
         Unsuspend = 7
         Abort = 8
         Clear = 9
+        Complete = 10
     }
 
     %% Styling

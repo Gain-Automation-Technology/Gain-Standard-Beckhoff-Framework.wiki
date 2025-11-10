@@ -25,6 +25,13 @@ classDiagram
         JogReverse
         JogReverseBusy
         ResetReference
+        ReferenceDrive
+        SetZero
+        Stop
+        SetReferenceToPos
+        SetReferenceToPosWait
+        Ready = c_nSeqReady
+        Error = c_nSeqError
     }
 
     %% Styling

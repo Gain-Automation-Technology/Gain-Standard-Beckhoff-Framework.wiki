@@ -25,6 +25,7 @@ classDiagram
         Stop
         Abort
         Ready = c_nSeqReady
+        Error = c_nSeqError
     }
 
     %% Styling

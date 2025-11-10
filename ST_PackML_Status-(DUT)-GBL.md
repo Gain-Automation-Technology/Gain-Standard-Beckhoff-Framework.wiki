@@ -24,6 +24,8 @@ classDiagram
         BOOL bModeChangeInProcess
         BOOL bStateEntry
         BOOL bStateChangeInProcess
+        BOOL bSubStateEntry
+        BOOL bChildrenStateComplete
         INT nActSubState
         INT nReqSubState
         ST_PackML_CntrlCmdBits stReqCntrlCmd

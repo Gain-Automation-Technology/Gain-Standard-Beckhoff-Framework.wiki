@@ -25,6 +25,10 @@ classDiagram
         UserMode4 = 7
         UserMode5 = 8
         UserMode6 = 9
+        UserMode7 = 10
+        UserMode8 = 11
+        UserMode9 = 12
+        UserMode10 = 13
     }
 
     %% Styling

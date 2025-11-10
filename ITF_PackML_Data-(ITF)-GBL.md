@@ -30,6 +30,10 @@ classDiagram
         +p_eActReqMode : E_PackML_Mode
         +p_eActReqState : E_PackML_State
         +p_eActState : E_PackML_State
+        +p_eReqMode : E_PackML_Mode
+        +p_nActReqSubState : INT
+        +p_nActSubState : INT
+        +p_tmStateTime : TIME
     }
 
     %% Styling
