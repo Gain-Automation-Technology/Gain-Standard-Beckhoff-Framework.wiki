@@ -22,7 +22,7 @@ classDiagram
         +i_sMessageType : STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)
         +i_sStartCharacters : STRING
         +i_sStopCharacters : STRING
-        +i_sSeperationCharacters : STRING
+        +i_sSeparationCharacters : STRING
         +iq_asMessageSegments : ARRAY[1..GVL_TcpIpResponder.c_nMaxMessageSeqments-2] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)
     }
 ```
@@ -34,7 +34,7 @@ classDiagram
 |------|------|----------|---------------|-------------|
 | iq_asMessageSegments | InOut | ARRAY[1..GVL_TcpIpResponder.c_nMaxMessageSeqments-2] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize) | F_sCreateMessage |  |
 | i_sMessageType | Input | STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize) | F_sCreateMessage |  |
-| i_sSeperationCharacters | Input | STRING | F_sCreateMessage |  |
+| i_sSeparationCharacters | Input | STRING | F_sCreateMessage |  |
 | i_sStartCharacters | Input | STRING | F_sCreateMessage |  |
 | i_sStopCharacters | Input | STRING | F_sCreateMessage |  |
 
@@ -46,7 +46,7 @@ classDiagram
 | `i_sMessageType` | `STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)` | `` |  |
 | `i_sStartCharacters` | `STRING` | `` |  |
 | `i_sStopCharacters` | `STRING` | `` |  |
-| `i_sSeperationCharacters` | `STRING` | `` |  |
+| `i_sSeparationCharacters` | `STRING` | `` |  |
 
 
 ## InOuts

@@ -32,6 +32,7 @@ classDiagram
         +s_bStaForce_On : BOOL
         +s_bActForce_Value : BOOL
         +s_bReqOutput : BOOL
+        +s_bFirstCycle : BOOL
     }
 
     class FB_BaseExt {

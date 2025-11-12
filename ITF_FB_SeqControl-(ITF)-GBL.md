@@ -23,6 +23,7 @@ classDiagram
         <<interface>>
         +p_bStaEntry : BOOL
         +p_bStaError : BOOL
+        +p_bStaIdle : BOOL
         +p_bStaReady : BOOL
         +p_nActStep : INT
         +p_rstaHistory : REFERENCE TO ARRAY[1..10] OF T_MaxString
@@ -108,6 +109,19 @@ Entry of step is active, First pc scan a sequencer step is called
 
 ```st
 PROPERTY p_bStaError : BOOL
+```
+
+**Access:** Read
+
+</details>
+
+<details>
+<summary><strong>p_bStaIdle</strong> : BOOL</summary>
+
+Idle step is active
+
+```st
+PROPERTY p_bStaIdle : BOOL
 ```
 
 **Access:** Read

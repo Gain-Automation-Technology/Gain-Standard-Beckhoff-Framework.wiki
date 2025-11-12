@@ -5,12 +5,12 @@
 
 # GBL_Camming Library
 
-**Version:** 1.3.4.1
+**Version:** 2.1.1.0
 
 
 ---
 
-## � Dependencies
+## Dependencies
 
 
 ### Library Dependencies
@@ -30,6 +30,40 @@ _No libraries depend on this library._
 
 ---
 
+## Structure
+
+<div>
+<p><em>Source:</em> <code>D:/a/Gain-Beckhoff-Library-v2/Gain-Beckhoff-Library-v2/GBL_Camming/GBL_Camming</code></p>
+<ul>
+<li><details><summary>POUs</summary>
+<ul>
+<li><details><summary>4_Control_Modules</summary>
+<ul>
+<li><details><summary>CM_Servo_Camming</summary>
+<ul>
+<li>CM_Servo_CammingAddon.TcPOU</li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li><details><summary>5_Auxiliary</summary>
+<ul>
+<li><details><summary>NC functions</summary>
+<ul>
+<li>E_CalcMasterPos.TcDUT</li>
+<li>FB_CalcMasterPosFromCamTable.TcPOU</li>
+<li>FB_CamTableCalcMasterPosition.TcPOU</li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+</ul>
+</div>
+
+---
+
 ## 📁 Major Categories
 
 ### Primary Library Sections
@@ -39,7 +73,7 @@ _No libraries depend on this library._
 
 ---
 
-## 🔧 POUs (Program Organization Units)
+<details><summary><strong>🔧 POUs</strong> (3)</summary>
 
 ### Function Blocks (FB)
 - [CM_Servo_CammingAddon](CM_Servo_CammingAddon-(POU)-GBL_Camming)
@@ -56,9 +90,11 @@ _No Programs found._
 _No other POUs found._
 
 
+ </details>
+
 ---
 
-## 📊 Data Types (DUTs)
+<details><summary><strong>📊 Data Types (DUTs)</strong> (1)</summary>
 
 ### Enumerations (ENUM)
 - [E_CalcMasterPos](E_CalcMasterPos-(DUT)-GBL_Camming)
@@ -73,11 +109,17 @@ _No Unions found._
 _No other Data Types found._
 
 
+ </details>
+
 ---
 
 
+ </details>
+
 ---
 
+
+ </details>
 
 ---
 

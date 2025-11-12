@@ -21,7 +21,7 @@ classDiagram
     class F_sParseBuffer {
         +i_sStartCharacters : STRING
         +i_sStopCharacters : STRING
-        +i_sSeperationCharacters : STRING
+        +i_sSeparationCharacters : STRING
         +i_bEnableCheckMessageLength : BOOL
         +i_bEnableLogging : BOOL
         +i_itfResponder : ITF_TcpIp_Responder
@@ -40,7 +40,7 @@ classDiagram
 | i_bEnableCheckMessageLength | Input | BOOL | F_sParseBuffer | Enable checking the length of the message with the value found in the first segment of the message. If message length is incorrect, the message will be ignored. |
 | i_bEnableLogging | Input | BOOL | F_sParseBuffer | Write some debug information to output window |
 | [i_itfResponder](ITF_TcpIp_Responder-%28ITF%29-GBL) | Input | ITF_TcpIp_Responder | F_sParseBuffer | An interface variable is always a reference, therefore the prefix 'iq_' is correct. |
-| i_sSeperationCharacters | Input | STRING | F_sParseBuffer |  |
+| i_sSeparationCharacters | Input | STRING | F_sParseBuffer |  |
 | i_sStartCharacters | Input | STRING | F_sParseBuffer |  |
 | i_sStopCharacters | Input | STRING | F_sParseBuffer |  |
 
@@ -51,7 +51,7 @@ classDiagram
 | ---- | ---- | ---- | ----------- |
 | `i_sStartCharacters` | `STRING` | `` |  |
 | `i_sStopCharacters` | `STRING` | `` |  |
-| `i_sSeperationCharacters` | `STRING` | `` |  |
+| `i_sSeparationCharacters` | `STRING` | `` |  |
 | `i_bEnableCheckMessageLength` | `BOOL` | `FALSE` | Enable checking the length of the message with the value found in the first segment of the message. If message length is incorrect, the message will be ignored. |
 | `i_bEnableLogging` | `BOOL` | `FALSE` | Write some debug information to output window |
 | `i_itfResponder` | [ITF_TcpIp_Responder](ITF_TcpIp_Responder-%28ITF%29-GBL) | `` | An interface variable is always a reference, therefore the prefix 'iq_' is correct. |

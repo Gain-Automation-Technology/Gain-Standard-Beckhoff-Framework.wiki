@@ -36,7 +36,7 @@ classDiagram
         +p_sCfgDirectory
         +p_sCfgFileExtension
         +p_sCfgFileName
-        +p_sCfgSeperationChars
+        +p_sCfgSeparationChars
         +p_sInstancePath : FB_Base
         +s_bBufferA : BOOL
         +s_sLogString : STRING(999)
@@ -60,7 +60,7 @@ classDiagram
         +s_sCfgFileName : T_MaxString
         +s_sCfgFileExtension : STRING(3)
         +s_sCfgDirectory : T_MaxString
-        +s_sCfgSeperationChars : STRING(5)
+        +s_sCfgSeparationChars : STRING(5)
         +s_nCfgMaxBufferFlushIntervalMs : UINT
         +s_nIsErrorCode : UDINT
         +s_nCfgFileLifeTime : UDINT
@@ -102,7 +102,7 @@ classDiagram
 | p_sCfgDirectory | Property | T_MaxString | FB_LoggerToFile | Name of the directory. Example 'C:\Log\' |
 | p_sCfgFileExtension | Property | STRING(3) | FB_LoggerToFile | File name extension Example 'csv' |
 | p_sCfgFileName | Property | T_MaxString | FB_LoggerToFile | Set the file name without extension and path |
-| p_sCfgSeperationChars | Property | STRING(5) | FB_LoggerToFile | Seperation chars between variables. Example ', ' |
+| p_sCfgSeparationChars | Property | STRING(5) | FB_LoggerToFile | Separation chars between variables. Example ', ' |
 | p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 
 ## Relationships

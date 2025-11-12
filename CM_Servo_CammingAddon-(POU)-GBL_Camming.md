@@ -99,7 +99,7 @@ Returns TRUE if cam-coupling was succesful
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bCmdReset` | `BOOL` | INPUT |  |
+| `i_bCmdExecute` | `BOOL` | INPUT |  |
 | `i_fMasterOffset` | `LREAL` | INPUT |  |
 | `i_fSlaveOffset` | `LREAL` | INPUT |  |
 | `i_fMasterScale` | `LREAL` | INPUT |  |
@@ -126,7 +126,7 @@ Returns TRUE if scale adjustment was succesful
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bCmdReset` | `BOOL` | INPUT |  |
+| `i_bCmdExecute` | `BOOL` | INPUT |  |
 | `i_fSlaveOffset` | `LREAL` | INPUT |  |
 | `i_fMasterOffset` | `LREAL` | INPUT |  |
 | `i_fSlaveScale` | `LREAL` | INPUT |  |

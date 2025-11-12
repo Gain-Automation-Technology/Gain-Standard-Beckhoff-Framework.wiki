@@ -24,11 +24,11 @@ classDiagram
         +m_InitLog()
         +m_Main()
         +p_eSeverityLevel
-        +p_sCfgSeperationChars
+        +p_sCfgSeparationChars
         +p_sInstancePath : FB_Base
         +s_sLogString : STRING(500)
         +s_bAddSeperator : BOOL
-        +s_sSeperationChars : STRING(5)
+        +s_sSeparationChars : STRING(5)
         +s_eSeverityLevel : E_LogSeverity
     }
 
@@ -54,7 +54,7 @@ classDiagram
 | m_InitLog | Method |  | FB_LoggerToOutput | Method to add the header to the logger. Takes as input the instance name, the method name, function name and a description. |
 | m_Main | Method |  | FB_LoggerToOutput | Main method of the FB |
 | [p_eSeverityLevel](E_LogSeverity-%28DUT%29-GBL) | Property | E_LogSeverity | FB_LoggerToOutput | minimum Severity level to log |
-| p_sCfgSeperationChars | Property | STRING(5) | FB_LoggerToOutput | Seperation chars between variables. Example ', ' |
+| p_sCfgSeparationChars | Property | STRING(5) | FB_LoggerToOutput | Separation chars between variables. Example ', ' |
 | p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 
 ## Relationships

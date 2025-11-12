@@ -22,10 +22,10 @@ classDiagram
         +m_Main() : FB_Base
         +p_sInstancePath : FB_Base
         +s_bInitInterfacesDone : BOOL
-        +s_itfStatistics_fbBase : ITF_BaseExt_Statistics
-        +s_fbStatistics_fbBase : FB_BaseExt_Statistics
-        +s_itfConfig_fbBase : ITF_BaseExt_Config
-        +s_fbConfig_fbBase : FB_BaseExt_Config
+        +s_itfStatistics_fbBaseExt : ITF_BaseExt_Statistics
+        +s_fbStatistics_fbBaseExt : FB_BaseExt_Statistics
+        +s_itfConfig_fbBaseExt : ITF_BaseExt_Config
+        +s_fbConfig_fbBaseExt : FB_BaseExt_Config
     }
 
     class FB_Base {

@@ -88,7 +88,7 @@ Returns TRUE if coupling was succesful
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bCmdReset` | `BOOL` | INPUT |  |
+| `i_bCmdExecute` | `BOOL` | INPUT |  |
 | `i_fAcceleration` | `LREAL` | INPUT |  |
 | `i_fDeceleration` | `LREAL` | INPUT |  |
 | `i_fJerk` | `LREAL` | INPUT |  |
@@ -110,7 +110,7 @@ Returns TRUE if coupling was succesful
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bCmdReset` | `BOOL` | INPUT |  |
+| `i_bCmdExecute` | `BOOL` | INPUT |  |
 | `i_fAcceleration` | `LREAL` | INPUT |  |
 | `i_fDeceleration` | `LREAL` | INPUT |  |
 | `i_fJerk` | `LREAL` | INPUT |  |

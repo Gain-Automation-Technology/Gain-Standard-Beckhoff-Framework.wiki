@@ -25,7 +25,7 @@ classDiagram
         +m_Main()
         +p_eSeverityLevel
         +p_nCfgMaxBufferFlushIntervalMs
-        +p_sCfgSeperationChars
+        +p_sCfgSeparationChars
         +p_sInstancePath : FB_Base
         +s_bAddSeperator : BOOL
         +s_nCycleCnt : UDINT
@@ -38,7 +38,7 @@ classDiagram
         +s_nToHmiBufferToWrite : INT
         +s_nToHmiWriteSize : DWORD
         +s_nFromHmiBufferWriteDone : INT
-        +s_sSeperationChars : STRING(5)
+        +s_sSeparationChars : STRING(5)
         +s_nMaxBufferFlushIntervalMs : UINT
         +s_eSeverityLevel : E_LogSeverity
     }
@@ -66,7 +66,7 @@ classDiagram
 | m_Main | Method |  | FB_LoggerToDB | Main method of the FB |
 | [p_eSeverityLevel](E_LogSeverity-%28DUT%29-GBL) | Property | E_LogSeverity | FB_LoggerToDB | minimum Severity level to log |
 | p_nCfgMaxBufferFlushIntervalMs | Property | UINT | FB_LoggerToDB | Maximum time data stays in buffers in ms |
-| p_sCfgSeperationChars | Property | STRING(5) | FB_LoggerToDB | Seperation chars between variables. Example ', ' |
+| p_sCfgSeparationChars | Property | STRING(5) | FB_LoggerToDB | Separation chars between variables. Example ', ' |
 | p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 
 ## Relationships

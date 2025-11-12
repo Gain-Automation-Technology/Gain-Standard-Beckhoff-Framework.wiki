@@ -10,7 +10,7 @@
 
 ---
 
-## � Dependencies
+## Dependencies
 
 
 ### Library Dependencies
@@ -30,6 +30,46 @@ The following libraries depend on this library:
 
 ---
 
+## Structure
+
+<div>
+<p><em>Source:</em> <code>D:/a/Gain-Beckhoff-Library-v2/Gain-Beckhoff-Library-v2/GBL_Base/GBL_Base</code></p>
+<ul>
+<li><details><summary>GVLs</summary>
+<ul>
+<li>GVL_Constants.TcGVL</li>
+<li>GVL_GBL_License.TcGVL</li>
+<li>GVL_License.TcGVL</li>
+</ul>
+</details></li>
+<li><details><summary>POUs</summary>
+<ul>
+<li><details><summary>1_Management_Layer</summary>
+<ul>
+<li><details><summary>LicenseManagement</summary>
+<ul>
+<li>FB_LicenseManager.TcPOU</li>
+</ul>
+<ul>
+<li><details><summary>DUTs</summary>
+<ul>
+<li>E_FB_License_ShutDown.TcDUT</li>
+<li>E_LicenseNotValidAction.TcDUT</li>
+<li>ST_FingerPrint.TcDUT</li>
+<li>ST_OemLicense.TcDUT</li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+</ul>
+</div>
+
+---
+
 ## 📁 Major Categories
 
 ### Primary Library Sections
@@ -38,7 +78,7 @@ The following libraries depend on this library:
 
 ---
 
-## 🔧 POUs (Program Organization Units)
+<details><summary><strong>🔧 POUs</strong> (1)</summary>
 
 ### Function Blocks (FB)
 - [FB_LicenseManager](FB_LicenseManager-(POU)-GBL_Base)
@@ -53,9 +93,11 @@ _No Programs found._
 _No other POUs found._
 
 
+ </details>
+
 ---
 
-## 📊 Data Types (DUTs)
+<details><summary><strong>📊 Data Types (DUTs)</strong> (4)</summary>
 
 ### Enumerations (ENUM)
 - [E_FB_License_ShutDown](E_FB_License_ShutDown-(DUT)-GBL_Base)
@@ -72,17 +114,23 @@ _No Unions found._
 _No other Data Types found._
 
 
+ </details>
+
 ---
 
-## 🌐 Global Variable Lists (GVLs)
+<details><summary><strong>🌐 Global Variable Lists (GVLs)</strong> (3)</summary>
 
 - [GVL_Constants](GVL_Constants-(GVL)-GBL_Base)
 - [GVL_GBL_License](GVL_GBL_License-(GVL)-GBL_Base)
 - [GVL_License](GVL_License-(GVL)-GBL_Base)
 
 
+ </details>
+
 ---
 
+
+ </details>
 
 ---
 

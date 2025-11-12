@@ -41,11 +41,11 @@ classDiagram
         +s_bStaInputOsf : BOOL
         +s_bStaInputRawOsr : BOOL
         +s_bStaInputRawOsf : BOOL
-        +s_bStaInputPrev : BOOL
+        +s_bStaInputPrevFiltered : BOOL
+        +s_bStaInputPrevRaw : BOOL
         +s_tonShiftTime : TP
         +s_tmShiftDuration : TIME
-        +s_osrStaInputFilt : R_TRIG
-        +s_osfStaInputFilt : F_TRIG
+        +s_bFirstCycle : BOOL
         +s_bStaSimulation_On : BOOL
         +s_bActSimulation_Value : BOOL
     }

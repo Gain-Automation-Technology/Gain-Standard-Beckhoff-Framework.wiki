@@ -24,7 +24,7 @@ classDiagram
         +m_InitLog()
         +m_Main()
         +p_eSeverityLevel
-        +p_sCfgSeperationChars
+        +p_sCfgSeparationChars
         +p_stDebugEventEntry
         +p_stErrorEventEntry
         +p_stFatalEventEntry
@@ -37,7 +37,7 @@ classDiagram
         +s_sPouName : T_MaxString
         +s_sInstance : T_MaxString
         +s_bAddSeperator : BOOL
-        +s_sSeperationChars : STRING(5)
+        +s_sSeparationChars : STRING(5)
         +s_eSeverityLevel : E_LogSeverity
         +s_fbMsgFatal : FB_TcMessage
         +s_fbMsgError : FB_TcMessage
@@ -75,7 +75,7 @@ classDiagram
 | m_InitLog | Method |  | FB_LoggerToTcEvent | Method to add the header to the logger. Takes as input the instance name, the method name, function name and a description. |
 | m_Main | Method |  | FB_LoggerToTcEvent | Main method of the FB |
 | [p_eSeverityLevel](E_LogSeverity-%28DUT%29-GBL) | Property | E_LogSeverity | FB_LoggerToTcEvent | minimum Severity level to log |
-| p_sCfgSeperationChars | Property | STRING(5) | FB_LoggerToTcEvent | Seperation chars between variables. Example ', ' |
+| p_sCfgSeparationChars | Property | STRING(5) | FB_LoggerToTcEvent | Separation chars between variables. Example ', ' |
 | p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GBL) |  |
 | p_stDebugEventEntry | Property | TcEventEntry | FB_LoggerToTcEvent | Set Debug event entry |
 | p_stErrorEventEntry | Property | TcEventEntry | FB_LoggerToTcEvent | Set Error event entry |
