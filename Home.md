@@ -5,7 +5,7 @@
 
 
 
-# Welcome to Gain Beckhoff Library
+# Welcome to Gain Standard Beckhoff Framework
 
 Gain Automation Technology is a leading provider of advanced automation solutions, specializing in Beckhoff TwinCAT PLC systems and industrial software. Our mission is to empower machine builders and system integrators with robust, modular, and scalable automation libraries that accelerate development and ensure reliability in demanding industrial environments.
 
