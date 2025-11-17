@@ -2,7 +2,7 @@
 
 [Home](Home)
 
-This glossary defines the terminology used throughout the GBL library documentation.
+This glossary defines the terminology used throughout the GSBF library documentation.
 
 ---
 
@@ -41,7 +41,7 @@ An **Interface** defines a contract that Function Blocks can implement, ensuring
 
 ---
 
-## GBL-Specific Terminology
+## GSBF-Specific Terminology
 
 ### Control Module (CM)
 A **Control Module** is a specialized Function Block that encapsulates hardware control logic. Common types:
@@ -67,7 +67,7 @@ An **Equipment Module** represents a complete machine subsystem composed of mult
 The **Management Layer** provides system-wide services:
 
 - **Alarm Management**: `FB_AlarmHandler`, `FB_AlarmManager`, `FB_AlarmCollector`
-- **License Management**: `FB_LicenseManager` (GBL_Base)
+- **License Management**: `FB_LicenseManager` (GSBF_License)
 - **Machine Controls**: Start/Stop/Reset functionality
 - **PackML Management**: ISA-88 state management
 
@@ -151,4 +151,4 @@ The **Management Layer** provides system-wide services:
 
 ---
 
-<!-- generated: 12-11-2025 16:47 UTC +02:00 -->
+<!-- generated: 17-11-2025 16:57 UTC +02:00 -->

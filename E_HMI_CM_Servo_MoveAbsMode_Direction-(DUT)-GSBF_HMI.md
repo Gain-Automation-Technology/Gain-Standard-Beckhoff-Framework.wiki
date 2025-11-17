@@ -1,0 +1,48 @@
+
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_HMI-library" style="text-decoration:none;">⬅️ Back to GSBF_HMI Library</a>
+</div>
+
+[Home](Home) · [Data Types](all-Data-Types) · [GSBF_HMI](GSBF_HMI-library)
+
+Source: [GSBF_HMI/POUs/4_Control_Modules/HMI_CM_Servo/DUT/E_HMI_CM_Servo_MoveAbsMode_Direction.TcDUT](https://github.com/Gain-Automation-Technology/GSBF_HMI/blob/main/GSBF_HMI/POUs/4_Control_Modules/HMI_CM_Servo/DUT/E_HMI_CM_Servo_MoveAbsMode_Direction.TcDUT)
+
+# E_HMI_CM_Servo_MoveAbsMode_Direction (ENUM)
+
+## Structure
+
+```mermaid
+classDiagram
+    class E_HMI_CM_Servo_MoveAbsMode_Direction {
+        <<enumeration>>
+        MoveToAbsPosition,				// Move to an absolute position
+        MoveToModuloPosShortestWay,		// Move to a modulo position with the shortest way (forward or reverse
+    }
+
+    %% Styling
+    classDef enumClass fill:#fff2cc,stroke:#d6b656,stroke-width:2px
+    class E_HMI_CM_Servo_MoveAbsMode_Direction enumClass
+```
+
+## Members
+
+| Name | Type | Init | 			Description			 |
+| ---- | ---- | ---- | ----------- |
+| `MoveToAbsPosition,				// Move to an absolute position` |``| `` |  |
+| `MoveToModuloPosShortestWay,		// Move to a modulo position with the shortest way (forward or reverse` |``| `` |  |
+
+## Declaration
+
+```st
+{attribute 'qualified_only'}
+{attribute 'strict'}
+TYPE E_HMI_CM_Servo_MoveAbsMode_Direction :
+(
+	MoveToAbsPosition,				// Move to an absolute position
+	MoveToModuloPosShortestWay,		// Move to a modulo position with the shortest way (forward or reverse)
+	MoveToModuloPosAllwaysPositive,	// Move to a modulo position allways forwards
+	MoveToModuloPosAllwaysNegative	// Move to a modulo position always reverse
+);
+END_TYPE
+```
+

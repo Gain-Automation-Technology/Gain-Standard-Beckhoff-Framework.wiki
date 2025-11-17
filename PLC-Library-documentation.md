@@ -8,29 +8,29 @@
 Below are the available libraries. Click a card to browse its documentation.
 
 <div style="display:flex; gap:16px; flex-wrap:wrap;">
-<a href="GBL-library" style="flex:1 1 260px; text-decoration:none;">
+<a href="GSBF_Common-library" style="flex:1 1 260px; text-decoration:none;">
 <div style="border:1px solid #ddd; border-radius:8px; padding:16px;">
-  <strong>GBL</strong>
+  <strong>GSBF_Common</strong>
 </div>
 </a>
-<a href="GBL_Base-library" style="flex:1 1 260px; text-decoration:none;">
+<a href="GSBF_License-library" style="flex:1 1 260px; text-decoration:none;">
 <div style="border:1px solid #ddd; border-radius:8px; padding:16px;">
-  <strong>GBL_Base</strong>
+  <strong>GSBF_License</strong>
 </div>
 </a>
-<a href="GBL_HMI-library" style="flex:1 1 260px; text-decoration:none;">
+<a href="GSBF_HMI-library" style="flex:1 1 260px; text-decoration:none;">
 <div style="border:1px solid #ddd; border-radius:8px; padding:16px;">
-  <strong>GBL_HMI</strong>
+  <strong>GSBF_HMI</strong>
 </div>
 </a>
-<a href="GBL_FlyingSaw-library" style="flex:1 1 260px; text-decoration:none;">
+<a href="GSBF_FlyingSaw-library" style="flex:1 1 260px; text-decoration:none;">
 <div style="border:1px solid #ddd; border-radius:8px; padding:16px;">
-  <strong>GBL_FlyingSaw</strong>
+  <strong>GSBF_FlyingSaw</strong>
 </div>
 </a>
-<a href="GBL_Camming-library" style="flex:1 1 260px; text-decoration:none;">
+<a href="GSBF_Camming-library" style="flex:1 1 260px; text-decoration:none;">
 <div style="border:1px solid #ddd; border-radius:8px; padding:16px;">
-  <strong>GBL_Camming</strong>
+  <strong>GSBF_Camming</strong>
 </div>
 </a>
 </div>

@@ -1,0 +1,88 @@
+
+<div style="margin-bottom: 12px;">
+	<a href="PLC-Library-documentation" style="text-decoration:none;">⬅️ Back to PLC Library documentation</a>
+</div>
+
+# GSBF_License Library
+
+**Version:** 1.0.0.0
+
+
+---
+
+## Dependencies
+
+
+### Library Dependencies
+
+
+**External Libraries:**
+- **Tc2_Standard** (`Tc2_Standard`)
+- **Tc2_System** (`Tc2_System`)
+- **Tc2_Utilities** (`Tc2_Utilities`)
+- **Tc3_Module** (`Tc3_Module`)
+
+
+### Used By
+_No libraries depend on this library._
+
+
+---
+
+## 📁 Major Categories
+
+### Primary Library Sections
+- [📁 1. Management Layer](POUs-1_Management_Layer-GSBF_License)
+
+
+---
+
+## Structure
+
+<div>
+<p><em>Source:</em> <code>D:/a/GSBF_Automation/GSBF_Automation/GSBF_License/GSBF_License</code></p>
+<ul>
+<li><details><summary>GVLs</summary>
+<ul>
+<li>GVL_Constants.TcGVL</li>
+<li>GVL_GSBF_License.TcGVL</li>
+<li>GVL_License.TcGVL</li>
+</ul>
+</details></li>
+<li><details><summary>POUs</summary>
+<ul>
+<li><details><summary>1_Management_Layer</summary>
+<ul>
+<li><details><summary>LicenseManagement</summary>
+<ul>
+<li>FB_LicenseManager.TcPOU</li>
+</ul>
+<ul>
+<li><details><summary>DUTs</summary>
+<ul>
+<li>E_FB_License_ShutDown.TcDUT</li>
+<li>E_LicenseNotValidAction.TcDUT</li>
+<li>ST_FingerPrint.TcDUT</li>
+<li>ST_OemLicense.TcDUT</li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+</ul>
+</div>
+
+---
+
+
+
+## 🔗 Quick Links
+
+- [📄 All POUs Overview](All-POUs)
+- [📄 All Data Types Overview](All-Data-Types)
+- [📄 All Interfaces Overview](All-Interfaces)
+- [🏠 Return to Home](Home)
+- [📚 Library Documentation](PLC-Library-documentation)

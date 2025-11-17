@@ -5,7 +5,7 @@
 
 <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 30px; border-radius: 12px; margin-bottom: 32px; color: white; text-align: center;">
   <h1 style="margin: 0; color: white; font-size: 32px; font-weight: 600;">📚 How-to Guides</h1>
-  <p style="margin: 12px 0 0 0; opacity: 0.9; font-size: 18px;">Comprehensive guides for using and implementing Gain Beckhoff Library components</p>
+  <p style="margin: 12px 0 0 0; opacity: 0.9; font-size: 18px;">Comprehensive guides for using and implementing Gain Standard Beckhoff Framework components</p>
 </div>
 
 <div style="background: #f8f9fa; border-left: 4px solid #28a745; padding: 20px; margin-bottom: 32px; border-radius: 0 8px 8px 0;">
@@ -107,7 +107,7 @@
 
 <div style="margin-top: 48px; padding-top: 24px; border-top: 2px solid #e1e5e9; text-align: center; color: #8b949e;">
   <p style="margin: 0; font-size: 14px;">
-    <em>Generated: 12-11-2025 16:47 UTC +02:00</em> • 
-    <a href="https://github.com/Gain-Automation-Technology/Gain-Beckhoff-Library-V2" style="color: #0969da; text-decoration: none;">View Repository</a>
+    <em>Generated: 17-11-2025 16:57 UTC +02:00</em> • 
+    <a href="https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework-Internal" style="color: #0969da; text-decoration: none;">View Repository</a>
   </p>
 </div>

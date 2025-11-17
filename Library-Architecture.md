@@ -1,6 +1,6 @@
 # Library Architecture
 
-This page provides an overview of the Gain Beckhoff Library ecosystem, showing how different libraries depend on each other.
+This page provides an overview of the Gain Standard Beckhoff Framework ecosystem, showing how different libraries depend on each other.
 
 ## Dependency Graph
 
@@ -8,15 +8,14 @@ The following diagram shows the relationships between libraries:
 
 ```mermaid
 graph TD
-    GBL["GBL"]:::core
-    GBL_Base["GBL_Base"]:::base
-    GBL_Camming["GBL_Camming"]:::module
-    GBL_FlyingSaw["GBL_FlyingSaw"]:::module
-    GBL_HMI["GBL_HMI"]:::module
-    GBL --> GBL_Base
-    GBL_HMI --> GBL
-    GBL_FlyingSaw --> GBL
-    GBL_Camming --> GBL
+    GSBF_Camming["GSBF_Camming"]:::module
+    GSBF_Common["GSBF_Common"]:::module
+    GSBF_FlyingSaw["GSBF_FlyingSaw"]:::module
+    GSBF_HMI["GSBF_HMI"]:::module
+    GSBF_License["GSBF_License"]:::base
+    GSBF_HMI --> GSBF_Common
+    GSBF_FlyingSaw --> GSBF_Common
+    GSBF_Camming --> GSBF_Common
 
     classDef base fill:#e1f5e1,stroke:#4caf50,stroke-width:3px
     classDef core fill:#e3f2fd,stroke:#2196f3,stroke-width:3px
@@ -32,40 +31,34 @@ graph TD
 
 ## Library Descriptions
 
-### [GBL](GBL-library)
+### [GSBF_Camming](GSBF_Camming-library)
 _No description available_
 
 **Dependencies:**
-- [Gain Beckhoff Base Library](GBL_Base-library)
+- [GSBF_Common](GSBF_Common-library)
 
-**Used By:**
-- [GBL_HMI](GBL_HMI-library)
-- [GBL_FlyingSaw](GBL_FlyingSaw-library)
-- [GBL_Camming](GBL_Camming-library)
-
-### [GBL_Base](GBL_Base-library)
+### [GSBF_Common](GSBF_Common-library)
 _No description available_
 
 **Used By:**
-- [GBL](GBL-library)
+- [GSBF_HMI](GSBF_HMI-library)
+- [GSBF_FlyingSaw](GSBF_FlyingSaw-library)
+- [GSBF_Camming](GSBF_Camming-library)
 
-### [GBL_Camming](GBL_Camming-library)
+### [GSBF_FlyingSaw](GSBF_FlyingSaw-library)
 _No description available_
 
 **Dependencies:**
-- [Gain Beckhoff Library](GBL-library)
+- [GSBF_Common](GSBF_Common-library)
 
-### [GBL_FlyingSaw](GBL_FlyingSaw-library)
+### [GSBF_HMI](GSBF_HMI-library)
 _No description available_
 
 **Dependencies:**
-- [Gain Beckhoff Library](GBL-library)
+- [GSBF_Common](GSBF_Common-library)
 
-### [GBL_HMI](GBL_HMI-library)
+### [GSBF_License](GSBF_License-library)
 _No description available_
-
-**Dependencies:**
-- [Gain Beckhoff Library](GBL-library)
 
 ## External Dependencies
 

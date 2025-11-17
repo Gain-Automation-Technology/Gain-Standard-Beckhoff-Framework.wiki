@@ -5,17 +5,17 @@
 
 
 
-# Welcome to Gain Standard Beckhoff Framework
+# Welcome to the Gain Standard Beckhoff Framework
 
 Gain Automation Technology is a leading provider of advanced automation solutions, specializing in Beckhoff TwinCAT PLC systems and industrial software. Our mission is to empower machine builders and system integrators with robust, modular, and scalable automation libraries that accelerate development and ensure reliability in demanding industrial environments.
 
-This documentation is your gateway to the Gain Beckhoff Library. A comprehensive suite of reusable PLC components, HMI controls, and automation tools designed to streamline your engineering workflow.
+This documentation is your gateway to the Gain Standard Beckhoff Framework. A comprehensive suite of reusable PLC components, HMI controls, and automation tools designed to streamline your engineering workflow.
 
 > **💬 Have a question or want to start a discussion?**  
-> Please use the [GitHub Discussions tab](https://github.com/Gain-Automation-Technology/Public-Gain-Beckhoff-Library/discussions) to ask questions, share ideas, or connect with the community.
+> Please use the [GitHub Discussions tab](https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework/discussions) to ask questions, share ideas, or connect with the community.
 >
 > **🐞 Found a bug or want to request a feature?**  
-> Please use the [GitHub Issues tab](https://github.com/Gain-Automation-Technology/Public-Gain-Beckhoff-Library/issues) to report bugs or suggest new features.
+> Please use the [GitHub Issues tab](https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework/issues) to report bugs or suggest new features.
 
 ---
 ## 📚 Quick Reference
