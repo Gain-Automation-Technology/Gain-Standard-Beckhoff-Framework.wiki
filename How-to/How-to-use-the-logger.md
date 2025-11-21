@@ -142,7 +142,7 @@ s_fbOutput_Logger.p_sCfgSeparationChars := ';';
 g_fbLogger.m_AddLogger(s_fbOutput_Logger);
 ```
 Result:
-<img width="2142" height="396" alt="image" src="https://github.com/user-attachments/assets/87450f90-de3b-4301-890d-403c8a489d40" />
+<img src="https://github.com/user-attachments/assets/87450f90-de3b-4301-890d-403c8a489d40" />
 
 ## Event logger
 The event logger write log information to the Twincat event logger.
@@ -159,7 +159,7 @@ s_fbTcEvent_Logger.p_sCfgSeparationChars := ',';
 g_fbLogger.m_AddLogger(s_fbTcEvent_Logger);
 ```
 Result:
-<img width="1747" height="280" alt="image" src="https://github.com/user-attachments/assets/b527dfe4-80ed-44d4-813a-1ef9ca5223b9" />
+<img src="https://github.com/user-attachments/assets/b527dfe4-80ed-44d4-813a-1ef9ca5223b9" />
 
 # Severity
 The maximum severity can be set for each logger and the core logger. The severity can be changed in the cycle of the program. This use full to log only debug data for a specific piece of code.
