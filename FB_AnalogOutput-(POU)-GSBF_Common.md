@@ -1,87 +1,78 @@
-[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
 
-# FB_AnalogOutput (FUNCTION_BLOCK)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
+
+[Home](Home) · [POUs](all-POUs) · [GSBF_Common](GSBF_Common-library)
 
 Source: [GSBF_Common/POUs/5_Auxiliary/IO/AnalogOutput/FB_AnalogOutput.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/IO/AnalogOutput/FB_AnalogOutput.TcPOU)
 
-## Total Members Overview
 
-| Name | Type | DataType | Inherited from | Description |
-| ---- | ---- | -------- | -------------- | ----------- |
-| `m_ForceOff` | Method | `` | | Turn force value off and reset the force value.
-Returns TRUE if forcing is not turned off. |
-| `m_ForceOn` | Method | `` | | Turn force value on and set the value with i_fValue.
-Returns TRUE if forcing is turned on. |
-| `m_Main` | Method | `` | | Main method of the FB |
-| `p_fStaValueRaw` | Property | `LREAL` | | Raw value of analogue output |
-| `p_fValue` | Property | `LREAL` | | Output data value in engineering units |
-| `p_itfConfig` | Property | `ITF_AnalogOutput_Config` | | Gets the interface to the configuration |
-| `p_sInstancePath` | Property | `T_MaxString` | FB_Base |  |
+# FB_AnalogOutput (FUNCTION_BLOCK)
 
-## Description
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Properties](#properties)
+- [Methods](#methods)
 
 This functionblock writes an analog output
 The Function scales engineering value to the raw output value according to the output configuration (ST_AnalogOutput_Config). 
 It also gives the possibility to locally force the analog output.
 
-## Declaration
+## Class Diagram
+```mermaid
+classDiagram
+    class FB_AnalogOutput {
+        +m_ForceOff()
+        +m_ForceOn()
+        +m_Main()
+        +p_fStaValueRaw
+        +p_fValue
+        +p_itfConfig
+        +p_sInstancePath : FB_Base
+    }
 
-```st
-(* This functionblock writes an analog output
+    class FB_BaseExt {
+    }
 
-The Function scales engineering value to the raw output value according to the output configuration (ST_AnalogOutput_Config). 
-It also gives the possibility to locally force the analog output. *)
-FUNCTION_BLOCK FB_AnalogOutput EXTENDS FB_BaseExt IMPLEMENTS ITF_AnalogOutput
-VAR
-// Config
-	s_itfConfig							: ITF_AnalogOutput_config := s_fbConfig;		// Configuration struct as an interface
-	{attribute 'hide'}
-	s_fbConfig							: FB_AnalogOutput_Config;
+    FB_AnalogOutput --|> FB_BaseExt : extends
 
-// Statistics
-	s_itfStatistics						: ITF_BaseExt_Statistics := s_fbStatistics;
-	{attribute 'hide'}
-	s_fbStatistics						: FB_BaseExt_Statistics;
-	
-// Local var
-	s_fValue							: LREAL;						// Output data value in engineering units
-	s_fbScaleOutput						: FB_Scale;						// FB for scaling Output
-                        				
-// Forcing	            				
-	s_bStaForce_On						: BOOL;
-	s_fActForce_Value					: LREAL;
-                        				
-// IO                   	
-	Q_nStaValue 				AT %Q*	: INT;							// IO var 
-END_VAR
+    class ITF_AnalogOutput {
+        <<interface>>
+    }
+
+    FB_AnalogOutput ..|> ITF_AnalogOutput : implements
 ```
 
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfConfig` | [ITF_AnalogOutput_config](ITF_AnalogOutput_config-%28ITF%29-GSBF_Common) | `s_fbConfig` | Configuration struct as an interface |
-| `s_fbConfig` | [FB_AnalogOutput_Config](FB_AnalogOutput_Config-%28POU%29-GSBF_Common) | `` |  |
-| `s_itfStatistics` | [ITF_BaseExt_Statistics](ITF_BaseExt_Statistics-%28ITF%29-GSBF_Common) | `s_fbStatistics` | Statistics |
-| `s_fbStatistics` | [FB_BaseExt_Statistics](FB_BaseExt_Statistics-%28POU%29-GSBF_Common) | `` |  |
-| `s_fValue` | `LREAL` | `` | Output data value in engineering units |
-| `s_fbScaleOutput` | [FB_Scale](FB_Scale-%28POU%29-GSBF_Common) | `` | FB for scaling Output |
-| `s_bStaForce_On` | `BOOL` | `` | Forcing |
-| `s_fActForce_Value` | `LREAL` | `` |  |
+## Properties
+| Name | Type | DataType | Description |
+| ---- | ---- | ---------- | ----------- |
+| `p_fStaValueRaw` | `LREAL` | FB_AnalogOutput | Raw value of analogue output |
+| `p_fValue` | `LREAL` | FB_AnalogOutput | Output data value in engineering units |
+| `p_itfConfig` | `ITF_AnalogOutput_Config` | FB_AnalogOutput | Gets the interface to the configuration |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
+<details>
+<summary><strong>m_ForceOff</strong></summary>
 
-| Name | Returns |
-| ---- | ------- |
-| `_m_InitInterfaces` | `BOOL` |
-| `m_ForceOff` | `` |
-| `m_ForceOn` | `` |
-| `m_Main` | `` |
+Turn force value off and reset the force value.
+Returns TRUE if forcing is not turned off.
+</details>
+<details>
+<summary><strong>m_ForceOn</strong></summary>
 
-## Properties
+Turn force value on and set the value with i_fValue.
+Returns TRUE if forcing is turned on.
+#### Parameters
 
-| Name | Type |
-| ---- | ---- |
-| `p_fStaValueRaw` | `LREAL` |
-| `p_fValue` | `LREAL` |
-| `p_itfConfig` | `ITF_AnalogOutput_Config` |
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_fValue` | `LREAL` | INPUT |  |
+</details>
+<details>
+<summary><strong>m_Main</strong></summary>
+
+Main method of the FB
+</details>

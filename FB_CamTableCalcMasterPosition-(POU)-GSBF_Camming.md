@@ -1,34 +1,58 @@
-[Home](Home) · [POUs](POUs) · [GSBF_Camming](GSBF_Camming-library)
 
-# FB_CamTableCalcMasterPosition (FUNCTION_BLOCK)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Camming-library" style="text-decoration:none;">⬅️ Back to GSBF_Camming Library</a>
+</div>
+
+[Home](Home) · [POUs](all-POUs) · [GSBF_Camming](GSBF_Camming-library)
 
 Source: [GSBF_Camming/POUs/5_Auxiliary/NC%20functions/FB_CamTableCalcMasterPosition.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Camming/blob/main/GSBF_Camming/POUs/5_Auxiliary/NC%20functions/FB_CamTableCalcMasterPosition.TcPOU)
 
-## Total Members Overview
 
-| Name | Type | DataType | Inherited from | Description |
-| ---- | ---- | -------- | -------------- | ----------- |
-| `m_CalcMasterPosition` | Method | `BOOL` | | Calculate the master position from the actual slave position and cam table. |
+# FB_CamTableCalcMasterPosition (FUNCTION_BLOCK)
 
-## Description
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Properties](#properties)
+- [Methods](#methods)
 
 Calculate the master position from the actual slave position and cam table.
 
-## Declaration
+## Class Diagram
+```mermaid
+classDiagram
+    class FB_CamTableCalcMasterPosition {
+        +m_CalcMasterPosition()
+    }
 
-```st
-//Calculate the master position from the actual slave position and cam table.
-FUNCTION_BLOCK FB_CamTableCalcMasterPosition EXTENDS FB_Base
-VAR_INPUT
-END_VAR
-VAR_OUTPUT
-END_VAR
-VAR
-END_VAR
+    class FB_Base {
+    }
+
+    FB_CamTableCalcMasterPosition --|> FB_Base : extends
 ```
 
-## Methods
 
-| Name | Returns |
-| ---- | ------- |
-| `m_CalcMasterPosition` | `BOOL` |
+## Methods
+<details>
+<summary><strong>m_CalcMasterPosition</strong> → BOOL</summary>
+
+Calculate the master position from the actual slave position and cam table.
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_bStartSequence` | `BOOL` | INPUT |  |
+| `i_fSlavePosition` | `LREAL` | INPUT |  |
+| `i_nCamTableIndex` | `UINT` | INPUT |  |
+| `i_fMasterOffset` | `LREAL` | INPUT |  |
+| `i_fSlaveOffset` | `LREAL` | INPUT |  |
+| `i_fMasterScaling` | `LREAL` | INPUT |  |
+| `i_fSlaveScaling` | `LREAL` | INPUT |  |
+| `i_fMasterStartPosition` | `LREAL` | INPUT |  |
+| `i_fMasterAccuracy` | `LREAL` | INPUT |  |
+| `i_fMasterModuloFactor` | `LREAL` | INPUT |  |
+| `q_fMinMasterPosition` | `LREAL` | OUTPUT |  |
+| `q_fMaxMasterPosition` | `LREAL` | OUTPUT |  |
+#### Returns
+**BOOL**
+</details>

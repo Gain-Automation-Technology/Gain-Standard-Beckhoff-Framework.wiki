@@ -1,49 +1,70 @@
-[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
 
-# FB_CM_Servo_Base_Config (FUNCTION_BLOCK)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
+
+[Home](Home) · [POUs](all-POUs) · [GSBF_Common](GSBF_Common-library)
 
 Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Servo_Base/_Config/FB_CM_Servo_Base_Config.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/4_Control_Modules/Motion/CM_Servo_Base/_Config/FB_CM_Servo_Base_Config.TcPOU)
 
-## Total Members Overview
 
-| Name | Type | DataType | Inherited from | Description |
-| ---- | ---- | -------- | -------------- | ----------- |
-| `p_bEnableManualForward` | Property | `BOOL` | | Get/Set configuration |
-| `p_bEnableManualReverse` | Property | `BOOL` | | Get/Set configuration |
-| `p_itfAlmNotReady` | Property | `ITF_AlarmHandler_Config` | | Get/Set configuration |
-| `m_Main` | Method | `` | FB_Base | Main method of the FB |
-| `p_bEnableCalibration` | Property | `BOOL` | FB_CM_Encoder_Base_Config | Get/Set configuration |
-| `p_eAxisType` | Property | `E_CM_Encoder_AxisType` | FB_CM_Encoder_Base_Config | Get/Set configuration |
-| `p_fSetReferencePos` | Property | `LREAL` | FB_CM_Encoder_Base_Config | Get/Set configuration |
-| `p_itfAlmAxis` | Property | `ITF_AlarmHandler_Config` | FB_CM_Encoder_Base_Config | Get/Set configuration |
-| `p_itfAlmServoCommand` | Property | `ITF_AlarmHandler_Config` | FB_CM_Encoder_Base_Config | Get/Set configuration |
-| `p_itfAlmWriteEncoderOffset` | Property | `ITF_AlarmHandler_Config` | FB_CM_Encoder_Base_Config | Get/Set configuration |
-| `p_stCfgEventEntry` | Property | `TcEventEntry` | FB_CM_Base_Config | Optional. Event entry |
-| `p_sInstancePath` | Property | `T_MaxString` | FB_Base |  |
+# FB_CM_Servo_Base_Config (FUNCTION_BLOCK)
 
-## Declaration
+## Contents
 
-```st
-FUNCTION_BLOCK FB_CM_Servo_Base_Config EXTENDS FB_CM_Encoder_Base_Config  IMPLEMENTS ITF_CM_Servo_Base_Config
-VAR
-    s_itfAlmNotReady : ITF_AlarmHandler_Config; (* The drive has no power *)
-    s_bEnableManualForward : BOOL; (* Manual forward enabled *)
-    s_bEnableManualReverse : BOOL; (* Manual Reverse enabled *)
-END_VAR
+- [Class Diagram](#class-diagram)
+- [Properties](#properties)
+- [Methods](#methods)
+
+
+## Class Diagram
+```mermaid
+classDiagram
+    class FB_CM_Servo_Base_Config {
+        +m_Main() : FB_Base
+        +p_bEnableManualForward
+        +p_bEnableManualReverse
+        +p_itfAlmNotReady
+        +p_bEnableCalibration : FB_CM_Encoder_Base_Config
+        +p_eAxisType : FB_CM_Encoder_Base_Config
+        +p_fSetReferencePos : FB_CM_Encoder_Base_Config
+        +p_itfAlmAxis : FB_CM_Encoder_Base_Config
+        +p_itfAlmServoCommand : FB_CM_Encoder_Base_Config
+        +p_itfAlmWriteEncoderOffset : FB_CM_Encoder_Base_Config
+        +p_stCfgEventEntry : FB_CM_Base_Config
+        +p_sInstancePath : FB_Base
+    }
+
+    class FB_CM_Encoder_Base_Config {
+    }
+
+    FB_CM_Servo_Base_Config --|> FB_CM_Encoder_Base_Config : extends
+
+    class ITF_CM_Servo_Base_Config {
+        <<interface>>
+    }
+
+    FB_CM_Servo_Base_Config ..|> ITF_CM_Servo_Base_Config : implements
 ```
 
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfAlmNotReady` | [ITF_AlarmHandler_Config](ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common) | `` | The drive has no power |
-| `s_bEnableManualForward` | `BOOL` | `` | Manual forward enabled |
-| `s_bEnableManualReverse` | `BOOL` | `` | Manual Reverse enabled |
-
 ## Properties
+| Name | Type | DataType | Description |
+| ---- | ---- | ---------- | ----------- |
+| `p_bEnableManualForward` | `BOOL` | FB_CM_Servo_Base_Config | Get/Set configuration |
+| `p_bEnableManualReverse` | `BOOL` | FB_CM_Servo_Base_Config | Get/Set configuration |
+| `p_itfAlmNotReady` | `ITF_AlarmHandler_Config` | FB_CM_Servo_Base_Config | Get/Set configuration |
+| `p_bEnableCalibration` | `BOOL` | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| `p_eAxisType` | `E_CM_Encoder_AxisType` | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| `p_fSetReferencePos` | `LREAL` | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| `p_itfAlmAxis` | `ITF_AlarmHandler_Config` | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| `p_itfAlmServoCommand` | `ITF_AlarmHandler_Config` | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| `p_itfAlmWriteEncoderOffset` | `ITF_AlarmHandler_Config` | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| `p_stCfgEventEntry` | `TcEventEntry` | FB_CM_Base_Config | Optional. Event entry |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-| Name | Type |
-| ---- | ---- |
-| `p_bEnableManualForward` | `BOOL` |
-| `p_bEnableManualReverse` | `BOOL` |
-| `p_itfAlmNotReady` | `ITF_AlarmHandler_Config` |
+## Methods
+<details>
+<summary><strong>m_Main <em>(inherited from <a href="FB_Base-%28POU%29-GSBF_Common">FB_Base</a>)</em></strong></summary>
+
+Main method of the FB
+</details>

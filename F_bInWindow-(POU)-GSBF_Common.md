@@ -1,46 +1,34 @@
-[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
 
-# F_bInWindow (FUNCTION)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
+
+[Home](Home) · [POUs](all-POUs) · [GSBF_Common](GSBF_Common-library)
 
 Source: [GSBF_Common/POUs/5_Auxiliary/F_bInWindow.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/F_bInWindow.TcPOU)
 
-## Total Members Overview
 
-| Name | Type | DataType | Inherited from | Description |
-| ---- | ---- | -------- | -------------- | ----------- |
-| `i_fCmdValue` | Input | `LREAL` | | Commanded value |
-| `i_fActValue` | Input | `LREAL` | | Actual value |
-| `i_fWindowSize` | Input | `LREAL` | | Window size |
+# F_bInWindow (FUNCTION)
 
-## Description
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Properties](#properties)
+- [Methods](#methods)
 
 Function that checks whether actual value (=i_fActValue) is 
 at commanded value (= i_fCmdValue) within the window marging (= i_fWindowSize).
 Formula: i_fActValue <= i_fCmdValue + (i_fWindowSize / 2.0) AND i_fActValue >= i_fCmdValue - (i_fWindowSize / 2.0)
 Returns TRUE if in range, FALSE if not.
 
-## Declaration
-
-```st
-(* Function that checks whether actual value (=i_fActValue) is 
-at commanded value (= i_fCmdValue) within the window marging (= i_fWindowSize).
-Formula: i_fActValue <= i_fCmdValue + (i_fWindowSize / 2.0) AND i_fActValue >= i_fCmdValue - (i_fWindowSize / 2.0)
-Returns TRUE if in range, FALSE if not.
-*)
-FUNCTION F_bInWindow : BOOL
-VAR_INPUT
-	i_fCmdValue			: LREAL;	// Commanded value
-	i_fActValue			: LREAL;	// Actual value
-	i_fWindowSize		: LREAL;	// Window size
-END_VAR
-VAR
-END_VAR
+## Class Diagram
+```mermaid
+classDiagram
+    class F_bInWindow {
+        +i_fCmdValue : LREAL
+        +i_fActValue : LREAL
+        +i_fWindowSize : LREAL
+    }
 ```
 
-## Inputs
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_fCmdValue` | `LREAL` | `` | Commanded value |
-| `i_fActValue` | `LREAL` | `` | Actual value |
-| `i_fWindowSize` | `LREAL` | `` | Window size |

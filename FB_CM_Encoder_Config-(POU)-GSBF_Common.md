@@ -1,25 +1,64 @@
-[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
 
-# FB_CM_Encoder_Config (FUNCTION_BLOCK)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
+
+[Home](Home) · [POUs](all-POUs) · [GSBF_Common](GSBF_Common-library)
 
 Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Encoder/_Config/FB_CM_Encoder_Config.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/4_Control_Modules/Motion/CM_Encoder/_Config/FB_CM_Encoder_Config.TcPOU)
 
-## Total Members Overview
 
-| Name | Type | DataType | Inherited from | Description |
-| ---- | ---- | -------- | -------------- | ----------- |
-| `m_Main` | Method | `` | FB_Base | Main method of the FB |
-| `p_bEnableCalibration` | Property | `BOOL` | FB_CM_Encoder_Base_Config | Get/Set configuration |
-| `p_eAxisType` | Property | `E_CM_Encoder_AxisType` | FB_CM_Encoder_Base_Config | Get/Set configuration |
-| `p_fSetReferencePos` | Property | `LREAL` | FB_CM_Encoder_Base_Config | Get/Set configuration |
-| `p_itfAlmAxis` | Property | `ITF_AlarmHandler_Config` | FB_CM_Encoder_Base_Config | Get/Set configuration |
-| `p_itfAlmServoCommand` | Property | `ITF_AlarmHandler_Config` | FB_CM_Encoder_Base_Config | Get/Set configuration |
-| `p_itfAlmWriteEncoderOffset` | Property | `ITF_AlarmHandler_Config` | FB_CM_Encoder_Base_Config | Get/Set configuration |
-| `p_stCfgEventEntry` | Property | `TcEventEntry` | FB_CM_Base_Config | Optional. Event entry |
-| `p_sInstancePath` | Property | `T_MaxString` | FB_Base |  |
+# FB_CM_Encoder_Config (FUNCTION_BLOCK)
 
-## Declaration
+## Contents
 
-```st
-FUNCTION_BLOCK FB_CM_Encoder_Config EXTENDS FB_CM_Encoder_Base_Config IMPLEMENTS ITF_CM_Encoder_Config
+- [Class Diagram](#class-diagram)
+- [Properties](#properties)
+- [Methods](#methods)
+
+
+## Class Diagram
+```mermaid
+classDiagram
+    class FB_CM_Encoder_Config {
+        +m_Main() : FB_Base
+        +p_bEnableCalibration : FB_CM_Encoder_Base_Config
+        +p_eAxisType : FB_CM_Encoder_Base_Config
+        +p_fSetReferencePos : FB_CM_Encoder_Base_Config
+        +p_itfAlmAxis : FB_CM_Encoder_Base_Config
+        +p_itfAlmServoCommand : FB_CM_Encoder_Base_Config
+        +p_itfAlmWriteEncoderOffset : FB_CM_Encoder_Base_Config
+        +p_stCfgEventEntry : FB_CM_Base_Config
+        +p_sInstancePath : FB_Base
+    }
+
+    class FB_CM_Encoder_Base_Config {
+    }
+
+    FB_CM_Encoder_Config --|> FB_CM_Encoder_Base_Config : extends
+
+    class ITF_CM_Encoder_Config {
+        <<interface>>
+    }
+
+    FB_CM_Encoder_Config ..|> ITF_CM_Encoder_Config : implements
 ```
+
+## Properties
+| Name | Type | DataType | Description |
+| ---- | ---- | ---------- | ----------- |
+| `p_bEnableCalibration` | `BOOL` | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| `p_eAxisType` | `E_CM_Encoder_AxisType` | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| `p_fSetReferencePos` | `LREAL` | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| `p_itfAlmAxis` | `ITF_AlarmHandler_Config` | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| `p_itfAlmServoCommand` | `ITF_AlarmHandler_Config` | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| `p_itfAlmWriteEncoderOffset` | `ITF_AlarmHandler_Config` | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| `p_stCfgEventEntry` | `TcEventEntry` | FB_CM_Base_Config | Optional. Event entry |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+
+## Methods
+<details>
+<summary><strong>m_Main <em>(inherited from <a href="FB_Base-%28POU%29-GSBF_Common">FB_Base</a>)</em></strong></summary>
+
+Main method of the FB
+</details>

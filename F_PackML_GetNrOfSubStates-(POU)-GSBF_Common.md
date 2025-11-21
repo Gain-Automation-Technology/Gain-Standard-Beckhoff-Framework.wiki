@@ -1,26 +1,28 @@
-[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
 
-# F_PackML_GetNrOfSubStates (FUNCTION)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
+
+[Home](Home) · [POUs](all-POUs) · [GSBF_Common](GSBF_Common-library)
 
 Source: [GSBF_Common/POUs/5_Auxiliary/PackML/F_PackML_GetNrOfSubStates.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/PackML/F_PackML_GetNrOfSubStates.TcPOU)
 
-## Total Members Overview
 
-| Name | Type | DataType | Inherited from | Description |
-| ---- | ---- | -------- | -------------- | ----------- |
-| `i_eState` | Input | `E_PackML_State` | |  |
+# F_PackML_GetNrOfSubStates (FUNCTION)
 
-## Declaration
+## Contents
 
-```st
-FUNCTION F_PackML_GetNrOfSubStates : INT
-VAR_INPUT
-	i_eState	: E_PackML_State;
-END_VAR
+- [Class Diagram](#class-diagram)
+- [Properties](#properties)
+- [Methods](#methods)
+
+
+## Class Diagram
+```mermaid
+classDiagram
+    class F_PackML_GetNrOfSubStates {
+        +i_eState : E_PackML_State
+    }
 ```
 
-## Inputs
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_eState` | [E_PackML_State](E_PackML_State-%28DUT%29-GSBF_Common) | `` |  |

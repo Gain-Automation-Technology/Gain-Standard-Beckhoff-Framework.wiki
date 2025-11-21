@@ -1,71 +1,51 @@
-[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
 
-# FB_TON_Retentive (FUNCTION_BLOCK)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
+
+[Home](Home) · [POUs](all-POUs) · [GSBF_Common](GSBF_Common-library)
 
 Source: [GSBF_Common/POUs/5_Auxiliary/Timers/FB_TON_Retentive.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/Timers/FB_TON_Retentive.TcPOU)
 
-## Total Members Overview
 
-| Name | Type | DataType | Inherited from | Description |
-| ---- | ---- | -------- | -------------- | ----------- |
-| `i_bIN` | Input | `BOOL` | | Start Timer |
-| `i_bReset` | Input | `BOOL` | | Reset Timer |
-| `i_tmPT` | Input | `TIME` | | Total delay Time |
-| `q_bQ` | Output | `BOOL` | | Output |
-| `q_tmET` | Output | `TIME` | | Time count |
-| `m_Main` | Method | `` | | Main method of the FB |
-| `p_sInstancePath` | Property | `T_MaxString` | FB_Base |  |
+# FB_TON_Retentive (FUNCTION_BLOCK)
 
-## Description
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Properties](#properties)
+- [Methods](#methods)
 
 The FunctionBlock FB_TON_Retentive works as an retentive ON-delay timer. 
 This means if when i_bIN changes from true to false, the timer stops timing but elapsed time is not reset to zero, in contrast to a normal TON-timer
 
-## Declaration
+## Class Diagram
+```mermaid
+classDiagram
+    class FB_TON_Retentive {
+        +m_Main()
+        +p_sInstancePath : FB_Base
+        +i_bIN : BOOL
+        +i_bReset : BOOL
+        +i_tmPT : TIME
+        +q_bQ : BOOL
+        +q_tmET : TIME
+    }
 
-```st
-(* The FunctionBlock FB_TON_Retentive works as an retentive ON-delay timer. 
-This means if when i_bIN changes from true to false, the timer stops timing but elapsed time is not reset to zero, in contrast to a normal TON-timer *)
-FUNCTION_BLOCK FB_TON_Retentive EXTENDS FB_Base
-VAR_INPUT
-	i_bIN			: BOOL;	(* Start Timer *)
-	i_bReset		: BOOL;	(* Reset Timer *)
-	i_tmPT			: TIME;	(* Total delay Time *)
-END_VAR
-VAR_OUTPUT
-	q_bQ			: BOOL;	(* Output *)
-	q_tmET			: TIME;	(* Time count *)
-END_VAR
-VAR
-	s_fbGetCurTaskIdx	: GETCURTASKINDEX;
-	s_tmCycletime	: TIME;
-END_VAR
+    class FB_Base {
+    }
+
+    FB_TON_Retentive --|> FB_Base : extends
 ```
 
-## Inputs
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_bIN` | `BOOL` | `` | Start Timer |
-| `i_bReset` | `BOOL` | `` | Reset Timer |
-| `i_tmPT` | `TIME` | `` | Total delay Time |
-
-## Outputs
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `q_bQ` | `BOOL` | `` | Output |
-| `q_tmET` | `TIME` | `` | Time count |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_fbGetCurTaskIdx` | `GETCURTASKINDEX` | `` |  |
-| `s_tmCycletime` | `TIME` | `` |  |
+## Properties
+| Name | Type | DataType | Description |
+| ---- | ---- | ---------- | ----------- |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
+<details>
+<summary><strong>m_Main</strong></summary>
 
-| Name | Returns |
-| ---- | ------- |
-| `m_Main` | `` |
+Main method of the FB
+</details>

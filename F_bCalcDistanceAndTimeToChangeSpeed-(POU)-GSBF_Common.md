@@ -1,23 +1,20 @@
-[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
 
-# F_bCalcDistanceAndTimeToChangeSpeed (FUNCTION)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
+
+[Home](Home) · [POUs](all-POUs) · [GSBF_Common](GSBF_Common-library)
 
 Source: [GSBF_Common/POUs/5_Auxiliary/Calc%20Motion%20Functions/F_bCalcDistanceAndTimeToChangeSpeed.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/Calc%20Motion%20Functions/F_bCalcDistanceAndTimeToChangeSpeed.TcPOU)
 
-## Total Members Overview
 
-| Name | Type | DataType | Inherited from | Description |
-| ---- | ---- | -------- | -------------- | ----------- |
-| `i_fV1` | Input | `LREAL` | | Start speed v1[<0, =0, >0] |
-| `i_fA1` | Input | `LREAL` | | Start Acceleration |
-| `i_fV2` | Input | `LREAL` | | End speed v2 [<0, =0, >0] mit v1<>v2 |
-| `i_fAcc` | Input | `LREAL` | | Acceleration [>0] |
-| `i_fDec` | Input | `LREAL` | | Deceleration [>0] |
-| `i_fJerk` | Input | `LREAL` | | Jerk [>0] |
-| `q_fDistance` | Output | `LREAL` | | Calculated distance |
-| `q_tTime` | Output | `LREAL` | | Calculated time |
+# F_bCalcDistanceAndTimeToChangeSpeed (FUNCTION)
 
-## Description
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Properties](#properties)
+- [Methods](#methods)
 
 This function calculates the distance and time needed to change speed.
 Parameters are correct when:
@@ -28,102 +25,19 @@ Return value:
 - FALSE => Incorect input parameters
 - TRUE => Correct input parametes
 
-## Declaration
-
-```st
-(* This function calculates the distance and time needed to change speed.
-Parameters are correct when:
-- V1 <> V2
-- V1 AND V2 >= 0
-- Acceleration, deceleration and jerk > 0
-Return value:
-- FALSE => Incorect input parameters
-- TRUE => Correct input parametes *)
-FUNCTION F_bCalcDistanceAndTimeToChangeSpeed : BOOL
-VAR_INPUT
-	i_fV1 : LREAL;			// Start speed v1[<0, =0, >0] 
-	i_fA1 : LREAL;			// Start Acceleration
-
-	i_fV2 : LREAL;			// End speed v2 [<0, =0, >0] mit v1<>v2
-	i_fAcc : LREAL;			// Acceleration [>0] 
-	i_fDec : LREAL;			// Deceleration [>0] 
-	i_fJerk : LREAL;		// Jerk [>0] 
-END_VAR
-VAR_OUTPUT
-	q_fDistance	:	LREAL;	// Calculated distance
-	q_tTime		:	LREAL;	// Calculated time
-END_VAR
-VAR
-	s_ft0		: LREAL;
-	s_ft1		: LREAL;
-	s_ft2		: LREAL;	// Time jerk control start of move
-	s_ft3		: LREAL;	// Time constant Acceleration
-	s_ft4		: LREAL;	// Time jerk control end of move
-
-	s_fv0		: LREAL;
-	s_fv1		: LREAL;
-	s_fv2		: LREAL;	// Speed difference start jerk control
-	s_fv3		: LREAL;	// Speed difference constant acceleration
-	s_fv4		: LREAL;	// Speed difference end jerk control
-
-	s_fp0		: LREAL;
-	s_fp1		: LREAL;
-	s_fp2		: LREAL;	// Position difference start jerk control
-	s_fp3		: LREAL;	// Position difference constant acceleration
-	s_fp4		: LREAL;	// Position difference end jerk control
-
-	
-	s_fV		: LREAL;
-	s_fA		: LREAL;
-	s_fAStart	: LREAL;
-	s_fJ		: LREAL;
-	s_fCheckV	: LREAL;
-	s_fVJerk	: LREAL;
-	s_fVTop		: LREAL;
-END_VAR
+## Class Diagram
+```mermaid
+classDiagram
+    class F_bCalcDistanceAndTimeToChangeSpeed {
+        +i_fV1 : LREAL
+        +i_fA1 : LREAL
+        +i_fV2 : LREAL
+        +i_fAcc : LREAL
+        +i_fDec : LREAL
+        +i_fJerk : LREAL
+        +q_fDistance : LREAL
+        +q_tTime : LREAL
+    }
 ```
 
-## Inputs
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_fV1` | `LREAL` | `` | Start speed v1[<0, =0, >0] |
-| `i_fA1` | `LREAL` | `` | Start Acceleration |
-| `i_fV2` | `LREAL` | `` | End speed v2 [<0, =0, >0] mit v1<>v2 |
-| `i_fAcc` | `LREAL` | `` | Acceleration [>0] |
-| `i_fDec` | `LREAL` | `` | Deceleration [>0] |
-| `i_fJerk` | `LREAL` | `` | Jerk [>0] |
-
-## Outputs
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `q_fDistance` | `LREAL` | `` | Calculated distance |
-| `q_tTime` | `LREAL` | `` | Calculated time |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_ft0` | `LREAL` | `` |  |
-| `s_ft1` | `LREAL` | `` |  |
-| `s_ft2` | `LREAL` | `` | Time jerk control start of move |
-| `s_ft3` | `LREAL` | `` | Time constant Acceleration |
-| `s_ft4` | `LREAL` | `` | Time jerk control end of move |
-| `s_fv0` | `LREAL` | `` |  |
-| `s_fv1` | `LREAL` | `` |  |
-| `s_fv2` | `LREAL` | `` | Speed difference start jerk control |
-| `s_fv3` | `LREAL` | `` | Speed difference constant acceleration |
-| `s_fv4` | `LREAL` | `` | Speed difference end jerk control |
-| `s_fp0` | `LREAL` | `` |  |
-| `s_fp1` | `LREAL` | `` |  |
-| `s_fp2` | `LREAL` | `` | Position difference start jerk control |
-| `s_fp3` | `LREAL` | `` | Position difference constant acceleration |
-| `s_fp4` | `LREAL` | `` | Position difference end jerk control |
-| `s_fV` | `LREAL` | `` |  |
-| `s_fA` | `LREAL` | `` |  |
-| `s_fAStart` | `LREAL` | `` |  |
-| `s_fJ` | `LREAL` | `` |  |
-| `s_fCheckV` | `LREAL` | `` |  |
-| `s_fVJerk` | `LREAL` | `` |  |
-| `s_fVTop` | `LREAL` | `` |  |

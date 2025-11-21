@@ -1,61 +1,33 @@
-[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
 
-# F_sCreateMessage (FUNCTION)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
+
+[Home](Home) · [POUs](all-POUs) · [GSBF_Common](GSBF_Common-library)
 
 Source: [GSBF_Common/POUs/5_Auxiliary/TcpIp/TcpIpResponder/F_sCreateMessage.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/TcpIp/TcpIpResponder/F_sCreateMessage.TcPOU)
 
-## Total Members Overview
 
-| Name | Type | DataType | Inherited from | Description |
-| ---- | ---- | -------- | -------------- | ----------- |
-| `i_sMessageType` | Input | `STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)` | |  |
-| `i_sStartCharacters` | Input | `STRING` | |  |
-| `i_sStopCharacters` | Input | `STRING` | |  |
-| `i_sSeparationCharacters` | Input | `STRING` | |  |
-| `iq_asMessageSegments` | InOut | `ARRAY[1..GVL_TcpIpResponder.c_nMaxMessageSeqments-2] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)` | |  |
+# F_sCreateMessage (FUNCTION)
 
-## Description
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Properties](#properties)
+- [Methods](#methods)
 
 Function to create message, returns string
 
-## Declaration
-
-```st
-(* Function to create message, returns string *)
-FUNCTION F_sCreateMessage : STRING(255)
-VAR_INPUT
-	i_sMessageType			: STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize);
-	i_sStartCharacters		: STRING;
-	i_sStopCharacters		: STRING;
-	i_sSeparationCharacters	: STRING;
-END_VAR
-VAR_IN_OUT
-	iq_asMessageSegments	: ARRAY[1..GVL_TcpIpResponder.c_nMaxMessageSeqments-2] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize);
-END_VAR
-VAR
-	t_nIndex			: USINT;
-	t_nMessageLength	: INT;
-END_VAR
+## Class Diagram
+```mermaid
+classDiagram
+    class F_sCreateMessage {
+        +i_sMessageType : STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)
+        +i_sStartCharacters : STRING
+        +i_sStopCharacters : STRING
+        +i_sSeparationCharacters : STRING
+        +iq_asMessageSegments : ARRAY[1..GVL_TcpIpResponder.c_nMaxMessageSeqments-2] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)
+    }
 ```
 
-## Inputs
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_sMessageType` | `STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)` | `` |  |
-| `i_sStartCharacters` | `STRING` | `` |  |
-| `i_sStopCharacters` | `STRING` | `` |  |
-| `i_sSeparationCharacters` | `STRING` | `` |  |
-
-## InOuts
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `iq_asMessageSegments` | `ARRAY[1..GVL_TcpIpResponder.c_nMaxMessageSeqments-2] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)` | `` |  |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `t_nIndex` | `USINT` | `` |  |
-| `t_nMessageLength` | `INT` | `` |  |

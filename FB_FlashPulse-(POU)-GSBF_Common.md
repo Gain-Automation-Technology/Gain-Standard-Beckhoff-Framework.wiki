@@ -1,70 +1,50 @@
-[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
 
-# FB_FlashPulse (FUNCTION_BLOCK)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
+
+[Home](Home) · [POUs](all-POUs) · [GSBF_Common](GSBF_Common-library)
 
 Source: [GSBF_Common/POUs/5_Auxiliary/Timers/FB_FlashPulse.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/Timers/FB_FlashPulse.TcPOU)
 
-## Total Members Overview
 
-| Name | Type | DataType | Inherited from | Description |
-| ---- | ---- | -------- | -------------- | ----------- |
-| `i_bEnable` | Input | `BOOL` | | Enable |
-| `i_tmON` | Input | `TIME` | | Time Q = TRUE |
-| `i_tmOFF` | Input | `TIME` | | Time Q = FALSE |
-| `q_bStaActive` | Output | `BOOL` | | Output pulse on. |
-| `q_bStaActiveOsr` | Output | `BOOL` | | One shot rising at pulse on. |
-| `m_Main` | Method | `` | | Main method of the FB |
-| `p_sInstancePath` | Property | `T_MaxString` | FB_Base |  |
+# FB_FlashPulse (FUNCTION_BLOCK)
 
-## Description
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Properties](#properties)
+- [Methods](#methods)
 
 Function to create a pulse with an adjustable time ON and OFF.
 
-## Declaration
+## Class Diagram
+```mermaid
+classDiagram
+    class FB_FlashPulse {
+        +m_Main()
+        +p_sInstancePath : FB_Base
+        +i_bEnable : BOOL
+        +i_tmON : TIME
+        +i_tmOFF : TIME
+        +q_bStaActive : BOOL
+        +q_bStaActiveOsr : BOOL
+    }
 
-```st
-(* Function to create a pulse with an adjustable time ON and OFF. *)
-FUNCTION_BLOCK FB_FlashPulse EXTENDS FB_Base
-VAR_INPUT
-	i_bEnable: 			BOOL;	// Enable
-	i_tmON: 			TIME;	// Time Q = TRUE 
-	i_tmOFF: 			TIME;	// Time Q = FALSE 
-END_VAR
-VAR_OUTPUT
-	q_bStaActive: 		BOOL;	// Output pulse on.
-	q_bStaActiveOsr: 	BOOL;	// One shot rising at pulse on.
+    class FB_Base {
+    }
 
-END_VAR
-VAR
-	s_tonOn: 			TON;
-	s_tonOff: 			TON;
-END_VAR
+    FB_FlashPulse --|> FB_Base : extends
 ```
 
-## Inputs
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_bEnable` | `BOOL` | `` | Enable |
-| `i_tmON` | `TIME` | `` | Time Q = TRUE |
-| `i_tmOFF` | `TIME` | `` | Time Q = FALSE |
-
-## Outputs
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `q_bStaActive` | `BOOL` | `` | Output pulse on. |
-| `q_bStaActiveOsr` | `BOOL` | `` | One shot rising at pulse on. |
-
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_tonOn` | `TON` | `` |  |
-| `s_tonOff` | `TON` | `` |  |
+## Properties
+| Name | Type | DataType | Description |
+| ---- | ---- | ---------- | ----------- |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
+<details>
+<summary><strong>m_Main</strong></summary>
 
-| Name | Returns |
-| ---- | ------- |
-| `m_Main` | `` |
+Main method of the FB
+</details>

@@ -1,31 +1,32 @@
-[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
 
-# F_bInRange (FUNCTION)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
+
+[Home](Home) · [POUs](all-POUs) · [GSBF_Common](GSBF_Common-library)
 
 Source: [GSBF_Common/POUs/5_Auxiliary/F_bInRange.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/F_bInRange.TcPOU)
 
-## Description
+
+# F_bInRange (FUNCTION)
+
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Properties](#properties)
+- [Methods](#methods)
 
 Function that checks whether i_fVar is between (in range of) i_fMin and i_fMax.
 Returns TRUE if in range, FALSE if not or if range invalid.
 
-## Declaration
-
-```st
-(* Function that checks whether i_fVar is between (in range of) i_fMin and i_fMax.
-Returns TRUE if in range, FALSE if not or if range invalid. *)
-FUNCTION F_bInRange : BOOL
-VAR_INPUT
-	i_fMin: LREAL;		// Minimum value
-	i_fMax: LREAL;		// Maximum value
-	i_fVar: LREAL;		// Given value
-END_VAR
+## Class Diagram
+```mermaid
+classDiagram
+    class F_bInRange {
+        +i_fMin : LREAL
+        +i_fMax : LREAL
+        +i_fVar : LREAL
+    }
 ```
 
-## Locals
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_fMin` | `LREAL` | `` | Minimum value |
-| `i_fMax` | `LREAL` | `` | Maximum value |
-| `i_fVar` | `LREAL` | `` | Given value |

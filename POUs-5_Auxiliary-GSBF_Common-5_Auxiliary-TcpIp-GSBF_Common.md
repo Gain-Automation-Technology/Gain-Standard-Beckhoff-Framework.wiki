@@ -12,7 +12,3 @@
 ### Subfolders
 - [5 Auxiliary-GSBF Common / TcpIp-GSBF Common / Tcp Ip Responder (GSBF_Common)](5_Auxiliary-TcpIp-TcpIpResponder-GSBF_Common)
 
-## Related Data Types
-
-- [E_TCP_SeqSend](E_TCP_SeqSend-(DUT)-GSBF_Common)
-- [ST_TCP_SendVariables](ST_TCP_SendVariables-(DUT)-GSBF_Common)

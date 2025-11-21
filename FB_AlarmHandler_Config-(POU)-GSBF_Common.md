@@ -1,59 +1,63 @@
-[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
 
-# FB_AlarmHandler_Config (FUNCTION_BLOCK)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
+
+[Home](Home) · [POUs](all-POUs) · [GSBF_Common](GSBF_Common-library)
 
 Source: [GSBF_Common/POUs/1_Management_Layer/AlarmManagement/AlarmHandler/_DUTs/FB_AlarmHandler_Config.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/1_Management_Layer/AlarmManagement/AlarmHandler/_DUTs/FB_AlarmHandler_Config.TcPOU)
 
-## Total Members Overview
 
-| Name | Type | DataType | Inherited from | Description |
-| ---- | ---- | -------- | -------------- | ----------- |
-| `p_bCfgAutoReset` | Property | `BOOL` | | If true, the alarm will reset itself when CmdRaise is inactive. |
-| `p_bCfgEnable` | Property | `BOOL` | | If true, the alarm is enabled. |
-| [p_eCfgSeverity](E_Alarm_Severity-(DUT)-GSBF_Common) | Property | `E_Alarm_Severity` | |  |
-| `p_nCfgId` | Property | `LINT` | | Optional event Id |
-| `p_stCfgEventEntry` | Property | `TcEventEntry` | | Optional. Event entry |
-| `p_tmCfgDelay` | Property | `TIME` | | Alarm delay time |
-| `m_Main` | Method | `` | FB_Base | Main method of the FB |
-| `p_sInstancePath` | Property | `T_MaxString` | FB_Base |  |
+# FB_AlarmHandler_Config (FUNCTION_BLOCK)
 
-## Description
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Properties](#properties)
+- [Methods](#methods)
 
 Configuration for an alarm handler
 
-## Declaration
+## Class Diagram
+```mermaid
+classDiagram
+    class FB_AlarmHandler_Config {
+        +m_Main() : FB_Base
+        +p_bCfgAutoReset
+        +p_bCfgEnable
+        +p_eCfgSeverity
+        +p_nCfgId
+        +p_stCfgEventEntry
+        +p_tmCfgDelay
+        +p_sInstancePath : FB_Base
+    }
 
-```st
-(* Configuration for an alarm handler *)
-FUNCTION_BLOCK FB_AlarmHandler_Config EXTENDS FB_Base  IMPLEMENTS ITF_AlarmHandler_Config
-VAR
-	s_bCfgEnable			: BOOL := TRUE;		// Enable of the alarm
-	s_tmCfgDelay			: TIME := T#0MS;	// Alarm delay time (T#s)
-	s_eCfgSeverity			: E_Alarm_Severity := E_Alarm_Severity.None;	// Alarm serverity.
-	s_bCfgAutoReset			: BOOL := FALSE;	// Alarm will reset itself when CmdRaise is inactive
-	s_stCfgEventEntry		: TcEventEntry := TC_EVENTS.GSBF_TcAlarm.Event;		// Optional. Event entry
-	s_nCfgId				: LINT := 0;		// Optional ID for other Hmi's than Twincat
-END_VAR
+    class FB_Base {
+    }
+
+    FB_AlarmHandler_Config --|> FB_Base : extends
+
+    class ITF_AlarmHandler_Config {
+        <<interface>>
+    }
+
+    FB_AlarmHandler_Config ..|> ITF_AlarmHandler_Config : implements
 ```
 
-## Locals
-
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_bCfgEnable` | `BOOL` | `TRUE` | Enable of the alarm |
-| `s_tmCfgDelay` | `TIME` | `T#0MS` | Alarm delay time (T#s) |
-| `s_eCfgSeverity` | [E_Alarm_Severity](E_Alarm_Severity-%28DUT%29-GSBF_Common) | `E_Alarm_Severity.None` | Alarm serverity. |
-| `s_bCfgAutoReset` | `BOOL` | `FALSE` | Alarm will reset itself when CmdRaise is inactive |
-| `s_stCfgEventEntry` | `TcEventEntry` | `TC_EVENTS.GSBF_TcAlarm.Event` | Optional. Event entry |
-| `s_nCfgId` | `LINT` | `0` | Optional ID for other Hmi's than Twincat |
-
 ## Properties
+| Name | Type | DataType | Description |
+| ---- | ---- | ---------- | ----------- |
+| `p_bCfgAutoReset` | `BOOL` | FB_AlarmHandler_Config | If true, the alarm will reset itself when CmdRaise is inactive. |
+| `p_bCfgEnable` | `BOOL` | FB_AlarmHandler_Config | If true, the alarm is enabled. |
+| `p_eCfgSeverity` | `E_Alarm_Severity` | FB_AlarmHandler_Config |  |
+| `p_nCfgId` | `LINT` | FB_AlarmHandler_Config | Optional event Id |
+| `p_stCfgEventEntry` | `TcEventEntry` | FB_AlarmHandler_Config | Optional. Event entry |
+| `p_tmCfgDelay` | `TIME` | FB_AlarmHandler_Config | Alarm delay time |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-| Name | Type |
-| ---- | ---- |
-| `p_bCfgAutoReset` | `BOOL` |
-| `p_bCfgEnable` | `BOOL` |
-| `p_eCfgSeverity` | `E_Alarm_Severity` |
-| `p_nCfgId` | `LINT` |
-| `p_stCfgEventEntry` | `TcEventEntry` |
-| `p_tmCfgDelay` | `TIME` |
+## Methods
+<details>
+<summary><strong>m_Main <em>(inherited from <a href="FB_Base-%28POU%29-GSBF_Common">FB_Base</a>)</em></strong></summary>
+
+Main method of the FB
+</details>
