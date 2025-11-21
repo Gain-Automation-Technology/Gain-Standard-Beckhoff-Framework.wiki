@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/CM_Mot
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -57,6 +60,25 @@ classDiagram
 
     CM_MotorDol ..|> ITF_CM_MotorDol : implements
 ```
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Inputs
+| Method | Name | Type | Description |
+| ------ | ---- | ---- | ----------- |
+| `m_AddHmi` | `i_itfHmi` | `ITF_Hmi_Base` |  |
+
+
 
 ## Properties
 | Name | Type | DataType | Description |
@@ -112,3 +134,16 @@ Returns TRUE if HMI is added.
 
 Main method of the FB
 </details>
+---
+## Implementation Notes
+---
+## Example Usage
+
+```st
+// Example: Start the motor in DOL mode
+CM_MotorDol.Start();
+```
+
+This demonstrates how to invoke the Start method for the CM_MotorDol control module in your TwinCAT project.
+---
+// ...existing content...

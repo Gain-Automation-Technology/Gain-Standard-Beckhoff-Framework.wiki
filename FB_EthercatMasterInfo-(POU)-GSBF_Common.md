@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Ethercat/EtherCat_MasterInfo/FB_EthercatMa
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -28,5 +31,10 @@ classDiagram
         +q_nCfgSlaveCount : UINT
     }
 ```
+
+
+
+
+
 
 

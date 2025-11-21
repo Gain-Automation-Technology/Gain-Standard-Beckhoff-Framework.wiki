@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_ServoStepper/_Hardware/FB_
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -38,6 +41,13 @@ classDiagram
 
     FB_CM_ServoStepper_Hardware ..|> ITF_CM_ServoStepper_Hardware : implements
 ```
+
+
+
+
+
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

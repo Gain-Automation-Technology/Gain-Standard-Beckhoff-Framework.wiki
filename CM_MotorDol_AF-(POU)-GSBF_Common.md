@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_Analog
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -65,6 +68,31 @@ classDiagram
 
     CM_MotorDol_AF ..|> ITF_CM_MotorDol_AF : implements
 ```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Inputs
+| Method | Name | Type | Description |
+| ------ | ---- | ---- | ----------- |
+| `m_MoveToPosition` | `i_fPosition` | `LREAL` |  |
+| `m_SetPosition` | `i_fActPosition` | `LREAL` |  |
+| `m_AddHmi` | `i_itfHmi` | `ITF_Hmi_Base` |  |
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

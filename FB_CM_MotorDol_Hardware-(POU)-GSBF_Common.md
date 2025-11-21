@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Hardw
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -42,6 +45,13 @@ classDiagram
 
     FB_CM_MotorDol_Hardware ..|> ITF_CM_MotorDol_Hardware : implements
 ```
+
+
+
+
+
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

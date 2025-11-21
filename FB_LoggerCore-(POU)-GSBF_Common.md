@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Logging/FB_LoggerCore.TcPOU](https://githu
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -61,6 +64,80 @@ classDiagram
 
     FB_LoggerCore ..|> ITF_FB_Logger : implements
 ```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Inputs
+| Method | Name | Type | Description |
+| ------ | ---- | ---- | ----------- |
+| `m_AddBoolParam` | `i_sParamName` | `T_MaxString` |  |
+| `m_AddBoolParam` | `i_bValue` | `BOOL` |  |
+| `m_AddIntParam` | `i_sParamName` | `T_MaxString` |  |
+| `m_AddIntParam` | `i_nValue` | `LINT` |  |
+| `m_AddLogger` | `i_itfLogger` | `ITF_FB_LogWriter` |  |
+| `m_AddParam` | `i_sParamName` | `T_MaxString` |  |
+| `m_AddParam` | `i_Value` | `ANY` |  |
+| `m_AddRealParam` | `i_sParamName` | `T_MaxString` |  |
+| `m_AddRealParam` | `i_fValue` | `LREAL` |  |
+| `m_AddRealParamRound` | `i_sParamName` | `T_MaxString` |  |
+| `m_AddRealParamRound` | `i_fValue` | `LREAL` |  |
+| `m_AddRealParamRound` | `i_nNumerOfDecimals` | `INT` |  |
+| `m_AddStringParam` | `i_sParamName` | `T_MaxString` |  |
+| `m_AddStringParam` | `i_sValue` | `T_MaxString` |  |
+| `m_AddUIntParam` | `i_sParamName` | `T_MaxString` |  |
+| `m_AddUIntParam` | `i_nValue` | `ULINT` |  |
+| `m_AddWordParam` | `i_sParamName` | `T_MaxString` |  |
+| `m_AddWordParam` | `i_nValue` | `LWORD` |  |
+| `m_Direct` | `i_eSeverity` | `E_LogSeverity` |  |
+| `m_Direct` | `i_sPosition` | `T_MaxString` |  |
+| `m_Direct` | `i_sPouName` | `T_MaxString` |  |
+| `m_Direct` | `i_sInstance` | `T_MaxString` |  |
+| `m_Direct` | `i_sDescription` | `T_MaxString` |  |
+| `m_Finish` | `i_eSeverity` | `E_LogSeverity` |  |
+| `m_InitLog` | `i_sPosition` | `T_MaxString` |  |
+| `m_InitLog` | `i_sPouName` | `T_MaxString` |  |
+| `m_InitLog` | `i_sInstance` | `T_MaxString` |  |
+| `m_InitLog` | `i_sDescription` | `T_MaxString` |  |
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

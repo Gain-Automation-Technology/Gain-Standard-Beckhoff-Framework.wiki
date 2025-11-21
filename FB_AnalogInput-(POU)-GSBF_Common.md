@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/AnalogInput/FB_AnalogInput.TcPOU](https
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -49,6 +52,23 @@ classDiagram
 
     FB_AnalogInput ..|> ITF_AnalogInput : implements
 ```
+
+
+
+
+
+
+
+
+
+## Inputs
+| Method | Name | Type | Description |
+| ------ | ---- | ---- | ----------- |
+| `m_Filter` | `i_fValue` | `LREAL` |  |
+| `m_Simulation` | `i_bSimulate` | `BOOL` |  |
+| `m_Simulation` | `i_fValue` | `LREAL` |  |
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

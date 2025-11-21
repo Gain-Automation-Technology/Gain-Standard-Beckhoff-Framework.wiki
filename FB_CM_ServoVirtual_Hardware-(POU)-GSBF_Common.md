@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_ServoVirtual/_Hardware/FB_
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -36,6 +39,13 @@ classDiagram
 
     FB_CM_ServoVirtual_Hardware ..|> ITF_CM_ServoVirtual_Hardware : implements
 ```
+
+
+
+
+
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

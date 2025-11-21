@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_ServoEL72xx/_Config/FB_CM_
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -60,6 +63,13 @@ classDiagram
 
     FB_CM_ServoEL72XX_Config ..|> ITF_CM_ServoEL72XX_Config : implements
 ```
+
+
+
+
+
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

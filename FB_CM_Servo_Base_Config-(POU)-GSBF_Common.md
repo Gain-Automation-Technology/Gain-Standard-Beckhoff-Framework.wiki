@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Servo_Base/_Config/FB_CM_S
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -46,6 +49,13 @@ classDiagram
 
     FB_CM_Servo_Base_Config ..|> ITF_CM_Servo_Base_Config : implements
 ```
+
+
+
+
+
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

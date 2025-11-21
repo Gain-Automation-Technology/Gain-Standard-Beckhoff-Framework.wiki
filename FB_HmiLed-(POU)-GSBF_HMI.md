@@ -13,6 +13,9 @@ Source: [GSBF_HMI/POUs/5_Auxiliary/HMI/Hmi_Led/FB_HmiLed.TcPOU](https://github.c
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -34,6 +37,13 @@ classDiagram
 
     FB_HmiLed --|> FB_Base : extends
 ```
+
+
+
+
+
+
+
 
 
 ## Methods

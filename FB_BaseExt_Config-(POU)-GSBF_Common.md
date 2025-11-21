@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Base/_Config/FB_BaseExt_Config.TcPOU](http
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -36,6 +39,13 @@ classDiagram
 
     FB_BaseExt_Config ..|> ITF_BaseExt_Config : implements
 ```
+
+
+
+
+
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

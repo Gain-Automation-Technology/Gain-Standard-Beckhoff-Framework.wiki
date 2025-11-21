@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/AnalogInput/_Config/FB_AnalogInput_Conf
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -42,6 +45,13 @@ classDiagram
 
     FB_AnalogInput_Config ..|> ITF_AnalogInput_Config : implements
 ```
+
+
+
+
+
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

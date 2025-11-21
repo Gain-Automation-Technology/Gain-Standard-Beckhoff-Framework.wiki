@@ -13,6 +13,9 @@ Source: [GSBF_Camming/POUs/5_Auxiliary/NC%20functions/FB_CamTableCalcMasterPosit
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -30,6 +33,31 @@ classDiagram
 
     FB_CamTableCalcMasterPosition --|> FB_Base : extends
 ```
+
+
+
+
+
+## Inputs
+| Method | Name | Type | Description |
+| ------ | ---- | ---- | ----------- |
+| `m_CalcMasterPosition` | `i_bStartSequence` | `BOOL` |  |
+| `m_CalcMasterPosition` | `i_fSlavePosition` | `LREAL` |  |
+| `m_CalcMasterPosition` | `i_nCamTableIndex` | `UINT` |  |
+| `m_CalcMasterPosition` | `i_fMasterOffset` | `LREAL` |  |
+| `m_CalcMasterPosition` | `i_fSlaveOffset` | `LREAL` |  |
+| `m_CalcMasterPosition` | `i_fMasterScaling` | `LREAL` |  |
+| `m_CalcMasterPosition` | `i_fSlaveScaling` | `LREAL` |  |
+| `m_CalcMasterPosition` | `i_fMasterStartPosition` | `LREAL` |  |
+| `m_CalcMasterPosition` | `i_fMasterAccuracy` | `LREAL` |  |
+| `m_CalcMasterPosition` | `i_fMasterModuloFactor` | `LREAL` |  |
+
+## Outputs
+| Method | Name | Type | Description |
+| ------ | ---- | ---- | ----------- |
+| `m_CalcMasterPosition` | `q_fMinMasterPosition` | `LREAL` |  |
+| `m_CalcMasterPosition` | `q_fMaxMasterPosition` | `LREAL` |  |
+
 
 
 ## Methods

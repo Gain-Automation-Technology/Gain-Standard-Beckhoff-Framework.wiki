@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/F_tmTaskCycleTimeLong.TcPOU](https://githu
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -25,5 +28,10 @@ classDiagram
     class F_tmTaskCycleTimeLong {
     }
 ```
+
+
+
+
+
 
 

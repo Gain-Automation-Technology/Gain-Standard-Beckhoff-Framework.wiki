@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorVFD/_Config/FB_CM_Moto
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -53,6 +56,13 @@ classDiagram
 
     FB_CM_MotorVFD_Config ..|> ITF_CM_MotorVFD_Config : implements
 ```
+
+
+
+
+
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Valve/CM_Valve_Base/_Statistics/FB_C
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -45,6 +48,23 @@ classDiagram
 
     FB_CM_Valve_Base_Statistics ..|> ITF_CM_Valve_Base_Statistics : implements
 ```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

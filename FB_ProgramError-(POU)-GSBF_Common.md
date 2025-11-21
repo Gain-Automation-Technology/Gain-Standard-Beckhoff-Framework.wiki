@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/1_Management_Layer/AlarmManagement/ProgramError/FB_Pro
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -43,6 +46,24 @@ classDiagram
 
     FB_ProgramError ..|> ITF_ProgramError : implements
 ```
+
+
+
+
+
+
+
+
+
+## Inputs
+| Method | Name | Type | Description |
+| ------ | ---- | ---- | ----------- |
+| `m_CmdSet` | `i_sInstancePath` | `T_MaxString` |  |
+| `m_CmdSet` | `i_sMsgVar1` | `T_MaxString` |  |
+| `m_CmdSet` | `i_sMsgVar2` | `T_MaxString` |  |
+| `m_CmdSet` | `i_sMsgVar3` | `T_MaxString` |  |
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/FileHandling/FB_CreateDirectory/FB_CreateD
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -31,6 +34,21 @@ classDiagram
 
     FB_CreateDirectory --|> FB_Base : extends
 ```
+
+
+
+
+
+
+
+## Inputs
+| Method | Name | Type | Description |
+| ------ | ---- | ---- | ----------- |
+| `m_CreateDirectory` | `i_bCmdExecute` | `BOOL` |  |
+| `m_CreateDirectory` | `i_sPath` | `STRING` |  |
+| `m_CreateDirectory` | `i_tAmsNetId` | `T_AmsNetID` |  |
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

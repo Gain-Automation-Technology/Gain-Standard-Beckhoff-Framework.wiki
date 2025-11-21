@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_ServoEL72xx/_Alarms/FB_CM_
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -44,6 +47,13 @@ classDiagram
 
     FB_CM_ServoEL72xx_Alarms ..|> ITF_CM_ServoEL72xx_Alarms : implements
 ```
+
+
+
+
+
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Sequence/FB_SeqControl.TcPOU](https://gith
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -56,6 +59,42 @@ classDiagram
 
     FB_SeqControl ..|> ITF_FB_SeqControl : implements
 ```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Inputs
+| Method | Name | Type | Description |
+| ------ | ---- | ---- | ----------- |
+| `m_getResult` | `i_sActSeqStep` | `STRING` |  |
+| `m_getResult` | `i_bDisableLogger` | `BOOL` |  |
+| `m_ReqStep` | `i_nStep` | `INT` |  |
+| `m_SubSeq` | `i_itfSubSequencer` | `ITF_FB_SeqControl` |  |
+| `m_SubSeq` | `i_nOnReady` | `INT` |  |
+| `m_SubSeq` | `i_nOnError` | `INT` |  |
+| `m_SubSeq` | `i_nOnTimeOut` | `INT` |  |
+| `m_SubSeq` | `i_tmTimeOut` | `TIME` |  |
+| `m_SubSeqOnError` | `i_itfSubSequencer` | `ITF_FB_SeqControl` |  |
+| `m_SubSeqOnError` | `i_nOnError` | `INT` |  |
+| `m_SubSeqOnReady` | `i_itfSubSequencer` | `ITF_FB_SeqControl` |  |
+| `m_SubSeqOnReady` | `i_nOnReady` | `INT` |  |
+| `m_Update` | `i_sActSeqStep` | `STRING` |  |
+| `m_Update` | `i_bDisableLogger` | `BOOL` |  |
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Calc%20Math/F_CalcCubicEquation.TcPOU](htt
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -32,5 +35,10 @@ classDiagram
         +q_stx3 : ST_ComplexValue
     }
 ```
+
+
+
+
+
 
 

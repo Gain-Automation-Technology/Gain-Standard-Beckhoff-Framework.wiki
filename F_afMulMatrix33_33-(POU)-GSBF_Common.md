@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Calc%20Math%20Matrix/F_afMulMatrix33_33.Tc
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -28,5 +31,10 @@ classDiagram
         +i_afMatrix2 : ARRAY[1..3] OF ARRAY[1..3] OF LREAL
     }
 ```
+
+
+
+
+
 
 

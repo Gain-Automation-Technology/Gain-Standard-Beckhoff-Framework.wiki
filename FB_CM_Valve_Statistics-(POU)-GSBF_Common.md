@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Valve/CM_Valve/_Statistics/FB_CM_Val
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -49,6 +52,32 @@ classDiagram
 
     FB_CM_Valve_Statistics ..|> ITF_CM_Valve_Statistics : implements
 ```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Inputs
+| Method | Name | Type | Description |
+| ------ | ---- | ---- | ----------- |
+| `m_SetMoveOffTime` | `i_tmTime` | `TIME` |  |
+| `m_SetMoveOnTime` | `i_tmTime` | `TIME` |  |
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

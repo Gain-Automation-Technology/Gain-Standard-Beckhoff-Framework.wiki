@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Sequence/FB_SeqTimer.TcPOU](https://github
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -36,6 +39,13 @@ classDiagram
 
     FB_SeqTimer --|> FB_Base : extends
 ```
+
+
+
+
+
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

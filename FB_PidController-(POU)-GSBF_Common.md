@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/PID/FB_PidController.TcPOU](https://github
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -44,6 +47,13 @@ classDiagram
 
     FB_PidController --|> FB_Base : extends
 ```
+
+
+
+
+
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

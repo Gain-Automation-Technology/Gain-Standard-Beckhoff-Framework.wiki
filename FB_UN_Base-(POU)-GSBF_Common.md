@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/2_Units/Base/FB_UN_Base.TcPOU](https://github.com/Gain
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -49,6 +52,19 @@ classDiagram
 
     FB_UN_Base ..|> ITF_UN_Base : implements
 ```
+
+
+
+
+
+
+
+## Inputs
+| Method | Name | Type | Description |
+| ------ | ---- | ---- | ----------- |
+| `m_AddHmi` | `i_itfHmi` | `ITF_Hmi_Base` |  |
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

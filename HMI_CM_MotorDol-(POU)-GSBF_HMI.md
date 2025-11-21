@@ -13,6 +13,9 @@ Source: [GSBF_HMI/POUs/4_Control_Modules/HMI_CM_MotorDol/HMI_CM_MotorDol.TcPOU](
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -31,6 +34,19 @@ classDiagram
 
     HMI_CM_MotorDol --|> FB_HMI_Base : extends
 ```
+
+
+
+
+
+
+
+## Inputs
+| Method | Name | Type | Description |
+| ------ | ---- | ---- | ----------- |
+| `m_HmiControl` | `i_bAlwControl` | `BOOL` |  |
+
+
 
 
 ## Methods

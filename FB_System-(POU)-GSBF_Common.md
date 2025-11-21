@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/1_Management_Layer/System/FB_System.TcPOU](https://git
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -50,6 +53,13 @@ classDiagram
 
     FB_System --|> FB_Base : extends
 ```
+
+
+
+
+
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

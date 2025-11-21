@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Timers/FB_TOF_Retentive.TcPOU](https://git
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -37,6 +40,13 @@ classDiagram
 
     FB_TOF_Retentive --|> FB_Base : extends
 ```
+
+
+
+
+
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

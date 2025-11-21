@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/TcpIp/FB_TcpIp_UsageExample.TcPOU](https:/
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -39,6 +42,19 @@ classDiagram
 
     FB_TcpIp_UsageExample ..|> ITF_TcpIp_Responder : implements
 ```
+
+
+
+
+
+
+
+
+
+## InOuts
+| Method | Name | Type | Description |
+| ------ | ---- | ---- | ----------- |
+| `m_TcpIp_Responder` | `iq_asMessageSegments` | `ARRAY [1..GVL_TcpIpResponder.c_nMaxMessageSeqments] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)` |  |
 
 ## Properties
 | Name | Type | DataType | Description |

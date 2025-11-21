@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/StackLight/FB_StackLights.TcPOU](https://g
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -56,6 +59,13 @@ classDiagram
 
     FB_StackLights ..|> ITF_StackLights : implements
 ```
+
+
+
+
+
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

@@ -13,6 +13,9 @@ Source: [GSBF_FlyingSaw/POUs/4_Control_Modules/CM_Servo_FlyingSaw/CM_Servo_Flyin
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -41,6 +44,45 @@ classDiagram
 
     CM_Servo_FlyingSawAddon ..|> ITF_CM_ServoAddOn : implements
 ```
+
+
+
+
+
+
+
+
+
+
+
+## Inputs
+| Method | Name | Type | Description |
+| ------ | ---- | ---- | ----------- |
+| `FB_init` | `bInitRetains` | `BOOL` |  |
+| `FB_init` | `bInCopyCode` | `BOOL` |  |
+| `FB_init` | `i_itfCM_Encoder` | `ITF_CM_Encoder_base` |  |
+| `m_GearInPos` | `i_bCmdExecute` | `BOOL` |  |
+| `m_GearInPos` | `i_fAcceleration` | `LREAL` |  |
+| `m_GearInPos` | `i_fDeceleration` | `LREAL` |  |
+| `m_GearInPos` | `i_fJerk` | `LREAL` |  |
+| `m_GearInPos` | `i_fSpeed` | `LREAL` |  |
+| `m_GearInPos` | `i_fMasterSyncPosition` | `LREAL` |  |
+| `m_GearInPos` | `i_fSlaveSyncPosition` | `LREAL` |  |
+| `m_GearInPos` | `i_stSyncMode` | `ST_SyncMode` |  |
+| `m_GearInPos` | `i_fRatioNumerator` | `LREAL` |  |
+| `m_GearInPos` | `i_nRatioDenominator` | `UINT` |  |
+| `m_GearInPos` | `i_itfMaster` | `ITF_CM_Encoder_Base` |  |
+| `m_GearInSpeed` | `i_bCmdExecute` | `BOOL` |  |
+| `m_GearInSpeed` | `i_fAcceleration` | `LREAL` |  |
+| `m_GearInSpeed` | `i_fDeceleration` | `LREAL` |  |
+| `m_GearInSpeed` | `i_fJerk` | `LREAL` |  |
+| `m_GearInSpeed` | `i_fSpeed` | `LREAL` |  |
+| `m_GearInSpeed` | `i_stSyncMode` | `ST_SyncMode` |  |
+| `m_GearInSpeed` | `i_fRatioNumerator` | `LREAL` |  |
+| `m_GearInSpeed` | `i_nRatioDenominator` | `UINT` |  |
+| `m_GearInSpeed` | `i_itfMaster` | `ITF_CM_Encoder_Base` |  |
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/1_Management_Layer/AlarmManagement/AlarmHandler/FB_Ala
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -54,6 +57,28 @@ classDiagram
 
     FB_AlarmHandler ..|> ITF_AlarmHandler : implements
 ```
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Inputs
+| Method | Name | Type | Description |
+| ------ | ---- | ---- | ----------- |
+| `m_AddExtension` | `i_ItfExtension` | `ITF_AlarmHandlerExtension` |  |
+| `m_CmdRaise` | `i_sMessage` | `STRING(Param_Alarms.c_nMaxMessageLength)` |  |
+| `m_Update` | `i_bCmdRaise` | `BOOL` |  |
+| `m_Update` | `i_sMessage` | `STRING(Param_Alarms.c_nMaxMessageLength)` |  |
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Encoder/CM_Encoder.TcPOU](
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -73,6 +76,68 @@ classDiagram
 
     CM_Encoder ..|> ITF_CM_Encoder : implements
 ```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Inputs
+| Method | Name | Type | Description |
+| ------ | ---- | ---- | ----------- |
+| `m_AddAddOn` | `i_itfAddOn` | `ITF_CM_ServoAddOn` |  |
+| `m_NCReadParam` | `i_bCmdExecute` | `BOOL` |  |
+| `m_NCReadParam` | `i_nParameterNumber` | `INT` |  |
+| `m_NCWriteBoolParam` | `i_bCmdExecute` | `BOOL` |  |
+| `m_NCWriteBoolParam` | `i_nParameterNumber` | `INT` |  |
+| `m_NCWriteBoolParam` | `i_bParaBoolValue` | `BOOL` |  |
+| `m_NCWriteParam` | `i_bCmdExecute` | `BOOL` |  |
+| `m_NCWriteParam` | `i_nParameterNumber` | `INT` |  |
+| `m_NCWriteParam` | `i_nParaLRealValue` | `LREAL` |  |
+| `m_ResetCalibration` | `i_bCmdExecute` | `BOOL` |  |
+| `m_SetHomed` | `i_bCmdExecute` | `BOOL` |  |
+| `m_SetPosition` | `i_bCmdExecute` | `BOOL` |  |
+| `m_SetPosition` | `i_fPosition` | `LREAL` |  |
+| `m_SetPosition` | `i_bMode` | `BOOL` |  |
+| `m_setServoCommandError` | `i_sMessage` | `STRING` |  |
+| `m_WritePositionBias` | `i_bCmdExecute` | `BOOL` |  |
+| `m_WritePositionBias` | `i_bForceReference` | `BOOL` |  |
+| `m_AddHmi` | `i_itfHmi` | `ITF_Hmi_Base` |  |
+
+## Outputs
+| Method | Name | Type | Description |
+| ------ | ---- | ---- | ----------- |
+| `m_CalculateBiasOffset` | `q_fStaBiasOffset` | `LREAL` |  |
+| `m_NCReadParam` | `q_fValue` | `LREAL` |  |
+| `m_NCReadParam` | `q_bError` | `BOOL` |  |
+| `m_NCWriteBoolParam` | `q_bError` | `BOOL` |  |
+| `m_NCWriteParam` | `q_bError` | `BOOL` |  |
+
 
 ## Properties
 | Name | Type | DataType | Description |

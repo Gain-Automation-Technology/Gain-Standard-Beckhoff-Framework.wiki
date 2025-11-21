@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Convertors/AMSNETID_TO_T_AmsNetID.TcPOU](h
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -33,5 +36,10 @@ classDiagram
         +i_stAmsNetID : AMSNETID
     }
 ```
+
+
+
+
+
 
 

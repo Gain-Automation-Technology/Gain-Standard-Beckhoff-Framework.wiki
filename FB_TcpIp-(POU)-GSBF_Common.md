@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/TcpIp/FB_TcpIp.TcPOU](https://github.com/G
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -47,6 +50,26 @@ classDiagram
 
     FB_TcpIp --|> FB_Base : extends
 ```
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Inputs
+| Method | Name | Type | Description |
+| ------ | ---- | ---- | ----------- |
+| `m_Send` | `i_sDataToSend` | `STRING(255)` |  |
+| `m_Send` | `i_bRequireAcknowledgement` | `BOOL` |  |
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

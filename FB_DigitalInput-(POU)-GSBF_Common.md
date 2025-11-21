@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/DigitalInput/FB_DigitalInput.TcPOU](htt
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -49,6 +52,23 @@ classDiagram
 
     FB_DigitalInput ..|> ITF_DigitalInput : implements
 ```
+
+
+
+
+
+
+
+
+
+## Inputs
+| Method | Name | Type | Description |
+| ------ | ---- | ---- | ----------- |
+| `m_Filter` | `i_bValue` | `BOOL` |  |
+| `m_Simulation` | `i_bSimulate` | `BOOL` |  |
+| `m_Simulation` | `i_bValue` | `BOOL` |  |
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

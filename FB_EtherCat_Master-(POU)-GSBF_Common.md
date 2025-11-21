@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Ethercat/EtherCat_Master/FB_EtherCat_Maste
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -29,5 +32,10 @@ classDiagram
         +iq_astExcludedSlaveAddresses : ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_ExcludeSlaveAlarm
     }
 ```
+
+
+
+
+
 
 

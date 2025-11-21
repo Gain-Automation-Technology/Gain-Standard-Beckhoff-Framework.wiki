@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/DigitalInput/_Config/FB_DigitalInput_Co
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -39,6 +42,13 @@ classDiagram
 
     FB_DigitalInput_Config ..|> ITF_DigitalInput_Config : implements
 ```
+
+
+
+
+
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

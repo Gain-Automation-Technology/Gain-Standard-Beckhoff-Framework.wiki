@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/1_Management_Layer/PackMLManagement/PackMLStatusManage
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -40,6 +43,19 @@ classDiagram
 
     FB_PackML_StatusManager ..|> ITF_PackML_StatusManager : implements
 ```
+
+
+
+
+
+
+
+## Inputs
+| Method | Name | Type | Description |
+| ------ | ---- | ---- | ----------- |
+| `m_AddChild` | `i_itfChild` | `ITF_PackML_Child` |  |
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

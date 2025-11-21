@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_Motor_Base/_Statistics/FB_C
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -47,6 +50,30 @@ classDiagram
 
     FB_CM_Motor_Base_Statistics ..|> ITF_CM_Motor_Base_Statistics : implements
 ```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Inputs
+| Method | Name | Type | Description |
+| ------ | ---- | ---- | ----------- |
+| `m_AddRunTimeFwd` | `i_tmTime` | `LTIME` |  |
+| `m_AddRunTimeRev` | `i_tmTime` | `LTIME` |  |
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

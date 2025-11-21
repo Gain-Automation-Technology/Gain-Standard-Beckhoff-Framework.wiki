@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/PackML/FB_PackML.TcPOU](https://github.com
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -87,6 +90,49 @@ classDiagram
 
     FB_PackML ..|> ITF_PackML_Child : implements
 ```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Inputs
+| Method | Name | Type | Description |
+| ------ | ---- | ---- | ----------- |
+| `m_AddChild` | `i_itfChild` | `ITF_PackML_Child` |  |
+| `m_ReqMode` | `i_eReqMode` | `E_PackML_Mode` |  |
+| `m_SetChildCommand` | `i_eReqMode` | `E_PackML_Mode` |  |
+| `m_SetChildCommand` | `i_stCntrlCmdBits` | `ST_PackML_CntrlCmdBits` |  |
+| `m_SetChildCommand` | `i_bAlwStateChange` | `BOOL` |  |
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

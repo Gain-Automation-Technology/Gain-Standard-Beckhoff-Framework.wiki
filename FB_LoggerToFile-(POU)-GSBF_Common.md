@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Logging/FB_LoggerToFile.TcPOU](https://git
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -58,6 +61,33 @@ classDiagram
 
     FB_LoggerToFile ..|> ITF_FB_LogWriter : implements
 ```
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Inputs
+| Method | Name | Type | Description |
+| ------ | ---- | ---- | ----------- |
+| `FB_Init` | `bInitRetains` | `BOOL` |  |
+| `FB_Init` | `bInCopyCode` | `BOOL` |  |
+| `m_AddParam` | `i_sParamName` | `T_MaxString` |  |
+| `m_AddParam` | `i_sValue` | `T_MaxString` |  |
+| `m_Finish` | `i_eSeverity` | `E_LogSeverity` |  |
+| `m_InitLog` | `i_sPosition` | `T_MaxString` |  |
+| `m_InitLog` | `i_sPouName` | `T_MaxString` |  |
+| `m_InitLog` | `i_sInstance` | `T_MaxString` |  |
+| `m_InitLog` | `i_sDescription` | `T_MaxString` |  |
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

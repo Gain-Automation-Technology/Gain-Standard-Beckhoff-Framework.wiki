@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Base/_Statistics/FB_BaseExt_Statistics.TcP
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -37,6 +40,15 @@ classDiagram
 
     FB_BaseExt_Statistics ..|> ITF_BaseExt_Statistics : implements
 ```
+
+
+
+
+
+
+
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

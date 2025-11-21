@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/F_bInWindow.TcPOU](https://github.com/Gain
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -30,5 +33,10 @@ classDiagram
         +i_fWindowSize : LREAL
     }
 ```
+
+
+
+
+
 
 

@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Filters/FB_FilterRunningAverage.TcPOU](htt
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -27,5 +30,10 @@ classDiagram
         +q_fValueFiltered : LREAL
     }
 ```
+
+
+
+
+
 
 

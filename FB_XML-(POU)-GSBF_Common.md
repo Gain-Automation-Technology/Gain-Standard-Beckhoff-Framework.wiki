@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/XML/FB_XML.TcPOU](https://github.com/Gain-
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -42,6 +45,23 @@ classDiagram
 
     FB_XML --|> FB_Base : extends
 ```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

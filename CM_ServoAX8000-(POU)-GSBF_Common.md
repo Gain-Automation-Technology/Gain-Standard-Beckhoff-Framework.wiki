@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_ServoAX8000/CM_ServoAX8000
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -110,6 +113,198 @@ classDiagram
 
     CM_ServoAX8000 ..|> ITF_CM_ServoAX8000 : implements
 ```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Inputs
+| Method | Name | Type | Description |
+| ------ | ---- | ---- | ----------- |
+| `m_Home` | `i_bCmdExecute` | `BOOL` |  |
+| `m_Home` | `i_bForceReference` | `BOOL` |  |
+| `m_Home` | `i_eHomingMode` | `MC_HomingMode` |  |
+| `m_Home` | `i_eBufferMode` | `MC_BufferMode` |  |
+| `m_Home` | `i_fPosition` | `LREAL` |  |
+| `m_Home` | `i_stOptions` | `ST_HomingOptions` |  |
+| `m_Home` | `i_sLogHint` | `STRING` |  |
+| `m_EmrStop` | `i_bCmdExecute` | `BOOL` |  |
+| `m_EmrStop` | `i_sLogHint` | `STRING` |  |
+| `m_GearIn` | `i_bCmdExecute` | `BOOL` |  |
+| `m_GearIn` | `i_fAcceleration` | `LREAL` |  |
+| `m_GearIn` | `i_fDeceleration` | `LREAL` |  |
+| `m_GearIn` | `i_fJerk` | `LREAL` |  |
+| `m_GearIn` | `i_fSlaveScale` | `LREAL` |  |
+| `m_GearIn` | `i_fMasterScale` | `LREAL` |  |
+| `m_GearIn` | `i_itfMaster` | `ITF_CM_Encoder_Base` |  |
+| `m_GearIn` | `i_sLogHint` | `STRING` |  |
+| `m_GearInDyn` | `i_bCmdExecute` | `BOOL` |  |
+| `m_GearInDyn` | `i_fAcceleration` | `LREAL` |  |
+| `m_GearInDyn` | `i_fDeceleration` | `LREAL` |  |
+| `m_GearInDyn` | `i_fJerk` | `LREAL` |  |
+| `m_GearInDyn` | `i_fGearRatio` | `LREAL` |  |
+| `m_GearInDyn` | `i_itfMaster` | `ITF_CM_Encoder_Base` |  |
+| `m_GearInDyn` | `i_sLogHint` | `STRING` |  |
+| `m_GearInDynGearRatio` | `i_fGearRatio` | `LREAL` |  |
+| `m_GearInDynGearRatio` | `i_sLogHint` | `STRING` |  |
+| `m_GearInMultiMaster` | `i_bCmdExecute` | `BOOL` |  |
+| `m_GearInMultiMaster` | `i_fAcceleration` | `LREAL` |  |
+| `m_GearInMultiMaster` | `i_fDeceleration` | `LREAL` |  |
+| `m_GearInMultiMaster` | `i_fJerk` | `LREAL` |  |
+| `m_GearInMultiMaster` | `i_fGearRatio1` | `LREAL` |  |
+| `m_GearInMultiMaster` | `i_fGearRatio2` | `LREAL` |  |
+| `m_GearInMultiMaster` | `i_fGearRatio3` | `LREAL` |  |
+| `m_GearInMultiMaster` | `i_fGearRatio4` | `LREAL` |  |
+| `m_GearInMultiMaster` | `i_itfMaster1` | `ITF_CM_Encoder_Base` |  |
+| `m_GearInMultiMaster` | `i_itfMaster2` | `ITF_CM_Encoder_Base` |  |
+| `m_GearInMultiMaster` | `i_itfMaster3` | `ITF_CM_Encoder_Base` |  |
+| `m_GearInMultiMaster` | `i_itfMaster4` | `ITF_CM_Encoder_Base` |  |
+| `m_GearInMultiMaster` | `i_sLogHint` | `STRING` |  |
+| `m_GearOut` | `i_bCmdExecute` | `BOOL` |  |
+| `m_GearOut` | `i_sLogHint` | `STRING` |  |
+| `m_Halt` | `i_bCmdExecute` | `BOOL` |  |
+| `m_Halt` | `i_fDeceleration` | `LREAL` |  |
+| `m_Halt` | `i_fJerk` | `LREAL` |  |
+| `m_Halt` | `i_eBufferMode` | `MC_BufferMode` |  |
+| `m_Halt` | `i_sLogHint` | `STRING` |  |
+| `m_Jog` | `i_bJogForward` | `BOOL` |  |
+| `m_Jog` | `i_bJogBackwards` | `BOOL` |  |
+| `m_Jog` | `i_fAcceleration` | `LREAL` |  |
+| `m_Jog` | `i_fDeceleration` | `LREAL` |  |
+| `m_Jog` | `i_fJerk` | `LREAL` |  |
+| `m_Jog` | `i_fVelocity` | `LREAL` |  |
+| `m_Jog` | `i_fPosition` | `LREAL` |  |
+| `m_Jog` | `i_eMode` | `E_JogMode` |  |
+| `m_Jog` | `i_sLogHint` | `STRING` |  |
+| `m_MoveAbsolute` | `i_bCmdExecute` | `BOOL` |  |
+| `m_MoveAbsolute` | `i_fAcceleration` | `LREAL` |  |
+| `m_MoveAbsolute` | `i_fDeceleration` | `LREAL` |  |
+| `m_MoveAbsolute` | `i_fJerk` | `LREAL` |  |
+| `m_MoveAbsolute` | `i_fSpeed` | `LREAL` |  |
+| `m_MoveAbsolute` | `i_fPosition` | `LREAL` |  |
+| `m_MoveAbsolute` | `i_eBufferMode` | `MC_BufferMode` |  |
+| `m_MoveAbsolute` | `i_sLogHint` | `STRING` |  |
+| `m_MoveRelative` | `i_bCmdExecute` | `BOOL` |  |
+| `m_MoveRelative` | `i_fAcceleration` | `LREAL` |  |
+| `m_MoveRelative` | `i_fDeceleration` | `LREAL` |  |
+| `m_MoveRelative` | `i_fJerk` | `LREAL` |  |
+| `m_MoveRelative` | `i_fSpeed` | `LREAL` |  |
+| `m_MoveRelative` | `i_fPosition` | `LREAL` |  |
+| `m_MoveRelative` | `i_eBufferMode` | `MC_BufferMode` |  |
+| `m_MoveRelative` | `i_sLogHint` | `STRING` |  |
+| `m_MoveSuperImposed` | `i_bCmdExecute` | `BOOL` |  |
+| `m_MoveSuperImposed` | `i_eMode` | `E_SuperpositionMode` |  |
+| `m_MoveSuperImposed` | `i_fAcceleration` | `LREAL` |  |
+| `m_MoveSuperImposed` | `i_fDeceleration` | `LREAL` |  |
+| `m_MoveSuperImposed` | `i_fJerk` | `LREAL` |  |
+| `m_MoveSuperImposed` | `i_fVelocityDiff` | `LREAL` |  |
+| `m_MoveSuperImposed` | `i_fVelocityProcess` | `LREAL` |  |
+| `m_MoveSuperImposed` | `i_fDistance` | `LREAL` |  |
+| `m_MoveSuperImposed` | `i_fLength` | `LREAL` |  |
+| `m_MoveSuperImposed` | `i_eAbortOption` | `E_SuperpositionAbortOption` |  |
+| `m_MoveSuperImposed` | `i_sLogHint` | `STRING` |  |
+| `m_MoveVelocity` | `i_bCmdExecute` | `BOOL` |  |
+| `m_MoveVelocity` | `i_fAcceleration` | `LREAL` |  |
+| `m_MoveVelocity` | `i_fDeceleration` | `LREAL` |  |
+| `m_MoveVelocity` | `i_fJerk` | `LREAL` |  |
+| `m_MoveVelocity` | `i_fSpeed` | `LREAL` |  |
+| `m_MoveVelocity` | `i_eDirection` | `MC_Direction` |  |
+| `m_MoveVelocity` | `i_eBufferMode` | `MC_BufferMode` |  |
+| `m_MoveVelocity` | `i_sLogHint` | `STRING` |  |
+| `m_Stop` | `i_bCmdExecute` | `BOOL` |  |
+| `m_Stop` | `i_fDeceleration` | `LREAL` |  |
+| `m_Stop` | `i_fJerk` | `LREAL` |  |
+| `m_Stop` | `i_sLogHint` | `STRING` |  |
+| `m_AddAddOn` | `i_itfAddOn` | `ITF_CM_ServoAddOn` |  |
+| `m_NCReadParam` | `i_bCmdExecute` | `BOOL` |  |
+| `m_NCReadParam` | `i_nParameterNumber` | `INT` |  |
+| `m_NCWriteBoolParam` | `i_bCmdExecute` | `BOOL` |  |
+| `m_NCWriteBoolParam` | `i_nParameterNumber` | `INT` |  |
+| `m_NCWriteBoolParam` | `i_bParaBoolValue` | `BOOL` |  |
+| `m_NCWriteParam` | `i_bCmdExecute` | `BOOL` |  |
+| `m_NCWriteParam` | `i_nParameterNumber` | `INT` |  |
+| `m_NCWriteParam` | `i_nParaLRealValue` | `LREAL` |  |
+| `m_ResetCalibration` | `i_bCmdExecute` | `BOOL` |  |
+| `m_SetHomed` | `i_bCmdExecute` | `BOOL` |  |
+| `m_SetPosition` | `i_bCmdExecute` | `BOOL` |  |
+| `m_SetPosition` | `i_fPosition` | `LREAL` |  |
+| `m_SetPosition` | `i_bMode` | `BOOL` |  |
+| `m_setServoCommandError` | `i_sMessage` | `STRING` |  |
+| `m_WritePositionBias` | `i_bCmdExecute` | `BOOL` |  |
+| `m_WritePositionBias` | `i_bForceReference` | `BOOL` |  |
+| `m_AddHmi` | `i_itfHmi` | `ITF_Hmi_Base` |  |
+
+## Outputs
+| Method | Name | Type | Description |
+| ------ | ---- | ---- | ----------- |
+| `m_CalculateBiasOffset` | `q_fStaBiasOffset` | `LREAL` |  |
+| `m_NCReadParam` | `q_fValue` | `LREAL` |  |
+| `m_NCReadParam` | `q_bError` | `BOOL` |  |
+| `m_NCWriteBoolParam` | `q_bError` | `BOOL` |  |
+| `m_NCWriteParam` | `q_bError` | `BOOL` |  |
+
 
 ## Properties
 | Name | Type | DataType | Description |

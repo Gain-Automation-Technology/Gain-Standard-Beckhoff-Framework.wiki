@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD.TcPOU]
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -62,6 +65,25 @@ classDiagram
 
     CM_MotorVFD ..|> ITF_CM_MotorVFD : implements
 ```
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Inputs
+| Method | Name | Type | Description |
+| ------ | ---- | ---- | ----------- |
+| `m_AddHmi` | `i_itfHmi` | `ITF_Hmi_Base` |  |
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

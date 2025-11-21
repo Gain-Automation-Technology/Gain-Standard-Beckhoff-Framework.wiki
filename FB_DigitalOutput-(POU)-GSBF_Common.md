@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/DigitalOutput/FB_DigitalOutput.TcPOU](h
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -43,6 +46,21 @@ classDiagram
 
     FB_DigitalOutput ..|> ITF_DigitalOutput : implements
 ```
+
+
+
+
+
+
+
+
+
+## Inputs
+| Method | Name | Type | Description |
+| ------ | ---- | ---- | ----------- |
+| `m_ForceOn` | `i_bValue` | `BOOL` |  |
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

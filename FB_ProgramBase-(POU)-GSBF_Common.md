@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/FB_ProgramBase.TcPOU](https://github.com/Gain-Automati
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -30,6 +33,13 @@ classDiagram
 
     FB_ProgramBase --|> FB_Base : extends
 ```
+
+
+
+
+
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

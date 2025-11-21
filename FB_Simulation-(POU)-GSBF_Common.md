@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Simulation/FB_Simulation.TcPOU](https://gi
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -34,5 +37,10 @@ classDiagram
 
     FB_Simulation --|> fb_base : extends
 ```
+
+
+
+
+
 
 

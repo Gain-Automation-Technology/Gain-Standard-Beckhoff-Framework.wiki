@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/1_Management_Layer/MachineControlsManagement/_Config/F
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -42,6 +45,13 @@ classDiagram
 
     FB_MachineControlsManager_Config ..|> ITF_MachineControlsManager_Config : implements
 ```
+
+
+
+
+
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

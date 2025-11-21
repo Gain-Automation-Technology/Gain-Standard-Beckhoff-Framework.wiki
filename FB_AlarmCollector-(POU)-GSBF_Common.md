@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/1_Management_Layer/AlarmManagement/AlarmCollector/FB_A
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -54,6 +57,34 @@ classDiagram
 
     FB_AlarmCollector ..|> ITF_AlarmCollector : implements
 ```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Inputs
+| Method | Name | Type | Description |
+| ------ | ---- | ---- | ----------- |
+| `m_AddAlarmCollector` | `i_itfAlarmCollector` | `ITF_AlarmCollector` |  |
+| `m_AddAlarmHandler` | `i_itfAlarmHandler` | `ITF_AlarmHandler` |  |
+| `m_GetActiveAlarms` | `i_eMinSeverity` | `E_Alarm_Severity` |  |
+| `m_GetActiveAlarms` | `i_eMaxSeverity` | `E_Alarm_Severity` |  |
+
+## Outputs
+| Method | Name | Type | Description |
+| ------ | ---- | ---- | ----------- |
+| `m_GetActiveAlarms` | `q_aitfAlarms` | `ARRAY[1..Param_Alarms.c_nMaxNrOfListEntries] OF ITF_AlarmHandler` |  |
+
 
 ## Properties
 | Name | Type | DataType | Description |

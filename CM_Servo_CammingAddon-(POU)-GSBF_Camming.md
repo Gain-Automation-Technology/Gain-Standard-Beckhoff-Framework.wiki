@@ -13,6 +13,9 @@ Source: [GSBF_Camming/POUs/4_Control_Modules/CM_Servo_Camming/CM_Servo_CammingAd
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -42,6 +45,53 @@ classDiagram
 
     CM_Servo_CammingAddon ..|> ITF_CM_ServoAddOn : implements
 ```
+
+
+
+
+
+
+
+
+
+
+
+## Inputs
+| Method | Name | Type | Description |
+| ------ | ---- | ---- | ----------- |
+| `FB_init` | `bInitRetains` | `BOOL` |  |
+| `FB_init` | `bInCopyCode` | `BOOL` |  |
+| `FB_init` | `i_itfCM_Encoder` | `ITF_CM_Encoder_Base` |  |
+| `m_CamIn` | `i_bCmdExecute` | `BOOL` |  |
+| `m_CamIn` | `i_fMasterOffset` | `LREAL` |  |
+| `m_CamIn` | `i_fSlaveOffset` | `LREAL` |  |
+| `m_CamIn` | `i_fMasterScale` | `LREAL` |  |
+| `m_CamIn` | `i_fSlaveScale` | `LREAL` |  |
+| `m_CamIn` | `i_bMasterOffsetIsRelative` | `BOOL` |  |
+| `m_CamIn` | `i_bSlaveOffsetIsRelative` | `BOOL` |  |
+| `m_CamIn` | `i_nCamTableId` | `UINT` |  |
+| `m_CamIn` | `i_fMasterActivationPos` | `LREAL` |  |
+| `m_CamIn` | `i_mcCamOperationMode` | `MC_CamOperationMode` |  |
+| `m_CamIn` | `i_InterpolationType` | `MC_InterpolationType` |  |
+| `m_CamIn` | `i_nReferenceCamTableID` | `UINT` |  |
+| `m_CamIn` | `i_mcCamActivationMode` | `MC_CamActivationMode` |  |
+| `m_CamIn` | `i_mcMasterScalingMode` | `MC_CamScalingMode` |  |
+| `m_CamIn` | `i_mcSlaveScalingMode` | `MC_CamScalingMode` |  |
+| `m_CamIn` | `i_itfMaster` | `ITF_CM_Encoder_Base` |  |
+| `m_CamScale` | `i_bCmdExecute` | `BOOL` |  |
+| `m_CamScale` | `i_fSlaveOffset` | `LREAL` |  |
+| `m_CamScale` | `i_fMasterOffset` | `LREAL` |  |
+| `m_CamScale` | `i_fSlaveScale` | `LREAL` |  |
+| `m_CamScale` | `i_fMasterScale` | `LREAL` |  |
+| `m_CamScale` | `i_bMasterOffsetIsRelative` | `BOOL` |  |
+| `m_CamScale` | `i_bSlaveOffsetIsRelative` | `BOOL` |  |
+| `m_CamScale` | `i_nCamTableId` | `UINT` |  |
+| `m_CamScale` | `i_fMasterActivationPos` | `LREAL` |  |
+| `m_CamScale` | `i_mcCamActivationMode` | `MC_CamActivationMode` |  |
+| `m_CamScale` | `i_mcMasterScalingMode` | `MC_CamScalingMode` |  |
+| `m_CamScale` | `i_mcSlaveScalingMode` | `MC_CamScalingMode` |  |
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

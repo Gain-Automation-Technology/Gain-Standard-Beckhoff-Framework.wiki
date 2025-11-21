@@ -13,6 +13,9 @@ Source: [GSBF_HMI/POUs/5_Auxiliary/HMI/Hmi_Button/FB_HmiButton.TcPOU](https://gi
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -41,6 +44,17 @@ classDiagram
 
     FB_HmiButton --|> FB_Base : extends
 ```
+
+
+
+
+
+
+
+
+
+
+
 
 
 ## Methods

@@ -13,6 +13,9 @@ Source: [GSBF_Camming/POUs/5_Auxiliary/NC%20functions/FB_CalcMasterPosFromCamTab
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -34,5 +37,10 @@ classDiagram
         +q_fMasterPosition : LREAL
     }
 ```
+
+
+
+
+
 
 

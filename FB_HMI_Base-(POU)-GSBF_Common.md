@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/HMI/HMI_Base/FB_HMI_Base.TcPOU](https://gi
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -40,6 +43,17 @@ classDiagram
 
     FB_HMI_Base ..|> ITF_Hmi_Base : implements
 ```
+
+
+
+
+
+
+
+
+
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

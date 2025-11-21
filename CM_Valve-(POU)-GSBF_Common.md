@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Valve/CM_Valve/CM_Valve.TcPOU](https
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -56,6 +59,25 @@ classDiagram
 
     CM_Valve ..|> ITF_CM_Valve : implements
 ```
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Inputs
+| Method | Name | Type | Description |
+| ------ | ---- | ---- | ----------- |
+| `m_AddHmi` | `i_itfHmi` | `ITF_Hmi_Base` |  |
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/TcpIp/TcpIpResponder/F_sCreateMessage.TcPO
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -29,5 +32,10 @@ classDiagram
         +iq_asMessageSegments : ARRAY[1..GVL_TcpIpResponder.c_nMaxMessageSeqments-2] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)
     }
 ```
+
+
+
+
+
 
 

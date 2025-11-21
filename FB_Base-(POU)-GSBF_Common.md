@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Base/FB_Base.TcPOU](https://github.com/Gai
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -32,6 +35,13 @@ classDiagram
 
     FB_Base ..|> ITF_Base : implements
 ```
+
+
+
+
+
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

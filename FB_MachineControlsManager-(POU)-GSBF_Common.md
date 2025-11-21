@@ -13,6 +13,9 @@ Source: [GSBF_Common/POUs/1_Management_Layer/MachineControlsManagement/FB_Machin
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -66,6 +69,19 @@ classDiagram
 
     FB_MachineControlsManager ..|> ITF_MachineControlsManager : implements
 ```
+
+
+
+
+
+
+
+## Inputs
+| Method | Name | Type | Description |
+| ------ | ---- | ---- | ----------- |
+| `m_AddHmi` | `i_itfHmi` | `ITF_Hmi_Base` |  |
+
+
 
 ## Properties
 | Name | Type | DataType | Description |

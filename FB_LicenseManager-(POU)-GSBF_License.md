@@ -13,6 +13,9 @@ Source: [GSBF_License/POUs/1_Management_Layer/LicenseManagement/FB_LicenseManage
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -28,6 +31,20 @@ classDiagram
         +q_bReqomacPackml_Stop : BOOL
     }
 ```
+
+
+
+
+
+
+
+## Inputs
+| Method | Name | Type | Description |
+| ------ | ---- | ---- | ----------- |
+| `FB_init` | `bInitRetains` | `BOOL` |  |
+| `FB_init` | `bInCopyCode` | `BOOL` |  |
+
+
 
 ## Properties
 | Name | Type | DataType | Description |
