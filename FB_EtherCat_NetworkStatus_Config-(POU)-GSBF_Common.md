@@ -1,65 +1,36 @@
-
-<div style="margin-bottom: 12px;">
-	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
-</div>
-
-[Home](Home) · [POUs](all-POUs) · [GSBF_Common](GSBF_Common-library)
-
-Source: [GSBF_Common/POUs/5_Auxiliary/Ethercat/EtherCat_NetworkStatus/DUTs/FB_EtherCat_NetworkStatus_Config.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/Ethercat/EtherCat_NetworkStatus/DUTs/FB_EtherCat_NetworkStatus_Config.TcPOU)
+[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
 
 # FB_EtherCat_NetworkStatus_Config (FUNCTION_BLOCK)
 
-## Contents
-
-- [Class Diagram](#class-diagram)
-- [Total Members Overview](#total-members-overview)
-- [Locals](#locals)
-## Class Diagram
-
-```mermaid
-classDiagram
-    class FB_EtherCat_NetworkStatus_Config {
-        +p_aitfCfgAlmECatSlaveDiag
-        +p_itfCfgAlmECatMaster
-        +s_aitfCfgAlmECatSlaveDiag : ARRAY[0..3] OF ITF_AlarmHandler_Config
-        +s_itfCfgAlmECatMaster : ITF_AlarmHandler_Config
-    }
-
-    class ITF_EtherCat_NetworkStatus_Config {
-        <<interface>>
-    }
-
-    FB_EtherCat_NetworkStatus_Config ..|> ITF_EtherCat_NetworkStatus_Config : implements
-```
-
+Source: [GSBF_Common/POUs/5_Auxiliary/Ethercat/EtherCat_NetworkStatus/DUTs/FB_EtherCat_NetworkStatus_Config.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/Ethercat/EtherCat_NetworkStatus/DUTs/FB_EtherCat_NetworkStatus_Config.TcPOU)
 
 ## Total Members Overview
 
 | Name | Type | DataType | Inherited from | Description |
-|------|------|----------|---------------|-------------|
-| [p_aitfCfgAlmECatSlaveDiag](ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common) | Property | ARRAY[0..3] OF ITF_AlarmHandler_Config | FB_EtherCat_NetworkStatus_Config |  |
-| [p_itfCfgAlmECatMaster](ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common) | Property | ITF_AlarmHandler_Config | FB_EtherCat_NetworkStatus_Config |  |
+| ---- | ---- | -------- | -------------- | ----------- |
+| `p_aitfCfgAlmECatSlaveDiag` | Property | `ARRAY[0..3] OF ITF_AlarmHandler_Config` | |  |
+| `p_itfCfgAlmECatMaster` | Property | `ITF_AlarmHandler_Config` | |  |
 
-## Relationships
+## Declaration
 
-### Inheritance/Extension
-
-
-
-
+```st
+FUNCTION_BLOCK FB_EtherCat_NetworkStatus_Config IMPLEMENTS ITF_EtherCat_NetworkStatus_Config
+VAR
+	s_aitfCfgAlmECatSlaveDiag	: ARRAY[0..3] OF ITF_AlarmHandler_Config;
+	s_itfCfgAlmECatMaster		: ITF_AlarmHandler_Config;
+END_VAR
+```
 
 ## Locals
 
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `s_aitfCfgAlmECatSlaveDiag` | [ARRAY[0..3] OF ITF_AlarmHandler_Config](ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common) |  |
-| `s_itfCfgAlmECatMaster` | [ITF_AlarmHandler_Config](ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common) |  |
-
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `s_aitfCfgAlmECatSlaveDiag` | [ARRAY[0..3] OF ITF_AlarmHandler_Config](ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common) | `` |  |
+| `s_itfCfgAlmECatMaster` | [ITF_AlarmHandler_Config](ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common) | `` |  |
 
 ## Properties
 
-| Name | Type | DataType | Description |
-| ---- | ---- | ---------- | ----------- |
-| `p_aitfCfgAlmECatSlaveDiag` | `ARRAY[0..3] OF ITF_AlarmHandler_Config` | FB_EtherCat_NetworkStatus_Config |  |
-| `p_itfCfgAlmECatMaster` | `ITF_AlarmHandler_Config` | FB_EtherCat_NetworkStatus_Config |  |
-
+| Name | Type |
+| ---- | ---- |
+| `p_aitfCfgAlmECatSlaveDiag` | `ARRAY[0..3] OF ITF_AlarmHandler_Config` |
+| `p_itfCfgAlmECatMaster` | `ITF_AlarmHandler_Config` |

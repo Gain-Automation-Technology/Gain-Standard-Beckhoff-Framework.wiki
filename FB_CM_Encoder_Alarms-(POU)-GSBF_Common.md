@@ -1,76 +1,23 @@
-
-<div style="margin-bottom: 12px;">
-	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
-</div>
-
-[Home](Home) · [POUs](all-POUs) · [GSBF_Common](GSBF_Common-library)
-
-Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Encoder/_Alarms/FB_CM_Encoder_Alarms.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/4_Control_Modules/Motion/CM_Encoder/_Alarms/FB_CM_Encoder_Alarms.TcPOU)
+[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
 
 # FB_CM_Encoder_Alarms (FUNCTION_BLOCK)
 
-## Contents
-
-- [Class Diagram](#class-diagram)
-- [Total Members Overview](#total-members-overview)
-
-## Class Diagram
-
-```mermaid
-classDiagram
-    class FB_CM_Encoder_Alarms {
-        +m_Main() : FB_Base
-        +p_itfAlmAxis : FB_CM_Encoder_Base_Alarms
-        +p_itfAlmServoCommand : FB_CM_Encoder_Base_Alarms
-        +p_itfAlmWriteEncoderOffset : FB_CM_Encoder_Base_Alarms
-        +p_sInstancePath : FB_Base
-    }
-
-    class FB_CM_Encoder_Base_Alarms {
-    }
-
-    FB_CM_Encoder_Alarms --|> FB_CM_Encoder_Base_Alarms : extends
-
-    class ITF_CM_Encoder_Alarms {
-        <<interface>>
-    }
-
-    FB_CM_Encoder_Alarms ..|> ITF_CM_Encoder_Alarms : implements
-```
-
+Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Encoder/_Alarms/FB_CM_Encoder_Alarms.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/4_Control_Modules/Motion/CM_Encoder/_Alarms/FB_CM_Encoder_Alarms.TcPOU)
 
 ## Total Members Overview
 
 | Name | Type | DataType | Inherited from | Description |
-|------|------|----------|---------------|-------------|
-| m_Main | Method |  | [FB_Base](FB_Base-%28POU%29-GSBF_Common) | Main method of the FB |
-| [p_itfAlmAxis](ITF_AlarmHandler-%28ITF%29-GSBF_Common) | Property | ITF_AlarmHandler | [FB_CM_Encoder_Base_Alarms](FB_CM_Encoder_Base_Alarms-%28POU%29-GSBF_Common) | Get/Set alarm interface |
-| [p_itfAlmServoCommand](ITF_AlarmHandler-%28ITF%29-GSBF_Common) | Property | ITF_AlarmHandler | [FB_CM_Encoder_Base_Alarms](FB_CM_Encoder_Base_Alarms-%28POU%29-GSBF_Common) | Get/Set alarm interface |
-| [p_itfAlmWriteEncoderOffset](ITF_AlarmHandler-%28ITF%29-GSBF_Common) | Property | ITF_AlarmHandler | [FB_CM_Encoder_Base_Alarms](FB_CM_Encoder_Base_Alarms-%28POU%29-GSBF_Common) | Get/Set alarm interface |
-| p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GSBF_Common) |  |
+| ---- | ---- | -------- | -------------- | ----------- |
+| `m_Main` | Method | `` | FB_Base | Main method of the FB |
+| `p_itfAlmAxis` | Property | `ITF_AlarmHandler` | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
+| `p_itfAlmServoCommand` | Property | `ITF_AlarmHandler` | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
+| `p_itfAlmWriteEncoderOffset` | Property | `ITF_AlarmHandler` | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
+| `p_sInstancePath` | Property | `T_MaxString` | FB_Base |  |
 
-## Relationships
+## Declaration
 
-### Inheritance/Extension
-
-- Extends: [FB_CM_Encoder_Base_Alarms](FB_CM_Encoder_Base_Alarms-%28POU%29-GSBF_Common)
-
-
-
-
-## Properties
-
-| Name | Type | DataType | Description |
-| ---- | ---- | ---------- | ----------- |
-| `p_itfAlmAxis` | `ITF_AlarmHandler` | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
-| `p_itfAlmServoCommand` | `ITF_AlarmHandler` | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
-| `p_itfAlmWriteEncoderOffset` | `ITF_AlarmHandler` | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
-
-## Methods
-
-<details>
-<summary><strong>m_Main <em>(inherited from <a href="FB_Base-%28POU%29-GSBF_Common">FB_Base</a>)</em></strong></summary>
-
-Main method of the FB
-</details>
+```st
+FUNCTION_BLOCK FB_CM_Encoder_Alarms EXTENDS FB_CM_Encoder_Base_Alarms IMPLEMENTS ITF_CM_Encoder_Alarms
+VAR
+END_VAR
+```

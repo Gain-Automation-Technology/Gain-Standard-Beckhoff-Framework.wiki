@@ -1,87 +1,67 @@
-
-<div style="margin-bottom: 12px;">
-	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
-</div>
-
-[Home](Home) · [POUs](all-POUs) · [GSBF_Common](GSBF_Common-library)
-
-Source: [GSBF_Common/POUs/5_Auxiliary/Sequence/FB_SeqTimer.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/Sequence/FB_SeqTimer.TcPOU)
+[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
 
 # FB_SeqTimer (FUNCTION_BLOCK)
 
-## Contents
-
-- [Class Diagram](#class-diagram)
-- [Total Members Overview](#total-members-overview)
-- [Inputs](#inputs)- [Outputs](#outputs)- [Locals](#locals)- [Methods](#methods)
-## Class Diagram
-
-```mermaid
-classDiagram
-    class FB_SeqTimer {
-        +m_Main()
-        +p_sInstancePath : FB_Base
-        +i_nSeq : INT
-        +q_tmStepTime : TIME
-        +q_bEntry : BOOL
-        +s_nOldSeq : INT
-        +s_tonSeq : TON
-    }
-
-    class FB_Base {
-    }
-
-    FB_SeqTimer --|> FB_Base : extends
-```
-
+Source: [GSBF_Common/POUs/5_Auxiliary/Sequence/FB_SeqTimer.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/Sequence/FB_SeqTimer.TcPOU)
 
 ## Total Members Overview
 
 | Name | Type | DataType | Inherited from | Description |
-|------|------|----------|---------------|-------------|
-| i_nSeq | Input | INT | FB_SeqTimer | Current Sequencer state |
-| m_Main | Method |  | FB_SeqTimer | Main method of the FB. |
-| q_bEntry | Output | BOOL | FB_SeqTimer | 1st time step active (Entry) |
-| q_tmStepTime | Output | TIME | FB_SeqTimer | Step active time |
-| p_sInstancePath | Property | T_MaxString | [FB_Base](FB_Base-%28POU%29-GSBF_Common) |  |
+| ---- | ---- | -------- | -------------- | ----------- |
+| `i_nSeq` | Input | `INT` | | Current Sequencer state |
+| `q_tmStepTime` | Output | `TIME` | | Step active time |
+| `q_bEntry` | Output | `BOOL` | | 1st time step active (Entry) |
+| `m_Main` | Method | `` | | Main method of the FB. |
+| `p_sInstancePath` | Property | `T_MaxString` | FB_Base |  |
 
-## Relationships
+## Description
 
-### Inheritance/Extension
+The FunctionBlock FB_SeqTimer is used as a timer that keeps track of the time a step is active.
+As an input the FB receives the current sequencer state.
+As an output the FB gives the active step time and a boolean whether the step is active for the first time.
 
-- Extends: [FB_Base](FB_Base-%28POU%29-GSBF_Common)
+## Declaration
+
+```st
+(* The FunctionBlock FB_SeqTimer is used as a timer that keeps track of the time a step is active.
+As an input the FB receives the current sequencer state.
+As an output the FB gives the active step time and a boolean whether the step is active for the first time. *)
+FUNCTION_BLOCK FB_SeqTimer EXTENDS FB_Base
+VAR_INPUT
+	i_nSeq		: INT;		// Current Sequencer state 
+END_VAR
+VAR_OUTPUT
+	q_tmStepTime: TIME;		// Step active time 
+	q_bEntry	: BOOL;		// 1st time step active (Entry) 
+END_VAR
+VAR
+	s_nOldSeq	: INT := -1;
+	s_tonSeq	: TON;
+END_VAR
+```
+
 ## Inputs
 
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_nSeq` | `INT` | Current Sequencer state |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `i_nSeq` | `INT` | `` | Current Sequencer state |
 
 ## Outputs
 
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_tmStepTime` | `TIME` | Step active time |
-| `q_bEntry` | `BOOL` | 1st time step active (Entry) |
-
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `q_tmStepTime` | `TIME` | `` | Step active time |
+| `q_bEntry` | `BOOL` | `` | 1st time step active (Entry) |
 
 ## Locals
 
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `s_nOldSeq` | `INT` |  |
-| `s_tonSeq` | `TON` |  |
-
-
-## Properties
-
-| Name | Type | DataType | Description |
-| ---- | ---- | ---------- | ----------- |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `s_nOldSeq` | `INT` | `-1` |  |
+| `s_tonSeq` | `TON` | `` |  |
 
 ## Methods
 
-<details>
-<summary><strong>m_Main</strong></summary>
-
-Main method of the FB.
-</details>
+| Name | Returns |
+| ---- | ------- |
+| `m_Main` | `` |

@@ -1,32 +1,18 @@
-
-<div style="margin-bottom: 12px;">
-	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
-</div>
-
-[Home](Home) · [POUs](all-POUs) · [GSBF_Common](GSBF_Common-library)
-
-Source: [GSBF_Common/POUs/1_Management_Layer/AlarmManagement/ProgramError/F_ProgramError_Reset.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/1_Management_Layer/AlarmManagement/ProgramError/F_ProgramError_Reset.TcPOU)
+[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
 
 # F_ProgramError_Reset (FUNCTION)
 
-## Contents
+Source: [GSBF_Common/POUs/1_Management_Layer/AlarmManagement/ProgramError/F_ProgramError_Reset.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/1_Management_Layer/AlarmManagement/ProgramError/F_ProgramError_Reset.TcPOU)
 
-- [Class Diagram](#class-diagram)
-- [Total Members Overview](#total-members-overview)
+## Description
 
-## Class Diagram
+Function to reset all program errors.
 
-```mermaid
-classDiagram
-    class F_ProgramError_Reset {
-    }
+## Declaration
+
+```st
+(* Function to reset all program errors. *)
+FUNCTION F_ProgramError_Reset
+VAR_INPUT
+END_VAR
 ```
-
-
-
-
-
-
-
-
-

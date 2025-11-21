@@ -5,7 +5,19 @@
 
 # 4 Control Modules-GSBF Common / Motor-GSBF Common / CM MotorDol-GSBF Common / CM Motor Dol-GSBF Common (GSBF_Common)
 
-### Function Blocks
+## Implementation
+📖 **Related POU:** [CM_MotorDol](CM_MotorDol-(POU)-GSBF_Common)
+---
+## Example Usage
+
+```st
+// Example: Start the motor in DOL mode
+CM_MotorDol.Start();
+```
+
+This demonstrates how to invoke the Start method for the CM_MotorDol control module in your TwinCAT project.
+---
+// ...existing content...### Function Blocks
 - [CM_MotorDol](CM_MotorDol-(POU)-GSBF_Common)
 
 ### Subfolders

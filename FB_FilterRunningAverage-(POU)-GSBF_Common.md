@@ -1,62 +1,55 @@
-
-<div style="margin-bottom: 12px;">
-	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
-</div>
-
-[Home](Home) · [POUs](all-POUs) · [GSBF_Common](GSBF_Common-library)
-
-Source: [GSBF_Common/POUs/5_Auxiliary/Filters/FB_FilterRunningAverage.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/Filters/FB_FilterRunningAverage.TcPOU)
+[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
 
 # FB_FilterRunningAverage (FUNCTION_BLOCK)
 
-## Contents
-
-- [Class Diagram](#class-diagram)
-- [Total Members Overview](#total-members-overview)
-- [Inputs](#inputs)- [Outputs](#outputs)- [Locals](#locals)
-## Class Diagram
-
-```mermaid
-classDiagram
-    class FB_FilterRunningAverage {
-        +i_fValue : LREAL
-        +i_tmFilterTime : TIME
-        +q_fValueFiltered : LREAL
-        +s_fFilterFactor : LREAL
-        +s_fCalcValueF : LREAL
-    }
-```
-
+Source: [GSBF_Common/POUs/5_Auxiliary/Filters/FB_FilterRunningAverage.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/Filters/FB_FilterRunningAverage.TcPOU)
 
 ## Total Members Overview
 
 | Name | Type | DataType | Inherited from | Description |
-|------|------|----------|---------------|-------------|
-| i_fValue | Input | LREAL | FB_FilterRunningAverage | Unfiltered input value |
-| i_tmFilterTime | Input | TIME | FB_FilterRunningAverage | Filtertime in ms |
-| q_fValueFiltered | Output | LREAL | FB_FilterRunningAverage | Filtered output value |
+| ---- | ---- | -------- | -------------- | ----------- |
+| `i_fValue` | Input | `LREAL` | | Unfiltered input value |
+| `i_tmFilterTime` | Input | `TIME` | | Filtertime in ms |
+| `q_fValueFiltered` | Output | `LREAL` | | Filtered output value |
 
+## Description
+
+Filter the value by as running average. See [Wikipedia](https://en.wikipedia.org/wiki/Moving_average) for more information
+
+## Declaration
+
+```st
+(* Filter the value by as running average. See [Wikipedia](https://en.wikipedia.org/wiki/Moving_average) for more information *)
+FUNCTION_BLOCK FB_FilterRunningAverage
+VAR_INPUT
+	i_fValue		: LREAL;	// Unfiltered input value
+	i_tmFilterTime	: TIME;		// Filtertime in ms 
+END_VAR
+VAR_OUTPUT
+	q_fValueFiltered		: LREAL;	// Filtered output value
+END_VAR
+VAR
+	s_fFilterFactor			: LREAL;	// filter factor
+	s_fCalcValueF			: LREAL;	// filtered value while calculating	
+END_VAR
+```
 
 ## Inputs
 
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_fValue` | `LREAL` | Unfiltered input value |
-| `i_tmFilterTime` | `TIME` | Filtertime in ms |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `i_fValue` | `LREAL` | `` | Unfiltered input value |
+| `i_tmFilterTime` | `TIME` | `` | Filtertime in ms |
 
 ## Outputs
 
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_fValueFiltered` | `LREAL` | Filtered output value |
-
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `q_fValueFiltered` | `LREAL` | `` | Filtered output value |
 
 ## Locals
 
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `s_fFilterFactor` | `LREAL` | filter factor |
-| `s_fCalcValueF` | `LREAL` | filtered value while calculating |
-
-
-
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `s_fFilterFactor` | `LREAL` | `` | filter factor |
+| `s_fCalcValueF` | `LREAL` | `` | filtered value while calculating |
