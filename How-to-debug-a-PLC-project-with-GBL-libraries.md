@@ -13,7 +13,21 @@
 
 <div style="max-width: 900px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;">
 
+## Table Of Contents
 
+- [Introduction](#introduction)
+- [How to](#how-to)
+  - [Alarms](#alarms)
+    - [Which alarms are active?](#which-alarms-are-active)
+      - [Per machine (Alarm Manager)](#per-machine-alarm-manager)
+      - [Module specific](#module-specific)
+    - [How to reset all alarms from PLC?](#how-to-reset-all-alarms-from-plc)
+  - [PackML](#packml)
+    - [In which state and mode is a specific module?](#in-which-state-and-mode-is-a-specific-module)
+    - [In which state and mode are all modules (of an Unit)?](#in-which-state-and-mode-are-all-modules-of-an-unit)
+  - [Sequencers](#sequencers)
+    - [Which were the last 10 active sequence steps?](#which-were-the-last-10-active-sequence-steps)
+  - [TwinCat checks](#twincat-checks)
 
 # Introduction
 

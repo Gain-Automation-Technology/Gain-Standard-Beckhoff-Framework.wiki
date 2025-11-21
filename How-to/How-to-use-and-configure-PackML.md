@@ -14,7 +14,18 @@
 <div style="max-width: 900px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;">
 
 ___
+## Table Of Contents
 
+- [Introduction](#introduction)
+- [How to use](#how-to-use)
+  - [States](#states)
+  - [Modes](#modes)
+- [Configuration options](#configuration-options)
+  - [c_nMaxNrOfChildren](#cnmaxnrofchildren)
+  - [c_nMaxNrOfChildrenPerParent](#cnmaxnrofchildrenperparent)
+  - [c_nNrOfSubStates_Starting](#cnnrofsubstatesstarting)
+  - [c_nNrOfSubStates_Unholding](#cnnrofsubstatesunholding)
+  - [c_nNrOfSubStates_Unsuspending](#cnnrofsubstatesunsuspending)
 ___
 # Introduction
 The PackML can be configured to to the projects needs.

@@ -1,23 +1,43 @@
-
-<div style="margin-bottom: 12px;">
-	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
-</div>
-
-[Home](Home) · [POUs](all-POUs) · [GSBF_Common](GSBF_Common-library)
-
-Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD.TcPOU)
-
+[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
 
 # CM_MotorVFD (FUNCTION_BLOCK)
 
-## Contents
+Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD.TcPOU)
 
-- [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [InOuts](#inouts)
-- [Properties](#properties)
-- [Methods](#methods)
+## Total Members Overview
+
+| Name | Type | DataType | Inherited from | Description |
+| ---- | ---- | -------- | -------------- | ----------- |
+| `p_fActCurrent` | Property | `LREAL` | | Actual speed |
+| `p_fActSpeed` | Property | `LREAL` | | Actual speed |
+| `p_fReqRampDown` | Property | `LREAL` | | Ramp up time in seconds from minimum output value to maximum output value |
+| `p_fReqRampUp` | Property | `LREAL` | | Ramp up time in seconds from minimum output value to maximum output value |
+| `p_fReqSpeed` | Property | `LREAL` | | Set speed to drive |
+| `p_itfAlarms` | Property | `ITF_CM_MotorVFD_Alarms` | | Gets the interface to the alarms |
+| `p_itfConfig` | Property | `ITF_CM_MotorVFD_Config` | | Gets the interface to the configuration |
+| `p_itfHardware` | Property | `ITF_CM_MotorVFD_Hardware` | | Gets the interface to the hardware |
+| `p_itfStatistics` | Property | `ITF_CM_Motor_Base_Statistics` | | Gets the interface to the Statistics |
+| `m_StartFwd` | Method | `` | CM_Motor_Base | Start moving the motor forward.
+Returns TRUE when motor is running forward |
+| `m_StartRev` | Method | `` | CM_Motor_Base | Start moving the motor in reverse
+Returns TRUE if motor is running in reverse |
+| `m_Stop` | Method | `` | CM_Motor_Base | Stop the motor. 
+Returns TRUE if motor has stopped. |
+| `m_AddHmi` | Method | `ITF_Hmi_Base` | FB_CM_Base | Method to add HMI.
+Returns TRUE if HMI is added. |
+| `m_Main` | Method | `` | FB_CM_Base | Main method of the FB |
+| `m_Main` | Method | `` | FB_Base | Main method of the FB |
+| `p_bStaReady` | Property | `BOOL` | CM_Motor_Base | Get a BOOLEAN indicating whether the motor is ready or not |
+| `p_bStaRunningFwd` | Property | `BOOL` | CM_Motor_Base | Get a BOOLEAN indicating whether the motor is moving forward or not |
+| `p_bStaRunningRev` | Property | `BOOL` | CM_Motor_Base | Get a BOOLEAN indicating whether the motor is moving in reverse or not |
+| `p_bStaStandstill` | Property | `BOOL` | CM_Motor_Base | Get a BOOLEAN indicating whether the motor is in standstill or not |
+| `p_bAlwManualCtrl` | Property | `bool` | FB_CM_Base | Get 'Allow Manual Control'  status |
+| `p_bStaEnable` | Property | `BOOL` | FB_CM_Base | Get 'Enabled'  status |
+| `p_eAlarmState` | Property | `E_Alarm_Severity` | FB_CM_Base | Highest active alarm state |
+| `p_itfAlarmCollector` | Property | `ITF_AlarmCollector` | FB_CM_Base | Status of the Alarm Collector |
+| `p_sInstancePath` | Property | `T_MaxString` | FB_Base |  |
+
+## Description
 
 CM_MotorDol is used for controlling Direct On Line (DOL) motors.
 This control module needs as input the configuration (ST_CM_MotorDol_Config) of the motor.
@@ -25,122 +45,74 @@ In this configuration the different configurations of the digital inputs and out
 The control module gives as output whether the motor is ready, moving in reverse, moving forward or is at standstill.
 This control module also gives the possibility to move the motor forwards, in reverse or stop the motor.
 
-## Class Diagram
-```mermaid
-classDiagram
-    class CM_MotorVFD {
-        +m_StartFwd() : CM_Motor_Base
-        +m_StartRev() : CM_Motor_Base
-        +m_Stop() : CM_Motor_Base
-        +m_AddHmi() : FB_CM_Base
-        +m_Main() : FB_CM_Base
-        +p_fActCurrent
-        +p_fActSpeed
-        +p_fReqRampDown
-        +p_fReqRampUp
-        +p_fReqSpeed
-        +p_itfAlarms
-        +p_itfConfig
-        +p_itfHardware
-        +p_itfStatistics
-        +p_bStaReady : CM_Motor_Base
-        +p_bStaRunningFwd : CM_Motor_Base
-        +p_bStaRunningRev : CM_Motor_Base
-        +p_bStaStandstill : CM_Motor_Base
-        +p_bAlwManualCtrl : FB_CM_Base
-        +p_bStaEnable : FB_CM_Base
-        +p_eAlarmState : FB_CM_Base
-        +p_itfAlarmCollector : FB_CM_Base
-        +p_sInstancePath : FB_Base
-    }
+## Declaration
 
-    class CM_Motor_Base {
-    }
+```st
+(* CM_MotorDol is used for controlling Direct On Line (DOL) motors.
+This control module needs as input the configuration (ST_CM_MotorDol_Config) of the motor.
+In this configuration the different configurations of the digital inputs and outputs can be set, as well as multiple delays and whether there are thermal contacts or feedback contacts available.
+The control module gives as output whether the motor is ready, moving in reverse, moving forward or is at standstill.
+This control module also gives the possibility to move the motor forwards, in reverse or stop the motor.
+ *)
+FUNCTION_BLOCK CM_MotorVFD EXTENDS CM_Motor_Base IMPLEMENTS ITF_CM_MotorVFD
+VAR
+// Config
+	s_itfConfig							: ITF_CM_MotorVFD_Config := s_fbConfig;	// Configuration struct as an interface
+	{attribute 'hide'}
+	s_fbConfig							: FB_CM_MotorVFD_Config;
 
-    CM_MotorVFD --|> CM_Motor_Base : extends
+// Statistics
+	s_itfStatistics						: ITF_CM_Motor_Base_Statistics := s_fbStatistics;
+	{attribute 'hide'}
+	s_fbStatistics						: FB_CM_Motor_Base_Statistics;
 
-    class ITF_CM_MotorVFD {
-        <<interface>>
-    }
-
-    CM_MotorVFD ..|> ITF_CM_MotorVFD : implements
+	s_fbAlarms							: FB_CM_MotorVFD_Alarms;
+	s_fbHardware						: FB_CM_MotorVFD_Hardware;
+	
+	{attribute 'hide'}
+	s_fReqSpeed							: LREAL;
+	{attribute 'hide'}
+	s_fReqRampUp						: LREAL;
+	{attribute 'hide'}
+	s_fReqRampDown						: LREAL;
+END_VAR
 ```
 
+## Locals
 
-
-
-
-
-
-
-
-
-
-
-
-## Inputs
-| Method | Name | Type | Description |
-| ------ | ---- | ---- | ----------- |
-| `m_AddHmi` | `i_itfHmi` | `ITF_Hmi_Base` |  |
-
-
-
-## Properties
-| Name | Type | DataType | Description |
-| ---- | ---- | ---------- | ----------- |
-| `p_fActCurrent` | `LREAL` | CM_MotorVFD | Actual speed |
-| `p_fActSpeed` | `LREAL` | CM_MotorVFD | Actual speed |
-| `p_fReqRampDown` | `LREAL` | CM_MotorVFD | Ramp up time in seconds from minimum output value to maximum output value |
-| `p_fReqRampUp` | `LREAL` | CM_MotorVFD | Ramp up time in seconds from minimum output value to maximum output value |
-| `p_fReqSpeed` | `LREAL` | CM_MotorVFD | Set speed to drive |
-| `p_itfAlarms` | `ITF_CM_MotorVFD_Alarms` | CM_MotorVFD | Gets the interface to the alarms |
-| `p_itfConfig` | `ITF_CM_MotorVFD_Config` | CM_MotorVFD | Gets the interface to the configuration |
-| `p_itfHardware` | `ITF_CM_MotorVFD_Hardware` | CM_MotorVFD | Gets the interface to the hardware |
-| `p_itfStatistics` | `ITF_CM_Motor_Base_Statistics` | CM_MotorVFD | Gets the interface to the Statistics |
-| `p_bStaReady` | `BOOL` | CM_Motor_Base | Get a BOOLEAN indicating whether the motor is ready or not |
-| `p_bStaRunningFwd` | `BOOL` | CM_Motor_Base | Get a BOOLEAN indicating whether the motor is moving forward or not |
-| `p_bStaRunningRev` | `BOOL` | CM_Motor_Base | Get a BOOLEAN indicating whether the motor is moving in reverse or not |
-| `p_bStaStandstill` | `BOOL` | CM_Motor_Base | Get a BOOLEAN indicating whether the motor is in standstill or not |
-| `p_bAlwManualCtrl` | `bool` | FB_CM_Base | Get 'Allow Manual Control'  status |
-| `p_bStaEnable` | `BOOL` | FB_CM_Base | Get 'Enabled'  status |
-| `p_eAlarmState` | `E_Alarm_Severity` | FB_CM_Base | Highest active alarm state |
-| `p_itfAlarmCollector` | `ITF_AlarmCollector` | FB_CM_Base | Status of the Alarm Collector |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `s_itfConfig` | [ITF_CM_MotorVFD_Config](ITF_CM_MotorVFD_Config-%28ITF%29-GSBF_Common) | `s_fbConfig` | Configuration struct as an interface |
+| `s_fbConfig` | [FB_CM_MotorVFD_Config](FB_CM_MotorVFD_Config-%28POU%29-GSBF_Common) | `` |  |
+| `s_itfStatistics` | [ITF_CM_Motor_Base_Statistics](ITF_CM_Motor_Base_Statistics-%28ITF%29-GSBF_Common) | `s_fbStatistics` | Statistics |
+| `s_fbStatistics` | [FB_CM_Motor_Base_Statistics](FB_CM_Motor_Base_Statistics-%28POU%29-GSBF_Common) | `` |  |
+| `s_fbAlarms` | [FB_CM_MotorVFD_Alarms](FB_CM_MotorVFD_Alarms-%28POU%29-GSBF_Common) | `` |  |
+| `s_fbHardware` | [FB_CM_MotorVFD_Hardware](FB_CM_MotorVFD_Hardware-%28POU%29-GSBF_Common) | `` |  |
+| `s_fReqSpeed` | `LREAL` | `` |  |
+| `s_fReqRampUp` | `LREAL` | `` |  |
+| `s_fReqRampDown` | `LREAL` | `` |  |
 
 ## Methods
-<details>
-<summary><strong>m_StartFwd <em>(inherited from <a href="CM_Motor_Base-%28POU%29-GSBF_Common">CM_Motor_Base</a>)</em></strong></summary>
 
-Start moving the motor forward.
-Returns TRUE when motor is running forward
-</details>
-<details>
-<summary><strong>m_StartRev <em>(inherited from <a href="CM_Motor_Base-%28POU%29-GSBF_Common">CM_Motor_Base</a>)</em></strong></summary>
+| Name | Returns |
+| ---- | ------- |
+| `_m_Alarms` | `` |
+| `_m_Init` | `` |
+| `_m_InitInterfaces` | `BOOL` |
+| `_m_Inputs` | `` |
+| `_m_Outputs` | `` |
+| `_m_States` | `` |
 
-Start moving the motor in reverse
-Returns TRUE if motor is running in reverse
-</details>
-<details>
-<summary><strong>m_Stop <em>(inherited from <a href="CM_Motor_Base-%28POU%29-GSBF_Common">CM_Motor_Base</a>)</em></strong></summary>
+## Properties
 
-Stop the motor. 
-Returns TRUE if motor has stopped.
-</details>
-<details>
-<summary><strong>m_AddHmi <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong> → <a href="ITF_Hmi_Base-%28ITF%29-GSBF_Common">ITF_Hmi_Base</a></summary>
-
-Method to add HMI.
-Returns TRUE if HMI is added.
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_itfHmi` | `ITF_Hmi_Base` | INPUT |  |
-#### Returns
-**ITF_Hmi_Base**
-</details>
-<details>
-<summary><strong>m_Main <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong></summary>
-
-Main method of the FB
-</details>
+| Name | Type |
+| ---- | ---- |
+| `p_fActCurrent` | `LREAL` |
+| `p_fActSpeed` | `LREAL` |
+| `p_fReqRampDown` | `LREAL` |
+| `p_fReqRampUp` | `LREAL` |
+| `p_fReqSpeed` | `LREAL` |
+| `p_itfAlarms` | `ITF_CM_MotorVFD_Alarms` |
+| `p_itfConfig` | `ITF_CM_MotorVFD_Config` |
+| `p_itfHardware` | `ITF_CM_MotorVFD_Hardware` |
+| `p_itfStatistics` | `ITF_CM_Motor_Base_Statistics` |

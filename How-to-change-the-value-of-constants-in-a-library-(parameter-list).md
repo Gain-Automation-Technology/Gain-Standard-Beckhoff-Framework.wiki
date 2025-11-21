@@ -13,7 +13,10 @@
 
 <div style="max-width: 900px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;">
 
+## Table Of Contents
 
+- [Introduction #](#introduction-)
+- [How to change the value of a library constant #](#how-to-change-the-value-of-a-library-constant-)
 
 # Introduction #
 Constants are used in a library. Some of the constant needs a new value in de project where the library is used. Normally it is not possibly to change these library-constants, but when these library-constants are declared in the library in a parameter list then it is possible to change the value.

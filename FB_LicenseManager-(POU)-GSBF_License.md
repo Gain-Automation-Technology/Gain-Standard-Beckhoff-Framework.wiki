@@ -1,73 +1,101 @@
-
-<div style="margin-bottom: 12px;">
-	<a href="GSBF_License-library" style="text-decoration:none;">⬅️ Back to GSBF_License Library</a>
-</div>
-
-[Home](Home) · [POUs](all-POUs) · [GSBF_License](GSBF_License-library)
-
-Source: [GSBF_License/POUs/1_Management_Layer/LicenseManagement/FB_LicenseManager.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_License/blob/main/GSBF_License/POUs/1_Management_Layer/LicenseManagement/FB_LicenseManager.TcPOU)
-
+[Home](Home) · [POUs](POUs) · [GSBF_License](GSBF_License-library)
 
 # FB_LicenseManager (FUNCTION_BLOCK)
 
-## Contents
+Source: [GSBF_License/POUs/1_Management_Layer/LicenseManagement/FB_LicenseManager.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_License/blob/main/GSBF_License/POUs/1_Management_Layer/LicenseManagement/FB_LicenseManager.TcPOU)
 
-- [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [InOuts](#inouts)
-- [Properties](#properties)
-- [Methods](#methods)
+## Total Members Overview
 
+| Name | Type | DataType | Inherited from | Description |
+| ---- | ---- | -------- | -------------- | ----------- |
+| `q_bReqomacPackml_Stop` | Output | `BOOL` | | Request to omac packml to go to the stop state |
+| `FB_init` | Method | `BOOL` | | Fb init |
+| `m_Main` | Method | `` | | Main method implementation |
+| `p_bValid` | Property | `BOOL` | |  |
+| `p_tmRemainingShutDownTime` | Property | `TIME` | |  |
 
-## Class Diagram
-```mermaid
-classDiagram
-    class FB_LicenseManager {
-        +FB_init()
-        +m_Main()
-        +p_bValid
-        +p_tmRemainingShutDownTime
-        +q_bReqomacPackml_Stop : BOOL
-    }
+## Declaration
+
+```st
+{attribute 'conditionalshow'}
+{attribute 'conditionalshow_all_locals'}
+{attribute 'hide_all_locals'}
+FUNCTION_BLOCK INTERNAL FB_LicenseManager
+VAR_OUTPUT
+	{attribute 'TcNoSymbol'}
+	q_bReqomacPackml_Stop			: BOOL;		// Request to omac packml to go to the stop state
+END_VAR
+VAR
+
+// States
+	{attribute 'TcNoSymbol'}
+	s_bOemLicenseValid				: BOOL;	//License is validated by the license manager
+	{attribute 'TcNoSymbol'}    	
+	s_tmActionDelay					: TIME := T#1H;
+	{attribute 'TcNoSymbol'}    	
+	s_eNotValidAction				: E_LicenseNotValidAction := E_LicenseNotValidAction.Invalid;
+	
+// Delay timers	
+	{attribute 'TcNoSymbol'}
+	s_tonNotValid					: TON;
+	{attribute 'TcNoSymbol'}
+	s_tonReadLicenses				: TON;
+	{attribute 'TcNoSymbol'}
+	s_tonShutDown_WaitPackmlState	: TON;
+	
+// Function blocks	
+	{attribute 'TcNoSymbol'}
+	s_fbGetLicenses 				: FB_GetLicensesEx;
+	{attribute 'TcNoSymbol'}
+	s_fbPlcStop						: PLC_Stop;
+	{attribute 'TcNoSymbol'}
+	s_fbConfig						: TC_Config;
+
+// Local system time
+	{attribute 'TcNoSymbol'}
+	s_stLocalTime					: TIMESTRUCT;		(* year/month/day/hour/minute/second/ms *)
+	{attribute 'TcNoSymbol'}    	
+	s_nActSecond					: WORD;
+	{attribute 'TcNoSymbol'}    	
+	s_nPrevSecond					: WORD;
+END_VAR
 ```
 
+## Outputs
 
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `q_bReqomacPackml_Stop` | `BOOL` | `` | Request to omac packml to go to the stop state |
 
+## Locals
 
-
-
-
-## Inputs
-| Method | Name | Type | Description |
-| ------ | ---- | ---- | ----------- |
-| `FB_init` | `bInitRetains` | `BOOL` |  |
-| `FB_init` | `bInCopyCode` | `BOOL` |  |
-
-
-
-## Properties
-| Name | Type | DataType | Description |
-| ---- | ---- | ---------- | ----------- |
-| `p_bValid` | `BOOL` | FB_LicenseManager |  |
-| `p_tmRemainingShutDownTime` | `TIME` | FB_LicenseManager |  |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `s_bOemLicenseValid` | `BOOL` | `` | License is validated by the license manager |
+| `s_tmActionDelay` | `TIME` | `T#1H` |  |
+| `s_eNotValidAction` | [E_LicenseNotValidAction](E_LicenseNotValidAction-%28DUT%29-GSBF_License) | `E_LicenseNotValidAction.Invalid` |  |
+| `s_tonNotValid` | `TON` | `` | Delay timers |
+| `s_tonReadLicenses` | `TON` | `` |  |
+| `s_tonShutDown_WaitPackmlState` | `TON` | `` |  |
+| `s_fbGetLicenses` | `FB_GetLicensesEx` | `` | Function blocks |
+| `s_fbPlcStop` | `PLC_Stop` | `` |  |
+| `s_fbConfig` | `TC_Config` | `` |  |
+| `s_stLocalTime` | `TIMESTRUCT` | `` | year/month/day/hour/minute/second/ms |
+| `s_nActSecond` | `WORD` | `` |  |
+| `s_nPrevSecond` | `WORD` | `` |  |
 
 ## Methods
-<details>
-<summary><strong>FB_init</strong> → BOOL</summary>
 
-Fb init
-#### Parameters
+| Name | Returns |
+| ---- | ------- |
+| `_m_CheckOemLicense` | `BOOL` |
+| `_m_CovertToGUID` | `GUID` |
+| `FB_init` | `BOOL` |
+| `m_Main` | `` |
 
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `bInitRetains` | `BOOL` | INPUT |  |
-| `bInCopyCode` | `BOOL` | INPUT |  |
-#### Returns
-**BOOL**
-</details>
-<details>
-<summary><strong>m_Main</strong></summary>
+## Properties
 
-Main method implementation
-</details>
+| Name | Type |
+| ---- | ---- |
+| `p_bValid` | `BOOL` |
+| `p_tmRemainingShutDownTime` | `TIME` |

@@ -14,7 +14,20 @@
 <div style="max-width: 900px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;">
 
 ___
+## Table Of Contents
 
+- [Introduction](#introduction)
+  - [Working principle](#working-principle)
+- [Using the logger](#using-the-logger)
+- [Adding addons](#adding-addons)
+  - [File logger](#file-logger)
+    - [Example](#example)
+  - [Output logger](#output-logger)
+    - [Example](#example)
+  - [Event logger](#event-logger)
+    - [Example](#example)
+- [Severity](#severity)
+  - [Example](#example)
 ___
 # Introduction
 For debugging and logging the functions in the library uses a default logger. Not only exceptions are logged but also start, stopping of motors, sending servo commands etc. The logger has various severity levels. The levels are:

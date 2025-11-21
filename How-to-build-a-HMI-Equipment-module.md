@@ -14,7 +14,14 @@
 <div style="max-width: 900px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;">
 
 ___
+## Table Of Contents
 
+- [Introduction](#introduction)
+- [How to](#how-to)
+  - [Declarations](#declarations)
+  - [Calls](#calls)
+    - [CMs](#cms)
+    - [Other HMI functions](#other-hmi-functions)
 ___
 # Introduction
 This wiki describes how to build the HMI part of an Equipment Module(EM) based on the HMI_EM_Template_Gain. The assumption is that the Gain HMI is being used...

@@ -13,3 +13,7 @@
 - [FB_TcpIp](FB_TcpIp-(POU)-GSBF_Common)
 - [FB_TcpIp_UsageExample](FB_TcpIp_UsageExample-(POU)-GSBF_Common)
 
+## Related Data Types
+
+- [E_TCP_SeqSend](E_TCP_SeqSend-(DUT)-GSBF_Common)
+- [ST_TCP_SendVariables](ST_TCP_SendVariables-(DUT)-GSBF_Common)

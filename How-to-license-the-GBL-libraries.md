@@ -13,7 +13,20 @@
 
 <div style="max-width: 900px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;">
 
+## Table Of Contents
 
+- [Introduction](#introduction)
+  - [System environments](#system-environments)
+- [How to](#how-to)
+  - [Preparing a certificate environment](#preparing-a-certificate-environment)
+  - [Preparing an engineering environment](#preparing-an-engineering-environment)
+  - [Request a new OEM certificate](#request-a-new-oem-certificate)
+  - [Extend an existing OEM certificate](#extend-an-existing-oem-certificate)
+  - [License the GBL at a machine](#license-the-gbl-at-a-machine)
+    - [Create a license request file at the _engineering environment:_](#create-a-license-request-file-at-the-engineering-environment)
+    - [Get a License response file at the _certificate environment:_](#get-a-license-response-file-at-the-certificate-environment)
+    - [License activation at the _engineering environment:_](#license-activation-at-the-engineering-environment)
+  - [To work at an unlicensed machine](#to-work-at-an-unlicensed-machine)
 ___
 # Introduction
 To be able to use the GBL libraries in runtime, a license key is needed. In order to get a license key, a Beckhoff OEM certificate is needed.

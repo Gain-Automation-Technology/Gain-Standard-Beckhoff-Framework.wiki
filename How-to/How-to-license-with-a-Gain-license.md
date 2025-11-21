@@ -13,7 +13,14 @@
 
 <div style="max-width: 900px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;">
 
+## Table Of Contents
 
+- [Introduction](#introduction)
+- [Add the following code to FB_Main:](#add-the-following-code-to-fbmain)
+- [Copy the Library template files to the twincat folder](#copy-the-library-template-files-to-the-twincat-folder)
+- [Configure the license](#configure-the-license)
+- [Create a license request file](#create-a-license-request-file)
+- [Active the license response file](#active-the-license-response-file)
 
 # Introduction
 To use a library in a project the following steps has to be done:

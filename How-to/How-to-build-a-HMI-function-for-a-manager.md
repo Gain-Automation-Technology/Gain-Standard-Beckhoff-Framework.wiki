@@ -14,7 +14,17 @@
 <div style="max-width: 900px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;">
 
 ___
+## Table Of Contents
 
+- [Introduction](#introduction)
+  - [Basic principles](#basic-principles)
+  - [HMI function needs:](#hmi-function-needs)
+  - [Manager needs:](#manager-needs)
+  - [Connection between HMI function and a manager](#connection-between-hmi-function-and-a-manager)
+- [How to](#how-to)
+  - [manager](#manager)
+  - [HMI function](#hmi-function)
+  - [Call of HMI function](#call-of-hmi-function)
 ___
 # Introduction
 This page describes how to add HMI functionality to a manager. For this wiki is the GBL_HMI library used.

@@ -13,7 +13,32 @@
 
 <div style="max-width: 900px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;">
 
+## Table Of Contents
 
+- [Introduction](#introduction)
+- [How to ](#how-to)
+  - [Start](#start)
+  - [EM_xxx declaration table](#emxxx-declaration-table)
+  - [DUTs](#duts)
+    - [ITF_EM_xxx](#itfemxxx)
+    - [ST_EM_xxx_Config](#stemxxxconfig)
+    - [Allow manual control](#allow-manual-control)
+  - [Enable of the EM](#enable-of-the-em)
+  - [Disable all alarms at once](#disable-all-alarms-at-once)
+  - [Simulation](#simulation)
+  - [Usage of (basic) methods of EM_xxx](#usage-of-basic-methods-of-emxxx)
+    - [&#95;m_Alarms](#95malarms)
+    - [&#95;m_Init](#95minit)
+    - [&#95;m_Inputs](#95minputs)
+      - [Module inputs](#module-inputs)
+      - [Hardware inputs](#hardware-inputs)
+    - [&#95;m_Outputs](#95moutputs)
+      - [Module outputs](#module-outputs)
+      - [Hardware outputs](#hardware-outputs)
+    - [&#95;m_Modules](#95mmodules)
+    - [&#95;m_Statistics](#95mstatistics)
+    - [&#95;m_Logic](#95mlogic)
+  - [Usage of (PackML) methods of EM_xxx](#usage-of-packml-methods-of-emxxx)
 
 # Introduction
 This wiki describes how to build an Equipment Module(EM) based on the EM_Template. The Gain HMI is being used for this 'how to'.

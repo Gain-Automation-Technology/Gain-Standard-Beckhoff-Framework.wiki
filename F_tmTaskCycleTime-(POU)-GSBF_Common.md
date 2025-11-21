@@ -1,37 +1,29 @@
-
-<div style="margin-bottom: 12px;">
-	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
-</div>
-
-[Home](Home) · [POUs](all-POUs) · [GSBF_Common](GSBF_Common-library)
-
-Source: [GSBF_Common/POUs/5_Auxiliary/F_tmTaskCycleTime.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/F_tmTaskCycleTime.TcPOU)
-
+[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
 
 # F_tmTaskCycleTime (FUNCTION)
 
-## Contents
+Source: [GSBF_Common/POUs/5_Auxiliary/F_tmTaskCycleTime.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/F_tmTaskCycleTime.TcPOU)
 
-- [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [InOuts](#inouts)
-- [Properties](#properties)
-- [Methods](#methods)
+## Description
 
 Reads the task cycle time from TwinCat system info and scales and converts it to time type. 
 Returns the actual cycle time of the current task.
 
-## Class Diagram
-```mermaid
-classDiagram
-    class F_tmTaskCycleTime {
-    }
+## Declaration
+
+```st
+(* Reads the task cycle time from TwinCat system info and scales and converts it to time type. 
+Returns the actual cycle time of the current task. *)
+FUNCTION F_tmTaskCycleTime : TIME
+VAR
+	s_fbCurTaskIndex	: GETCURTASKINDEX;		//Internal variables
+	s_nTaskIndex		: BYTE;					//Task index number (1..4)
+END_VAR
 ```
 
+## Locals
 
-
-
-
-
-
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `s_fbCurTaskIndex` | `GETCURTASKINDEX` | `` | Internal variables |
+| `s_nTaskIndex` | `BYTE` | `` | Task index number (1..4) |

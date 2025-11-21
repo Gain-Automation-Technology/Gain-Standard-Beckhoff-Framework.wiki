@@ -14,7 +14,28 @@
 <div style="max-width: 900px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;">
 
 ___
+## Table Of Contents
 
+- [Introduction](#introduction)
+  - [Best practices](#best-practices)
+  - [Example](#example)
+- [Declarations needed](#declarations-needed)
+- [Calls explained](#calls-explained)
+- [Example pseudo code](#example-pseudo-code)
+  - [Declarations](#declarations)
+  - [Step enum](#step-enum)
+  - [Example of sequence exceptions](#example-of-sequence-exceptions)
+  - [Example of a call of the Sequence control (in a none PackML method)](#example-of-a-call-of-the-sequence-control-in-a-none-packml-method)
+  - [Example of a call of the Sequence control (in a PackML method)](#example-of-a-call-of-the-sequence-control-in-a-packml-method)
+  - [Example of a sequence](#example-of-a-sequence)
+  - [Example of sequence state to local state](#example-of-sequence-state-to-local-state)
+  - [Example of sequence state to PackML state complete](#example-of-sequence-state-to-packml-state-complete)
+- [Calling a method with a subsequencer](#calling-a-method-with-a-subsequencer)
+  - [Example](#example)
+    - [Sub sequencer](#sub-sequencer)
+    - [Main sequencer](#main-sequencer)
+- [Notes](#notes)
+  - [Debugging](#debugging)
 ___
 # Introduction
 To create a standardized sequence, the following blocks are needed:

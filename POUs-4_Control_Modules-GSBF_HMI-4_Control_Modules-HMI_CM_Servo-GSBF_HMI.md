@@ -9,3 +9,7 @@
 ### Function Blocks
 - [HMI_CM_ServoAX8000](HMI_CM_ServoAX8000-(POU)-GSBF_HMI)
 
+## Related Data Types
+
+- [ST_HMI_CM_Servo_Parameters](ST_HMI_CM_Servo_Parameters-(DUT)-GSBF_HMI)
+- [ST_HMI_CM_Servo_Values](ST_HMI_CM_Servo_Values-(DUT)-GSBF_HMI)

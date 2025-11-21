@@ -1,153 +1,68 @@
-
-<div style="margin-bottom: 12px;">
-	<a href="GSBF_FlyingSaw-library" style="text-decoration:none;">⬅️ Back to GSBF_FlyingSaw Library</a>
-</div>
-
-[Home](Home) · [POUs](all-POUs) · [GSBF_FlyingSaw](GSBF_FlyingSaw-library)
-
-Source: [GSBF_FlyingSaw/POUs/4_Control_Modules/CM_Servo_FlyingSaw/CM_Servo_FlyingSawAddon.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_FlyingSaw/blob/main/GSBF_FlyingSaw/POUs/4_Control_Modules/CM_Servo_FlyingSaw/CM_Servo_FlyingSawAddon.TcPOU)
-
+[Home](Home) · [POUs](POUs) · [GSBF_FlyingSaw](GSBF_FlyingSaw-library)
 
 # CM_Servo_FlyingSawAddon (FUNCTION_BLOCK)
 
-## Contents
+Source: [GSBF_FlyingSaw/POUs/4_Control_Modules/CM_Servo_FlyingSaw/CM_Servo_FlyingSawAddon.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_FlyingSaw/blob/main/GSBF_FlyingSaw/POUs/4_Control_Modules/CM_Servo_FlyingSaw/CM_Servo_FlyingSawAddon.TcPOU)
 
-- [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [InOuts](#inouts)
-- [Properties](#properties)
-- [Methods](#methods)
+## Total Members Overview
+
+| Name | Type | DataType | Inherited from | Description |
+| ---- | ---- | -------- | -------------- | ----------- |
+| `FB_init` | Method | `BOOL` | | Module initialization, set initial data, set interface connection to base CM. |
+| `m_GearInPos` | Method | `` | | Couples the slave (at a set position) to the master (at a set position).
+Uses the Beckhoff library function MC_GearInPos 
+Returns TRUE if coupling was succesful |
+| `m_GearInSpeed` | Method | `` | | Couples the slave (at a set speed) to the master (at a set speed).
+Uses the Beckhoff library function MC_GearInVelo 
+Returns TRUE if coupling was succesful |
+| `m_Main` | Method | `` | | Main method of the AddOn Control Module |
+| `p_itfAxis` | Property | `ITF_CM_Encoder_Base` | |  |
+
+## Description
 
 This CM is an AddOn. This CM must be used together with a CM_ServoX.
 This CM adds the functionality to a CM_ServoX to use flying saw functions.
 
-## Class Diagram
-```mermaid
-classDiagram
-    class CM_Servo_FlyingSawAddon {
-        +FB_init()
-        +m_GearInPos()
-        +m_GearInSpeed()
-        +m_Main()
-        +p_itfAxis
-    }
+## Declaration
 
-    class FB_Base {
-    }
-
-    CM_Servo_FlyingSawAddon --|> FB_Base : extends
-
-    class ITF_CM_ServoAddOn {
-        <<interface>>
-    }
-
-    CM_Servo_FlyingSawAddon ..|> ITF_CM_ServoAddOn : implements
+```st
+(* This CM is an AddOn. This CM must be used together with a CM_ServoX.
+This CM adds the functionality to a CM_ServoX to use flying saw functions.*)
+FUNCTION_BLOCK CM_Servo_FlyingSawAddon EXTENDS FB_Base IMPLEMENTS ITF_CM_ServoAddOn
+VAR_OUTPUT
+END_VAR
+VAR
+	s_itfMaster							: ITF_CM_Encoder_base;
+	s_itfAxis							: ITF_CM_Encoder_base;
+	
+	{attribute 'tc_no_symbol'}            
+	s_fbGearInPos						: MC_GearInPos;
+	{attribute 'tc_no_symbol'}            
+	s_fbGearInVelo						: MC_GearInVelo;
+END_VAR
 ```
 
+## Locals
 
-
-
-
-
-
-
-
-
-
-## Inputs
-| Method | Name | Type | Description |
-| ------ | ---- | ---- | ----------- |
-| `FB_init` | `bInitRetains` | `BOOL` |  |
-| `FB_init` | `bInCopyCode` | `BOOL` |  |
-| `FB_init` | `i_itfCM_Encoder` | `ITF_CM_Encoder_base` |  |
-| `m_GearInPos` | `i_bCmdExecute` | `BOOL` |  |
-| `m_GearInPos` | `i_fAcceleration` | `LREAL` |  |
-| `m_GearInPos` | `i_fDeceleration` | `LREAL` |  |
-| `m_GearInPos` | `i_fJerk` | `LREAL` |  |
-| `m_GearInPos` | `i_fSpeed` | `LREAL` |  |
-| `m_GearInPos` | `i_fMasterSyncPosition` | `LREAL` |  |
-| `m_GearInPos` | `i_fSlaveSyncPosition` | `LREAL` |  |
-| `m_GearInPos` | `i_stSyncMode` | `ST_SyncMode` |  |
-| `m_GearInPos` | `i_fRatioNumerator` | `LREAL` |  |
-| `m_GearInPos` | `i_nRatioDenominator` | `UINT` |  |
-| `m_GearInPos` | `i_itfMaster` | `ITF_CM_Encoder_Base` |  |
-| `m_GearInSpeed` | `i_bCmdExecute` | `BOOL` |  |
-| `m_GearInSpeed` | `i_fAcceleration` | `LREAL` |  |
-| `m_GearInSpeed` | `i_fDeceleration` | `LREAL` |  |
-| `m_GearInSpeed` | `i_fJerk` | `LREAL` |  |
-| `m_GearInSpeed` | `i_fSpeed` | `LREAL` |  |
-| `m_GearInSpeed` | `i_stSyncMode` | `ST_SyncMode` |  |
-| `m_GearInSpeed` | `i_fRatioNumerator` | `LREAL` |  |
-| `m_GearInSpeed` | `i_nRatioDenominator` | `UINT` |  |
-| `m_GearInSpeed` | `i_itfMaster` | `ITF_CM_Encoder_Base` |  |
-
-
-
-## Properties
-| Name | Type | DataType | Description |
-| ---- | ---- | ---------- | ----------- |
-| `p_itfAxis` | `ITF_CM_Encoder_Base` | CM_Servo_FlyingSawAddon |  |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `s_itfMaster` | `ITF_CM_Encoder_base` | `` |  |
+| `s_itfAxis` | `ITF_CM_Encoder_base` | `` |  |
+| `s_fbGearInPos` | `MC_GearInPos` | `` |  |
+| `s_fbGearInVelo` | `MC_GearInVelo` | `` |  |
 
 ## Methods
-<details>
-<summary><strong>FB_init</strong> → BOOL</summary>
 
-Module initialization, set initial data, set interface connection to base CM.
-#### Parameters
+| Name | Returns |
+| ---- | ------- |
+| `_m_CallMCFunctions` | `` |
+| `FB_init` | `BOOL` |
+| `m_GearInPos` | `` |
+| `m_GearInSpeed` | `` |
+| `m_Main` | `` |
 
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `bInitRetains` | `BOOL` | INPUT |  |
-| `bInCopyCode` | `BOOL` | INPUT |  |
-| `i_itfCM_Encoder` | `ITF_CM_Encoder_base` | INPUT |  |
-#### Returns
-**BOOL**
-</details>
-<details>
-<summary><strong>m_GearInPos</strong></summary>
+## Properties
 
-Couples the slave (at a set position) to the master (at a set position).
-Uses the Beckhoff library function MC_GearInPos 
-Returns TRUE if coupling was succesful
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_bCmdExecute` | `BOOL` | INPUT |  |
-| `i_fAcceleration` | `LREAL` | INPUT |  |
-| `i_fDeceleration` | `LREAL` | INPUT |  |
-| `i_fJerk` | `LREAL` | INPUT |  |
-| `i_fSpeed` | `LREAL` | INPUT |  |
-| `i_fMasterSyncPosition` | `LREAL` | INPUT |  |
-| `i_fSlaveSyncPosition` | `LREAL` | INPUT |  |
-| `i_stSyncMode` | `ST_SyncMode` | INPUT |  |
-| `i_fRatioNumerator` | `LREAL` | INPUT |  |
-| `i_nRatioDenominator` | `UINT` | INPUT |  |
-| `i_itfMaster` | `ITF_CM_Encoder_Base` | INPUT |  |
-</details>
-<details>
-<summary><strong>m_GearInSpeed</strong></summary>
-
-Couples the slave (at a set speed) to the master (at a set speed).
-Uses the Beckhoff library function MC_GearInVelo 
-Returns TRUE if coupling was succesful
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_bCmdExecute` | `BOOL` | INPUT |  |
-| `i_fAcceleration` | `LREAL` | INPUT |  |
-| `i_fDeceleration` | `LREAL` | INPUT |  |
-| `i_fJerk` | `LREAL` | INPUT |  |
-| `i_fSpeed` | `LREAL` | INPUT |  |
-| `i_stSyncMode` | `ST_SyncMode` | INPUT |  |
-| `i_fRatioNumerator` | `LREAL` | INPUT |  |
-| `i_nRatioDenominator` | `UINT` | INPUT |  |
-| `i_itfMaster` | `ITF_CM_Encoder_Base` | INPUT |  |
-</details>
-<details>
-<summary><strong>m_Main</strong></summary>
-
-Main method of the AddOn Control Module
-</details>
+| Name | Type |
+| ---- | ---- |
+| `p_itfAxis` | `ITF_CM_Encoder_Base` |
