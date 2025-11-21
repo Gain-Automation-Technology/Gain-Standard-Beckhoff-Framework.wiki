@@ -305,7 +305,6 @@ s_bTestErrorResult := s_fbSeqControl.p_bStaError;
 ___
 # Notes
 
-## Entry property
 The property p_bStaEntry is one cycle high after changing the step. This can been used to do for example some initialization is a step for example:
 
 ```pascal
@@ -331,32 +330,19 @@ This property can also been used to trigger a method with a subsequencer. Import
 		END_IF
 ```
 
-The property entry is updated after calling the main program of FB_SeqControl. When you check the Entry state after the CASE it takes 1 cycle before it's is TRUE.
-
-```pascal
-	CASE s_eSeq OF
-	...
-	END_CASE
-
-	IF s_eSeq = E_Test_Seq.Step3 AND s_fbSeqControl.p_bStaEntry THEN
-	//Do something
-	END_IF
-
-	//States after changing the step to E_Test_Seq.Step3 in the case are:
-	//s_eSeq = E_Test_Seq.Step3, s_fbSeqControl.p_bStaEntry = FALSE
-	//s_eSeq = E_Test_Seq.Step3, s_fbSeqControl.p_bStaEntry = TRUE
-	//s_eSeq = E_Test_Seq.Step3, s_fbSeqControl.p_bStaEntry = FALSE
-```
+The property entry is updated after calling the main program of FB_SeqControl and after calling _m_Update_ or _m_getResult_ .
 
 ## Debugging
 The function block FB_SeqControl has a property _s_asSeqStepHistory_. This is an array with information of the last 10 steps of the sequencer.
-### Example
-![image.png](.attachments/Images/image-01021cfd-5d49-4ec4-b2a3-0730f37f266c.png)
+###Example
+<img src="https://github.com/user-attachments/assets/f047362c-1199-46ed-ad37-aa2b66a6db26" />
+
 The first line is the youngest step. The information is as follow:
 - Time and date step is changed in UTC
 - Duration previous step
 - Previous step name and number
 - New step and number
+- Extra note
 
 
 

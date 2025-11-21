@@ -21,7 +21,7 @@
 
 ### [How to build a standard sequencer](How-to-build-a-standard-sequencer)
 
-9.2 KB
+8.8 KB
 
 ---
 
@@ -107,7 +107,7 @@
 
 <div style="margin-top: 48px; padding-top: 24px; border-top: 2px solid #e1e5e9; text-align: center; color: #8b949e;">
   <p style="margin: 0; font-size: 14px;">
-    <em>Generated: 21-11-2025 15:47 UTC +02:00</em> • 
+    <em>Generated: 21-11-2025 17:01 UTC +02:00</em> • 
     <a href="https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework-Internal" style="color: #0969da; text-decoration: none;">View Repository</a>
   </p>
 </div>
