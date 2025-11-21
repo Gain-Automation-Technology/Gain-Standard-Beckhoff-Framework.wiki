@@ -39,7 +39,7 @@ The logger exists of a logger core function block _FB_LoggerCore_ this FB is use
 
 ```mermaid
 flowchart TD
-    A[Program] -->|Message to log| B[g_fbGBL_Logger<br>_FB_LoggerCore_]
+    A[Program] -->|Message to log| B[g_fbLogger<br>_FB_LoggerCore_]
     B --> C[File logger<br>_FB_LoggerToFile_]
     B --> D[Output logger<br>_FB_LoggerToOutput_]
 ```
@@ -48,27 +48,27 @@ flowchart TD
 The logger has an internal string builder to build a message to send. To send some log information to the logger can be done:
 ```pascal
 //First initialize the logger with some information of the calling object and the message to log
-g_fbGBL_Logger.m_InitLog(
+g_fbLogger.m_InitLog(
 			i_sPosition 	:= __POSITION(),
 			i_sPouName	:= __POUNAME(),
 			i_sInstance 	:= p_sInstancePath, 
 			i_sDescription 	:= 'This is a message');
 
 //Add optional parameter to log. Only when necessary
-g_fbGBL_Logger.m_AddStringParam('PrevName',s_sPrevLogStep); 
-g_fbGBL_Logger.m_AddIntParam('PrevNr',s_nPrevLogStep); 
-g_fbGBL_Logger.m_AddStringParam('ActName',s_sActLogStep); 
-g_fbGBL_Logger.m_AddIntParam('ActNr',s_nActLogStep); 
-g_fbGBL_Logger.m_AddStringParam('PrevStepTime[s]',TIME_TO_STRING(s_tmPrevLogStepTime));
+g_fbLogger.m_AddStringParam('PrevName',s_sPrevLogStep); 
+g_fbLogger.m_AddIntParam('PrevNr',s_nPrevLogStep); 
+g_fbLogger.m_AddStringParam('ActName',s_sActLogStep); 
+g_fbLogger.m_AddIntParam('ActNr',s_nActLogStep); 
+g_fbLogger.m_AddStringParam('PrevStepTime[s]',TIME_TO_STRING(s_tmPrevLogStepTime));
 
 //Finish string builder and write information to the output logger
-g_fbGBL_Logger.m_Finish(i_eSeverity := E_LogSeverity.Debug);
+g_fbLogger.m_Finish(i_eSeverity := E_LogSeverity.Debug);
 
 ```
 
 It's also possible to use the logger without the string builder:
 ```pascal
-g_fbGBL_Logger.m_Direct(
+g_fbLogger.m_Direct(
 			i_sPosition 	:= __POSITION(),
 			i_sPouName	:= __POUNAME(),
 			i_sInstance 	:= p_sInstancePath,
@@ -89,14 +89,15 @@ VAR
 END_VAR
 
 //Call cyclic In the main program
-//Only g_fbGBL_Logger has to been called
-//g_fbGBL_Logger call internally the addons
-GVL_Logger.g_fbGBL_Logger.m_AddLogger(s_fbOutput_Logger);
-GVL_Logger.g_fbGBL_Logger();
+//Only g_fbLogger has to been called
+//g_fbLogger call internally the addons
+g_fbLogger.m_AddLogger(s_fbOutput_Logger);
+g_fbLogger();
 ```
 ## File logger
 The file logger write the logging to a file. It's possible to create every day, week or month a new file. Old files are automatically removed after xx days.
 ### Example
+Code:
 ```pascal
 VAR
 	s_fbFile_Logger		: FB_LoggerToFile;
@@ -114,13 +115,22 @@ s_fbFile_Logger.p_sCfgFileExtension := 'csv';
 s_fbFile_Logger.p_sCfgFileName := 'Logging'; // Name is automatically extend with creation date
 s_fbFile_Logger.p_sCfgSeparationChars := ';';// Separation between parameters
 
-GVL_Logger.g_fbGBL_Logger.m_AddLogger(s_fbFile_Logger);
+g_fbLogger.m_AddLogger(s_fbFile_Logger);
+```
+
+Example of the file logger output:
+```
+2025-10-22T15:05:51.175066600Z;Debug;Line 7, Column 2 (Impl);CM_MotorDol_Base.m_StartFwd;P_Test_MotorDOL.s_cmMotorDol;
+2025-10-22T15:05:51.175055600Z;Debug;Line 7, Column 2 (Impl);CM_MotorDol_Base.m_StartFwd;P_Test_MotorDOL.s_cmMotorDol;
+2025-10-22T15:05:58.575049200Z;Debug;Line 7, Column 2 (Impl);CM_MotorDol_Base.m_StartRev;P_Test_MotorDOL.s_cmMotorDol;
+2025-10-22T15:05:58.575055700Z;Debug;Line 7, Column 2 (Impl);CM_MotorDol_Base.m_StartRev;P_Test_MotorDOL.s_cmMotorDol;
+2025-10-22T15:06:02.565056400Z;Debug;Line 6, Column 2 (Impl);CM_MotorDol_Base.m_Stop;P_Test_MotorDOL.s_cmMotorDol;
+2025-10-22T15:06:02.565063200Z;Debug;Line 6, Column 2 (Impl);CM_MotorDol_Base.m_Stop;P_Test_MotorDOL.s_cmMotorDol;
 ```
 ## Output logger
 The output logger write log information to the Error list window of Twincat.
 ### Example
-
-![image.png](.attachments/Images/image-c6471451-3804-4d1c-a9ef-58196a0bca61.png)
+Code:
 ```pascal
 VAR
 	s_fbOutput_Logger	: FB_LoggerToOutput;
@@ -129,12 +139,15 @@ END_VAR
 s_fbOutput_Logger.p_eSeverityLevel := E_LogSeverity.Debug;
 s_fbOutput_Logger.p_sCfgSeparationChars := ';';
 
-GVL_Logger.g_fbGBL_Logger.m_AddLogger(s_fbOutput_Logger);
+g_fbLogger.m_AddLogger(s_fbOutput_Logger);
 ```
+Result:
+<img width="2142" height="396" alt="image" src="https://github.com/user-attachments/assets/87450f90-de3b-4301-890d-403c8a489d40" />
+
 ## Event logger
 The event logger write log information to the Twincat event logger.
 ### Example
-![image.png](.attachments/Images/image-19b244e0-333a-42f3-a672-699fc68ace59.png)
+Code:
 ```pascal
 VAR
 	s_fbTcEvent_Logger	: FB_LoggerToTcEvent;
@@ -143,39 +156,42 @@ END_VAR
 s_fbTcEvent_Logger.p_eSeverityLevel := E_LogSeverity.Debug;
 s_fbTcEvent_Logger.p_sCfgSeparationChars := ',';
 
-GVL_Logger.g_fbGBL_Logger.m_AddLogger(s_fbTcEvent_Logger);
+g_fbLogger.m_AddLogger(s_fbTcEvent_Logger);
 ```
+Result:
+<img width="1747" height="280" alt="image" src="https://github.com/user-attachments/assets/b527dfe4-80ed-44d4-813a-1ef9ca5223b9" />
 
 # Severity
 The maximum severity can be set for each logger and the core logger. The severity can be changed in the cycle of the program. This use full to log only debug data for a specific piece of code.
 
 ## Example
+Code:
 ```pascal
 s_fbOutput_Logger.p_eSeverityLevel := E_LogSeverity.Debug;
 s_fbFile_Logger.p_eSeverityLevel := E_LogSeverity.Error;
-GVL_Logger.g_fbGBL_Logger.p_eSeverityLevel := E_LogSeverity.Trace;
+g_fbLogger.p_eSeverityLevel := E_LogSeverity.Trace;
 
 //Write to Output logger and NOT to file
-g_fbGBL_Logger.m_Direct(i_eSeverity := E_LogSeverity.Debug)
+g_fbLogger.m_Direct(i_eSeverity := E_LogSeverity.Debug)
 
 //Write to Output logger and to file
-g_fbGBL_Logger.m_Direct(i_eSeverity := E_LogSeverity.Error)
+g_fbLogger.m_Direct(i_eSeverity := E_LogSeverity.Error)
 
 /////////////////////////////////////
 //Change global severity level
 /////////////////////////////////////
-GVL_Logger.g_fbGBL_Logger.p_eSeverityLevel := E_LogSeverity.Error;
+g_fbLogger.p_eSeverityLevel := E_LogSeverity.Error;
 
 //Write to NOT Output logger and NOT to file
-g_fbGBL_Logger.m_Direct(i_eSeverity := E_LogSeverity.Debug)
+g_fbLogger.m_Direct(i_eSeverity := E_LogSeverity.Debug)
 
 //Write to Output logger and to file
-g_fbGBL_Logger.m_Direct(i_eSeverity := E_LogSeverity.Error)
+g_fbLogger.m_Direct(i_eSeverity := E_LogSeverity.Error)
 
 /////////////////////////////////////
 //Change global severity level back to Trace
 /////////////////////////////////////
-GVL_Logger.g_fbGBL_Logger.p_eSeverityLevel := E_LogSeverity.Trace;
+g_fbLogger.p_eSeverityLevel := E_LogSeverity.Trace;
 ```
 
 
