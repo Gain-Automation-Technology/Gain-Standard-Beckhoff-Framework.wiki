@@ -5,12 +5,6 @@
 
 # 5. Auxiliary-GSBF Common (GSBF_Common)
 
-### Functions
-- [F_bInRange](F_bInRange-(POU)-GSBF_Common)
-- [F_bInWindow](F_bInWindow-(POU)-GSBF_Common)
-- [F_sAnyToString](F_sAnyToString-(POU)-GSBF_Common)
-- [F_tmTaskCycleTime](F_tmTaskCycleTime-(POU)-GSBF_Common)
-- [F_tmTaskCycleTimeLong](F_tmTaskCycleTimeLong-(POU)-GSBF_Common)
 
 ### Subfolders
 - [5 Auxiliary-GSBF Common / Base (GSBF_Common)](5_Auxiliary-Base-GSBF_Common)
@@ -54,4 +48,11 @@
 - [5 Auxiliary-GSBF Common / Timers (GSBF_Common)](5_Auxiliary-Timers-GSBF_Common)
 
 - [5 Auxiliary-GSBF Common / XML (GSBF_Common)](5_Auxiliary-XML-GSBF_Common)
+
+### Functions
+- [F_bInRange](F_bInRange-(POU)-GSBF_Common)
+- [F_bInWindow](F_bInWindow-(POU)-GSBF_Common)
+- [F_sAnyToString](F_sAnyToString-(POU)-GSBF_Common)
+- [F_tmTaskCycleTime](F_tmTaskCycleTime-(POU)-GSBF_Common)
+- [F_tmTaskCycleTimeLong](F_tmTaskCycleTimeLong-(POU)-GSBF_Common)
 

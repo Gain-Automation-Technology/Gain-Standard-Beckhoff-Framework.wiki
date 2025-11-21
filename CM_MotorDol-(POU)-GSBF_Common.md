@@ -136,7 +136,6 @@ Main method of the FB
 </details>
 ---
 ## Implementation Notes
----
 ## Example Usage
 
 ```st
@@ -145,5 +144,5 @@ CM_MotorDol.Start();
 ```
 
 This demonstrates how to invoke the Start method for the CM_MotorDol control module in your TwinCAT project.
----
+
 // ...existing content...

@@ -5,6 +5,7 @@
 
 # 1. Management Layer-GSBF License (GSBF_License)
 
+
 ### Subfolders
 - [1 Management Layer-GSBF License / License Management (GSBF_License)](1_Management_Layer-LicenseManagement-GSBF_License)
 

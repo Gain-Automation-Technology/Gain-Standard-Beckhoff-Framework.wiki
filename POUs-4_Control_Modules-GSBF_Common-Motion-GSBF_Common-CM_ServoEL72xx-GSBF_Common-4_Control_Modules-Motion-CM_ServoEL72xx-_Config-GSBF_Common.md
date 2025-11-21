@@ -5,6 +5,7 @@
 
 # 4 Control Modules-GSBF Common / Motion-GSBF Common / CM ServoEL72xx-GSBF Common / Config-GSBF Common (GSBF_Common)
 
+
 ### Function Blocks
 - [FB_CM_ServoEL72XX_Config](FB_CM_ServoEL72XX_Config-(POU)-GSBF_Common)
 

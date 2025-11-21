@@ -5,6 +5,7 @@
 
 # Interfaces (GSBF_Common)
 
+
 ### Items
 - [ITF_AlarmCollector](ITF_AlarmCollector-GSBF_Common)
 - [ITF_AlarmHandler](ITF_AlarmHandler-GSBF_Common)
