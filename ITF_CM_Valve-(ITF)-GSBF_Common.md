@@ -34,12 +34,12 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_itfAlarms</strong> : <a href="ITF_CM_Valve_Alarms-%28ITF%29-GSBF_Common">ITF_CM_Valve_Alarms</a></summary>
+<summary><strong>p_itfAlarms</strong></summary>
 
 Gets the interface to the alarms
 
 ```st
-PROPERTY p_itfAlarms : ITF_CM_Valve_Alarms
+PROPERTY p_itfAlarms
 ```
 
 **Access:** Read
@@ -47,12 +47,12 @@ PROPERTY p_itfAlarms : ITF_CM_Valve_Alarms
 </details>
 
 <details>
-<summary><strong>p_itfConfig</strong> : <a href="ITF_CM_Valve_Config-%28ITF%29-GSBF_Common">ITF_CM_Valve_Config</a></summary>
+<summary><strong>p_itfConfig</strong></summary>
 
 Gets the interface to the configuration
 
 ```st
-PROPERTY p_itfConfig : ITF_CM_Valve_Config
+PROPERTY p_itfConfig
 ```
 
 **Access:** Read
@@ -60,12 +60,12 @@ PROPERTY p_itfConfig : ITF_CM_Valve_Config
 </details>
 
 <details>
-<summary><strong>p_itfHardware</strong> : <a href="ITF_CM_Valve_Hardware-%28ITF%29-GSBF_Common">ITF_CM_Valve_Hardware</a></summary>
+<summary><strong>p_itfHardware</strong></summary>
 
 Gets the interface to the hardware
 
 ```st
-PROPERTY p_itfHardware : ITF_CM_Valve_Hardware
+PROPERTY p_itfHardware
 ```
 
 **Access:** Read
@@ -73,12 +73,12 @@ PROPERTY p_itfHardware : ITF_CM_Valve_Hardware
 </details>
 
 <details>
-<summary><strong>p_itfStatistics</strong> : <a href="ITF_CM_Valve_Statistics-%28ITF%29-GSBF_Common">ITF_CM_Valve_Statistics</a></summary>
+<summary><strong>p_itfStatistics</strong></summary>
 
 Gets the interface to the configuration
 
 ```st
-PROPERTY p_itfStatistics : ITF_CM_Valve_Statistics
+PROPERTY p_itfStatistics
 ```
 
 **Access:** Read

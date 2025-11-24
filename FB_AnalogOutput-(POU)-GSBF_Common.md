@@ -62,8 +62,8 @@ classDiagram
 | ---- | ---- | ---------- | ----------- |
 | `p_fStaValueRaw` | `LREAL` | FB_AnalogOutput | Raw value of analogue output |
 | `p_fValue` | `LREAL` | FB_AnalogOutput | Output data value in engineering units |
-| `p_itfConfig` | `ITF_AnalogOutput_Config` | FB_AnalogOutput | Gets the interface to the configuration |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_itfConfig` | `` | FB_AnalogOutput | Gets the interface to the configuration |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>

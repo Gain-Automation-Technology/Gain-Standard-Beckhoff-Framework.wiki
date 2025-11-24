@@ -71,7 +71,7 @@ classDiagram
 ## Properties
 | Name | Type | DataType | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>

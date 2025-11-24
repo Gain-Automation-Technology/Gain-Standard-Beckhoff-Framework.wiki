@@ -56,7 +56,7 @@ classDiagram
 | `i_bEnable` | `BOOL` | enable the operation of the button |
 | `i_bProcessState` | `BOOL` | Process state of the button	(i.e. feedback contact) |
 | `i_bInvisible` | `BOOL` | make the button invisible on the HMI |
-| `i_eCfgButtonType` | `E_Hmi_ButtonType` | configuration of the button: PUSHBUTTON or TOGGLEBUTTON |
+| `i_eCfgButtonType` | `` | configuration of the button: PUSHBUTTON or TOGGLEBUTTON |
 
 
 ## Outputs

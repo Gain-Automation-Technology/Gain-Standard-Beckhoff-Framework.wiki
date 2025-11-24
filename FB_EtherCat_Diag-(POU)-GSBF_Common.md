@@ -57,8 +57,8 @@ classDiagram
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | `i_bExtDiagReq` | `BOOL` | external diag request |
-| `i_sIPCNetID` | `T_AmsNetId` | AmsNetId of the IPC |
-| `i_sMasterNetID` | `T_AmsNetId` | AmsNetId of the EtherCAT master device |
+| `i_sIPCNetID` | `` | AmsNetId of the IPC |
+| `i_sMasterNetID` | `` | AmsNetId of the EtherCAT master device |
 | `i_nMasterDevID` | `UINT` |  |
 | `i_nSlaveCount` | `UINT` |  |
 | `i_nSlaveCountCfg` | `UINT` |  |
@@ -75,7 +75,7 @@ classDiagram
 | `q_bFrameWcStateError` | `BOOL` |  |
 | `q_bSlaveCountError` | `BOOL` |  |
 | `q_bMasterDevStateError` | `BOOL` |  |
-| `q_stMasterDevState` | `ST_ECAT_MasterDevState` |  |
+| `q_stMasterDevState` | `` |  |
 | `q_bBusy` | `BOOL` |  |
 | `q_bError` | `BOOL` |  |
 | `q_nErrorID` | `UDINT` |  |
@@ -84,8 +84,8 @@ classDiagram
 ## InOuts
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| `iq_astDiagSlaveInfo` | `ARRAY[0..3] OF ST_ECAT_SlaveStateInfo` |  |
-| `iq_astDiagSlaveInfoScanned` | `ARRAY[0..3] OF ST_ECAT_SlaveStateInfoScanned` |  |
-| `iq_arrExcludedSlaveAddresses` | `ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_ExcludeSlaveAlarm` | -- Alarm Excluded Slave Addresses |
+| `iq_astDiagSlaveInfo` | `` |  |
+| `iq_astDiagSlaveInfoScanned` | `` |  |
+| `iq_arrExcludedSlaveAddresses` | `` | -- Alarm Excluded Slave Addresses |
 
 

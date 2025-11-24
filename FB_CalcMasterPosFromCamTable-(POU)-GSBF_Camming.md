@@ -48,7 +48,7 @@ classDiagram
 | `i_bStart` | `BOOL` |  |
 | `i_bReadRequest` | `BOOL` |  |
 | `i_fSlavePosition` | `LREAL` |  |
-| `i_nCamId` | `MC_CAM_ID` |  |
+| `i_nCamId` | `` |  |
 | `i_fMasterModuloFactor` | `LREAL` |  |
 | `i_fSlaveModuloFactor` | `LREAL` |  |
 

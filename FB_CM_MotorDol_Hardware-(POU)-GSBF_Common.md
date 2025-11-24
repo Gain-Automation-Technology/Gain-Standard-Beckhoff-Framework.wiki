@@ -58,13 +58,13 @@ classDiagram
 ## Properties
 | Name | Type | DataType | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfFbForward` | `ITF_DigitalInput` | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
-| `p_itfFbReverse` | `ITF_DigitalInput` | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
-| `p_itfForward` | `ITF_DigitalOutput` | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
-| `p_itfReverse` | `ITF_DigitalOutput` | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
-| `p_itfStart` | `ITF_DigitalOutput` | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
-| `p_itfThThermOk` | `ITF_DigitalInput` | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_itfFbForward` | `` | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
+| `p_itfFbReverse` | `` | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
+| `p_itfForward` | `` | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
+| `p_itfReverse` | `` | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
+| `p_itfStart` | `` | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
+| `p_itfThThermOk` | `` | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>

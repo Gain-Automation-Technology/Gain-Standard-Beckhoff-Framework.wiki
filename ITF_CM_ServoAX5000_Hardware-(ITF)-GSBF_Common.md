@@ -34,12 +34,12 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_itfDtReference</strong> : <a href="ITF_DigitalInput-%28ITF%29-GSBF_Common">ITF_DigitalInput</a></summary>
+<summary><strong>p_itfDtReference</strong></summary>
 
 Get/Set hardware interface
 
 ```st
-PROPERTY p_itfDtReference : ITF_DigitalInput
+PROPERTY p_itfDtReference
 ```
 
 **Access:** Read

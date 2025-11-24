@@ -55,10 +55,10 @@ classDiagram
 ## Properties
 | Name | Type | DataType | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfDtReference` | `ITF_DigitalInput` | FB_CM_ServoAX8000_Hardware | Get/Set hardware interface |
+| `p_itfDtReference` | `` | FB_CM_ServoAX8000_Hardware | Get/Set hardware interface |
 | `p_nDriveDiagCode` | `UDINT` | FB_CM_ServoAX8000_Hardware | Get the drive diagnose from the hardware |
 | `p_nSetTorque` | `INT` | FB_CM_ServoAX8000_Hardware | Get the actual torque the hardware |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>

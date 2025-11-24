@@ -36,12 +36,12 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_itfFbForward</strong> : <a href="ITF_DigitalInput-%28ITF%29-GSBF_Common">ITF_DigitalInput</a></summary>
+<summary><strong>p_itfFbForward</strong></summary>
 
 Get/Set hardware interface
 
 ```st
-PROPERTY p_itfFbForward : ITF_DigitalInput
+PROPERTY p_itfFbForward
 ```
 
 **Access:** Read
@@ -49,12 +49,12 @@ PROPERTY p_itfFbForward : ITF_DigitalInput
 </details>
 
 <details>
-<summary><strong>p_itfFbReverse</strong> : <a href="ITF_DigitalInput-%28ITF%29-GSBF_Common">ITF_DigitalInput</a></summary>
+<summary><strong>p_itfFbReverse</strong></summary>
 
 Get/Set hardware interface
 
 ```st
-PROPERTY p_itfFbReverse : ITF_DigitalInput
+PROPERTY p_itfFbReverse
 ```
 
 **Access:** Read
@@ -62,12 +62,12 @@ PROPERTY p_itfFbReverse : ITF_DigitalInput
 </details>
 
 <details>
-<summary><strong>p_itfForward</strong> : <a href="ITF_DigitalOutput-%28ITF%29-GSBF_Common">ITF_DigitalOutput</a></summary>
+<summary><strong>p_itfForward</strong></summary>
 
 Get/Set hardware interface
 
 ```st
-PROPERTY p_itfForward : ITF_DigitalOutput
+PROPERTY p_itfForward
 ```
 
 **Access:** Read
@@ -75,12 +75,12 @@ PROPERTY p_itfForward : ITF_DigitalOutput
 </details>
 
 <details>
-<summary><strong>p_itfReverse</strong> : <a href="ITF_DigitalOutput-%28ITF%29-GSBF_Common">ITF_DigitalOutput</a></summary>
+<summary><strong>p_itfReverse</strong></summary>
 
 Get/Set hardware interface
 
 ```st
-PROPERTY p_itfReverse : ITF_DigitalOutput
+PROPERTY p_itfReverse
 ```
 
 **Access:** Read
@@ -88,12 +88,12 @@ PROPERTY p_itfReverse : ITF_DigitalOutput
 </details>
 
 <details>
-<summary><strong>p_itfStart</strong> : <a href="ITF_DigitalOutput-%28ITF%29-GSBF_Common">ITF_DigitalOutput</a></summary>
+<summary><strong>p_itfStart</strong></summary>
 
 Get/Set hardware interface
 
 ```st
-PROPERTY p_itfStart : ITF_DigitalOutput
+PROPERTY p_itfStart
 ```
 
 **Access:** Read
@@ -101,12 +101,12 @@ PROPERTY p_itfStart : ITF_DigitalOutput
 </details>
 
 <details>
-<summary><strong>p_itfThThermOk</strong> : <a href="ITF_DigitalInput-%28ITF%29-GSBF_Common">ITF_DigitalInput</a></summary>
+<summary><strong>p_itfThThermOk</strong></summary>
 
 Get/Set hardware interface
 
 ```st
-PROPERTY p_itfThThermOk : ITF_DigitalInput
+PROPERTY p_itfThThermOk
 ```
 
 **Access:** Read

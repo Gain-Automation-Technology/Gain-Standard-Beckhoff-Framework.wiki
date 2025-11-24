@@ -60,12 +60,12 @@ PROPERTY p_bStaEnable : BOOL
 </details>
 
 <details>
-<summary><strong>p_eAlarmState</strong> : <a href="E_Alarm_Severity-%28DUT%29-GSBF_Common">E_Alarm_Severity</a></summary>
+<summary><strong>p_eAlarmState</strong></summary>
 
 Highest active alarm state
 
 ```st
-PROPERTY p_eAlarmState : E_Alarm_Severity
+PROPERTY p_eAlarmState
 ```
 
 **Access:** Read
@@ -73,12 +73,12 @@ PROPERTY p_eAlarmState : E_Alarm_Severity
 </details>
 
 <details>
-<summary><strong>p_itfAlarmCollector</strong> : <a href="ITF_AlarmCollector-%28ITF%29-GSBF_Common">ITF_AlarmCollector</a></summary>
+<summary><strong>p_itfAlarmCollector</strong></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfAlarmCollector : ITF_AlarmCollector
+PROPERTY p_itfAlarmCollector
 ```
 
 **Access:** Read

@@ -55,10 +55,10 @@ classDiagram
 ## Properties
 | Name | Type | DataType | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfAlmAxis` | `ITF_AlarmHandler` | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
-| `p_itfAlmServoCommand` | `ITF_AlarmHandler` | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
-| `p_itfAlmWriteEncoderOffset` | `ITF_AlarmHandler` | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_itfAlmAxis` | `` | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
+| `p_itfAlmServoCommand` | `` | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
+| `p_itfAlmWriteEncoderOffset` | `` | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>

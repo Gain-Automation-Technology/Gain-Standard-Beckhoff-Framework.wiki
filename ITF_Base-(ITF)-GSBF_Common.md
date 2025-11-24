@@ -42,10 +42,10 @@ Main method of the FB
 ## Properties
 
 <details>
-<summary><strong>p_sInstancePath</strong> : T_MaxString</summary>
+<summary><strong>p_sInstancePath</strong></summary>
 
 ```st
-PROPERTY p_sInstancePath : T_MaxString
+PROPERTY p_sInstancePath
 ```
 
 **Access:** Read

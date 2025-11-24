@@ -14,6 +14,3 @@
 ### Function Blocks
 - [CM_Valve_Base](CM_Valve_Base-(POU)-GSBF_Common)
 
-## Related Data Types
-
-- [E_Alarm_Severity](E_Alarm_Severity-(DUT)-GSBF_Common)

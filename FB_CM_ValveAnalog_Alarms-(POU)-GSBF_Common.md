@@ -54,9 +54,9 @@ classDiagram
 ## Properties
 | Name | Type | DataType | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfAlmFeedbackPosition` | `ITF_AlarmHandler` | FB_CM_ValveAnalog_Alarms | Get Alarm |
-| `p_itfAlmNotMoving` | `ITF_AlarmHandler` | FB_CM_ValveAnalog_Alarms | Get Alarm |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_itfAlmFeedbackPosition` | `` | FB_CM_ValveAnalog_Alarms | Get Alarm |
+| `p_itfAlmNotMoving` | `` | FB_CM_ValveAnalog_Alarms | Get Alarm |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>

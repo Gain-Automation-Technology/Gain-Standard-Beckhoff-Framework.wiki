@@ -84,10 +84,10 @@ classDiagram
 | `p_bStaIdle` | `BOOL` | FB_SeqControl | Idle step is active |
 | `p_bStaReady` | `BOOL` | FB_SeqControl | Ready step is active |
 | `p_nActStep` | `INT` | FB_SeqControl | Active step number |
-| `p_rstaHistory` | `REFERENCE TO ARRAY[1..10] OF T_MaxString` | FB_SeqControl | History information of the last 10 steps |
-| `p_sActStep` | `T_MaxString` | FB_SeqControl | Active step name |
+| `p_rstaHistory` | `` | FB_SeqControl | History information of the last 10 steps |
+| `p_sActStep` | `` | FB_SeqControl | Active step name |
 | `p_tmStepTime` | `TIME` | FB_SeqControl | Active step time |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>
@@ -128,7 +128,7 @@ Method for calling another method with a sequencer. Methode has to give back ITF
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfSubSequencer` | `ITF_FB_SeqControl` | INPUT |  |
+| `i_itfSubSequencer` | `` | INPUT |  |
 | `i_nOnReady` | `INT` | INPUT |  |
 | `i_nOnError` | `INT` | INPUT |  |
 | `i_nOnTimeOut` | `INT` | INPUT |  |
@@ -142,7 +142,7 @@ Method for calling another method with a sequencer. Methode has to give back ITF
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfSubSequencer` | `ITF_FB_SeqControl` | INPUT |  |
+| `i_itfSubSequencer` | `` | INPUT |  |
 | `i_nOnError` | `INT` | INPUT |  |
 </details>
 <details>
@@ -153,7 +153,7 @@ Method for calling another method with a sequencer. Methode has to give back ITF
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfSubSequencer` | `ITF_FB_SeqControl` | INPUT |  |
+| `i_itfSubSequencer` | `` | INPUT |  |
 | `i_nOnReady` | `INT` | INPUT |  |
 </details>
 <details>

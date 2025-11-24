@@ -58,12 +58,12 @@ PROPERTY p_bStaSimulation_On : BOOL
 </details>
 
 <details>
-<summary><strong>p_itfAlarmCollector</strong> : <a href="ITF_AlarmCollector-%28ITF%29-GSBF_Common">ITF_AlarmCollector</a></summary>
+<summary><strong>p_itfAlarmCollector</strong></summary>
 
 Property to get Alarm Collector status
 
 ```st
-PROPERTY p_itfAlarmCollector : ITF_AlarmCollector
+PROPERTY p_itfAlarmCollector
 ```
 
 **Access:** Read
@@ -71,10 +71,10 @@ PROPERTY p_itfAlarmCollector : ITF_AlarmCollector
 </details>
 
 <details>
-<summary><strong>p_rstStaPackML</strong> : <a href="ST_PackML_Status-%28DUT%29-GSBF_Common">REFERENCE TO ST_PackML_Status</a></summary>
+<summary><strong>p_rstStaPackML</strong></summary>
 
 ```st
-PROPERTY p_rstStaPackML : REFERENCE TO ST_PackML_Status
+PROPERTY p_rstStaPackML
 ```
 
 **Access:** Read

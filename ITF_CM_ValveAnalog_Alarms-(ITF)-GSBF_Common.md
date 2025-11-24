@@ -32,12 +32,12 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_itfAlmFeedbackPosition</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GSBF_Common">ITF_AlarmHandler</a></summary>
+<summary><strong>p_itfAlmFeedbackPosition</strong></summary>
 
 Get Alarm
 
 ```st
-PROPERTY p_itfAlmFeedbackPosition : ITF_AlarmHandler
+PROPERTY p_itfAlmFeedbackPosition
 ```
 
 **Access:** Read
@@ -45,12 +45,12 @@ PROPERTY p_itfAlmFeedbackPosition : ITF_AlarmHandler
 </details>
 
 <details>
-<summary><strong>p_itfAlmNotMoving</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GSBF_Common">ITF_AlarmHandler</a></summary>
+<summary><strong>p_itfAlmNotMoving</strong></summary>
 
 Get Alarm
 
 ```st
-PROPERTY p_itfAlmNotMoving : ITF_AlarmHandler
+PROPERTY p_itfAlmNotMoving
 ```
 
 **Access:** Read

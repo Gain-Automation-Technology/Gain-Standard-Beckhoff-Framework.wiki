@@ -40,5 +40,5 @@ classDiagram
 ## Properties
 | Name | Type | DataType | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_sPath` | `T_MaxString` | FB_ReadInstanceName |  |
+| `p_sPath` | `` | FB_ReadInstanceName |  |
 

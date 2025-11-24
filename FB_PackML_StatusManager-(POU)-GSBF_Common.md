@@ -54,7 +54,7 @@ classDiagram
 ## Outputs
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| `q_astPackML_status` | `ARRAY[1..Param_packML.c_nMaxNrOfChildren] OF ST_PackML_Status` | Array with PackML statusses per FB_PackML |
+| `q_astPackML_status` | `` | Array with PackML statusses per FB_PackML |
 
 
 
@@ -62,8 +62,8 @@ classDiagram
 | Name | Type | DataType | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_bStaEnabled` | `BOOL` | FB_PackML_StatusManager |  |
-| `p_itfStatusManager` | `ITF_PackML_StatusManager` | FB_PackML_StatusManager |  |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_itfStatusManager` | `` | FB_PackML_StatusManager |  |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>
@@ -74,7 +74,7 @@ Add child
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfChild` | `ITF_PackML_Child` | INPUT |  |
+| `i_itfChild` | `` | INPUT |  |
 #### Returns
 **BOOL**
 </details>

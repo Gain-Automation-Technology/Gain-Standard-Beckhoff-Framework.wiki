@@ -34,12 +34,12 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_itfAlmNotRef</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GSBF_Common">ITF_AlarmHandler</a></summary>
+<summary><strong>p_itfAlmNotRef</strong></summary>
 
 Get/Set alarm interface
 
 ```st
-PROPERTY p_itfAlmNotRef : ITF_AlarmHandler
+PROPERTY p_itfAlmNotRef
 ```
 
 **Access:** Read
@@ -47,12 +47,12 @@ PROPERTY p_itfAlmNotRef : ITF_AlarmHandler
 </details>
 
 <details>
-<summary><strong>p_itfAlmRefRunning</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GSBF_Common">ITF_AlarmHandler</a></summary>
+<summary><strong>p_itfAlmRefRunning</strong></summary>
 
 Get/Set alarm interface
 
 ```st
-PROPERTY p_itfAlmRefRunning : ITF_AlarmHandler
+PROPERTY p_itfAlmRefRunning
 ```
 
 **Access:** Read
@@ -60,12 +60,12 @@ PROPERTY p_itfAlmRefRunning : ITF_AlarmHandler
 </details>
 
 <details>
-<summary><strong>p_itfAlmRefToLong</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GSBF_Common">ITF_AlarmHandler</a></summary>
+<summary><strong>p_itfAlmRefToLong</strong></summary>
 
 Get/Set alarm interface
 
 ```st
-PROPERTY p_itfAlmRefToLong : ITF_AlarmHandler
+PROPERTY p_itfAlmRefToLong
 ```
 
 **Access:** Read
@@ -73,12 +73,12 @@ PROPERTY p_itfAlmRefToLong : ITF_AlarmHandler
 </details>
 
 <details>
-<summary><strong>p_itfAlmServoDrive</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GSBF_Common">ITF_AlarmHandler</a></summary>
+<summary><strong>p_itfAlmServoDrive</strong></summary>
 
 Get/Set alarm interface
 
 ```st
-PROPERTY p_itfAlmServoDrive : ITF_AlarmHandler
+PROPERTY p_itfAlmServoDrive
 ```
 
 **Access:** Read

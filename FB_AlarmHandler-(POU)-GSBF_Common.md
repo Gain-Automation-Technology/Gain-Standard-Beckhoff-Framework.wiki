@@ -68,7 +68,7 @@ classDiagram
 | ---- | ---- | ----------- |
 | `i_bCmdRaise` | `BOOL` | True: Raise message after delay time |
 | `i_sMessage` | `STRING(Param_Alarms.c_nMaxMessageLength)` | Aditional alarm variable/text |
-| `i_itfAlarmCollector` | `ITF_AlarmCollector` | Connection to alarm collector |
+| `i_itfAlarmCollector` | `` | Connection to alarm collector |
 
 
 
@@ -80,14 +80,14 @@ classDiagram
 | `p_bStaClearable` | `BOOL` | FB_AlarmHandler | Alarm can be cleared |
 | `p_bStaEnabled` | `BOOL` | FB_AlarmHandler | Alarm is enabled |
 | `p_bStaRaised` | `BOOL` | FB_AlarmHandler | Alarm is raised |
-| `p_eAlarmState` | `E_Alarm_Severity` | FB_AlarmHandler | Active alarm state |
-| `p_itfAlarmCollector` | `ITF_AlarmCollector` | FB_AlarmHandler | Gets the interface to the configuration |
-| `p_itfConfig` | `ITF_AlarmHandler_Config` | FB_AlarmHandler | Gets the interface to the configuration |
+| `p_eAlarmState` | `` | FB_AlarmHandler | Active alarm state |
+| `p_itfAlarmCollector` | `` | FB_AlarmHandler | Gets the interface to the configuration |
+| `p_itfConfig` | `` | FB_AlarmHandler | Gets the interface to the configuration |
 | `p_sEventText` | `STRING(255)` | FB_AlarmHandler | Additional event text of the alarm |
-| `p_stIpSourceInfo` | `I_TcSourceInfo` | FB_AlarmHandler | Interface to the alarm source |
+| `p_stIpSourceInfo` | `` | FB_AlarmHandler | Interface to the alarm source |
 | `p_tmTimeCleared` | `LTIME` | FB_AlarmHandler | Tiime when alarm is cleared |
 | `p_tmTimeRaised` | `LTIME` | FB_AlarmHandler | Time when alarm is raised |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>
@@ -100,7 +100,7 @@ Returns FALSE when extension buffer is full
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_ItfExtension` | `ITF_AlarmHandlerExtension` | INPUT |  |
+| `i_ItfExtension` | `` | INPUT |  |
 #### Returns
 **BOOL**
 </details>

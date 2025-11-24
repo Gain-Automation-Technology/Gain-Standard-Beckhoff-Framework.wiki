@@ -76,12 +76,12 @@ PROPERTY p_fReqRampUp : LREAL
 </details>
 
 <details>
-<summary><strong>p_itfAlarms</strong> : <a href="ITF_CM_MotorVFD_Alarms-%28ITF%29-GSBF_Common">ITF_CM_MotorVFD_Alarms</a></summary>
+<summary><strong>p_itfAlarms</strong></summary>
 
 Gets the interface to the alarms
 
 ```st
-PROPERTY p_itfAlarms : ITF_CM_MotorVFD_Alarms
+PROPERTY p_itfAlarms
 ```
 
 **Access:** Read
@@ -89,12 +89,12 @@ PROPERTY p_itfAlarms : ITF_CM_MotorVFD_Alarms
 </details>
 
 <details>
-<summary><strong>p_itfConfig</strong> : <a href="ITF_CM_MotorVFD_Config-%28ITF%29-GSBF_Common">ITF_CM_MotorVFD_Config</a></summary>
+<summary><strong>p_itfConfig</strong></summary>
 
 Gets the interface to the configuration
 
 ```st
-PROPERTY p_itfConfig : ITF_CM_MotorVFD_Config
+PROPERTY p_itfConfig
 ```
 
 **Access:** Read
@@ -102,12 +102,12 @@ PROPERTY p_itfConfig : ITF_CM_MotorVFD_Config
 </details>
 
 <details>
-<summary><strong>p_itfHardware</strong> : <a href="ITF_CM_MotorVFD_Hardware-%28ITF%29-GSBF_Common">ITF_CM_MotorVFD_Hardware</a></summary>
+<summary><strong>p_itfHardware</strong></summary>
 
 Gets the interface to the hardware
 
 ```st
-PROPERTY p_itfHardware : ITF_CM_MotorVFD_Hardware
+PROPERTY p_itfHardware
 ```
 
 **Access:** Read
@@ -115,12 +115,12 @@ PROPERTY p_itfHardware : ITF_CM_MotorVFD_Hardware
 </details>
 
 <details>
-<summary><strong>p_itfStatistics</strong> : <a href="ITF_CM_Motor_Base_Statistics-%28ITF%29-GSBF_Common">ITF_CM_Motor_Base_Statistics</a></summary>
+<summary><strong>p_itfStatistics</strong></summary>
 
 Gets the interface to the Statistics
 
 ```st
-PROPERTY p_itfStatistics : ITF_CM_Motor_Base_Statistics
+PROPERTY p_itfStatistics
 ```
 
 **Access:** Read

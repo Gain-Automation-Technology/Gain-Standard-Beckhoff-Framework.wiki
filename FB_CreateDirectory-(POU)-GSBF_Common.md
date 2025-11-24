@@ -47,7 +47,7 @@ classDiagram
 ## Properties
 | Name | Type | DataType | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>
@@ -60,7 +60,7 @@ Create directory
 |------|------|-----------|-------------|
 | `i_bCmdExecute` | `BOOL` | INPUT |  |
 | `i_sPath` | `STRING` | INPUT |  |
-| `i_tAmsNetId` | `T_AmsNetID` | INPUT |  |
+| `i_tAmsNetId` | `` | INPUT |  |
 #### Returns
 **BOOL**
 </details>

@@ -68,7 +68,7 @@ classDiagram
 | ---- | ---- | ---------- | ----------- |
 | `p_anEcMasterCfgSlaveCount` | `ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF UINT` | FB_System | Property to get number of configured slaves for the EtherCAT Masters. |
 | `p_anEcMasterDeviceId` | `ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF UINT` | FB_System | Property to get device ID's of the EtherCAT Masters. |
-| `p_asEcMasterAmsNetId` | `ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF T_AmsNetId` | FB_System | Property to get AMS net ID's of the EtherCAT Masters. |
+| `p_asEcMasterAmsNetId` | `` | FB_System | Property to get AMS net ID's of the EtherCAT Masters. |
 | `p_bPulse1Hz` | `BOOL` | FB_System | Property to get s_bPulse1Hz (Flash pulse at 1 Hz). |
 | `p_bPulse2Hz` | `BOOL` | FB_System | Property to get s_bPulse2Hz (Flash pulse at 2 Hz). |
 | `p_bPulse4Hz` | `BOOL` | FB_System | Property to get s_bPulse4Hz (Flash pulse at 4 Hz). |
@@ -78,13 +78,13 @@ classDiagram
 | `p_bTriggerOsr4Hz` | `BOOL` | FB_System | Property to get s_bOsr4Hz (Trigger one-shot at 4 Hz). |
 | `p_bTriggerOsr500mHz` | `BOOL` | FB_System | Property to get s_bOsr500mHz (Trigger one-shot at 0.5 Hz). |
 | `p_bTriggerOsrMinute` | `BOOL` | FB_System | Property to get s_bOsrMinute(Trigger One-Shot at one minute). |
-| `p_dtLocalSystemTime` | `DT` | FB_System | Property to get s_dtLocalSystemTime. |
+| `p_dtLocalSystemTime` | `` | FB_System | Property to get s_dtLocalSystemTime. |
 | `p_sHmiFormatDateTime` | `STRING` | FB_System | Property to get s_sHmiFormatDateTime. |
 | `p_sLocalDateYYYYMMDD` | `STRING` | FB_System | Property to get local date (YYYYMMDD). |
 | `p_sLocalTimeHHMMSS` | `STRING` | FB_System | Property to get local time (HHMMSS). |
-| `p_stLocalTime` | `TIMESTRUCT` | FB_System | Property to get local time (year/month/day/hour/minute/second/ms). |
+| `p_stLocalTime` | `` | FB_System | Property to get local time (year/month/day/hour/minute/second/ms). |
 | `p_tmTaskCycleTime` | `TIME` | FB_System | Property to get the task cycle time. |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>

@@ -132,12 +132,12 @@ PROPERTY p_bStaRaised : BOOL
 </details>
 
 <details>
-<summary><strong>p_eAlarmState</strong> : <a href="E_Alarm_Severity-%28DUT%29-GSBF_Common">E_Alarm_Severity</a></summary>
+<summary><strong>p_eAlarmState</strong></summary>
 
 Highest active alarm state
 
 ```st
-PROPERTY p_eAlarmState : E_Alarm_Severity
+PROPERTY p_eAlarmState
 ```
 
 **Access:** Read
@@ -158,12 +158,12 @@ PROPERTY p_nStaNrOfAlarmHandlers : UINT
 </details>
 
 <details>
-<summary><strong>p_raitfAlarmHandlers</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GSBF_Common">REFERENCE TO ARRAY[1..Param_Alarms.c_nMaxHandlersPerCollector] OF ITF_AlarmHandler</a></summary>
+<summary><strong>p_raitfAlarmHandlers</strong></summary>
 
 Reference to list of interfaces of alarm handlers
 
 ```st
-PROPERTY p_raitfAlarmHandlers : REFERENCE TO ARRAY[1..Param_Alarms.c_nMaxHandlersPerCollector] OF ITF_AlarmHandler
+PROPERTY p_raitfAlarmHandlers
 ```
 
 **Access:** Read

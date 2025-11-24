@@ -100,14 +100,14 @@ classDiagram
 ## Inputs
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| `i_itfPackML_Parent` | `ITF_PackML_Parent` | Interface to the parent Omac PackML |
-| `i_stPackML_Command` | `ST_PackML_Command` | Commands from a manager (Unit only) |
+| `i_itfPackML_Parent` | `` | Interface to the parent Omac PackML |
+| `i_stPackML_Command` | `` | Commands from a manager (Unit only) |
 
 
 ## Outputs
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| `q_stStatus` | `ST_PackML_Status` |  |
+| `q_stStatus` | `` |  |
 
 
 
@@ -120,17 +120,17 @@ classDiagram
 | `p_bStateComplete` | `BOOL` | FB_PackML |  |
 | `p_bStateEntry` | `BOOL` | FB_PackML |  |
 | `p_bSubStateEntry` | `BOOL` | FB_PackML |  |
-| `p_eActCntrlCmd` | `E_PackML_CntrlCmd` | FB_PackML |  |
-| `p_eActMode` | `E_PackML_Mode` | FB_PackML |  |
-| `p_eActReqMode` | `E_PackML_Mode` | FB_PackML |  |
-| `p_eActReqState` | `E_PackML_State` | FB_PackML |  |
-| `p_eActState` | `E_PackML_State` | FB_PackML |  |
-| `p_eReqMode` | `E_PackML_Mode` | FB_PackML |  |
-| `p_itfStatusManager` | `ITF_PackML_StatusManager` | FB_PackML |  |
+| `p_eActCntrlCmd` | `` | FB_PackML |  |
+| `p_eActMode` | `` | FB_PackML |  |
+| `p_eActReqMode` | `` | FB_PackML |  |
+| `p_eActReqState` | `` | FB_PackML |  |
+| `p_eActState` | `` | FB_PackML |  |
+| `p_eReqMode` | `` | FB_PackML |  |
+| `p_itfStatusManager` | `` | FB_PackML |  |
 | `p_nActReqSubState` | `INT` | FB_PackML |  |
 | `p_nActSubState` | `INT` | FB_PackML |  |
 | `p_tmStateTime` | `TIME` | FB_PackML |  |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>
@@ -141,7 +141,7 @@ Add child
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfChild` | `ITF_PackML_Child` | INPUT |  |
+| `i_itfChild` | `` | INPUT |  |
 #### Returns
 **BOOL**
 </details>
@@ -189,7 +189,7 @@ Returns TRUE if actual mode is equal to requested mode.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_eReqMode` | `E_PackML_Mode` | INPUT |  |
+| `i_eReqMode` | `` | INPUT |  |
 </details>
 <details>
 <summary><strong>m_ReqReset</strong></summary>
@@ -235,8 +235,8 @@ Set child command
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_eReqMode` | `E_PackML_Mode` | INPUT |  |
-| `i_stCntrlCmdBits` | `ST_PackML_CntrlCmdBits` | INPUT |  |
+| `i_eReqMode` | `` | INPUT |  |
+| `i_stCntrlCmdBits` | `` | INPUT |  |
 | `i_bAlwStateChange` | `BOOL` | INPUT |  |
 #### Returns
 **BOOL**

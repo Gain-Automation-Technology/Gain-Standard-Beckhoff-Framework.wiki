@@ -75,9 +75,9 @@ classDiagram
 | `p_bStaStandstill` | `BOOL` | CM_Motor_Base | Get a BOOLEAN indicating whether the motor is in standstill or not |
 | `p_bAlwManualCtrl` | `bool` | FB_CM_Base | Get 'Allow Manual Control'  status |
 | `p_bStaEnable` | `BOOL` | FB_CM_Base | Get 'Enabled'  status |
-| `p_eAlarmState` | `E_Alarm_Severity` | FB_CM_Base | Highest active alarm state |
-| `p_itfAlarmCollector` | `ITF_AlarmCollector` | FB_CM_Base | Status of the Alarm Collector |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_eAlarmState` | `` | FB_CM_Base | Highest active alarm state |
+| `p_itfAlarmCollector` | `` | FB_CM_Base | Status of the Alarm Collector |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>
@@ -107,7 +107,7 @@ Returns TRUE if HMI is added.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfHmi` | `ITF_Hmi_Base` | INPUT | Hmi interface |
+| `i_itfHmi` | `` | INPUT | Hmi interface |
 #### Returns
 **ITF_Hmi_Base**
 </details>

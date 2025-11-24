@@ -37,7 +37,7 @@ classDiagram
 ## Inputs
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| `i_stMatrix13` | `ST_3DPoint` |  |
+| `i_stMatrix13` | `` |  |
 | `i_afMatrix33` | `ARRAY[1..3] OF ARRAY[1..3] OF LREAL` |  |
 
 

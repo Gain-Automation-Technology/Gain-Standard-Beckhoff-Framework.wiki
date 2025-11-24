@@ -354,10 +354,10 @@ PROPERTY p_nStaNCErrorCode : UDINT
 </details>
 
 <details>
-<summary><strong>p_pIQAxis</strong> : POINTER TO AXIS_REF</summary>
+<summary><strong>p_pIQAxis</strong></summary>
 
 ```st
-PROPERTY p_pIQAxis : POINTER TO AXIS_REF
+PROPERTY p_pIQAxis
 ```
 
 **Access:** Read
@@ -365,12 +365,12 @@ PROPERTY p_pIQAxis : POINTER TO AXIS_REF
 </details>
 
 <details>
-<summary><strong>p_rstAxisParameterSet</strong> : REFERENCE TO ST_AxisParameterSet</summary>
+<summary><strong>p_rstAxisParameterSet</strong></summary>
 
 Get reference of s_stParameterSet
 
 ```st
-PROPERTY p_rstAxisParameterSet : REFERENCE TO ST_AxisParameterSet
+PROPERTY p_rstAxisParameterSet
 ```
 
 **Access:** Read
@@ -378,12 +378,12 @@ PROPERTY p_rstAxisParameterSet : REFERENCE TO ST_AxisParameterSet
 </details>
 
 <details>
-<summary><strong>p_rstAxisRef</strong> : REFERENCE TO AXIS_REF</summary>
+<summary><strong>p_rstAxisRef</strong></summary>
 
 Get reference of IQ_Axis
 
 ```st
-PROPERTY p_rstAxisRef : REFERENCE TO AXIS_REF
+PROPERTY p_rstAxisRef
 ```
 
 **Access:** Read
@@ -391,12 +391,12 @@ PROPERTY p_rstAxisRef : REFERENCE TO AXIS_REF
 </details>
 
 <details>
-<summary><strong>p_rstAxisStatus</strong> : REFERENCE TO ST_AxisStatus</summary>
+<summary><strong>p_rstAxisStatus</strong></summary>
 
 Get reference of IQ_Axis.Status
 
 ```st
-PROPERTY p_rstAxisStatus : REFERENCE TO ST_AxisStatus
+PROPERTY p_rstAxisStatus
 ```
 
 **Access:** Read
@@ -404,12 +404,12 @@ PROPERTY p_rstAxisStatus : REFERENCE TO ST_AxisStatus
 </details>
 
 <details>
-<summary><strong>p_stNcToPlc</strong> : NCTOPLC_AXIS_REF</summary>
+<summary><strong>p_stNcToPlc</strong></summary>
 
 Get values of NCTOPLC
 
 ```st
-PROPERTY p_stNcToPlc : NCTOPLC_AXIS_REF
+PROPERTY p_stNcToPlc
 ```
 
 **Access:** Read

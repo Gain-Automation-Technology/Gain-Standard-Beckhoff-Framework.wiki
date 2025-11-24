@@ -121,12 +121,12 @@ PROPERTY p_fStaValueRaw : LREAL
 </details>
 
 <details>
-<summary><strong>p_itfConfig</strong> : <a href="ITF_AnalogInput_Config-%28ITF%29-GSBF_Common">ITF_AnalogInput_Config</a></summary>
+<summary><strong>p_itfConfig</strong></summary>
 
 Gets the interface to the configuration
 
 ```st
-PROPERTY p_itfConfig : ITF_AnalogInput_Config
+PROPERTY p_itfConfig
 ```
 
 **Access:** Read

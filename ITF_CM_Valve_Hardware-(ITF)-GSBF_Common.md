@@ -34,12 +34,12 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_ItfFbOff</strong> : <a href="ITF_DigitalInput-%28ITF%29-GSBF_Common">ITF_DigitalInput</a></summary>
+<summary><strong>p_ItfFbOff</strong></summary>
 
 Get/Set hardware interface
 
 ```st
-PROPERTY p_ItfFbOff : ITF_DigitalInput
+PROPERTY p_ItfFbOff
 ```
 
 **Access:** Read
@@ -47,12 +47,12 @@ PROPERTY p_ItfFbOff : ITF_DigitalInput
 </details>
 
 <details>
-<summary><strong>p_ItfFbOn</strong> : <a href="ITF_DigitalInput-%28ITF%29-GSBF_Common">ITF_DigitalInput</a></summary>
+<summary><strong>p_ItfFbOn</strong></summary>
 
 Get/Set hardware interface
 
 ```st
-PROPERTY p_ItfFbOn : ITF_DigitalInput
+PROPERTY p_ItfFbOn
 ```
 
 **Access:** Read
@@ -60,12 +60,12 @@ PROPERTY p_ItfFbOn : ITF_DigitalInput
 </details>
 
 <details>
-<summary><strong>p_itfVvOff</strong> : <a href="ITF_DigitalOutput-%28ITF%29-GSBF_Common">ITF_DigitalOutput</a></summary>
+<summary><strong>p_itfVvOff</strong></summary>
 
 Get/Set hardware interface
 
 ```st
-PROPERTY p_itfVvOff : ITF_DigitalOutput
+PROPERTY p_itfVvOff
 ```
 
 **Access:** Read
@@ -73,12 +73,12 @@ PROPERTY p_itfVvOff : ITF_DigitalOutput
 </details>
 
 <details>
-<summary><strong>p_itfVvOn</strong> : <a href="ITF_DigitalOutput-%28ITF%29-GSBF_Common">ITF_DigitalOutput</a></summary>
+<summary><strong>p_itfVvOn</strong></summary>
 
 Get/Set hardware interface
 
 ```st
-PROPERTY p_itfVvOn : ITF_DigitalOutput
+PROPERTY p_itfVvOn
 ```
 
 **Access:** Read

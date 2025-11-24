@@ -58,13 +58,13 @@ classDiagram
 ## Properties
 | Name | Type | DataType | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_aItfDiBtnStart` | `ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStartButtons] OF ITF_DigitalInput_Config` | FB_MachineControlsManager_Config | Get/Set configuration |
-| `p_aItfDiBtnStop` | `ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStopButtons] OF ITF_DigitalInput_Config` | FB_MachineControlsManager_Config | Get/Set configuration |
-| `p_itfDoStartButtonLight` | `ITF_DigitalOutput_Config` | FB_MachineControlsManager_Config | Get/Set configuration |
-| `p_itfDoStopButtonLight` | `ITF_DigitalOutput_Config` | FB_MachineControlsManager_Config | Get/Set configuration |
-| `p_itfStackLight` | `ITF_StackLight_Config` | FB_MachineControlsManager_Config | Get/Set configuration |
+| `p_aItfDiBtnStart` | `` | FB_MachineControlsManager_Config | Get/Set configuration |
+| `p_aItfDiBtnStop` | `` | FB_MachineControlsManager_Config | Get/Set configuration |
+| `p_itfDoStartButtonLight` | `` | FB_MachineControlsManager_Config | Get/Set configuration |
+| `p_itfDoStopButtonLight` | `` | FB_MachineControlsManager_Config | Get/Set configuration |
+| `p_itfStackLight` | `` | FB_MachineControlsManager_Config | Get/Set configuration |
 | `p_tmStartButtonLight_FlashTime` | `TIME` | FB_MachineControlsManager_Config | Get/Set configuration |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>

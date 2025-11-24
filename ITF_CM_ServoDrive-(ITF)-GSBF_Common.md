@@ -79,12 +79,12 @@ PROPERTY p_fStaActTorque : LREAL
 </details>
 
 <details>
-<summary><strong>p_itfStaReferenceSensor</strong> : <a href="ITF_DigitalInput-%28ITF%29-GSBF_Common">ITF_DigitalInput</a></summary>
+<summary><strong>p_itfStaReferenceSensor</strong></summary>
 
 Get the interface of the reference sensor.
 
 ```st
-PROPERTY p_itfStaReferenceSensor : ITF_DigitalInput
+PROPERTY p_itfStaReferenceSensor
 ```
 
 **Access:** Read

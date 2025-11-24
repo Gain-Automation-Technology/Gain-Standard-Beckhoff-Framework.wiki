@@ -68,7 +68,7 @@ classDiagram
 | `p_tmRunTimeFwd` | `LTIME` | FB_CM_Motor_Base_Statistics |  |
 | `p_tmRunTimeRev` | `LTIME` | FB_CM_Motor_Base_Statistics |  |
 | `p_nCntFaults` | `ULINT` | FB_CM_Base_Statistics | Get/Set configuration |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>

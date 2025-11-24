@@ -79,10 +79,10 @@ classDiagram
 ## Inputs
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| `i_eCfgCtrlType` | `E_MachineControlsManager_Type` | Mode manage type, selection by enum E_ModeManager_Type |
-| `i_astPackML_Status` | `ARRAY[1..Param_Machine.c_nMaxNrOfUnits] OF ST_PackML_Status` |  |
+| `i_eCfgCtrlType` | `` | Mode manage type, selection by enum E_ModeManager_Type |
+| `i_astPackML_Status` | `` |  |
 | `i_nCfgNrOfUsedUnits` | `INT` |  |
-| `i_stStackLightPackML_Status` | `ST_PackML_Status` | PackML status to control the stack-light |
+| `i_stStackLightPackML_Status` | `` | PackML status to control the stack-light |
 | `i_bStaDownStream_NotRunning` | `BOOL` | Status needed to control the stack-light |
 | `i_bStaUpStream_NotRunning` | `BOOL` | Status needed to control the stack-light |
 | `i_bStaLowOnMaterials` | `BOOL` | Status needed to control the stack-light |
@@ -91,7 +91,7 @@ classDiagram
 ## Outputs
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| `q_stPackML_Command` | `ST_PackML_Command` |  |
+| `q_stPackML_Command` | `` |  |
 
 
 
@@ -100,11 +100,11 @@ classDiagram
 | ---- | ---- | ---------- | ----------- |
 | `p_bReqStart` | `BOOL` | FB_MachineControlsManager |  |
 | `p_bReqStop` | `BOOL` | FB_MachineControlsManager |  |
-| `p_eActMode` | `E_PackML_Mode` | FB_MachineControlsManager |  |
-| `p_eActState` | `E_PackML_State` | FB_MachineControlsManager |  |
-| `p_eReqMode` | `E_PackML_Mode` | FB_MachineControlsManager |  |
-| `p_itfConfig` | `ITF_MachineControlsManager_Config` | FB_MachineControlsManager | Gets the interface to the configuration |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_eActMode` | `` | FB_MachineControlsManager |  |
+| `p_eActState` | `` | FB_MachineControlsManager |  |
+| `p_eReqMode` | `` | FB_MachineControlsManager |  |
+| `p_itfConfig` | `` | FB_MachineControlsManager | Gets the interface to the configuration |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>
@@ -115,7 +115,7 @@ Method to add HMI
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfHmi` | `ITF_Hmi_Base` | INPUT | Hmi interface |
+| `i_itfHmi` | `` | INPUT | Hmi interface |
 #### Returns
 **BOOL**
 </details>

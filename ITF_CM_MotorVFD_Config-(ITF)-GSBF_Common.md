@@ -54,12 +54,12 @@ PROPERTY p_bCfgEnableActSpeedFeedBack : BOOL
 </details>
 
 <details>
-<summary><strong>p_itfActCurrent</strong> : <a href="ITF_AnalogInput_Config-%28ITF%29-GSBF_Common">ITF_AnalogInput_Config</a></summary>
+<summary><strong>p_itfActCurrent</strong></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfActCurrent : ITF_AnalogInput_Config
+PROPERTY p_itfActCurrent
 ```
 
 **Access:** Read/Write
@@ -67,12 +67,12 @@ PROPERTY p_itfActCurrent : ITF_AnalogInput_Config
 </details>
 
 <details>
-<summary><strong>p_itfActSpeed</strong> : <a href="ITF_AnalogInput_Config-%28ITF%29-GSBF_Common">ITF_AnalogInput_Config</a></summary>
+<summary><strong>p_itfActSpeed</strong></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfActSpeed : ITF_AnalogInput_Config
+PROPERTY p_itfActSpeed
 ```
 
 **Access:** Read/Write
@@ -80,12 +80,12 @@ PROPERTY p_itfActSpeed : ITF_AnalogInput_Config
 </details>
 
 <details>
-<summary><strong>p_itfAlmDriveOverload</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
+<summary><strong>p_itfAlmDriveOverload</strong></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfAlmDriveOverload : ITF_AlarmHandler_Config
+PROPERTY p_itfAlmDriveOverload
 ```
 
 **Access:** Read/Write
@@ -93,12 +93,12 @@ PROPERTY p_itfAlmDriveOverload : ITF_AlarmHandler_Config
 </details>
 
 <details>
-<summary><strong>p_itfAlmThermal</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
+<summary><strong>p_itfAlmThermal</strong></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfAlmThermal : ITF_AlarmHandler_Config
+PROPERTY p_itfAlmThermal
 ```
 
 **Access:** Read/Write
@@ -106,12 +106,12 @@ PROPERTY p_itfAlmThermal : ITF_AlarmHandler_Config
 </details>
 
 <details>
-<summary><strong>p_itfDirection</strong> : itf_DigitalOutput_Config</summary>
+<summary><strong>p_itfDirection</strong></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfDirection : itf_DigitalOutput_Config
+PROPERTY p_itfDirection
 ```
 
 **Access:** Read/Write
@@ -119,12 +119,12 @@ PROPERTY p_itfDirection : itf_DigitalOutput_Config
 </details>
 
 <details>
-<summary><strong>p_itfDriveOverload</strong> : <a href="ITF_DigitalInput_Config-%28ITF%29-GSBF_Common">ITF_DigitalInput_Config</a></summary>
+<summary><strong>p_itfDriveOverload</strong></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfDriveOverload : ITF_DigitalInput_Config
+PROPERTY p_itfDriveOverload
 ```
 
 **Access:** Read/Write
@@ -132,12 +132,12 @@ PROPERTY p_itfDriveOverload : ITF_DigitalInput_Config
 </details>
 
 <details>
-<summary><strong>p_itfReset</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common">ITF_DigitalOutput_Config</a></summary>
+<summary><strong>p_itfReset</strong></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfReset : ITF_DigitalOutput_Config
+PROPERTY p_itfReset
 ```
 
 **Access:** Read/Write
@@ -145,12 +145,12 @@ PROPERTY p_itfReset : ITF_DigitalOutput_Config
 </details>
 
 <details>
-<summary><strong>p_itfRun</strong> : itf_DigitalOutput_Config</summary>
+<summary><strong>p_itfRun</strong></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfRun : itf_DigitalOutput_Config
+PROPERTY p_itfRun
 ```
 
 **Access:** Read/Write
@@ -158,12 +158,12 @@ PROPERTY p_itfRun : itf_DigitalOutput_Config
 </details>
 
 <details>
-<summary><strong>p_itfSetSpeed</strong> : <a href="ITF_AnalogOutput_config-%28ITF%29-GSBF_Common">ITF_AnalogOutput_config</a></summary>
+<summary><strong>p_itfSetSpeed</strong></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfSetSpeed : ITF_AnalogOutput_config
+PROPERTY p_itfSetSpeed
 ```
 
 **Access:** Read/Write
@@ -171,12 +171,12 @@ PROPERTY p_itfSetSpeed : ITF_AnalogOutput_config
 </details>
 
 <details>
-<summary><strong>p_itfThThermOk</strong> : itf_DigitalInput_Config</summary>
+<summary><strong>p_itfThThermOk</strong></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfThThermOk : itf_DigitalInput_Config
+PROPERTY p_itfThThermOk
 ```
 
 **Access:** Read/Write

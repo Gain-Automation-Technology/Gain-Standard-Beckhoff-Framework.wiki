@@ -135,12 +135,12 @@ PROPERTY p_bStaRaised : BOOL
 </details>
 
 <details>
-<summary><strong>p_eAlarmState</strong> : <a href="E_Alarm_Severity-%28DUT%29-GSBF_Common">E_Alarm_Severity</a></summary>
+<summary><strong>p_eAlarmState</strong></summary>
 
 Active alarm state
 
 ```st
-PROPERTY p_eAlarmState : E_Alarm_Severity
+PROPERTY p_eAlarmState
 ```
 
 **Access:** Read
@@ -148,12 +148,12 @@ PROPERTY p_eAlarmState : E_Alarm_Severity
 </details>
 
 <details>
-<summary><strong>p_itfAlarmCollector</strong> : <a href="ITF_AlarmCollector-%28ITF%29-GSBF_Common">ITF_AlarmCollector</a></summary>
+<summary><strong>p_itfAlarmCollector</strong></summary>
 
 Gets the interface to the configuration
 
 ```st
-PROPERTY p_itfAlarmCollector : ITF_AlarmCollector
+PROPERTY p_itfAlarmCollector
 ```
 
 **Access:** Read/Write
@@ -161,12 +161,12 @@ PROPERTY p_itfAlarmCollector : ITF_AlarmCollector
 </details>
 
 <details>
-<summary><strong>p_itfConfig</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
+<summary><strong>p_itfConfig</strong></summary>
 
 Gets the interface to the configuration
 
 ```st
-PROPERTY p_itfConfig : ITF_AlarmHandler_Config
+PROPERTY p_itfConfig
 ```
 
 **Access:** Read
@@ -187,12 +187,12 @@ PROPERTY p_sEventText : STRING(255)
 </details>
 
 <details>
-<summary><strong>p_stIpSourceInfo</strong> : I_TcSourceInfo</summary>
+<summary><strong>p_stIpSourceInfo</strong></summary>
 
 Interface to the alarm source
 
 ```st
-PROPERTY p_stIpSourceInfo : I_TcSourceInfo
+PROPERTY p_stIpSourceInfo
 ```
 
 **Access:** Read

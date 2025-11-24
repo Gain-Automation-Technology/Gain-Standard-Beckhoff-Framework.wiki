@@ -78,18 +78,18 @@ classDiagram
 | `p_bStaInPos` | `BOOL` | CM_ValveAnalog |  |
 | `p_fActPosition` | `LREAL` | CM_ValveAnalog | Get/Set configuration |
 | `p_fReqPosition` | `LREAL` | CM_ValveAnalog | Get/Set configuration |
-| `p_itfAlarms` | `ITF_CM_ValveAnalog_Alarms` | CM_ValveAnalog | Gets the interface to the alarms |
-| `p_itfConfig` | `ITF_CM_ValveAnalog_Config` | CM_ValveAnalog | Gets the interface to the configuration |
-| `p_itfHardware` | `ITF_CM_ValveAnalog_Hardware` | CM_ValveAnalog | Gets the interface to the hardware |
-| `p_itfStatistics` | `ITF_CM_ValveAnalog_Statistics` | CM_ValveAnalog | Gets the interface to the Statistics |
+| `p_itfAlarms` | `` | CM_ValveAnalog | Gets the interface to the alarms |
+| `p_itfConfig` | `` | CM_ValveAnalog | Gets the interface to the configuration |
+| `p_itfHardware` | `` | CM_ValveAnalog | Gets the interface to the hardware |
+| `p_itfStatistics` | `` | CM_ValveAnalog | Gets the interface to the Statistics |
 | `p_bStaPosOff` | `BOOL` | CM_Valve_Base | Get the status of the valve when in OFF position. Returns TRUE when valve in OFF position, return FALSE when valve is not in OFF Position |
 | `p_bStaPosOn` | `BOOL` | CM_Valve_Base | Get the status of the valve when in ON position. Returns TRUE when valve in ON position, return FALSE when valve is not in ON Position |
 | `p_bStaPosReleased` | `BOOL` | CM_Valve_Base | Get the status of the valve when released. Returns TRUE when valve is released, return FALSE when valve is not released |
 | `p_bAlwManualCtrl` | `bool` | FB_CM_Base | Get 'Allow Manual Control'  status |
 | `p_bStaEnable` | `BOOL` | FB_CM_Base | Get 'Enabled'  status |
-| `p_eAlarmState` | `E_Alarm_Severity` | FB_CM_Base | Highest active alarm state |
-| `p_itfAlarmCollector` | `ITF_AlarmCollector` | FB_CM_Base | Status of the Alarm Collector |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_eAlarmState` | `` | FB_CM_Base | Highest active alarm state |
+| `p_itfAlarmCollector` | `` | FB_CM_Base | Status of the Alarm Collector |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>
@@ -119,7 +119,7 @@ Returns TRUE if HMI is added.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfHmi` | `ITF_Hmi_Base` | INPUT | Hmi interface |
+| `i_itfHmi` | `` | INPUT | Hmi interface |
 #### Returns
 **ITF_Hmi_Base**
 </details>

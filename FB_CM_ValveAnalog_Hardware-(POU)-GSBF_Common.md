@@ -54,9 +54,9 @@ classDiagram
 ## Properties
 | Name | Type | DataType | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfActPosition` | `ITF_AnalogInput` | FB_CM_ValveAnalog_Hardware | Get/Set hardware interface |
-| `p_itfReqPosition` | `ITF_AnalogOutput` | FB_CM_ValveAnalog_Hardware | Get/Set hardware interface |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_itfActPosition` | `` | FB_CM_ValveAnalog_Hardware | Get/Set hardware interface |
+| `p_itfReqPosition` | `` | FB_CM_ValveAnalog_Hardware | Get/Set hardware interface |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>

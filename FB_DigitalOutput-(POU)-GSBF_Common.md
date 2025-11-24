@@ -60,8 +60,8 @@ classDiagram
 | Name | Type | DataType | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_bValue` | `BOOL` | FB_DigitalOutput | Requested value for output (can be inverted) |
-| `p_itfConfig` | `ITF_DigitalOutput_Config` | FB_DigitalOutput | Gets the interface to the configuration |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_itfConfig` | `` | FB_DigitalOutput | Gets the interface to the configuration |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>

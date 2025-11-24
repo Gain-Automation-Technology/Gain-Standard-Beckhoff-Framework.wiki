@@ -46,12 +46,12 @@ PROPERTY p_bCfgBiStable : BOOL
 </details>
 
 <details>
-<summary><strong>p_bCfgStateOnError</strong> : <a href="E_CM_Valve_Base_StateOnError_Type-%28DUT%29-GSBF_Common">E_CM_Valve_Base_StateOnError_Type</a></summary>
+<summary><strong>p_bCfgStateOnError</strong></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_bCfgStateOnError : E_CM_Valve_Base_StateOnError_Type
+PROPERTY p_bCfgStateOnError
 ```
 
 **Access:** Read/Write

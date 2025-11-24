@@ -37,12 +37,12 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_itfCfgAlmFeedbackBothOn</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
+<summary><strong>p_itfCfgAlmFeedbackBothOn</strong></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfCfgAlmFeedbackBothOn : ITF_AlarmHandler_Config
+PROPERTY p_itfCfgAlmFeedbackBothOn
 ```
 
 **Access:** Read/Write
@@ -50,12 +50,12 @@ PROPERTY p_itfCfgAlmFeedbackBothOn : ITF_AlarmHandler_Config
 </details>
 
 <details>
-<summary><strong>p_itfCfgAlmFeedbackOff</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
+<summary><strong>p_itfCfgAlmFeedbackOff</strong></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfCfgAlmFeedbackOff : ITF_AlarmHandler_Config
+PROPERTY p_itfCfgAlmFeedbackOff
 ```
 
 **Access:** Read/Write
@@ -63,12 +63,12 @@ PROPERTY p_itfCfgAlmFeedbackOff : ITF_AlarmHandler_Config
 </details>
 
 <details>
-<summary><strong>p_itfCfgAlmFeedbackOn</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
+<summary><strong>p_itfCfgAlmFeedbackOn</strong></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfCfgAlmFeedbackOn : ITF_AlarmHandler_Config
+PROPERTY p_itfCfgAlmFeedbackOn
 ```
 
 **Access:** Read/Write
@@ -76,12 +76,12 @@ PROPERTY p_itfCfgAlmFeedbackOn : ITF_AlarmHandler_Config
 </details>
 
 <details>
-<summary><strong>p_ItfFeedbackOff</strong> : <a href="ITF_DigitalInput_Config-%28ITF%29-GSBF_Common">ITF_DigitalInput_Config</a></summary>
+<summary><strong>p_ItfFeedbackOff</strong></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_ItfFeedbackOff : ITF_DigitalInput_Config
+PROPERTY p_ItfFeedbackOff
 ```
 
 **Access:** Read/Write
@@ -89,12 +89,12 @@ PROPERTY p_ItfFeedbackOff : ITF_DigitalInput_Config
 </details>
 
 <details>
-<summary><strong>p_ItfFeedbackOn</strong> : <a href="ITF_DigitalInput_Config-%28ITF%29-GSBF_Common">ITF_DigitalInput_Config</a></summary>
+<summary><strong>p_ItfFeedbackOn</strong></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_ItfFeedbackOn : ITF_DigitalInput_Config
+PROPERTY p_ItfFeedbackOn
 ```
 
 **Access:** Read/Write
@@ -102,12 +102,12 @@ PROPERTY p_ItfFeedbackOn : ITF_DigitalInput_Config
 </details>
 
 <details>
-<summary><strong>p_itfVvOff</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common">ITF_DigitalOutput_Config</a></summary>
+<summary><strong>p_itfVvOff</strong></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfVvOff : ITF_DigitalOutput_Config
+PROPERTY p_itfVvOff
 ```
 
 **Access:** Read/Write
@@ -115,12 +115,12 @@ PROPERTY p_itfVvOff : ITF_DigitalOutput_Config
 </details>
 
 <details>
-<summary><strong>p_itfVvOn</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common">ITF_DigitalOutput_Config</a></summary>
+<summary><strong>p_itfVvOn</strong></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfVvOn : ITF_DigitalOutput_Config
+PROPERTY p_itfVvOn
 ```
 
 **Access:** Read/Write

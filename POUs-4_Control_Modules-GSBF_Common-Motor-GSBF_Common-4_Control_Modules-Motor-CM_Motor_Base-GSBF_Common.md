@@ -14,6 +14,3 @@
 ### Function Blocks
 - [CM_Motor_Base](CM_Motor_Base-(POU)-GSBF_Common)
 
-## Related Data Types
-
-- [E_Alarm_Severity](E_Alarm_Severity-(DUT)-GSBF_Common)

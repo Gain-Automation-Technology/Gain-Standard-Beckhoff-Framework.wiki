@@ -54,9 +54,9 @@ classDiagram
 ## Properties
 | Name | Type | DataType | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfAlmDriveOverload` | `ITF_AlarmHandler` | FB_CM_MotorVFD_Alarms | Get/Set alarm interface |
-| `p_itfAlmThermal` | `ITF_AlarmHandler` | FB_CM_MotorVFD_Alarms | Get/Set alarm interface |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_itfAlmDriveOverload` | `` | FB_CM_MotorVFD_Alarms | Get/Set alarm interface |
+| `p_itfAlmThermal` | `` | FB_CM_MotorVFD_Alarms | Get/Set alarm interface |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>

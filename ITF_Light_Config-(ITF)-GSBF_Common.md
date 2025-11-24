@@ -33,12 +33,12 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_itfLight</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common">ITF_DigitalOutput_Config</a></summary>
+<summary><strong>p_itfLight</strong></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfLight : ITF_DigitalOutput_Config
+PROPERTY p_itfLight
 ```
 
 **Access:** Read/Write

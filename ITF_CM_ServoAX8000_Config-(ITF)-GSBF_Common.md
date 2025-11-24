@@ -83,12 +83,12 @@ PROPERTY p_bReqPosAfterReference : BOOL
 </details>
 
 <details>
-<summary><strong>p_eSetReferencetype</strong> : <a href="E_CM_Servo_ReferenceSwitchType-%28DUT%29-GSBF_Common">E_CM_Servo_ReferenceSwitchType</a></summary>
+<summary><strong>p_eSetReferencetype</strong></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_eSetReferencetype : E_CM_Servo_ReferenceSwitchType
+PROPERTY p_eSetReferencetype
 ```
 
 **Access:** Read/Write
@@ -148,12 +148,12 @@ PROPERTY p_fSetReferenceTorque : LREAL
 </details>
 
 <details>
-<summary><strong>p_itfAlmNotRef</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
+<summary><strong>p_itfAlmNotRef</strong></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfAlmNotRef : ITF_AlarmHandler_Config
+PROPERTY p_itfAlmNotRef
 ```
 
 **Access:** Read/Write
@@ -161,12 +161,12 @@ PROPERTY p_itfAlmNotRef : ITF_AlarmHandler_Config
 </details>
 
 <details>
-<summary><strong>p_itfAlmRefRunning</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
+<summary><strong>p_itfAlmRefRunning</strong></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfAlmRefRunning : ITF_AlarmHandler_Config
+PROPERTY p_itfAlmRefRunning
 ```
 
 **Access:** Read/Write
@@ -174,12 +174,12 @@ PROPERTY p_itfAlmRefRunning : ITF_AlarmHandler_Config
 </details>
 
 <details>
-<summary><strong>p_itfAlmRefToLong</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
+<summary><strong>p_itfAlmRefToLong</strong></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfAlmRefToLong : ITF_AlarmHandler_Config
+PROPERTY p_itfAlmRefToLong
 ```
 
 **Access:** Read/Write
@@ -187,12 +187,12 @@ PROPERTY p_itfAlmRefToLong : ITF_AlarmHandler_Config
 </details>
 
 <details>
-<summary><strong>p_itfAlmServoDrive</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
+<summary><strong>p_itfAlmServoDrive</strong></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfAlmServoDrive : ITF_AlarmHandler_Config
+PROPERTY p_itfAlmServoDrive
 ```
 
 **Access:** Read/Write
@@ -200,12 +200,12 @@ PROPERTY p_itfAlmServoDrive : ITF_AlarmHandler_Config
 </details>
 
 <details>
-<summary><strong>p_itfDtReference</strong> : <a href="ITF_DigitalInput_Config-%28ITF%29-GSBF_Common">ITF_DigitalInput_Config</a></summary>
+<summary><strong>p_itfDtReference</strong></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfDtReference : ITF_DigitalInput_Config
+PROPERTY p_itfDtReference
 ```
 
 **Access:** Read/Write

@@ -73,19 +73,19 @@ classDiagram
 ## Properties
 | Name | Type | DataType | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfAlarms` | `ITF_CM_MotorDol_Alarms` | CM_MotorDol | Gets the interface to the alarms |
-| `p_itfConfig` | `ITF_CM_MotorDol_Config` | CM_MotorDol | Gets the interface to the configuration |
-| `p_itfHardware` | `ITF_CM_MotorDol_Hardware` | CM_MotorDol | Gets the interface to the hardware |
-| `p_itfStatistics` | `ITF_CM_Motor_Base_Statistics` | CM_MotorDol | Gets the interface to the Statistics |
+| `p_itfAlarms` | `` | CM_MotorDol | Gets the interface to the alarms |
+| `p_itfConfig` | `` | CM_MotorDol | Gets the interface to the configuration |
+| `p_itfHardware` | `` | CM_MotorDol | Gets the interface to the hardware |
+| `p_itfStatistics` | `` | CM_MotorDol | Gets the interface to the Statistics |
 | `p_bStaReady` | `BOOL` | CM_Motor_Base | Get a BOOLEAN indicating whether the motor is ready or not |
 | `p_bStaRunningFwd` | `BOOL` | CM_Motor_Base | Get a BOOLEAN indicating whether the motor is moving forward or not |
 | `p_bStaRunningRev` | `BOOL` | CM_Motor_Base | Get a BOOLEAN indicating whether the motor is moving in reverse or not |
 | `p_bStaStandstill` | `BOOL` | CM_Motor_Base | Get a BOOLEAN indicating whether the motor is in standstill or not |
 | `p_bAlwManualCtrl` | `bool` | FB_CM_Base | Get 'Allow Manual Control'  status |
 | `p_bStaEnable` | `BOOL` | FB_CM_Base | Get 'Enabled'  status |
-| `p_eAlarmState` | `E_Alarm_Severity` | FB_CM_Base | Highest active alarm state |
-| `p_itfAlarmCollector` | `ITF_AlarmCollector` | FB_CM_Base | Status of the Alarm Collector |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_eAlarmState` | `` | FB_CM_Base | Highest active alarm state |
+| `p_itfAlarmCollector` | `` | FB_CM_Base | Status of the Alarm Collector |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>
@@ -115,7 +115,7 @@ Returns TRUE if HMI is added.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfHmi` | `ITF_Hmi_Base` | INPUT | Hmi interface |
+| `i_itfHmi` | `` | INPUT | Hmi interface |
 #### Returns
 **ITF_Hmi_Base**
 </details>

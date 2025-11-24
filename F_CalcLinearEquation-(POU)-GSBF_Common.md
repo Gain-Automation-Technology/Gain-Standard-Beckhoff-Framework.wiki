@@ -46,7 +46,7 @@ classDiagram
 ## Outputs
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| `q_stx` | `ST_ComplexValue` |  |
+| `q_stx` | `` |  |
 
 
 

@@ -56,11 +56,11 @@ classDiagram
 ## Properties
 | Name | Type | DataType | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_ItfFbOff` | `ITF_DigitalInput` | FB_CM_Valve_Hardware | Get/Set hardware interface |
-| `p_ItfFbOn` | `ITF_DigitalInput` | FB_CM_Valve_Hardware | Get/Set hardware interface |
-| `p_itfVvOff` | `ITF_DigitalOutput` | FB_CM_Valve_Hardware | Get/Set hardware interface |
-| `p_itfVvOn` | `ITF_DigitalOutput` | FB_CM_Valve_Hardware | Get/Set hardware interface |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_ItfFbOff` | `` | FB_CM_Valve_Hardware | Get/Set hardware interface |
+| `p_ItfFbOn` | `` | FB_CM_Valve_Hardware | Get/Set hardware interface |
+| `p_itfVvOff` | `` | FB_CM_Valve_Hardware | Get/Set hardware interface |
+| `p_itfVvOn` | `` | FB_CM_Valve_Hardware | Get/Set hardware interface |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>

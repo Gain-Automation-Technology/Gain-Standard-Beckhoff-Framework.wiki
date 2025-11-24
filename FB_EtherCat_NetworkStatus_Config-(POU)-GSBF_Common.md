@@ -46,6 +46,6 @@ classDiagram
 ## Properties
 | Name | Type | DataType | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_aitfCfgAlmECatSlaveDiag` | `ARRAY[0..3] OF ITF_AlarmHandler_Config` | FB_EtherCat_NetworkStatus_Config |  |
-| `p_itfCfgAlmECatMaster` | `ITF_AlarmHandler_Config` | FB_EtherCat_NetworkStatus_Config |  |
+| `p_aitfCfgAlmECatSlaveDiag` | `` | FB_EtherCat_NetworkStatus_Config |  |
+| `p_itfCfgAlmECatMaster` | `` | FB_EtherCat_NetworkStatus_Config |  |
 

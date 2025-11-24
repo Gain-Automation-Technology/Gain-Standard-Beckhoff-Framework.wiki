@@ -42,20 +42,20 @@ classDiagram
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | `i_bReqEnable` | `BOOL` | Enable modules and alarms |
-| `i_itfConfig` | `ITF_EtherCat_NetworkStatus_Config` |  |
-| `i_itfAlarmCollector` | `ITF_AlarmCollector_Connector` |  |
+| `i_itfConfig` | `` |  |
+| `i_itfAlarmCollector` | `` |  |
 
 
 ## Outputs
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | `q_bStaNetworkOk` | `BOOL` | Network is Ok |
-| `q_sEcMasterNetId` | `T_AmsNetId` | AMS NetId |
+| `q_sEcMasterNetId` | `` | AMS NetId |
 
 
 ## InOuts
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| `iq_astExcludedSlaveAddresses` | `ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_ExcludeSlaveAlarm` |  |
+| `iq_astExcludedSlaveAddresses` | `` |  |
 
 

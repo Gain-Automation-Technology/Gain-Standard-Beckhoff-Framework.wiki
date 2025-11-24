@@ -54,7 +54,7 @@ classDiagram
 | Name | Type | DataType | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_bCfgInvert` | `Bool` | FB_DigitalOutput_Config | Get/Set configuration |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>

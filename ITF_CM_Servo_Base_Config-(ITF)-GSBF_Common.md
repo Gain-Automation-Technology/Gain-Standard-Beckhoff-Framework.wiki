@@ -59,12 +59,12 @@ PROPERTY p_bEnableManualReverse : BOOL
 </details>
 
 <details>
-<summary><strong>p_itfAlmNotReady</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
+<summary><strong>p_itfAlmNotReady</strong></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfAlmNotReady : ITF_AlarmHandler_Config
+PROPERTY p_itfAlmNotReady
 ```
 
 **Access:** Read/Write

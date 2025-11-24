@@ -50,7 +50,7 @@ classDiagram
 | ---- | ---- | ----------- |
 | `i_bReqEnable` | `BOOL` | Enable modules and alarms |
 | `i_bSimulateEcatMasterState_Ok` | `BOOL` |  |
-| `i_itfAlarmCollector` | `ITF_AlarmCollector_Connector` |  |
+| `i_itfAlarmCollector` | `` |  |
 
 
 ## Outputs
@@ -63,8 +63,8 @@ classDiagram
 ## Properties
 | Name | Type | DataType | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfConfig` | `ITF_EtherCat_NetworkStatus_Config` | FB_EtherCat_NetworkStatus | Gets the interface to the configuration |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_itfConfig` | `` | FB_EtherCat_NetworkStatus | Gets the interface to the configuration |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>

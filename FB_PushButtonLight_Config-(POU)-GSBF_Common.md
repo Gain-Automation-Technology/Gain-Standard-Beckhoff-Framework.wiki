@@ -54,9 +54,9 @@ classDiagram
 ## Properties
 | Name | Type | DataType | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfLight` | `ITF_Light_Config` | FB_PushButtonLight_Config | Get/Set configuration |
-| `p_itfPushButton` | `ITF_DigitalInput_Config` | FB_PushButtonLight_Config | Get/Set configuration |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_itfLight` | `` | FB_PushButtonLight_Config | Get/Set configuration |
+| `p_itfPushButton` | `` | FB_PushButtonLight_Config | Get/Set configuration |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>

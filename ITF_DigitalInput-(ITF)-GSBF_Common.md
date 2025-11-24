@@ -135,12 +135,12 @@ PROPERTY p_bStaValueRawOsr : BOOL
 </details>
 
 <details>
-<summary><strong>p_itfConfig</strong> : <a href="ITF_DigitalInput_Config-%28ITF%29-GSBF_Common">ITF_DigitalInput_Config</a></summary>
+<summary><strong>p_itfConfig</strong></summary>
 
 Gets the interface to the configuration
 
 ```st
-PROPERTY p_itfConfig : ITF_DigitalInput_Config
+PROPERTY p_itfConfig
 ```
 
 **Access:** Read

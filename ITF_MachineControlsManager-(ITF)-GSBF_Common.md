@@ -78,10 +78,10 @@ PROPERTY p_bReqStop : BOOL
 </details>
 
 <details>
-<summary><strong>p_eActMode</strong> : <a href="E_PackML_Mode-%28DUT%29-GSBF_Common">E_PackML_Mode</a></summary>
+<summary><strong>p_eActMode</strong></summary>
 
 ```st
-PROPERTY p_eActMode : E_PackML_Mode
+PROPERTY p_eActMode
 ```
 
 **Access:** Read
@@ -89,10 +89,10 @@ PROPERTY p_eActMode : E_PackML_Mode
 </details>
 
 <details>
-<summary><strong>p_eActState</strong> : <a href="E_PackML_State-%28DUT%29-GSBF_Common">E_PackML_State</a></summary>
+<summary><strong>p_eActState</strong></summary>
 
 ```st
-PROPERTY p_eActState : E_PackML_State
+PROPERTY p_eActState
 ```
 
 **Access:** Read
@@ -100,10 +100,10 @@ PROPERTY p_eActState : E_PackML_State
 </details>
 
 <details>
-<summary><strong>p_eReqMode</strong> : <a href="E_PackML_Mode-%28DUT%29-GSBF_Common">E_PackML_Mode</a></summary>
+<summary><strong>p_eReqMode</strong></summary>
 
 ```st
-PROPERTY p_eReqMode : E_PackML_Mode
+PROPERTY p_eReqMode
 ```
 
 **Access:** Write
@@ -111,12 +111,12 @@ PROPERTY p_eReqMode : E_PackML_Mode
 </details>
 
 <details>
-<summary><strong>p_itfConfig</strong> : <a href="ITF_MachineControlsManager_Config-%28ITF%29-GSBF_Common">ITF_MachineControlsManager_Config</a></summary>
+<summary><strong>p_itfConfig</strong></summary>
 
 Gets the interface to the configuration
 
 ```st
-PROPERTY p_itfConfig : ITF_MachineControlsManager_Config
+PROPERTY p_itfConfig
 ```
 
 **Access:** Read

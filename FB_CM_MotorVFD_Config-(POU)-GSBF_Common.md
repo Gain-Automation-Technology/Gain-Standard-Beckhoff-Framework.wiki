@@ -70,23 +70,23 @@ classDiagram
 | Name | Type | DataType | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_bCfgEnableActSpeedFeedBack` | `BOOL` | FB_CM_MotorVFD_Config | Get/Set configuration |
-| `p_itfActCurrent` | `ITF_AnalogInput_Config` | FB_CM_MotorVFD_Config | Get/Set configuration |
-| `p_itfActSpeed` | `ITF_AnalogInput_Config` | FB_CM_MotorVFD_Config | Get/Set configuration |
-| `p_itfAlmDriveOverload` | `ITF_AlarmHandler_Config` | FB_CM_MotorVFD_Config | Get/Set configuration |
-| `p_itfAlmThermal` | `ITF_AlarmHandler_Config` | FB_CM_MotorVFD_Config | Get/Set configuration |
-| `p_itfDirection` | `itf_DigitalOutput_Config` | FB_CM_MotorVFD_Config | Get/Set configuration |
-| `p_itfDriveOverload` | `ITF_DigitalInput_Config` | FB_CM_MotorVFD_Config | Get/Set configuration |
-| `p_itfReset` | `ITF_DigitalOutput_Config` | FB_CM_MotorVFD_Config | Get/Set configuration |
-| `p_itfRun` | `itf_DigitalOutput_Config` | FB_CM_MotorVFD_Config | Get/Set configuration |
-| `p_itfSetSpeed` | `ITF_AnalogOutput_config` | FB_CM_MotorVFD_Config | Get/Set configuration |
-| `p_itfStart` | `itf_DigitalOutput_Config` | FB_CM_MotorVFD_Config | Get/Set configuration |
-| `p_itfThThermOk` | `itf_DigitalInput_Config` | FB_CM_MotorVFD_Config | Get/Set configuration |
+| `p_itfActCurrent` | `` | FB_CM_MotorVFD_Config | Get/Set configuration |
+| `p_itfActSpeed` | `` | FB_CM_MotorVFD_Config | Get/Set configuration |
+| `p_itfAlmDriveOverload` | `` | FB_CM_MotorVFD_Config | Get/Set configuration |
+| `p_itfAlmThermal` | `` | FB_CM_MotorVFD_Config | Get/Set configuration |
+| `p_itfDirection` | `` | FB_CM_MotorVFD_Config | Get/Set configuration |
+| `p_itfDriveOverload` | `` | FB_CM_MotorVFD_Config | Get/Set configuration |
+| `p_itfReset` | `` | FB_CM_MotorVFD_Config | Get/Set configuration |
+| `p_itfRun` | `` | FB_CM_MotorVFD_Config | Get/Set configuration |
+| `p_itfSetSpeed` | `` | FB_CM_MotorVFD_Config | Get/Set configuration |
+| `p_itfStart` | `` | FB_CM_MotorVFD_Config | Get/Set configuration |
+| `p_itfThThermOk` | `` | FB_CM_MotorVFD_Config | Get/Set configuration |
 | `p_bCfgEnableReverse` | `BOOL` | FB_CM_Motor_Base_Config | Get/Set configuration |
 | `p_tmCfgOutputStartDelay` | `TIME` | FB_CM_Motor_Base_Config | Get/Set configuration |
 | `p_tmCfgReversingDelay` | `TIME` | FB_CM_Motor_Base_Config | Get/Set configuration |
 | `p_tmCfgStartDelay` | `TIME` | FB_CM_Motor_Base_Config | Get/Set configuration |
-| `p_stCfgEventEntry` | `TcEventEntry` | FB_CM_Base_Config | Optional. Event entry |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_stCfgEventEntry` | `` | FB_CM_Base_Config | Optional. Event entry |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>

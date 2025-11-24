@@ -55,10 +55,10 @@ classDiagram
 ## Properties
 | Name | Type | DataType | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfAlmFeedbackFwd` | `ITF_AlarmHandler` | FB_CM_MotorDol_Alarms | Get/Set alarm interface |
-| `p_itfAlmFeedbackRev` | `ITF_AlarmHandler` | FB_CM_MotorDol_Alarms | Get/Set alarm interface |
-| `p_itfAlmThermal` | `ITF_AlarmHandler` | FB_CM_MotorDol_Alarms | Get/Set alarm interface |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_itfAlmFeedbackFwd` | `` | FB_CM_MotorDol_Alarms | Get/Set alarm interface |
+| `p_itfAlmFeedbackRev` | `` | FB_CM_MotorDol_Alarms | Get/Set alarm interface |
+| `p_itfAlmThermal` | `` | FB_CM_MotorDol_Alarms | Get/Set alarm interface |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>

@@ -41,7 +41,7 @@ classDiagram
 ## Inputs
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| `i_eCfgMoveAbs` | `E_HMI_CM_SERVO_MoveAbsMode_Direction` | Used move function to move to a requested position |
+| `i_eCfgMoveAbs` | `` | Used move function to move to a requested position |
 
 
 

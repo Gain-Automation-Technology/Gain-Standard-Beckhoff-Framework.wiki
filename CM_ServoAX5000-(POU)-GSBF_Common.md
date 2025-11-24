@@ -133,20 +133,20 @@ classDiagram
 | ---- | ---- | ---------- | ----------- |
 | `p_bStaBrakeUnlocked` | `BOOL` | CM_ServoAX5000 | Get the status of the brake. TRUE = unlocked, FALSE = locked. |
 | `p_fStaActTorque` | `LREAL` | CM_ServoAX5000 | Get fActualTorque |
-| `p_itfAlarms` | `ITF_CM_ServoAX5000_Alarms` | CM_ServoAX5000 | Gets the interface to the alarms |
-| `p_itfConfig` | `ITF_CM_ServoAX5000_Config` | CM_ServoAX5000 | Gets the interface to the configuration |
-| `p_itfHardware` | `ITF_CM_ServoAX5000_Hardware` | CM_ServoAX5000 | Gets the interface to the hardware |
-| `p_itfStaReferenceSensor` | `ITF_DigitalInput` | CM_ServoAX5000 | Get the interface of the reference sensor. |
-| `p_itfStatistics` | `ITF_CM_Base_Statistics` | CM_ServoAX5000 | Gets the interface to the Statistics |
+| `p_itfAlarms` | `` | CM_ServoAX5000 | Gets the interface to the alarms |
+| `p_itfConfig` | `` | CM_ServoAX5000 | Gets the interface to the configuration |
+| `p_itfHardware` | `` | CM_ServoAX5000 | Gets the interface to the hardware |
+| `p_itfStaReferenceSensor` | `` | CM_ServoAX5000 | Get the interface of the reference sensor. |
+| `p_itfStatistics` | `` | CM_ServoAX5000 | Gets the interface to the Statistics |
 | `p_nStaDriveErrorCode` | `UDINT` | CM_ServoAX5000 | Get s_nDriveError |
 | `p_anActiveCamTables` | `ARRAY [0..7] OF UINT` | CM_Servo_Base | // Active cam tables |
-| `p_astCamtableState` | `ARRAY[0..7] OF NCTOPLC_AXIS_REF_CAMCOUPLINGSTATE` | CM_Servo_Base | Couple state of each active cam table |
+| `p_astCamtableState` | `` | CM_Servo_Base | Couple state of each active cam table |
 | `p_bStaAxisPowerOn` | `BOOL` | CM_Servo_Base | Get the status of the Axis. TRUE = enabled, FALSE = disabled. |
 | `p_bStaInPos` | `BOOL` | CM_Servo_Base | Get the status of the position of the axis. TRUE = in position, FALSE = not in position. |
 | `p_bStaInPositionTolerance` | `BOOL` | CM_Servo_Base | Get the status of the position of the axis with tolerance. TRUE = in position, FALSE = not in position. |
 | `p_bStaInSynchronizedMotion` | `BOOL` | CM_Servo_Base | Get the status of servo is synchronised and moves synchronously |
 | `p_bStaReady` | `BOOL` | CM_Servo_Base | Get status servo is ready to move |
-| `p_eStaCoupleState` | `E_CM_Servo_CoupleState` | CM_Servo_Base | Get couple state |
+| `p_eStaCoupleState` | `` | CM_Servo_Base | Get couple state |
 | `p_fStaModuloSetPos` | `LREAL` | CM_Servo_Base | Get the commanded position modulo |
 | `p_fStaPosDiff` | `LREAL` | CM_Servo_Base | Get actual lag distance |
 | `p_fStaReqPosition` | `LREAL` | CM_Servo_Base | Requested position at the start of a command |
@@ -156,7 +156,7 @@ classDiagram
 | `p_fStaSetVelo` | `LREAL` | CM_Servo_Base | Get the commanded speed |
 | `p_nModuloSetTurns` | `DINT` | CM_Servo_Base | Get commanded turns modulo |
 | `p_anActiveCamTables` | `ARRAY [0..7] OF UINT` | CM_Encoder_Base | // Active cam tables |
-| `p_astCamtableState` | `ARRAY[0..7] OF NCTOPLC_AXIS_REF_CAMCOUPLINGSTATE` | CM_Encoder_Base | Couple state of each active cam table |
+| `p_astCamtableState` | `` | CM_Encoder_Base | Couple state of each active cam table |
 | `p_bStaHomed` | `BOOL` | CM_Encoder_Base | Get the status of the axis reference. TRUE = Axis is referenced, FALSE = Axis is not referenced. |
 | `p_bStaReady` | `BOOL` | CM_Encoder_Base | Get status servo is ready to move |
 | `p_fStaActAcc` | `LREAL` | CM_Encoder_Base | Get actual acceleration |
@@ -165,16 +165,16 @@ classDiagram
 | `p_fStaModuloActPos` | `LREAL` | CM_Encoder_Base | Get actual position modulo |
 | `p_nStaModuloActTurns` | `DINT` | CM_Encoder_Base | Get turns modulo |
 | `p_nStaNCErrorCode` | `UDINT` | CM_Encoder_Base | Get s_nNCError |
-| `p_pIQAxis` | `POINTER TO AXIS_REF` | CM_Encoder_Base |  |
-| `p_rstAxisParameterSet` | `REFERENCE TO ST_AxisParameterSet` | CM_Encoder_Base | Get reference of s_stParameterSet |
-| `p_rstAxisRef` | `REFERENCE TO AXIS_REF` | CM_Encoder_Base | Get reference of IQ_Axis |
-| `p_rstAxisStatus` | `REFERENCE TO ST_AxisStatus` | CM_Encoder_Base | Get reference of IQ_Axis.Status |
-| `p_stNcToPlc` | `NCTOPLC_AXIS_REF` | CM_Encoder_Base | Get values of NCTOPLC |
+| `p_pIQAxis` | `` | CM_Encoder_Base |  |
+| `p_rstAxisParameterSet` | `` | CM_Encoder_Base | Get reference of s_stParameterSet |
+| `p_rstAxisRef` | `` | CM_Encoder_Base | Get reference of IQ_Axis |
+| `p_rstAxisStatus` | `` | CM_Encoder_Base | Get reference of IQ_Axis.Status |
+| `p_stNcToPlc` | `` | CM_Encoder_Base | Get values of NCTOPLC |
 | `p_bAlwManualCtrl` | `bool` | FB_CM_Base | Get 'Allow Manual Control'  status |
 | `p_bStaEnable` | `BOOL` | FB_CM_Base | Get 'Enabled'  status |
-| `p_eAlarmState` | `E_Alarm_Severity` | FB_CM_Base | Highest active alarm state |
-| `p_itfAlarmCollector` | `ITF_AlarmCollector` | FB_CM_Base | Status of the Alarm Collector |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_eAlarmState` | `` | FB_CM_Base | Highest active alarm state |
+| `p_itfAlarmCollector` | `` | FB_CM_Base | Status of the Alarm Collector |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>
@@ -201,10 +201,10 @@ Returns TRUE if servo is referenced AND ready to move.
 |------|------|-----------|-------------|
 | `i_bCmdExecute` | `BOOL` | INPUT | Re-start sequencer, one cycle high |
 | `i_bForceReference` | `BOOL` | INPUT | Do allways a reference also when the axis is already referenced |
-| `i_eHomingMode` | `MC_HomingMode` | INPUT | Determines how the calibration is performed. |
-| `i_eBufferMode` | `MC_BufferMode` | INPUT | Buffer Mode, currently not implemented |
+| `i_eHomingMode` | `` | INPUT | Determines how the calibration is performed. |
+| `i_eBufferMode` | `` | INPUT | Buffer Mode, currently not implemented |
 | `i_fPosition` | `LREAL` | INPUT | New position |
-| `i_stOptions` | `ST_HomingOptions` | INPUT | Data structure containing additional, rarely used parameters. The input can normally remain open. |
+| `i_stOptions` | `` | INPUT | Data structure containing additional, rarely used parameters. The input can normally remain open. |
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 </details>
 <details>
@@ -251,7 +251,7 @@ Returns TRUE if coupling was succesful
 | `i_fJerk` | `LREAL` | INPUT | New Jerk |
 | `i_fSlaveScale` | `LREAL` | INPUT | Scale slave axis |
 | `i_fMasterScale` | `LREAL` | INPUT | Scale master axis |
-| `i_itfMaster` | `ITF_CM_Encoder_Base` | INPUT | Interface ITF_CM_Encoder |
+| `i_itfMaster` | `` | INPUT | Interface ITF_CM_Encoder |
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 #### Returns
 **BOOL**
@@ -271,7 +271,7 @@ Returns TRUE if coupling was succesful
 | `i_fDeceleration` | `LREAL` | INPUT | New deceleration |
 | `i_fJerk` | `LREAL` | INPUT | New Jerk |
 | `i_fGearRatio` | `LREAL` | INPUT | Gear ratio action GearInDyn |
-| `i_itfMaster` | `ITF_CM_Encoder_Base` | INPUT | Interface ITF_CM_Encoder |
+| `i_itfMaster` | `` | INPUT | Interface ITF_CM_Encoder |
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 #### Returns
 **BOOL**
@@ -309,10 +309,10 @@ Returns TRUE if coupling was succesful
 | `i_fGearRatio2` | `LREAL` | INPUT | Gearing ratio master 2 |
 | `i_fGearRatio3` | `LREAL` | INPUT | Gearing ratio master 3 |
 | `i_fGearRatio4` | `LREAL` | INPUT | Gearing ratio master 4 |
-| `i_itfMaster1` | `ITF_CM_Encoder_Base` | INPUT | Interface ITF_CM_Encoder 1 |
-| `i_itfMaster2` | `ITF_CM_Encoder_Base` | INPUT | Interface ITF_CM_Encoder 2 |
-| `i_itfMaster3` | `ITF_CM_Encoder_Base` | INPUT | Interface ITF_CM_Encoder 3 |
-| `i_itfMaster4` | `ITF_CM_Encoder_Base` | INPUT | Interface ITF_CM_Encoder 4 |
+| `i_itfMaster1` | `` | INPUT | Interface ITF_CM_Encoder 1 |
+| `i_itfMaster2` | `` | INPUT | Interface ITF_CM_Encoder 2 |
+| `i_itfMaster3` | `` | INPUT | Interface ITF_CM_Encoder 3 |
+| `i_itfMaster4` | `` | INPUT | Interface ITF_CM_Encoder 4 |
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 #### Returns
 **BOOL**
@@ -345,7 +345,7 @@ Returns TRUE if axis is stopped.
 | `i_bCmdExecute` | `BOOL` | INPUT | Re-start sequencer, one cycle high |
 | `i_fDeceleration` | `LREAL` | INPUT | New deceleration |
 | `i_fJerk` | `LREAL` | INPUT | New Jerk |
-| `i_eBufferMode` | `MC_BufferMode` | INPUT | Buffer Mode |
+| `i_eBufferMode` | `` | INPUT | Buffer Mode |
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 #### Returns
 **BOOL**
@@ -369,7 +369,7 @@ JogForward has priority.
 | `i_fJerk` | `LREAL` | INPUT | New Jerk |
 | `i_fVelocity` | `LREAL` | INPUT | New velocity |
 | `i_fPosition` | `LREAL` | INPUT | New end position |
-| `i_eMode` | `E_JogMode` | INPUT | Jog mode |
+| `i_eMode` | `` | INPUT | Jog mode |
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 #### Returns
 **BOOL**
@@ -390,7 +390,7 @@ Returns TRUE when movement is started
 | `i_fJerk` | `LREAL` | INPUT | New Jerk |
 | `i_fSpeed` | `LREAL` | INPUT | New Speed |
 | `i_fPosition` | `LREAL` | INPUT | New end position |
-| `i_eBufferMode` | `MC_BufferMode` | INPUT | Buffer Mode |
+| `i_eBufferMode` | `` | INPUT | Buffer Mode |
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 #### Returns
 **BOOL**
@@ -411,7 +411,7 @@ Returns TRUE when movement is started
 | `i_fJerk` | `LREAL` | INPUT | New Jerk |
 | `i_fSpeed` | `LREAL` | INPUT | New Speed |
 | `i_fPosition` | `LREAL` | INPUT | New end position |
-| `i_eBufferMode` | `MC_BufferMode` | INPUT | Buffer Mode |
+| `i_eBufferMode` | `` | INPUT | Buffer Mode |
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 #### Returns
 **BOOL**
@@ -427,7 +427,7 @@ Returns TRUE if superimposed movement was succesfully completed.
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_bCmdExecute` | `BOOL` | INPUT | Re-start sequencer, one cycle high |
-| `i_eMode` | `E_SuperpositionMode` | INPUT | Super position mode |
+| `i_eMode` | `` | INPUT | Super position mode |
 | `i_fAcceleration` | `LREAL` | INPUT | Acceleration |
 | `i_fDeceleration` | `LREAL` | INPUT | Deceleration |
 | `i_fJerk` | `LREAL` | INPUT | Jerk |
@@ -435,7 +435,7 @@ Returns TRUE if superimposed movement was succesfully completed.
 | `i_fVelocityProcess` | `LREAL` | INPUT | Mean process speed in the axis (>0).If the basic velocity during superposition is constant, the set axis velocity can be specified |
 | `i_fDistance` | `LREAL` | INPUT | Relative distance to catch up, may be positive and negative |
 | `i_fLength` | `LREAL` | INPUT | Distance over which the superimposed movement is available. |
-| `i_eAbortOption` | `E_SuperpositionAbortOption` | INPUT |  |
+| `i_eAbortOption` | `` | INPUT |  |
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 #### Returns
 **BOOL**
@@ -455,8 +455,8 @@ Returns TRUE when the action is started.
 | `i_fDeceleration` | `LREAL` | INPUT | New deceleration |
 | `i_fJerk` | `LREAL` | INPUT | New Jerk |
 | `i_fSpeed` | `LREAL` | INPUT | New Speed |
-| `i_eDirection` | `MC_Direction` | INPUT | Direction |
-| `i_eBufferMode` | `MC_BufferMode` | INPUT | Buffer Mode |
+| `i_eDirection` | `` | INPUT | Direction |
+| `i_eBufferMode` | `` | INPUT | Buffer Mode |
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 #### Returns
 **BOOL**
@@ -507,7 +507,7 @@ Add AddOn (I_CM_ServoAddOn)
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfAddOn` | `ITF_CM_ServoAddOn` | INPUT | Interface I_CM_ServoAddOn |
+| `i_itfAddOn` | `` | INPUT | Interface I_CM_ServoAddOn |
 #### Returns
 **ITF_CM_ServoAddOn**
 </details>
@@ -655,7 +655,7 @@ Returns TRUE if HMI is added.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfHmi` | `ITF_Hmi_Base` | INPUT | Hmi interface |
+| `i_itfHmi` | `` | INPUT | Hmi interface |
 #### Returns
 **ITF_Hmi_Base**
 </details>

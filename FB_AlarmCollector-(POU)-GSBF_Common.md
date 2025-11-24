@@ -69,7 +69,7 @@ classDiagram
 | ---- | ---- | ----------- |
 | `i_bReqEnable` | `BOOL` | Enable (1 = enabled) |
 | `i_bReqReset` | `BOOL` | Reset message (1 = reset) |
-| `i_itfAlarmCollector_Parent` | `ITF_AlarmCollector` | Interface to parent alarm collector |
+| `i_itfAlarmCollector_Parent` | `` | Interface to parent alarm collector |
 
 
 ## Outputs
@@ -86,11 +86,11 @@ classDiagram
 | ---- | ---- | ---------- | ----------- |
 | `p_bStaDisabled` | `BOOL` | FB_AlarmCollector | If true, the alarmcollector is disabled. |
 | `p_bStaRaised` | `BOOL` | FB_AlarmCollector | An alarm is raised |
-| `p_eAlarmState` | `E_Alarm_Severity` | FB_AlarmCollector | Highest active alarm state |
+| `p_eAlarmState` | `` | FB_AlarmCollector | Highest active alarm state |
 | `p_nStaNrOfAlarmHandlers` | `UINT` | FB_AlarmCollector | Actual number of assigned alarm handlers to the list of alarm handlers |
-| `p_raitfAlarmHandlers` | `REFERENCE TO ARRAY[1..Param_Alarms.c_nMaxHandlersPerCollector] OF ITF_AlarmHandler` | FB_AlarmCollector | Reference to list of interfaces of alarm handlers |
-| `p_stCfgEventEntry` | `TcEventEntry` | FB_AlarmCollector | Optional. Event entry |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_raitfAlarmHandlers` | `` | FB_AlarmCollector | Reference to list of interfaces of alarm handlers |
+| `p_stCfgEventEntry` | `` | FB_AlarmCollector | Optional. Event entry |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>
@@ -101,7 +101,7 @@ Method to assign a child alarm collector to the list of child alarm collectors a
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfAlarmCollector` | `ITF_AlarmCollector` | INPUT |  |
+| `i_itfAlarmCollector` | `` | INPUT |  |
 #### Returns
 **BOOL**
 </details>
@@ -113,7 +113,7 @@ Method to assign an alarm handler to the list of alarm handlers at the alarm col
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfAlarmHandler` | `ITF_AlarmHandler` | INPUT |  |
+| `i_itfAlarmHandler` | `` | INPUT |  |
 #### Returns
 **BOOL**
 </details>
@@ -130,9 +130,9 @@ Get all alarms with a higher or same severity level as i_eMinSeverity
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_eMinSeverity` | `E_Alarm_Severity` | INPUT | Minimum serverity level of alarm to add to list |
-| `i_eMaxSeverity` | `E_Alarm_Severity` | INPUT | Minimum serverity level of alarm to add to list |
-| `q_aitfAlarms` | `ARRAY[1..Param_Alarms.c_nMaxNrOfListEntries] OF ITF_AlarmHandler` | OUTPUT | Result |
+| `i_eMinSeverity` | `` | INPUT | Minimum serverity level of alarm to add to list |
+| `i_eMaxSeverity` | `` | INPUT | Minimum serverity level of alarm to add to list |
+| `q_aitfAlarms` | `` | OUTPUT | Result |
 #### Returns
 **UINT**
 </details>

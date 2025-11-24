@@ -75,26 +75,26 @@ classDiagram
 | ---- | ---- | ---------- | ----------- |
 | `p_bEnableManualReference` | `BOOL` | FB_CM_ServoStepper_Config | Get/Set configuration |
 | `p_bReqPosAfterReference` | `BOOL` | FB_CM_ServoStepper_Config | Get/Set configuration |
-| `p_eSetReferencetype` | `E_CM_Servo_ReferenceSwitchType` | FB_CM_ServoStepper_Config | Get/Set configuration |
+| `p_eSetReferencetype` | `` | FB_CM_ServoStepper_Config | Get/Set configuration |
 | `p_fReqPosAfterReference` | `LREAL` | FB_CM_ServoStepper_Config | Get/Set configuration |
 | `p_fSetMaxRefDistance` | `LREAL` | FB_CM_ServoStepper_Config | Get/Set configuration |
-| `p_itfAlmNotRef` | `ITF_AlarmHandler_Config` | FB_CM_ServoStepper_Config | Get/Set configuration |
-| `p_itfAlmRefRunning` | `ITF_AlarmHandler_Config` | FB_CM_ServoStepper_Config | Get/Set configuration |
-| `p_itfAlmRefToLong` | `ITF_AlarmHandler_Config` | FB_CM_ServoStepper_Config | Get/Set configuration |
-| `p_itfAlmServoDrive` | `ITF_AlarmHandler_Config` | FB_CM_ServoStepper_Config | Get/Set configuration |
-| `p_itfDtReference` | `itf_DigitalInput_Config` | FB_CM_ServoStepper_Config | Get/Set configuration |
+| `p_itfAlmNotRef` | `` | FB_CM_ServoStepper_Config | Get/Set configuration |
+| `p_itfAlmRefRunning` | `` | FB_CM_ServoStepper_Config | Get/Set configuration |
+| `p_itfAlmRefToLong` | `` | FB_CM_ServoStepper_Config | Get/Set configuration |
+| `p_itfAlmServoDrive` | `` | FB_CM_ServoStepper_Config | Get/Set configuration |
+| `p_itfDtReference` | `` | FB_CM_ServoStepper_Config | Get/Set configuration |
 | `p_tmReferenceTimeOut` | `TIME` | FB_CM_ServoStepper_Config | Get/Set configuration |
 | `p_bEnableManualForward` | `BOOL` | FB_CM_Servo_Base_Config | Get/Set configuration |
 | `p_bEnableManualReverse` | `BOOL` | FB_CM_Servo_Base_Config | Get/Set configuration |
-| `p_itfAlmNotReady` | `ITF_AlarmHandler_Config` | FB_CM_Servo_Base_Config | Get/Set configuration |
+| `p_itfAlmNotReady` | `` | FB_CM_Servo_Base_Config | Get/Set configuration |
 | `p_bEnableCalibration` | `BOOL` | FB_CM_Encoder_Base_Config | Get/Set configuration |
-| `p_eAxisType` | `E_CM_Encoder_AxisType` | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| `p_eAxisType` | `` | FB_CM_Encoder_Base_Config | Get/Set configuration |
 | `p_fSetReferencePos` | `LREAL` | FB_CM_Encoder_Base_Config | Get/Set configuration |
-| `p_itfAlmAxis` | `ITF_AlarmHandler_Config` | FB_CM_Encoder_Base_Config | Get/Set configuration |
-| `p_itfAlmServoCommand` | `ITF_AlarmHandler_Config` | FB_CM_Encoder_Base_Config | Get/Set configuration |
-| `p_itfAlmWriteEncoderOffset` | `ITF_AlarmHandler_Config` | FB_CM_Encoder_Base_Config | Get/Set configuration |
-| `p_stCfgEventEntry` | `TcEventEntry` | FB_CM_Base_Config | Optional. Event entry |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_itfAlmAxis` | `` | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| `p_itfAlmServoCommand` | `` | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| `p_itfAlmWriteEncoderOffset` | `` | FB_CM_Encoder_Base_Config | Get/Set configuration |
+| `p_stCfgEventEntry` | `` | FB_CM_Base_Config | Optional. Event entry |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>

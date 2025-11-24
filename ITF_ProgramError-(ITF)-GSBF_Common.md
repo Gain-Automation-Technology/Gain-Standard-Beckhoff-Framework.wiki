@@ -45,12 +45,12 @@ PROPERTY p_bStaError : BOOL
 </details>
 
 <details>
-<summary><strong>p_stLastErrorData</strong> : <a href="ST_ProgramError-%28DUT%29-GSBF_Common">ST_ProgramError</a></summary>
+<summary><strong>p_stLastErrorData</strong></summary>
 
 Data of the last program error
 
 ```st
-PROPERTY p_stLastErrorData : ST_ProgramError
+PROPERTY p_stLastErrorData
 ```
 
 **Access:** Read

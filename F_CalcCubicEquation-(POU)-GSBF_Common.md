@@ -52,9 +52,9 @@ classDiagram
 ## Outputs
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| `q_stx` | `ST_ComplexValue` |  |
-| `q_stx2` | `ST_ComplexValue` |  |
-| `q_stx3` | `ST_ComplexValue` |  |
+| `q_stx` | `` |  |
+| `q_stx2` | `` |  |
+| `q_stx3` | `` |  |
 
 
 

@@ -33,12 +33,12 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_itfAlmAxis</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GSBF_Common">ITF_AlarmHandler</a></summary>
+<summary><strong>p_itfAlmAxis</strong></summary>
 
 Get/Set alarm interface
 
 ```st
-PROPERTY p_itfAlmAxis : ITF_AlarmHandler
+PROPERTY p_itfAlmAxis
 ```
 
 **Access:** Read
@@ -46,12 +46,12 @@ PROPERTY p_itfAlmAxis : ITF_AlarmHandler
 </details>
 
 <details>
-<summary><strong>p_itfAlmServoCommand</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GSBF_Common">ITF_AlarmHandler</a></summary>
+<summary><strong>p_itfAlmServoCommand</strong></summary>
 
 Get/Set alarm interface
 
 ```st
-PROPERTY p_itfAlmServoCommand : ITF_AlarmHandler
+PROPERTY p_itfAlmServoCommand
 ```
 
 **Access:** Read
@@ -59,12 +59,12 @@ PROPERTY p_itfAlmServoCommand : ITF_AlarmHandler
 </details>
 
 <details>
-<summary><strong>p_itfAlmWriteEncoderOffset</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GSBF_Common">ITF_AlarmHandler</a></summary>
+<summary><strong>p_itfAlmWriteEncoderOffset</strong></summary>
 
 Get/Set alarm interface
 
 ```st
-PROPERTY p_itfAlmWriteEncoderOffset : ITF_AlarmHandler
+PROPERTY p_itfAlmWriteEncoderOffset
 ```
 
 **Access:** Read

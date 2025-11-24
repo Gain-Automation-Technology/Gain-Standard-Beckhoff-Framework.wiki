@@ -59,14 +59,14 @@ classDiagram
 ## Properties
 | Name | Type | DataType | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfDoHorn` | `ITF_DigitalOutput_Config` | FB_StackLight_Config | Get/Set configuration |
-| `p_itfDoStackLight_Blue` | `ITF_DigitalOutput_Config` | FB_StackLight_Config | Get/Set configuration |
-| `p_itfDoStackLight_Green` | `ITF_DigitalOutput_Config` | FB_StackLight_Config | Get/Set configuration |
-| `p_itfDoStackLight_Orange` | `ITF_DigitalOutput_Config` | FB_StackLight_Config | Get/Set configuration |
-| `p_itfDoStackLight_Red` | `ITF_DigitalOutput_Config` | FB_StackLight_Config | Get/Set configuration |
-| `p_itfDoStackLight_White` | `ITF_DigitalOutput_Config` | FB_StackLight_Config | Get/Set configuration |
+| `p_itfDoHorn` | `` | FB_StackLight_Config | Get/Set configuration |
+| `p_itfDoStackLight_Blue` | `` | FB_StackLight_Config | Get/Set configuration |
+| `p_itfDoStackLight_Green` | `` | FB_StackLight_Config | Get/Set configuration |
+| `p_itfDoStackLight_Orange` | `` | FB_StackLight_Config | Get/Set configuration |
+| `p_itfDoStackLight_Red` | `` | FB_StackLight_Config | Get/Set configuration |
+| `p_itfDoStackLight_White` | `` | FB_StackLight_Config | Get/Set configuration |
 | `p_tmStackLight_FlashTime` | `TIME` | FB_StackLight_Config | Get/Set configuration |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>

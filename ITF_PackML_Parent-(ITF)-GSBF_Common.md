@@ -62,10 +62,10 @@ PROPERTY p_bStaEnabled : BOOL
 </details>
 
 <details>
-<summary><strong>p_itfStatusManager</strong> : <a href="ITF_PackML_StatusManager-%28ITF%29-GSBF_Common">ITF_PackML_StatusManager</a></summary>
+<summary><strong>p_itfStatusManager</strong></summary>
 
 ```st
-PROPERTY p_itfStatusManager : ITF_PackML_StatusManager
+PROPERTY p_itfStatusManager
 ```
 
 **Access:** Read

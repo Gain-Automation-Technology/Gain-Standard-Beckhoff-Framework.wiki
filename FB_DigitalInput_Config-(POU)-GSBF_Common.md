@@ -58,7 +58,7 @@ classDiagram
 | `p_bCfgInvert` | `Bool` | FB_DigitalInput_Config | Get/Set configuration |
 | `p_tmOffDelay` | `TIME` | FB_DigitalInput_Config | Get/Set configuration |
 | `p_tmOnDelay` | `TIME` | FB_DigitalInput_Config | Get/Set configuration |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>

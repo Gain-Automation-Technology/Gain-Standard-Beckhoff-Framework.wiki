@@ -16,6 +16,3 @@
 ### Function Blocks
 - [CM_Encoder](CM_Encoder-(POU)-GSBF_Common)
 
-## Related Data Types
-
-- [E_Alarm_Severity](E_Alarm_Severity-(DUT)-GSBF_Common)

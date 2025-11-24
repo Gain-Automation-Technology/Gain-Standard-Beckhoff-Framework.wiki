@@ -42,10 +42,10 @@ Main method implementation
 ## Properties
 
 <details>
-<summary><strong>p_itfAxis</strong> : <a href="ITF_CM_Encoder_Base-%28ITF%29-GSBF_Common">ITF_CM_Encoder_Base</a></summary>
+<summary><strong>p_itfAxis</strong></summary>
 
 ```st
-PROPERTY p_itfAxis : ITF_CM_Encoder_Base
+PROPERTY p_itfAxis
 ```
 
 **Access:** Read/Write

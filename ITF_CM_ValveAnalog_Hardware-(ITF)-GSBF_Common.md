@@ -32,12 +32,12 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_itfActPosition</strong> : <a href="ITF_AnalogInput-%28ITF%29-GSBF_Common">ITF_AnalogInput</a></summary>
+<summary><strong>p_itfActPosition</strong></summary>
 
 Get/Set hardware interface
 
 ```st
-PROPERTY p_itfActPosition : ITF_AnalogInput
+PROPERTY p_itfActPosition
 ```
 
 **Access:** Read
@@ -45,12 +45,12 @@ PROPERTY p_itfActPosition : ITF_AnalogInput
 </details>
 
 <details>
-<summary><strong>p_itfReqPosition</strong> : <a href="ITF_AnalogOutput-%28ITF%29-GSBF_Common">ITF_AnalogOutput</a></summary>
+<summary><strong>p_itfReqPosition</strong></summary>
 
 Get/Set hardware interface
 
 ```st
-PROPERTY p_itfReqPosition : ITF_AnalogOutput
+PROPERTY p_itfReqPosition
 ```
 
 **Access:** Read

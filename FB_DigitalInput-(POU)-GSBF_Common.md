@@ -71,8 +71,8 @@ classDiagram
 | `p_bStaValueRaw` | `BOOL` | FB_DigitalInput | Unfiltered value input (can be inverted) |
 | `p_bStaValueRawOsf` | `BOOL` | FB_DigitalInput | Unfiltered value input (can be inverted) one shot falling edge raw value input |
 | `p_bStaValueRawOsr` | `BOOL` | FB_DigitalInput | Unfiltered value input (can be inverted) one shot rising edge raw value input |
-| `p_itfConfig` | `ITF_DigitalInput_Config` | FB_DigitalInput | Gets the interface to the configuration |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_itfConfig` | `` | FB_DigitalInput | Gets the interface to the configuration |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>

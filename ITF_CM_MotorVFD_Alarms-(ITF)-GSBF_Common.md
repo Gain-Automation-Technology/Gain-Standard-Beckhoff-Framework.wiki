@@ -32,12 +32,12 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_itfAlmDriveOverload</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GSBF_Common">ITF_AlarmHandler</a></summary>
+<summary><strong>p_itfAlmDriveOverload</strong></summary>
 
 Get/Set alarm interface
 
 ```st
-PROPERTY p_itfAlmDriveOverload : ITF_AlarmHandler
+PROPERTY p_itfAlmDriveOverload
 ```
 
 **Access:** Read
@@ -45,12 +45,12 @@ PROPERTY p_itfAlmDriveOverload : ITF_AlarmHandler
 </details>
 
 <details>
-<summary><strong>p_itfAlmThermal</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GSBF_Common">ITF_AlarmHandler</a></summary>
+<summary><strong>p_itfAlmThermal</strong></summary>
 
 Get/Set alarm interface
 
 ```st
-PROPERTY p_itfAlmThermal : ITF_AlarmHandler
+PROPERTY p_itfAlmThermal
 ```
 
 **Access:** Read

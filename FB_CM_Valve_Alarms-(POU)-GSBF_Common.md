@@ -55,10 +55,10 @@ classDiagram
 ## Properties
 | Name | Type | DataType | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfAlmFeedbackBothOn` | `ITF_AlarmHandler` | FB_CM_Valve_Alarms | Get Alarm |
-| `p_itfAlmFeedbackOff` | `ITF_AlarmHandler` | FB_CM_Valve_Alarms | Get Alarm |
-| `p_itfAlmFeedbackOn` | `ITF_AlarmHandler` | FB_CM_Valve_Alarms | Get Alarm |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_itfAlmFeedbackBothOn` | `` | FB_CM_Valve_Alarms | Get Alarm |
+| `p_itfAlmFeedbackOff` | `` | FB_CM_Valve_Alarms | Get Alarm |
+| `p_itfAlmFeedbackOn` | `` | FB_CM_Valve_Alarms | Get Alarm |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>

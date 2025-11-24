@@ -62,7 +62,7 @@ classDiagram
 | `p_fInMin` | `LReal` | FB_Analog_Config | Get/Set configuration |
 | `p_fOutMax` | `LReal` | FB_Analog_Config | Get/Set configuration |
 | `p_fOutMin` | `LReal` | FB_Analog_Config | Get/Set configuration |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>

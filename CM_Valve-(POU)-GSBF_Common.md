@@ -72,18 +72,18 @@ classDiagram
 ## Properties
 | Name | Type | DataType | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfAlarms` | `ITF_CM_Valve_Alarms` | CM_Valve | Gets the interface to the alarms |
-| `p_itfConfig` | `ITF_CM_Valve_Config` | CM_Valve | Gets the interface to the configuration |
-| `p_itfHardware` | `ITF_CM_Valve_Hardware` | CM_Valve | Gets the interface to the hardware |
-| `p_itfStatistics` | `ITF_CM_Valve_Statistics` | CM_Valve | Gets the interface to the Statistics |
+| `p_itfAlarms` | `` | CM_Valve | Gets the interface to the alarms |
+| `p_itfConfig` | `` | CM_Valve | Gets the interface to the configuration |
+| `p_itfHardware` | `` | CM_Valve | Gets the interface to the hardware |
+| `p_itfStatistics` | `` | CM_Valve | Gets the interface to the Statistics |
 | `p_bStaPosOff` | `BOOL` | CM_Valve_Base | Get the status of the valve when in OFF position. Returns TRUE when valve in OFF position, return FALSE when valve is not in OFF Position |
 | `p_bStaPosOn` | `BOOL` | CM_Valve_Base | Get the status of the valve when in ON position. Returns TRUE when valve in ON position, return FALSE when valve is not in ON Position |
 | `p_bStaPosReleased` | `BOOL` | CM_Valve_Base | Get the status of the valve when released. Returns TRUE when valve is released, return FALSE when valve is not released |
 | `p_bAlwManualCtrl` | `bool` | FB_CM_Base | Get 'Allow Manual Control'  status |
 | `p_bStaEnable` | `BOOL` | FB_CM_Base | Get 'Enabled'  status |
-| `p_eAlarmState` | `E_Alarm_Severity` | FB_CM_Base | Highest active alarm state |
-| `p_itfAlarmCollector` | `ITF_AlarmCollector` | FB_CM_Base | Status of the Alarm Collector |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_eAlarmState` | `` | FB_CM_Base | Highest active alarm state |
+| `p_itfAlarmCollector` | `` | FB_CM_Base | Status of the Alarm Collector |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>
@@ -113,7 +113,7 @@ Returns TRUE if HMI is added.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfHmi` | `ITF_Hmi_Base` | INPUT | Hmi interface |
+| `i_itfHmi` | `` | INPUT | Hmi interface |
 #### Returns
 **ITF_Hmi_Base**
 </details>

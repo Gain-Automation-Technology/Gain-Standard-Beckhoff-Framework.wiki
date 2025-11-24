@@ -63,18 +63,18 @@ classDiagram
 ## Properties
 | Name | Type | DataType | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfCfgAlmFeedbackBothOn` | `ITF_AlarmHandler_Config` | FB_CM_Valve_Config | Get/Set configuration |
-| `p_itfCfgAlmFeedbackOff` | `ITF_AlarmHandler_Config` | FB_CM_Valve_Config | Get/Set configuration |
-| `p_itfCfgAlmFeedbackOn` | `ITF_AlarmHandler_Config` | FB_CM_Valve_Config | Get/Set configuration |
-| `p_ItfFeedbackOff` | `ITF_DigitalInput_Config` | FB_CM_Valve_Config | Get/Set configuration |
-| `p_ItfFeedbackOn` | `ITF_DigitalInput_Config` | FB_CM_Valve_Config | Get/Set configuration |
-| `p_itfVvOff` | `ITF_DigitalOutput_Config` | FB_CM_Valve_Config | Get/Set configuration |
-| `p_itfVvOn` | `ITF_DigitalOutput_Config` | FB_CM_Valve_Config | Get/Set configuration |
+| `p_itfCfgAlmFeedbackBothOn` | `` | FB_CM_Valve_Config | Get/Set configuration |
+| `p_itfCfgAlmFeedbackOff` | `` | FB_CM_Valve_Config | Get/Set configuration |
+| `p_itfCfgAlmFeedbackOn` | `` | FB_CM_Valve_Config | Get/Set configuration |
+| `p_ItfFeedbackOff` | `` | FB_CM_Valve_Config | Get/Set configuration |
+| `p_ItfFeedbackOn` | `` | FB_CM_Valve_Config | Get/Set configuration |
+| `p_itfVvOff` | `` | FB_CM_Valve_Config | Get/Set configuration |
+| `p_itfVvOn` | `` | FB_CM_Valve_Config | Get/Set configuration |
 | `p_bCfgBiStable` | `BOOL` | FB_CM_Valve_Base_Config | Get/Set configuration |
-| `p_bCfgStateOnError` | `E_CM_Valve_Base_StateOnError_Type` | FB_CM_Valve_Base_Config | Get/Set configuration |
+| `p_bCfgStateOnError` | `` | FB_CM_Valve_Base_Config | Get/Set configuration |
 | `p_tmCfgBiStableDelay` | `TIME` | FB_CM_Valve_Base_Config | Get/Set configuration |
-| `p_stCfgEventEntry` | `TcEventEntry` | FB_CM_Base_Config | Optional. Event entry |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_stCfgEventEntry` | `` | FB_CM_Base_Config | Optional. Event entry |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>

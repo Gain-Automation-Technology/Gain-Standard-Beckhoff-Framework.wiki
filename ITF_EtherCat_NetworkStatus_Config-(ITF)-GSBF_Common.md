@@ -32,10 +32,10 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_aitfCfgAlmECatSlaveDiag</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ARRAY[0..3] OF ITF_AlarmHandler_Config</a></summary>
+<summary><strong>p_aitfCfgAlmECatSlaveDiag</strong></summary>
 
 ```st
-PROPERTY p_aitfCfgAlmECatSlaveDiag : ARRAY[0..3] OF ITF_AlarmHandler_Config
+PROPERTY p_aitfCfgAlmECatSlaveDiag
 ```
 
 **Access:** Read/Write
@@ -43,10 +43,10 @@ PROPERTY p_aitfCfgAlmECatSlaveDiag : ARRAY[0..3] OF ITF_AlarmHandler_Config
 </details>
 
 <details>
-<summary><strong>p_itfCfgAlmECatMaster</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
+<summary><strong>p_itfCfgAlmECatMaster</strong></summary>
 
 ```st
-PROPERTY p_itfCfgAlmECatMaster : ITF_AlarmHandler_Config
+PROPERTY p_itfCfgAlmECatMaster
 ```
 
 **Access:** Read/Write

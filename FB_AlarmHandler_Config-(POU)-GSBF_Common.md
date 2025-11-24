@@ -61,11 +61,11 @@ classDiagram
 | ---- | ---- | ---------- | ----------- |
 | `p_bCfgAutoReset` | `BOOL` | FB_AlarmHandler_Config | If true, the alarm will reset itself when CmdRaise is inactive. |
 | `p_bCfgEnable` | `BOOL` | FB_AlarmHandler_Config | If true, the alarm is enabled. |
-| `p_eCfgSeverity` | `E_Alarm_Severity` | FB_AlarmHandler_Config |  |
+| `p_eCfgSeverity` | `` | FB_AlarmHandler_Config |  |
 | `p_nCfgId` | `LINT` | FB_AlarmHandler_Config | Optional event Id |
-| `p_stCfgEventEntry` | `TcEventEntry` | FB_AlarmHandler_Config | Optional. Event entry |
+| `p_stCfgEventEntry` | `` | FB_AlarmHandler_Config | Optional. Event entry |
 | `p_tmCfgDelay` | `TIME` | FB_AlarmHandler_Config | Alarm delay time |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>

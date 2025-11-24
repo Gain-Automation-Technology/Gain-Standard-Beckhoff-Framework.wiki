@@ -61,16 +61,16 @@ classDiagram
 ## Properties
 | Name | Type | DataType | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfActCurrent` | `ITF_AnalogInput` | FB_CM_MotorVFD_Hardware |  |
-| `p_itfActSpeed` | `ITF_AnalogInput` | FB_CM_MotorVFD_Hardware |  |
-| `p_itfDirection` | `ITF_DigitalOutput` | FB_CM_MotorVFD_Hardware | Get/Set hardware interface |
-| `p_itfDriveOverload` | `ITF_DigitalInput` | FB_CM_MotorVFD_Hardware |  |
-| `p_itfReady` | `ITF_DigitalInput` | FB_CM_MotorVFD_Hardware |  |
-| `p_itfReset` | `ITF_DigitalOutput` | FB_CM_MotorVFD_Hardware |  |
-| `p_itfRun` | `ITF_DigitalOutput` | FB_CM_MotorVFD_Hardware | Get/Set hardware interface |
-| `p_itfSetSpeed` | `ITF_AnalogOutput` | FB_CM_MotorVFD_Hardware |  |
-| `p_itfThThermOk` | `ITF_DigitalInput` | FB_CM_MotorVFD_Hardware | Get/Set hardware interface |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_itfActCurrent` | `` | FB_CM_MotorVFD_Hardware |  |
+| `p_itfActSpeed` | `` | FB_CM_MotorVFD_Hardware |  |
+| `p_itfDirection` | `` | FB_CM_MotorVFD_Hardware | Get/Set hardware interface |
+| `p_itfDriveOverload` | `` | FB_CM_MotorVFD_Hardware |  |
+| `p_itfReady` | `` | FB_CM_MotorVFD_Hardware |  |
+| `p_itfReset` | `` | FB_CM_MotorVFD_Hardware |  |
+| `p_itfRun` | `` | FB_CM_MotorVFD_Hardware | Get/Set hardware interface |
+| `p_itfSetSpeed` | `` | FB_CM_MotorVFD_Hardware |  |
+| `p_itfThThermOk` | `` | FB_CM_MotorVFD_Hardware | Get/Set hardware interface |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>

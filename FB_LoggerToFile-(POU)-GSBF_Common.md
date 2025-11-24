@@ -77,17 +77,17 @@ classDiagram
 | `p_bCfgAddColumn_Instance` | `BOOL` | FB_LoggerToFile | Configuration: Add column to logfile |
 | `p_bCfgAddColumn_Position` | `BOOL` | FB_LoggerToFile | Configuration: Add column to logfile |
 | `p_bCfgAddColumn_PouName` | `BOOL` | FB_LoggerToFile | Configuration: Add column to logfile |
-| `p_eCfgFileInterval` | `E_LogToFile_FileInterval` | FB_LoggerToFile | Interval on which a new file is created |
-| `p_eSeverityLevel` | `E_LogSeverity` | FB_LoggerToFile | minimum Severity level to log |
+| `p_eCfgFileInterval` | `` | FB_LoggerToFile | Interval on which a new file is created |
+| `p_eSeverityLevel` | `` | FB_LoggerToFile | minimum Severity level to log |
 | `p_nCfgFileLifeTime` | `UDINT` | FB_LoggerToFile | File life time in days, when a file lifes after the file-life-time then it is deleted. 0 = Do not delete files |
 | `p_nCfgMaxBufferFlushIntervalMs` | `UINT` | FB_LoggerToFile | Maximum time data stays in buffers in ms |
 | `p_nIsErrorCode` | `UDINT` | FB_LoggerToFile | Errorcode write command |
-| `p_rasCfgHeaderParamNames` | `REFERENCE TO ARRAY[1..20] OF T_MaxString` | FB_LoggerToFile | Name of the parameter header names. Example 'Parameter1' |
-| `p_sCfgDirectory` | `T_MaxString` | FB_LoggerToFile | Name of the directory. Example 'C:\Log\' |
+| `p_rasCfgHeaderParamNames` | `` | FB_LoggerToFile | Name of the parameter header names. Example 'Parameter1' |
+| `p_sCfgDirectory` | `` | FB_LoggerToFile | Name of the directory. Example 'C:\Log\' |
 | `p_sCfgFileExtension` | `STRING(3)` | FB_LoggerToFile | File name extension Example 'csv' |
-| `p_sCfgFileName` | `T_MaxString` | FB_LoggerToFile | Set the file name without extension and path |
+| `p_sCfgFileName` | `` | FB_LoggerToFile | Set the file name without extension and path |
 | `p_sCfgSeparationChars` | `STRING(5)` | FB_LoggerToFile | Separation chars between variables. Example ', ' |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>
@@ -116,8 +116,8 @@ Returns TRUE when parameters is added.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sParamName` | `T_MaxString` | INPUT |  |
-| `i_sValue` | `T_MaxString` | INPUT |  |
+| `i_sParamName` | `` | INPUT |  |
+| `i_sValue` | `` | INPUT |  |
 </details>
 <details>
 <summary><strong>m_Finish</strong></summary>
@@ -129,7 +129,7 @@ Returns TRUE if string is written to DB.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_eSeverity` | `E_LogSeverity` | INPUT |  |
+| `i_eSeverity` | `` | INPUT |  |
 </details>
 <details>
 <summary><strong>m_InitLog</strong></summary>
@@ -140,10 +140,10 @@ Takes as input the instance name, the method name, function name and a descripti
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sPosition` | `T_MaxString` | INPUT |  |
-| `i_sPouName` | `T_MaxString` | INPUT |  |
-| `i_sInstance` | `T_MaxString` | INPUT |  |
-| `i_sDescription` | `T_MaxString` | INPUT |  |
+| `i_sPosition` | `` | INPUT |  |
+| `i_sPouName` | `` | INPUT |  |
+| `i_sInstance` | `` | INPUT |  |
+| `i_sDescription` | `` | INPUT |  |
 </details>
 <details>
 <summary><strong>m_Main</strong></summary>
