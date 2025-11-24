@@ -1,34 +1,64 @@
-[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
 
-# FB_DigitalOutput_Config (FUNCTION_BLOCK)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
+
+[Home](Home) · [POUs](all-POUs) · [GSBF_Common](GSBF_Common-library)
 
 Source: [GSBF_Common/POUs/5_Auxiliary/IO/DigitalOutput/_Config/FB_DigitalOutput_Config.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/IO/DigitalOutput/_Config/FB_DigitalOutput_Config.TcPOU)
 
-## Total Members Overview
 
-| Name | Type | DataType | Inherited from | Description |
-| ---- | ---- | -------- | -------------- | ----------- |
-| `p_bCfgInvert` | Property | `Bool` | | Get/Set configuration |
-| `m_Main` | Method | `` | FB_Base | Main method of the FB |
-| `p_sInstancePath` | Property | `T_MaxString` | FB_Base |  |
+# FB_DigitalOutput_Config (FUNCTION_BLOCK)
 
-## Declaration
+## Contents
 
-```st
-FUNCTION_BLOCK FB_DigitalOutput_Config EXTENDS FB_Base IMPLEMENTS ITF_DigitalOutput_Config
-VAR
-	s_bCfgInvert		: BOOL := FALSE;		// configuration: invert the input
-END_VAR
+- [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
+- [Properties](#properties)
+- [Methods](#methods)
+
+
+## Class Diagram
+```mermaid
+classDiagram
+    class FB_DigitalOutput_Config {
+        +m_Main() : FB_Base
+        +p_bCfgInvert
+        +p_sInstancePath : FB_Base
+    }
+
+    class FB_Base {
+    }
+
+    FB_DigitalOutput_Config --|> FB_Base : extends
+
+    class ITF_DigitalOutput_Config {
+        <<interface>>
+    }
+
+    FB_DigitalOutput_Config ..|> ITF_DigitalOutput_Config : implements
 ```
 
-## Locals
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_bCfgInvert` | `BOOL` | `FALSE` | configuration: invert the input |
+
+
+
+
+
+
+
 
 ## Properties
+| Name | Type | DataType | Description |
+| ---- | ---- | ---------- | ----------- |
+| `p_bCfgInvert` | `Bool` | FB_DigitalOutput_Config | Get/Set configuration |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-| Name | Type |
-| ---- | ---- |
-| `p_bCfgInvert` | `Bool` |
+## Methods
+<details>
+<summary><strong>m_Main <em>(inherited from <a href="FB_Base-%28POU%29-GSBF_Common">FB_Base</a>)</em></strong></summary>
+
+Main method of the FB
+</details>

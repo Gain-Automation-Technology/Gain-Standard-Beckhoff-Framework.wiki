@@ -1,69 +1,80 @@
-[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
 
-# FB_CM_MotorVFD_Hardware (FUNCTION_BLOCK)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
+
+[Home](Home) · [POUs](all-POUs) · [GSBF_Common](GSBF_Common-library)
 
 Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorVFD/_Hardware/FB_CM_MotorVFD_Hardware.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorVFD/_Hardware/FB_CM_MotorVFD_Hardware.TcPOU)
 
-## Total Members Overview
 
-| Name | Type | DataType | Inherited from | Description |
-| ---- | ---- | -------- | -------------- | ----------- |
-| `p_itfActCurrent` | Property | `ITF_AnalogInput` | |  |
-| `p_itfActSpeed` | Property | `ITF_AnalogInput` | |  |
-| `p_itfDirection` | Property | `ITF_DigitalOutput` | | Get/Set hardware interface |
-| `p_itfDriveOverload` | Property | `ITF_DigitalInput` | |  |
-| `p_itfReady` | Property | `ITF_DigitalInput` | |  |
-| `p_itfReset` | Property | `ITF_DigitalOutput` | |  |
-| `p_itfRun` | Property | `ITF_DigitalOutput` | | Get/Set hardware interface |
-| `p_itfSetSpeed` | Property | `ITF_AnalogOutput` | |  |
-| `p_itfThThermOk` | Property | `ITF_DigitalInput` | | Get/Set hardware interface |
-| `m_Main` | Method | `` | FB_Base | Main method of the FB |
-| `p_sInstancePath` | Property | `T_MaxString` | FB_Base |  |
+# FB_CM_MotorVFD_Hardware (FUNCTION_BLOCK)
 
-## Declaration
+## Contents
 
-```st
-FUNCTION_BLOCK FB_CM_MotorVFD_Hardware EXTENDS FB_Base IMPLEMENTS ITF_CM_MotorVFD_Hardware
-VAR
-    s_fbThThermOk 						: FB_DigitalInput;
-	s_fbDriveOverload					: FB_DigitalInput;
-	s_fbReady							: FB_DigitalInput;
-	
-	s_fbActSpeed						: FB_AnalogInput;
-	s_fbActCurrent						: FB_AnalogInput;
+- [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
+- [Properties](#properties)
+- [Methods](#methods)
 
-	s_fbReset							: FB_DigitalOutput;
-	s_fbRun								: FB_DigitalOutput;
-	s_fbDirection						: FB_DigitalOutput;
-    
-	s_fbSetSpeed						: FB_AnalogOutput;
-END_VAR
+
+## Class Diagram
+```mermaid
+classDiagram
+    class FB_CM_MotorVFD_Hardware {
+        +m_Main() : FB_Base
+        +p_itfActCurrent
+        +p_itfActSpeed
+        +p_itfDirection
+        +p_itfDriveOverload
+        +p_itfReady
+        +p_itfReset
+        +p_itfRun
+        +p_itfSetSpeed
+        +p_itfThThermOk
+        +p_sInstancePath : FB_Base
+    }
+
+    class FB_Base {
+    }
+
+    FB_CM_MotorVFD_Hardware --|> FB_Base : extends
+
+    class ITF_CM_MotorVFD_Hardware {
+        <<interface>>
+    }
+
+    FB_CM_MotorVFD_Hardware ..|> ITF_CM_MotorVFD_Hardware : implements
 ```
 
-## Locals
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_fbThThermOk` | [FB_DigitalInput](FB_DigitalInput-%28POU%29-GSBF_Common) | `` |  |
-| `s_fbDriveOverload` | [FB_DigitalInput](FB_DigitalInput-%28POU%29-GSBF_Common) | `` |  |
-| `s_fbReady` | [FB_DigitalInput](FB_DigitalInput-%28POU%29-GSBF_Common) | `` |  |
-| `s_fbActSpeed` | [FB_AnalogInput](FB_AnalogInput-%28POU%29-GSBF_Common) | `` |  |
-| `s_fbActCurrent` | [FB_AnalogInput](FB_AnalogInput-%28POU%29-GSBF_Common) | `` |  |
-| `s_fbReset` | [FB_DigitalOutput](FB_DigitalOutput-%28POU%29-GSBF_Common) | `` |  |
-| `s_fbRun` | [FB_DigitalOutput](FB_DigitalOutput-%28POU%29-GSBF_Common) | `` |  |
-| `s_fbDirection` | [FB_DigitalOutput](FB_DigitalOutput-%28POU%29-GSBF_Common) | `` |  |
-| `s_fbSetSpeed` | [FB_AnalogOutput](FB_AnalogOutput-%28POU%29-GSBF_Common) | `` |  |
+
+
+
+
+
+
+
 
 ## Properties
+| Name | Type | DataType | Description |
+| ---- | ---- | ---------- | ----------- |
+| `p_itfActCurrent` | `ITF_AnalogInput` | FB_CM_MotorVFD_Hardware |  |
+| `p_itfActSpeed` | `ITF_AnalogInput` | FB_CM_MotorVFD_Hardware |  |
+| `p_itfDirection` | `ITF_DigitalOutput` | FB_CM_MotorVFD_Hardware | Get/Set hardware interface |
+| `p_itfDriveOverload` | `ITF_DigitalInput` | FB_CM_MotorVFD_Hardware |  |
+| `p_itfReady` | `ITF_DigitalInput` | FB_CM_MotorVFD_Hardware |  |
+| `p_itfReset` | `ITF_DigitalOutput` | FB_CM_MotorVFD_Hardware |  |
+| `p_itfRun` | `ITF_DigitalOutput` | FB_CM_MotorVFD_Hardware | Get/Set hardware interface |
+| `p_itfSetSpeed` | `ITF_AnalogOutput` | FB_CM_MotorVFD_Hardware |  |
+| `p_itfThThermOk` | `ITF_DigitalInput` | FB_CM_MotorVFD_Hardware | Get/Set hardware interface |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-| Name | Type |
-| ---- | ---- |
-| `p_itfActCurrent` | `ITF_AnalogInput` |
-| `p_itfActSpeed` | `ITF_AnalogInput` |
-| `p_itfDirection` | `ITF_DigitalOutput` |
-| `p_itfDriveOverload` | `ITF_DigitalInput` |
-| `p_itfReady` | `ITF_DigitalInput` |
-| `p_itfReset` | `ITF_DigitalOutput` |
-| `p_itfRun` | `ITF_DigitalOutput` |
-| `p_itfSetSpeed` | `ITF_AnalogOutput` |
-| `p_itfThThermOk` | `ITF_DigitalInput` |
+## Methods
+<details>
+<summary><strong>m_Main <em>(inherited from <a href="FB_Base-%28POU%29-GSBF_Common">FB_Base</a>)</em></strong></summary>
+
+Main method of the FB
+</details>

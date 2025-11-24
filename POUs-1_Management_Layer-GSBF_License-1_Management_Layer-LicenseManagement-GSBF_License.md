@@ -9,6 +9,3 @@
 ### Function Blocks
 - [FB_LicenseManager](FB_LicenseManager-(POU)-GSBF_License)
 
-## Related Data Types
-
-- [E_LicenseNotValidAction](E_LicenseNotValidAction-(DUT)-GSBF_License)

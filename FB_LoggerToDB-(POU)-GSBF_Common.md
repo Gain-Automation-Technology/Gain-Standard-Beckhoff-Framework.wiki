@@ -1,101 +1,114 @@
-[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
 
-# FB_LoggerToDB (FUNCTION_BLOCK)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
+
+[Home](Home) · [POUs](all-POUs) · [GSBF_Common](GSBF_Common-library)
 
 Source: [GSBF_Common/POUs/5_Auxiliary/Logging/FB_LoggerToDB.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/Logging/FB_LoggerToDB.TcPOU)
 
-## Total Members Overview
 
-| Name | Type | DataType | Inherited from | Description |
-| ---- | ---- | -------- | -------------- | ----------- |
-| `m_AddParam` | Method | `` | | Method to add parameters to logger.
-Takes parameters name and value as input.
-Returns TRUE when parameters is added. |
-| `m_Finish` | Method | `` | | Method to write the log string containing the header and possible parameters. 
-Takes the severity as input.
-Returns TRUE if string is written to DB. |
-| `m_InitLog` | Method | `` | | Method to add the header to the logger.
-Takes as input the instance name, the method name, function name and a description. |
-| `m_Main` | Method | `` | | Main method of the FB |
-| [p_eSeverityLevel](E_LogSeverity-(DUT)-GSBF_Common) | Property | `E_LogSeverity` | | minimum Severity level to log |
-| `p_nCfgMaxBufferFlushIntervalMs` | Property | `UINT` | | Maximum time data stays in buffers in ms |
-| `p_sCfgSeparationChars` | Property | `STRING(5)` | | Separation chars between variables. Example ', ' |
-| `p_sInstancePath` | Property | `T_MaxString` | FB_Base |  |
+# FB_LoggerToDB (FUNCTION_BLOCK)
 
-## Description
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
+- [Properties](#properties)
+- [Methods](#methods)
 
 The FunctionBlock FB_LoggerToDB is used to log messages/segments to Databases.
 The FB takes the max buffer interval after which the buffer is flusehd to file as input.
 This FB gives the possibility to create a string containing: instance name, method name, multiple parameters with values etc.
 This string can then be written to a DB.
 
-## Declaration
+## Class Diagram
+```mermaid
+classDiagram
+    class FB_LoggerToDB {
+        +m_AddParam()
+        +m_Finish()
+        +m_InitLog()
+        +m_Main()
+        +p_eSeverityLevel
+        +p_nCfgMaxBufferFlushIntervalMs
+        +p_sCfgSeparationChars
+        +p_sInstancePath : FB_Base
+    }
 
-```st
-(* The FunctionBlock FB_LoggerToDB is used to log messages/segments to Databases.
-The FB takes the max buffer interval after which the buffer is flusehd to file as input.
-This FB gives the possibility to create a string containing: instance name, method name, multiple parameters with values etc.
-This string can then be written to a DB.*)
-FUNCTION_BLOCK FB_LoggerToDB EXTENDS FB_Base IMPLEMENTS ITF_FB_LogWriter
-VAR
-	s_bAddSeperator				: BOOL;		(* used for adding parameters to logstring *)
-	
-	///Date and time related variables
-	s_nCycleCnt					: UDINT;
-	s_tonTimeOutHandShake		: TON;
-	
-	///Texts and pointers
-	s_nBufferPointer			: DWORD := 0;
-	s_bBufferA					: BOOL := TRUE;
-	s_sLogString				: STRING(999);	(* filled by methods m_Add<type>Param *)
-	
-	//Info to Dataservice
-	s_anToHmiWriteBufferA			: ARRAY[0..20000] OF BYTE;
-	s_anToHmiWriteBufferB			: ARRAY[0..20000] OF BYTE;
-	s_nToHmiBufferToWrite			: INT;	// 0 = Idle, 1 = A, 2=B
-	s_nToHmiWriteSize				: DWORD;
-	s_nFromHmiBufferWriteDone		: INT;	// 0 => Idle, 1 => A done, 2 => B Done
+    class FB_Base {
+    }
 
-	// Property variables -  You must not read or write these directly, use the property!!!
-	s_sSeparationChars			: STRING(5) := ', '; //Select '$t' for tab.
-	s_nMaxBufferFlushIntervalMs: UINT := 1000; //[ms] Maximum interval after which buffer is flushed to file.
-	s_eSeverityLevel			: E_LogSeverity;
+    FB_LoggerToDB --|> FB_Base : extends
 
-END_VAR
+    class ITF_FB_LogWriter {
+        <<interface>>
+    }
+
+    FB_LoggerToDB ..|> ITF_FB_LogWriter : implements
 ```
 
-## Locals
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_bAddSeperator` | `BOOL` | `` | used for adding parameters to logstring |
-| `s_nCycleCnt` | `UDINT` | `` | /Date and time related variables |
-| `s_tonTimeOutHandShake` | `TON` | `` |  |
-| `s_nBufferPointer` | `DWORD` | `0` | /Texts and pointers |
-| `s_bBufferA` | `BOOL` | `TRUE` |  |
-| `s_sLogString` | `STRING(999)` | `` | filled by methods m_Add<type>Param |
-| `s_anToHmiWriteBufferA` | `ARRAY[0..20000] OF BYTE` | `` | Info to Dataservice |
-| `s_anToHmiWriteBufferB` | `ARRAY[0..20000] OF BYTE` | `` |  |
-| `s_nToHmiBufferToWrite` | `INT` | `` | 0 = Idle, 1 = A, 2=B |
-| `s_nToHmiWriteSize` | `DWORD` | `` |  |
-| `s_nFromHmiBufferWriteDone` | `INT` | `` | 0 => Idle, 1 => A done, 2 => B Done |
-| `s_sSeparationChars` | `STRING(5)` | `', '` | Select '$t' for tab. |
-| `s_nMaxBufferFlushIntervalMs` | `UINT` | `1000` | [ms] Maximum interval after which buffer is flushed to file. |
-| `s_eSeverityLevel` | [E_LogSeverity](E_LogSeverity-%28DUT%29-GSBF_Common) | `` |  |
 
-## Methods
 
-| Name | Returns |
-| ---- | ------- |
-| `m_AddParam` | `` |
-| `m_Finish` | `` |
-| `m_InitLog` | `` |
-| `m_Main` | `` |
+
+
+
+
+
 
 ## Properties
+| Name | Type | DataType | Description |
+| ---- | ---- | ---------- | ----------- |
+| `p_eSeverityLevel` | `E_LogSeverity` | FB_LoggerToDB | minimum Severity level to log |
+| `p_nCfgMaxBufferFlushIntervalMs` | `UINT` | FB_LoggerToDB | Maximum time data stays in buffers in ms |
+| `p_sCfgSeparationChars` | `STRING(5)` | FB_LoggerToDB | Separation chars between variables. Example ', ' |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-| Name | Type |
-| ---- | ---- |
-| `p_eSeverityLevel` | `E_LogSeverity` |
-| `p_nCfgMaxBufferFlushIntervalMs` | `UINT` |
-| `p_sCfgSeparationChars` | `STRING(5)` |
+## Methods
+<details>
+<summary><strong>m_AddParam</strong></summary>
+
+Method to add parameters to logger.
+Takes parameters name and value as input.
+Returns TRUE when parameters is added.
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_sParamName` | `T_MaxString` | INPUT |  |
+| `i_sValue` | `T_MaxString` | INPUT |  |
+</details>
+<details>
+<summary><strong>m_Finish</strong></summary>
+
+Method to write the log string containing the header and possible parameters. 
+Takes the severity as input.
+Returns TRUE if string is written to DB.
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_eSeverity` | `E_LogSeverity` | INPUT |  |
+</details>
+<details>
+<summary><strong>m_InitLog</strong></summary>
+
+Method to add the header to the logger.
+Takes as input the instance name, the method name, function name and a description.
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_sPosition` | `T_MaxString` | INPUT |  |
+| `i_sPouName` | `T_MaxString` | INPUT |  |
+| `i_sInstance` | `T_MaxString` | INPUT |  |
+| `i_sDescription` | `T_MaxString` | INPUT |  |
+</details>
+<details>
+<summary><strong>m_Main</strong></summary>
+
+Main method of the FB
+</details>

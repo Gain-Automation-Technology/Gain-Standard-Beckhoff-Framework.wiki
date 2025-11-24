@@ -1,38 +1,66 @@
-[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
 
-# FB_PushButtonLight_Config (FUNCTION_BLOCK)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
+
+[Home](Home) · [POUs](all-POUs) · [GSBF_Common](GSBF_Common-library)
 
 Source: [GSBF_Common/POUs/5_Auxiliary/IO/PushButtonLight/_Config/FB_PushButtonLight_Config.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/IO/PushButtonLight/_Config/FB_PushButtonLight_Config.TcPOU)
 
-## Total Members Overview
 
-| Name | Type | DataType | Inherited from | Description |
-| ---- | ---- | -------- | -------------- | ----------- |
-| `p_itfLight` | Property | `ITF_Light_Config` | | Get/Set configuration |
-| `p_itfPushButton` | Property | `ITF_DigitalInput_Config` | | Get/Set configuration |
-| `m_Main` | Method | `` | FB_Base | Main method of the FB |
-| `p_sInstancePath` | Property | `T_MaxString` | FB_Base |  |
+# FB_PushButtonLight_Config (FUNCTION_BLOCK)
 
-## Declaration
+## Contents
 
-```st
-FUNCTION_BLOCK FB_PushButtonLight_Config EXTENDS FB_BaseExt_Config IMPLEMENTS ITF_PushButtonLight_Config
-VAR
-	s_itfPushButton			: ITF_DigitalInput_Config;		// Config for digital input push button
-	s_itfLIght				: ITF_Light_Config;				// Config for light output
-END_VAR
+- [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
+- [Properties](#properties)
+- [Methods](#methods)
+
+
+## Class Diagram
+```mermaid
+classDiagram
+    class FB_PushButtonLight_Config {
+        +m_Main() : FB_Base
+        +p_itfLight
+        +p_itfPushButton
+        +p_sInstancePath : FB_Base
+    }
+
+    class FB_BaseExt_Config {
+    }
+
+    FB_PushButtonLight_Config --|> FB_BaseExt_Config : extends
+
+    class ITF_PushButtonLight_Config {
+        <<interface>>
+    }
+
+    FB_PushButtonLight_Config ..|> ITF_PushButtonLight_Config : implements
 ```
 
-## Locals
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfPushButton` | [ITF_DigitalInput_Config](ITF_DigitalInput_Config-%28ITF%29-GSBF_Common) | `` | Config for digital input push button |
-| `s_itfLIght` | [ITF_Light_Config](ITF_Light_Config-%28ITF%29-GSBF_Common) | `` | Config for light output |
+
+
+
+
+
+
+
 
 ## Properties
+| Name | Type | DataType | Description |
+| ---- | ---- | ---------- | ----------- |
+| `p_itfLight` | `ITF_Light_Config` | FB_PushButtonLight_Config | Get/Set configuration |
+| `p_itfPushButton` | `ITF_DigitalInput_Config` | FB_PushButtonLight_Config | Get/Set configuration |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-| Name | Type |
-| ---- | ---- |
-| `p_itfLight` | `ITF_Light_Config` |
-| `p_itfPushButton` | `ITF_DigitalInput_Config` |
+## Methods
+<details>
+<summary><strong>m_Main <em>(inherited from <a href="FB_Base-%28POU%29-GSBF_Common">FB_Base</a>)</em></strong></summary>
+
+Main method of the FB
+</details>

@@ -1,70 +1,72 @@
-[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
 
-# FB_SeqLogger (FUNCTION_BLOCK)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
+
+[Home](Home) · [POUs](all-POUs) · [GSBF_Common](GSBF_Common-library)
 
 Source: [GSBF_Common/POUs/5_Auxiliary/Sequence/FB_SeqLogger.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/Sequence/FB_SeqLogger.TcPOU)
 
-## Total Members Overview
 
-| Name | Type | DataType | Inherited from | Description |
-| ---- | ---- | -------- | -------------- | ----------- |
-| `i_nSeq` | Input | `INT` | | Current Sequencer state |
-| `i_sTextSeqName` | Input | `STRING(50)` | | text with Sequencer name to be printed within the message |
-| `i_sTextSeqStep` | Input | `STRING(100)` | | text with Sequencer step name to be printen within the message |
-| `q_bEntry` | Output | `BOOL` | | 1st time step active (Entry) |
-| `m_Main` | Method | `` | | Main method implementation |
-| `p_sInstancePath` | Property | `T_MaxString` | FB_Base |  |
+# FB_SeqLogger (FUNCTION_BLOCK)
 
-## Description
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
+- [Properties](#properties)
+- [Methods](#methods)
 
 /  Funtion to be called to print a message as an event of Windows
 /  Only prints a message when sequencer is changing it's case
 
-## Declaration
+## Class Diagram
+```mermaid
+classDiagram
+    class FB_SeqLogger {
+        +m_Main()
+        +p_sInstancePath : FB_Base
+        +i_nSeq : INT
+        +i_sTextSeqName : STRING(50)
+        +i_sTextSeqStep : STRING(100)
+        +q_bEntry : BOOL
+    }
 
-```st
-///  Funtion to be called to print a message as an event of Windows					 
-///  Only prints a message when sequencer is changing it's case 						 
-FUNCTION_BLOCK FB_SeqLogger EXTENDS FB_Base
-VAR_INPUT
-	i_nSeq: INT;						// Current Sequencer state 
-	i_sTextSeqName: STRING(50);			// text with Sequencer name to be printed within the message 
-	i_sTextSeqStep: STRING(100);		// text with Sequencer step name to be printen within the message
-END_VAR
-VAR_OUTPUT
-	q_bEntry: BOOL;						// 1st time step active (Entry) 
-END_VAR
-VAR
-	s_sTextTmp1: STRING;
-	s_sTextTmp2: STRING(255);
-	s_nOldSeq: INT := -1;
-END_VAR
+    class FB_Base {
+    }
+
+    FB_SeqLogger --|> FB_Base : extends
 ```
 
-## Inputs
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_nSeq` | `INT` | `` | Current Sequencer state |
-| `i_sTextSeqName` | `STRING(50)` | `` | text with Sequencer name to be printed within the message |
-| `i_sTextSeqStep` | `STRING(100)` | `` | text with Sequencer step name to be printen within the message |
+
+
+
+## Inputs
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `i_nSeq` | `INT` | Current Sequencer state |
+| `i_sTextSeqName` | `STRING(50)` | text with Sequencer name to be printed within the message |
+| `i_sTextSeqStep` | `STRING(100)` | text with Sequencer step name to be printen within the message |
+
 
 ## Outputs
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `q_bEntry` | `BOOL` | 1st time step active (Entry) |
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `q_bEntry` | `BOOL` | `` | 1st time step active (Entry) |
 
-## Locals
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_sTextTmp1` | `STRING` | `` |  |
-| `s_sTextTmp2` | `STRING(255)` | `` |  |
-| `s_nOldSeq` | `INT` | `-1` |  |
+## Properties
+| Name | Type | DataType | Description |
+| ---- | ---- | ---------- | ----------- |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
+<details>
+<summary><strong>m_Main</strong></summary>
 
-| Name | Returns |
-| ---- | ------- |
-| `m_Main` | `` |
+Main method implementation
+</details>

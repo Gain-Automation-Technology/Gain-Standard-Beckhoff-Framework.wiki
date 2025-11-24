@@ -13,6 +13,3 @@
 - [F_fCalcShortestStopPosition](F_fCalcShortestStopPosition-(POU)-GSBF_Common)
 - [F_tCalcTravelTime](F_tCalcTravelTime-(POU)-GSBF_Common)
 
-## Related Data Types
-
-- [ST_ComplexValue](ST_ComplexValue-(DUT)-GSBF_Common)

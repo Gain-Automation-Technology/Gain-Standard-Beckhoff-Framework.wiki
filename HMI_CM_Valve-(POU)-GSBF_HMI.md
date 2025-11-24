@@ -1,49 +1,62 @@
-[Home](Home) · [POUs](POUs) · [GSBF_HMI](GSBF_HMI-library)
 
-# HMI_CM_Valve (FUNCTION_BLOCK)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_HMI-library" style="text-decoration:none;">⬅️ Back to GSBF_HMI Library</a>
+</div>
+
+[Home](Home) · [POUs](all-POUs) · [GSBF_HMI](GSBF_HMI-library)
 
 Source: [GSBF_HMI/POUs/4_Control_Modules/HMI_CM_Valve/HMI_CM_Valve.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_HMI/blob/main/GSBF_HMI/POUs/4_Control_Modules/HMI_CM_Valve/HMI_CM_Valve.TcPOU)
 
-## Total Members Overview
 
-| Name | Type | DataType | Inherited from | Description |
-| ---- | ---- | -------- | -------------- | ----------- |
-| `m_HmiControl` | Method | `` | | Hmi control |
-| `m_HmiUpdateStates` | Method | `` | | Hmi update states |
+# HMI_CM_Valve (FUNCTION_BLOCK)
 
-## Declaration
+## Contents
 
-```st
-FUNCTION_BLOCK HMI_CM_Valve EXTENDS FB_HMI_Base
-VAR_INPUT
-END_VAR
-VAR_OUTPUT
-END_VAR
-VAR
-	s_itfCM_Valve			: ITF_CM_Valve; // Upgraded Interface from Control module
-// Hmi objects 
-	// Hmi buttons
-	s_fbBtnOn				: FB_HmiButton;		// HMI button ON
-	s_fbBtnOff				: FB_HmiButton;		// HMI button OFF
-	// Hmi leds
-	s_fbLedOn				: FB_HmiLed;		// HMI Led ON
-	s_fbLedOff				: FB_HmiLed;		// HMI Led OFF
-END_VAR
+- [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
+- [Properties](#properties)
+- [Methods](#methods)
+
+
+## Class Diagram
+```mermaid
+classDiagram
+    class HMI_CM_Valve {
+        +m_HmiControl()
+        +m_HmiUpdateStates()
+    }
+
+    class FB_HMI_Base {
+    }
+
+    HMI_CM_Valve --|> FB_HMI_Base : extends
 ```
 
-## Locals
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_itfCM_Valve` | `ITF_CM_Valve` | `` | Upgraded Interface from Control module |
-| `s_fbBtnOn` | [FB_HmiButton](FB_HmiButton-%28POU%29-GSBF_HMI) | `` | HMI button ON |
-| `s_fbBtnOff` | [FB_HmiButton](FB_HmiButton-%28POU%29-GSBF_HMI) | `` | HMI button OFF |
-| `s_fbLedOn` | [FB_HmiLed](FB_HmiLed-%28POU%29-GSBF_HMI) | `` | HMI Led ON |
-| `s_fbLedOff` | [FB_HmiLed](FB_HmiLed-%28POU%29-GSBF_HMI) | `` | HMI Led OFF |
+
+
+
+
+
+
+
+
 
 ## Methods
+<details>
+<summary><strong>m_HmiControl</strong></summary>
 
-| Name | Returns |
-| ---- | ------- |
-| `m_HmiControl` | `` |
-| `m_HmiUpdateStates` | `` |
+Hmi control
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_bAlwControl` | `BOOL` | INPUT |  |
+</details>
+<details>
+<summary><strong>m_HmiUpdateStates</strong></summary>
+
+Hmi update states
+</details>

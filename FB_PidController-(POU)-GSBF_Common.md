@@ -1,113 +1,89 @@
-[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
 
-# FB_PidController (FUNCTION_BLOCK)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
+
+[Home](Home) · [POUs](all-POUs) · [GSBF_Common](GSBF_Common-library)
 
 Source: [GSBF_Common/POUs/5_Auxiliary/PID/FB_PidController.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/PID/FB_PidController.TcPOU)
 
-## Total Members Overview
 
-| Name | Type | DataType | Inherited from | Description |
-| ---- | ---- | -------- | -------------- | ----------- |
-| `i_bEnable` | Input | `BOOL` | | Enable |
-| `i_fMinOutputValue` | Input | `LREAL` | | Minimal limit for output value |
-| `i_fMaxOutputValue` | Input | `LREAL` | | Maximum limit for output value |
-| `i_fOutputOffsetValue` | Input | `LREAL` | | Output offset |
-| `i_fSetpoint` | Input | `LREAL` | | Setpoint value, target value |
-| `i_fProcesValue` | Input | `LREAL` | | Proces value, actual value |
-| `i_fDeadbandWidthSetpointRatio` | Input | `LREAL` | | ratio : 1.0 = 100% , 0.0 = 0% |
-| `i_fKp` | Input | `LREAL` | | Proportional gain constant |
-| `i_fKi` | Input | `LREAL` | | Integral gain constant |
-| `i_fKd` | Input | `LREAL` | | Derivative gain constant |
-| `i_tmDt` | Input | `TIME` | | PID cycle time |
-| `q_fStaOutput` | Output | `LREAL` | | Output value |
-| `q_fErrorValue` | Output | `LREAL` | | Error value |
-| `m_Main` | Method | `` | | Main method of the FB |
-| `p_sInstancePath` | Property | `T_MaxString` | FB_Base |  |
+# FB_PidController (FUNCTION_BLOCK)
 
-## Description
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Outputs](#outputs)
+- [InOuts](#inouts)
+- [Properties](#properties)
+- [Methods](#methods)
 
 PID Controller.
 
-## Declaration
+## Class Diagram
+```mermaid
+classDiagram
+    class FB_PidController {
+        +m_Main()
+        +p_sInstancePath : FB_Base
+        +i_bEnable : BOOL
+        +i_fMinOutputValue : LREAL
+        +i_fMaxOutputValue : LREAL
+        +i_fOutputOffsetValue : LREAL
+        +i_fSetpoint : LREAL
+        +i_fProcesValue : LREAL
+        +i_fDeadbandWidthSetpointRatio : LREAL
+        +i_fKp : LREAL
+        +i_fKi : LREAL
+        +i_fKd : LREAL
+        +i_tmDt : TIME
+        +q_fStaOutput : LREAL
+        +q_fErrorValue : LREAL
+    }
 
-```st
-(* PID Controller. *)
-FUNCTION_BLOCK FB_PidController EXTENDS FB_Base
-VAR_INPUT
-	i_bEnable					: BOOL;				// Enable
-	i_fMinOutputValue			: LREAL;			// Minimal limit for output value
-	i_fMaxOutputValue			: LREAL;			// Maximum limit for output value
-	i_fOutputOffsetValue		: LREAL;			// Output offset
-	i_fSetpoint					: LREAL;			// Setpoint value, target value
-	i_fProcesValue				: LREAL;			// Proces value, actual value
-	i_fDeadbandWidthSetpointRatio	: LREAL;		(* ratio : 1.0 = 100% , 0.0 = 0%*)
-	i_fKp						: LREAL;			// Proportional gain constant
-	i_fKi						: LREAL;			// Integral gain constant
-	i_fKd						: LREAL;			// Derivative gain constant
-	i_tmDt						: TIME;				// PID cycle time
-END_VAR
-VAR_OUTPUT
-	q_fStaOutput				: LREAL;			// Output value
-	q_fErrorValue				: LREAL;			// Error value
-END_VAR
-VAR
-//One Shot
-	s_osrTrigger		: R_TRIG;
-	s_fErrorValue		: LREAL;
-	s_fErrorValuePrev	: LREAL;
-// Calculated 
-	s_fPartKP			: LREAL;
-	s_fPartKI			: LREAL;
-	s_fPartKD			: LREAL;
-	s_tmDt				: TIME;
-	s_fDt				: LREAL;
-	s_tonTrigger		: TON;
-	s_fCv				: LREAL;
-	s_fStaOutput		: LREAL;
-END_VAR
+    class FB_Base {
+    }
+
+    FB_PidController --|> FB_Base : extends
 ```
 
-## Inputs
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_bEnable` | `BOOL` | `` | Enable |
-| `i_fMinOutputValue` | `LREAL` | `` | Minimal limit for output value |
-| `i_fMaxOutputValue` | `LREAL` | `` | Maximum limit for output value |
-| `i_fOutputOffsetValue` | `LREAL` | `` | Output offset |
-| `i_fSetpoint` | `LREAL` | `` | Setpoint value, target value |
-| `i_fProcesValue` | `LREAL` | `` | Proces value, actual value |
-| `i_fDeadbandWidthSetpointRatio` | `LREAL` | `` | ratio : 1.0 = 100% , 0.0 = 0% |
-| `i_fKp` | `LREAL` | `` | Proportional gain constant |
-| `i_fKi` | `LREAL` | `` | Integral gain constant |
-| `i_fKd` | `LREAL` | `` | Derivative gain constant |
-| `i_tmDt` | `TIME` | `` | PID cycle time |
+
+
+
+## Inputs
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `i_bEnable` | `BOOL` | Enable |
+| `i_fMinOutputValue` | `LREAL` | Minimal limit for output value |
+| `i_fMaxOutputValue` | `LREAL` | Maximum limit for output value |
+| `i_fOutputOffsetValue` | `LREAL` | Output offset |
+| `i_fSetpoint` | `LREAL` | Setpoint value, target value |
+| `i_fProcesValue` | `LREAL` | Proces value, actual value |
+| `i_fDeadbandWidthSetpointRatio` | `LREAL` | ratio : 1.0 = 100% , 0.0 = 0% |
+| `i_fKp` | `LREAL` | Proportional gain constant |
+| `i_fKi` | `LREAL` | Integral gain constant |
+| `i_fKd` | `LREAL` | Derivative gain constant |
+| `i_tmDt` | `TIME` | PID cycle time |
+
 
 ## Outputs
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `q_fStaOutput` | `LREAL` | Output value |
+| `q_fErrorValue` | `LREAL` | Error value |
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `q_fStaOutput` | `LREAL` | `` | Output value |
-| `q_fErrorValue` | `LREAL` | `` | Error value |
 
-## Locals
 
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `s_osrTrigger` | `R_TRIG` | `` | One Shot |
-| `s_fErrorValue` | `LREAL` | `` |  |
-| `s_fErrorValuePrev` | `LREAL` | `` |  |
-| `s_fPartKP` | `LREAL` | `` | Calculated |
-| `s_fPartKI` | `LREAL` | `` |  |
-| `s_fPartKD` | `LREAL` | `` |  |
-| `s_tmDt` | `TIME` | `` |  |
-| `s_fDt` | `LREAL` | `` |  |
-| `s_tonTrigger` | `TON` | `` |  |
-| `s_fCv` | `LREAL` | `` |  |
-| `s_fStaOutput` | `LREAL` | `` |  |
+## Properties
+| Name | Type | DataType | Description |
+| ---- | ---- | ---------- | ----------- |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
+<details>
+<summary><strong>m_Main</strong></summary>
 
-| Name | Returns |
-| ---- | ------- |
-| `m_Main` | `` |
+Main method of the FB
+</details>

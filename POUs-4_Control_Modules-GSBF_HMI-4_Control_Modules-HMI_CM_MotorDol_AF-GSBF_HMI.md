@@ -9,6 +9,3 @@
 ### Function Blocks
 - [HMI_CM_MotorDol_AF](HMI_CM_MotorDol_AF-(POU)-GSBF_HMI)
 
-## Related Data Types
-
-- [ST_HMI_CM_MotorDol_AF_Parameters](ST_HMI_CM_MotorDol_AF_Parameters-(DUT)-GSBF_HMI)
