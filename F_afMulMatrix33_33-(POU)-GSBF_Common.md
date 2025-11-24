@@ -35,11 +35,14 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_afMatrix1` | `ARRAY[1..3] OF ARRAY[1..3] OF LREAL` |  |
-| `i_afMatrix2` | `ARRAY[1..3] OF ARRAY[1..3] OF LREAL` |  |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `i_afMatrix1` | `ARRAY[1..3] OF ARRAY[1..3] OF LREAL` |  |  |
+| `i_afMatrix2` | `ARRAY[1..3] OF ARRAY[1..3] OF LREAL` |  |  |
+
+
 
 
 

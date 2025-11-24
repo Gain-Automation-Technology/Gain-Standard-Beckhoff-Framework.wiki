@@ -38,10 +38,13 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_eCfgMoveAbs` | `` | Used move function to move to a requested position |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `i_eCfgMoveAbs` | `` | E_HMI_CM_SERVO_MoveAbsMode_Direction.MoveToModuloPosShortestWay | Used move function to move to a requested position |
+
+
 
 
 

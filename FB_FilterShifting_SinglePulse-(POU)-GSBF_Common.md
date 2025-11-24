@@ -35,17 +35,20 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_bValue` | `BOOL` | Unfiltered input value |
-| `i_tmShift` | `TIME` | Signal shift time |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `i_bValue` | `BOOL` |  | Unfiltered input value |
+| `i_tmShift` | `TIME` |  | Signal shift time |
+
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_bValueFiltered` | `BOOL` | Filtered output value |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `q_bValueFiltered` | `BOOL` |  | Filtered output value |
+
 
 
 

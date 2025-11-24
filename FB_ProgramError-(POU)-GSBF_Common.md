@@ -53,17 +53,20 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_bReqReset` | `BOOL` | Reset all program errors on rising edge |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `i_bReqReset` | `BOOL` |  | Reset all program errors on rising edge |
+
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_bStaError` | `BOOL` | One or more program errors are active |
-| `q_bStaArrayFull` | `BOOL` | Maximum number of program errors has been exceeded, no more errors are logged |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `q_bStaError` | `BOOL` |  | One or more program errors are active |
+| `q_bStaArrayFull` | `BOOL` |  | Maximum number of program errors has been exceeded, no more errors are logged |
+
 
 
 

@@ -37,19 +37,22 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_bValue` | `BOOL` | Unfiltered input value |
-| `i_tmShift` | `TIME` | Signal shift time |
-| `i_bCmdResetError` | `BOOL` | Reset errors |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `i_bValue` | `BOOL` |  | Unfiltered input value |
+| `i_tmShift` | `TIME` |  | Signal shift time |
+| `i_bCmdResetError` | `BOOL` |  | Reset errors |
+
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_bValueFiltered` | `BOOL` | Filtered output value |
-| `q_bErrTooManyPulses` | `BOOL` | More pulses detected than positions in array available. |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `q_bValueFiltered` | `BOOL` |  | Filtered output value |
+| `q_bErrTooManyPulses` | `BOOL` |  | More pulses detected than positions in array available. |
+
 
 
 

@@ -46,17 +46,20 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_nSeq` | `INT` | Current Sequencer state |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `i_nSeq` | `INT` |  | Current Sequencer state |
+
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_tmStepTime` | `TIME` | Step active time |
-| `q_bEntry` | `BOOL` | 1st time step active (Entry) |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `q_tmStepTime` | `TIME` |  | Step active time |
+| `q_bEntry` | `BOOL` |  | 1st time step active (Entry) |
+
 
 
 

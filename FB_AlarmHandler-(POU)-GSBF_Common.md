@@ -63,12 +63,15 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_bCmdRaise` | `BOOL` | True: Raise message after delay time |
-| `i_sMessage` | `STRING(Param_Alarms.c_nMaxMessageLength)` | Aditional alarm variable/text |
-| `i_itfAlarmCollector` | `` | Connection to alarm collector |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `i_bCmdRaise` | `BOOL` |  | True: Raise message after delay time |
+| `i_sMessage` | `STRING(Param_Alarms.c_nMaxMessageLength)` |  | Aditional alarm variable/text |
+| `i_itfAlarmCollector` | `` |  | Connection to alarm collector |
+
+
 
 
 

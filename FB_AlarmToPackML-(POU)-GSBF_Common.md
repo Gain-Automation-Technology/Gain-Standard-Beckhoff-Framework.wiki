@@ -38,11 +38,14 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_eAlarmState` | `` | Severity statusses of all connected alarm handlers |
-| `i_itfPackML_Command` | `` |  |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `i_eAlarmState` | `` |  | Severity statusses of all connected alarm handlers |
+| `i_itfPackML_Command` | `` |  |  |
+
+
 
 
 

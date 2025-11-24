@@ -36,20 +36,23 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_bReqReset` | `BOOL` | Reset from AlarmManager |
-| `i_sEcMasterNetID` | `` | AmsNetId of the EtherCat master |
-| `i_nECAddr` | `UINT` | EtherCAT Slave Address |
-| `i_bDisableAlarm` | `BOOL` | Disable alarms of the EtherCat slave |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `i_bReqReset` | `BOOL` |  | Reset from AlarmManager |
+| `i_sEcMasterNetID` | `` |  | AmsNetId of the EtherCat master |
+| `i_nECAddr` | `UINT` |  | EtherCAT Slave Address |
+| `i_bDisableAlarm` | `BOOL` |  | Disable alarms of the EtherCat slave |
+
+
 
 
 
 
 ## InOuts
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `iq_astExcludedSlaveAddresses` | `` |  |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `iq_astExcludedSlaveAddresses` | `` |  |  |
 
 

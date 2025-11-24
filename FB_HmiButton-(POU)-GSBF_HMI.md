@@ -50,21 +50,24 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_bEnable` | `BOOL` | enable the operation of the button |
-| `i_bProcessState` | `BOOL` | Process state of the button	(i.e. feedback contact) |
-| `i_bInvisible` | `BOOL` | make the button invisible on the HMI |
-| `i_eCfgButtonType` | `` | configuration of the button: PUSHBUTTON or TOGGLEBUTTON |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `i_bEnable` | `BOOL` | TRUE | enable the operation of the button |
+| `i_bProcessState` | `BOOL` |  | Process state of the button	(i.e. feedback contact) |
+| `i_bInvisible` | `BOOL` | FALSE | make the button invisible on the HMI |
+| `i_eCfgButtonType` | `` | E_Hmi_ButtonType.PushButton | configuration of the button: PUSHBUTTON or TOGGLEBUTTON |
+
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_bState` | `BOOL` | The actual status of the button: TRUE = pressed down |
-| `q_bStateOsr` | `BOOL` | Rising edge of the button state |
-| `q_bStateOsf` | `BOOL` | Falling edge of the button state |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `q_bState` | `BOOL` |  | The actual status of the button: TRUE = pressed down |
+| `q_bStateOsr` | `BOOL` |  | Rising edge of the button state |
+| `q_bStateOsf` | `BOOL` |  | Falling edge of the button state |
+
 
 
 

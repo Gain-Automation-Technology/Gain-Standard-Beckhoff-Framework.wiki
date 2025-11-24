@@ -43,6 +43,9 @@ classDiagram
 
 
 
+
+
+
 ## Methods
 <details>
 <summary><strong>m_HmiControl</strong></summary>

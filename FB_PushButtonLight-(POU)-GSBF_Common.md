@@ -58,22 +58,25 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_bReqLightOn` | `BOOL` | Request light on |
-| `i_bReqFlashLight` | `BOOL` | Request to flash light |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `i_bReqLightOn` | `BOOL` |  | Request light on |
+| `i_bReqFlashLight` | `BOOL` |  | Request to flash light |
+
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_bStaInput` | `BOOL` | Filtered value input (can be inverted) |
-| `q_bStaInputRaw` | `BOOL` | Raw value input (can be inverted), without filtering |
-| `q_bStaInputOsr` | `BOOL` | one shot rising edge value input |
-| `q_bStaInputOsf` | `BOOL` | one shot falling edge value input |
-| `q_bStaInputRawOsr` | `BOOL` | one shot rising edge raw value input, without filtering |
-| `q_bStaInputRawOsf` | `BOOL` | one shot falling edge raw value input, without filtering |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `q_bStaInput` | `BOOL` |  | Filtered value input (can be inverted) |
+| `q_bStaInputRaw` | `BOOL` |  | Raw value input (can be inverted), without filtering |
+| `q_bStaInputOsr` | `BOOL` |  | one shot rising edge value input |
+| `q_bStaInputOsf` | `BOOL` |  | one shot falling edge value input |
+| `q_bStaInputRawOsr` | `BOOL` |  | one shot rising edge raw value input, without filtering |
+| `q_bStaInputRawOsf` | `BOOL` |  | one shot falling edge raw value input, without filtering |
+
 
 
 

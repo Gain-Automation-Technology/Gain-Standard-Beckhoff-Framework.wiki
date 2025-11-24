@@ -47,19 +47,22 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_bIN` | `BOOL` | Start Timer |
-| `i_bReset` | `BOOL` | Reset Timer |
-| `i_tmPT` | `TIME` | Total delay Time |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `i_bIN` | `BOOL` |  | Start Timer |
+| `i_bReset` | `BOOL` |  | Reset Timer |
+| `i_tmPT` | `TIME` |  | Total delay Time |
+
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_bQ` | `BOOL` | Output |
-| `q_tmET` | `TIME` | Time count |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `q_bQ` | `BOOL` |  | Output |
+| `q_tmET` | `TIME` |  | Time count |
+
 
 
 

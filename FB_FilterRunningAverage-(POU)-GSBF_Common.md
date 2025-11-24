@@ -35,17 +35,20 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_fValue` | `LREAL` | Unfiltered input value |
-| `i_tmFilterTime` | `TIME` | Filtertime in ms |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `i_fValue` | `LREAL` |  | Unfiltered input value |
+| `i_tmFilterTime` | `TIME` |  | Filtertime in ms |
+
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_fValueFiltered` | `LREAL` | Filtered output value |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `q_fValueFiltered` | `LREAL` |  | Filtered output value |
+
 
 
 

@@ -59,22 +59,25 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_bReqEnable` | `BOOL` |  |
-| `i_bReqReset` | `BOOL` | Reset command, for example, from the FB_AlarmManager |
-| `i_bReqSimulationOn` | `BOOL` | Request simulation, no hardware used/needed |
-| `i_itfAlarmManager` | `` | Interface of the alarm list manager |
-| `i_stPackML_Command` | `` |  |
-| `i_itfPackML_StatusManager` | `` |  |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `i_bReqEnable` | `BOOL` |  |  |
+| `i_bReqReset` | `BOOL` |  | Reset command, for example, from the FB_AlarmManager |
+| `i_bReqSimulationOn` | `BOOL` | FALSE | Request simulation, no hardware used/needed |
+| `i_itfAlarmManager` | `` |  | Interface of the alarm list manager |
+| `i_stPackML_Command` | `` |  |  |
+| `i_itfPackML_StatusManager` | `` |  |  |
+
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_bStaEnabled` | `BOOL` |  |
-| `q_stStaPackML` | `` | PackML |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `q_bStaEnabled` | `BOOL` |  |  |
+| `q_stStaPackML` | `` |  | PackML |
+
 
 
 

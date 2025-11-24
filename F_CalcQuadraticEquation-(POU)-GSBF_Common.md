@@ -38,19 +38,22 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_fa` | `LREAL` |  |
-| `i_fb` | `LREAL` |  |
-| `i_fc` | `LREAL` |  |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `i_fa` | `LREAL` |  |  |
+| `i_fb` | `LREAL` |  |  |
+| `i_fc` | `LREAL` |  |  |
+
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_stx` | `` |  |
-| `q_stx2` | `` |  |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `q_stx` | `` |  |  |
+| `q_stx2` | `` |  |  |
+
 
 
 

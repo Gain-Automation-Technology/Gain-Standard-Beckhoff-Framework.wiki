@@ -56,11 +56,14 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_fActualPosition` | `LREAL` |  |
-| `i_fMod` | `LREAL` |  |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `i_fActualPosition` | `LREAL` |  |  |
+| `i_fMod` | `LREAL` |  |  |
+
+
 
 
 

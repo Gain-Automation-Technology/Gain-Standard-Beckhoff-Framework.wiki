@@ -116,14 +116,17 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_bEmrStopOk` | `BOOL` | Emergency stop OK |
-| `i_fOverride` | `LREAL` | Override % for movement |
-| `i_bDisableForward` | `BOOL` | Forward disabled |
-| `i_bDisableReverse` | `BOOL` | Reverse disabled |
-| `i_bDisableAxis` | `BOOL` | Used for external disableling of axis |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `i_bEmrStopOk` | `BOOL` |  | Emergency stop OK |
+| `i_fOverride` | `LREAL` |  | Override % for movement |
+| `i_bDisableForward` | `BOOL` | FALSE | Forward disabled |
+| `i_bDisableReverse` | `BOOL` | FALSE | Reverse disabled |
+| `i_bDisableAxis` | `BOOL` |  | Used for external disableling of axis |
+
+
 
 
 

@@ -37,12 +37,15 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_fCmdValue` | `LREAL` | Commanded value |
-| `i_fActValue` | `LREAL` | Actual value |
-| `i_fWindowSize` | `LREAL` | Window size |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `i_fCmdValue` | `LREAL` |  | Commanded value |
+| `i_fActValue` | `LREAL` |  | Actual value |
+| `i_fWindowSize` | `LREAL` |  | Window size |
+
+
 
 
 

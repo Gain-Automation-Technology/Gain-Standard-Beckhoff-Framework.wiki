@@ -46,19 +46,22 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_bEnable` | `BOOL` | Enable |
-| `i_tmON` | `TIME` | Time Q = TRUE |
-| `i_tmOFF` | `TIME` | Time Q = FALSE |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `i_bEnable` | `BOOL` |  | Enable |
+| `i_tmON` | `TIME` |  | Time Q = TRUE |
+| `i_tmOFF` | `TIME` |  | Time Q = FALSE |
+
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_bStaActive` | `BOOL` | Output pulse on. |
-| `q_bStaActiveOsr` | `BOOL` | One shot rising at pulse on. |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `q_bStaActive` | `BOOL` |  | Output pulse on. |
+| `q_bStaActiveOsr` | `BOOL` |  | One shot rising at pulse on. |
+
 
 
 

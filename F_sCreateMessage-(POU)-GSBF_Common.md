@@ -37,20 +37,23 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_sMessageType` | `STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)` |  |
-| `i_sStartCharacters` | `STRING` |  |
-| `i_sStopCharacters` | `STRING` |  |
-| `i_sSeparationCharacters` | `STRING` |  |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `i_sMessageType` | `STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)` |  |  |
+| `i_sStartCharacters` | `STRING` |  |  |
+| `i_sStopCharacters` | `STRING` |  |  |
+| `i_sSeparationCharacters` | `STRING` |  |  |
+
+
 
 
 
 
 ## InOuts
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `iq_asMessageSegments` | `ARRAY[1..GVL_TcpIpResponder.c_nMaxMessageSeqments-2] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)` |  |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `iq_asMessageSegments` | `ARRAY[1..GVL_TcpIpResponder.c_nMaxMessageSeqments-2] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)` |  |  |
 
 

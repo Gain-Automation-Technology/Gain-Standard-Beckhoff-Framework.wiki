@@ -53,13 +53,16 @@ classDiagram
 
 
 
+
+
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_bStaReading` | `BOOL` | Busy reading XML |
-| `q_bStaWriting` | `BOOL` | Busy writing XML |
-| `q_bStaError` | `BOOL` | Error status |
-| `q_nErrorCode` | `UDINT` | TC3 XML error code |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `q_bStaReading` | `BOOL` |  | Busy reading XML |
+| `q_bStaWriting` | `BOOL` |  | Busy writing XML |
+| `q_bStaError` | `BOOL` |  | Error status |
+| `q_nErrorCode` | `UDINT` |  | TC3 XML error code |
+
 
 
 

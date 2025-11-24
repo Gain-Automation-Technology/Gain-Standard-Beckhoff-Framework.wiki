@@ -32,11 +32,14 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_stCntrlBits` | `` |  |
-| `i_eActState` | `` |  |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `i_stCntrlBits` | `` |  |  |
+| `i_eActState` | `` |  |  |
+
+
 
 
 

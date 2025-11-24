@@ -50,21 +50,24 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_fRawValue` | `LREAL` | Raw/Un-scaled value of analogue input in engineering units |
-| `i_fRawMinValue` | `LREAL` | Min value of input |
-| `i_fRawMaxValue` | `LREAL` | Max value of input |
-| `i_fScaledMinValue` | `LREAL` | Min value of output |
-| `i_fScaledMaxValue` | `LREAL` | Max value of output |
-| `i_bCfgLimitValToMinMax` | `BOOL` | Limit the scaled value to the min max scaled value |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `i_fRawValue` | `LREAL` |  | Raw/Un-scaled value of analogue input in engineering units |
+| `i_fRawMinValue` | `LREAL` |  | Min value of input |
+| `i_fRawMaxValue` | `LREAL` |  | Max value of input |
+| `i_fScaledMinValue` | `LREAL` |  | Min value of output |
+| `i_fScaledMaxValue` | `LREAL` |  | Max value of output |
+| `i_bCfgLimitValToMinMax` | `BOOL` | TRUE | Limit the scaled value to the min max scaled value |
+
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_fOutputValue` | `LREAL` | Scaled value output |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `q_fOutputValue` | `LREAL` |  | Scaled value output |
+
 
 
 

@@ -47,22 +47,25 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_fV1` | `LREAL` | Start speed v1[<0, =0, >0] |
-| `i_fA1` | `LREAL` | Start Acceleration |
-| `i_fV2` | `LREAL` | End speed v2 [<0, =0, >0] mit v1<>v2 |
-| `i_fAcc` | `LREAL` | Acceleration [>0] |
-| `i_fDec` | `LREAL` | Deceleration [>0] |
-| `i_fJerk` | `LREAL` | Jerk [>0] |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `i_fV1` | `LREAL` |  | Start speed v1[<0, =0, >0] |
+| `i_fA1` | `LREAL` |  | Start Acceleration |
+| `i_fV2` | `LREAL` |  | End speed v2 [<0, =0, >0] mit v1<>v2 |
+| `i_fAcc` | `LREAL` |  | Acceleration [>0] |
+| `i_fDec` | `LREAL` |  | Deceleration [>0] |
+| `i_fJerk` | `LREAL` |  | Jerk [>0] |
+
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_fDistance` | `LREAL` | Calculated distance |
-| `q_tTime` | `LREAL` | Calculated time |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `q_fDistance` | `LREAL` |  | Calculated distance |
+| `q_tTime` | `LREAL` |  | Calculated time |
+
 
 
 

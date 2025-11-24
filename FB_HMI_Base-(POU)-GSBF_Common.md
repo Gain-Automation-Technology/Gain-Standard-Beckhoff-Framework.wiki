@@ -49,10 +49,13 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_itfModule` | `` | Interface of the linked CM, EM, unit or other function which has ITF_Hmi_ModuleBase implemented |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `i_itfModule` | `` |  | Interface of the linked CM, EM, unit or other function which has ITF_Hmi_ModuleBase implemented |
+
+
 
 
 

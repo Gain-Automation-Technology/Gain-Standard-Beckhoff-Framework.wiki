@@ -38,13 +38,16 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_fVelocity` | `LREAL` | Mandatory value |
-| `i_fDistance` | `LREAL` | Mandatory value |
-| `i_fAcceleration` | `LREAL` | If not avaliable set to zero |
-| `i_fJerk` | `LREAL` | if not avaliable set to zero |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `i_fVelocity` | `LREAL` |  | Mandatory value |
+| `i_fDistance` | `LREAL` |  | Mandatory value |
+| `i_fAcceleration` | `LREAL` |  | If not avaliable set to zero |
+| `i_fJerk` | `LREAL` |  | if not avaliable set to zero |
+
+
 
 
 

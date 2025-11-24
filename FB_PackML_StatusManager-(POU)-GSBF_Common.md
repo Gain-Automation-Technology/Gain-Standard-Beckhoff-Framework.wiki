@@ -51,10 +51,13 @@ classDiagram
 
 
 
+
+
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_astPackML_status` | `` | Array with PackML statusses per FB_PackML |
+| Name | Type | Init | Description |
+| ---- | ---- | ---- | ----------- |
+| `q_astPackML_status` | `` |  | Array with PackML statusses per FB_PackML |
+
 
 
 
