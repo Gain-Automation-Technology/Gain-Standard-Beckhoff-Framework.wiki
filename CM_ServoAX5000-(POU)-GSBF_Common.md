@@ -10,12 +10,13 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_ServoAX5000/CM_ServoAX5000
 
 # CM_ServoAX5000 (FUNCTION_BLOCK)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
-- [Outputs](#outputs)
-- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 

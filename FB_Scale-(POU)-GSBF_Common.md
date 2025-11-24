@@ -10,12 +10,14 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Filters/FB_Scale.TcPOU](https://github.com
 
 # FB_Scale (FUNCTION_BLOCK)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 

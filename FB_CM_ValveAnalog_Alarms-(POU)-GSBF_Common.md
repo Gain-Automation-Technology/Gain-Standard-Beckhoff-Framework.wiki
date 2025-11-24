@@ -10,12 +10,12 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Valve/CM_ValveAnalog/_Alarms/FB_CM_V
 
 # FB_CM_ValveAnalog_Alarms (FUNCTION_BLOCK)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 

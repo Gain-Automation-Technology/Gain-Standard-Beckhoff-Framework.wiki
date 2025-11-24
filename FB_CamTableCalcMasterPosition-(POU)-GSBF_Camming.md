@@ -10,13 +10,12 @@ Source: [GSBF_Camming/POUs/5_Auxiliary/NC%20functions/FB_CamTableCalcMasterPosit
 
 # FB_CamTableCalcMasterPosition (FUNCTION_BLOCK)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [InOuts](#inouts)
-- [Properties](#properties)
 - [Methods](#methods)
 
 Calculate the master position from the actual slave position and cam table.

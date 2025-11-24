@@ -10,14 +10,14 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Calc%20Math/F_CalcCubicEquation.TcPOU](htt
 
 # F_CalcCubicEquation (FUNCTION)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [InOuts](#inouts)
-- [Properties](#properties)
-- [Methods](#methods)
 
 Solves x from formula ax3 + bx2 + cx + d = 0.
 See https://www.easycalculation.com/algebra/cubic-equation.php.

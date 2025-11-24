@@ -10,14 +10,14 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Simulation/FB_Simulation.TcPOU](https://gi
 
 # FB_Simulation (FUNCTION_BLOCK)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [InOuts](#inouts)
-- [Properties](#properties)
-- [Methods](#methods)
 
 This function gives easy to use statusses about simulation, such as simulation on, off, osr and osf
 

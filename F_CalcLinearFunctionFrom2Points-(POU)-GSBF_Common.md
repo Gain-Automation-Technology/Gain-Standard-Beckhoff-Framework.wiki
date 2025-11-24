@@ -10,14 +10,14 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Calc%20Math/F_CalcLinearFunctionFrom2Point
 
 # F_CalcLinearFunctionFrom2Points (FUNCTION)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [InOuts](#inouts)
-- [Properties](#properties)
-- [Methods](#methods)
 
 Solves a and b from formula y = ax + b. 
 Inputs x1,y1 and x2,y2.

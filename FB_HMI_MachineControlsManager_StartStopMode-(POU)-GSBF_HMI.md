@@ -10,13 +10,13 @@ Source: [GSBF_HMI/POUs/1_Management_Layer/MachineControlsManagement/FB_HMI_Machi
 
 # FB_HMI_MachineControlsManager_StartStopMode (FUNCTION_BLOCK)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
 - [Outputs](#outputs)
-- [InOuts](#inouts)
-- [Properties](#properties)
 - [Methods](#methods)
 
 HMI project base. 

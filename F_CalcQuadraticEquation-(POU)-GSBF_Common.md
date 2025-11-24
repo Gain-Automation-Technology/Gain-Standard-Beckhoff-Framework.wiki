@@ -10,14 +10,14 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Calc%20Math/F_CalcQuadraticEquation.TcPOU]
 
 # F_CalcQuadraticEquation (FUNCTION)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [InOuts](#inouts)
-- [Properties](#properties)
-- [Methods](#methods)
 
 Solves x from formula ax2 + bx + c = 0. 
 See https://en.wikipedia.org/wiki/Quadratic_equation

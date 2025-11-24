@@ -10,14 +10,13 @@ Source: [GSBF_Common/POUs/5_Auxiliary/PackML/FB_AlarmToPackML.TcPOU](https://git
 
 # FB_AlarmToPackML (FUNCTION_BLOCK)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
-- [Outputs](#outputs)
-- [InOuts](#inouts)
-- [Properties](#properties)
-- [Methods](#methods)
 
 Function to convert alarm state(s) to PackML actions
 

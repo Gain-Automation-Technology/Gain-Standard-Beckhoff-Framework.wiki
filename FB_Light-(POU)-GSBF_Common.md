@@ -10,12 +10,14 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/Light/FB_Light.TcPOU](https://github.co
 
 # FB_Light (FUNCTION_BLOCK)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 

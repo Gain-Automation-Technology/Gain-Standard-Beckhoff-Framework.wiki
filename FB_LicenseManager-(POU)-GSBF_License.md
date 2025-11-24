@@ -10,12 +10,13 @@ Source: [GSBF_License/POUs/1_Management_Layer/LicenseManagement/FB_LicenseManage
 
 # FB_LicenseManager (FUNCTION_BLOCK)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
 - [Outputs](#outputs)
-- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 

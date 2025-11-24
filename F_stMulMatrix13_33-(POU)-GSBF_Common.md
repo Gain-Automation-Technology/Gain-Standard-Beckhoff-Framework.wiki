@@ -10,14 +10,13 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Calc%20Math%20Matrix/F_stMulMatrix13_33.Tc
 
 # F_stMulMatrix13_33 (FUNCTION)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
-- [Outputs](#outputs)
-- [InOuts](#inouts)
-- [Properties](#properties)
-- [Methods](#methods)
 
 This function multiplies an 1x3 matrix with an 3x3 matrix.
 Returns the multiplied 1x3 matrix.

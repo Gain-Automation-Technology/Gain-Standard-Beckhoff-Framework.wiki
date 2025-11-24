@@ -10,12 +10,12 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Encoder/_Hardware/FB_CM_En
 
 # FB_CM_Encoder_Hardware (FUNCTION_BLOCK)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 

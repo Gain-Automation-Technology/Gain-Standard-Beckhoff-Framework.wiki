@@ -10,14 +10,12 @@ Source: [GSBF_Common/POUs/5_Auxiliary/F_tmTaskCycleTime.TcPOU](https://github.co
 
 # F_tmTaskCycleTime (FUNCTION)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [InOuts](#inouts)
-- [Properties](#properties)
-- [Methods](#methods)
 
 Reads the task cycle time from TwinCat system info and scales and converts it to time type. 
 Returns the actual cycle time of the current task.

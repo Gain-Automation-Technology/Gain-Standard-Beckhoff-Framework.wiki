@@ -10,14 +10,13 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Ethercat/EtherCat_NetworkStatus/DUTs/FB_Et
 
 # FB_EtherCat_NetworkStatus_Config (FUNCTION_BLOCK)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [InOuts](#inouts)
 - [Properties](#properties)
-- [Methods](#methods)
 
 
 ## Class Diagram

@@ -10,12 +10,12 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Base/_Config/FB_BaseExt_Config.TcPOU](http
 
 # FB_BaseExt_Config (FUNCTION_BLOCK)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 

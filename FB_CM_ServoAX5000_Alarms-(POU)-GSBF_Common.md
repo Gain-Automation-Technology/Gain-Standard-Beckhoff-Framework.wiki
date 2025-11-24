@@ -10,12 +10,12 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_ServoAX5000/_Alarms/FB_CM_
 
 # FB_CM_ServoAX5000_Alarms (FUNCTION_BLOCK)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 

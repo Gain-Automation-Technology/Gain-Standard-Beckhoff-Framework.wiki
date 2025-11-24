@@ -10,12 +10,13 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Base/FB_CM_Base.TcPOU](https://githu
 
 # FB_CM_Base (FUNCTION_BLOCK)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
-- [Outputs](#outputs)
-- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 

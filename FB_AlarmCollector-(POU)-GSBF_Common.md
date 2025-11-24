@@ -10,12 +10,14 @@ Source: [GSBF_Common/POUs/1_Management_Layer/AlarmManagement/AlarmCollector/FB_A
 
 # FB_AlarmCollector (FUNCTION_BLOCK)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 

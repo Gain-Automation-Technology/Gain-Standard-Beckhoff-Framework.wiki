@@ -10,14 +10,13 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Calc%20Motion%20Functions/F_fCalcFloorModu
 
 # F_fCalcFloorModuloPosition (FUNCTION)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
-- [Outputs](#outputs)
-- [InOuts](#inouts)
-- [Properties](#properties)
-- [Methods](#methods)
 
 Calculate the floor position of the current modulo turn.
 This can be used to calculate the absolute floor position of a modulo servo axis

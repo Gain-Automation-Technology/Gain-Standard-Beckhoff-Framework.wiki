@@ -10,14 +10,13 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Calc%20Motion%20Functions/F_fCalcShortestS
 
 # F_fCalcShortestStopPosition (FUNCTION)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
-- [Outputs](#outputs)
-- [InOuts](#inouts)
-- [Properties](#properties)
-- [Methods](#methods)
 
 This function calculates the shortest position a servo axis can stop with the given deceleration and jerk.
 The axis must run at constant speed.

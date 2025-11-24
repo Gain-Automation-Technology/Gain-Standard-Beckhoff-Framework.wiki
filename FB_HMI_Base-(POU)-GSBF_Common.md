@@ -10,12 +10,13 @@ Source: [GSBF_Common/POUs/5_Auxiliary/HMI/HMI_Base/FB_HMI_Base.TcPOU](https://gi
 
 # FB_HMI_Base (FUNCTION_BLOCK)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
-- [Outputs](#outputs)
-- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 

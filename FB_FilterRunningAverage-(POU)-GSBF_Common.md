@@ -10,14 +10,14 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Filters/FB_FilterRunningAverage.TcPOU](htt
 
 # FB_FilterRunningAverage (FUNCTION_BLOCK)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [InOuts](#inouts)
-- [Properties](#properties)
-- [Methods](#methods)
 
 Filter the value by as running average. See [Wikipedia](https://en.wikipedia.org/wiki/Moving_average) for more information
 

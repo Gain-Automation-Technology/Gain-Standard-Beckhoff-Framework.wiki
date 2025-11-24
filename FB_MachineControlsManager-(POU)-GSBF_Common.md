@@ -10,12 +10,14 @@ Source: [GSBF_Common/POUs/1_Management_Layer/MachineControlsManagement/FB_Machin
 
 # FB_MachineControlsManager (FUNCTION_BLOCK)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 

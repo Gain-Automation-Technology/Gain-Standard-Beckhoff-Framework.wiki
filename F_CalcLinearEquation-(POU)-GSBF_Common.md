@@ -10,14 +10,14 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Calc%20Math/F_CalcLinearEquation.TcPOU](ht
 
 # F_CalcLinearEquation (FUNCTION)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [InOuts](#inouts)
-- [Properties](#properties)
-- [Methods](#methods)
 
 Solve x from formula ax + b = 0.
 See https://www.easycalculation.com/maths-dictionary/linear_equation.html

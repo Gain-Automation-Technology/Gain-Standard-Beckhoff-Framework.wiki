@@ -10,14 +10,12 @@ Source: [GSBF_Common/POUs/1_Management_Layer/AlarmManagement/ProgramError/F_Prog
 
 # F_ProgramError_Reset (FUNCTION)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [InOuts](#inouts)
-- [Properties](#properties)
-- [Methods](#methods)
 
 Function to reset all program errors.
 

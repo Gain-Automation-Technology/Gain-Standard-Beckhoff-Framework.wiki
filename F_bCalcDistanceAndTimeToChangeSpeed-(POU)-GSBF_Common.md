@@ -10,14 +10,14 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Calc%20Motion%20Functions/F_bCalcDistanceA
 
 # F_bCalcDistanceAndTimeToChangeSpeed (FUNCTION)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [InOuts](#inouts)
-- [Properties](#properties)
-- [Methods](#methods)
 
 This function calculates the distance and time needed to change speed.
 Parameters are correct when:

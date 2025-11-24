@@ -10,13 +10,12 @@ Source: [GSBF_HMI/POUs/4_Control_Modules/HMI_CM_MotorDol/HMI_CM_MotorDol.TcPOU](
 
 # HMI_CM_MotorDol (FUNCTION_BLOCK)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [InOuts](#inouts)
-- [Properties](#properties)
 - [Methods](#methods)
 
 This function is used to send HMI requests from the HMI to CM_MotorDol (located in GBL)

@@ -10,12 +10,12 @@ Source: [GSBF_Common/POUs/5_Auxiliary/FileHandling/FB_CreateDirectory/FB_CreateD
 
 # FB_CreateDirectory (FUNCTION_BLOCK)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 

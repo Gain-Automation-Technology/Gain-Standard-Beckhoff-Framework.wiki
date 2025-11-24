@@ -10,14 +10,14 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Ethercat/EtherCat_DisableSlaveAlarm/FB_Eth
 
 # FB_EtherCat_DisableSlaveAlarm (FUNCTION_BLOCK)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
-- [Outputs](#outputs)
 - [InOuts](#inouts)
-- [Properties](#properties)
-- [Methods](#methods)
 
 
 ## Class Diagram

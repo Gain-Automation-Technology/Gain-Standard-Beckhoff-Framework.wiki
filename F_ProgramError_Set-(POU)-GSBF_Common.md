@@ -10,14 +10,13 @@ Source: [GSBF_Common/POUs/1_Management_Layer/AlarmManagement/ProgramError/F_Prog
 
 # F_ProgramError_Set (FUNCTION)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
-- [Outputs](#outputs)
-- [InOuts](#inouts)
-- [Properties](#properties)
-- [Methods](#methods)
 
 Function to set a program error, used throughout the program.
 

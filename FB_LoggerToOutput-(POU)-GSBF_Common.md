@@ -10,12 +10,12 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Logging/FB_LoggerToOutput.TcPOU](https://g
 
 # FB_LoggerToOutput (FUNCTION_BLOCK)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 

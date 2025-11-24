@@ -10,14 +10,14 @@ Source: [GSBF_Common/POUs/5_Auxiliary/TcpIp/TcpIpResponder/F_sParseMessage.TcPOU
 
 # F_sParseMessage (FUNCTION)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
-- [Outputs](#outputs)
 - [InOuts](#inouts)
-- [Properties](#properties)
-- [Methods](#methods)
 
 Function to parse the message, returns BOOL
 

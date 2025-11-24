@@ -10,12 +10,12 @@ Source: [GSBF_Common/POUs/1_Management_Layer/System/FB_System.TcPOU](https://git
 
 # FB_System (FUNCTION_BLOCK)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 

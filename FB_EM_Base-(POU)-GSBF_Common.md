@@ -10,12 +10,14 @@ Source: [GSBF_Common/POUs/3_Equipment_Modules/Base/FB_EM_Base.TcPOU](https://git
 
 # FB_EM_Base (FUNCTION_BLOCK)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 

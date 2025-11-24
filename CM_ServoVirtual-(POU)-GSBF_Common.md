@@ -10,12 +10,12 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Servo_Virtual/CM_ServoVirt
 
 # CM_ServoVirtual (FUNCTION_BLOCK)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 

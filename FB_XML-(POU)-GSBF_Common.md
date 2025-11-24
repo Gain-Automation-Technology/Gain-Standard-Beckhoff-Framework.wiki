@@ -10,12 +10,13 @@ Source: [GSBF_Common/POUs/5_Auxiliary/XML/FB_XML.TcPOU](https://github.com/Gain-
 
 # FB_XML (FUNCTION_BLOCK)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
 - [Outputs](#outputs)
-- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 

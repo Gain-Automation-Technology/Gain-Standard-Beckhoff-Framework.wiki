@@ -10,12 +10,14 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Timers/FB_FlashPulse.TcPOU](https://github
 
 # FB_FlashPulse (FUNCTION_BLOCK)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 

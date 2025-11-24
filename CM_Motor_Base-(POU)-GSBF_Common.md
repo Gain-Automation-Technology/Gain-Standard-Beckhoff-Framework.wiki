@@ -10,12 +10,12 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_Motor_Base/CM_Motor_Base.Tc
 
 # CM_Motor_Base (FUNCTION_BLOCK)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 

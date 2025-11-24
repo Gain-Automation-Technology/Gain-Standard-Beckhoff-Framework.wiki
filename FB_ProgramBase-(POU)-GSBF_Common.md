@@ -10,12 +10,12 @@ Source: [GSBF_Common/POUs/FB_ProgramBase.TcPOU](https://github.com/Gain-Automati
 
 # FB_ProgramBase (FUNCTION_BLOCK)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 

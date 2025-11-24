@@ -10,14 +10,13 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Ethercat/EtherCat_MasterInfo/FB_EthercatMa
 
 # FB_EthercatMasterInfo (FUNCTION_BLOCK)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
 - [Outputs](#outputs)
-- [InOuts](#inouts)
-- [Properties](#properties)
-- [Methods](#methods)
 
 FB to get information/Diagnostics about an Ethercat master device
 Link the EtherCAT Master Diagnosis inputs to the infodata at the hardware device

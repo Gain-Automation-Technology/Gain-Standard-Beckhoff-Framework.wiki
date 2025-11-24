@@ -10,12 +10,14 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Timers/FB_TOF_Retentive.TcPOU](https://git
 
 # FB_TOF_Retentive (FUNCTION_BLOCK)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 - [Outputs](#outputs)
-- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 

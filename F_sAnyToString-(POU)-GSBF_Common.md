@@ -10,14 +10,13 @@ Source: [GSBF_Common/POUs/5_Auxiliary/F_sAnyToString.TcPOU](https://github.com/G
 
 # F_sAnyToString (FUNCTION)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
-- [Outputs](#outputs)
-- [InOuts](#inouts)
-- [Properties](#properties)
-- [Methods](#methods)
 
 / Converts value of input data to string, where the input type can be any of
 / the standard data types.

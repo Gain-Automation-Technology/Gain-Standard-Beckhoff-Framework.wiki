@@ -10,12 +10,12 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/AnalogOutput/_Config/FB_AnalogOutput_Co
 
 # FB_AnalogOutput_Config (FUNCTION_BLOCK)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [InOuts](#inouts)
 - [Properties](#properties)
 - [Methods](#methods)
 

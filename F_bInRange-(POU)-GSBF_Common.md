@@ -10,14 +10,12 @@ Source: [GSBF_Common/POUs/5_Auxiliary/F_bInRange.TcPOU](https://github.com/Gain-
 
 # F_bInRange (FUNCTION)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [InOuts](#inouts)
-- [Properties](#properties)
-- [Methods](#methods)
 
 Function that checks whether i_fVar is between (in range of) i_fMin and i_fMax.
 Returns TRUE if in range, FALSE if not or if range invalid.

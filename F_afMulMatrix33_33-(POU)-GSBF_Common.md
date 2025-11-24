@@ -10,14 +10,13 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Calc%20Math%20Matrix/F_afMulMatrix33_33.Tc
 
 # F_afMulMatrix33_33 (FUNCTION)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
-- [Outputs](#outputs)
-- [InOuts](#inouts)
-- [Properties](#properties)
-- [Methods](#methods)
 
 This function multiplies an 3x3 matrix with an 3x3 matrix.
 Used for positions in X,Y,Z axis.

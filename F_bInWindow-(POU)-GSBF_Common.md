@@ -10,14 +10,13 @@ Source: [GSBF_Common/POUs/5_Auxiliary/F_bInWindow.TcPOU](https://github.com/Gain
 
 # F_bInWindow (FUNCTION)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
-- [Outputs](#outputs)
-- [InOuts](#inouts)
-- [Properties](#properties)
-- [Methods](#methods)
 
 Function that checks whether actual value (=i_fActValue) is 
 at commanded value (= i_fCmdValue) within the window marging (= i_fWindowSize).

@@ -10,14 +10,13 @@ Source: [GSBF_Common/POUs/5_Auxiliary/InstancePath/FB_ReadInstanceName.TcPOU](ht
 
 # FB_ReadInstanceName (FUNCTION_BLOCK)
 
+
+
+
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
-- [Outputs](#outputs)
-- [InOuts](#inouts)
 - [Properties](#properties)
-- [Methods](#methods)
 
 FB to get the instance name.
 
