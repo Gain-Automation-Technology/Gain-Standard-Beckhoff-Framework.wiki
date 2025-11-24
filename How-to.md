@@ -17,89 +17,51 @@
 </div>
 
 
-## Debugging
-
 ### [How to build a standard sequencer](How-to-build-a-standard-sequencer)
-
-8.8 KB
 
 ---
 
 ### [How to use the logger](How-to-use-the-logger)
 
-6.7 KB
-
 ---
 
-
-## Equipment Modules
-
 ### [How to license the GBL libraries](How-to-license-the-GBL-libraries)
-
-6.5 KB
 
 ---
 
 ### [How to use and configure PackML](How-to-use-and-configure-PackML)
 
-2.7 KB
-
 ---
 
-
-## General
-
 ### [How to change the value of constants in a library (parameter list)](How-to-change-the-value-of-constants-in-a-library-(parameter-list))
-
-0.8 KB
 
 ---
 
 ### [How to make the TC EVENT CLASSES compilable in the FB AlarmHandler](How-to-make-the-TC_EVENT_CLASSES-compilable-in-the-FB_AlarmHandler)
 
-0.4 KB
-
 ---
 
-
-## HMI
-
 ### [How to build a HMI Equipment module](How-to-build-a-HMI-Equipment-module)
-
-1.8 KB
 
 ---
 
 ### [How to build a HMI function for a manager](How-to-build-a-HMI-function-for-a-manager)
 
-5.5 KB
-
 ---
 
 ### [How to build an Equipment Module](How-to-build-an-Equipment-Module)
-
-12.4 KB
 
 ---
 
 ### [How to debug a PLC project with GBL libraries](How-to-debug-a-PLC-project-with-GBL-libraries)
 
-3.0 KB
-
 ---
 
 ### [How to use CM Servo with examples](How-to-use-CM_Servo-with-examples)
 
-3.1 KB
-
 ---
 
-
-## Licensing
-
 ### [How to license with a Gain license](How-to-license-with-a-Gain-license)
-
-1.9 KB
 
 ---
 
@@ -107,7 +69,7 @@
 
 <div style="margin-top: 48px; padding-top: 24px; border-top: 2px solid #e1e5e9; text-align: center; color: #8b949e;">
   <p style="margin: 0; font-size: 14px;">
-    <em>Generated: 21-11-2025 17:13 UTC +02:00</em> • 
+    <em>Generated: 24-11-2025 10:26 UTC +02:00</em> • 
     <a href="https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework-Internal" style="color: #0969da; text-decoration: none;">View Repository</a>
   </p>
 </div>
