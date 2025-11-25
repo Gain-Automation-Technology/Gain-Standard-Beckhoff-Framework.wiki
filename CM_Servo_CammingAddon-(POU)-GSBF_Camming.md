@@ -55,10 +55,13 @@ classDiagram
 
 
 
+
+
 ## Outputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `q_bCamInSync` | `BOOL` |  | CAM IN in sync > axis is coupled and cam is queued |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `q_bCamInSync` | `BOOL` | CAM IN in sync > axis is coupled and cam is queued |
+
 
 
 

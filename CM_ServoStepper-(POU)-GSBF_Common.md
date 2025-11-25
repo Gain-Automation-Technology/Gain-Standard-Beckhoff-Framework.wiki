@@ -117,10 +117,13 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_bExtReferenceSignal` | `BOOL` |  | External reference signal for custom reference methodes |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `i_bExtReferenceSignal` | `BOOL` | External reference signal for custom reference methodes |
+
+
 
 
 

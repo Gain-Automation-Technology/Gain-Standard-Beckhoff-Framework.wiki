@@ -76,18 +76,21 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_stConfig_AF` | `` |  | Configuration |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `i_stConfig_AF` | `` | Configuration |
+
 
 
 
 ## Outputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `q_bStaInPosition` | `BOOL` |  | Motor is in position (and standing still) |
-| `q_fStaPosition` | `LREAL` |  | Motor position |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `q_bStaInPosition` | `BOOL` | Motor is in position (and standing still) |
+| `q_fStaPosition` | `LREAL` | Motor position |
+
 
 
 

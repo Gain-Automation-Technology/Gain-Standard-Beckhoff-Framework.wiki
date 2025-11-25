@@ -66,21 +66,24 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_bCmdHornOn_Continuous` | `BOOL` |  |  |
-| `i_bCmdHornOn_Flashing` | `BOOL` |  |  |
-| `i_bCmdRedLightOn_Continuous` | `BOOL` |  |  |
-| `i_bCmdOrangeLightOn_Continuous` | `BOOL` |  |  |
-| `i_bCmdBlueLightOn_Continuous` | `BOOL` |  |  |
-| `i_bCmdGreenLightOn_Continuous` | `BOOL` |  |  |
-| `i_bCmdWhiteLightOn_Continuous` | `BOOL` |  |  |
-| `i_bCmdRedLightOn_Flashing` | `BOOL` |  |  |
-| `i_bCmdOrangeLightOn_Flashing` | `BOOL` |  |  |
-| `i_bCmdBlueLightOn_Flashing` | `BOOL` |  |  |
-| `i_bCmdGreenLightOn_Flashing` | `BOOL` |  |  |
-| `i_bCmdWhiteLightOn_Flashing` | `BOOL` |  |  |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `i_bCmdHornOn_Continuous` | `BOOL` |  |
+| `i_bCmdHornOn_Flashing` | `BOOL` |  |
+| `i_bCmdRedLightOn_Continuous` | `BOOL` |  |
+| `i_bCmdOrangeLightOn_Continuous` | `BOOL` |  |
+| `i_bCmdBlueLightOn_Continuous` | `BOOL` |  |
+| `i_bCmdGreenLightOn_Continuous` | `BOOL` |  |
+| `i_bCmdWhiteLightOn_Continuous` | `BOOL` |  |
+| `i_bCmdRedLightOn_Flashing` | `BOOL` |  |
+| `i_bCmdOrangeLightOn_Flashing` | `BOOL` |  |
+| `i_bCmdBlueLightOn_Flashing` | `BOOL` |  |
+| `i_bCmdGreenLightOn_Flashing` | `BOOL` |  |
+| `i_bCmdWhiteLightOn_Flashing` | `BOOL` |  |
+
+
 
 
 

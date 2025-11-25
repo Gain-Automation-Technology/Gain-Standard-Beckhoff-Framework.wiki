@@ -60,23 +60,26 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_bReqEnable` | `BOOL` |  | Request to enable the module |
-| `i_bReqReset` | `BOOL` |  | Request reset of all alarms etc.. |
-| `i_bStaSafetyOk` | `BOOL` |  | Emergencystops are Ok |
-| `i_bReqSimulationOn` | `BOOL` | FALSE | Request simulation, no hardware used/needed |
-| `i_itfPackML_Parent` | `` |  | Interface to the parent Omac PackML |
-| `i_itfAlarmCollector_Parent` | `` |  | Interface of the parent alarm collector |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `i_bReqEnable` | `BOOL` | Request to enable the module |
+| `i_bReqReset` | `BOOL` | Request reset of all alarms etc.. |
+| `i_bStaSafetyOk` | `BOOL` | Emergencystops are Ok |
+| `i_bReqSimulationOn` | `BOOL` | Request simulation, no hardware used/needed |
+| `i_itfPackML_Parent` | `` | Interface to the parent Omac PackML |
+| `i_itfAlarmCollector_Parent` | `` | Interface of the parent alarm collector |
+
 
 
 
 ## Outputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `q_bStaEnabled` | `BOOL` |  |  |
-| `q_stStaPackML` | `` |  | PackML |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `q_bStaEnabled` | `BOOL` |  |
+| `q_stStaPackML` | `` | PackML |
+
 
 
 

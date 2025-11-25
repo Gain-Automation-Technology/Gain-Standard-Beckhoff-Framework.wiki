@@ -41,10 +41,13 @@ classDiagram
 
 
 
+
+
 ## Outputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `q_bReqomacPackml_Stop` | `BOOL` |  | Request to omac packml to go to the stop state |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `q_bReqomacPackml_Stop` | `BOOL` | Request to omac packml to go to the stop state |
+
 
 
 

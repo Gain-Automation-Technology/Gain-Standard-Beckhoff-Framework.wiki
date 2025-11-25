@@ -49,20 +49,23 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_bCmdReset` | `BOOL` |  | Request reset running hours |
-| `i_bStaRunning` | `BOOL` |  | Status running (enable counting) |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `i_bCmdReset` | `BOOL` | Request reset running hours |
+| `i_bStaRunning` | `BOOL` | Status running (enable counting) |
+
 
 
 
 ## Outputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `q_nRunningHours` | `DINT` |  | Actual running hours |
-| `q_nRunningMinutes` | `DINT` |  | Actual running minuts |
-| `q_nRunningSeconds` | `DINT` |  | Actual running seconds |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `q_nRunningHours` | `DINT` | Actual running hours |
+| `q_nRunningMinutes` | `DINT` | Actual running minuts |
+| `q_nRunningSeconds` | `DINT` | Actual running seconds |
+
 
 
 

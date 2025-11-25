@@ -34,10 +34,13 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_xData` | `` |  | / Input data |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `i_xData` | `` | / Input data |
+
+
 
 
 

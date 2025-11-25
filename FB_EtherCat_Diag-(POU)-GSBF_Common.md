@@ -54,41 +54,44 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_bExtDiagReq` | `BOOL` |  | external diag request |
-| `i_sIPCNetID` | `` |  | AmsNetId of the IPC |
-| `i_sMasterNetID` | `` |  | AmsNetId of the EtherCAT master device |
-| `i_nMasterDevID` | `UINT` |  |  |
-| `i_nSlaveCount` | `UINT` |  |  |
-| `i_nSlaveCountCfg` | `UINT` |  |  |
-| `i_nMasterDevState` | `WORD` |  |  |
-| `i_nChangeCount` | `UINT` |  |  |
-| `i_bAllFrameWcStatesOK` | `BOOL` |  |  |
-| `i_tmTimeout` | `TIME` | TIME#5S0MS |  |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `i_bExtDiagReq` | `BOOL` | external diag request |
+| `i_sIPCNetID` | `` | AmsNetId of the IPC |
+| `i_sMasterNetID` | `` | AmsNetId of the EtherCAT master device |
+| `i_nMasterDevID` | `UINT` |  |
+| `i_nSlaveCount` | `UINT` |  |
+| `i_nSlaveCountCfg` | `UINT` |  |
+| `i_nMasterDevState` | `WORD` |  |
+| `i_nChangeCount` | `UINT` |  |
+| `i_bAllFrameWcStatesOK` | `BOOL` |  |
+| `i_tmTimeout` | `TIME` |  |
+
 
 
 
 ## Outputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `q_bEtherCATOK` | `BOOL` |  |  |
-| `q_bFrameWcStateError` | `BOOL` |  |  |
-| `q_bSlaveCountError` | `BOOL` |  |  |
-| `q_bMasterDevStateError` | `BOOL` |  |  |
-| `q_stMasterDevState` | `` |  |  |
-| `q_bBusy` | `BOOL` |  |  |
-| `q_bError` | `BOOL` |  |  |
-| `q_nErrorID` | `UDINT` |  |  |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `q_bEtherCATOK` | `BOOL` |  |
+| `q_bFrameWcStateError` | `BOOL` |  |
+| `q_bSlaveCountError` | `BOOL` |  |
+| `q_bMasterDevStateError` | `BOOL` |  |
+| `q_stMasterDevState` | `` |  |
+| `q_bBusy` | `BOOL` |  |
+| `q_bError` | `BOOL` |  |
+| `q_nErrorID` | `UDINT` |  |
+
 
 
 
 ## InOuts
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `iq_astDiagSlaveInfo` | `` |  |  |
-| `iq_astDiagSlaveInfoScanned` | `` |  |  |
-| `iq_arrExcludedSlaveAddresses` | `` |  | -- Alarm Excluded Slave Addresses |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `iq_astDiagSlaveInfo` | `` |  |
+| `iq_astDiagSlaveInfoScanned` | `` |  |
+| `iq_arrExcludedSlaveAddresses` | `` | -- Alarm Excluded Slave Addresses |
 
 

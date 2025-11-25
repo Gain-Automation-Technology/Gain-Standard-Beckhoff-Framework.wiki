@@ -55,28 +55,31 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_bEnable` | `BOOL` |  | Enable |
-| `i_fMinOutputValue` | `LREAL` |  | Minimal limit for output value |
-| `i_fMaxOutputValue` | `LREAL` |  | Maximum limit for output value |
-| `i_fOutputOffsetValue` | `LREAL` |  | Output offset |
-| `i_fSetpoint` | `LREAL` |  | Setpoint value, target value |
-| `i_fProcesValue` | `LREAL` |  | Proces value, actual value |
-| `i_fDeadbandWidthSetpointRatio` | `LREAL` |  | ratio : 1.0 = 100% , 0.0 = 0% |
-| `i_fKp` | `LREAL` |  | Proportional gain constant |
-| `i_fKi` | `LREAL` |  | Integral gain constant |
-| `i_fKd` | `LREAL` |  | Derivative gain constant |
-| `i_tmDt` | `TIME` |  | PID cycle time |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `i_bEnable` | `BOOL` | Enable |
+| `i_fMinOutputValue` | `LREAL` | Minimal limit for output value |
+| `i_fMaxOutputValue` | `LREAL` | Maximum limit for output value |
+| `i_fOutputOffsetValue` | `LREAL` | Output offset |
+| `i_fSetpoint` | `LREAL` | Setpoint value, target value |
+| `i_fProcesValue` | `LREAL` | Proces value, actual value |
+| `i_fDeadbandWidthSetpointRatio` | `LREAL` | ratio : 1.0 = 100% , 0.0 = 0% |
+| `i_fKp` | `LREAL` | Proportional gain constant |
+| `i_fKi` | `LREAL` | Integral gain constant |
+| `i_fKd` | `LREAL` | Derivative gain constant |
+| `i_tmDt` | `TIME` | PID cycle time |
+
 
 
 
 ## Outputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `q_fStaOutput` | `LREAL` |  | Output value |
-| `q_fErrorValue` | `LREAL` |  | Error value |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `q_fStaOutput` | `LREAL` | Output value |
+| `q_fErrorValue` | `LREAL` | Error value |
+
 
 
 

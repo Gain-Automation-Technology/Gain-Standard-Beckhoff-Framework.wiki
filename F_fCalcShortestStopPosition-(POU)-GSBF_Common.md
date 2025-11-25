@@ -40,15 +40,18 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_fActualSpeed` | `LREAL` |  | Actual speed, must be constant |
-| `i_fActualAcceleration` | `LREAL` |  |  |
-| `i_fActualPosition` | `LREAL` |  | Actual position |
-| `i_fDeceleration` | `LREAL` |  | Deceleration [>0] |
-| `i_fJerk` | `LREAL` |  | Jerk [>0] |
-| `i_fTolerance` | `LREAL` |  | Extra tolerance to avoid moving backwards |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `i_fActualSpeed` | `LREAL` | Actual speed, must be constant |
+| `i_fActualAcceleration` | `LREAL` |  |
+| `i_fActualPosition` | `LREAL` | Actual position |
+| `i_fDeceleration` | `LREAL` | Deceleration [>0] |
+| `i_fJerk` | `LREAL` | Jerk [>0] |
+| `i_fTolerance` | `LREAL` | Extra tolerance to avoid moving backwards |
+
+
 
 
 

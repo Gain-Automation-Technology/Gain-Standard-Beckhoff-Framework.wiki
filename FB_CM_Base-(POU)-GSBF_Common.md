@@ -61,14 +61,17 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_bReqEnable` | `BOOL` | FALSE | Request to enable the module. When not enabled then all actions and alarms are disabled. |
-| `i_bReqReset` | `BOOL` |  | Request reset of all alarms. |
-| `i_bAlwManualCtrl` | `BOOL` | FALSE | Allow manual control from HMI block |
-| `i_bReqSimulation` | `BOOL` | FALSE | Request simulation, no hardware used/needed |
-| `i_itfAlarmCollector_Parent` | `` |  | Interface of the parent alarm collector |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `i_bReqEnable` | `BOOL` | Request to enable the module. When not enabled then all actions and alarms are disabled. |
+| `i_bReqReset` | `BOOL` | Request reset of all alarms. |
+| `i_bAlwManualCtrl` | `BOOL` | Allow manual control from HMI block |
+| `i_bReqSimulation` | `BOOL` | Request simulation, no hardware used/needed |
+| `i_itfAlarmCollector_Parent` | `` | Interface of the parent alarm collector |
+
+
 
 
 

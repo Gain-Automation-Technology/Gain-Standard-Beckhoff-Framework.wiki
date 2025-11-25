@@ -54,18 +54,21 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_bReqLightOn` | `BOOL` |  | Request light on |
-| `i_bReqFlashLight` | `BOOL` |  | Request light on (flashing) |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `i_bReqLightOn` | `BOOL` | Request light on |
+| `i_bReqFlashLight` | `BOOL` | Request light on (flashing) |
+
 
 
 
 ## Outputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `q_bStaLightOn` | `BOOL` |  | Status of the Light in button |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `q_bStaLightOn` | `BOOL` | Status of the Light in button |
+
 
 
 

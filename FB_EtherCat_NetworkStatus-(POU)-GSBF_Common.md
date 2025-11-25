@@ -46,19 +46,22 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_bReqEnable` | `BOOL` |  | Enable modules and alarms |
-| `i_bSimulateEcatMasterState_Ok` | `BOOL` |  |  |
-| `i_itfAlarmCollector` | `` |  |  |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `i_bReqEnable` | `BOOL` | Enable modules and alarms |
+| `i_bSimulateEcatMasterState_Ok` | `BOOL` |  |
+| `i_itfAlarmCollector` | `` |  |
+
 
 
 
 ## Outputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `q_bStaNetworkOk` | `BOOL` |  | Network is Ok |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `q_bStaNetworkOk` | `BOOL` | Network is Ok |
+
 
 
 

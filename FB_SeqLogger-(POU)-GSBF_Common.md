@@ -47,19 +47,22 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_nSeq` | `INT` |  | Current Sequencer state |
-| `i_sTextSeqName` | `STRING(50)` |  | text with Sequencer name to be printed within the message |
-| `i_sTextSeqStep` | `STRING(100)` |  | text with Sequencer step name to be printen within the message |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `i_nSeq` | `INT` | Current Sequencer state |
+| `i_sTextSeqName` | `STRING(50)` | text with Sequencer name to be printed within the message |
+| `i_sTextSeqStep` | `STRING(100)` | text with Sequencer step name to be printen within the message |
+
 
 
 
 ## Outputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `q_bEntry` | `BOOL` |  | 1st time step active (Entry) |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `q_bEntry` | `BOOL` | 1st time step active (Entry) |
+
 
 
 

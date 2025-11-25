@@ -43,20 +43,23 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_bReqSimulationOn` | `BOOL` | FALSE | Request simulation, no hardware used/needed |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `i_bReqSimulationOn` | `BOOL` | Request simulation, no hardware used/needed |
+
 
 
 
 ## Outputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `q_bStaOn` | `BOOL` |  | Status simulation is on/active |
-| `q_bStaOff` | `BOOL` |  | Status simulation is off/inactive |
-| `q_bStaOsr` | `BOOL` |  | Status simulation is on/active in the first cycle |
-| `q_bStaOsf` | `BOOL` |  | Status simulation is off/inactive in the first cycle (after it was on/active) |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `q_bStaOn` | `BOOL` | Status simulation is on/active |
+| `q_bStaOff` | `BOOL` | Status simulation is off/inactive |
+| `q_bStaOsr` | `BOOL` | Status simulation is on/active in the first cycle |
+| `q_bStaOsf` | `BOOL` | Status simulation is off/inactive in the first cycle (after it was on/active) |
+
 
 
 

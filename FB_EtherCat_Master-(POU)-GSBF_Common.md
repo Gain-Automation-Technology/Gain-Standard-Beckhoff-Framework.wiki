@@ -39,26 +39,29 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_bReqEnable` | `BOOL` |  | Enable modules and alarms |
-| `i_itfConfig` | `` |  |  |
-| `i_itfAlarmCollector` | `` |  |  |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `i_bReqEnable` | `BOOL` | Enable modules and alarms |
+| `i_itfConfig` | `` |  |
+| `i_itfAlarmCollector` | `` |  |
+
 
 
 
 ## Outputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `q_bStaNetworkOk` | `BOOL` |  | Network is Ok |
-| `q_sEcMasterNetId` | `` |  | AMS NetId |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `q_bStaNetworkOk` | `BOOL` | Network is Ok |
+| `q_sEcMasterNetId` | `` | AMS NetId |
+
 
 
 
 ## InOuts
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `iq_astExcludedSlaveAddresses` | `` |  |  |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `iq_astExcludedSlaveAddresses` | `` |  |
 
 

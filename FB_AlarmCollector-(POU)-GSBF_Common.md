@@ -65,21 +65,24 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_bReqEnable` | `BOOL` | TRUE | Enable (1 = enabled) |
-| `i_bReqReset` | `BOOL` |  | Reset message (1 = reset) |
-| `i_itfAlarmCollector_Parent` | `` |  | Interface to parent alarm collector |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `i_bReqEnable` | `BOOL` | Enable (1 = enabled) |
+| `i_bReqReset` | `BOOL` | Reset message (1 = reset) |
+| `i_itfAlarmCollector_Parent` | `` | Interface to parent alarm collector |
+
 
 
 
 ## Outputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `q_bReqReset` | `BOOL` |  |  |
-| `q_bOsrReset` | `BOOL` |  |  |
-| `q_bOsfReset` | `BOOL` |  |  |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `q_bReqReset` | `BOOL` |  |
+| `q_bOsrReset` | `BOOL` |  |
+| `q_bOsfReset` | `BOOL` |  |
+
 
 
 

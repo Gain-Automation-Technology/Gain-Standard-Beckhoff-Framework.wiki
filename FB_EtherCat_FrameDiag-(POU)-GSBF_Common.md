@@ -35,18 +35,21 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `wFrmXWcState` | `WORD` |  |  |
-| `wReqZeroMask` | `WORD` | 16#FFFF | / bit TRUE: require wFrmXWcState.bit = FALSE, bit FALSE: ignore wFrmXWcState.bit |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `wFrmXWcState` | `WORD` |  |
+| `wReqZeroMask` | `WORD` | / bit TRUE: require wFrmXWcState.bit = FALSE, bit FALSE: ignore wFrmXWcState.bit |
+
 
 
 
 ## Outputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `bFrameWcStateOK` | `BOOL` |  |  |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `bFrameWcStateOK` | `BOOL` |  |
+
 
 
 

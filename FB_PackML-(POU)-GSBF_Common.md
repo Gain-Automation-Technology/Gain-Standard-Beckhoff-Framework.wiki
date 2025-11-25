@@ -98,18 +98,21 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_itfPackML_Parent` | `` |  | Interface to the parent Omac PackML |
-| `i_stPackML_Command` | `` |  | Commands from a manager (Unit only) |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `i_itfPackML_Parent` | `` | Interface to the parent Omac PackML |
+| `i_stPackML_Command` | `` | Commands from a manager (Unit only) |
+
 
 
 
 ## Outputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `q_stStatus` | `` |  |  |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `q_stStatus` | `` |  |
+
 
 
 

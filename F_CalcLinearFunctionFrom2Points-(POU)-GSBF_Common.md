@@ -40,21 +40,24 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_fx1` | `LREAL` |  |  |
-| `i_fy1` | `LREAL` |  |  |
-| `i_fx2` | `LREAL` |  |  |
-| `i_fy2` | `LREAL` |  |  |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `i_fx1` | `LREAL` |  |
+| `i_fy1` | `LREAL` |  |
+| `i_fx2` | `LREAL` |  |
+| `i_fy2` | `LREAL` |  |
+
 
 
 
 ## Outputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `q_fa` | `LREAL` |  |  |
-| `q_fb` | `LREAL` |  |  |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `q_fa` | `LREAL` |  |
+| `q_fb` | `LREAL` |  |
+
 
 
 

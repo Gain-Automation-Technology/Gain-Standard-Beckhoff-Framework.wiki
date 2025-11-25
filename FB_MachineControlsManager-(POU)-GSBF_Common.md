@@ -77,23 +77,26 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_eCfgCtrlType` | `` |  | Mode manage type, selection by enum E_ModeManager_Type |
-| `i_astPackML_Status` | `` |  |  |
-| `i_nCfgNrOfUsedUnits` | `INT` |  |  |
-| `i_stStackLightPackML_Status` | `` |  | PackML status to control the stack-light |
-| `i_bStaDownStream_NotRunning` | `BOOL` |  | Status needed to control the stack-light |
-| `i_bStaUpStream_NotRunning` | `BOOL` |  | Status needed to control the stack-light |
-| `i_bStaLowOnMaterials` | `BOOL` |  | Status needed to control the stack-light |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `i_eCfgCtrlType` | `` | Mode manage type, selection by enum E_ModeManager_Type |
+| `i_astPackML_Status` | `` |  |
+| `i_nCfgNrOfUsedUnits` | `INT` |  |
+| `i_stStackLightPackML_Status` | `` | PackML status to control the stack-light |
+| `i_bStaDownStream_NotRunning` | `BOOL` | Status needed to control the stack-light |
+| `i_bStaUpStream_NotRunning` | `BOOL` | Status needed to control the stack-light |
+| `i_bStaLowOnMaterials` | `BOOL` | Status needed to control the stack-light |
+
 
 
 
 ## Outputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `q_stPackML_Command` | `` |  |  |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `q_stPackML_Command` | `` |  |
+
 
 
 

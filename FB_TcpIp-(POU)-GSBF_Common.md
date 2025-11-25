@@ -59,32 +59,35 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_sSrvNetId` | `` | '' | AMS ID of TwinCAT TCP IP server. Leave blank when this is the localhost. |
-| `i_sRemoteHost` | `` | '127.0.0.1' | IP address of remote server |
-| `i_nRemotePort` | `UDINT` | 260 | Remote server port |
-| `i_bEnable` | `BOOL` | FALSE | TRUE => Enable/connect, FALSE => Disable/disconnect |
-| `i_tmReconnect` | `TIME` | T#45S | Try to reconnect after this time |
-| `i_tmReceiveTimeout` | `TIME` | T#1S | Receive time-out. When a receive time-out occurs, the connection will be disconnected. After twice this time reconnecting is attempted at intervals of twice or three times this time. |
-| `i_tmSendTimeout` | `TIME` | T#1S | Send time-out. |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `i_sSrvNetId` | `` | AMS ID of TwinCAT TCP IP server. Leave blank when this is the localhost. |
+| `i_sRemoteHost` | `` | IP address of remote server |
+| `i_nRemotePort` | `UDINT` | Remote server port |
+| `i_bEnable` | `BOOL` | TRUE => Enable/connect, FALSE => Disable/disconnect |
+| `i_tmReconnect` | `TIME` | Try to reconnect after this time |
+| `i_tmReceiveTimeout` | `TIME` | Receive time-out. When a receive time-out occurs, the connection will be disconnected. After twice this time reconnecting is attempted at intervals of twice or three times this time. |
+| `i_tmSendTimeout` | `TIME` | Send time-out. |
+
 
 
 
 ## Outputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `q_eState` | `` | eSOCKET_DISCONNECTED | TCP/IP connection state |
-| `q_nSocketHandle` | `` |  | Socket handle of established connection |
-| `q_bNewDataInBuffer` | `BOOL` |  | flag indicating new data is added to the buffer. Use the method 'm_AcknowledgeNewDataInBuffer' to reset this flag. |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `q_eState` | `` | TCP/IP connection state |
+| `q_nSocketHandle` | `` | Socket handle of established connection |
+| `q_bNewDataInBuffer` | `BOOL` | flag indicating new data is added to the buffer. Use the method 'm_AcknowledgeNewDataInBuffer' to reset this flag. |
+
 
 
 
 ## InOuts
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `iq_sReceiveBuffer` | `STRING(255)` |  | Buffer to which received data is added. Their is no overflow protection, make sure the received message will still fit in the buffer's available space. |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `iq_sReceiveBuffer` | `STRING(255)` | Buffer to which received data is added. Their is no overflow protection, make sure the received message will still fit in the buffer's available space. |
 
 ## Properties
 | Name | Type | DataType | Description |

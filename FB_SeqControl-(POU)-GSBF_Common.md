@@ -66,12 +66,15 @@ classDiagram
 
 
 
+
 ## Inputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `i_bReqStart` | `BOOL` |  | Request go to start step at rising edge |
-| `i_rnActSeqStep` | `REFERENCE TO INT` |  |  |
-| `i_sActSeqStep` | `STRING` |  | String value of requested step, only used for stephistory. Use {attribute 'to_string'} by ENUM of sequencesteps |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `i_bReqStart` | `BOOL` | Request go to start step at rising edge |
+| `i_rnActSeqStep` | `REFERENCE TO INT` |  |
+| `i_sActSeqStep` | `STRING` | String value of requested step, only used for stephistory. Use {attribute 'to_string'} by ENUM of sequencesteps |
+
+
 
 
 

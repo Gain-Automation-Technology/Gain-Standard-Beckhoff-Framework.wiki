@@ -49,10 +49,13 @@ classDiagram
 
 
 
+
+
 ## Outputs
-| Name | Type | Init | Description |
-| ---- | ---- | ---- | ----------- |
-| `q_bReqReset` | `BOOL` |  |  |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `q_bReqReset` | `BOOL` |  |
+
 
 
 
