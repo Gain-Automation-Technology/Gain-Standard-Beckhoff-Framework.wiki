@@ -1,4 +1,4 @@
-<p align="left">
+<p align="center">
   <img src=".attachments/Images/gain-logo-header-crop.png" alt="Gain" style="max-width: 420px; width: 100%; height: auto; display: block;" />
   
 </p>
