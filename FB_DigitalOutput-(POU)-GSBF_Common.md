@@ -27,8 +27,7 @@ It also gives the possibility to locally force the digital output.
 ```mermaid
 classDiagram
     class FB_DigitalOutput {
-        +m_ForceOff()
-        +m_ForceOn()
+        +m_Force()
         +m_Main()
         +p_bValue
         +p_itfConfig
@@ -71,21 +70,16 @@ classDiagram
 
 ## Methods
 <details>
-<summary><strong>m_ForceOff</strong></summary>
+<summary><strong>m_Force</strong></summary>
 
-Turn force value off and reset the force value.
-Returns TRUE if forcing is not turned off.
-</details>
-<details>
-<summary><strong>m_ForceOn</strong></summary>
-
-Turn force value on and set the value with i_bValue.
-Returns TRUE if forcing is turned on.
+Method to turn the forcing on and set force value with i_bValue, overrules simulation mode.
+Returns TRUE if forcing is turned ON.
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bValue` | `BOOL` | INPUT |  |
+| `i_bForce` | `BOOL` | INPUT | Set in force mode |
+| `i_bValue` | `BOOL` | INPUT | force value |
 </details>
 <details>
 <summary><strong>m_Main</strong></summary>

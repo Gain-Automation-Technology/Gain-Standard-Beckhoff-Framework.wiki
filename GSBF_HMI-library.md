@@ -55,12 +55,9 @@ _No libraries depend on this library._
 <div>
 <p><em>Source:</em> <code>D:/a/GSBF_Automation/GSBF_Automation/GSBF_HMI/GSBF_HMI</code></p>
 <ul>
-<li><details><summary>Root files (4)</summary>
+<li><details><summary>Root files (1)</summary>
 <ul>
 <li>GlobalTextList.TcGTLO</li>
-<li>Visu_CM_Motor.TcVIS</li>
-<li>Visu_FB_Button.TcVIS</li>
-<li>Visualization Manager.TcVMO</li>
 </ul>
 </details></li>
 <li><details><summary>DUTs</summary>
@@ -141,11 +138,11 @@ _No libraries depend on this library._
 <ul>
 <li><details><summary>DUTs</summary>
 <ul>
-<li>E_Hmi_ButtonType.TcDUT</li>
 <li>E_Hmi_Color.TcDUT</li>
-<li>ST_FromHmi.TcDUT</li>
-<li>ST_Hmi_Button.TcDUT</li>
-<li>ST_ToHmi.TcDUT</li>
+<li>E_HmiButtonType.TcDUT</li>
+<li>ST_HmiButton.TcDUT</li>
+<li>ST_HmiButtonFromHmi.TcDUT</li>
+<li>ST_HmiButtonToHmi.TcDUT</li>
 </ul>
 </details></li>
 </ul>
@@ -157,8 +154,8 @@ _No libraries depend on this library._
 <ul>
 <li><details><summary>DUTs</summary>
 <ul>
-<li>ST_Hmi_Led.TcDUT</li>
-<li>ST_HmiLedStatus.TcDUT</li>
+<li>ST_HmiLed.TcDUT</li>
+<li>ST_HmiLedtoHmi.TcDUT</li>
 </ul>
 </details></li>
 </ul>

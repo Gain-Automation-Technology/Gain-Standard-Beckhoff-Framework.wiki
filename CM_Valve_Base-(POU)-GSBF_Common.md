@@ -39,6 +39,7 @@ classDiagram
         +p_bStaPosReleased
         +p_bAlwManualCtrl : FB_CM_Base
         +p_bStaEnable : FB_CM_Base
+        +p_bStaSimulation : FB_CM_Base
         +p_eAlarmState : FB_CM_Base
         +p_itfAlarmCollector : FB_CM_Base
         +p_sInstancePath : FB_Base
@@ -79,6 +80,7 @@ classDiagram
 | `p_bStaPosReleased` | `BOOL` | CM_Valve_Base | Get the status of the valve when released. Returns TRUE when valve is released, return FALSE when valve is not released |
 | `p_bAlwManualCtrl` | `bool` | FB_CM_Base | Get 'Allow Manual Control'  status |
 | `p_bStaEnable` | `BOOL` | FB_CM_Base | Get 'Enabled'  status |
+| `p_bStaSimulation` | `BOOL` | FB_CM_Base |  |
 | `p_eAlarmState` | `` | FB_CM_Base | Highest active alarm state |
 | `p_itfAlarmCollector` | `` | FB_CM_Base | Status of the Alarm Collector |
 | `p_sInstancePath` | `` | FB_Base |  |

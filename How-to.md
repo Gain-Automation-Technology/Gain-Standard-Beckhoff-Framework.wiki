@@ -16,60 +16,15 @@
   <p style="margin: 0; color: #495057;">Click on any guide below to open it with professional styling and easy navigation. Each guide includes step-by-step instructions, code examples, and helpful tips.</p>
 </div>
 
-
-### [How to build a standard sequencer](How-to-build-a-standard-sequencer)
-
----
-
-### [How to use the logger](How-to-use-the-logger)
-
----
-
-### [How to license the GBL libraries](How-to-license-the-GBL-libraries)
-
----
-
-### [How to use and configure PackML](How-to-use-and-configure-PackML)
-
----
-
-### [How to change the value of constants in a library (parameter list)](How-to-change-the-value-of-constants-in-a-library-(parameter-list))
-
----
-
-### [How to make the TC EVENT CLASSES compilable in the FB AlarmHandler](How-to-make-the-TC_EVENT_CLASSES-compilable-in-the-FB_AlarmHandler)
-
----
-
-### [How to build a HMI Equipment module](How-to-build-a-HMI-Equipment-module)
-
----
-
-### [How to build a HMI function for a manager](How-to-build-a-HMI-function-for-a-manager)
-
----
-
-### [How to build an Equipment Module](How-to-build-an-Equipment-Module)
-
----
-
-### [How to debug a PLC project with GBL libraries](How-to-debug-a-PLC-project-with-GBL-libraries)
-
----
-
-### [How to use CM Servo with examples](How-to-use-CM_Servo-with-examples)
-
----
-
-### [How to license with a Gain license](How-to-license-with-a-Gain-license)
-
----
-
-
+<div style="background: #fff3cd; border: 1px solid #ffeaa7; border-radius: 8px; padding: 24px; text-align: center; margin: 40px 0;">
+  <span style="font-size: 48px; display: block; margin-bottom: 16px;">📭</span>
+  <h3 style="margin: 0 0 8px 0; color: #856404;">No How-to Guides Found</h3>
+  <p style="margin: 0; color: #856404;">No guides are currently available in the repository. Check back later for updates!</p>
+</div>
 
 <div style="margin-top: 48px; padding-top: 24px; border-top: 2px solid #e1e5e9; text-align: center; color: #8b949e;">
   <p style="margin: 0; font-size: 14px;">
-    <em>Generated: 26-11-2025 13:18 UTC +02:00</em> • 
+    <em>Generated: 05-12-2025 10:49 UTC +02:00</em> • 
     <a href="https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework-Internal" style="color: #0969da; text-decoration: none;">View Repository</a>
   </p>
 </div>

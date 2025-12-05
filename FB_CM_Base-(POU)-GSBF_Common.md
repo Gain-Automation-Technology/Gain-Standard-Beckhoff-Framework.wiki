@@ -34,6 +34,7 @@ classDiagram
         +m_Main()
         +p_bAlwManualCtrl
         +p_bStaEnable
+        +p_bStaSimulation
         +p_eAlarmState
         +p_itfAlarmCollector
         +p_sInstancePath : FB_Base
@@ -84,6 +85,7 @@ classDiagram
 | ---- | ---- | ---------- | ----------- |
 | `p_bAlwManualCtrl` | `bool` | FB_CM_Base | Get 'Allow Manual Control'  status |
 | `p_bStaEnable` | `BOOL` | FB_CM_Base | Get 'Enabled'  status |
+| `p_bStaSimulation` | `BOOL` | FB_CM_Base |  |
 | `p_eAlarmState` | `` | FB_CM_Base | Highest active alarm state |
 | `p_itfAlarmCollector` | `` | FB_CM_Base | Status of the Alarm Collector |
 | `p_sInstancePath` | `` | FB_Base |  |

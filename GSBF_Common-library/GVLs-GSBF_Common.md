@@ -9,7 +9,6 @@
 ### Items
 - [GVL_GSBF_Common](GVL_GSBF_Common-(GVL)-GSBF_Common)
 - [GVL_Logger](GVL_Logger-(GVL)-GSBF_Common)
-- [GVL_Network](GVL_Network-(GVL)-GSBF_Common)
 - [GVL_TcpIpResponder](GVL_TcpIpResponder-(GVL)-GSBF_Common)
 - [GVL_TwinCatChecks](GVL_TwinCatChecks-(GVL)-GSBF_Common)
 - [Param_Alarms](Param_Alarms-(GVL)-GSBF_Common)

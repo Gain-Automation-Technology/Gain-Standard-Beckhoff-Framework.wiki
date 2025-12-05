@@ -22,6 +22,7 @@ classDiagram
         <<interface>>
         +p_bAlwManualCtrl : bool
         +p_bStaEnable : BOOL
+        +p_bStaSimulation : BOOL
         +p_eAlarmState : E_Alarm_Severity
         +p_itfAlarmCollector : ITF_AlarmCollector
     }
@@ -53,6 +54,17 @@ Get 'Enabled'  status
 
 ```st
 PROPERTY p_bStaEnable : BOOL
+```
+
+**Access:** Read
+
+</details>
+
+<details>
+<summary><strong>p_bStaSimulation</strong> : BOOL</summary>
+
+```st
+PROPERTY p_bStaSimulation : BOOL
 ```
 
 **Access:** Read

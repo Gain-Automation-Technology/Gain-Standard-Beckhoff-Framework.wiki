@@ -23,8 +23,7 @@ classDiagram
         <<interface>>
         +p_bValue : BOOL
         +p_itfConfig : ITF_DigitalOutput_Config
-        +m_ForceOff() BOOL
-        +m_ForceOn() BOOL
+        +m_Force() BOOL
     }
 
     %% Styling
@@ -35,24 +34,16 @@ classDiagram
 ## Methods
 
 <details>
-<summary><strong>m_ForceOff</strong> → BOOL</summary>
+<summary><strong>m_Force</strong> → BOOL</summary>
 
-Force off
-
-#### Returns
-**BOOL**
-</details>
-
-<details>
-<summary><strong>m_ForceOn</strong> → BOOL</summary>
-
-Force on
+Force
 
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bValue` | `BOOL` | INPUT |  |
+| `i_bForce` | `BOOL` | INPUT | Set in force mode |
+| `i_bValue` | `BOOL` | INPUT | force value |
 
 #### Returns
 **BOOL**

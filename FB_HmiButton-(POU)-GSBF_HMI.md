@@ -34,7 +34,7 @@ classDiagram
         +i_bEnable : BOOL
         +i_bProcessState : BOOL
         +i_bInvisible : BOOL
-        +i_eCfgButtonType : E_Hmi_ButtonType
+        +i_eCfgButtonType : E_HmiButtonType
         +q_bState : BOOL
         +q_bStateOsr : BOOL
         +q_bStateOsf : BOOL
