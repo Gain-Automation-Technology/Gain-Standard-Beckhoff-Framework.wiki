@@ -63,11 +63,7 @@
 
 ### [How to use CM Servo with examples](How-to-use-CM_Servo-with-examples)
 
----
 
-### [How to license with a Gain license](How-to-license-with-a-Gain-license)
-
----
 
 
 
