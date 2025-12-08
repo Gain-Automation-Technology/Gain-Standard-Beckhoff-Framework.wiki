@@ -132,8 +132,11 @@ Returns TRUE if HMI is added.
 
 Main method of the FB
 </details>
+
 ---
+
 ## Implementation Notes
+
 ## Example Usage
 
 ```st
