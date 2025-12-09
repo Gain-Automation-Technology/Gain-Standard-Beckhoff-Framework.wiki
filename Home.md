@@ -62,7 +62,7 @@ This documentation uses standard TwinCAT terminology:
   <strong>ReleaseNotes</strong>
 </div>
 </a>
-<a href="How-to-Contribute" style="flex:1 1 240px; text-decoration:none;">
+<a href="Contribute" style="flex:1 1 240px; text-decoration:none;">
 <div style="border:1px solid #ddd; border-radius:8px; padding:16px; text-align:center;">
   <strong>🤝 How to Contribute</strong>
 </div>
