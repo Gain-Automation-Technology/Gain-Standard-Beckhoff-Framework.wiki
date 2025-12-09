@@ -27,9 +27,9 @@ It also gives the possibility to locally force the digital output.
 ```mermaid
 classDiagram
     class FB_DigitalOutput {
-        +p_bValue
-        +p_itfConfig
-        +p_sInstancePath : FB_Base
+        +p_bValue : BOOL
+        +p_itfConfig : ITF_DigitalOutput_Config
+        +p_sInstancePath : T_MaxString [FB_Base]
         +m_ForceOff()
         +m_ForceOn()
         +m_Main()
@@ -57,10 +57,10 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bValue` | `BOOL` | FB_DigitalOutput | Requested value for output (can be inverted) |
-| `p_itfConfig` | `` | FB_DigitalOutput | Gets the interface to the configuration |
+| `p_bValue` | `BOOL` |  | Requested value for output (can be inverted) |
+| `p_itfConfig` | `` |  | Gets the interface to the configuration |
 | `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods

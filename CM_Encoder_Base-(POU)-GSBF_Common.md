@@ -30,27 +30,32 @@ This control module also gives the possibility to Read/Write certain parameters,
 ```mermaid
 classDiagram
     class CM_Encoder_Base {
-        +p_anActiveCamTables
-        +p_astCamtableState
-        +p_bStaHomed
-        +p_bStaReady
-        +p_fStaActAcc
-        +p_fStaActPos
-        +p_fStaActSpeed
-        +p_fStaActTorque
-        +p_fStaModuloActPos
-        +p_nStaModuloActTurns
-        +p_nStaNCErrorCode
-        +p_pIQAxis
-        +p_rstAxisParameterSet
-        +p_rstAxisRef
-        +p_rstAxisStatus
-        +p_stNcToPlc
-        +p_bAlwManualCtrl : FB_CM_Base
-        +p_bStaEnable : FB_CM_Base
-        +p_eAlarmState : FB_CM_Base
-        +p_itfAlarmCollector : FB_CM_Base
-        +p_sInstancePath : FB_Base
+        +i_bReqEnable : BOOL [FB_CM_Base]
+        +i_bReqReset : BOOL [FB_CM_Base]
+        +i_bAlwManualCtrl : BOOL [FB_CM_Base]
+        +i_bReqSimulation : BOOL [FB_CM_Base]
+        +i_itfAlarmCollector_Parent : ITF_AlarmCollector [FB_CM_Base]
+        +p_anActiveCamTables : ARRAY [0..7] OF UINT
+        +p_astCamtableState : ARRAY[0..7] OF NCTOPLC_AXIS_REF_CAMCOUPLINGSTATE
+        +p_bStaHomed : BOOL
+        +p_bStaReady : BOOL
+        +p_fStaActAcc : LREAL
+        +p_fStaActPos : LREAL
+        +p_fStaActSpeed : LREAL
+        +p_fStaActTorque : LREAL
+        +p_fStaModuloActPos : LREAL
+        +p_nStaModuloActTurns : DINT
+        +p_nStaNCErrorCode : UDINT
+        +p_pIQAxis : POINTER TO AXIS_REF
+        +p_rstAxisParameterSet : REFERENCE TO ST_AxisParameterSet
+        +p_rstAxisRef : REFERENCE TO AXIS_REF
+        +p_rstAxisStatus : REFERENCE TO ST_AxisStatus
+        +p_stNcToPlc : NCTOPLC_AXIS_REF
+        +p_bAlwManualCtrl : bool [FB_CM_Base]
+        +p_bStaEnable : BOOL [FB_CM_Base]
+        +p_eAlarmState : E_Alarm_Severity [FB_CM_Base]
+        +p_itfAlarmCollector : ITF_AlarmCollector [FB_CM_Base]
+        +p_sInstancePath : T_MaxString [FB_Base]
         +m_AddAddOn()
         +m_CalculateBiasOffset()
         +m_FastTask()
@@ -64,7 +69,7 @@ classDiagram
         +m_setServoCommandError()
         +m_UpdateAxisState()
         +m_WritePositionBias()
-        +m_AddHmi() : FB_CM_Base
+        +m_AddHmi() : ITF_Hmi_Base [FB_CM_Base]
     }
 
     class FB_CM_Base {
@@ -97,24 +102,24 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_anActiveCamTables` | `ARRAY [0..7] OF UINT` | CM_Encoder_Base | // Active cam tables |
-| `p_astCamtableState` | `` | CM_Encoder_Base | Couple state of each active cam table |
-| `p_bStaHomed` | `BOOL` | CM_Encoder_Base | Get the status of the axis reference. TRUE = Axis is referenced, FALSE = Axis is not referenced. |
-| `p_bStaReady` | `BOOL` | CM_Encoder_Base | Get status servo is ready to move |
-| `p_fStaActAcc` | `LREAL` | CM_Encoder_Base | Get actual acceleration |
-| `p_fStaActPos` | `LREAL` | CM_Encoder_Base | Get actual position |
-| `p_fStaActSpeed` | `LREAL` | CM_Encoder_Base | Get actual velocity |
-| `p_fStaActTorque` | `LREAL` | CM_Encoder_Base | Get fActualTorque |
-| `p_fStaModuloActPos` | `LREAL` | CM_Encoder_Base | Get actual position modulo |
-| `p_nStaModuloActTurns` | `DINT` | CM_Encoder_Base | Get turns modulo |
-| `p_nStaNCErrorCode` | `UDINT` | CM_Encoder_Base | Get s_nNCError |
-| `p_pIQAxis` | `` | CM_Encoder_Base |  |
-| `p_rstAxisParameterSet` | `` | CM_Encoder_Base | Get reference of s_stParameterSet |
-| `p_rstAxisRef` | `` | CM_Encoder_Base | Get reference of IQ_Axis |
-| `p_rstAxisStatus` | `` | CM_Encoder_Base | Get reference of IQ_Axis.Status |
-| `p_stNcToPlc` | `` | CM_Encoder_Base | Get values of NCTOPLC |
+| `p_anActiveCamTables` | `ARRAY [0..7] OF UINT` |  | // Active cam tables |
+| `p_astCamtableState` | `` |  | Couple state of each active cam table |
+| `p_bStaHomed` | `BOOL` |  | Get the status of the axis reference. TRUE = Axis is referenced, FALSE = Axis is not referenced. |
+| `p_bStaReady` | `BOOL` |  | Get status servo is ready to move |
+| `p_fStaActAcc` | `LREAL` |  | Get actual acceleration |
+| `p_fStaActPos` | `LREAL` |  | Get actual position |
+| `p_fStaActSpeed` | `LREAL` |  | Get actual velocity |
+| `p_fStaActTorque` | `LREAL` |  | Get fActualTorque |
+| `p_fStaModuloActPos` | `LREAL` |  | Get actual position modulo |
+| `p_nStaModuloActTurns` | `DINT` |  | Get turns modulo |
+| `p_nStaNCErrorCode` | `UDINT` |  | Get s_nNCError |
+| `p_pIQAxis` | `` |  |  |
+| `p_rstAxisParameterSet` | `` |  | Get reference of s_stParameterSet |
+| `p_rstAxisRef` | `` |  | Get reference of IQ_Axis |
+| `p_rstAxisStatus` | `` |  | Get reference of IQ_Axis.Status |
+| `p_stNcToPlc` | `` |  | Get values of NCTOPLC |
 | `p_bAlwManualCtrl` | `bool` | FB_CM_Base | Get 'Allow Manual Control'  status |
 | `p_bStaEnable` | `BOOL` | FB_CM_Base | Get 'Enabled'  status |
 | `p_eAlarmState` | `` | FB_CM_Base | Highest active alarm state |
@@ -240,7 +245,7 @@ Returns TRUE if actual position is set with i_fPosition
 <details>
 <summary><strong>m_setServoCommandError</strong></summary>
 
-Set servo command error
+Auto-generated description for setServoCommandError.
 #### Parameters
 
 | Name | Type | Direction | Description |

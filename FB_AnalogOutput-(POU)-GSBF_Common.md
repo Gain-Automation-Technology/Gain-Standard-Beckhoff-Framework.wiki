@@ -27,10 +27,10 @@ It also gives the possibility to locally force the analog output.
 ```mermaid
 classDiagram
     class FB_AnalogOutput {
-        +p_fStaValueRaw
-        +p_fValue
-        +p_itfConfig
-        +p_sInstancePath : FB_Base
+        +p_fStaValueRaw : LREAL
+        +p_fValue : LREAL
+        +p_itfConfig : ITF_AnalogOutput_Config
+        +p_sInstancePath : T_MaxString [FB_Base]
         +m_ForceOff()
         +m_ForceOn()
         +m_Main()
@@ -58,11 +58,11 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_fStaValueRaw` | `LREAL` | FB_AnalogOutput | Raw value of analogue output |
-| `p_fValue` | `LREAL` | FB_AnalogOutput | Output data value in engineering units |
-| `p_itfConfig` | `` | FB_AnalogOutput | Gets the interface to the configuration |
+| `p_fStaValueRaw` | `LREAL` |  | Raw value of analogue output |
+| `p_fValue` | `LREAL` |  | Output data value in engineering units |
+| `p_itfConfig` | `` |  | Gets the interface to the configuration |
 | `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods

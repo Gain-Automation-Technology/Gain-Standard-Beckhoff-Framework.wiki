@@ -29,21 +29,21 @@ This string can then be written to a file.
 ```mermaid
 classDiagram
     class FB_LoggerToFile {
-        +p_bCfgAddColumn_Instance
-        +p_bCfgAddColumn_Position
-        +p_bCfgAddColumn_PouName
-        +p_eCfgFileInterval
-        +p_eSeverityLevel
-        +p_nCfgFileLifeTime
-        +p_nCfgMaxBufferFlushIntervalMs
-        +p_nIsErrorCode
-        +p_rasCfgHeaderParamNames
-        +p_sCfgDirectory
-        +p_sCfgFileExtension
-        +p_sCfgFileName
-        +p_sCfgSeparationChars
-        +p_sInstancePath : FB_Base
-        +FB_Init()
+        +p_bCfgAddColumn_Instance : BOOL
+        +p_bCfgAddColumn_Position : BOOL
+        +p_bCfgAddColumn_PouName : BOOL
+        +p_eCfgFileInterval : E_LogToFile_FileInterval
+        +p_eSeverityLevel : E_LogSeverity
+        +p_nCfgFileLifeTime : UDINT
+        +p_nCfgMaxBufferFlushIntervalMs : UINT
+        +p_nIsErrorCode : UDINT
+        +p_rasCfgHeaderParamNames : REFERENCE TO ARRAY[1..20] OF T_MaxString
+        +p_sCfgDirectory : T_MaxString
+        +p_sCfgFileExtension : STRING(3)
+        +p_sCfgFileName : T_MaxString
+        +p_sCfgSeparationChars : STRING(5)
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +FB_Init() : BOOL
         +m_AddParam()
         +m_Finish()
         +m_InitLog()
@@ -72,21 +72,21 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bCfgAddColumn_Instance` | `BOOL` | FB_LoggerToFile | Configuration: Add column to logfile |
-| `p_bCfgAddColumn_Position` | `BOOL` | FB_LoggerToFile | Configuration: Add column to logfile |
-| `p_bCfgAddColumn_PouName` | `BOOL` | FB_LoggerToFile | Configuration: Add column to logfile |
-| `p_eCfgFileInterval` | `` | FB_LoggerToFile | Interval on which a new file is created |
-| `p_eSeverityLevel` | `` | FB_LoggerToFile | minimum Severity level to log |
-| `p_nCfgFileLifeTime` | `UDINT` | FB_LoggerToFile | File life time in days, when a file lifes after the file-life-time then it is deleted. 0 = Do not delete files |
-| `p_nCfgMaxBufferFlushIntervalMs` | `UINT` | FB_LoggerToFile | Maximum time data stays in buffers in ms |
-| `p_nIsErrorCode` | `UDINT` | FB_LoggerToFile | Errorcode write command |
-| `p_rasCfgHeaderParamNames` | `` | FB_LoggerToFile | Name of the parameter header names. Example 'Parameter1' |
-| `p_sCfgDirectory` | `` | FB_LoggerToFile | Name of the directory. Example 'C:\Log\' |
-| `p_sCfgFileExtension` | `STRING(3)` | FB_LoggerToFile | File name extension Example 'csv' |
-| `p_sCfgFileName` | `` | FB_LoggerToFile | Set the file name without extension and path |
-| `p_sCfgSeparationChars` | `STRING(5)` | FB_LoggerToFile | Separation chars between variables. Example ', ' |
+| `p_bCfgAddColumn_Instance` | `BOOL` |  | Configuration: Add column to logfile |
+| `p_bCfgAddColumn_Position` | `BOOL` |  | Configuration: Add column to logfile |
+| `p_bCfgAddColumn_PouName` | `BOOL` |  | Configuration: Add column to logfile |
+| `p_eCfgFileInterval` | `` |  | Interval on which a new file is created |
+| `p_eSeverityLevel` | `` |  | minimum Severity level to log |
+| `p_nCfgFileLifeTime` | `UDINT` |  | File life time in days, when a file lifes after the file-life-time then it is deleted. 0 = Do not delete files |
+| `p_nCfgMaxBufferFlushIntervalMs` | `UINT` |  | Maximum time data stays in buffers in ms |
+| `p_nIsErrorCode` | `UDINT` |  | Errorcode write command |
+| `p_rasCfgHeaderParamNames` | `` |  | Name of the parameter header names. Example 'Parameter1' |
+| `p_sCfgDirectory` | `` |  | Name of the directory. Example 'C:\Log\' |
+| `p_sCfgFileExtension` | `STRING(3)` |  | File name extension Example 'csv' |
+| `p_sCfgFileName` | `` |  | Set the file name without extension and path |
+| `p_sCfgSeparationChars` | `STRING(5)` |  | Separation chars between variables. Example ', ' |
 | `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods

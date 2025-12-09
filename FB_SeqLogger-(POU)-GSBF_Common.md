@@ -32,7 +32,7 @@ classDiagram
         +i_sTextSeqName : STRING(50)
         +i_sTextSeqStep : STRING(100)
         +q_bEntry : BOOL
-        +p_sInstancePath : FB_Base
+        +p_sInstancePath : T_MaxString [FB_Base]
         +m_Main()
     }
 
@@ -62,7 +62,7 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_sInstancePath` | `` | FB_Base |  |
 
@@ -70,5 +70,5 @@ classDiagram
 <details>
 <summary><strong>m_Main</strong></summary>
 
-Main method implementation
+Auto-generated description for Main.
 </details>

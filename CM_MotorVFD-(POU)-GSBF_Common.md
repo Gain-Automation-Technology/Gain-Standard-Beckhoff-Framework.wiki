@@ -30,29 +30,34 @@ This control module also gives the possibility to move the motor forwards, in re
 ```mermaid
 classDiagram
     class CM_MotorVFD {
-        +p_fActCurrent
-        +p_fActSpeed
-        +p_fReqRampDown
-        +p_fReqRampUp
-        +p_fReqSpeed
-        +p_itfAlarms
-        +p_itfConfig
-        +p_itfHardware
-        +p_itfStatistics
-        +p_bStaReady : CM_Motor_Base
-        +p_bStaRunningFwd : CM_Motor_Base
-        +p_bStaRunningRev : CM_Motor_Base
-        +p_bStaStandstill : CM_Motor_Base
-        +p_bAlwManualCtrl : FB_CM_Base
-        +p_bStaEnable : FB_CM_Base
-        +p_eAlarmState : FB_CM_Base
-        +p_itfAlarmCollector : FB_CM_Base
-        +p_sInstancePath : FB_Base
-        +m_StartFwd() : CM_Motor_Base
-        +m_StartRev() : CM_Motor_Base
-        +m_Stop() : CM_Motor_Base
-        +m_AddHmi() : FB_CM_Base
-        +m_Main() : FB_CM_Base
+        +i_bReqEnable : BOOL [FB_CM_Base]
+        +i_bReqReset : BOOL [FB_CM_Base]
+        +i_bAlwManualCtrl : BOOL [FB_CM_Base]
+        +i_bReqSimulation : BOOL [FB_CM_Base]
+        +i_itfAlarmCollector_Parent : ITF_AlarmCollector [FB_CM_Base]
+        +p_fActCurrent : LREAL
+        +p_fActSpeed : LREAL
+        +p_fReqRampDown : LREAL
+        +p_fReqRampUp : LREAL
+        +p_fReqSpeed : LREAL
+        +p_itfAlarms : ITF_CM_MotorVFD_Alarms
+        +p_itfConfig : ITF_CM_MotorVFD_Config
+        +p_itfHardware : ITF_CM_MotorVFD_Hardware
+        +p_itfStatistics : ITF_CM_Motor_Base_Statistics
+        +p_bStaReady : BOOL [CM_Motor_Base]
+        +p_bStaRunningFwd : BOOL [CM_Motor_Base]
+        +p_bStaRunningRev : BOOL [CM_Motor_Base]
+        +p_bStaStandstill : BOOL [CM_Motor_Base]
+        +p_bAlwManualCtrl : bool [FB_CM_Base]
+        +p_bStaEnable : BOOL [FB_CM_Base]
+        +p_eAlarmState : E_Alarm_Severity [FB_CM_Base]
+        +p_itfAlarmCollector : ITF_AlarmCollector [FB_CM_Base]
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_StartFwd() [CM_Motor_Base]
+        +m_StartRev() [CM_Motor_Base]
+        +m_Stop() [CM_Motor_Base]
+        +m_AddHmi() : ITF_Hmi_Base [FB_CM_Base]
+        +m_Main() [FB_CM_Base]
     }
 
     class CM_Motor_Base {
@@ -85,17 +90,17 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_fActCurrent` | `LREAL` | CM_MotorVFD | Actual speed |
-| `p_fActSpeed` | `LREAL` | CM_MotorVFD | Actual speed |
-| `p_fReqRampDown` | `LREAL` | CM_MotorVFD | Ramp up time in seconds from minimum output value to maximum output value |
-| `p_fReqRampUp` | `LREAL` | CM_MotorVFD | Ramp up time in seconds from minimum output value to maximum output value |
-| `p_fReqSpeed` | `LREAL` | CM_MotorVFD | Set speed to drive |
-| `p_itfAlarms` | `` | CM_MotorVFD | Gets the interface to the alarms |
-| `p_itfConfig` | `` | CM_MotorVFD | Gets the interface to the configuration |
-| `p_itfHardware` | `` | CM_MotorVFD | Gets the interface to the hardware |
-| `p_itfStatistics` | `` | CM_MotorVFD | Gets the interface to the Statistics |
+| `p_fActCurrent` | `LREAL` |  | Actual speed |
+| `p_fActSpeed` | `LREAL` |  | Actual speed |
+| `p_fReqRampDown` | `LREAL` |  | Ramp up time in seconds from minimum output value to maximum output value |
+| `p_fReqRampUp` | `LREAL` |  | Ramp up time in seconds from minimum output value to maximum output value |
+| `p_fReqSpeed` | `LREAL` |  | Set speed to drive |
+| `p_itfAlarms` | `` |  | Gets the interface to the alarms |
+| `p_itfConfig` | `` |  | Gets the interface to the configuration |
+| `p_itfHardware` | `` |  | Gets the interface to the hardware |
+| `p_itfStatistics` | `` |  | Gets the interface to the Statistics |
 | `p_bStaReady` | `BOOL` | CM_Motor_Base | Get a BOOLEAN indicating whether the motor is ready or not |
 | `p_bStaRunningFwd` | `BOOL` | CM_Motor_Base | Get a BOOLEAN indicating whether the motor is moving forward or not |
 | `p_bStaRunningRev` | `BOOL` | CM_Motor_Base | Get a BOOLEAN indicating whether the motor is moving in reverse or not |

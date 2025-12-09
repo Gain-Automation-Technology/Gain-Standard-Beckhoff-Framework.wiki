@@ -29,18 +29,18 @@ classDiagram
         +i_bCmdRaise : BOOL
         +i_sMessage : STRING(Param_Alarms.c_nMaxMessageLength)
         +i_itfAlarmCollector : ITF_AlarmCollector
-        +p_bStaClearable
-        +p_bStaEnabled
-        +p_bStaRaised
-        +p_eAlarmState
-        +p_itfAlarmCollector
-        +p_itfConfig
-        +p_sEventText
-        +p_stIpSourceInfo
-        +p_tmTimeCleared
-        +p_tmTimeRaised
-        +p_sInstancePath : FB_Base
-        +m_AddExtension()
+        +p_bStaClearable : BOOL
+        +p_bStaEnabled : BOOL
+        +p_bStaRaised : BOOL
+        +p_eAlarmState : E_Alarm_Severity
+        +p_itfAlarmCollector : ITF_AlarmCollector
+        +p_itfConfig : ITF_AlarmHandler_Config
+        +p_sEventText : STRING(255)
+        +p_stIpSourceInfo : I_TcSourceInfo
+        +p_tmTimeCleared : LTIME
+        +p_tmTimeRaised : LTIME
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_AddExtension() : BOOL
         +m_CmdClear()
         +m_CmdRaise()
         +m_Main()
@@ -75,18 +75,18 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bStaClearable` | `BOOL` | FB_AlarmHandler | Alarm can be cleared |
-| `p_bStaEnabled` | `BOOL` | FB_AlarmHandler | Alarm is enabled |
-| `p_bStaRaised` | `BOOL` | FB_AlarmHandler | Alarm is raised |
-| `p_eAlarmState` | `` | FB_AlarmHandler | Active alarm state |
-| `p_itfAlarmCollector` | `` | FB_AlarmHandler | Gets the interface to the configuration |
-| `p_itfConfig` | `` | FB_AlarmHandler | Gets the interface to the configuration |
-| `p_sEventText` | `STRING(255)` | FB_AlarmHandler | Additional event text of the alarm |
-| `p_stIpSourceInfo` | `` | FB_AlarmHandler | Interface to the alarm source |
-| `p_tmTimeCleared` | `LTIME` | FB_AlarmHandler | Tiime when alarm is cleared |
-| `p_tmTimeRaised` | `LTIME` | FB_AlarmHandler | Time when alarm is raised |
+| `p_bStaClearable` | `BOOL` |  | Alarm can be cleared |
+| `p_bStaEnabled` | `BOOL` |  | Alarm is enabled |
+| `p_bStaRaised` | `BOOL` |  | Alarm is raised |
+| `p_eAlarmState` | `` |  | Active alarm state |
+| `p_itfAlarmCollector` | `` |  | Gets the interface to the configuration |
+| `p_itfConfig` | `` |  | Gets the interface to the configuration |
+| `p_sEventText` | `STRING(255)` |  | Additional event text of the alarm |
+| `p_stIpSourceInfo` | `` |  | Interface to the alarm source |
+| `p_tmTimeCleared` | `LTIME` |  | Tiime when alarm is cleared |
+| `p_tmTimeRaised` | `LTIME` |  | Time when alarm is raised |
 | `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
@@ -127,7 +127,7 @@ Main method of the Alarm handler
 <details>
 <summary><strong>m_Update</strong></summary>
 
-Set value
+Auto-generated description for Update.
 #### Parameters
 
 | Name | Type | Direction | Description |

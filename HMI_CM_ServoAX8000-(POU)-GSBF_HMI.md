@@ -38,7 +38,6 @@ classDiagram
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_eCfgMoveAbs` | `` |  | Used move function to move to a requested position |
-| `i_itfModule` | `` | FB_HMI_Base | Interface of the linked CM, EM, unit or other function which has ITF_Hmi_ModuleBase implemented |
 
 
 
@@ -53,5 +52,5 @@ classDiagram
 <details>
 <summary><strong>m_HmiUpdateStates</strong></summary>
 
-Hmi update states
+Auto-generated description for HmiUpdateStates.
 </details>

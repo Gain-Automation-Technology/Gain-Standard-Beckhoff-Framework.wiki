@@ -53,7 +53,7 @@ Move the motor to a specific position
 <details>
 <summary><strong>m_SetPosition</strong> → BOOL</summary>
 
-Set position
+Auto-generated description for SetPosition (returns BOOL).
 
 #### Parameters
 
@@ -62,7 +62,7 @@ Set position
 | `i_fActPosition` | `LREAL` | INPUT | Wanted actual position |
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 ## Properties

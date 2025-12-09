@@ -24,18 +24,18 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_ServoVirtual/_Config/FB_CM
 ```mermaid
 classDiagram
     class FB_CM_ServoVirtual_Config {
-        +p_bEnableManualForward : FB_CM_Servo_Base_Config
-        +p_bEnableManualReverse : FB_CM_Servo_Base_Config
-        +p_itfAlmNotReady : FB_CM_Servo_Base_Config
-        +p_bEnableCalibration : FB_CM_Encoder_Base_Config
-        +p_eAxisType : FB_CM_Encoder_Base_Config
-        +p_fSetReferencePos : FB_CM_Encoder_Base_Config
-        +p_itfAlmAxis : FB_CM_Encoder_Base_Config
-        +p_itfAlmServoCommand : FB_CM_Encoder_Base_Config
-        +p_itfAlmWriteEncoderOffset : FB_CM_Encoder_Base_Config
-        +p_stCfgEventEntry : FB_CM_Base_Config
-        +p_sInstancePath : FB_Base
-        +m_Main() : FB_Base
+        +p_bEnableManualForward : BOOL [FB_CM_Servo_Base_Config]
+        +p_bEnableManualReverse : BOOL [FB_CM_Servo_Base_Config]
+        +p_itfAlmNotReady : ITF_AlarmHandler_Config [FB_CM_Servo_Base_Config]
+        +p_bEnableCalibration : BOOL [FB_CM_Encoder_Base_Config]
+        +p_eAxisType : E_CM_Encoder_AxisType [FB_CM_Encoder_Base_Config]
+        +p_fSetReferencePos : LREAL [FB_CM_Encoder_Base_Config]
+        +p_itfAlmAxis : ITF_AlarmHandler_Config [FB_CM_Encoder_Base_Config]
+        +p_itfAlmServoCommand : ITF_AlarmHandler_Config [FB_CM_Encoder_Base_Config]
+        +p_itfAlmWriteEncoderOffset : ITF_AlarmHandler_Config [FB_CM_Encoder_Base_Config]
+        +p_stCfgEventEntry : TcEventEntry [FB_CM_Base_Config]
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main() [FB_Base]
     }
 
     class FB_CM_Servo_Base_Config {
@@ -60,7 +60,7 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_bEnableManualForward` | `BOOL` | FB_CM_Servo_Base_Config | Get/Set configuration |
 | `p_bEnableManualReverse` | `BOOL` | FB_CM_Servo_Base_Config | Get/Set configuration |

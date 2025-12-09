@@ -40,7 +40,7 @@ classDiagram
         +q_nSocketHandle : t_HSOCKET
         +q_bNewDataInBuffer : BOOL
         +iq_sReceiveBuffer : STRING(255)
-        +p_sInstancePath : FB_Base
+        +p_sInstancePath : T_MaxString [FB_Base]
         +m_AcknowledgeNewDataInBuffer()
         +m_Main()
         +m_Send()
@@ -84,7 +84,7 @@ classDiagram
 | `iq_sReceiveBuffer` | `STRING(255)` |  | Buffer to which received data is added. Their is no overflow protection, make sure the received message will still fit in the buffer's available space. |
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_sInstancePath` | `` | FB_Base |  |
 

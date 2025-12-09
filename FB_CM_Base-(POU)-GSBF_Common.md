@@ -35,11 +35,11 @@ classDiagram
         +i_bAlwManualCtrl : BOOL
         +i_bReqSimulation : BOOL
         +i_itfAlarmCollector_Parent : ITF_AlarmCollector
-        +p_bAlwManualCtrl
-        +p_bStaEnable
-        +p_eAlarmState
-        +p_itfAlarmCollector
-        +p_sInstancePath : FB_Base
+        +p_bAlwManualCtrl : bool
+        +p_bStaEnable : BOOL
+        +p_eAlarmState : E_Alarm_Severity
+        +p_itfAlarmCollector : ITF_AlarmCollector
+        +p_sInstancePath : T_MaxString [FB_Base]
         +m_AddHmi()
         +m_Main()
     }
@@ -74,12 +74,12 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bAlwManualCtrl` | `bool` | FB_CM_Base | Get 'Allow Manual Control'  status |
-| `p_bStaEnable` | `BOOL` | FB_CM_Base | Get 'Enabled'  status |
-| `p_eAlarmState` | `` | FB_CM_Base | Highest active alarm state |
-| `p_itfAlarmCollector` | `` | FB_CM_Base | Status of the Alarm Collector |
+| `p_bAlwManualCtrl` | `bool` |  | Get 'Allow Manual Control'  status |
+| `p_bStaEnable` | `BOOL` |  | Get 'Enabled'  status |
+| `p_eAlarmState` | `` |  | Highest active alarm state |
+| `p_itfAlarmCollector` | `` |  | Status of the Alarm Collector |
 | `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods

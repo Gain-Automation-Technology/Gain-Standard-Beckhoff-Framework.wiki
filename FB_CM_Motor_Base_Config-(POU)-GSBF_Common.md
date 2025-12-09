@@ -24,13 +24,13 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_Motor_Base/_Config/FB_CM_Mo
 ```mermaid
 classDiagram
     class FB_CM_Motor_Base_Config {
-        +p_bCfgEnableReverse
-        +p_tmCfgOutputStartDelay
-        +p_tmCfgReversingDelay
-        +p_tmCfgStartDelay
-        +p_stCfgEventEntry : FB_CM_Base_Config
-        +p_sInstancePath : FB_Base
-        +m_Main() : FB_Base
+        +p_bCfgEnableReverse : BOOL
+        +p_tmCfgOutputStartDelay : TIME
+        +p_tmCfgReversingDelay : TIME
+        +p_tmCfgStartDelay : TIME
+        +p_stCfgEventEntry : TcEventEntry [FB_CM_Base_Config]
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main() [FB_Base]
     }
 
     class FB_CM_Base_Config {
@@ -55,12 +55,12 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bCfgEnableReverse` | `BOOL` | FB_CM_Motor_Base_Config | Get/Set configuration |
-| `p_tmCfgOutputStartDelay` | `TIME` | FB_CM_Motor_Base_Config | Get/Set configuration |
-| `p_tmCfgReversingDelay` | `TIME` | FB_CM_Motor_Base_Config | Get/Set configuration |
-| `p_tmCfgStartDelay` | `TIME` | FB_CM_Motor_Base_Config | Get/Set configuration |
+| `p_bCfgEnableReverse` | `BOOL` |  | Get/Set configuration |
+| `p_tmCfgOutputStartDelay` | `TIME` |  | Get/Set configuration |
+| `p_tmCfgReversingDelay` | `TIME` |  | Get/Set configuration |
+| `p_tmCfgStartDelay` | `TIME` |  | Get/Set configuration |
 | `p_stCfgEventEntry` | `` | FB_CM_Base_Config | Optional. Event entry |
 | `p_sInstancePath` | `` | FB_Base |  |
 

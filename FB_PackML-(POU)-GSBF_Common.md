@@ -29,24 +29,24 @@ classDiagram
         +i_itfPackML_Parent : ITF_PackML_Parent
         +i_stPackML_Command : ST_PackML_Command
         +q_stStatus : ST_PackML_Status
-        +p_bAlwStateChange
-        +p_bCfgEnable
-        +p_bStaEnabled
-        +p_bStateComplete
-        +p_bStateEntry
-        +p_bSubStateEntry
-        +p_eActCntrlCmd
-        +p_eActMode
-        +p_eActReqMode
-        +p_eActReqState
-        +p_eActState
-        +p_eReqMode
-        +p_itfStatusManager
-        +p_nActReqSubState
-        +p_nActSubState
-        +p_tmStateTime
-        +p_sInstancePath : FB_Base
-        +m_AddChild()
+        +p_bAlwStateChange : BOOL
+        +p_bCfgEnable : BOOL
+        +p_bStaEnabled : BOOL
+        +p_bStateComplete : BOOL
+        +p_bStateEntry : BOOL
+        +p_bSubStateEntry : BOOL
+        +p_eActCntrlCmd : E_PackML_CntrlCmd
+        +p_eActMode : E_PackML_Mode
+        +p_eActReqMode : E_PackML_Mode
+        +p_eActReqState : E_PackML_State
+        +p_eActState : E_PackML_State
+        +p_eReqMode : E_PackML_Mode
+        +p_itfStatusManager : ITF_PackML_StatusManager
+        +p_nActReqSubState : INT
+        +p_nActSubState : INT
+        +p_tmStateTime : TIME
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_AddChild() : BOOL
         +m_Main()
         +m_ReqAbort()
         +m_ReqClear()
@@ -59,7 +59,7 @@ classDiagram
         +m_ReqSuspend()
         +m_ReqUnhold()
         +m_ReqUnsuspend()
-        +m_SetChildCommand()
+        +m_SetChildCommand() : BOOL
         +m_UpdateStatus()
     }
 
@@ -112,31 +112,31 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bAlwStateChange` | `BOOL` | FB_PackML |  |
-| `p_bCfgEnable` | `BOOL` | FB_PackML |  |
-| `p_bStaEnabled` | `BOOL` | FB_PackML |  |
-| `p_bStateComplete` | `BOOL` | FB_PackML |  |
-| `p_bStateEntry` | `BOOL` | FB_PackML |  |
-| `p_bSubStateEntry` | `BOOL` | FB_PackML |  |
-| `p_eActCntrlCmd` | `` | FB_PackML |  |
-| `p_eActMode` | `` | FB_PackML |  |
-| `p_eActReqMode` | `` | FB_PackML |  |
-| `p_eActReqState` | `` | FB_PackML |  |
-| `p_eActState` | `` | FB_PackML |  |
-| `p_eReqMode` | `` | FB_PackML |  |
-| `p_itfStatusManager` | `` | FB_PackML |  |
-| `p_nActReqSubState` | `INT` | FB_PackML |  |
-| `p_nActSubState` | `INT` | FB_PackML |  |
-| `p_tmStateTime` | `TIME` | FB_PackML |  |
+| `p_bAlwStateChange` | `BOOL` |  |  |
+| `p_bCfgEnable` | `BOOL` |  |  |
+| `p_bStaEnabled` | `BOOL` |  |  |
+| `p_bStateComplete` | `BOOL` |  |  |
+| `p_bStateEntry` | `BOOL` |  |  |
+| `p_bSubStateEntry` | `BOOL` |  |  |
+| `p_eActCntrlCmd` | `` |  |  |
+| `p_eActMode` | `` |  |  |
+| `p_eActReqMode` | `` |  |  |
+| `p_eActReqState` | `` |  |  |
+| `p_eActState` | `` |  |  |
+| `p_eReqMode` | `` |  |  |
+| `p_itfStatusManager` | `` |  |  |
+| `p_nActReqSubState` | `INT` |  |  |
+| `p_nActSubState` | `INT` |  |  |
+| `p_tmStateTime` | `TIME` |  |  |
 | `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>
 <summary><strong>m_AddChild</strong> → BOOL</summary>
 
-Add child
+Auto-generated description for AddChild (returns BOOL).
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -230,7 +230,7 @@ Returns TRUE if actual state is NOT Suspending and NOT Suspended.
 <details>
 <summary><strong>m_SetChildCommand</strong> → BOOL</summary>
 
-Set child command
+Auto-generated description for SetChildCommand (returns BOOL).
 #### Parameters
 
 | Name | Type | Direction | Description |

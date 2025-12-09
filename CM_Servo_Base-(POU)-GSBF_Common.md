@@ -34,40 +34,45 @@ classDiagram
         +i_bDisableForward : BOOL
         +i_bDisableReverse : BOOL
         +i_bDisableAxis : BOOL
-        +p_anActiveCamTables
-        +p_astCamtableState
-        +p_bStaAxisPowerOn
-        +p_bStaInPos
-        +p_bStaInPositionTolerance
-        +p_bStaInSynchronizedMotion
-        +p_bStaReady
-        +p_eStaCoupleState
-        +p_fStaActTorque
-        +p_fStaModuloSetPos
-        +p_fStaPosDiff
-        +p_fStaReqPosition
-        +p_fStaSetAcc
-        +p_fStaSetJerk
-        +p_fStaSetPos
-        +p_fStaSetVelo
-        +p_nModuloSetTurns
-        +p_bStaHomed : CM_Encoder_Base
-        +p_fStaActAcc : CM_Encoder_Base
-        +p_fStaActPos : CM_Encoder_Base
-        +p_fStaActSpeed : CM_Encoder_Base
-        +p_fStaModuloActPos : CM_Encoder_Base
-        +p_nStaModuloActTurns : CM_Encoder_Base
-        +p_nStaNCErrorCode : CM_Encoder_Base
-        +p_pIQAxis : CM_Encoder_Base
-        +p_rstAxisParameterSet : CM_Encoder_Base
-        +p_rstAxisRef : CM_Encoder_Base
-        +p_rstAxisStatus : CM_Encoder_Base
-        +p_stNcToPlc : CM_Encoder_Base
-        +p_bAlwManualCtrl : FB_CM_Base
-        +p_bStaEnable : FB_CM_Base
-        +p_eAlarmState : FB_CM_Base
-        +p_itfAlarmCollector : FB_CM_Base
-        +p_sInstancePath : FB_Base
+        +i_bReqEnable : BOOL [FB_CM_Base]
+        +i_bReqReset : BOOL [FB_CM_Base]
+        +i_bAlwManualCtrl : BOOL [FB_CM_Base]
+        +i_bReqSimulation : BOOL [FB_CM_Base]
+        +i_itfAlarmCollector_Parent : ITF_AlarmCollector [FB_CM_Base]
+        +p_anActiveCamTables : ARRAY [0..7] OF UINT
+        +p_astCamtableState : ARRAY[0..7] OF NCTOPLC_AXIS_REF_CAMCOUPLINGSTATE
+        +p_bStaAxisPowerOn : BOOL
+        +p_bStaInPos : BOOL
+        +p_bStaInPositionTolerance : BOOL
+        +p_bStaInSynchronizedMotion : BOOL
+        +p_bStaReady : BOOL
+        +p_eStaCoupleState : E_CM_Servo_CoupleState
+        +p_fStaActTorque : LREAL
+        +p_fStaModuloSetPos : LREAL
+        +p_fStaPosDiff : LREAL
+        +p_fStaReqPosition : LREAL
+        +p_fStaSetAcc : LREAL
+        +p_fStaSetJerk : LREAL
+        +p_fStaSetPos : LREAL
+        +p_fStaSetVelo : LREAL
+        +p_nModuloSetTurns : DINT
+        +p_bStaHomed : BOOL [CM_Encoder_Base]
+        +p_fStaActAcc : LREAL [CM_Encoder_Base]
+        +p_fStaActPos : LREAL [CM_Encoder_Base]
+        +p_fStaActSpeed : LREAL [CM_Encoder_Base]
+        +p_fStaModuloActPos : LREAL [CM_Encoder_Base]
+        +p_nStaModuloActTurns : DINT [CM_Encoder_Base]
+        +p_nStaNCErrorCode : UDINT [CM_Encoder_Base]
+        +p_pIQAxis : POINTER TO AXIS_REF [CM_Encoder_Base]
+        +p_rstAxisParameterSet : REFERENCE TO ST_AxisParameterSet [CM_Encoder_Base]
+        +p_rstAxisRef : REFERENCE TO AXIS_REF [CM_Encoder_Base]
+        +p_rstAxisStatus : REFERENCE TO ST_AxisStatus [CM_Encoder_Base]
+        +p_stNcToPlc : NCTOPLC_AXIS_REF [CM_Encoder_Base]
+        +p_bAlwManualCtrl : bool [FB_CM_Base]
+        +p_bStaEnable : BOOL [FB_CM_Base]
+        +p_eAlarmState : E_Alarm_Severity [FB_CM_Base]
+        +p_itfAlarmCollector : ITF_AlarmCollector [FB_CM_Base]
+        +p_sInstancePath : T_MaxString [FB_Base]
         +m_EmrStop()
         +m_FastTask()
         +m_GearIn()
@@ -87,17 +92,17 @@ classDiagram
         +m_PowerOn()
         +m_Stop()
         +m_UpdateAxisState()
-        +m_AddAddOn() : CM_Encoder_Base
-        +m_CalculateBiasOffset() : CM_Encoder_Base
-        +m_NCReadParam() : CM_Encoder_Base
-        +m_NCWriteBoolParam() : CM_Encoder_Base
-        +m_NCWriteParam() : CM_Encoder_Base
-        +m_ResetCalibration() : CM_Encoder_Base
-        +m_SetHomed() : CM_Encoder_Base
-        +m_SetPosition() : CM_Encoder_Base
-        +m_setServoCommandError() : CM_Encoder_Base
-        +m_WritePositionBias() : CM_Encoder_Base
-        +m_AddHmi() : FB_CM_Base
+        +m_AddAddOn() : ITF_CM_ServoAddOn [CM_Encoder_Base]
+        +m_CalculateBiasOffset() : LREAL [CM_Encoder_Base]
+        +m_NCReadParam() : BOOL [CM_Encoder_Base]
+        +m_NCWriteBoolParam() : BOOL [CM_Encoder_Base]
+        +m_NCWriteParam() : BOOL [CM_Encoder_Base]
+        +m_ResetCalibration() : BOOL [CM_Encoder_Base]
+        +m_SetHomed() : BOOL [CM_Encoder_Base]
+        +m_SetPosition() : BOOL [CM_Encoder_Base]
+        +m_setServoCommandError() [CM_Encoder_Base]
+        +m_WritePositionBias() : BOOL [CM_Encoder_Base]
+        +m_AddHmi() : ITF_Hmi_Base [FB_CM_Base]
     }
 
     class CM_Encoder_Base {
@@ -135,25 +140,25 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_anActiveCamTables` | `ARRAY [0..7] OF UINT` | CM_Servo_Base | // Active cam tables |
-| `p_astCamtableState` | `` | CM_Servo_Base | Couple state of each active cam table |
-| `p_bStaAxisPowerOn` | `BOOL` | CM_Servo_Base | Get the status of the Axis. TRUE = enabled, FALSE = disabled. |
-| `p_bStaInPos` | `BOOL` | CM_Servo_Base | Get the status of the position of the axis. TRUE = in position, FALSE = not in position. |
-| `p_bStaInPositionTolerance` | `BOOL` | CM_Servo_Base | Get the status of the position of the axis with tolerance. TRUE = in position, FALSE = not in position. |
-| `p_bStaInSynchronizedMotion` | `BOOL` | CM_Servo_Base | Get the status of servo is synchronised and moves synchronously |
-| `p_bStaReady` | `BOOL` | CM_Servo_Base | Get status servo is ready to move |
-| `p_eStaCoupleState` | `` | CM_Servo_Base | Get couple state |
-| `p_fStaActTorque` | `LREAL` | CM_Servo_Base | Get fActualTorque |
-| `p_fStaModuloSetPos` | `LREAL` | CM_Servo_Base | Get the commanded position modulo |
-| `p_fStaPosDiff` | `LREAL` | CM_Servo_Base | Get actual lag distance |
-| `p_fStaReqPosition` | `LREAL` | CM_Servo_Base | Requested position at the start of a command |
-| `p_fStaSetAcc` | `LREAL` | CM_Servo_Base | Get commanded Acceleration |
-| `p_fStaSetJerk` | `LREAL` | CM_Servo_Base | Get commanded position |
-| `p_fStaSetPos` | `LREAL` | CM_Servo_Base | Get commanded position |
-| `p_fStaSetVelo` | `LREAL` | CM_Servo_Base | Get the commanded speed |
-| `p_nModuloSetTurns` | `DINT` | CM_Servo_Base | Get commanded turns modulo |
+| `p_anActiveCamTables` | `ARRAY [0..7] OF UINT` |  | // Active cam tables |
+| `p_astCamtableState` | `` |  | Couple state of each active cam table |
+| `p_bStaAxisPowerOn` | `BOOL` |  | Get the status of the Axis. TRUE = enabled, FALSE = disabled. |
+| `p_bStaInPos` | `BOOL` |  | Get the status of the position of the axis. TRUE = in position, FALSE = not in position. |
+| `p_bStaInPositionTolerance` | `BOOL` |  | Get the status of the position of the axis with tolerance. TRUE = in position, FALSE = not in position. |
+| `p_bStaInSynchronizedMotion` | `BOOL` |  | Get the status of servo is synchronised and moves synchronously |
+| `p_bStaReady` | `BOOL` |  | Get status servo is ready to move |
+| `p_eStaCoupleState` | `` |  | Get couple state |
+| `p_fStaActTorque` | `LREAL` |  | Get fActualTorque |
+| `p_fStaModuloSetPos` | `LREAL` |  | Get the commanded position modulo |
+| `p_fStaPosDiff` | `LREAL` |  | Get actual lag distance |
+| `p_fStaReqPosition` | `LREAL` |  | Requested position at the start of a command |
+| `p_fStaSetAcc` | `LREAL` |  | Get commanded Acceleration |
+| `p_fStaSetJerk` | `LREAL` |  | Get commanded position |
+| `p_fStaSetPos` | `LREAL` |  | Get commanded position |
+| `p_fStaSetVelo` | `LREAL` |  | Get the commanded speed |
+| `p_nModuloSetTurns` | `DINT` |  | Get commanded turns modulo |
 | `p_bStaHomed` | `BOOL` | CM_Encoder_Base | Get the status of the axis reference. TRUE = Axis is referenced, FALSE = Axis is not referenced. |
 | `p_fStaActAcc` | `LREAL` | CM_Encoder_Base | Get actual acceleration |
 | `p_fStaActPos` | `LREAL` | CM_Encoder_Base | Get actual position |
@@ -578,7 +583,7 @@ Returns TRUE if actual position is set with i_fPosition
 <details>
 <summary><strong>m_setServoCommandError <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GSBF_Common">CM_Encoder_Base</a>)</em></strong></summary>
 
-Set servo command error
+Auto-generated description for setServoCommandError.
 #### Parameters
 
 | Name | Type | Direction | Description |

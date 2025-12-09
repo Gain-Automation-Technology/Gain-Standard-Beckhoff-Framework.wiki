@@ -24,17 +24,17 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorVFD/_Hardware/FB_CM_Mo
 ```mermaid
 classDiagram
     class FB_CM_MotorVFD_Hardware {
-        +p_itfActCurrent
-        +p_itfActSpeed
-        +p_itfDirection
-        +p_itfDriveOverload
-        +p_itfReady
-        +p_itfReset
-        +p_itfRun
-        +p_itfSetSpeed
-        +p_itfThThermOk
-        +p_sInstancePath : FB_Base
-        +m_Main() : FB_Base
+        +p_itfActCurrent : ITF_AnalogInput
+        +p_itfActSpeed : ITF_AnalogInput
+        +p_itfDirection : ITF_DigitalOutput
+        +p_itfDriveOverload : ITF_DigitalInput
+        +p_itfReady : ITF_DigitalInput
+        +p_itfReset : ITF_DigitalOutput
+        +p_itfRun : ITF_DigitalOutput
+        +p_itfSetSpeed : ITF_AnalogOutput
+        +p_itfThThermOk : ITF_DigitalInput
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main() [FB_Base]
     }
 
     class FB_Base {
@@ -59,17 +59,17 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfActCurrent` | `` | FB_CM_MotorVFD_Hardware |  |
-| `p_itfActSpeed` | `` | FB_CM_MotorVFD_Hardware |  |
-| `p_itfDirection` | `` | FB_CM_MotorVFD_Hardware | Get/Set hardware interface |
-| `p_itfDriveOverload` | `` | FB_CM_MotorVFD_Hardware |  |
-| `p_itfReady` | `` | FB_CM_MotorVFD_Hardware |  |
-| `p_itfReset` | `` | FB_CM_MotorVFD_Hardware |  |
-| `p_itfRun` | `` | FB_CM_MotorVFD_Hardware | Get/Set hardware interface |
-| `p_itfSetSpeed` | `` | FB_CM_MotorVFD_Hardware |  |
-| `p_itfThThermOk` | `` | FB_CM_MotorVFD_Hardware | Get/Set hardware interface |
+| `p_itfActCurrent` | `` |  |  |
+| `p_itfActSpeed` | `` |  |  |
+| `p_itfDirection` | `` |  | Get/Set hardware interface |
+| `p_itfDriveOverload` | `` |  |  |
+| `p_itfReady` | `` |  |  |
+| `p_itfReset` | `` |  |  |
+| `p_itfRun` | `` |  | Get/Set hardware interface |
+| `p_itfSetSpeed` | `` |  |  |
+| `p_itfThThermOk` | `` |  | Get/Set hardware interface |
 | `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods

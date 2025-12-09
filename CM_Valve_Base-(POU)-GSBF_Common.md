@@ -30,19 +30,24 @@ These 2 inputs and 2 outputs has to be linked to be able to use them.
 ```mermaid
 classDiagram
     class CM_Valve_Base {
-        +p_bStaPosOff
-        +p_bStaPosOn
-        +p_bStaPosReleased
-        +p_bAlwManualCtrl : FB_CM_Base
-        +p_bStaEnable : FB_CM_Base
-        +p_eAlarmState : FB_CM_Base
-        +p_itfAlarmCollector : FB_CM_Base
-        +p_sInstancePath : FB_Base
+        +i_bReqEnable : BOOL [FB_CM_Base]
+        +i_bReqReset : BOOL [FB_CM_Base]
+        +i_bAlwManualCtrl : BOOL [FB_CM_Base]
+        +i_bReqSimulation : BOOL [FB_CM_Base]
+        +i_itfAlarmCollector_Parent : ITF_AlarmCollector [FB_CM_Base]
+        +p_bStaPosOff : BOOL
+        +p_bStaPosOn : BOOL
+        +p_bStaPosReleased : BOOL
+        +p_bAlwManualCtrl : bool [FB_CM_Base]
+        +p_bStaEnable : BOOL [FB_CM_Base]
+        +p_eAlarmState : E_Alarm_Severity [FB_CM_Base]
+        +p_itfAlarmCollector : ITF_AlarmCollector [FB_CM_Base]
+        +p_sInstancePath : T_MaxString [FB_Base]
         +m_Off()
         +m_On()
         +m_Release()
-        +m_AddHmi() : FB_CM_Base
-        +m_Main() : FB_CM_Base
+        +m_AddHmi() : ITF_Hmi_Base [FB_CM_Base]
+        +m_Main() [FB_CM_Base]
     }
 
     class FB_CM_Base {
@@ -75,11 +80,11 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bStaPosOff` | `BOOL` | CM_Valve_Base | Get the status of the valve when in OFF position. Returns TRUE when valve in OFF position, return FALSE when valve is not in OFF Position |
-| `p_bStaPosOn` | `BOOL` | CM_Valve_Base | Get the status of the valve when in ON position. Returns TRUE when valve in ON position, return FALSE when valve is not in ON Position |
-| `p_bStaPosReleased` | `BOOL` | CM_Valve_Base | Get the status of the valve when released. Returns TRUE when valve is released, return FALSE when valve is not released |
+| `p_bStaPosOff` | `BOOL` |  | Get the status of the valve when in OFF position. Returns TRUE when valve in OFF position, return FALSE when valve is not in OFF Position |
+| `p_bStaPosOn` | `BOOL` |  | Get the status of the valve when in ON position. Returns TRUE when valve in ON position, return FALSE when valve is not in ON Position |
+| `p_bStaPosReleased` | `BOOL` |  | Get the status of the valve when released. Returns TRUE when valve is released, return FALSE when valve is not released |
 | `p_bAlwManualCtrl` | `bool` | FB_CM_Base | Get 'Allow Manual Control'  status |
 | `p_bStaEnable` | `BOOL` | FB_CM_Base | Get 'Enabled'  status |
 | `p_eAlarmState` | `` | FB_CM_Base | Highest active alarm state |

@@ -38,16 +38,16 @@ classDiagram
 <details>
 <summary><strong>m_ForceOff</strong> → BOOL</summary>
 
-Force off
+Auto-generated description for ForceOff (returns BOOL).
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_ForceOn</strong> → BOOL</summary>
 
-Force on
+Auto-generated description for ForceOn (returns BOOL).
 
 #### Parameters
 
@@ -56,7 +56,7 @@ Force on
 | `i_fValue` | `LREAL` | INPUT |  |
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 ## Properties

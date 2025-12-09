@@ -37,8 +37,8 @@ classDiagram
         +q_bStaInputOsf : BOOL
         +q_bStaInputRawOsr : BOOL
         +q_bStaInputRawOsf : BOOL
-        +p_itfConfig
-        +p_sInstancePath : FB_Base
+        +p_itfConfig : ITF_PushButtonLight_Config
+        +p_sInstancePath : T_MaxString [FB_Base]
         +m_Main()
     }
 
@@ -78,9 +78,9 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfConfig` | `` | FB_PushButtonLight | Gets the interface to the configuration |
+| `p_itfConfig` | `` |  | Gets the interface to the configuration |
 | `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods

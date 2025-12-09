@@ -28,8 +28,8 @@ This CM adds the functionality to a CM_ServoX to use camming functions.
 classDiagram
     class CM_Servo_CammingAddon {
         +q_bCamInSync : BOOL
-        +p_itfAxis
-        +FB_init()
+        +p_itfAxis : ITF_CM_Encoder_Base
+        +FB_init() : BOOL
         +m_CamIn()
         +m_CamScale()
         +m_Main()
@@ -61,9 +61,9 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfAxis` | `` | CM_Servo_CammingAddon |  |
+| `p_itfAxis` | `` |  |  |
 
 ## Methods
 <details>

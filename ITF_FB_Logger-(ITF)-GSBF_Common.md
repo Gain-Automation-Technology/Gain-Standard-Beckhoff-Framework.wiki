@@ -50,7 +50,7 @@ classDiagram
 <details>
 <summary><strong>m_AddBoolParam</strong> → <a href="ITF_FB_Logger-%28ITF%29-GSBF_Common">ITF_FB_Logger</a></summary>
 
-Add bool param
+Auto-generated description for AddBoolParam (returns ITF_FB_Logger).
 
 #### Parameters
 
@@ -60,13 +60,13 @@ Add bool param
 | `i_bValue` | `BOOL` | INPUT |  |
 
 #### Returns
-**[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GSBF_Common)**
+**[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GSBF_Common)** - s ITF_FB_Logger).
 </details>
 
 <details>
 <summary><strong>m_AddIntParam</strong> → <a href="ITF_FB_Logger-%28ITF%29-GSBF_Common">ITF_FB_Logger</a></summary>
 
-Add int param
+Auto-generated description for AddIntParam (returns ITF_FB_Logger).
 
 #### Parameters
 
@@ -76,13 +76,13 @@ Add int param
 | `i_nValue` | `LINT` | INPUT |  |
 
 #### Returns
-**[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GSBF_Common)**
+**[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GSBF_Common)** - s ITF_FB_Logger).
 </details>
 
 <details>
 <summary><strong>m_AddLogger</strong> → BOOL</summary>
 
-Add logger
+Auto-generated description for AddLogger (returns BOOL).
 
 #### Parameters
 
@@ -91,13 +91,13 @@ Add logger
 | `i_itfLogger` | [ITF_FB_LogWriter](ITF_FB_LogWriter-%28ITF%29-GSBF_Common) | INPUT |  |
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_AddParam</strong> → <a href="ITF_FB_Logger-%28ITF%29-GSBF_Common">ITF_FB_Logger</a></summary>
 
-Add param
+Auto-generated description for AddParam (returns ITF_FB_Logger).
 
 #### Parameters
 
@@ -107,13 +107,13 @@ Add param
 | `i_Value` | `ANY` | INPUT |  |
 
 #### Returns
-**[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GSBF_Common)**
+**[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GSBF_Common)** - s ITF_FB_Logger).
 </details>
 
 <details>
 <summary><strong>m_AddRealParam</strong> → <a href="ITF_FB_Logger-%28ITF%29-GSBF_Common">ITF_FB_Logger</a></summary>
 
-Add real param
+Auto-generated description for AddRealParam (returns ITF_FB_Logger).
 
 #### Parameters
 
@@ -123,13 +123,13 @@ Add real param
 | `i_fValue` | `LREAL` | INPUT |  |
 
 #### Returns
-**[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GSBF_Common)**
+**[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GSBF_Common)** - s ITF_FB_Logger).
 </details>
 
 <details>
 <summary><strong>m_AddRealParamRound</strong> → <a href="ITF_FB_Logger-%28ITF%29-GSBF_Common">ITF_FB_Logger</a></summary>
 
-Add real param round
+Auto-generated description for AddRealParamRound (returns ITF_FB_Logger).
 
 #### Parameters
 
@@ -140,13 +140,13 @@ Add real param round
 | `i_nNumerOfDecimals` | `INT` | INPUT |  |
 
 #### Returns
-**[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GSBF_Common)**
+**[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GSBF_Common)** - s ITF_FB_Logger).
 </details>
 
 <details>
 <summary><strong>m_AddStringParam</strong> → <a href="ITF_FB_Logger-%28ITF%29-GSBF_Common">ITF_FB_Logger</a></summary>
 
-Add string param
+Auto-generated description for AddStringParam (returns ITF_FB_Logger).
 
 #### Parameters
 
@@ -156,13 +156,13 @@ Add string param
 | `i_sValue` | `T_MaxString` | INPUT |  |
 
 #### Returns
-**[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GSBF_Common)**
+**[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GSBF_Common)** - s ITF_FB_Logger).
 </details>
 
 <details>
 <summary><strong>m_AddUIntParam</strong> → <a href="ITF_FB_Logger-%28ITF%29-GSBF_Common">ITF_FB_Logger</a></summary>
 
-Add u int param
+Auto-generated description for AddUIntParam (returns ITF_FB_Logger).
 
 #### Parameters
 
@@ -172,13 +172,13 @@ Add u int param
 | `i_nValue` | `ULINT` | INPUT |  |
 
 #### Returns
-**[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GSBF_Common)**
+**[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GSBF_Common)** - s ITF_FB_Logger).
 </details>
 
 <details>
 <summary><strong>m_AddWordParam</strong> → <a href="ITF_FB_Logger-%28ITF%29-GSBF_Common">ITF_FB_Logger</a></summary>
 
-Add word param
+Auto-generated description for AddWordParam (returns ITF_FB_Logger).
 
 #### Parameters
 
@@ -188,13 +188,13 @@ Add word param
 | `i_nValue` | `LWORD` | INPUT |  |
 
 #### Returns
-**[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GSBF_Common)**
+**[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GSBF_Common)** - s ITF_FB_Logger).
 </details>
 
 <details>
 <summary><strong>m_Direct</strong></summary>
 
-Direct
+Auto-generated description for Direct.
 
 #### Parameters
 
@@ -211,7 +211,7 @@ Direct
 <details>
 <summary><strong>m_Finish</strong></summary>
 
-Finish
+Auto-generated description for Finish.
 
 #### Parameters
 
@@ -266,7 +266,7 @@ Method to write the log string containing the header and possible parameters.
 <details>
 <summary><strong>m_InitLog</strong> → <a href="ITF_FB_Logger-%28ITF%29-GSBF_Common">ITF_FB_Logger</a></summary>
 
-Initialize log
+Auto-generated description for InitLog (returns ITF_FB_Logger).
 
 #### Parameters
 
@@ -278,6 +278,6 @@ Initialize log
 | `i_sDescription` | `T_MaxString` | INPUT |  |
 
 #### Returns
-**[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GSBF_Common)**
+**[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GSBF_Common)** - s ITF_FB_Logger).
 </details>
 

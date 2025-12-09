@@ -28,15 +28,15 @@ This string can then be written to the systems output.
 ```mermaid
 classDiagram
     class FB_LoggerToTcEvent {
-        +p_eSeverityLevel
-        +p_sCfgSeparationChars
-        +p_stDebugEventEntry
-        +p_stErrorEventEntry
-        +p_stFatalEventEntry
-        +p_stInfoEventEntry
-        +p_stTraceEventEntry
-        +p_stWarningEventEntry
-        +p_sInstancePath : FB_Base
+        +p_eSeverityLevel : E_LogSeverity
+        +p_sCfgSeparationChars : STRING(5)
+        +p_stDebugEventEntry : TcEventEntry
+        +p_stErrorEventEntry : TcEventEntry
+        +p_stFatalEventEntry : TcEventEntry
+        +p_stInfoEventEntry : TcEventEntry
+        +p_stTraceEventEntry : TcEventEntry
+        +p_stWarningEventEntry : TcEventEntry
+        +p_sInstancePath : T_MaxString [FB_Base]
         +m_AddParam()
         +m_Finish()
         +m_InitLog()
@@ -65,16 +65,16 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_eSeverityLevel` | `` | FB_LoggerToTcEvent | minimum Severity level to log |
-| `p_sCfgSeparationChars` | `STRING(5)` | FB_LoggerToTcEvent | Separation chars between variables. Example ', ' |
-| `p_stDebugEventEntry` | `` | FB_LoggerToTcEvent | Set Debug event entry |
-| `p_stErrorEventEntry` | `` | FB_LoggerToTcEvent | Set Error event entry |
-| `p_stFatalEventEntry` | `` | FB_LoggerToTcEvent | Set Fatal event entry |
-| `p_stInfoEventEntry` | `` | FB_LoggerToTcEvent | Set Info event entry |
-| `p_stTraceEventEntry` | `` | FB_LoggerToTcEvent | Set Trace event entry |
-| `p_stWarningEventEntry` | `` | FB_LoggerToTcEvent | Set Warning event entry |
+| `p_eSeverityLevel` | `` |  | minimum Severity level to log |
+| `p_sCfgSeparationChars` | `STRING(5)` |  | Separation chars between variables. Example ', ' |
+| `p_stDebugEventEntry` | `` |  | Set Debug event entry |
+| `p_stErrorEventEntry` | `` |  | Set Error event entry |
+| `p_stFatalEventEntry` | `` |  | Set Fatal event entry |
+| `p_stInfoEventEntry` | `` |  | Set Info event entry |
+| `p_stTraceEventEntry` | `` |  | Set Trace event entry |
+| `p_stWarningEventEntry` | `` |  | Set Warning event entry |
 | `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods

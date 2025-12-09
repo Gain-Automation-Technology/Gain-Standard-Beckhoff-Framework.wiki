@@ -39,21 +39,21 @@ classDiagram
 <details>
 <summary><strong>m_IncOff</strong></summary>
 
-Inc off
+Auto-generated description for IncOff.
 
 </details>
 
 <details>
 <summary><strong>m_IncOn</strong></summary>
 
-Inc on
+Auto-generated description for IncOn.
 
 </details>
 
 <details>
 <summary><strong>m_IncRelease</strong></summary>
 
-Inc release
+Auto-generated description for IncRelease.
 
 </details>
 

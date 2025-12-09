@@ -32,31 +32,36 @@ This control module also gives the possibility to move the motor to a specific p
 classDiagram
     class CM_MotorDol_AF {
         +i_stConfig_AF : ST_CM_MotorDol_AF_Config
+        +i_bReqEnable : BOOL [FB_CM_Base]
+        +i_bReqReset : BOOL [FB_CM_Base]
+        +i_bAlwManualCtrl : BOOL [FB_CM_Base]
+        +i_bReqSimulation : BOOL [FB_CM_Base]
+        +i_itfAlarmCollector_Parent : ITF_AlarmCollector [FB_CM_Base]
         +q_bStaInPosition : BOOL
         +q_fStaPosition : LREAL
-        +p_bStaInPosition
-        +p_fStaPosition
-        +p_rstConfigAF
-        +p_itfAlarms : CM_MotorDol
-        +p_itfConfig : CM_MotorDol
-        +p_itfHardware : CM_MotorDol
-        +p_itfStatistics : CM_MotorDol
-        +p_bStaReady : CM_Motor_Base
-        +p_bStaRunningFwd : CM_Motor_Base
-        +p_bStaRunningRev : CM_Motor_Base
-        +p_bStaStandstill : CM_Motor_Base
-        +p_bAlwManualCtrl : FB_CM_Base
-        +p_bStaEnable : FB_CM_Base
-        +p_eAlarmState : FB_CM_Base
-        +p_itfAlarmCollector : FB_CM_Base
-        +p_sInstancePath : FB_Base
+        +p_bStaInPosition : BOOL
+        +p_fStaPosition : LREAL
+        +p_rstConfigAF : REFERENCE TO ST_CM_MotorDol_AF_Config
+        +p_itfAlarms : ITF_CM_MotorDol_Alarms [CM_MotorDol]
+        +p_itfConfig : ITF_CM_MotorDol_Config [CM_MotorDol]
+        +p_itfHardware : ITF_CM_MotorDol_Hardware [CM_MotorDol]
+        +p_itfStatistics : ITF_CM_Motor_Base_Statistics [CM_MotorDol]
+        +p_bStaReady : BOOL [CM_Motor_Base]
+        +p_bStaRunningFwd : BOOL [CM_Motor_Base]
+        +p_bStaRunningRev : BOOL [CM_Motor_Base]
+        +p_bStaStandstill : BOOL [CM_Motor_Base]
+        +p_bAlwManualCtrl : bool [FB_CM_Base]
+        +p_bStaEnable : BOOL [FB_CM_Base]
+        +p_eAlarmState : E_Alarm_Severity [FB_CM_Base]
+        +p_itfAlarmCollector : ITF_AlarmCollector [FB_CM_Base]
+        +p_sInstancePath : T_MaxString [FB_Base]
         +m_Main()
         +m_MoveToPosition()
         +m_SetPosition()
         +m_Stop()
-        +m_StartFwd() : CM_Motor_Base
-        +m_StartRev() : CM_Motor_Base
-        +m_AddHmi() : FB_CM_Base
+        +m_StartFwd() [CM_Motor_Base]
+        +m_StartRev() [CM_Motor_Base]
+        +m_AddHmi() : ITF_Hmi_Base [FB_CM_Base]
     }
 
     class CM_MotorDol {
@@ -95,11 +100,11 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bStaInPosition` | `BOOL` | CM_MotorDol_AF | Property that returns BOOLEAN whether the motor is in position or not |
-| `p_fStaPosition` | `LREAL` | CM_MotorDol_AF | Property that returns LREAL with the position of the motor |
-| `p_rstConfigAF` | `` | CM_MotorDol_AF | Property that returns reference to the motors configuration (ST_CM_MotorDol_AF_Config) |
+| `p_bStaInPosition` | `BOOL` |  | Property that returns BOOLEAN whether the motor is in position or not |
+| `p_fStaPosition` | `LREAL` |  | Property that returns LREAL with the position of the motor |
+| `p_rstConfigAF` | `` |  | Property that returns reference to the motors configuration (ST_CM_MotorDol_AF_Config) |
 | `p_itfAlarms` | `` | CM_MotorDol | Gets the interface to the alarms |
 | `p_itfConfig` | `` | CM_MotorDol | Gets the interface to the configuration |
 | `p_itfHardware` | `` | CM_MotorDol | Gets the interface to the hardware |

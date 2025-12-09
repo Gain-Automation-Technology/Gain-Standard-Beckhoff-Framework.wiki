@@ -24,32 +24,32 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_ServoEL72xx/_Config/FB_CM_
 ```mermaid
 classDiagram
     class FB_CM_ServoEL72XX_Config {
-        +p_bEnableManualReference
-        +p_bMotorHasBrake
-        +p_bReqPosAfterReference
-        +p_eSetReferencetype
-        +p_fReqPosAfterReference
-        +p_fSetMaxRefDistance
-        +p_fSetMaxTorque
-        +p_fSetReferenceTorque
-        +p_itfAlmNotRef
-        +p_itfAlmRefRunning
-        +p_itfAlmRefToLong
-        +p_itfAlmServoDrive
-        +p_itfDtReference
-        +p_tmReferenceTimeOut
-        +p_bEnableManualForward : FB_CM_Servo_Base_Config
-        +p_bEnableManualReverse : FB_CM_Servo_Base_Config
-        +p_itfAlmNotReady : FB_CM_Servo_Base_Config
-        +p_bEnableCalibration : FB_CM_Encoder_Base_Config
-        +p_eAxisType : FB_CM_Encoder_Base_Config
-        +p_fSetReferencePos : FB_CM_Encoder_Base_Config
-        +p_itfAlmAxis : FB_CM_Encoder_Base_Config
-        +p_itfAlmServoCommand : FB_CM_Encoder_Base_Config
-        +p_itfAlmWriteEncoderOffset : FB_CM_Encoder_Base_Config
-        +p_stCfgEventEntry : FB_CM_Base_Config
-        +p_sInstancePath : FB_Base
-        +m_Main() : FB_Base
+        +p_bEnableManualReference : BOOL
+        +p_bMotorHasBrake : BOOL
+        +p_bReqPosAfterReference : BOOL
+        +p_eSetReferencetype : E_CM_Servo_ReferenceSwitchType
+        +p_fReqPosAfterReference : LREAL
+        +p_fSetMaxRefDistance : LREAL
+        +p_fSetMaxTorque : LREAL
+        +p_fSetReferenceTorque : LREAL
+        +p_itfAlmNotRef : ITF_AlarmHandler_Config
+        +p_itfAlmRefRunning : ITF_AlarmHandler_Config
+        +p_itfAlmRefToLong : ITF_AlarmHandler_Config
+        +p_itfAlmServoDrive : ITF_AlarmHandler_Config
+        +p_itfDtReference : itf_DigitalInput_Config
+        +p_tmReferenceTimeOut : TIME
+        +p_bEnableManualForward : BOOL [FB_CM_Servo_Base_Config]
+        +p_bEnableManualReverse : BOOL [FB_CM_Servo_Base_Config]
+        +p_itfAlmNotReady : ITF_AlarmHandler_Config [FB_CM_Servo_Base_Config]
+        +p_bEnableCalibration : BOOL [FB_CM_Encoder_Base_Config]
+        +p_eAxisType : E_CM_Encoder_AxisType [FB_CM_Encoder_Base_Config]
+        +p_fSetReferencePos : LREAL [FB_CM_Encoder_Base_Config]
+        +p_itfAlmAxis : ITF_AlarmHandler_Config [FB_CM_Encoder_Base_Config]
+        +p_itfAlmServoCommand : ITF_AlarmHandler_Config [FB_CM_Encoder_Base_Config]
+        +p_itfAlmWriteEncoderOffset : ITF_AlarmHandler_Config [FB_CM_Encoder_Base_Config]
+        +p_stCfgEventEntry : TcEventEntry [FB_CM_Base_Config]
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main() [FB_Base]
     }
 
     class FB_CM_Servo_Base_Config {
@@ -74,22 +74,22 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bEnableManualReference` | `BOOL` | FB_CM_ServoEL72XX_Config | Get/Set configuration |
-| `p_bMotorHasBrake` | `BOOL` | FB_CM_ServoEL72XX_Config | Get/Set configuration |
-| `p_bReqPosAfterReference` | `BOOL` | FB_CM_ServoEL72XX_Config | Get/Set configuration |
-| `p_eSetReferencetype` | `` | FB_CM_ServoEL72XX_Config | Get/Set configuration |
-| `p_fReqPosAfterReference` | `LREAL` | FB_CM_ServoEL72XX_Config | Get/Set configuration |
-| `p_fSetMaxRefDistance` | `LREAL` | FB_CM_ServoEL72XX_Config | Get/Set configuration |
-| `p_fSetMaxTorque` | `LREAL` | FB_CM_ServoEL72XX_Config | Get/Set configuration |
-| `p_fSetReferenceTorque` | `LREAL` | FB_CM_ServoEL72XX_Config | Get/Set configuration |
-| `p_itfAlmNotRef` | `` | FB_CM_ServoEL72XX_Config | Get/Set configuration |
-| `p_itfAlmRefRunning` | `` | FB_CM_ServoEL72XX_Config | Get/Set configuration |
-| `p_itfAlmRefToLong` | `` | FB_CM_ServoEL72XX_Config | Get/Set configuration |
-| `p_itfAlmServoDrive` | `` | FB_CM_ServoEL72XX_Config | Get/Set configuration |
-| `p_itfDtReference` | `` | FB_CM_ServoEL72XX_Config | Get/Set configuration |
-| `p_tmReferenceTimeOut` | `TIME` | FB_CM_ServoEL72XX_Config | Get/Set configuration |
+| `p_bEnableManualReference` | `BOOL` |  | Get/Set configuration |
+| `p_bMotorHasBrake` | `BOOL` |  | Get/Set configuration |
+| `p_bReqPosAfterReference` | `BOOL` |  | Get/Set configuration |
+| `p_eSetReferencetype` | `` |  | Get/Set configuration |
+| `p_fReqPosAfterReference` | `LREAL` |  | Get/Set configuration |
+| `p_fSetMaxRefDistance` | `LREAL` |  | Get/Set configuration |
+| `p_fSetMaxTorque` | `LREAL` |  | Get/Set configuration |
+| `p_fSetReferenceTorque` | `LREAL` |  | Get/Set configuration |
+| `p_itfAlmNotRef` | `` |  | Get/Set configuration |
+| `p_itfAlmRefRunning` | `` |  | Get/Set configuration |
+| `p_itfAlmRefToLong` | `` |  | Get/Set configuration |
+| `p_itfAlmServoDrive` | `` |  | Get/Set configuration |
+| `p_itfDtReference` | `` |  | Get/Set configuration |
+| `p_tmReferenceTimeOut` | `TIME` |  | Get/Set configuration |
 | `p_bEnableManualForward` | `BOOL` | FB_CM_Servo_Base_Config | Get/Set configuration |
 | `p_bEnableManualReverse` | `BOOL` | FB_CM_Servo_Base_Config | Get/Set configuration |
 | `p_itfAlmNotReady` | `` | FB_CM_Servo_Base_Config | Get/Set configuration |

@@ -34,11 +34,11 @@ classDiagram
         +i_itfAlarmCollector_Parent : ITF_AlarmCollector
         +q_bStaEnabled : BOOL
         +q_stStaPackML : ST_PackML_Status
-        +p_bStaEnable
-        +p_bStaSimulation_On
-        +p_itfAlarmCollector
-        +p_rstStaPackML
-        +p_sInstancePath : FB_Base
+        +p_bStaEnable : BOOL
+        +p_bStaSimulation_On : BOOL
+        +p_itfAlarmCollector : ITF_AlarmCollector
+        +p_rstStaPackML : REFERENCE TO ST_PackML_Status
+        +p_sInstancePath : T_MaxString [FB_Base]
         +m_AddHmi()
         +m_Main()
     }
@@ -79,12 +79,12 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bStaEnable` | `BOOL` | FB_EM_Base | Get 'Enabled'  status |
-| `p_bStaSimulation_On` | `BOOL` | FB_EM_Base |  |
-| `p_itfAlarmCollector` | `` | FB_EM_Base | Property to get Alarm Collector status |
-| `p_rstStaPackML` | `` | FB_EM_Base |  |
+| `p_bStaEnable` | `BOOL` |  | Get 'Enabled'  status |
+| `p_bStaSimulation_On` | `BOOL` |  |  |
+| `p_itfAlarmCollector` | `` |  | Property to get Alarm Collector status |
+| `p_rstStaPackML` | `` |  |  |
 | `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods

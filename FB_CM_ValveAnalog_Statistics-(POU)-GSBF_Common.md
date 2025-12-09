@@ -24,19 +24,19 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Valve/CM_ValveAnalog/_Statistics/FB_
 ```mermaid
 classDiagram
     class FB_CM_ValveAnalog_Statistics {
-        +p_tmMoving
-        +p_nCntOff : FB_CM_Valve_Base_Statistics
-        +p_nCntOn : FB_CM_Valve_Base_Statistics
-        +p_nCntRelease : FB_CM_Valve_Base_Statistics
-        +p_nCntFaults : FB_CM_Base_Statistics
-        +p_sInstancePath : FB_Base
+        +p_tmMoving : TIME
+        +p_nCntOff : ULINT [FB_CM_Valve_Base_Statistics]
+        +p_nCntOn : ULINT [FB_CM_Valve_Base_Statistics]
+        +p_nCntRelease : ULINT [FB_CM_Valve_Base_Statistics]
+        +p_nCntFaults : ULINT [FB_CM_Base_Statistics]
+        +p_sInstancePath : T_MaxString [FB_Base]
         +m_Reset()
         +m_SetMovingTime()
-        +m_IncOff() : FB_CM_Valve_Base_Statistics
-        +m_IncOn() : FB_CM_Valve_Base_Statistics
-        +m_IncRelease() : FB_CM_Valve_Base_Statistics
-        +m_IncCntFaults() : FB_CM_Base_Statistics
-        +m_Main() : FB_Base
+        +m_IncOff() [FB_CM_Valve_Base_Statistics]
+        +m_IncOn() [FB_CM_Valve_Base_Statistics]
+        +m_IncRelease() [FB_CM_Valve_Base_Statistics]
+        +m_IncCntFaults() [FB_CM_Base_Statistics]
+        +m_Main() [FB_Base]
     }
 
     class FB_CM_Valve_Base_Statistics {
@@ -61,9 +61,9 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_tmMoving` | `TIME` | FB_CM_ValveAnalog_Statistics |  |
+| `p_tmMoving` | `TIME` |  |  |
 | `p_nCntOff` | `ULINT` | FB_CM_Valve_Base_Statistics |  |
 | `p_nCntOn` | `ULINT` | FB_CM_Valve_Base_Statistics |  |
 | `p_nCntRelease` | `ULINT` | FB_CM_Valve_Base_Statistics |  |
@@ -74,12 +74,12 @@ classDiagram
 <details>
 <summary><strong>m_Reset</strong></summary>
 
-Reset state
+Auto-generated description for Reset.
 </details>
 <details>
 <summary><strong>m_SetMovingTime</strong></summary>
 
-Set moving time
+Auto-generated description for SetMovingTime.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -89,22 +89,22 @@ Set moving time
 <details>
 <summary><strong>m_IncOff <em>(inherited from <a href="FB_CM_Valve_Base_Statistics-%28POU%29-GSBF_Common">FB_CM_Valve_Base_Statistics</a>)</em></strong></summary>
 
-Inc off
+Auto-generated description for IncOff.
 </details>
 <details>
 <summary><strong>m_IncOn <em>(inherited from <a href="FB_CM_Valve_Base_Statistics-%28POU%29-GSBF_Common">FB_CM_Valve_Base_Statistics</a>)</em></strong></summary>
 
-Inc on
+Auto-generated description for IncOn.
 </details>
 <details>
 <summary><strong>m_IncRelease <em>(inherited from <a href="FB_CM_Valve_Base_Statistics-%28POU%29-GSBF_Common">FB_CM_Valve_Base_Statistics</a>)</em></strong></summary>
 
-Inc release
+Auto-generated description for IncRelease.
 </details>
 <details>
 <summary><strong>m_IncCntFaults <em>(inherited from <a href="FB_CM_Base_Statistics-%28POU%29-GSBF_Common">FB_CM_Base_Statistics</a>)</em></strong></summary>
 
-Inc cnt faults
+Auto-generated description for IncCntFaults.
 </details>
 <details>
 <summary><strong>m_Main <em>(inherited from <a href="FB_Base-%28POU%29-GSBF_Common">FB_Base</a>)</em></strong></summary>

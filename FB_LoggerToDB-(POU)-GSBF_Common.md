@@ -28,10 +28,10 @@ This string can then be written to a DB.
 ```mermaid
 classDiagram
     class FB_LoggerToDB {
-        +p_eSeverityLevel
-        +p_nCfgMaxBufferFlushIntervalMs
-        +p_sCfgSeparationChars
-        +p_sInstancePath : FB_Base
+        +p_eSeverityLevel : E_LogSeverity
+        +p_nCfgMaxBufferFlushIntervalMs : UINT
+        +p_sCfgSeparationChars : STRING(5)
+        +p_sInstancePath : T_MaxString [FB_Base]
         +m_AddParam()
         +m_Finish()
         +m_InitLog()
@@ -60,11 +60,11 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_eSeverityLevel` | `` | FB_LoggerToDB | minimum Severity level to log |
-| `p_nCfgMaxBufferFlushIntervalMs` | `UINT` | FB_LoggerToDB | Maximum time data stays in buffers in ms |
-| `p_sCfgSeparationChars` | `STRING(5)` | FB_LoggerToDB | Separation chars between variables. Example ', ' |
+| `p_eSeverityLevel` | `` |  | minimum Severity level to log |
+| `p_nCfgMaxBufferFlushIntervalMs` | `UINT` |  | Maximum time data stays in buffers in ms |
+| `p_sCfgSeparationChars` | `STRING(5)` |  | Separation chars between variables. Example ', ' |
 | `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods

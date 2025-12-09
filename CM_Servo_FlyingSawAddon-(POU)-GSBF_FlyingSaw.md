@@ -26,8 +26,8 @@ This CM adds the functionality to a CM_ServoX to use flying saw functions.
 ```mermaid
 classDiagram
     class CM_Servo_FlyingSawAddon {
-        +p_itfAxis
-        +FB_init()
+        +p_itfAxis : ITF_CM_Encoder_Base
+        +FB_init() : BOOL
         +m_GearInPos()
         +m_GearInSpeed()
         +m_Main()
@@ -55,9 +55,9 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfAxis` | `` | CM_Servo_FlyingSawAddon |  |
+| `p_itfAxis` | `` |  |  |
 
 ## Methods
 <details>

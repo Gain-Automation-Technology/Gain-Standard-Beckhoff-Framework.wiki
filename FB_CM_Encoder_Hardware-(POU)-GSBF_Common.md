@@ -24,8 +24,8 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Encoder/_Hardware/FB_CM_En
 ```mermaid
 classDiagram
     class FB_CM_Encoder_Hardware {
-        +p_sInstancePath : FB_Base
-        +m_Main() : FB_Base
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main() [FB_Base]
     }
 
     class FB_Base {
@@ -50,7 +50,7 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_sInstancePath` | `` | FB_Base |  |
 

@@ -25,14 +25,14 @@ Configuration for an alarm handler
 ```mermaid
 classDiagram
     class FB_AlarmHandler_Config {
-        +p_bCfgAutoReset
-        +p_bCfgEnable
-        +p_eCfgSeverity
-        +p_nCfgId
-        +p_stCfgEventEntry
-        +p_tmCfgDelay
-        +p_sInstancePath : FB_Base
-        +m_Main() : FB_Base
+        +p_bCfgAutoReset : BOOL
+        +p_bCfgEnable : BOOL
+        +p_eCfgSeverity : E_Alarm_Severity
+        +p_nCfgId : LINT
+        +p_stCfgEventEntry : TcEventEntry
+        +p_tmCfgDelay : TIME
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main() [FB_Base]
     }
 
     class FB_Base {
@@ -57,14 +57,14 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bCfgAutoReset` | `BOOL` | FB_AlarmHandler_Config | If true, the alarm will reset itself when CmdRaise is inactive. |
-| `p_bCfgEnable` | `BOOL` | FB_AlarmHandler_Config | If true, the alarm is enabled. |
-| `p_eCfgSeverity` | `` | FB_AlarmHandler_Config |  |
-| `p_nCfgId` | `LINT` | FB_AlarmHandler_Config | Optional event Id |
-| `p_stCfgEventEntry` | `` | FB_AlarmHandler_Config | Optional. Event entry |
-| `p_tmCfgDelay` | `TIME` | FB_AlarmHandler_Config | Alarm delay time |
+| `p_bCfgAutoReset` | `BOOL` |  | If true, the alarm will reset itself when CmdRaise is inactive. |
+| `p_bCfgEnable` | `BOOL` |  | If true, the alarm is enabled. |
+| `p_eCfgSeverity` | `` |  |  |
+| `p_nCfgId` | `LINT` |  | Optional event Id |
+| `p_stCfgEventEntry` | `` |  | Optional. Event entry |
+| `p_tmCfgDelay` | `TIME` |  | Alarm delay time |
 | `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods

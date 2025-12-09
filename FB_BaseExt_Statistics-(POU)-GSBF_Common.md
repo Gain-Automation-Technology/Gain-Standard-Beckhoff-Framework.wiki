@@ -24,9 +24,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Base/_Statistics/FB_BaseExt_Statistics.TcP
 ```mermaid
 classDiagram
     class FB_BaseExt_Statistics {
-        +p_sInstancePath : FB_Base
+        +p_sInstancePath : T_MaxString [FB_Base]
         +m_Reset()
-        +m_Main() : FB_Base
+        +m_Main() [FB_Base]
     }
 
     class FB_Base {
@@ -51,7 +51,7 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_sInstancePath` | `` | FB_Base |  |
 
@@ -59,7 +59,7 @@ classDiagram
 <details>
 <summary><strong>m_Reset</strong></summary>
 
-Reset state
+Auto-generated description for Reset.
 </details>
 <details>
 <summary><strong>m_Main <em>(inherited from <a href="FB_Base-%28POU%29-GSBF_Common">FB_Base</a>)</em></strong></summary>

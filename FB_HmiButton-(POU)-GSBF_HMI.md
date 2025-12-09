@@ -78,7 +78,7 @@ Main method of the FB
 <details>
 <summary><strong>m_Reset</strong></summary>
 
-Reset state
+Auto-generated description for Reset.
 </details>
 <details>
 <summary><strong>m_Set</strong></summary>

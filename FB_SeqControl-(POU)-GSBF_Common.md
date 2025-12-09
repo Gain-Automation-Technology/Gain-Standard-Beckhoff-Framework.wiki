@@ -31,16 +31,16 @@ classDiagram
         +i_bReqStart : BOOL
         +i_rnActSeqStep : REFERENCE TO INT
         +i_sActSeqStep : STRING
-        +p_bStaEntry
-        +p_bStaError
-        +p_bStaIdle
-        +p_bStaReady
-        +p_nActStep
-        +p_rstaHistory
-        +p_sActStep
-        +p_tmStepTime
-        +p_sInstancePath : FB_Base
-        +m_getResult()
+        +p_bStaEntry : BOOL
+        +p_bStaError : BOOL
+        +p_bStaIdle : BOOL
+        +p_bStaReady : BOOL
+        +p_nActStep : INT
+        +p_rstaHistory : REFERENCE TO ARRAY[1..10] OF T_MaxString
+        +p_sActStep : T_MaxString
+        +p_tmStepTime : TIME
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_getResult() : ITF_FB_SeqControl
         +m_Main()
         +m_ReqStep()
         +m_SubSeq()
@@ -77,16 +77,16 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bStaEntry` | `BOOL` | FB_SeqControl | Entry of step is active, First pc scan a sequencer step is called |
-| `p_bStaError` | `BOOL` | FB_SeqControl | Error step is active |
-| `p_bStaIdle` | `BOOL` | FB_SeqControl | Idle step is active |
-| `p_bStaReady` | `BOOL` | FB_SeqControl | Ready step is active |
-| `p_nActStep` | `INT` | FB_SeqControl | Active step number |
-| `p_rstaHistory` | `` | FB_SeqControl | History information of the last 10 steps |
-| `p_sActStep` | `` | FB_SeqControl | Active step name |
-| `p_tmStepTime` | `TIME` | FB_SeqControl | Active step time |
+| `p_bStaEntry` | `BOOL` |  | Entry of step is active, First pc scan a sequencer step is called |
+| `p_bStaError` | `BOOL` |  | Error step is active |
+| `p_bStaIdle` | `BOOL` |  | Idle step is active |
+| `p_bStaReady` | `BOOL` |  | Ready step is active |
+| `p_nActStep` | `INT` |  | Active step number |
+| `p_rstaHistory` | `` |  | History information of the last 10 steps |
+| `p_sActStep` | `` |  | Active step name |
+| `p_tmStepTime` | `TIME` |  | Active step time |
 | `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods

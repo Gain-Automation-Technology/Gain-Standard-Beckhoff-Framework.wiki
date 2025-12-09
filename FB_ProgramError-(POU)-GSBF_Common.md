@@ -29,9 +29,9 @@ classDiagram
         +i_bReqReset : BOOL
         +q_bStaError : BOOL
         +q_bStaArrayFull : BOOL
-        +p_bStaError
-        +p_stLastErrorData
-        +p_sInstancePath : FB_Base
+        +p_bStaError : BOOL
+        +p_stLastErrorData : ST_ProgramError
+        +p_sInstancePath : T_MaxString [FB_Base]
         +m_CmdReset()
         +m_CmdSet()
         +m_Main()
@@ -68,10 +68,10 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bStaError` | `BOOL` | FB_ProgramError | If true, the alarm is active. |
-| `p_stLastErrorData` | `` | FB_ProgramError | Data of the last program error |
+| `p_bStaError` | `BOOL` |  | If true, the alarm is active. |
+| `p_stLastErrorData` | `` |  | Data of the last program error |
 | `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods

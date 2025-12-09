@@ -24,13 +24,13 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/_DUTs/FB_Analog_Config.TcPOU](https://g
 ```mermaid
 classDiagram
     class FB_Analog_Config {
-        +p_bLimitValToMinMax
-        +p_fInMax
-        +p_fInMin
-        +p_fOutMax
-        +p_fOutMin
-        +p_sInstancePath : FB_Base
-        +m_Main() : FB_Base
+        +p_bLimitValToMinMax : Bool
+        +p_fInMax : LReal
+        +p_fInMin : LReal
+        +p_fOutMax : LReal
+        +p_fOutMin : LReal
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main() [FB_Base]
     }
 
     class FB_Base {
@@ -55,13 +55,13 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bLimitValToMinMax` | `Bool` | FB_Analog_Config | Get/Set configuration |
-| `p_fInMax` | `LReal` | FB_Analog_Config | Get/Set configuration |
-| `p_fInMin` | `LReal` | FB_Analog_Config | Get/Set configuration |
-| `p_fOutMax` | `LReal` | FB_Analog_Config | Get/Set configuration |
-| `p_fOutMin` | `LReal` | FB_Analog_Config | Get/Set configuration |
+| `p_bLimitValToMinMax` | `Bool` |  | Get/Set configuration |
+| `p_fInMax` | `LReal` |  | Get/Set configuration |
+| `p_fInMin` | `LReal` |  | Get/Set configuration |
+| `p_fOutMax` | `LReal` |  | Get/Set configuration |
+| `p_fOutMin` | `LReal` |  | Get/Set configuration |
 | `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods

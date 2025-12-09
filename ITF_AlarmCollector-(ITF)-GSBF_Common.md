@@ -97,10 +97,10 @@ Get all alarms with a higher or same severity level as i_eMinSeverity
 <details>
 <summary><strong>m_GetCfgEventEntries</strong> → ARRAY[1..10] OF TcEventEntry</summary>
 
-Get cfg event entries
+Auto-generated description for GetCfgEventEntries (returns ARRAY[1..10] OF TcEventEntry).
 
 #### Returns
-**ARRAY[1..10] OF TcEventEntry**
+**ARRAY[1..10] OF TcEventEntry** - s ARRAY[1..10] OF TcEventEntry).
 </details>
 
 ## Properties

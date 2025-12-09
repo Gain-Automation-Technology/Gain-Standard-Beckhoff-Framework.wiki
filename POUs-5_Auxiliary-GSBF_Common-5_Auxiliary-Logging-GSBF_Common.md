@@ -14,3 +14,8 @@
 - [FB_LoggerToRemote](FB_LoggerToRemote-(POU)-GSBF_Common)
 - [FB_LoggerToTcEvent](FB_LoggerToTcEvent-(POU)-GSBF_Common)
 
+## Related Data Types
+
+- [E_LogSeverity](E_LogSeverity-(DUT)-GSBF_Common)
+- [E_LogToFile_FileInterval](E_LogToFile_FileInterval-(DUT)-GSBF_Common)
+- [ST_FB_LoggerToRemote](ST_FB_LoggerToRemote-(DUT)-GSBF_Common)

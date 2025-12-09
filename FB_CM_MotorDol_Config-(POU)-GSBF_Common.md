@@ -24,22 +24,22 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Confi
 ```mermaid
 classDiagram
     class FB_CM_MotorDol_Config {
-        +p_itfAlmFeedbackFwd
-        +p_itfAlmFeedbackRev
-        +p_itfAlmThermal
-        +p_itfFbForward
-        +p_itfFbReverse
-        +p_itfForward
-        +p_itfReverse
-        +p_itfStart
-        +p_itfThThermOk
-        +p_bCfgEnableReverse : FB_CM_Motor_Base_Config
-        +p_tmCfgOutputStartDelay : FB_CM_Motor_Base_Config
-        +p_tmCfgReversingDelay : FB_CM_Motor_Base_Config
-        +p_tmCfgStartDelay : FB_CM_Motor_Base_Config
-        +p_stCfgEventEntry : FB_CM_Base_Config
-        +p_sInstancePath : FB_Base
-        +m_Main() : FB_Base
+        +p_itfAlmFeedbackFwd : ITF_AlarmHandler_Config
+        +p_itfAlmFeedbackRev : ITF_AlarmHandler_Config
+        +p_itfAlmThermal : ITF_AlarmHandler_Config
+        +p_itfFbForward : itf_DigitalInput_Config
+        +p_itfFbReverse : itf_DigitalInput_Config
+        +p_itfForward : itf_DigitalOutput_Config
+        +p_itfReverse : itf_DigitalOutput_Config
+        +p_itfStart : itf_DigitalOutput_Config
+        +p_itfThThermOk : itf_DigitalInput_Config
+        +p_bCfgEnableReverse : BOOL [FB_CM_Motor_Base_Config]
+        +p_tmCfgOutputStartDelay : TIME [FB_CM_Motor_Base_Config]
+        +p_tmCfgReversingDelay : TIME [FB_CM_Motor_Base_Config]
+        +p_tmCfgStartDelay : TIME [FB_CM_Motor_Base_Config]
+        +p_stCfgEventEntry : TcEventEntry [FB_CM_Base_Config]
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main() [FB_Base]
     }
 
     class FB_CM_Motor_Base_Config {
@@ -64,17 +64,17 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfAlmFeedbackFwd` | `` | FB_CM_MotorDol_Config | Get/Set configuration |
-| `p_itfAlmFeedbackRev` | `` | FB_CM_MotorDol_Config | Get/Set configuration |
-| `p_itfAlmThermal` | `` | FB_CM_MotorDol_Config | Get/Set configuration |
-| `p_itfFbForward` | `` | FB_CM_MotorDol_Config | Get/Set configuration |
-| `p_itfFbReverse` | `` | FB_CM_MotorDol_Config | Get/Set configuration |
-| `p_itfForward` | `` | FB_CM_MotorDol_Config | Get/Set configuration |
-| `p_itfReverse` | `` | FB_CM_MotorDol_Config | Get/Set configuration |
-| `p_itfStart` | `` | FB_CM_MotorDol_Config | Get/Set configuration |
-| `p_itfThThermOk` | `` | FB_CM_MotorDol_Config | Get/Set configuration |
+| `p_itfAlmFeedbackFwd` | `` |  | Get/Set configuration |
+| `p_itfAlmFeedbackRev` | `` |  | Get/Set configuration |
+| `p_itfAlmThermal` | `` |  | Get/Set configuration |
+| `p_itfFbForward` | `` |  | Get/Set configuration |
+| `p_itfFbReverse` | `` |  | Get/Set configuration |
+| `p_itfForward` | `` |  | Get/Set configuration |
+| `p_itfReverse` | `` |  | Get/Set configuration |
+| `p_itfStart` | `` |  | Get/Set configuration |
+| `p_itfThThermOk` | `` |  | Get/Set configuration |
 | `p_bCfgEnableReverse` | `BOOL` | FB_CM_Motor_Base_Config | Get/Set configuration |
 | `p_tmCfgOutputStartDelay` | `TIME` | FB_CM_Motor_Base_Config | Get/Set configuration |
 | `p_tmCfgReversingDelay` | `TIME` | FB_CM_Motor_Base_Config | Get/Set configuration |

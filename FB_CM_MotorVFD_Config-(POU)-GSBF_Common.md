@@ -24,25 +24,25 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorVFD/_Config/FB_CM_Moto
 ```mermaid
 classDiagram
     class FB_CM_MotorVFD_Config {
-        +p_bCfgEnableActSpeedFeedBack
-        +p_itfActCurrent
-        +p_itfActSpeed
-        +p_itfAlmDriveOverload
-        +p_itfAlmThermal
-        +p_itfDirection
-        +p_itfDriveOverload
-        +p_itfReset
-        +p_itfRun
-        +p_itfSetSpeed
-        +p_itfStart
-        +p_itfThThermOk
-        +p_bCfgEnableReverse : FB_CM_Motor_Base_Config
-        +p_tmCfgOutputStartDelay : FB_CM_Motor_Base_Config
-        +p_tmCfgReversingDelay : FB_CM_Motor_Base_Config
-        +p_tmCfgStartDelay : FB_CM_Motor_Base_Config
-        +p_stCfgEventEntry : FB_CM_Base_Config
-        +p_sInstancePath : FB_Base
-        +m_Main() : FB_Base
+        +p_bCfgEnableActSpeedFeedBack : BOOL
+        +p_itfActCurrent : ITF_AnalogInput_Config
+        +p_itfActSpeed : ITF_AnalogInput_Config
+        +p_itfAlmDriveOverload : ITF_AlarmHandler_Config
+        +p_itfAlmThermal : ITF_AlarmHandler_Config
+        +p_itfDirection : itf_DigitalOutput_Config
+        +p_itfDriveOverload : ITF_DigitalInput_Config
+        +p_itfReset : ITF_DigitalOutput_Config
+        +p_itfRun : itf_DigitalOutput_Config
+        +p_itfSetSpeed : ITF_AnalogOutput_config
+        +p_itfStart : itf_DigitalOutput_Config
+        +p_itfThThermOk : itf_DigitalInput_Config
+        +p_bCfgEnableReverse : BOOL [FB_CM_Motor_Base_Config]
+        +p_tmCfgOutputStartDelay : TIME [FB_CM_Motor_Base_Config]
+        +p_tmCfgReversingDelay : TIME [FB_CM_Motor_Base_Config]
+        +p_tmCfgStartDelay : TIME [FB_CM_Motor_Base_Config]
+        +p_stCfgEventEntry : TcEventEntry [FB_CM_Base_Config]
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main() [FB_Base]
     }
 
     class FB_CM_Motor_Base_Config {
@@ -67,20 +67,20 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bCfgEnableActSpeedFeedBack` | `BOOL` | FB_CM_MotorVFD_Config | Get/Set configuration |
-| `p_itfActCurrent` | `` | FB_CM_MotorVFD_Config | Get/Set configuration |
-| `p_itfActSpeed` | `` | FB_CM_MotorVFD_Config | Get/Set configuration |
-| `p_itfAlmDriveOverload` | `` | FB_CM_MotorVFD_Config | Get/Set configuration |
-| `p_itfAlmThermal` | `` | FB_CM_MotorVFD_Config | Get/Set configuration |
-| `p_itfDirection` | `` | FB_CM_MotorVFD_Config | Get/Set configuration |
-| `p_itfDriveOverload` | `` | FB_CM_MotorVFD_Config | Get/Set configuration |
-| `p_itfReset` | `` | FB_CM_MotorVFD_Config | Get/Set configuration |
-| `p_itfRun` | `` | FB_CM_MotorVFD_Config | Get/Set configuration |
-| `p_itfSetSpeed` | `` | FB_CM_MotorVFD_Config | Get/Set configuration |
-| `p_itfStart` | `` | FB_CM_MotorVFD_Config | Get/Set configuration |
-| `p_itfThThermOk` | `` | FB_CM_MotorVFD_Config | Get/Set configuration |
+| `p_bCfgEnableActSpeedFeedBack` | `BOOL` |  | Get/Set configuration |
+| `p_itfActCurrent` | `` |  | Get/Set configuration |
+| `p_itfActSpeed` | `` |  | Get/Set configuration |
+| `p_itfAlmDriveOverload` | `` |  | Get/Set configuration |
+| `p_itfAlmThermal` | `` |  | Get/Set configuration |
+| `p_itfDirection` | `` |  | Get/Set configuration |
+| `p_itfDriveOverload` | `` |  | Get/Set configuration |
+| `p_itfReset` | `` |  | Get/Set configuration |
+| `p_itfRun` | `` |  | Get/Set configuration |
+| `p_itfSetSpeed` | `` |  | Get/Set configuration |
+| `p_itfStart` | `` |  | Get/Set configuration |
+| `p_itfThThermOk` | `` |  | Get/Set configuration |
 | `p_bCfgEnableReverse` | `BOOL` | FB_CM_Motor_Base_Config | Get/Set configuration |
 | `p_tmCfgOutputStartDelay` | `TIME` | FB_CM_Motor_Base_Config | Get/Set configuration |
 | `p_tmCfgReversingDelay` | `TIME` | FB_CM_Motor_Base_Config | Get/Set configuration |

@@ -27,10 +27,10 @@ FunctionBlock to control, update statusses for HMI and to link an HMI block to a
 classDiagram
     class FB_HMI_Base {
         +i_itfModule : ITF_Hmi_ModuleBase
-        +p_sInstancePath : FB_Base
+        +p_sInstancePath : T_MaxString [FB_Base]
         +m_HmiControl()
         +m_HmiUpdateStates()
-        +m_Main() : FB_Base
+        +m_Main() [FB_Base]
     }
 
     class FB_Base {
@@ -59,7 +59,7 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_sInstancePath` | `` | FB_Base |  |
 
@@ -68,6 +68,11 @@ classDiagram
 <summary><strong>m_HmiControl</strong></summary>
 
 Process inputs from HMI (e.g., buttons). If applicable, apply limitations and conversion to local variables.
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_bAlwControl` | `BOOL` | INPUT |  |
 </details>
 <details>
 <summary><strong>m_HmiUpdateStates</strong></summary>

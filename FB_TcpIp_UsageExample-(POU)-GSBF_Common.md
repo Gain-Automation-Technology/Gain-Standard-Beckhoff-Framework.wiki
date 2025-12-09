@@ -26,9 +26,9 @@ In this example an connection with a remote server is made and data can be recei
 ```mermaid
 classDiagram
     class FB_TcpIp_UsageExample {
-        +p_sInstancePath : FB_Base
+        +p_sInstancePath : T_MaxString [FB_Base]
         +m_TcpIp_Responder()
-        +m_Main() : FB_Base
+        +m_Main() [FB_Base]
     }
 
     class FB_Base {
@@ -53,7 +53,7 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_sInstancePath` | `` | FB_Base |  |
 
@@ -67,6 +67,7 @@ Method returns TRUE when method is called and FALSE when the message type is not
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
+| `i_bEnableLogging` | `BOOL` | INPUT | Write some debug information to output window |
 | `iq_asMessageSegments` | `ARRAY [1..GVL_TcpIpResponder.c_nMaxMessageSeqments] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)` | INOUT |  |
 </details>
 <details>

@@ -35,7 +35,7 @@ classDiagram
 <details>
 <summary><strong>m_Main</strong></summary>
 
-Main method implementation
+Auto-generated description for Main.
 
 </details>
 

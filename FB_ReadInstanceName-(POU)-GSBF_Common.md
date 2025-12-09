@@ -24,7 +24,7 @@ FB to get the instance name.
 ```mermaid
 classDiagram
     class FB_ReadInstanceName {
-        +p_sPath
+        +p_sPath : T_MaxString
     }
 ```
 
@@ -38,7 +38,7 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_sPath` | `` | FB_ReadInstanceName |  |
+| `p_sPath` | `` |  |  |
 

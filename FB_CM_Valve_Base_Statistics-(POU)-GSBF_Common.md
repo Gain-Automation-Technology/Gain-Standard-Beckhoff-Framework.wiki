@@ -24,17 +24,17 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Valve/CM_Valve_Base/_Statistics/FB_C
 ```mermaid
 classDiagram
     class FB_CM_Valve_Base_Statistics {
-        +p_nCntOff
-        +p_nCntOn
-        +p_nCntRelease
-        +p_nCntFaults : FB_CM_Base_Statistics
-        +p_sInstancePath : FB_Base
+        +p_nCntOff : ULINT
+        +p_nCntOn : ULINT
+        +p_nCntRelease : ULINT
+        +p_nCntFaults : ULINT [FB_CM_Base_Statistics]
+        +p_sInstancePath : T_MaxString [FB_Base]
         +m_IncOff()
         +m_IncOn()
         +m_IncRelease()
         +m_Reset()
-        +m_IncCntFaults() : FB_CM_Base_Statistics
-        +m_Main() : FB_Base
+        +m_IncCntFaults() [FB_CM_Base_Statistics]
+        +m_Main() [FB_Base]
     }
 
     class FB_CM_Base_Statistics {
@@ -59,11 +59,11 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_nCntOff` | `ULINT` | FB_CM_Valve_Base_Statistics |  |
-| `p_nCntOn` | `ULINT` | FB_CM_Valve_Base_Statistics |  |
-| `p_nCntRelease` | `ULINT` | FB_CM_Valve_Base_Statistics |  |
+| `p_nCntOff` | `ULINT` |  |  |
+| `p_nCntOn` | `ULINT` |  |  |
+| `p_nCntRelease` | `ULINT` |  |  |
 | `p_nCntFaults` | `ULINT` | FB_CM_Base_Statistics | Get/Set configuration |
 | `p_sInstancePath` | `` | FB_Base |  |
 
@@ -71,27 +71,27 @@ classDiagram
 <details>
 <summary><strong>m_IncOff</strong></summary>
 
-Inc off
+Auto-generated description for IncOff.
 </details>
 <details>
 <summary><strong>m_IncOn</strong></summary>
 
-Inc on
+Auto-generated description for IncOn.
 </details>
 <details>
 <summary><strong>m_IncRelease</strong></summary>
 
-Inc release
+Auto-generated description for IncRelease.
 </details>
 <details>
 <summary><strong>m_Reset</strong></summary>
 
-Reset state
+Auto-generated description for Reset.
 </details>
 <details>
 <summary><strong>m_IncCntFaults <em>(inherited from <a href="FB_CM_Base_Statistics-%28POU%29-GSBF_Common">FB_CM_Base_Statistics</a>)</em></strong></summary>
 
-Inc cnt faults
+Auto-generated description for IncCntFaults.
 </details>
 <details>
 <summary><strong>m_Main <em>(inherited from <a href="FB_Base-%28POU%29-GSBF_Common">FB_Base</a>)</em></strong></summary>

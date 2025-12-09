@@ -62,7 +62,7 @@ classDiagram
 <details>
 <summary><strong>m_EmrStop</strong> → BOOL</summary>
 
-Emr stop
+Auto-generated description for EmrStop (returns BOOL).
 
 #### Parameters
 
@@ -72,13 +72,13 @@ Emr stop
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_GearIn</strong> → BOOL</summary>
 
-Gear in
+Auto-generated description for GearIn (returns BOOL).
 
 #### Parameters
 
@@ -94,13 +94,13 @@ Gear in
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_GearInDyn</strong> → BOOL</summary>
 
-Gear in dyn
+Auto-generated description for GearInDyn (returns BOOL).
 
 #### Parameters
 
@@ -115,13 +115,13 @@ Gear in dyn
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_GearInDynGearRatio</strong> → BOOL</summary>
 
-Gear in dyn gear ratio
+Auto-generated description for GearInDynGearRatio (returns BOOL).
 
 #### Parameters
 
@@ -131,13 +131,13 @@ Gear in dyn gear ratio
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_GearInMultiMaster</strong> → BOOL</summary>
 
-Gear in multi master
+Auto-generated description for GearInMultiMaster (returns BOOL).
 
 #### Parameters
 
@@ -158,13 +158,13 @@ Gear in multi master
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_GearOut</strong> → BOOL</summary>
 
-Gear out
+Auto-generated description for GearOut (returns BOOL).
 
 #### Parameters
 
@@ -174,13 +174,13 @@ Gear out
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_Halt</strong> → BOOL</summary>
 
-Halt
+Auto-generated description for Halt (returns BOOL).
 
 #### Parameters
 
@@ -193,13 +193,13 @@ Halt
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_Home</strong> → BOOL</summary>
 
-Home
+Auto-generated description for Home (returns BOOL).
 
 #### Parameters
 
@@ -214,13 +214,13 @@ Home
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_Jog</strong> → BOOL</summary>
 
-Jog
+Auto-generated description for Jog (returns BOOL).
 
 #### Parameters
 
@@ -237,13 +237,13 @@ Jog
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_MoveAbsolute</strong> → BOOL</summary>
 
-Move absolute
+Auto-generated description for MoveAbsolute (returns BOOL).
 
 #### Parameters
 
@@ -259,13 +259,13 @@ Move absolute
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_MoveRelative</strong> → BOOL</summary>
 
-Move relative
+Auto-generated description for MoveRelative (returns BOOL).
 
 #### Parameters
 
@@ -281,13 +281,13 @@ Move relative
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_MoveSuperImposed</strong> → BOOL</summary>
 
-Move super imposed
+Auto-generated description for MoveSuperImposed (returns BOOL).
 
 #### Parameters
 
@@ -306,13 +306,13 @@ Move super imposed
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_MoveVelocity</strong> → BOOL</summary>
 
-Move velocity
+Auto-generated description for MoveVelocity (returns BOOL).
 
 #### Parameters
 
@@ -328,31 +328,31 @@ Move velocity
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_PowerOff</strong> → BOOL</summary>
 
-Power off
+Auto-generated description for PowerOff (returns BOOL).
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_PowerOn</strong> → BOOL</summary>
 
-Power on
+Auto-generated description for PowerOn (returns BOOL).
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_Stop</strong> → BOOL</summary>
 
-Disable functionality
+Auto-generated description for Stop (returns BOOL).
 
 #### Parameters
 
@@ -364,7 +364,7 @@ Disable functionality
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 ## Properties

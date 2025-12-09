@@ -41,7 +41,7 @@ classDiagram
 <details>
 <summary><strong>m_AddRunTimeFwd</strong></summary>
 
-Add run time fwd
+Auto-generated description for AddRunTimeFwd.
 
 #### Parameters
 
@@ -54,7 +54,7 @@ Add run time fwd
 <details>
 <summary><strong>m_AddRunTimeRev</strong></summary>
 
-Add run time rev
+Auto-generated description for AddRunTimeRev.
 
 #### Parameters
 
@@ -67,14 +67,14 @@ Add run time rev
 <details>
 <summary><strong>m_IncStartFwd</strong></summary>
 
-Inc start fwd
+Auto-generated description for IncStartFwd.
 
 </details>
 
 <details>
 <summary><strong>m_IncStartRev</strong></summary>
 
-Inc start rev
+Auto-generated description for IncStartRev.
 
 </details>
 

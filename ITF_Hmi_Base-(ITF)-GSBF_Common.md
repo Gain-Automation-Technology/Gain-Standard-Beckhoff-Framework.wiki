@@ -36,6 +36,12 @@ classDiagram
 
 Process inputs from HMI (e.g., buttons). If applicable, apply limitations and conversion to local variables.
 
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_bAlwControl` | `BOOL` | INPUT |  |
+
 </details>
 
 <details>

@@ -9,3 +9,6 @@
 ### Function Blocks
 - [FB_CM_Encoder_Base_Config](FB_CM_Encoder_Base_Config-(POU)-GSBF_Common)
 
+## Related Data Types
+
+- [E_CM_Encoder_AxisType](E_CM_Encoder_AxisType-(DUT)-GSBF_Common)

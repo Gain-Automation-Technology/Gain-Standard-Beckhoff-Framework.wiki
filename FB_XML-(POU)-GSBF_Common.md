@@ -16,6 +16,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/XML/FB_XML.TcPOU](https://github.com/Gain-
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
 - [Outputs](#outputs)
 - [Properties](#properties)
 - [Methods](#methods)
@@ -26,13 +27,13 @@ The Functionblock FB_XML can be used to read/write data (values of PLC-variables
 ```mermaid
 classDiagram
     class FB_XML {
+        +i_sCfgAmsNetID : T_AmsNetID
+        +i_tmCfgTimeOut : TIME
         +q_bStaReading : BOOL
         +q_bStaWriting : BOOL
         +q_bStaError : BOOL
         +q_nErrorCode : UDINT
-        +i_sCfgAmsNetID : T_AmsNetID
-        +i_tmCfgTimeOut : TIME
-        +p_sInstancePath : FB_Base
+        +p_sInstancePath : T_MaxString [FB_Base]
         +m_Main()
         +m_Read()
         +m_ReadByName()
@@ -47,6 +48,11 @@ classDiagram
     FB_XML --|> FB_Base : extends
 ```
 
+## Inputs
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_sCfgAmsNetID` | `` |  | AmsNetID of XML Server ('' = localhost) |
+| `i_tmCfgTimeOut` | `TIME` |  | Timeout for reading/writing |
 
 
 
@@ -64,7 +70,7 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_sInstancePath` | `` | FB_Base |  |
 
@@ -79,12 +85,27 @@ Main method of the FB
 
 Method to read data from a XML-file and initialise the PLC variable (identified by address and size) with this data. 
 Returns TRUE when XML is successfully read
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_pDestination` | `` | INPUT | Pointer to destination variable |
+| `i_nSizeOfDest` | `UDINT` | INPUT | Size of destination |
+| `i_sFileName` | `` | INPUT | Source file name |
+| `i_sXPath` | `` | INPUT | Source XML node |
 </details>
 <details>
 <summary><strong>m_ReadByName</strong></summary>
 
 Method to read data from an XML-file and initialise the PLC variable (identified by symbolic name) with this data. 
 Returns TRUE when XML is successfully read
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_sDestination` | `` | INPUT | InstancePath of destination variable |
+| `i_sFileName` | `` | INPUT | Source file to be read |
+| `i_sXPath` | `` | INPUT | Source XML node(s) to be read |
 </details>
 <details>
 <summary><strong>m_ResetError</strong></summary>
@@ -97,10 +118,25 @@ Returns TRUE when an error is resetted
 
 Method to write the value of a PLC variable (identified by address and size) to a XML-file. 
 Returns TRUE when XML is successfully written
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_pSource` | `` | INPUT | Pointer to source variable |
+| `i_nSizeOfSource` | `UDINT` | INPUT | Size of source |
+| `i_sFileName` | `` | INPUT | Destination file name |
+| `i_sXPath` | `` | INPUT | Destination XML node |
 </details>
 <details>
 <summary><strong>m_WriteByName</strong></summary>
 
 Method to write the value of a PLC variable (identified by symbolic name) to a XML-file. 
 Returns TRUE when XML is successfully written
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_sSource` | `` | INPUT | InstancePath of the source variable |
+| `i_sFileName` | `` | INPUT | Destination File to be written |
+| `i_sXPath` | `` | INPUT | Destination XML node(s) |
 </details>

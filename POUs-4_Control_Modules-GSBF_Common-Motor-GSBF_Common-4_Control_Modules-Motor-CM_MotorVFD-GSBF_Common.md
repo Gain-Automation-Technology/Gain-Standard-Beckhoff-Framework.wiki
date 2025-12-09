@@ -16,3 +16,6 @@
 ### Function Blocks
 - [CM_MotorVFD](CM_MotorVFD-(POU)-GSBF_Common)
 
+## Related Data Types
+
+- [E_Alarm_Severity](E_Alarm_Severity-(DUT)-GSBF_Common)

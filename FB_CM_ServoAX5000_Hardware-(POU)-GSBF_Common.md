@@ -24,12 +24,12 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_ServoAX5000/_Hardware/FB_C
 ```mermaid
 classDiagram
     class FB_CM_ServoAX5000_Hardware {
-        +p_itfDtReference
-        +p_nActTorque
-        +p_nDriveDiagCode
-        +p_nSetTorque
-        +p_sInstancePath : FB_Base
-        +m_Main() : FB_Base
+        +p_itfDtReference : ITF_DigitalInput
+        +p_nActTorque : INT
+        +p_nDriveDiagCode : UDINT
+        +p_nSetTorque : INT
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main() [FB_Base]
     }
 
     class FB_Base {
@@ -54,12 +54,12 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfDtReference` | `` | FB_CM_ServoAX5000_Hardware | Get/Set hardware interface |
-| `p_nActTorque` | `INT` | FB_CM_ServoAX5000_Hardware | Get the actual torque the hardware |
-| `p_nDriveDiagCode` | `UDINT` | FB_CM_ServoAX5000_Hardware | Get the drive diagnose from the hardware |
-| `p_nSetTorque` | `INT` | FB_CM_ServoAX5000_Hardware | Get the actual torque the hardware |
+| `p_itfDtReference` | `` |  | Get/Set hardware interface |
+| `p_nActTorque` | `INT` |  | Get the actual torque the hardware |
+| `p_nDriveDiagCode` | `UDINT` |  | Get the drive diagnose from the hardware |
+| `p_nSetTorque` | `INT` |  | Get the actual torque the hardware |
 | `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods

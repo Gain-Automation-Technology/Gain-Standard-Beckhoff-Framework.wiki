@@ -188,7 +188,7 @@ Set the actual Position with i_fPosition
 <details>
 <summary><strong>m_SetServoCommandError</strong></summary>
 
-Set servo command error
+Auto-generated description for SetServoCommandError.
 
 #### Parameters
 
@@ -208,7 +208,7 @@ Update the axis state.
 <details>
 <summary><strong>m_WritePositionBias</strong> → BOOL</summary>
 
-Set position bias
+Auto-generated description for WritePositionBias (returns BOOL).
 
 #### Parameters
 
@@ -218,7 +218,7 @@ Set position bias
 | `i_bForceReference` | `BOOL` | INPUT | Do allways a reference also when the axis is already referenced |
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 ## Properties

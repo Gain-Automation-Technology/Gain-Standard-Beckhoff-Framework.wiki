@@ -28,9 +28,9 @@ This string can then be written to the systems output.
 ```mermaid
 classDiagram
     class FB_LoggerToOutput {
-        +p_eSeverityLevel
-        +p_sCfgSeparationChars
-        +p_sInstancePath : FB_Base
+        +p_eSeverityLevel : E_LogSeverity
+        +p_sCfgSeparationChars : STRING(5)
+        +p_sInstancePath : T_MaxString [FB_Base]
         +m_AddParam()
         +m_Finish()
         +m_InitLog()
@@ -59,10 +59,10 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_eSeverityLevel` | `` | FB_LoggerToOutput | minimum Severity level to log |
-| `p_sCfgSeparationChars` | `STRING(5)` | FB_LoggerToOutput | Separation chars between variables. Example ', ' |
+| `p_eSeverityLevel` | `` |  | minimum Severity level to log |
+| `p_sCfgSeparationChars` | `STRING(5)` |  | Separation chars between variables. Example ', ' |
 | `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods

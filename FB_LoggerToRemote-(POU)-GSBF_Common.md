@@ -28,12 +28,12 @@ This string can then be written to a DB.
 ```mermaid
 classDiagram
     class FB_LoggerToRemote {
-        +p_eSeverityLevel
-        +p_nId
-        +p_nIdReaded
-        +p_sCfgSeparationChars
-        +p_stLogData
-        +p_sInstancePath : FB_Base
+        +p_eSeverityLevel : E_LogSeverity
+        +p_nId : UDINT
+        +p_nIdReaded : UDINT
+        +p_sCfgSeparationChars : STRING(5)
+        +p_stLogData : ST_FB_LoggerToRemote
+        +p_sInstancePath : T_MaxString [FB_Base]
         +m_AddParam()
         +m_Finish()
         +m_InitLog()
@@ -62,13 +62,13 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_eSeverityLevel` | `` | FB_LoggerToRemote | minimum Severity level to log |
-| `p_nId` | `UDINT` | FB_LoggerToRemote | Data readed by remote response |
-| `p_nIdReaded` | `UDINT` | FB_LoggerToRemote | Data readed by remote response |
-| `p_sCfgSeparationChars` | `STRING(5)` | FB_LoggerToRemote | Separation chars between variables. Example ', ' |
-| `p_stLogData` | `` | FB_LoggerToRemote | Data that can be readed by remote |
+| `p_eSeverityLevel` | `` |  | minimum Severity level to log |
+| `p_nId` | `UDINT` |  | Data readed by remote response |
+| `p_nIdReaded` | `UDINT` |  | Data readed by remote response |
+| `p_sCfgSeparationChars` | `STRING(5)` |  | Separation chars between variables. Example ', ' |
+| `p_stLogData` | `` |  | Data that can be readed by remote |
 | `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods

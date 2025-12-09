@@ -24,10 +24,10 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_ServoStepper/_Hardware/FB_
 ```mermaid
 classDiagram
     class FB_CM_ServoStepper_Hardware {
-        +p_itfDtReference
-        +p_nDriveDiagCode
-        +p_sInstancePath : FB_Base
-        +m_Main() : FB_Base
+        +p_itfDtReference : ITF_DigitalInput
+        +p_nDriveDiagCode : UDINT
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main() [FB_Base]
     }
 
     class FB_Base {
@@ -52,10 +52,10 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfDtReference` | `` | FB_CM_ServoStepper_Hardware | Get/Set hardware interface |
-| `p_nDriveDiagCode` | `UDINT` | FB_CM_ServoStepper_Hardware | Get the drive diagnose from the hardware |
+| `p_itfDtReference` | `` |  | Get/Set hardware interface |
+| `p_nDriveDiagCode` | `UDINT` |  | Get the drive diagnose from the hardware |
 | `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods

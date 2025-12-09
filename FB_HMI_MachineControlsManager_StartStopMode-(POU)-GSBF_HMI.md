@@ -16,7 +16,6 @@ Source: [GSBF_HMI/POUs/1_Management_Layer/MachineControlsManagement/FB_HMI_Machi
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
 - [Outputs](#outputs)
 - [Methods](#methods)
 
@@ -42,10 +41,6 @@ classDiagram
     FB_HMI_MachineControlsManager_StartStopMode --|> FB_HMI_Base : extends
 ```
 
-## Inputs
-| Name | Type | Inherited From | Description |
-| ---- | ---- | -------------- | ----------- |
-| `i_itfModule` | `` | FB_HMI_Base | Interface of the linked CM, EM, unit or other function which has ITF_Hmi_ModuleBase implemented |
 
 
 
@@ -65,4 +60,9 @@ classDiagram
 <summary><strong>m_HmiControl</strong></summary>
 
 Process inputs from HMI (e.g., buttons). If applicable, apply limitations and conversion to local variables.
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_bAlwControl` | `BOOL` | INPUT |  |
 </details>

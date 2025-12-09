@@ -25,45 +25,50 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Encoder/CM_Encoder.TcPOU](
 ```mermaid
 classDiagram
     class CM_Encoder {
-        +p_itfAlarms
-        +p_itfConfig
-        +p_itfHardware
-        +p_itfStatistics
-        +p_anActiveCamTables : CM_Encoder_Base
-        +p_astCamtableState : CM_Encoder_Base
-        +p_bStaHomed : CM_Encoder_Base
-        +p_bStaReady : CM_Encoder_Base
-        +p_fStaActAcc : CM_Encoder_Base
-        +p_fStaActPos : CM_Encoder_Base
-        +p_fStaActSpeed : CM_Encoder_Base
-        +p_fStaActTorque : CM_Encoder_Base
-        +p_fStaModuloActPos : CM_Encoder_Base
-        +p_nStaModuloActTurns : CM_Encoder_Base
-        +p_nStaNCErrorCode : CM_Encoder_Base
-        +p_pIQAxis : CM_Encoder_Base
-        +p_rstAxisParameterSet : CM_Encoder_Base
-        +p_rstAxisRef : CM_Encoder_Base
-        +p_rstAxisStatus : CM_Encoder_Base
-        +p_stNcToPlc : CM_Encoder_Base
-        +p_bAlwManualCtrl : FB_CM_Base
-        +p_bStaEnable : FB_CM_Base
-        +p_eAlarmState : FB_CM_Base
-        +p_itfAlarmCollector : FB_CM_Base
-        +p_sInstancePath : FB_Base
-        +m_AddAddOn() : CM_Encoder_Base
-        +m_CalculateBiasOffset() : CM_Encoder_Base
-        +m_FastTask() : CM_Encoder_Base
-        +m_Main() : CM_Encoder_Base
-        +m_NCReadParam() : CM_Encoder_Base
-        +m_NCWriteBoolParam() : CM_Encoder_Base
-        +m_NCWriteParam() : CM_Encoder_Base
-        +m_ResetCalibration() : CM_Encoder_Base
-        +m_SetHomed() : CM_Encoder_Base
-        +m_SetPosition() : CM_Encoder_Base
-        +m_setServoCommandError() : CM_Encoder_Base
-        +m_UpdateAxisState() : CM_Encoder_Base
-        +m_WritePositionBias() : CM_Encoder_Base
-        +m_AddHmi() : FB_CM_Base
+        +i_bReqEnable : BOOL [FB_CM_Base]
+        +i_bReqReset : BOOL [FB_CM_Base]
+        +i_bAlwManualCtrl : BOOL [FB_CM_Base]
+        +i_bReqSimulation : BOOL [FB_CM_Base]
+        +i_itfAlarmCollector_Parent : ITF_AlarmCollector [FB_CM_Base]
+        +p_itfAlarms : ITF_CM_Encoder_Alarms
+        +p_itfConfig : ITF_CM_Encoder_Config
+        +p_itfHardware : ITF_CM_Encoder_Hardware
+        +p_itfStatistics : ITF_CM_Base_Statistics
+        +p_anActiveCamTables : ARRAY [0..7] OF UINT [CM_Encoder_Base]
+        +p_astCamtableState : ARRAY[0..7] OF NCTOPLC_AXIS_REF_CAMCOUPLINGSTATE [CM_Encoder_Base]
+        +p_bStaHomed : BOOL [CM_Encoder_Base]
+        +p_bStaReady : BOOL [CM_Encoder_Base]
+        +p_fStaActAcc : LREAL [CM_Encoder_Base]
+        +p_fStaActPos : LREAL [CM_Encoder_Base]
+        +p_fStaActSpeed : LREAL [CM_Encoder_Base]
+        +p_fStaActTorque : LREAL [CM_Encoder_Base]
+        +p_fStaModuloActPos : LREAL [CM_Encoder_Base]
+        +p_nStaModuloActTurns : DINT [CM_Encoder_Base]
+        +p_nStaNCErrorCode : UDINT [CM_Encoder_Base]
+        +p_pIQAxis : POINTER TO AXIS_REF [CM_Encoder_Base]
+        +p_rstAxisParameterSet : REFERENCE TO ST_AxisParameterSet [CM_Encoder_Base]
+        +p_rstAxisRef : REFERENCE TO AXIS_REF [CM_Encoder_Base]
+        +p_rstAxisStatus : REFERENCE TO ST_AxisStatus [CM_Encoder_Base]
+        +p_stNcToPlc : NCTOPLC_AXIS_REF [CM_Encoder_Base]
+        +p_bAlwManualCtrl : bool [FB_CM_Base]
+        +p_bStaEnable : BOOL [FB_CM_Base]
+        +p_eAlarmState : E_Alarm_Severity [FB_CM_Base]
+        +p_itfAlarmCollector : ITF_AlarmCollector [FB_CM_Base]
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_AddAddOn() : ITF_CM_ServoAddOn [CM_Encoder_Base]
+        +m_CalculateBiasOffset() : LREAL [CM_Encoder_Base]
+        +m_FastTask() : BOOL [CM_Encoder_Base]
+        +m_Main() : INT [CM_Encoder_Base]
+        +m_NCReadParam() : BOOL [CM_Encoder_Base]
+        +m_NCWriteBoolParam() : BOOL [CM_Encoder_Base]
+        +m_NCWriteParam() : BOOL [CM_Encoder_Base]
+        +m_ResetCalibration() : BOOL [CM_Encoder_Base]
+        +m_SetHomed() : BOOL [CM_Encoder_Base]
+        +m_SetPosition() : BOOL [CM_Encoder_Base]
+        +m_setServoCommandError() [CM_Encoder_Base]
+        +m_UpdateAxisState() [CM_Encoder_Base]
+        +m_WritePositionBias() : BOOL [CM_Encoder_Base]
+        +m_AddHmi() : ITF_Hmi_Base [FB_CM_Base]
     }
 
     class CM_Encoder_Base {
@@ -96,12 +101,12 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfAlarms` | `` | CM_Encoder | Gets the interface to the alarms |
-| `p_itfConfig` | `` | CM_Encoder | Gets the interface to the configuration |
-| `p_itfHardware` | `` | CM_Encoder | Gets the interface to the hardware |
-| `p_itfStatistics` | `` | CM_Encoder | Gets the interface to the Statistics |
+| `p_itfAlarms` | `` |  | Gets the interface to the alarms |
+| `p_itfConfig` | `` |  | Gets the interface to the configuration |
+| `p_itfHardware` | `` |  | Gets the interface to the hardware |
+| `p_itfStatistics` | `` |  | Gets the interface to the Statistics |
 | `p_anActiveCamTables` | `ARRAY [0..7] OF UINT` | CM_Encoder_Base | // Active cam tables |
 | `p_astCamtableState` | `` | CM_Encoder_Base | Couple state of each active cam table |
 | `p_bStaHomed` | `BOOL` | CM_Encoder_Base | Get the status of the axis reference. TRUE = Axis is referenced, FALSE = Axis is not referenced. |
@@ -263,7 +268,7 @@ Returns TRUE if actual position is set with i_fPosition
 <details>
 <summary><strong>m_setServoCommandError <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GSBF_Common">CM_Encoder_Base</a>)</em></strong></summary>
 
-Set servo command error
+Auto-generated description for setServoCommandError.
 #### Parameters
 
 | Name | Type | Direction | Description |

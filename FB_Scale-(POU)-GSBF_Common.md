@@ -36,7 +36,7 @@ classDiagram
         +i_fScaledMaxValue : LREAL
         +i_bCfgLimitValToMinMax : BOOL
         +q_fOutputValue : LREAL
-        +p_sInstancePath : FB_Base
+        +p_sInstancePath : T_MaxString [FB_Base]
         +m_Main()
     }
 
@@ -69,7 +69,7 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_sInstancePath` | `` | FB_Base |  |
 

@@ -30,11 +30,11 @@ This string can then be written to a DB, file or the systems output.
 ```mermaid
 classDiagram
     class FB_LoggerCore {
-        +p_eSeverityLevel
-        +p_sInstancePath : FB_Base
+        +p_eSeverityLevel : E_LogSeverity
+        +p_sInstancePath : T_MaxString [FB_Base]
         +m_AddBoolParam()
         +m_AddIntParam()
-        +m_AddLogger()
+        +m_AddLogger() : BOOL
         +m_AddParam()
         +m_AddRealParam()
         +m_AddRealParamRound()
@@ -75,9 +75,9 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_eSeverityLevel` | `` | FB_LoggerCore | minimum Severity level to log |
+| `p_eSeverityLevel` | `` |  | minimum Severity level to log |
 | `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
@@ -108,7 +108,7 @@ Takes parameter name and value as input.
 <details>
 <summary><strong>m_AddLogger</strong> → BOOL</summary>
 
-Add logger
+Auto-generated description for AddLogger (returns BOOL).
 #### Parameters
 
 | Name | Type | Direction | Description |

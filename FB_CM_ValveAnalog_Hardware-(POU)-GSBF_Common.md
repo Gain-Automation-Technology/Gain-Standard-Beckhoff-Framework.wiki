@@ -24,10 +24,10 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Valve/CM_ValveAnalog/_Hardware/FB_CM
 ```mermaid
 classDiagram
     class FB_CM_ValveAnalog_Hardware {
-        +p_itfActPosition
-        +p_itfReqPosition
-        +p_sInstancePath : FB_Base
-        +m_Main() : FB_Base
+        +p_itfActPosition : ITF_AnalogInput
+        +p_itfReqPosition : ITF_AnalogOutput
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main() [FB_Base]
     }
 
     class FB_Base {
@@ -52,10 +52,10 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfActPosition` | `` | FB_CM_ValveAnalog_Hardware | Get/Set hardware interface |
-| `p_itfReqPosition` | `` | FB_CM_ValveAnalog_Hardware | Get/Set hardware interface |
+| `p_itfActPosition` | `` |  | Get/Set hardware interface |
+| `p_itfReqPosition` | `` |  | Get/Set hardware interface |
 | `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods

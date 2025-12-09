@@ -44,8 +44,8 @@ classDiagram
         +i_bCmdBlueLightOn_Flashing : BOOL
         +i_bCmdGreenLightOn_Flashing : BOOL
         +i_bCmdWhiteLightOn_Flashing : BOOL
-        +p_itfConfig
-        +p_sInstancePath : FB_Base
+        +p_itfConfig : ITF_StackLight_Config
+        +p_sInstancePath : T_MaxString [FB_Base]
         +m_Main()
     }
 
@@ -86,9 +86,9 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfConfig` | `` | FB_StackLights | Gets the interface to the configuration |
+| `p_itfConfig` | `` |  | Gets the interface to the configuration |
 | `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods

@@ -24,11 +24,11 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Encoder_Base/_Alarms/FB_CM
 ```mermaid
 classDiagram
     class FB_CM_Encoder_Base_Alarms {
-        +p_itfAlmAxis
-        +p_itfAlmServoCommand
-        +p_itfAlmWriteEncoderOffset
-        +p_sInstancePath : FB_Base
-        +m_Main() : FB_Base
+        +p_itfAlmAxis : ITF_AlarmHandler
+        +p_itfAlmServoCommand : ITF_AlarmHandler
+        +p_itfAlmWriteEncoderOffset : ITF_AlarmHandler
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main() [FB_Base]
     }
 
     class FB_Base {
@@ -53,11 +53,11 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfAlmAxis` | `` | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
-| `p_itfAlmServoCommand` | `` | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
-| `p_itfAlmWriteEncoderOffset` | `` | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
+| `p_itfAlmAxis` | `` |  | Get/Set alarm interface |
+| `p_itfAlmServoCommand` | `` |  | Get/Set alarm interface |
+| `p_itfAlmWriteEncoderOffset` | `` |  | Get/Set alarm interface |
 | `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods

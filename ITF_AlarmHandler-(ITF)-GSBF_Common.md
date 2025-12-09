@@ -47,7 +47,7 @@ classDiagram
 <details>
 <summary><strong>m_AddExtension</strong> → BOOL</summary>
 
-Add extension
+Auto-generated description for AddExtension (returns BOOL).
 
 #### Parameters
 
@@ -56,7 +56,7 @@ Add extension
 | `i_ItfExtension` | [ITF_AlarmHandlerExtension](ITF_AlarmHandlerExtension-%28ITF%29-GSBF_Common) | INPUT |  |
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
@@ -82,7 +82,7 @@ Methode to set the alarm with optional message texts, with adjustable delay time
 <details>
 <summary><strong>m_Update</strong></summary>
 
-Set value
+Auto-generated description for Update.
 
 #### Parameters
 

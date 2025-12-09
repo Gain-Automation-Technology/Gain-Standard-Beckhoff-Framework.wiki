@@ -49,14 +49,14 @@ classDiagram
         +i_bStaUpStream_NotRunning : BOOL
         +i_bStaLowOnMaterials : BOOL
         +q_stPackML_Command : ST_PackML_Command
-        +p_bReqStart
-        +p_bReqStop
-        +p_eActMode
-        +p_eActState
-        +p_eReqMode
-        +p_itfConfig
-        +p_sInstancePath : FB_Base
-        +m_AddHmi()
+        +p_bReqStart : BOOL
+        +p_bReqStop : BOOL
+        +p_eActMode : E_PackML_Mode
+        +p_eActState : E_PackML_State
+        +p_eReqMode : E_PackML_Mode
+        +p_itfConfig : ITF_MachineControlsManager_Config
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_AddHmi() : BOOL
         +m_Main()
     }
 
@@ -96,14 +96,14 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bReqStart` | `BOOL` | FB_MachineControlsManager |  |
-| `p_bReqStop` | `BOOL` | FB_MachineControlsManager |  |
-| `p_eActMode` | `` | FB_MachineControlsManager |  |
-| `p_eActState` | `` | FB_MachineControlsManager |  |
-| `p_eReqMode` | `` | FB_MachineControlsManager |  |
-| `p_itfConfig` | `` | FB_MachineControlsManager | Gets the interface to the configuration |
+| `p_bReqStart` | `BOOL` |  |  |
+| `p_bReqStop` | `BOOL` |  |  |
+| `p_eActMode` | `` |  |  |
+| `p_eActState` | `` |  |  |
+| `p_eReqMode` | `` |  |  |
+| `p_itfConfig` | `` |  | Gets the interface to the configuration |
 | `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods

@@ -23,8 +23,8 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Ethercat/EtherCat_NetworkStatus/DUTs/FB_Et
 ```mermaid
 classDiagram
     class FB_EtherCat_NetworkStatus_Config {
-        +p_aitfCfgAlmECatSlaveDiag
-        +p_itfCfgAlmECatMaster
+        +p_aitfCfgAlmECatSlaveDiag : ARRAY[0..3] OF ITF_AlarmHandler_Config
+        +p_itfCfgAlmECatMaster : ITF_AlarmHandler_Config
     }
 
     class ITF_EtherCat_NetworkStatus_Config {
@@ -44,8 +44,8 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_aitfCfgAlmECatSlaveDiag` | `` | FB_EtherCat_NetworkStatus_Config |  |
-| `p_itfCfgAlmECatMaster` | `` | FB_EtherCat_NetworkStatus_Config |  |
+| `p_aitfCfgAlmECatSlaveDiag` | `` |  |  |
+| `p_itfCfgAlmECatMaster` | `` |  |  |
 

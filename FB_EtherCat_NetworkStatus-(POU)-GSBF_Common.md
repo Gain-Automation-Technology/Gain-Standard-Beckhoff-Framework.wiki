@@ -30,8 +30,8 @@ classDiagram
         +i_bSimulateEcatMasterState_Ok : BOOL
         +i_itfAlarmCollector : ITF_AlarmCollector_Connector
         +q_bStaNetworkOk : BOOL
-        +p_itfConfig
-        +p_sInstancePath : FB_Base
+        +p_itfConfig : ITF_EtherCat_NetworkStatus_Config
+        +p_sInstancePath : T_MaxString [FB_Base]
         +m_Main()
     }
 
@@ -61,14 +61,14 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfConfig` | `` | FB_EtherCat_NetworkStatus | Gets the interface to the configuration |
+| `p_itfConfig` | `` |  | Gets the interface to the configuration |
 | `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>
 <summary><strong>m_Main</strong></summary>
 
-Main method implementation
+Auto-generated description for Main.
 </details>

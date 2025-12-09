@@ -41,7 +41,7 @@ classDiagram
 <details>
 <summary><strong>m_Simulation</strong> → BOOL</summary>
 
-Simulation
+Auto-generated description for Simulation (returns BOOL).
 
 #### Parameters
 
@@ -51,7 +51,7 @@ Simulation
 | `i_bValue` | `BOOL` | INPUT | Simulation value |
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 ## Properties

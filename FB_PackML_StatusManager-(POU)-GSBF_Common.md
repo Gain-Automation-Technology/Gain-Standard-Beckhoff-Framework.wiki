@@ -26,10 +26,10 @@ Source: [GSBF_Common/POUs/1_Management_Layer/PackMLManagement/PackMLStatusManage
 classDiagram
     class FB_PackML_StatusManager {
         +q_astPackML_status : ARRAY[1..Param_packML.c_nMaxNrOfChildren] OF ST_PackML_Status
-        +p_bStaEnabled
-        +p_itfStatusManager
-        +p_sInstancePath : FB_Base
-        +m_AddChild()
+        +p_bStaEnabled : BOOL
+        +p_itfStatusManager : ITF_PackML_StatusManager
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_AddChild() : BOOL
         +m_Main()
     }
 
@@ -59,17 +59,17 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bStaEnabled` | `BOOL` | FB_PackML_StatusManager |  |
-| `p_itfStatusManager` | `` | FB_PackML_StatusManager |  |
+| `p_bStaEnabled` | `BOOL` |  |  |
+| `p_itfStatusManager` | `` |  |  |
 | `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods
 <details>
 <summary><strong>m_AddChild</strong> → BOOL</summary>
 
-Add child
+Auto-generated description for AddChild (returns BOOL).
 #### Parameters
 
 | Name | Type | Direction | Description |

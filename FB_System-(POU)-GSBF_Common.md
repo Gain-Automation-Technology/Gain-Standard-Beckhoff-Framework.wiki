@@ -26,25 +26,25 @@ No return value
 ```mermaid
 classDiagram
     class FB_System {
-        +p_anEcMasterCfgSlaveCount
-        +p_anEcMasterDeviceId
-        +p_asEcMasterAmsNetId
-        +p_bPulse1Hz
-        +p_bPulse2Hz
-        +p_bPulse4Hz
-        +p_bPulse500mHz
-        +p_bTriggerOsr1Hz
-        +p_bTriggerOsr2Hz
-        +p_bTriggerOsr4Hz
-        +p_bTriggerOsr500mHz
-        +p_bTriggerOsrMinute
-        +p_dtLocalSystemTime
-        +p_sHmiFormatDateTime
-        +p_sLocalDateYYYYMMDD
-        +p_sLocalTimeHHMMSS
-        +p_stLocalTime
-        +p_tmTaskCycleTime
-        +p_sInstancePath : FB_Base
+        +p_anEcMasterCfgSlaveCount : ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF UINT
+        +p_anEcMasterDeviceId : ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF UINT
+        +p_asEcMasterAmsNetId : ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF T_AmsNetId
+        +p_bPulse1Hz : BOOL
+        +p_bPulse2Hz : BOOL
+        +p_bPulse4Hz : BOOL
+        +p_bPulse500mHz : BOOL
+        +p_bTriggerOsr1Hz : BOOL
+        +p_bTriggerOsr2Hz : BOOL
+        +p_bTriggerOsr4Hz : BOOL
+        +p_bTriggerOsr500mHz : BOOL
+        +p_bTriggerOsrMinute : BOOL
+        +p_dtLocalSystemTime : DT
+        +p_sHmiFormatDateTime : STRING
+        +p_sLocalDateYYYYMMDD : STRING
+        +p_sLocalTimeHHMMSS : STRING
+        +p_stLocalTime : TIMESTRUCT
+        +p_tmTaskCycleTime : TIME
+        +p_sInstancePath : T_MaxString [FB_Base]
         +m_Main()
     }
 
@@ -64,26 +64,26 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_anEcMasterCfgSlaveCount` | `ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF UINT` | FB_System | Property to get number of configured slaves for the EtherCAT Masters. |
-| `p_anEcMasterDeviceId` | `ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF UINT` | FB_System | Property to get device ID's of the EtherCAT Masters. |
-| `p_asEcMasterAmsNetId` | `` | FB_System | Property to get AMS net ID's of the EtherCAT Masters. |
-| `p_bPulse1Hz` | `BOOL` | FB_System | Property to get s_bPulse1Hz (Flash pulse at 1 Hz). |
-| `p_bPulse2Hz` | `BOOL` | FB_System | Property to get s_bPulse2Hz (Flash pulse at 2 Hz). |
-| `p_bPulse4Hz` | `BOOL` | FB_System | Property to get s_bPulse4Hz (Flash pulse at 4 Hz). |
-| `p_bPulse500mHz` | `BOOL` | FB_System | Property to get s_bPulse500mHz (Flash pulse at 0.5 Hz). |
-| `p_bTriggerOsr1Hz` | `BOOL` | FB_System | Property to get s_bOsr1Hz (Trigger one-shot at 1 Hz). |
-| `p_bTriggerOsr2Hz` | `BOOL` | FB_System | Property to get s_bOsr2Hz (Trigger one-shot at 2 Hz). |
-| `p_bTriggerOsr4Hz` | `BOOL` | FB_System | Property to get s_bOsr4Hz (Trigger one-shot at 4 Hz). |
-| `p_bTriggerOsr500mHz` | `BOOL` | FB_System | Property to get s_bOsr500mHz (Trigger one-shot at 0.5 Hz). |
-| `p_bTriggerOsrMinute` | `BOOL` | FB_System | Property to get s_bOsrMinute(Trigger One-Shot at one minute). |
-| `p_dtLocalSystemTime` | `` | FB_System | Property to get s_dtLocalSystemTime. |
-| `p_sHmiFormatDateTime` | `STRING` | FB_System | Property to get s_sHmiFormatDateTime. |
-| `p_sLocalDateYYYYMMDD` | `STRING` | FB_System | Property to get local date (YYYYMMDD). |
-| `p_sLocalTimeHHMMSS` | `STRING` | FB_System | Property to get local time (HHMMSS). |
-| `p_stLocalTime` | `` | FB_System | Property to get local time (year/month/day/hour/minute/second/ms). |
-| `p_tmTaskCycleTime` | `TIME` | FB_System | Property to get the task cycle time. |
+| `p_anEcMasterCfgSlaveCount` | `ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF UINT` |  | Property to get number of configured slaves for the EtherCAT Masters. |
+| `p_anEcMasterDeviceId` | `ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF UINT` |  | Property to get device ID's of the EtherCAT Masters. |
+| `p_asEcMasterAmsNetId` | `` |  | Property to get AMS net ID's of the EtherCAT Masters. |
+| `p_bPulse1Hz` | `BOOL` |  | Property to get s_bPulse1Hz (Flash pulse at 1 Hz). |
+| `p_bPulse2Hz` | `BOOL` |  | Property to get s_bPulse2Hz (Flash pulse at 2 Hz). |
+| `p_bPulse4Hz` | `BOOL` |  | Property to get s_bPulse4Hz (Flash pulse at 4 Hz). |
+| `p_bPulse500mHz` | `BOOL` |  | Property to get s_bPulse500mHz (Flash pulse at 0.5 Hz). |
+| `p_bTriggerOsr1Hz` | `BOOL` |  | Property to get s_bOsr1Hz (Trigger one-shot at 1 Hz). |
+| `p_bTriggerOsr2Hz` | `BOOL` |  | Property to get s_bOsr2Hz (Trigger one-shot at 2 Hz). |
+| `p_bTriggerOsr4Hz` | `BOOL` |  | Property to get s_bOsr4Hz (Trigger one-shot at 4 Hz). |
+| `p_bTriggerOsr500mHz` | `BOOL` |  | Property to get s_bOsr500mHz (Trigger one-shot at 0.5 Hz). |
+| `p_bTriggerOsrMinute` | `BOOL` |  | Property to get s_bOsrMinute(Trigger One-Shot at one minute). |
+| `p_dtLocalSystemTime` | `` |  | Property to get s_dtLocalSystemTime. |
+| `p_sHmiFormatDateTime` | `STRING` |  | Property to get s_sHmiFormatDateTime. |
+| `p_sLocalDateYYYYMMDD` | `STRING` |  | Property to get local date (YYYYMMDD). |
+| `p_sLocalTimeHHMMSS` | `STRING` |  | Property to get local time (HHMMSS). |
+| `p_stLocalTime` | `` |  | Property to get local time (year/month/day/hour/minute/second/ms). |
+| `p_tmTaskCycleTime` | `TIME` |  | Property to get the task cycle time. |
 | `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods

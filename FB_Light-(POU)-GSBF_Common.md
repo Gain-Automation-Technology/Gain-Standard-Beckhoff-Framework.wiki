@@ -32,8 +32,8 @@ classDiagram
         +i_bReqLightOn : BOOL
         +i_bReqFlashLight : BOOL
         +q_bStaLightOn : BOOL
-        +p_itfConfig
-        +p_sInstancePath : FB_Base
+        +p_itfConfig : ITF_Light_Config
+        +p_sInstancePath : T_MaxString [FB_Base]
         +m_Main()
     }
 
@@ -68,9 +68,9 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfConfig` | `` | FB_Light | Gets the interface to the configuration |
+| `p_itfConfig` | `` |  | Gets the interface to the configuration |
 | `p_sInstancePath` | `` | FB_Base |  |
 
 ## Methods

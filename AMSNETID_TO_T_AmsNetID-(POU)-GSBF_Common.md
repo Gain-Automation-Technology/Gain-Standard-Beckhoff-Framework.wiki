@@ -16,6 +16,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Convertors/AMSNETID_TO_T_AmsNetID.TcPOU](h
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
 
 /Converts datatype AMSNETID to datatype T_AmsNetID.
 /The variable of this type is a array of bytes containing the AMS network identifier. The address bytes are represented in network byte order. E.g. '127.16.17.3.1.1' is represented as:
@@ -35,6 +36,10 @@ classDiagram
     }
 ```
 
+## Inputs
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_stAmsNetID` | `` |  | / AMS NET ID. For example '5.86.218.150.2.3'. |
 
 
 
