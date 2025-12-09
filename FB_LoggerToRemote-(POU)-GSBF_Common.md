@@ -64,12 +64,12 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_eSeverityLevel` | `` |  | minimum Severity level to log |
+| `p_eSeverityLevel` | `E_LogSeverity` |  | minimum Severity level to log |
 | `p_nId` | `UDINT` |  | Data readed by remote response |
 | `p_nIdReaded` | `UDINT` |  | Data readed by remote response |
 | `p_sCfgSeparationChars` | `STRING(5)` |  | Separation chars between variables. Example ', ' |
-| `p_stLogData` | `` |  | Data that can be readed by remote |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_stLogData` | `ST_FB_LoggerToRemote` |  | Data that can be readed by remote |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

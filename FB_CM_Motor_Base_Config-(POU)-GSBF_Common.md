@@ -61,8 +61,8 @@ classDiagram
 | `p_tmCfgOutputStartDelay` | `TIME` |  | Get/Set configuration |
 | `p_tmCfgReversingDelay` | `TIME` |  | Get/Set configuration |
 | `p_tmCfgStartDelay` | `TIME` |  | Get/Set configuration |
-| `p_stCfgEventEntry` | `` | FB_CM_Base_Config | Optional. Event entry |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_stCfgEventEntry` | `TcEventEntry` | FB_CM_Base_Config | Optional. Event entry |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

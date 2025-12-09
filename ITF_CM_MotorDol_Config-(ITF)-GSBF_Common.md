@@ -39,12 +39,12 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_itfAlmFeedbackFwd</strong></summary>
+<summary><strong>p_itfAlmFeedbackFwd</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfAlmFeedbackFwd
+PROPERTY p_itfAlmFeedbackFwd : ITF_AlarmHandler_Config
 ```
 
 **Access:** Read/Write
@@ -52,12 +52,12 @@ PROPERTY p_itfAlmFeedbackFwd
 </details>
 
 <details>
-<summary><strong>p_itfAlmFeedbackRev</strong></summary>
+<summary><strong>p_itfAlmFeedbackRev</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfAlmFeedbackRev
+PROPERTY p_itfAlmFeedbackRev : ITF_AlarmHandler_Config
 ```
 
 **Access:** Read/Write
@@ -65,12 +65,12 @@ PROPERTY p_itfAlmFeedbackRev
 </details>
 
 <details>
-<summary><strong>p_itfAlmThermal</strong></summary>
+<summary><strong>p_itfAlmThermal</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfAlmThermal
+PROPERTY p_itfAlmThermal : ITF_AlarmHandler_Config
 ```
 
 **Access:** Read/Write
@@ -78,12 +78,12 @@ PROPERTY p_itfAlmThermal
 </details>
 
 <details>
-<summary><strong>p_itfFbForward</strong></summary>
+<summary><strong>p_itfFbForward</strong> : itf_DigitalInput_Config</summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfFbForward
+PROPERTY p_itfFbForward : itf_DigitalInput_Config
 ```
 
 **Access:** Read/Write
@@ -91,12 +91,12 @@ PROPERTY p_itfFbForward
 </details>
 
 <details>
-<summary><strong>p_itfFbReverse</strong></summary>
+<summary><strong>p_itfFbReverse</strong> : itf_DigitalInput_Config</summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfFbReverse
+PROPERTY p_itfFbReverse : itf_DigitalInput_Config
 ```
 
 **Access:** Read/Write
@@ -104,12 +104,12 @@ PROPERTY p_itfFbReverse
 </details>
 
 <details>
-<summary><strong>p_itfForward</strong></summary>
+<summary><strong>p_itfForward</strong> : itf_DigitalOutput_Config</summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfForward
+PROPERTY p_itfForward : itf_DigitalOutput_Config
 ```
 
 **Access:** Read/Write
@@ -117,12 +117,12 @@ PROPERTY p_itfForward
 </details>
 
 <details>
-<summary><strong>p_itfReverse</strong></summary>
+<summary><strong>p_itfReverse</strong> : itf_DigitalOutput_Config</summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfReverse
+PROPERTY p_itfReverse : itf_DigitalOutput_Config
 ```
 
 **Access:** Read/Write
@@ -130,12 +130,12 @@ PROPERTY p_itfReverse
 </details>
 
 <details>
-<summary><strong>p_itfStart</strong></summary>
+<summary><strong>p_itfStart</strong> : itf_DigitalOutput_Config</summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfStart
+PROPERTY p_itfStart : itf_DigitalOutput_Config
 ```
 
 **Access:** Read/Write
@@ -143,12 +143,12 @@ PROPERTY p_itfStart
 </details>
 
 <details>
-<summary><strong>p_itfThThermOk</strong></summary>
+<summary><strong>p_itfThThermOk</strong> : itf_DigitalInput_Config</summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfThThermOk
+PROPERTY p_itfThThermOk : itf_DigitalInput_Config
 ```
 
 **Access:** Read/Write

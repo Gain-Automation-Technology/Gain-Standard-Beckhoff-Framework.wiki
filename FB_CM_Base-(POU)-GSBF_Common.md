@@ -63,7 +63,7 @@ classDiagram
 | `i_bReqReset` | `BOOL` |  | Request reset of all alarms. |
 | `i_bAlwManualCtrl` | `BOOL` |  | Allow manual control from HMI block |
 | `i_bReqSimulation` | `BOOL` |  | Request simulation, no hardware used/needed |
-| `i_itfAlarmCollector_Parent` | `` |  | Interface of the parent alarm collector |
+| `i_itfAlarmCollector_Parent` | `ITF_AlarmCollector` |  | Interface of the parent alarm collector |
 
 
 
@@ -78,9 +78,9 @@ classDiagram
 | ---- | ---- | ---------- | ----------- |
 | `p_bAlwManualCtrl` | `bool` |  | Get 'Allow Manual Control'  status |
 | `p_bStaEnable` | `BOOL` |  | Get 'Enabled'  status |
-| `p_eAlarmState` | `` |  | Highest active alarm state |
-| `p_itfAlarmCollector` | `` |  | Status of the Alarm Collector |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_eAlarmState` | `E_Alarm_Severity` |  | Highest active alarm state |
+| `p_itfAlarmCollector` | `ITF_AlarmCollector` |  | Status of the Alarm Collector |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

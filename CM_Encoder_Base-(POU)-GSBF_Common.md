@@ -91,7 +91,7 @@ classDiagram
 | `i_bReqReset` | `BOOL` | FB_CM_Base | Request reset of all alarms. |
 | `i_bAlwManualCtrl` | `BOOL` | FB_CM_Base | Allow manual control from HMI block |
 | `i_bReqSimulation` | `BOOL` | FB_CM_Base | Request simulation, no hardware used/needed |
-| `i_itfAlarmCollector_Parent` | `` | FB_CM_Base | Interface of the parent alarm collector |
+| `i_itfAlarmCollector_Parent` | `ITF_AlarmCollector` | FB_CM_Base | Interface of the parent alarm collector |
 
 
 
@@ -105,7 +105,7 @@ classDiagram
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_anActiveCamTables` | `ARRAY [0..7] OF UINT` |  | // Active cam tables |
-| `p_astCamtableState` | `` |  | Couple state of each active cam table |
+| `p_astCamtableState` | `ARRAY[0..7] OF NCTOPLC_AXIS_REF_CAMCOUPLINGSTATE` |  | Couple state of each active cam table |
 | `p_bStaHomed` | `BOOL` |  | Get the status of the axis reference. TRUE = Axis is referenced, FALSE = Axis is not referenced. |
 | `p_bStaReady` | `BOOL` |  | Get status servo is ready to move |
 | `p_fStaActAcc` | `LREAL` |  | Get actual acceleration |
@@ -115,16 +115,16 @@ classDiagram
 | `p_fStaModuloActPos` | `LREAL` |  | Get actual position modulo |
 | `p_nStaModuloActTurns` | `DINT` |  | Get turns modulo |
 | `p_nStaNCErrorCode` | `UDINT` |  | Get s_nNCError |
-| `p_pIQAxis` | `` |  |  |
-| `p_rstAxisParameterSet` | `` |  | Get reference of s_stParameterSet |
-| `p_rstAxisRef` | `` |  | Get reference of IQ_Axis |
-| `p_rstAxisStatus` | `` |  | Get reference of IQ_Axis.Status |
-| `p_stNcToPlc` | `` |  | Get values of NCTOPLC |
+| `p_pIQAxis` | `POINTER TO AXIS_REF` |  |  |
+| `p_rstAxisParameterSet` | `REFERENCE TO ST_AxisParameterSet` |  | Get reference of s_stParameterSet |
+| `p_rstAxisRef` | `REFERENCE TO AXIS_REF` |  | Get reference of IQ_Axis |
+| `p_rstAxisStatus` | `REFERENCE TO ST_AxisStatus` |  | Get reference of IQ_Axis.Status |
+| `p_stNcToPlc` | `NCTOPLC_AXIS_REF` |  | Get values of NCTOPLC |
 | `p_bAlwManualCtrl` | `bool` | FB_CM_Base | Get 'Allow Manual Control'  status |
 | `p_bStaEnable` | `BOOL` | FB_CM_Base | Get 'Enabled'  status |
-| `p_eAlarmState` | `` | FB_CM_Base | Highest active alarm state |
-| `p_itfAlarmCollector` | `` | FB_CM_Base | Status of the Alarm Collector |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_eAlarmState` | `E_Alarm_Severity` | FB_CM_Base | Highest active alarm state |
+| `p_itfAlarmCollector` | `ITF_AlarmCollector` | FB_CM_Base | Status of the Alarm Collector |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

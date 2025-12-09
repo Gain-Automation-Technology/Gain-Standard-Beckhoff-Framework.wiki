@@ -38,8 +38,8 @@ classDiagram
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_bReqEnable` | `BOOL` |  | Enable modules and alarms |
-| `i_itfConfig` | `` |  |  |
-| `i_itfAlarmCollector` | `` |  |  |
+| `i_itfConfig` | `ITF_EtherCat_NetworkStatus_Config` |  |  |
+| `i_itfAlarmCollector` | `ITF_AlarmCollector_Connector` |  |  |
 
 
 
@@ -48,7 +48,7 @@ classDiagram
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `q_bStaNetworkOk` | `BOOL` |  | Network is Ok |
-| `q_sEcMasterNetId` | `` |  | AMS NetId |
+| `q_sEcMasterNetId` | `T_AmsNetId` |  | AMS NetId |
 
 
 
@@ -56,6 +56,6 @@ classDiagram
 ## InOuts
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
-| `iq_astExcludedSlaveAddresses` | `` |  |  |
+| `iq_astExcludedSlaveAddresses` | `ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_ExcludeSlaveAlarm` |  |  |
 
 

@@ -66,21 +66,21 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfAlmFeedbackFwd` | `` |  | Get/Set configuration |
-| `p_itfAlmFeedbackRev` | `` |  | Get/Set configuration |
-| `p_itfAlmThermal` | `` |  | Get/Set configuration |
-| `p_itfFbForward` | `` |  | Get/Set configuration |
-| `p_itfFbReverse` | `` |  | Get/Set configuration |
-| `p_itfForward` | `` |  | Get/Set configuration |
-| `p_itfReverse` | `` |  | Get/Set configuration |
-| `p_itfStart` | `` |  | Get/Set configuration |
-| `p_itfThThermOk` | `` |  | Get/Set configuration |
+| `p_itfAlmFeedbackFwd` | `ITF_AlarmHandler_Config` |  | Get/Set configuration |
+| `p_itfAlmFeedbackRev` | `ITF_AlarmHandler_Config` |  | Get/Set configuration |
+| `p_itfAlmThermal` | `ITF_AlarmHandler_Config` |  | Get/Set configuration |
+| `p_itfFbForward` | `itf_DigitalInput_Config` |  | Get/Set configuration |
+| `p_itfFbReverse` | `itf_DigitalInput_Config` |  | Get/Set configuration |
+| `p_itfForward` | `itf_DigitalOutput_Config` |  | Get/Set configuration |
+| `p_itfReverse` | `itf_DigitalOutput_Config` |  | Get/Set configuration |
+| `p_itfStart` | `itf_DigitalOutput_Config` |  | Get/Set configuration |
+| `p_itfThThermOk` | `itf_DigitalInput_Config` |  | Get/Set configuration |
 | `p_bCfgEnableReverse` | `BOOL` | FB_CM_Motor_Base_Config | Get/Set configuration |
 | `p_tmCfgOutputStartDelay` | `TIME` | FB_CM_Motor_Base_Config | Get/Set configuration |
 | `p_tmCfgReversingDelay` | `TIME` | FB_CM_Motor_Base_Config | Get/Set configuration |
 | `p_tmCfgStartDelay` | `TIME` | FB_CM_Motor_Base_Config | Get/Set configuration |
-| `p_stCfgEventEntry` | `` | FB_CM_Base_Config | Optional. Event entry |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_stCfgEventEntry` | `TcEventEntry` | FB_CM_Base_Config | Optional. Event entry |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

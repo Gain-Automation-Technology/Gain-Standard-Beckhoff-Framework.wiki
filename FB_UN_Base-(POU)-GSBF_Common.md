@@ -61,9 +61,9 @@ classDiagram
 | `i_bReqEnable` | `BOOL` |  |  |
 | `i_bReqReset` | `BOOL` |  | Reset command, for example, from the FB_AlarmManager |
 | `i_bReqSimulationOn` | `BOOL` |  | Request simulation, no hardware used/needed |
-| `i_itfAlarmManager` | `` |  | Interface of the alarm list manager |
-| `i_stPackML_Command` | `` |  |  |
-| `i_itfPackML_StatusManager` | `` |  |  |
+| `i_itfAlarmManager` | `ITF_AlarmCollector` |  | Interface of the alarm list manager |
+| `i_stPackML_Command` | `ST_PackML_Command` |  |  |
+| `i_itfPackML_StatusManager` | `ITF_PackML_StatusManager` |  |  |
 
 
 
@@ -72,7 +72,7 @@ classDiagram
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `q_bStaEnabled` | `BOOL` |  |  |
-| `q_stStaPackML` | `` |  | PackML |
+| `q_stStaPackML` | `ST_PackML_Status` |  | PackML |
 
 
 
@@ -83,9 +83,9 @@ classDiagram
 | ---- | ---- | ---------- | ----------- |
 | `p_bStaEnable` | `BOOL` |  |  |
 | `p_bStaSimulation_On` | `BOOL` |  |  |
-| `p_itfAlarmCollector` | `` |  | Property to get Alarm Collector status |
-| `p_rstStaPackML` | `` |  |  |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_itfAlarmCollector` | `ITF_AlarmCollector` |  | Property to get Alarm Collector status |
+| `p_rstStaPackML` | `REFERENCE TO ST_PackML_Status` |  |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

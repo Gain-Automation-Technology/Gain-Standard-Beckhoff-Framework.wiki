@@ -56,11 +56,11 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_ItfFbOff` | `` |  | Get/Set hardware interface |
-| `p_ItfFbOn` | `` |  | Get/Set hardware interface |
-| `p_itfVvOff` | `` |  | Get/Set hardware interface |
-| `p_itfVvOn` | `` |  | Get/Set hardware interface |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_ItfFbOff` | `ITF_DigitalInput` |  | Get/Set hardware interface |
+| `p_ItfFbOn` | `ITF_DigitalInput` |  | Get/Set hardware interface |
+| `p_itfVvOff` | `ITF_DigitalOutput` |  | Get/Set hardware interface |
+| `p_itfVvOn` | `ITF_DigitalOutput` |  | Get/Set hardware interface |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

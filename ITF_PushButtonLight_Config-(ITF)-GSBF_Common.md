@@ -32,12 +32,12 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_itfLight</strong></summary>
+<summary><strong>p_itfLight</strong> : <a href="ITF_Light_Config-%28ITF%29-GSBF_Common">ITF_Light_Config</a></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfLight
+PROPERTY p_itfLight : ITF_Light_Config
 ```
 
 **Access:** Read/Write
@@ -45,12 +45,12 @@ PROPERTY p_itfLight
 </details>
 
 <details>
-<summary><strong>p_itfPushButton</strong></summary>
+<summary><strong>p_itfPushButton</strong> : <a href="ITF_DigitalInput_Config-%28ITF%29-GSBF_Common">ITF_DigitalInput_Config</a></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfPushButton
+PROPERTY p_itfPushButton : ITF_DigitalInput_Config
 ```
 
 **Access:** Read/Write

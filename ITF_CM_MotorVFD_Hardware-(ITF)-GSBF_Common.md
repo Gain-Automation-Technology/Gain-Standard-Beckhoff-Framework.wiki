@@ -39,10 +39,10 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_itfActCurrent</strong></summary>
+<summary><strong>p_itfActCurrent</strong> : <a href="ITF_AnalogInput-%28ITF%29-GSBF_Common">ITF_AnalogInput</a></summary>
 
 ```st
-PROPERTY p_itfActCurrent
+PROPERTY p_itfActCurrent : ITF_AnalogInput
 ```
 
 **Access:** Read
@@ -50,10 +50,10 @@ PROPERTY p_itfActCurrent
 </details>
 
 <details>
-<summary><strong>p_itfActSpeed</strong></summary>
+<summary><strong>p_itfActSpeed</strong> : <a href="ITF_AnalogInput-%28ITF%29-GSBF_Common">ITF_AnalogInput</a></summary>
 
 ```st
-PROPERTY p_itfActSpeed
+PROPERTY p_itfActSpeed : ITF_AnalogInput
 ```
 
 **Access:** Read
@@ -61,12 +61,12 @@ PROPERTY p_itfActSpeed
 </details>
 
 <details>
-<summary><strong>p_itfDirection</strong></summary>
+<summary><strong>p_itfDirection</strong> : <a href="ITF_DigitalOutput-%28ITF%29-GSBF_Common">ITF_DigitalOutput</a></summary>
 
 Get/Set hardware interface
 
 ```st
-PROPERTY p_itfDirection
+PROPERTY p_itfDirection : ITF_DigitalOutput
 ```
 
 **Access:** Read
@@ -74,10 +74,10 @@ PROPERTY p_itfDirection
 </details>
 
 <details>
-<summary><strong>p_itfDriveOverload</strong></summary>
+<summary><strong>p_itfDriveOverload</strong> : <a href="ITF_DigitalInput-%28ITF%29-GSBF_Common">ITF_DigitalInput</a></summary>
 
 ```st
-PROPERTY p_itfDriveOverload
+PROPERTY p_itfDriveOverload : ITF_DigitalInput
 ```
 
 **Access:** Read
@@ -85,10 +85,10 @@ PROPERTY p_itfDriveOverload
 </details>
 
 <details>
-<summary><strong>p_itfReady</strong></summary>
+<summary><strong>p_itfReady</strong> : <a href="ITF_DigitalInput-%28ITF%29-GSBF_Common">ITF_DigitalInput</a></summary>
 
 ```st
-PROPERTY p_itfReady
+PROPERTY p_itfReady : ITF_DigitalInput
 ```
 
 **Access:** Read
@@ -96,10 +96,10 @@ PROPERTY p_itfReady
 </details>
 
 <details>
-<summary><strong>p_itfReset</strong></summary>
+<summary><strong>p_itfReset</strong> : <a href="ITF_DigitalOutput-%28ITF%29-GSBF_Common">ITF_DigitalOutput</a></summary>
 
 ```st
-PROPERTY p_itfReset
+PROPERTY p_itfReset : ITF_DigitalOutput
 ```
 
 **Access:** Read
@@ -107,12 +107,12 @@ PROPERTY p_itfReset
 </details>
 
 <details>
-<summary><strong>p_itfRun</strong></summary>
+<summary><strong>p_itfRun</strong> : <a href="ITF_DigitalOutput-%28ITF%29-GSBF_Common">ITF_DigitalOutput</a></summary>
 
 Get/Set hardware interface
 
 ```st
-PROPERTY p_itfRun
+PROPERTY p_itfRun : ITF_DigitalOutput
 ```
 
 **Access:** Read
@@ -120,10 +120,10 @@ PROPERTY p_itfRun
 </details>
 
 <details>
-<summary><strong>p_itfSetSpeed</strong></summary>
+<summary><strong>p_itfSetSpeed</strong> : <a href="ITF_AnalogOutput-%28ITF%29-GSBF_Common">ITF_AnalogOutput</a></summary>
 
 ```st
-PROPERTY p_itfSetSpeed
+PROPERTY p_itfSetSpeed : ITF_AnalogOutput
 ```
 
 **Access:** Read
@@ -131,12 +131,12 @@ PROPERTY p_itfSetSpeed
 </details>
 
 <details>
-<summary><strong>p_itfThThermOk</strong></summary>
+<summary><strong>p_itfThThermOk</strong> : <a href="ITF_DigitalInput-%28ITF%29-GSBF_Common">ITF_DigitalInput</a></summary>
 
 Get/Set hardware interface
 
 ```st
-PROPERTY p_itfThThermOk
+PROPERTY p_itfThThermOk : ITF_DigitalInput
 ```
 
 **Access:** Read

@@ -46,6 +46,6 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_aitfCfgAlmECatSlaveDiag` | `` |  |  |
-| `p_itfCfgAlmECatMaster` | `` |  |  |
+| `p_aitfCfgAlmECatSlaveDiag` | `ARRAY[0..3] OF ITF_AlarmHandler_Config` |  |  |
+| `p_itfCfgAlmECatMaster` | `ITF_AlarmHandler_Config` |  |  |
 

@@ -71,7 +71,7 @@ classDiagram
 | `p_nCntOn` | `ULINT` | FB_CM_Valve_Base_Statistics |  |
 | `p_nCntRelease` | `ULINT` | FB_CM_Valve_Base_Statistics |  |
 | `p_nCntFaults` | `ULINT` | FB_CM_Base_Statistics | Get/Set configuration |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

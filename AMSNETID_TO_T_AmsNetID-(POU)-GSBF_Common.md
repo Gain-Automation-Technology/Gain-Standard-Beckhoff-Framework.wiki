@@ -39,7 +39,7 @@ classDiagram
 ## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
-| `i_stAmsNetID` | `` |  | / AMS NET ID. For example '5.86.218.150.2.3'. |
+| `i_stAmsNetID` | `AMSNETID` |  | / AMS NET ID. For example '5.86.218.150.2.3'. |
 
 
 

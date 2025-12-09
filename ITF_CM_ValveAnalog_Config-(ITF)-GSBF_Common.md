@@ -77,12 +77,12 @@ PROPERTY p_fMinPosition : LREAL
 </details>
 
 <details>
-<summary><strong>p_itfCfgaiActPosition</strong></summary>
+<summary><strong>p_itfCfgaiActPosition</strong> : <a href="ITF_AnalogInput_Config-%28ITF%29-GSBF_Common">ITF_AnalogInput_Config</a></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfCfgaiActPosition
+PROPERTY p_itfCfgaiActPosition : ITF_AnalogInput_Config
 ```
 
 **Access:** Read/Write
@@ -90,12 +90,12 @@ PROPERTY p_itfCfgaiActPosition
 </details>
 
 <details>
-<summary><strong>p_itfCfgAlmFeedbackPosition</strong></summary>
+<summary><strong>p_itfCfgAlmFeedbackPosition</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfCfgAlmFeedbackPosition
+PROPERTY p_itfCfgAlmFeedbackPosition : ITF_AlarmHandler_Config
 ```
 
 **Access:** Read/Write
@@ -103,12 +103,12 @@ PROPERTY p_itfCfgAlmFeedbackPosition
 </details>
 
 <details>
-<summary><strong>p_itfCfgAlmNotMoving</strong></summary>
+<summary><strong>p_itfCfgAlmNotMoving</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfCfgAlmNotMoving
+PROPERTY p_itfCfgAlmNotMoving : ITF_AlarmHandler_Config
 ```
 
 **Access:** Read/Write
@@ -116,12 +116,12 @@ PROPERTY p_itfCfgAlmNotMoving
 </details>
 
 <details>
-<summary><strong>p_itfCfgaoReqPosition</strong></summary>
+<summary><strong>p_itfCfgaoReqPosition</strong> : <a href="ITF_AnalogOutput_config-%28ITF%29-GSBF_Common">ITF_AnalogOutput_config</a></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfCfgaoReqPosition
+PROPERTY p_itfCfgaoReqPosition : ITF_AnalogOutput_config
 ```
 
 **Access:** Read/Write

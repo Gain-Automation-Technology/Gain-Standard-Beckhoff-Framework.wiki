@@ -70,23 +70,23 @@ classDiagram
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_bCfgEnableActSpeedFeedBack` | `BOOL` |  | Get/Set configuration |
-| `p_itfActCurrent` | `` |  | Get/Set configuration |
-| `p_itfActSpeed` | `` |  | Get/Set configuration |
-| `p_itfAlmDriveOverload` | `` |  | Get/Set configuration |
-| `p_itfAlmThermal` | `` |  | Get/Set configuration |
-| `p_itfDirection` | `` |  | Get/Set configuration |
-| `p_itfDriveOverload` | `` |  | Get/Set configuration |
-| `p_itfReset` | `` |  | Get/Set configuration |
-| `p_itfRun` | `` |  | Get/Set configuration |
-| `p_itfSetSpeed` | `` |  | Get/Set configuration |
-| `p_itfStart` | `` |  | Get/Set configuration |
-| `p_itfThThermOk` | `` |  | Get/Set configuration |
+| `p_itfActCurrent` | `ITF_AnalogInput_Config` |  | Get/Set configuration |
+| `p_itfActSpeed` | `ITF_AnalogInput_Config` |  | Get/Set configuration |
+| `p_itfAlmDriveOverload` | `ITF_AlarmHandler_Config` |  | Get/Set configuration |
+| `p_itfAlmThermal` | `ITF_AlarmHandler_Config` |  | Get/Set configuration |
+| `p_itfDirection` | `itf_DigitalOutput_Config` |  | Get/Set configuration |
+| `p_itfDriveOverload` | `ITF_DigitalInput_Config` |  | Get/Set configuration |
+| `p_itfReset` | `ITF_DigitalOutput_Config` |  | Get/Set configuration |
+| `p_itfRun` | `itf_DigitalOutput_Config` |  | Get/Set configuration |
+| `p_itfSetSpeed` | `ITF_AnalogOutput_config` |  | Get/Set configuration |
+| `p_itfStart` | `itf_DigitalOutput_Config` |  | Get/Set configuration |
+| `p_itfThThermOk` | `itf_DigitalInput_Config` |  | Get/Set configuration |
 | `p_bCfgEnableReverse` | `BOOL` | FB_CM_Motor_Base_Config | Get/Set configuration |
 | `p_tmCfgOutputStartDelay` | `TIME` | FB_CM_Motor_Base_Config | Get/Set configuration |
 | `p_tmCfgReversingDelay` | `TIME` | FB_CM_Motor_Base_Config | Get/Set configuration |
 | `p_tmCfgStartDelay` | `TIME` | FB_CM_Motor_Base_Config | Get/Set configuration |
-| `p_stCfgEventEntry` | `` | FB_CM_Base_Config | Optional. Event entry |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_stCfgEventEntry` | `TcEventEntry` | FB_CM_Base_Config | Optional. Event entry |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

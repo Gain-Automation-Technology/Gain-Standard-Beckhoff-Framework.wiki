@@ -90,7 +90,7 @@ classDiagram
 | `i_bReqReset` | `BOOL` | FB_CM_Base | Request reset of all alarms. |
 | `i_bAlwManualCtrl` | `BOOL` | FB_CM_Base | Allow manual control from HMI block |
 | `i_bReqSimulation` | `BOOL` | FB_CM_Base | Request simulation, no hardware used/needed |
-| `i_itfAlarmCollector_Parent` | `` | FB_CM_Base | Interface of the parent alarm collector |
+| `i_itfAlarmCollector_Parent` | `ITF_AlarmCollector` | FB_CM_Base | Interface of the parent alarm collector |
 
 
 
@@ -103,12 +103,12 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfAlarms` | `` |  | Gets the interface to the alarms |
-| `p_itfConfig` | `` |  | Gets the interface to the configuration |
-| `p_itfHardware` | `` |  | Gets the interface to the hardware |
-| `p_itfStatistics` | `` |  | Gets the interface to the Statistics |
+| `p_itfAlarms` | `ITF_CM_Encoder_Alarms` |  | Gets the interface to the alarms |
+| `p_itfConfig` | `ITF_CM_Encoder_Config` |  | Gets the interface to the configuration |
+| `p_itfHardware` | `ITF_CM_Encoder_Hardware` |  | Gets the interface to the hardware |
+| `p_itfStatistics` | `ITF_CM_Base_Statistics` |  | Gets the interface to the Statistics |
 | `p_anActiveCamTables` | `ARRAY [0..7] OF UINT` | CM_Encoder_Base | // Active cam tables |
-| `p_astCamtableState` | `` | CM_Encoder_Base | Couple state of each active cam table |
+| `p_astCamtableState` | `ARRAY[0..7] OF NCTOPLC_AXIS_REF_CAMCOUPLINGSTATE` | CM_Encoder_Base | Couple state of each active cam table |
 | `p_bStaHomed` | `BOOL` | CM_Encoder_Base | Get the status of the axis reference. TRUE = Axis is referenced, FALSE = Axis is not referenced. |
 | `p_bStaReady` | `BOOL` | CM_Encoder_Base | Get status servo is ready to move |
 | `p_fStaActAcc` | `LREAL` | CM_Encoder_Base | Get actual acceleration |
@@ -118,16 +118,16 @@ classDiagram
 | `p_fStaModuloActPos` | `LREAL` | CM_Encoder_Base | Get actual position modulo |
 | `p_nStaModuloActTurns` | `DINT` | CM_Encoder_Base | Get turns modulo |
 | `p_nStaNCErrorCode` | `UDINT` | CM_Encoder_Base | Get s_nNCError |
-| `p_pIQAxis` | `` | CM_Encoder_Base |  |
-| `p_rstAxisParameterSet` | `` | CM_Encoder_Base | Get reference of s_stParameterSet |
-| `p_rstAxisRef` | `` | CM_Encoder_Base | Get reference of IQ_Axis |
-| `p_rstAxisStatus` | `` | CM_Encoder_Base | Get reference of IQ_Axis.Status |
-| `p_stNcToPlc` | `` | CM_Encoder_Base | Get values of NCTOPLC |
+| `p_pIQAxis` | `POINTER TO AXIS_REF` | CM_Encoder_Base |  |
+| `p_rstAxisParameterSet` | `REFERENCE TO ST_AxisParameterSet` | CM_Encoder_Base | Get reference of s_stParameterSet |
+| `p_rstAxisRef` | `REFERENCE TO AXIS_REF` | CM_Encoder_Base | Get reference of IQ_Axis |
+| `p_rstAxisStatus` | `REFERENCE TO ST_AxisStatus` | CM_Encoder_Base | Get reference of IQ_Axis.Status |
+| `p_stNcToPlc` | `NCTOPLC_AXIS_REF` | CM_Encoder_Base | Get values of NCTOPLC |
 | `p_bAlwManualCtrl` | `bool` | FB_CM_Base | Get 'Allow Manual Control'  status |
 | `p_bStaEnable` | `BOOL` | FB_CM_Base | Get 'Enabled'  status |
-| `p_eAlarmState` | `` | FB_CM_Base | Highest active alarm state |
-| `p_itfAlarmCollector` | `` | FB_CM_Base | Status of the Alarm Collector |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_eAlarmState` | `E_Alarm_Severity` | FB_CM_Base | Highest active alarm state |
+| `p_itfAlarmCollector` | `ITF_AlarmCollector` | FB_CM_Base | Status of the Alarm Collector |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

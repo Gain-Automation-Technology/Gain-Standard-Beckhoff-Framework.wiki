@@ -96,8 +96,8 @@ classDiagram
 ## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
-| `i_itfPackML_Parent` | `` |  | Interface to the parent Omac PackML |
-| `i_stPackML_Command` | `` |  | Commands from a manager (Unit only) |
+| `i_itfPackML_Parent` | `ITF_PackML_Parent` |  | Interface to the parent Omac PackML |
+| `i_stPackML_Command` | `ST_PackML_Command` |  | Commands from a manager (Unit only) |
 
 
 
@@ -105,7 +105,7 @@ classDiagram
 ## Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
-| `q_stStatus` | `` |  |  |
+| `q_stStatus` | `ST_PackML_Status` |  |  |
 
 
 
@@ -120,17 +120,17 @@ classDiagram
 | `p_bStateComplete` | `BOOL` |  |  |
 | `p_bStateEntry` | `BOOL` |  |  |
 | `p_bSubStateEntry` | `BOOL` |  |  |
-| `p_eActCntrlCmd` | `` |  |  |
-| `p_eActMode` | `` |  |  |
-| `p_eActReqMode` | `` |  |  |
-| `p_eActReqState` | `` |  |  |
-| `p_eActState` | `` |  |  |
-| `p_eReqMode` | `` |  |  |
-| `p_itfStatusManager` | `` |  |  |
+| `p_eActCntrlCmd` | `E_PackML_CntrlCmd` |  |  |
+| `p_eActMode` | `E_PackML_Mode` |  |  |
+| `p_eActReqMode` | `E_PackML_Mode` |  |  |
+| `p_eActReqState` | `E_PackML_State` |  |  |
+| `p_eActState` | `E_PackML_State` |  |  |
+| `p_eReqMode` | `E_PackML_Mode` |  |  |
+| `p_itfStatusManager` | `ITF_PackML_StatusManager` |  |  |
 | `p_nActReqSubState` | `INT` |  |  |
 | `p_nActSubState` | `INT` |  |  |
 | `p_tmStateTime` | `TIME` |  |  |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

@@ -80,8 +80,8 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfConfig` | `` |  | Gets the interface to the configuration |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_itfConfig` | `ITF_PushButtonLight_Config` |  | Gets the interface to the configuration |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

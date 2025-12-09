@@ -59,14 +59,14 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfDoHorn` | `` |  | Get/Set configuration |
-| `p_itfDoStackLight_Blue` | `` |  | Get/Set configuration |
-| `p_itfDoStackLight_Green` | `` |  | Get/Set configuration |
-| `p_itfDoStackLight_Orange` | `` |  | Get/Set configuration |
-| `p_itfDoStackLight_Red` | `` |  | Get/Set configuration |
-| `p_itfDoStackLight_White` | `` |  | Get/Set configuration |
+| `p_itfDoHorn` | `ITF_DigitalOutput_Config` |  | Get/Set configuration |
+| `p_itfDoStackLight_Blue` | `ITF_DigitalOutput_Config` |  | Get/Set configuration |
+| `p_itfDoStackLight_Green` | `ITF_DigitalOutput_Config` |  | Get/Set configuration |
+| `p_itfDoStackLight_Orange` | `ITF_DigitalOutput_Config` |  | Get/Set configuration |
+| `p_itfDoStackLight_Red` | `ITF_DigitalOutput_Config` |  | Get/Set configuration |
+| `p_itfDoStackLight_White` | `ITF_DigitalOutput_Config` |  | Get/Set configuration |
 | `p_tmStackLight_FlashTime` | `TIME` |  | Get/Set configuration |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

@@ -103,12 +103,12 @@ PROPERTY p_nActStep : INT
 </details>
 
 <details>
-<summary><strong>p_rstaHistory</strong></summary>
+<summary><strong>p_rstaHistory</strong> : REFERENCE TO ARRAY[1..10] OF T_MaxString</summary>
 
 Active step time
 
 ```st
-PROPERTY p_rstaHistory
+PROPERTY p_rstaHistory : REFERENCE TO ARRAY[1..10] OF T_MaxString
 ```
 
 **Access:** Read
@@ -116,12 +116,12 @@ PROPERTY p_rstaHistory
 </details>
 
 <details>
-<summary><strong>p_sActStep</strong></summary>
+<summary><strong>p_sActStep</strong> : T_MaxString</summary>
 
 Active step name
 
 ```st
-PROPERTY p_sActStep
+PROPERTY p_sActStep : T_MaxString
 ```
 
 **Access:** Read

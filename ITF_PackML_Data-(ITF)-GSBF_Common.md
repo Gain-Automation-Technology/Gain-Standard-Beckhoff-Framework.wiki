@@ -99,10 +99,10 @@ PROPERTY p_bSubStateEntry : BOOL
 </details>
 
 <details>
-<summary><strong>p_eActCntrlCmd</strong></summary>
+<summary><strong>p_eActCntrlCmd</strong> : <a href="E_PackML_CntrlCmd-%28DUT%29-GSBF_Common">E_PackML_CntrlCmd</a></summary>
 
 ```st
-PROPERTY p_eActCntrlCmd
+PROPERTY p_eActCntrlCmd : E_PackML_CntrlCmd
 ```
 
 **Access:** Read
@@ -110,10 +110,10 @@ PROPERTY p_eActCntrlCmd
 </details>
 
 <details>
-<summary><strong>p_eActMode</strong></summary>
+<summary><strong>p_eActMode</strong> : <a href="E_PackML_Mode-%28DUT%29-GSBF_Common">E_PackML_Mode</a></summary>
 
 ```st
-PROPERTY p_eActMode
+PROPERTY p_eActMode : E_PackML_Mode
 ```
 
 **Access:** Read
@@ -121,10 +121,10 @@ PROPERTY p_eActMode
 </details>
 
 <details>
-<summary><strong>p_eActReqMode</strong></summary>
+<summary><strong>p_eActReqMode</strong> : <a href="E_PackML_Mode-%28DUT%29-GSBF_Common">E_PackML_Mode</a></summary>
 
 ```st
-PROPERTY p_eActReqMode
+PROPERTY p_eActReqMode : E_PackML_Mode
 ```
 
 **Access:** Read
@@ -132,10 +132,10 @@ PROPERTY p_eActReqMode
 </details>
 
 <details>
-<summary><strong>p_eActReqState</strong></summary>
+<summary><strong>p_eActReqState</strong> : <a href="E_PackML_State-%28DUT%29-GSBF_Common">E_PackML_State</a></summary>
 
 ```st
-PROPERTY p_eActReqState
+PROPERTY p_eActReqState : E_PackML_State
 ```
 
 **Access:** Read
@@ -143,10 +143,10 @@ PROPERTY p_eActReqState
 </details>
 
 <details>
-<summary><strong>p_eActState</strong></summary>
+<summary><strong>p_eActState</strong> : <a href="E_PackML_State-%28DUT%29-GSBF_Common">E_PackML_State</a></summary>
 
 ```st
-PROPERTY p_eActState
+PROPERTY p_eActState : E_PackML_State
 ```
 
 **Access:** Read
@@ -154,10 +154,10 @@ PROPERTY p_eActState
 </details>
 
 <details>
-<summary><strong>p_eReqMode</strong></summary>
+<summary><strong>p_eReqMode</strong> : <a href="E_PackML_Mode-%28DUT%29-GSBF_Common">E_PackML_Mode</a></summary>
 
 ```st
-PROPERTY p_eReqMode
+PROPERTY p_eReqMode : E_PackML_Mode
 ```
 
 **Access:** Read

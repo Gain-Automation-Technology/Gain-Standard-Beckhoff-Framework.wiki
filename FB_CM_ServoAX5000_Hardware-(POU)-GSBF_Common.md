@@ -56,11 +56,11 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfDtReference` | `` |  | Get/Set hardware interface |
+| `p_itfDtReference` | `ITF_DigitalInput` |  | Get/Set hardware interface |
 | `p_nActTorque` | `INT` |  | Get the actual torque the hardware |
 | `p_nDriveDiagCode` | `UDINT` |  | Get the drive diagnose from the hardware |
 | `p_nSetTorque` | `INT` |  | Get the actual torque the hardware |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

@@ -51,7 +51,7 @@ classDiagram
 ## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
-| `i_sCfgAmsNetID` | `` |  | AmsNetID of XML Server ('' = localhost) |
+| `i_sCfgAmsNetID` | `T_AmsNetID` |  | AmsNetID of XML Server ('' = localhost) |
 | `i_tmCfgTimeOut` | `TIME` |  | Timeout for reading/writing |
 
 
@@ -72,7 +72,7 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

@@ -38,7 +38,7 @@ classDiagram
 ## Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
-| `q_sAmsNetId` | `` |  | AMS net ID of the Ethercat Master |
+| `q_sAmsNetId` | `T_AmsNetId` |  | AMS net ID of the Ethercat Master |
 | `q_nDeviceId` | `UINT` |  | Device ID of the Ethercat Master |
 | `q_nCfgSlaveCount` | `UINT` |  | Number of configured slaves at the Ethercat Master |
 

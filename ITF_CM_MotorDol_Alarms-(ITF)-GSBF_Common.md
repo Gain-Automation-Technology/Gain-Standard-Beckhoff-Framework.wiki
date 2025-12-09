@@ -33,12 +33,12 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_itfAlmFeedbackFwd</strong></summary>
+<summary><strong>p_itfAlmFeedbackFwd</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GSBF_Common">ITF_AlarmHandler</a></summary>
 
 Get/Set alarm interface
 
 ```st
-PROPERTY p_itfAlmFeedbackFwd
+PROPERTY p_itfAlmFeedbackFwd : ITF_AlarmHandler
 ```
 
 **Access:** Read
@@ -46,12 +46,12 @@ PROPERTY p_itfAlmFeedbackFwd
 </details>
 
 <details>
-<summary><strong>p_itfAlmFeedbackRev</strong></summary>
+<summary><strong>p_itfAlmFeedbackRev</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GSBF_Common">ITF_AlarmHandler</a></summary>
 
 Get/Set alarm interface
 
 ```st
-PROPERTY p_itfAlmFeedbackRev
+PROPERTY p_itfAlmFeedbackRev : ITF_AlarmHandler
 ```
 
 **Access:** Read
@@ -59,12 +59,12 @@ PROPERTY p_itfAlmFeedbackRev
 </details>
 
 <details>
-<summary><strong>p_itfAlmThermal</strong></summary>
+<summary><strong>p_itfAlmThermal</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GSBF_Common">ITF_AlarmHandler</a></summary>
 
 Get/Set alarm interface
 
 ```st
-PROPERTY p_itfAlmThermal
+PROPERTY p_itfAlmThermal : ITF_AlarmHandler
 ```
 
 **Access:** Read

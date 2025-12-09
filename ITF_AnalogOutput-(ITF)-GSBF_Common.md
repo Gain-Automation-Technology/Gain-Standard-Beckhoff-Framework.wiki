@@ -88,12 +88,12 @@ PROPERTY p_fValue : LREAL
 </details>
 
 <details>
-<summary><strong>p_itfConfig</strong></summary>
+<summary><strong>p_itfConfig</strong> : ITF_AnalogOutput_Config</summary>
 
 Gets the interface to the configuration
 
 ```st
-PROPERTY p_itfConfig
+PROPERTY p_itfConfig : ITF_AnalogOutput_Config
 ```
 
 **Access:** Read

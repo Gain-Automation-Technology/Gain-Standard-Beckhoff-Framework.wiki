@@ -40,5 +40,5 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_sPath` | `` |  |  |
+| `p_sPath` | `T_MaxString` |  |  |
 

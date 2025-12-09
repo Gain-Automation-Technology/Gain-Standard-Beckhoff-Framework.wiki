@@ -65,7 +65,7 @@ classDiagram
 | `p_nCntOn` | `ULINT` |  |  |
 | `p_nCntRelease` | `ULINT` |  |  |
 | `p_nCntFaults` | `ULINT` | FB_CM_Base_Statistics | Get/Set configuration |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

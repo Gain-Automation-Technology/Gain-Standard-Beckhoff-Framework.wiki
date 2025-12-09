@@ -70,7 +70,7 @@ classDiagram
 | `i_bReqReset` | `BOOL` | FB_CM_Base | Request reset of all alarms. |
 | `i_bAlwManualCtrl` | `BOOL` | FB_CM_Base | Allow manual control from HMI block |
 | `i_bReqSimulation` | `BOOL` | FB_CM_Base | Request simulation, no hardware used/needed |
-| `i_itfAlarmCollector_Parent` | `` | FB_CM_Base | Interface of the parent alarm collector |
+| `i_itfAlarmCollector_Parent` | `ITF_AlarmCollector` | FB_CM_Base | Interface of the parent alarm collector |
 
 
 
@@ -89,9 +89,9 @@ classDiagram
 | `p_bStaStandstill` | `BOOL` |  | Get a BOOLEAN indicating whether the motor is in standstill or not |
 | `p_bAlwManualCtrl` | `bool` | FB_CM_Base | Get 'Allow Manual Control'  status |
 | `p_bStaEnable` | `BOOL` | FB_CM_Base | Get 'Enabled'  status |
-| `p_eAlarmState` | `` | FB_CM_Base | Highest active alarm state |
-| `p_itfAlarmCollector` | `` | FB_CM_Base | Status of the Alarm Collector |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_eAlarmState` | `E_Alarm_Severity` | FB_CM_Base | Highest active alarm state |
+| `p_itfAlarmCollector` | `ITF_AlarmCollector` | FB_CM_Base | Status of the Alarm Collector |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

@@ -55,10 +55,10 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfAlmFeedbackFwd` | `` |  | Get/Set alarm interface |
-| `p_itfAlmFeedbackRev` | `` |  | Get/Set alarm interface |
-| `p_itfAlmThermal` | `` |  | Get/Set alarm interface |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_itfAlmFeedbackFwd` | `ITF_AlarmHandler` |  | Get/Set alarm interface |
+| `p_itfAlmFeedbackRev` | `ITF_AlarmHandler` |  | Get/Set alarm interface |
+| `p_itfAlmThermal` | `ITF_AlarmHandler` |  | Get/Set alarm interface |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

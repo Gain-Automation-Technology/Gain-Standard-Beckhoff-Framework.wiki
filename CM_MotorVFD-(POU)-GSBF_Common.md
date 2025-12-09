@@ -79,7 +79,7 @@ classDiagram
 | `i_bReqReset` | `BOOL` | FB_CM_Base | Request reset of all alarms. |
 | `i_bAlwManualCtrl` | `BOOL` | FB_CM_Base | Allow manual control from HMI block |
 | `i_bReqSimulation` | `BOOL` | FB_CM_Base | Request simulation, no hardware used/needed |
-| `i_itfAlarmCollector_Parent` | `` | FB_CM_Base | Interface of the parent alarm collector |
+| `i_itfAlarmCollector_Parent` | `ITF_AlarmCollector` | FB_CM_Base | Interface of the parent alarm collector |
 
 
 
@@ -97,19 +97,19 @@ classDiagram
 | `p_fReqRampDown` | `LREAL` |  | Ramp up time in seconds from minimum output value to maximum output value |
 | `p_fReqRampUp` | `LREAL` |  | Ramp up time in seconds from minimum output value to maximum output value |
 | `p_fReqSpeed` | `LREAL` |  | Set speed to drive |
-| `p_itfAlarms` | `` |  | Gets the interface to the alarms |
-| `p_itfConfig` | `` |  | Gets the interface to the configuration |
-| `p_itfHardware` | `` |  | Gets the interface to the hardware |
-| `p_itfStatistics` | `` |  | Gets the interface to the Statistics |
+| `p_itfAlarms` | `ITF_CM_MotorVFD_Alarms` |  | Gets the interface to the alarms |
+| `p_itfConfig` | `ITF_CM_MotorVFD_Config` |  | Gets the interface to the configuration |
+| `p_itfHardware` | `ITF_CM_MotorVFD_Hardware` |  | Gets the interface to the hardware |
+| `p_itfStatistics` | `ITF_CM_Motor_Base_Statistics` |  | Gets the interface to the Statistics |
 | `p_bStaReady` | `BOOL` | CM_Motor_Base | Get a BOOLEAN indicating whether the motor is ready or not |
 | `p_bStaRunningFwd` | `BOOL` | CM_Motor_Base | Get a BOOLEAN indicating whether the motor is moving forward or not |
 | `p_bStaRunningRev` | `BOOL` | CM_Motor_Base | Get a BOOLEAN indicating whether the motor is moving in reverse or not |
 | `p_bStaStandstill` | `BOOL` | CM_Motor_Base | Get a BOOLEAN indicating whether the motor is in standstill or not |
 | `p_bAlwManualCtrl` | `bool` | FB_CM_Base | Get 'Allow Manual Control'  status |
 | `p_bStaEnable` | `BOOL` | FB_CM_Base | Get 'Enabled'  status |
-| `p_eAlarmState` | `` | FB_CM_Base | Highest active alarm state |
-| `p_itfAlarmCollector` | `` | FB_CM_Base | Status of the Alarm Collector |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_eAlarmState` | `E_Alarm_Severity` | FB_CM_Base | Highest active alarm state |
+| `p_itfAlarmCollector` | `ITF_AlarmCollector` | FB_CM_Base | Status of the Alarm Collector |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

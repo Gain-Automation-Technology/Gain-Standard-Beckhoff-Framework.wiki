@@ -49,12 +49,12 @@ PROPERTY p_bEnableCalibration : BOOL
 </details>
 
 <details>
-<summary><strong>p_eAxisType</strong></summary>
+<summary><strong>p_eAxisType</strong> : <a href="E_CM_Encoder_AxisType-%28DUT%29-GSBF_Common">E_CM_Encoder_AxisType</a></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_eAxisType
+PROPERTY p_eAxisType : E_CM_Encoder_AxisType
 ```
 
 **Access:** Read/Write
@@ -75,12 +75,12 @@ PROPERTY p_fSetReferencePos : LREAL
 </details>
 
 <details>
-<summary><strong>p_itfAlmAxis</strong></summary>
+<summary><strong>p_itfAlmAxis</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfAlmAxis
+PROPERTY p_itfAlmAxis : ITF_AlarmHandler_Config
 ```
 
 **Access:** Read/Write
@@ -88,12 +88,12 @@ PROPERTY p_itfAlmAxis
 </details>
 
 <details>
-<summary><strong>p_itfAlmServoCommand</strong></summary>
+<summary><strong>p_itfAlmServoCommand</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfAlmServoCommand
+PROPERTY p_itfAlmServoCommand : ITF_AlarmHandler_Config
 ```
 
 **Access:** Read/Write
@@ -101,12 +101,12 @@ PROPERTY p_itfAlmServoCommand
 </details>
 
 <details>
-<summary><strong>p_itfAlmWriteEncoderOffset</strong></summary>
+<summary><strong>p_itfAlmWriteEncoderOffset</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfAlmWriteEncoderOffset
+PROPERTY p_itfAlmWriteEncoderOffset : ITF_AlarmHandler_Config
 ```
 
 **Access:** Read/Write

@@ -64,7 +64,7 @@ classDiagram
 | ---- | ---- | -------------- | ----------- |
 | `i_bCmdRaise` | `BOOL` |  | True: Raise message after delay time |
 | `i_sMessage` | `STRING(Param_Alarms.c_nMaxMessageLength)` |  | Aditional alarm variable/text |
-| `i_itfAlarmCollector` | `` |  | Connection to alarm collector |
+| `i_itfAlarmCollector` | `ITF_AlarmCollector` |  | Connection to alarm collector |
 
 
 
@@ -80,14 +80,14 @@ classDiagram
 | `p_bStaClearable` | `BOOL` |  | Alarm can be cleared |
 | `p_bStaEnabled` | `BOOL` |  | Alarm is enabled |
 | `p_bStaRaised` | `BOOL` |  | Alarm is raised |
-| `p_eAlarmState` | `` |  | Active alarm state |
-| `p_itfAlarmCollector` | `` |  | Gets the interface to the configuration |
-| `p_itfConfig` | `` |  | Gets the interface to the configuration |
+| `p_eAlarmState` | `E_Alarm_Severity` |  | Active alarm state |
+| `p_itfAlarmCollector` | `ITF_AlarmCollector` |  | Gets the interface to the configuration |
+| `p_itfConfig` | `ITF_AlarmHandler_Config` |  | Gets the interface to the configuration |
 | `p_sEventText` | `STRING(255)` |  | Additional event text of the alarm |
-| `p_stIpSourceInfo` | `` |  | Interface to the alarm source |
+| `p_stIpSourceInfo` | `I_TcSourceInfo` |  | Interface to the alarm source |
 | `p_tmTimeCleared` | `LTIME` |  | Tiime when alarm is cleared |
 | `p_tmTimeRaised` | `LTIME` |  | Time when alarm is raised |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

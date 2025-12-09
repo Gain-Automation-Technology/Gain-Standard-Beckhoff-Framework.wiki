@@ -77,17 +77,17 @@ classDiagram
 | `p_bCfgAddColumn_Instance` | `BOOL` |  | Configuration: Add column to logfile |
 | `p_bCfgAddColumn_Position` | `BOOL` |  | Configuration: Add column to logfile |
 | `p_bCfgAddColumn_PouName` | `BOOL` |  | Configuration: Add column to logfile |
-| `p_eCfgFileInterval` | `` |  | Interval on which a new file is created |
-| `p_eSeverityLevel` | `` |  | minimum Severity level to log |
+| `p_eCfgFileInterval` | `E_LogToFile_FileInterval` |  | Interval on which a new file is created |
+| `p_eSeverityLevel` | `E_LogSeverity` |  | minimum Severity level to log |
 | `p_nCfgFileLifeTime` | `UDINT` |  | File life time in days, when a file lifes after the file-life-time then it is deleted. 0 = Do not delete files |
 | `p_nCfgMaxBufferFlushIntervalMs` | `UINT` |  | Maximum time data stays in buffers in ms |
 | `p_nIsErrorCode` | `UDINT` |  | Errorcode write command |
-| `p_rasCfgHeaderParamNames` | `` |  | Name of the parameter header names. Example 'Parameter1' |
-| `p_sCfgDirectory` | `` |  | Name of the directory. Example 'C:\Log\' |
+| `p_rasCfgHeaderParamNames` | `REFERENCE TO ARRAY[1..20] OF T_MaxString` |  | Name of the parameter header names. Example 'Parameter1' |
+| `p_sCfgDirectory` | `T_MaxString` |  | Name of the directory. Example 'C:\Log\' |
 | `p_sCfgFileExtension` | `STRING(3)` |  | File name extension Example 'csv' |
-| `p_sCfgFileName` | `` |  | Set the file name without extension and path |
+| `p_sCfgFileName` | `T_MaxString` |  | Set the file name without extension and path |
 | `p_sCfgSeparationChars` | `STRING(5)` |  | Separation chars between variables. Example ', ' |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

@@ -422,12 +422,12 @@ PROPERTY p_bStaInSynchronizedMotion : BOOL
 </details>
 
 <details>
-<summary><strong>p_eStaCoupleState</strong></summary>
+<summary><strong>p_eStaCoupleState</strong> : <a href="E_CM_Servo_CoupleState-%28DUT%29-GSBF_Common">E_CM_Servo_CoupleState</a></summary>
 
 Get couple state
 
 ```st
-PROPERTY p_eStaCoupleState
+PROPERTY p_eStaCoupleState : E_CM_Servo_CoupleState
 ```
 
 **Access:** Read

@@ -48,7 +48,7 @@ classDiagram
 ## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
-| `i_itfModule` | `` |  | Interface of the linked CM, EM, unit or other function which has ITF_Hmi_ModuleBase implemented |
+| `i_itfModule` | `ITF_Hmi_ModuleBase` |  | Interface of the linked CM, EM, unit or other function which has ITF_Hmi_ModuleBase implemented |
 
 
 
@@ -61,7 +61,7 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

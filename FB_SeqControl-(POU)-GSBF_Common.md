@@ -84,10 +84,10 @@ classDiagram
 | `p_bStaIdle` | `BOOL` |  | Idle step is active |
 | `p_bStaReady` | `BOOL` |  | Ready step is active |
 | `p_nActStep` | `INT` |  | Active step number |
-| `p_rstaHistory` | `` |  | History information of the last 10 steps |
-| `p_sActStep` | `` |  | Active step name |
+| `p_rstaHistory` | `REFERENCE TO ARRAY[1..10] OF T_MaxString` |  | History information of the last 10 steps |
+| `p_sActStep` | `T_MaxString` |  | Active step name |
 | `p_tmStepTime` | `TIME` |  | Active step time |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

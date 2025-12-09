@@ -54,9 +54,9 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfAlmFeedbackPosition` | `` |  | Get Alarm |
-| `p_itfAlmNotMoving` | `` |  | Get Alarm |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_itfAlmFeedbackPosition` | `ITF_AlarmHandler` |  | Get Alarm |
+| `p_itfAlmNotMoving` | `ITF_AlarmHandler` |  | Get Alarm |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

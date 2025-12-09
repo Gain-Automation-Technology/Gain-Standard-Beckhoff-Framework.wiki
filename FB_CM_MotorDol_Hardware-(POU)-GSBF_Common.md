@@ -58,13 +58,13 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfFbForward` | `` |  | Get/Set hardware interface |
-| `p_itfFbReverse` | `` |  | Get/Set hardware interface |
-| `p_itfForward` | `` |  | Get/Set hardware interface |
-| `p_itfReverse` | `` |  | Get/Set hardware interface |
-| `p_itfStart` | `` |  | Get/Set hardware interface |
-| `p_itfThThermOk` | `` |  | Get/Set hardware interface |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_itfFbForward` | `ITF_DigitalInput` |  | Get/Set hardware interface |
+| `p_itfFbReverse` | `ITF_DigitalInput` |  | Get/Set hardware interface |
+| `p_itfForward` | `ITF_DigitalOutput` |  | Get/Set hardware interface |
+| `p_itfReverse` | `ITF_DigitalOutput` |  | Get/Set hardware interface |
+| `p_itfStart` | `ITF_DigitalOutput` |  | Get/Set hardware interface |
+| `p_itfThThermOk` | `ITF_DigitalInput` |  | Get/Set hardware interface |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

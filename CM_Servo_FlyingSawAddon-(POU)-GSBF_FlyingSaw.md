@@ -57,7 +57,7 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfAxis` | `` |  |  |
+| `p_itfAxis` | `ITF_CM_Encoder_Base` |  |  |
 
 ## Methods
 <details>

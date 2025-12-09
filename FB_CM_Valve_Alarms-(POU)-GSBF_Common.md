@@ -55,10 +55,10 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfAlmFeedbackBothOn` | `` |  | Get Alarm |
-| `p_itfAlmFeedbackOff` | `` |  | Get Alarm |
-| `p_itfAlmFeedbackOn` | `` |  | Get Alarm |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_itfAlmFeedbackBothOn` | `ITF_AlarmHandler` |  | Get Alarm |
+| `p_itfAlmFeedbackOff` | `ITF_AlarmHandler` |  | Get Alarm |
+| `p_itfAlmFeedbackOn` | `ITF_AlarmHandler` |  | Get Alarm |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

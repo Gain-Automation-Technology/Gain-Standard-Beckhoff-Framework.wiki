@@ -48,7 +48,7 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_sInstancePath` | `` |  |  |
+| `p_sInstancePath` | `T_MaxString` |  |  |
 
 ## Methods
 <details>

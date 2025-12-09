@@ -65,7 +65,7 @@ classDiagram
 | ---- | ---- | -------------- | ----------- |
 | `i_bReqEnable` | `BOOL` |  | Enable (1 = enabled) |
 | `i_bReqReset` | `BOOL` |  | Reset message (1 = reset) |
-| `i_itfAlarmCollector_Parent` | `` |  | Interface to parent alarm collector |
+| `i_itfAlarmCollector_Parent` | `ITF_AlarmCollector` |  | Interface to parent alarm collector |
 
 
 
@@ -86,11 +86,11 @@ classDiagram
 | ---- | ---- | ---------- | ----------- |
 | `p_bStaDisabled` | `BOOL` |  | If true, the alarmcollector is disabled. |
 | `p_bStaRaised` | `BOOL` |  | An alarm is raised |
-| `p_eAlarmState` | `` |  | Highest active alarm state |
+| `p_eAlarmState` | `E_Alarm_Severity` |  | Highest active alarm state |
 | `p_nStaNrOfAlarmHandlers` | `UINT` |  | Actual number of assigned alarm handlers to the list of alarm handlers |
-| `p_raitfAlarmHandlers` | `` |  | Reference to list of interfaces of alarm handlers |
-| `p_stCfgEventEntry` | `` |  | Optional. Event entry |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_raitfAlarmHandlers` | `REFERENCE TO ARRAY[1..Param_Alarms.c_nMaxHandlersPerCollector] OF ITF_AlarmHandler` |  | Reference to list of interfaces of alarm handlers |
+| `p_stCfgEventEntry` | `TcEventEntry` |  | Optional. Event entry |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

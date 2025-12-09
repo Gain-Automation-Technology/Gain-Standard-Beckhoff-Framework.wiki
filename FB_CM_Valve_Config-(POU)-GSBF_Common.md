@@ -63,18 +63,18 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfCfgAlmFeedbackBothOn` | `` |  | Get/Set configuration |
-| `p_itfCfgAlmFeedbackOff` | `` |  | Get/Set configuration |
-| `p_itfCfgAlmFeedbackOn` | `` |  | Get/Set configuration |
-| `p_ItfFeedbackOff` | `` |  | Get/Set configuration |
-| `p_ItfFeedbackOn` | `` |  | Get/Set configuration |
-| `p_itfVvOff` | `` |  | Get/Set configuration |
-| `p_itfVvOn` | `` |  | Get/Set configuration |
+| `p_itfCfgAlmFeedbackBothOn` | `ITF_AlarmHandler_Config` |  | Get/Set configuration |
+| `p_itfCfgAlmFeedbackOff` | `ITF_AlarmHandler_Config` |  | Get/Set configuration |
+| `p_itfCfgAlmFeedbackOn` | `ITF_AlarmHandler_Config` |  | Get/Set configuration |
+| `p_ItfFeedbackOff` | `ITF_DigitalInput_Config` |  | Get/Set configuration |
+| `p_ItfFeedbackOn` | `ITF_DigitalInput_Config` |  | Get/Set configuration |
+| `p_itfVvOff` | `ITF_DigitalOutput_Config` |  | Get/Set configuration |
+| `p_itfVvOn` | `ITF_DigitalOutput_Config` |  | Get/Set configuration |
 | `p_bCfgBiStable` | `BOOL` | FB_CM_Valve_Base_Config | Get/Set configuration |
-| `p_bCfgStateOnError` | `` | FB_CM_Valve_Base_Config | Get/Set configuration |
+| `p_bCfgStateOnError` | `E_CM_Valve_Base_StateOnError_Type` | FB_CM_Valve_Base_Config | Get/Set configuration |
 | `p_tmCfgBiStableDelay` | `TIME` | FB_CM_Valve_Base_Config | Get/Set configuration |
-| `p_stCfgEventEntry` | `` | FB_CM_Base_Config | Optional. Event entry |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_stCfgEventEntry` | `TcEventEntry` | FB_CM_Base_Config | Optional. Event entry |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

@@ -67,16 +67,16 @@ classDiagram
 | `p_fInPosMargin` | `LREAL` |  | Get/Set configuration |
 | `p_fMaxPosition` | `LREAL` |  | Get/Set configuration |
 | `p_fMinPosition` | `LREAL` |  | Get/Set configuration |
-| `p_itfCfgAiActPosition` | `` |  | Get/Set configuration |
-| `p_itfCfgAlmFeedbackPosition` | `` |  | Get/Set configuration |
-| `p_itfCfgAlmNotMoving` | `` |  | Get/Set configuration |
-| `p_itfCfgAoReqPosition` | `` |  | Get/Set configuration |
+| `p_itfCfgAiActPosition` | `ITF_AnalogInput_Config` |  | Get/Set configuration |
+| `p_itfCfgAlmFeedbackPosition` | `ITF_AlarmHandler_Config` |  | Get/Set configuration |
+| `p_itfCfgAlmNotMoving` | `ITF_AlarmHandler_Config` |  | Get/Set configuration |
+| `p_itfCfgAoReqPosition` | `ITF_AnalogOutput_config` |  | Get/Set configuration |
 | `p_tmTotalMovingTime` | `TIME` |  | Get/Set configuration |
 | `p_bCfgBiStable` | `BOOL` | FB_CM_Valve_Base_Config | Get/Set configuration |
-| `p_bCfgStateOnError` | `` | FB_CM_Valve_Base_Config | Get/Set configuration |
+| `p_bCfgStateOnError` | `E_CM_Valve_Base_StateOnError_Type` | FB_CM_Valve_Base_Config | Get/Set configuration |
 | `p_tmCfgBiStableDelay` | `TIME` | FB_CM_Valve_Base_Config | Get/Set configuration |
-| `p_stCfgEventEntry` | `` | FB_CM_Base_Config | Optional. Event entry |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_stCfgEventEntry` | `TcEventEntry` | FB_CM_Base_Config | Optional. Event entry |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

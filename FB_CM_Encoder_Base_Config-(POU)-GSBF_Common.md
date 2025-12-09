@@ -60,13 +60,13 @@ classDiagram
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_bEnableCalibration` | `BOOL` |  | Get/Set configuration |
-| `p_eAxisType` | `` |  | Get/Set configuration |
+| `p_eAxisType` | `E_CM_Encoder_AxisType` |  | Get/Set configuration |
 | `p_fSetReferencePos` | `LREAL` |  | Get/Set configuration |
-| `p_itfAlmAxis` | `` |  | Get/Set configuration |
-| `p_itfAlmServoCommand` | `` |  | Get/Set configuration |
-| `p_itfAlmWriteEncoderOffset` | `` |  | Get/Set configuration |
-| `p_stCfgEventEntry` | `` | FB_CM_Base_Config | Optional. Event entry |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_itfAlmAxis` | `ITF_AlarmHandler_Config` |  | Get/Set configuration |
+| `p_itfAlmServoCommand` | `ITF_AlarmHandler_Config` |  | Get/Set configuration |
+| `p_itfAlmWriteEncoderOffset` | `ITF_AlarmHandler_Config` |  | Get/Set configuration |
+| `p_stCfgEventEntry` | `TcEventEntry` | FB_CM_Base_Config | Optional. Event entry |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

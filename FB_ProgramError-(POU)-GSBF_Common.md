@@ -71,8 +71,8 @@ classDiagram
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_bStaError` | `BOOL` |  | If true, the alarm is active. |
-| `p_stLastErrorData` | `` |  | Data of the last program error |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_stLastErrorData` | `ST_ProgramError` |  | Data of the last program error |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

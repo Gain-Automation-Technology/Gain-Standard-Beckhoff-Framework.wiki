@@ -58,13 +58,13 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_aItfDiBtnStart` | `` |  | Get/Set configuration |
-| `p_aItfDiBtnStop` | `` |  | Get/Set configuration |
-| `p_itfDoStartButtonLight` | `` |  | Get/Set configuration |
-| `p_itfDoStopButtonLight` | `` |  | Get/Set configuration |
-| `p_itfStackLight` | `` |  | Get/Set configuration |
+| `p_aItfDiBtnStart` | `ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStartButtons] OF ITF_DigitalInput_Config` |  | Get/Set configuration |
+| `p_aItfDiBtnStop` | `ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStopButtons] OF ITF_DigitalInput_Config` |  | Get/Set configuration |
+| `p_itfDoStartButtonLight` | `ITF_DigitalOutput_Config` |  | Get/Set configuration |
+| `p_itfDoStopButtonLight` | `ITF_DigitalOutput_Config` |  | Get/Set configuration |
+| `p_itfStackLight` | `ITF_StackLight_Config` |  | Get/Set configuration |
 | `p_tmStartButtonLight_FlashTime` | `TIME` |  | Get/Set configuration |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

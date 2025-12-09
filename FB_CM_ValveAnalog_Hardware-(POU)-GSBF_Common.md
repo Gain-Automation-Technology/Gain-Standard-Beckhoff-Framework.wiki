@@ -54,9 +54,9 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfActPosition` | `` |  | Get/Set hardware interface |
-| `p_itfReqPosition` | `` |  | Get/Set hardware interface |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_itfActPosition` | `ITF_AnalogInput` |  | Get/Set hardware interface |
+| `p_itfReqPosition` | `ITF_AnalogOutput` |  | Get/Set hardware interface |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

@@ -75,10 +75,10 @@ classDiagram
 ## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
-| `i_eCfgCtrlType` | `` |  | Mode manage type, selection by enum E_ModeManager_Type |
-| `i_astPackML_Status` | `` |  |  |
+| `i_eCfgCtrlType` | `E_MachineControlsManager_Type` |  | Mode manage type, selection by enum E_ModeManager_Type |
+| `i_astPackML_Status` | `ARRAY[1..Param_Machine.c_nMaxNrOfUnits] OF ST_PackML_Status` |  |  |
 | `i_nCfgNrOfUsedUnits` | `INT` |  |  |
-| `i_stStackLightPackML_Status` | `` |  | PackML status to control the stack-light |
+| `i_stStackLightPackML_Status` | `ST_PackML_Status` |  | PackML status to control the stack-light |
 | `i_bStaDownStream_NotRunning` | `BOOL` |  | Status needed to control the stack-light |
 | `i_bStaUpStream_NotRunning` | `BOOL` |  | Status needed to control the stack-light |
 | `i_bStaLowOnMaterials` | `BOOL` |  | Status needed to control the stack-light |
@@ -89,7 +89,7 @@ classDiagram
 ## Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
-| `q_stPackML_Command` | `` |  |  |
+| `q_stPackML_Command` | `ST_PackML_Command` |  |  |
 
 
 
@@ -100,11 +100,11 @@ classDiagram
 | ---- | ---- | ---------- | ----------- |
 | `p_bReqStart` | `BOOL` |  |  |
 | `p_bReqStop` | `BOOL` |  |  |
-| `p_eActMode` | `` |  |  |
-| `p_eActState` | `` |  |  |
-| `p_eReqMode` | `` |  |  |
-| `p_itfConfig` | `` |  | Gets the interface to the configuration |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_eActMode` | `E_PackML_Mode` |  |  |
+| `p_eActState` | `E_PackML_State` |  |  |
+| `p_eReqMode` | `E_PackML_Mode` |  |  |
+| `p_itfConfig` | `ITF_MachineControlsManager_Config` |  | Gets the interface to the configuration |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

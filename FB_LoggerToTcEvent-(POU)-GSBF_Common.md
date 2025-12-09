@@ -67,15 +67,15 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_eSeverityLevel` | `` |  | minimum Severity level to log |
+| `p_eSeverityLevel` | `E_LogSeverity` |  | minimum Severity level to log |
 | `p_sCfgSeparationChars` | `STRING(5)` |  | Separation chars between variables. Example ', ' |
-| `p_stDebugEventEntry` | `` |  | Set Debug event entry |
-| `p_stErrorEventEntry` | `` |  | Set Error event entry |
-| `p_stFatalEventEntry` | `` |  | Set Fatal event entry |
-| `p_stInfoEventEntry` | `` |  | Set Info event entry |
-| `p_stTraceEventEntry` | `` |  | Set Trace event entry |
-| `p_stWarningEventEntry` | `` |  | Set Warning event entry |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_stDebugEventEntry` | `TcEventEntry` |  | Set Debug event entry |
+| `p_stErrorEventEntry` | `TcEventEntry` |  | Set Error event entry |
+| `p_stFatalEventEntry` | `TcEventEntry` |  | Set Fatal event entry |
+| `p_stInfoEventEntry` | `TcEventEntry` |  | Set Info event entry |
+| `p_stTraceEventEntry` | `TcEventEntry` |  | Set Trace event entry |
+| `p_stWarningEventEntry` | `TcEventEntry` |  | Set Warning event entry |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

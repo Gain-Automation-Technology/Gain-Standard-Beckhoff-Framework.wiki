@@ -54,9 +54,9 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfAlmDriveOverload` | `` |  | Get/Set alarm interface |
-| `p_itfAlmThermal` | `` |  | Get/Set alarm interface |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_itfAlmDriveOverload` | `ITF_AlarmHandler` |  | Get/Set alarm interface |
+| `p_itfAlmThermal` | `ITF_AlarmHandler` |  | Get/Set alarm interface |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

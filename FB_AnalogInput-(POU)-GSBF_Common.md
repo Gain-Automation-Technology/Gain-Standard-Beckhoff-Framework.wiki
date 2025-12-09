@@ -70,8 +70,8 @@ classDiagram
 | `p_bStaUnderrange` | `BOOL` |  | Status underrange analogue input |
 | `p_fStaValue` | `LREAL` |  | Scaled  value of analogue input in engineering units |
 | `p_fStaValueRaw` | `LREAL` |  | Raw value of analogue input |
-| `p_itfConfig` | `` |  | Gets the interface to the configuration |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_itfConfig` | `ITF_AnalogInput_Config` |  | Gets the interface to the configuration |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

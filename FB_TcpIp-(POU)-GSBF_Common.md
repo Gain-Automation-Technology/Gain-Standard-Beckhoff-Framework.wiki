@@ -57,8 +57,8 @@ classDiagram
 ## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
-| `i_sSrvNetId` | `` |  | AMS ID of TwinCAT TCP IP server. Leave blank when this is the localhost. |
-| `i_sRemoteHost` | `` |  | IP address of remote server |
+| `i_sSrvNetId` | `T_AmsNetID` |  | AMS ID of TwinCAT TCP IP server. Leave blank when this is the localhost. |
+| `i_sRemoteHost` | `T_IPv4Addr` |  | IP address of remote server |
 | `i_nRemotePort` | `UDINT` |  | Remote server port |
 | `i_bEnable` | `BOOL` |  | TRUE => Enable/connect, FALSE => Disable/disconnect |
 | `i_tmReconnect` | `TIME` |  | Try to reconnect after this time |
@@ -71,8 +71,8 @@ classDiagram
 ## Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
-| `q_eState` | `` |  | TCP/IP connection state |
-| `q_nSocketHandle` | `` |  | Socket handle of established connection |
+| `q_eState` | `E_SocketConnectionState` |  | TCP/IP connection state |
+| `q_nSocketHandle` | `t_HSOCKET` |  | Socket handle of established connection |
 | `q_bNewDataInBuffer` | `BOOL` |  | flag indicating new data is added to the buffer. Use the method 'm_AcknowledgeNewDataInBuffer' to reset this flag. |
 
 
@@ -86,7 +86,7 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

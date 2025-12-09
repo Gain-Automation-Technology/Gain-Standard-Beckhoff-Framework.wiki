@@ -55,10 +55,10 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfLight` | `` |  | Get/Set configuration |
+| `p_itfLight` | `ITF_DigitalOutput_Config` |  | Get/Set configuration |
 | `p_tmCfgFlashTimeOff` | `TIME` |  | Get/Set configuration |
 | `p_tmCfgFlashTimeOn` | `TIME` |  | Get/Set configuration |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

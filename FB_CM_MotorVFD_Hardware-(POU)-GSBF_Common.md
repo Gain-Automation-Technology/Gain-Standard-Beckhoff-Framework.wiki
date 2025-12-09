@@ -61,16 +61,16 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfActCurrent` | `` |  |  |
-| `p_itfActSpeed` | `` |  |  |
-| `p_itfDirection` | `` |  | Get/Set hardware interface |
-| `p_itfDriveOverload` | `` |  |  |
-| `p_itfReady` | `` |  |  |
-| `p_itfReset` | `` |  |  |
-| `p_itfRun` | `` |  | Get/Set hardware interface |
-| `p_itfSetSpeed` | `` |  |  |
-| `p_itfThThermOk` | `` |  | Get/Set hardware interface |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_itfActCurrent` | `ITF_AnalogInput` |  |  |
+| `p_itfActSpeed` | `ITF_AnalogInput` |  |  |
+| `p_itfDirection` | `ITF_DigitalOutput` |  | Get/Set hardware interface |
+| `p_itfDriveOverload` | `ITF_DigitalInput` |  |  |
+| `p_itfReady` | `ITF_DigitalInput` |  |  |
+| `p_itfReset` | `ITF_DigitalOutput` |  |  |
+| `p_itfRun` | `ITF_DigitalOutput` |  | Get/Set hardware interface |
+| `p_itfSetSpeed` | `ITF_AnalogOutput` |  |  |
+| `p_itfThThermOk` | `ITF_DigitalInput` |  | Get/Set hardware interface |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

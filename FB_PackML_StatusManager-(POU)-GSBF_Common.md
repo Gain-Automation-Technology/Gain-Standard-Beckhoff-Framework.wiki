@@ -52,7 +52,7 @@ classDiagram
 ## Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
-| `q_astPackML_status` | `` |  | Array with PackML statusses per FB_PackML |
+| `q_astPackML_status` | `ARRAY[1..Param_packML.c_nMaxNrOfChildren] OF ST_PackML_Status` |  | Array with PackML statusses per FB_PackML |
 
 
 
@@ -62,8 +62,8 @@ classDiagram
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_bStaEnabled` | `BOOL` |  |  |
-| `p_itfStatusManager` | `` |  |  |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_itfStatusManager` | `ITF_PackML_StatusManager` |  |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

@@ -43,7 +43,7 @@ classDiagram
 | ---- | ---- | -------------- | ----------- |
 | `i_bEnable` | `BOOL` |  | enable the state of the LED	(grayed-out) |
 | `i_bInvisible` | `BOOL` |  | make the led invisible on the HMI |
-| `i_eLedColor` | `` |  | Color to be displayed on the HMI |
+| `i_eLedColor` | `E_Hmi_Color` |  | Color to be displayed on the HMI |
 
 
 
