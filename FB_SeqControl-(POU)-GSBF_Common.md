@@ -128,7 +128,7 @@ Method for calling another method with a sequencer. Methode has to give back ITF
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfSubSequencer` | `` | INPUT |  |
+| `i_itfSubSequencer` | `ITF_FB_SeqControl` | INPUT |  |
 | `i_nOnReady` | `INT` | INPUT |  |
 | `i_nOnError` | `INT` | INPUT |  |
 | `i_nOnTimeOut` | `INT` | INPUT |  |
@@ -142,7 +142,7 @@ Method for calling another method with a sequencer. Methode has to give back ITF
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfSubSequencer` | `` | INPUT |  |
+| `i_itfSubSequencer` | `ITF_FB_SeqControl` | INPUT |  |
 | `i_nOnError` | `INT` | INPUT |  |
 </details>
 <details>
@@ -153,7 +153,7 @@ Method for calling another method with a sequencer. Methode has to give back ITF
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfSubSequencer` | `` | INPUT |  |
+| `i_itfSubSequencer` | `ITF_FB_SeqControl` | INPUT |  |
 | `i_nOnReady` | `INT` | INPUT |  |
 </details>
 <details>

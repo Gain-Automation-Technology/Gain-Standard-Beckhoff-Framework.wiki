@@ -60,7 +60,7 @@ Auto-generated description for CreateDirectory (returns BOOL).
 |------|------|-----------|-------------|
 | `i_bCmdExecute` | `BOOL` | INPUT |  |
 | `i_sPath` | `STRING` | INPUT |  |
-| `i_tAmsNetId` | `` | INPUT |  |
+| `i_tAmsNetId` | `T_AmsNetID` | INPUT |  |
 #### Returns
 **BOOL**
 </details>

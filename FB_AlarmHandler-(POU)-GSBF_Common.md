@@ -100,7 +100,7 @@ Returns FALSE when extension buffer is full
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_ItfExtension` | `` | INPUT |  |
+| `i_ItfExtension` | `ITF_AlarmHandlerExtension` | INPUT |  |
 #### Returns
 **BOOL**
 </details>

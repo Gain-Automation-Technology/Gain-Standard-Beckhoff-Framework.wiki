@@ -82,8 +82,8 @@ Returns TRUE when parameters is added.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sParamName` | `` | INPUT |  |
-| `i_sValue` | `` | INPUT |  |
+| `i_sParamName` | `T_MaxString` | INPUT |  |
+| `i_sValue` | `T_MaxString` | INPUT |  |
 </details>
 <details>
 <summary><strong>m_Finish</strong></summary>
@@ -95,7 +95,7 @@ Returns TRUE if string is written to DB.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_eSeverity` | `` | INPUT |  |
+| `i_eSeverity` | `E_LogSeverity` | INPUT |  |
 </details>
 <details>
 <summary><strong>m_InitLog</strong></summary>
@@ -106,10 +106,10 @@ Takes as input the instance name, the method name, function name and a descripti
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sPosition` | `` | INPUT |  |
-| `i_sPouName` | `` | INPUT |  |
-| `i_sInstance` | `` | INPUT |  |
-| `i_sDescription` | `` | INPUT |  |
+| `i_sPosition` | `T_MaxString` | INPUT |  |
+| `i_sPouName` | `T_MaxString` | INPUT |  |
+| `i_sInstance` | `T_MaxString` | INPUT |  |
+| `i_sDescription` | `T_MaxString` | INPUT |  |
 </details>
 <details>
 <summary><strong>m_Main</strong></summary>

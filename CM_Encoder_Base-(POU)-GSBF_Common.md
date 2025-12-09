@@ -135,7 +135,7 @@ Add AddOn (I_CM_ServoAddOn)
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfAddOn` | `` | INPUT | Interface I_CM_ServoAddOn |
+| `i_itfAddOn` | `ITF_CM_ServoAddOn` | INPUT | Interface I_CM_ServoAddOn |
 </details>
 <details>
 <summary><strong>m_CalculateBiasOffset</strong></summary>
@@ -281,7 +281,7 @@ Returns TRUE if HMI is added.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfHmi` | `` | INPUT | Hmi interface |
+| `i_itfHmi` | `ITF_Hmi_Base` | INPUT | Hmi interface |
 #### Returns
 **ITF_Hmi_Base**
 </details>

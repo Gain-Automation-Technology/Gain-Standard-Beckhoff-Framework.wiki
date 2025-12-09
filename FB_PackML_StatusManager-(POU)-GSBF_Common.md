@@ -74,7 +74,7 @@ Auto-generated description for AddChild (returns BOOL).
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfChild` | `` | INPUT |  |
+| `i_itfChild` | `ITF_PackML_Child` | INPUT |  |
 #### Returns
 **BOOL**
 </details>

@@ -89,10 +89,10 @@ Returns TRUE when XML is successfully read
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_pDestination` | `` | INPUT | Pointer to destination variable |
+| `i_pDestination` | `PVOID` | INPUT | Pointer to destination variable |
 | `i_nSizeOfDest` | `UDINT` | INPUT | Size of destination |
-| `i_sFileName` | `` | INPUT | Source file name |
-| `i_sXPath` | `` | INPUT | Source XML node |
+| `i_sFileName` | `T_MaxString` | INPUT | Source file name |
+| `i_sXPath` | `T_MaxString` | INPUT | Source XML node |
 </details>
 <details>
 <summary><strong>m_ReadByName</strong></summary>
@@ -103,9 +103,9 @@ Returns TRUE when XML is successfully read
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sDestination` | `` | INPUT | InstancePath of destination variable |
-| `i_sFileName` | `` | INPUT | Source file to be read |
-| `i_sXPath` | `` | INPUT | Source XML node(s) to be read |
+| `i_sDestination` | `T_MaxString` | INPUT | InstancePath of destination variable |
+| `i_sFileName` | `T_MaxString` | INPUT | Source file to be read |
+| `i_sXPath` | `T_MaxString` | INPUT | Source XML node(s) to be read |
 </details>
 <details>
 <summary><strong>m_ResetError</strong></summary>
@@ -122,10 +122,10 @@ Returns TRUE when XML is successfully written
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_pSource` | `` | INPUT | Pointer to source variable |
+| `i_pSource` | `PVOID` | INPUT | Pointer to source variable |
 | `i_nSizeOfSource` | `UDINT` | INPUT | Size of source |
-| `i_sFileName` | `` | INPUT | Destination file name |
-| `i_sXPath` | `` | INPUT | Destination XML node |
+| `i_sFileName` | `T_MaxString` | INPUT | Destination file name |
+| `i_sXPath` | `T_MaxString` | INPUT | Destination XML node |
 </details>
 <details>
 <summary><strong>m_WriteByName</strong></summary>
@@ -136,7 +136,7 @@ Returns TRUE when XML is successfully written
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sSource` | `` | INPUT | InstancePath of the source variable |
-| `i_sFileName` | `` | INPUT | Destination File to be written |
-| `i_sXPath` | `` | INPUT | Destination XML node(s) |
+| `i_sSource` | `T_MaxString` | INPUT | InstancePath of the source variable |
+| `i_sFileName` | `T_MaxString` | INPUT | Destination File to be written |
+| `i_sXPath` | `T_MaxString` | INPUT | Destination XML node(s) |
 </details>

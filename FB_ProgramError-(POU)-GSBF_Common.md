@@ -88,10 +88,10 @@ Methode to set a program error and write to the logs
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sInstancePath` | `` | INPUT |  |
-| `i_sMsgVar1` | `` | INPUT | 1th aditional alarm variable/text |
-| `i_sMsgVar2` | `` | INPUT | 2nd aditional alarm variable/text |
-| `i_sMsgVar3` | `` | INPUT | 3rd aditional alarm variable/text |
+| `i_sInstancePath` | `T_MaxString` | INPUT |  |
+| `i_sMsgVar1` | `T_MaxString` | INPUT | 1th aditional alarm variable/text |
+| `i_sMsgVar2` | `T_MaxString` | INPUT | 2nd aditional alarm variable/text |
+| `i_sMsgVar3` | `T_MaxString` | INPUT | 3rd aditional alarm variable/text |
 </details>
 <details>
 <summary><strong>m_Main</strong></summary>

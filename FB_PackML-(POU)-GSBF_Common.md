@@ -141,7 +141,7 @@ Auto-generated description for AddChild (returns BOOL).
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfChild` | `` | INPUT |  |
+| `i_itfChild` | `ITF_PackML_Child` | INPUT |  |
 #### Returns
 **BOOL**
 </details>
@@ -189,7 +189,7 @@ Returns TRUE if actual mode is equal to requested mode.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_eReqMode` | `` | INPUT |  |
+| `i_eReqMode` | `E_PackML_Mode` | INPUT |  |
 </details>
 <details>
 <summary><strong>m_ReqReset</strong></summary>
@@ -235,8 +235,8 @@ Auto-generated description for SetChildCommand (returns BOOL).
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_eReqMode` | `` | INPUT |  |
-| `i_stCntrlCmdBits` | `` | INPUT |  |
+| `i_eReqMode` | `E_PackML_Mode` | INPUT |  |
+| `i_stCntrlCmdBits` | `ST_PackML_CntrlCmdBits` | INPUT |  |
 | `i_bAlwStateChange` | `BOOL` | INPUT |  |
 #### Returns
 **BOOL**

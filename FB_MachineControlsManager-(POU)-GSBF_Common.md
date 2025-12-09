@@ -115,7 +115,7 @@ Method to add HMI
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfHmi` | `` | INPUT | Hmi interface |
+| `i_itfHmi` | `ITF_Hmi_Base` | INPUT | Hmi interface |
 #### Returns
 **BOOL**
 </details>
