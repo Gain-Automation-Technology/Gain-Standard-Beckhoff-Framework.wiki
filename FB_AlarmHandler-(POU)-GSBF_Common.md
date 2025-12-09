@@ -26,11 +26,9 @@ Function to handle all functionality of an alarm, such as setting, resetting, de
 ```mermaid
 classDiagram
     class FB_AlarmHandler {
-        +m_AddExtension()
-        +m_CmdClear()
-        +m_CmdRaise()
-        +m_Main()
-        +m_Update()
+        +i_bCmdRaise : BOOL
+        +i_sMessage : STRING(Param_Alarms.c_nMaxMessageLength)
+        +i_itfAlarmCollector : ITF_AlarmCollector
         +p_bStaClearable
         +p_bStaEnabled
         +p_bStaRaised
@@ -42,9 +40,11 @@ classDiagram
         +p_tmTimeCleared
         +p_tmTimeRaised
         +p_sInstancePath : FB_Base
-        +i_bCmdRaise : BOOL
-        +i_sMessage : STRING(Param_Alarms.c_nMaxMessageLength)
-        +i_itfAlarmCollector : ITF_AlarmCollector
+        +m_AddExtension()
+        +m_CmdClear()
+        +m_CmdRaise()
+        +m_Main()
+        +m_Update()
     }
 
     class FB_BaseExt {
@@ -59,18 +59,12 @@ classDiagram
     FB_AlarmHandler ..|> ITF_AlarmHandler : implements
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_bCmdRaise` | `BOOL` | True: Raise message after delay time |
-| `i_sMessage` | `STRING(Param_Alarms.c_nMaxMessageLength)` | Aditional alarm variable/text |
-| `i_itfAlarmCollector` | `` | Connection to alarm collector |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_bCmdRaise` | `BOOL` |  | True: Raise message after delay time |
+| `i_sMessage` | `STRING(Param_Alarms.c_nMaxMessageLength)` |  | Aditional alarm variable/text |
+| `i_itfAlarmCollector` | `` |  | Connection to alarm collector |
 
 
 

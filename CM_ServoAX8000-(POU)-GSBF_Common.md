@@ -27,38 +27,7 @@ This control module extends the CM_Servo_Base and therefore inherits the propert
 ```mermaid
 classDiagram
     class CM_ServoAX8000 {
-        +m_BrakeLock()
-        +m_BrakeUnLock()
-        +m_Home()
-        +m_Main()
-        +m_EmrStop() : CM_Servo_Base
-        +m_FastTask() : CM_Servo_Base
-        +m_GearIn() : CM_Servo_Base
-        +m_GearInDyn() : CM_Servo_Base
-        +m_GearInDynGearRatio() : CM_Servo_Base
-        +m_GearInMultiMaster() : CM_Servo_Base
-        +m_GearOut() : CM_Servo_Base
-        +m_Halt() : CM_Servo_Base
-        +m_Jog() : CM_Servo_Base
-        +m_MoveAbsolute() : CM_Servo_Base
-        +m_MoveRelative() : CM_Servo_Base
-        +m_MoveSuperImposed() : CM_Servo_Base
-        +m_MoveVelocity() : CM_Servo_Base
-        +m_PowerOff() : CM_Servo_Base
-        +m_PowerOn() : CM_Servo_Base
-        +m_Stop() : CM_Servo_Base
-        +m_UpdateAxisState() : CM_Servo_Base
-        +m_AddAddOn() : CM_Encoder_Base
-        +m_CalculateBiasOffset() : CM_Encoder_Base
-        +m_NCReadParam() : CM_Encoder_Base
-        +m_NCWriteBoolParam() : CM_Encoder_Base
-        +m_NCWriteParam() : CM_Encoder_Base
-        +m_ResetCalibration() : CM_Encoder_Base
-        +m_SetHomed() : CM_Encoder_Base
-        +m_SetPosition() : CM_Encoder_Base
-        +m_setServoCommandError() : CM_Encoder_Base
-        +m_WritePositionBias() : CM_Encoder_Base
-        +m_AddHmi() : FB_CM_Base
+        +i_bExtReferenceSignal : BOOL
         +p_bStaBrakeUnlocked
         +p_fStaActTorque
         +p_itfAlarms
@@ -97,11 +66,41 @@ classDiagram
         +p_stNcToPlc : CM_Encoder_Base
         +p_bAlwManualCtrl : FB_CM_Base
         +p_bStaEnable : FB_CM_Base
-        +p_bStaSimulation : FB_CM_Base
         +p_eAlarmState : FB_CM_Base
         +p_itfAlarmCollector : FB_CM_Base
         +p_sInstancePath : FB_Base
-        +i_bExtReferenceSignal : BOOL
+        +m_BrakeLock()
+        +m_BrakeUnLock()
+        +m_Home()
+        +m_Main()
+        +m_EmrStop() : CM_Servo_Base
+        +m_FastTask() : CM_Servo_Base
+        +m_GearIn() : CM_Servo_Base
+        +m_GearInDyn() : CM_Servo_Base
+        +m_GearInDynGearRatio() : CM_Servo_Base
+        +m_GearInMultiMaster() : CM_Servo_Base
+        +m_GearOut() : CM_Servo_Base
+        +m_Halt() : CM_Servo_Base
+        +m_Jog() : CM_Servo_Base
+        +m_MoveAbsolute() : CM_Servo_Base
+        +m_MoveRelative() : CM_Servo_Base
+        +m_MoveSuperImposed() : CM_Servo_Base
+        +m_MoveVelocity() : CM_Servo_Base
+        +m_PowerOff() : CM_Servo_Base
+        +m_PowerOn() : CM_Servo_Base
+        +m_Stop() : CM_Servo_Base
+        +m_UpdateAxisState() : CM_Servo_Base
+        +m_AddAddOn() : CM_Encoder_Base
+        +m_CalculateBiasOffset() : CM_Encoder_Base
+        +m_NCReadParam() : CM_Encoder_Base
+        +m_NCWriteBoolParam() : CM_Encoder_Base
+        +m_NCWriteParam() : CM_Encoder_Base
+        +m_ResetCalibration() : CM_Encoder_Base
+        +m_SetHomed() : CM_Encoder_Base
+        +m_SetPosition() : CM_Encoder_Base
+        +m_setServoCommandError() : CM_Encoder_Base
+        +m_WritePositionBias() : CM_Encoder_Base
+        +m_AddHmi() : FB_CM_Base
     }
 
     class CM_Servo_Base {
@@ -116,16 +115,20 @@ classDiagram
     CM_ServoAX8000 ..|> ITF_CM_ServoAX8000 : implements
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_bExtReferenceSignal` | `BOOL` | External reference signal for custom reference methodes |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_bExtReferenceSignal` | `BOOL` |  | External reference signal for custom reference methodes |
+| `i_bEmrStopOk` | `BOOL` | CM_Servo_Base | Emergency stop OK |
+| `i_fOverride` | `LREAL` | CM_Servo_Base | Override % for movement |
+| `i_bDisableForward` | `BOOL` | CM_Servo_Base | Forward disabled |
+| `i_bDisableReverse` | `BOOL` | CM_Servo_Base | Reverse disabled |
+| `i_bDisableAxis` | `BOOL` | CM_Servo_Base | Used for external disableling of axis |
+| `i_bReqEnable` | `BOOL` | FB_CM_Base | Request to enable the module. When not enabled then all actions and alarms are disabled. |
+| `i_bReqReset` | `BOOL` | FB_CM_Base | Request reset of all alarms. |
+| `i_bAlwManualCtrl` | `BOOL` | FB_CM_Base | Allow manual control from HMI block |
+| `i_bReqSimulation` | `BOOL` | FB_CM_Base | Request simulation, no hardware used/needed |
+| `i_itfAlarmCollector_Parent` | `` | FB_CM_Base | Interface of the parent alarm collector |
 
 
 
@@ -179,7 +182,6 @@ classDiagram
 | `p_stNcToPlc` | `` | CM_Encoder_Base | Get values of NCTOPLC |
 | `p_bAlwManualCtrl` | `bool` | FB_CM_Base | Get 'Allow Manual Control'  status |
 | `p_bStaEnable` | `BOOL` | FB_CM_Base | Get 'Enabled'  status |
-| `p_bStaSimulation` | `BOOL` | FB_CM_Base |  |
 | `p_eAlarmState` | `` | FB_CM_Base | Highest active alarm state |
 | `p_itfAlarmCollector` | `` | FB_CM_Base | Status of the Alarm Collector |
 | `p_sInstancePath` | `` | FB_Base |  |

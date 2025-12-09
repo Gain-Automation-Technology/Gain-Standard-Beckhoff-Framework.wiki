@@ -24,7 +24,6 @@ Source: [GSBF_Common/POUs/5_Auxiliary/StackLight/_Config/FB_StackLight_Config.Tc
 ```mermaid
 classDiagram
     class FB_StackLight_Config {
-        +m_Main() : FB_Base
         +p_itfDoHorn
         +p_itfDoStackLight_Blue
         +p_itfDoStackLight_Green
@@ -33,6 +32,7 @@ classDiagram
         +p_itfDoStackLight_White
         +p_tmStackLight_FlashTime
         +p_sInstancePath : FB_Base
+        +m_Main() : FB_Base
     }
 
     class FB_BaseExt_Config {
@@ -46,12 +46,6 @@ classDiagram
 
     FB_StackLight_Config ..|> ITF_StackLight_Config : implements
 ```
-
-
-
-
-
-
 
 
 

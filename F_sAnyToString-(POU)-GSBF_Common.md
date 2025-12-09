@@ -29,16 +29,10 @@ classDiagram
     }
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_xData` | `` | / Input data |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_xData` | `` |  | / Input data |
 
 
 

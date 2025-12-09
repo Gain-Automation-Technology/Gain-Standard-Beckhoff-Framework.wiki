@@ -24,12 +24,12 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Servo_Base/_Alarms/FB_CM_S
 ```mermaid
 classDiagram
     class FB_CM_Servo_Base_Alarms {
-        +m_Main() : FB_Base
         +p_itfAlmNotReady
         +p_itfAlmAxis : FB_CM_Encoder_Base_Alarms
         +p_itfAlmServoCommand : FB_CM_Encoder_Base_Alarms
         +p_itfAlmWriteEncoderOffset : FB_CM_Encoder_Base_Alarms
         +p_sInstancePath : FB_Base
+        +m_Main() : FB_Base
     }
 
     class FB_CM_Encoder_Base_Alarms {
@@ -43,12 +43,6 @@ classDiagram
 
     FB_CM_Servo_Base_Alarms ..|> ITF_CM_Servo_Base_Alarms : implements
 ```
-
-
-
-
-
-
 
 
 

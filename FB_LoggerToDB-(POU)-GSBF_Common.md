@@ -28,14 +28,14 @@ This string can then be written to a DB.
 ```mermaid
 classDiagram
     class FB_LoggerToDB {
-        +m_AddParam()
-        +m_Finish()
-        +m_InitLog()
-        +m_Main()
         +p_eSeverityLevel
         +p_nCfgMaxBufferFlushIntervalMs
         +p_sCfgSeparationChars
         +p_sInstancePath : FB_Base
+        +m_AddParam()
+        +m_Finish()
+        +m_InitLog()
+        +m_Main()
     }
 
     class FB_Base {
@@ -49,12 +49,6 @@ classDiagram
 
     FB_LoggerToDB ..|> ITF_FB_LogWriter : implements
 ```
-
-
-
-
-
-
 
 
 

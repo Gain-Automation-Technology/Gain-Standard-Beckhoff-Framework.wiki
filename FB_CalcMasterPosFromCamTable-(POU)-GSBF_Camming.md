@@ -38,32 +38,26 @@ classDiagram
     }
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_bStart` | `BOOL` |  |
-| `i_bReadRequest` | `BOOL` |  |
-| `i_fSlavePosition` | `LREAL` |  |
-| `i_nCamId` | `` |  |
-| `i_fMasterModuloFactor` | `LREAL` |  |
-| `i_fSlaveModuloFactor` | `LREAL` |  |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_bStart` | `BOOL` |  |  |
+| `i_bReadRequest` | `BOOL` |  |  |
+| `i_fSlavePosition` | `LREAL` |  |  |
+| `i_nCamId` | `` |  |  |
+| `i_fMasterModuloFactor` | `LREAL` |  |  |
+| `i_fSlaveModuloFactor` | `LREAL` |  |  |
 
 
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_bDone` | `BOOL` |  |
-| `q_bError` | `BOOL` |  |
-| `q_bReadyForReadRequest` | `BOOL` |  |
-| `q_fMasterPosition` | `LREAL` |  |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `q_bDone` | `BOOL` |  |  |
+| `q_bError` | `BOOL` |  |  |
+| `q_bReadyForReadRequest` | `BOOL` |  |  |
+| `q_fMasterPosition` | `LREAL` |  |  |
 
 
 

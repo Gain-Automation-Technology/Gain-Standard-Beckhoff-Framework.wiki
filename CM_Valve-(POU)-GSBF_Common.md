@@ -16,6 +16,7 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Valve/CM_Valve/CM_Valve.TcPOU](https
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -29,11 +30,6 @@ These 2 inputs and 2 outputs has to be linked to be able to use them.
 ```mermaid
 classDiagram
     class CM_Valve {
-        +m_Off() : CM_Valve_Base
-        +m_On() : CM_Valve_Base
-        +m_Release() : CM_Valve_Base
-        +m_AddHmi() : FB_CM_Base
-        +m_Main() : FB_CM_Base
         +p_itfAlarms
         +p_itfConfig
         +p_itfHardware
@@ -43,10 +39,14 @@ classDiagram
         +p_bStaPosReleased : CM_Valve_Base
         +p_bAlwManualCtrl : FB_CM_Base
         +p_bStaEnable : FB_CM_Base
-        +p_bStaSimulation : FB_CM_Base
         +p_eAlarmState : FB_CM_Base
         +p_itfAlarmCollector : FB_CM_Base
         +p_sInstancePath : FB_Base
+        +m_Off() : CM_Valve_Base
+        +m_On() : CM_Valve_Base
+        +m_Release() : CM_Valve_Base
+        +m_AddHmi() : FB_CM_Base
+        +m_Main() : FB_CM_Base
     }
 
     class CM_Valve_Base {
@@ -61,12 +61,14 @@ classDiagram
     CM_Valve ..|> ITF_CM_Valve : implements
 ```
 
-
-
-
-
-
-
+## Inputs
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_bReqEnable` | `BOOL` | FB_CM_Base | Request to enable the module. When not enabled then all actions and alarms are disabled. |
+| `i_bReqReset` | `BOOL` | FB_CM_Base | Request reset of all alarms. |
+| `i_bAlwManualCtrl` | `BOOL` | FB_CM_Base | Allow manual control from HMI block |
+| `i_bReqSimulation` | `BOOL` | FB_CM_Base | Request simulation, no hardware used/needed |
+| `i_itfAlarmCollector_Parent` | `` | FB_CM_Base | Interface of the parent alarm collector |
 
 
 
@@ -88,7 +90,6 @@ classDiagram
 | `p_bStaPosReleased` | `BOOL` | CM_Valve_Base | Get the status of the valve when released. Returns TRUE when valve is released, return FALSE when valve is not released |
 | `p_bAlwManualCtrl` | `bool` | FB_CM_Base | Get 'Allow Manual Control'  status |
 | `p_bStaEnable` | `BOOL` | FB_CM_Base | Get 'Enabled'  status |
-| `p_bStaSimulation` | `BOOL` | FB_CM_Base |  |
 | `p_eAlarmState` | `` | FB_CM_Base | Highest active alarm state |
 | `p_itfAlarmCollector` | `` | FB_CM_Base | Status of the Alarm Collector |
 | `p_sInstancePath` | `` | FB_Base |  |

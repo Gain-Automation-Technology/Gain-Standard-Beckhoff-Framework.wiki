@@ -24,7 +24,6 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Encoder_Base/_Config/FB_CM
 ```mermaid
 classDiagram
     class FB_CM_Encoder_Base_Config {
-        +m_Main() : FB_Base
         +p_bEnableCalibration
         +p_eAxisType
         +p_fSetReferencePos
@@ -33,6 +32,7 @@ classDiagram
         +p_itfAlmWriteEncoderOffset
         +p_stCfgEventEntry : FB_CM_Base_Config
         +p_sInstancePath : FB_Base
+        +m_Main() : FB_Base
     }
 
     class FB_CM_Base_Config {
@@ -46,12 +46,6 @@ classDiagram
 
     FB_CM_Encoder_Base_Config ..|> ITF_CM_Encoder_Base_Config : implements
 ```
-
-
-
-
-
-
 
 
 

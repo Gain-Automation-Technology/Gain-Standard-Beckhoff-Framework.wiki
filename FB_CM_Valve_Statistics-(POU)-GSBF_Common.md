@@ -24,6 +24,13 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Valve/CM_Valve/_Statistics/FB_CM_Val
 ```mermaid
 classDiagram
     class FB_CM_Valve_Statistics {
+        +p_tmMoveOffTime
+        +p_tmMoveOnTime
+        +p_nCntOff : FB_CM_Valve_Base_Statistics
+        +p_nCntOn : FB_CM_Valve_Base_Statistics
+        +p_nCntRelease : FB_CM_Valve_Base_Statistics
+        +p_nCntFaults : FB_CM_Base_Statistics
+        +p_sInstancePath : FB_Base
         +m_Reset()
         +m_SetMoveOffTime()
         +m_SetMoveOnTime()
@@ -32,13 +39,6 @@ classDiagram
         +m_IncRelease() : FB_CM_Valve_Base_Statistics
         +m_IncCntFaults() : FB_CM_Base_Statistics
         +m_Main() : FB_Base
-        +p_tmMoveOffTime
-        +p_tmMoveOnTime
-        +p_nCntOff : FB_CM_Valve_Base_Statistics
-        +p_nCntOn : FB_CM_Valve_Base_Statistics
-        +p_nCntRelease : FB_CM_Valve_Base_Statistics
-        +p_nCntFaults : FB_CM_Base_Statistics
-        +p_sInstancePath : FB_Base
     }
 
     class FB_CM_Valve_Base_Statistics {
@@ -52,12 +52,6 @@ classDiagram
 
     FB_CM_Valve_Statistics ..|> ITF_CM_Valve_Statistics : implements
 ```
-
-
-
-
-
-
 
 
 

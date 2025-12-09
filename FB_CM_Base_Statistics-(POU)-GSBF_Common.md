@@ -24,11 +24,11 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Base/_Statistics/FB_CM_Base_Statisti
 ```mermaid
 classDiagram
     class FB_CM_Base_Statistics {
+        +p_nCntFaults
+        +p_sInstancePath : FB_Base
         +m_IncCntFaults()
         +m_Reset()
         +m_Main() : FB_Base
-        +p_nCntFaults
-        +p_sInstancePath : FB_Base
     }
 
     class FB_BaseExt_Statistics {
@@ -42,12 +42,6 @@ classDiagram
 
     FB_CM_Base_Statistics ..|> ITF_CM_Base_Statistics : implements
 ```
-
-
-
-
-
-
 
 
 

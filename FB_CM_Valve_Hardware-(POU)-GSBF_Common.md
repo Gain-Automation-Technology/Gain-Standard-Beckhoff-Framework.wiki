@@ -24,12 +24,12 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Valve/CM_Valve/_Hardware/FB_CM_Valve
 ```mermaid
 classDiagram
     class FB_CM_Valve_Hardware {
-        +m_Main() : FB_Base
         +p_ItfFbOff
         +p_ItfFbOn
         +p_itfVvOff
         +p_itfVvOn
         +p_sInstancePath : FB_Base
+        +m_Main() : FB_Base
     }
 
     class FB_Base {
@@ -43,12 +43,6 @@ classDiagram
 
     FB_CM_Valve_Hardware ..|> ITF_CM_Valve_Hardware : implements
 ```
-
-
-
-
-
-
 
 
 

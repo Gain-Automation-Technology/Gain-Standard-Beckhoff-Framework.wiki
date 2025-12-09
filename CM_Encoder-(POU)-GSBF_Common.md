@@ -16,6 +16,7 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Encoder/CM_Encoder.TcPOU](
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -24,20 +25,6 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Encoder/CM_Encoder.TcPOU](
 ```mermaid
 classDiagram
     class CM_Encoder {
-        +m_AddAddOn() : CM_Encoder_Base
-        +m_CalculateBiasOffset() : CM_Encoder_Base
-        +m_FastTask() : CM_Encoder_Base
-        +m_Main() : CM_Encoder_Base
-        +m_NCReadParam() : CM_Encoder_Base
-        +m_NCWriteBoolParam() : CM_Encoder_Base
-        +m_NCWriteParam() : CM_Encoder_Base
-        +m_ResetCalibration() : CM_Encoder_Base
-        +m_SetHomed() : CM_Encoder_Base
-        +m_SetPosition() : CM_Encoder_Base
-        +m_setServoCommandError() : CM_Encoder_Base
-        +m_UpdateAxisState() : CM_Encoder_Base
-        +m_WritePositionBias() : CM_Encoder_Base
-        +m_AddHmi() : FB_CM_Base
         +p_itfAlarms
         +p_itfConfig
         +p_itfHardware
@@ -60,10 +47,23 @@ classDiagram
         +p_stNcToPlc : CM_Encoder_Base
         +p_bAlwManualCtrl : FB_CM_Base
         +p_bStaEnable : FB_CM_Base
-        +p_bStaSimulation : FB_CM_Base
         +p_eAlarmState : FB_CM_Base
         +p_itfAlarmCollector : FB_CM_Base
         +p_sInstancePath : FB_Base
+        +m_AddAddOn() : CM_Encoder_Base
+        +m_CalculateBiasOffset() : CM_Encoder_Base
+        +m_FastTask() : CM_Encoder_Base
+        +m_Main() : CM_Encoder_Base
+        +m_NCReadParam() : CM_Encoder_Base
+        +m_NCWriteBoolParam() : CM_Encoder_Base
+        +m_NCWriteParam() : CM_Encoder_Base
+        +m_ResetCalibration() : CM_Encoder_Base
+        +m_SetHomed() : CM_Encoder_Base
+        +m_SetPosition() : CM_Encoder_Base
+        +m_setServoCommandError() : CM_Encoder_Base
+        +m_UpdateAxisState() : CM_Encoder_Base
+        +m_WritePositionBias() : CM_Encoder_Base
+        +m_AddHmi() : FB_CM_Base
     }
 
     class CM_Encoder_Base {
@@ -78,12 +78,14 @@ classDiagram
     CM_Encoder ..|> ITF_CM_Encoder : implements
 ```
 
-
-
-
-
-
-
+## Inputs
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_bReqEnable` | `BOOL` | FB_CM_Base | Request to enable the module. When not enabled then all actions and alarms are disabled. |
+| `i_bReqReset` | `BOOL` | FB_CM_Base | Request reset of all alarms. |
+| `i_bAlwManualCtrl` | `BOOL` | FB_CM_Base | Allow manual control from HMI block |
+| `i_bReqSimulation` | `BOOL` | FB_CM_Base | Request simulation, no hardware used/needed |
+| `i_itfAlarmCollector_Parent` | `` | FB_CM_Base | Interface of the parent alarm collector |
 
 
 
@@ -118,7 +120,6 @@ classDiagram
 | `p_stNcToPlc` | `` | CM_Encoder_Base | Get values of NCTOPLC |
 | `p_bAlwManualCtrl` | `bool` | FB_CM_Base | Get 'Allow Manual Control'  status |
 | `p_bStaEnable` | `BOOL` | FB_CM_Base | Get 'Enabled'  status |
-| `p_bStaSimulation` | `BOOL` | FB_CM_Base |  |
 | `p_eAlarmState` | `` | FB_CM_Base | Highest active alarm state |
 | `p_itfAlarmCollector` | `` | FB_CM_Base | Status of the Alarm Collector |
 | `p_sInstancePath` | `` | FB_Base |  |

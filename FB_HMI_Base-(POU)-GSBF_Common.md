@@ -26,11 +26,11 @@ FunctionBlock to control, update statusses for HMI and to link an HMI block to a
 ```mermaid
 classDiagram
     class FB_HMI_Base {
+        +i_itfModule : ITF_Hmi_ModuleBase
+        +p_sInstancePath : FB_Base
         +m_HmiControl()
         +m_HmiUpdateStates()
         +m_Main() : FB_Base
-        +p_sInstancePath : FB_Base
-        +i_itfModule : ITF_Hmi_ModuleBase
     }
 
     class FB_Base {
@@ -45,16 +45,10 @@ classDiagram
     FB_HMI_Base ..|> ITF_Hmi_Base : implements
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_itfModule` | `` | Interface of the linked CM, EM, unit or other function which has ITF_Hmi_ModuleBase implemented |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_itfModule` | `` |  | Interface of the linked CM, EM, unit or other function which has ITF_Hmi_ModuleBase implemented |
 
 
 

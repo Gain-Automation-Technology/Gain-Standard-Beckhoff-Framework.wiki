@@ -29,36 +29,11 @@ Furthermore, it gives to possibility to enable or disable the axis, control the 
 ```mermaid
 classDiagram
     class CM_Servo_Base {
-        +m_EmrStop()
-        +m_FastTask()
-        +m_GearIn()
-        +m_GearInDyn()
-        +m_GearInDynGearRatio()
-        +m_GearInMultiMaster()
-        +m_GearOut()
-        +m_Halt()
-        +m_Home()
-        +m_Jog()
-        +m_Main()
-        +m_MoveAbsolute()
-        +m_MoveRelative()
-        +m_MoveSuperImposed()
-        +m_MoveVelocity()
-        +m_PowerOff()
-        +m_PowerOn()
-        +m_Stop()
-        +m_UpdateAxisState()
-        +m_AddAddOn() : CM_Encoder_Base
-        +m_CalculateBiasOffset() : CM_Encoder_Base
-        +m_NCReadParam() : CM_Encoder_Base
-        +m_NCWriteBoolParam() : CM_Encoder_Base
-        +m_NCWriteParam() : CM_Encoder_Base
-        +m_ResetCalibration() : CM_Encoder_Base
-        +m_SetHomed() : CM_Encoder_Base
-        +m_SetPosition() : CM_Encoder_Base
-        +m_setServoCommandError() : CM_Encoder_Base
-        +m_WritePositionBias() : CM_Encoder_Base
-        +m_AddHmi() : FB_CM_Base
+        +i_bEmrStopOk : BOOL
+        +i_fOverride : LREAL
+        +i_bDisableForward : BOOL
+        +i_bDisableReverse : BOOL
+        +i_bDisableAxis : BOOL
         +p_anActiveCamTables
         +p_astCamtableState
         +p_bStaAxisPowerOn
@@ -90,15 +65,39 @@ classDiagram
         +p_stNcToPlc : CM_Encoder_Base
         +p_bAlwManualCtrl : FB_CM_Base
         +p_bStaEnable : FB_CM_Base
-        +p_bStaSimulation : FB_CM_Base
         +p_eAlarmState : FB_CM_Base
         +p_itfAlarmCollector : FB_CM_Base
         +p_sInstancePath : FB_Base
-        +i_bEmrStopOk : BOOL
-        +i_fOverride : LREAL
-        +i_bDisableForward : BOOL
-        +i_bDisableReverse : BOOL
-        +i_bDisableAxis : BOOL
+        +m_EmrStop()
+        +m_FastTask()
+        +m_GearIn()
+        +m_GearInDyn()
+        +m_GearInDynGearRatio()
+        +m_GearInMultiMaster()
+        +m_GearOut()
+        +m_Halt()
+        +m_Home()
+        +m_Jog()
+        +m_Main()
+        +m_MoveAbsolute()
+        +m_MoveRelative()
+        +m_MoveSuperImposed()
+        +m_MoveVelocity()
+        +m_PowerOff()
+        +m_PowerOn()
+        +m_Stop()
+        +m_UpdateAxisState()
+        +m_AddAddOn() : CM_Encoder_Base
+        +m_CalculateBiasOffset() : CM_Encoder_Base
+        +m_NCReadParam() : CM_Encoder_Base
+        +m_NCWriteBoolParam() : CM_Encoder_Base
+        +m_NCWriteParam() : CM_Encoder_Base
+        +m_ResetCalibration() : CM_Encoder_Base
+        +m_SetHomed() : CM_Encoder_Base
+        +m_SetPosition() : CM_Encoder_Base
+        +m_setServoCommandError() : CM_Encoder_Base
+        +m_WritePositionBias() : CM_Encoder_Base
+        +m_AddHmi() : FB_CM_Base
     }
 
     class CM_Encoder_Base {
@@ -113,20 +112,19 @@ classDiagram
     CM_Servo_Base ..|> ITF_CM_Servo_Base : implements
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_bEmrStopOk` | `BOOL` | Emergency stop OK |
-| `i_fOverride` | `LREAL` | Override % for movement |
-| `i_bDisableForward` | `BOOL` | Forward disabled |
-| `i_bDisableReverse` | `BOOL` | Reverse disabled |
-| `i_bDisableAxis` | `BOOL` | Used for external disableling of axis |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_bEmrStopOk` | `BOOL` |  | Emergency stop OK |
+| `i_fOverride` | `LREAL` |  | Override % for movement |
+| `i_bDisableForward` | `BOOL` |  | Forward disabled |
+| `i_bDisableReverse` | `BOOL` |  | Reverse disabled |
+| `i_bDisableAxis` | `BOOL` |  | Used for external disableling of axis |
+| `i_bReqEnable` | `BOOL` | FB_CM_Base | Request to enable the module. When not enabled then all actions and alarms are disabled. |
+| `i_bReqReset` | `BOOL` | FB_CM_Base | Request reset of all alarms. |
+| `i_bAlwManualCtrl` | `BOOL` | FB_CM_Base | Allow manual control from HMI block |
+| `i_bReqSimulation` | `BOOL` | FB_CM_Base | Request simulation, no hardware used/needed |
+| `i_itfAlarmCollector_Parent` | `` | FB_CM_Base | Interface of the parent alarm collector |
 
 
 
@@ -170,7 +168,6 @@ classDiagram
 | `p_stNcToPlc` | `` | CM_Encoder_Base | Get values of NCTOPLC |
 | `p_bAlwManualCtrl` | `bool` | FB_CM_Base | Get 'Allow Manual Control'  status |
 | `p_bStaEnable` | `BOOL` | FB_CM_Base | Get 'Enabled'  status |
-| `p_bStaSimulation` | `BOOL` | FB_CM_Base |  |
 | `p_eAlarmState` | `` | FB_CM_Base | Highest active alarm state |
 | `p_itfAlarmCollector` | `` | FB_CM_Base | Status of the Alarm Collector |
 | `p_sInstancePath` | `` | FB_Base |  |

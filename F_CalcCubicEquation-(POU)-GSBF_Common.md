@@ -36,29 +36,23 @@ classDiagram
     }
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_fa` | `LREAL` |  |
-| `i_fb` | `LREAL` |  |
-| `i_fc` | `LREAL` |  |
-| `i_fd` | `LREAL` |  |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_fa` | `LREAL` |  |  |
+| `i_fb` | `LREAL` |  |  |
+| `i_fc` | `LREAL` |  |  |
+| `i_fd` | `LREAL` |  |  |
 
 
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_stx` | `` |  |
-| `q_stx2` | `` |  |
-| `q_stx3` | `` |  |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `q_stx` | `` |  |  |
+| `q_stx2` | `` |  |  |
+| `q_stx3` | `` |  |  |
 
 
 

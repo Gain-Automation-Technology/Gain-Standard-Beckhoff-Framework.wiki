@@ -25,7 +25,6 @@ Configuration for an alarm handler
 ```mermaid
 classDiagram
     class FB_AlarmHandler_Config {
-        +m_Main() : FB_Base
         +p_bCfgAutoReset
         +p_bCfgEnable
         +p_eCfgSeverity
@@ -33,6 +32,7 @@ classDiagram
         +p_stCfgEventEntry
         +p_tmCfgDelay
         +p_sInstancePath : FB_Base
+        +m_Main() : FB_Base
     }
 
     class FB_Base {
@@ -46,12 +46,6 @@ classDiagram
 
     FB_AlarmHandler_Config ..|> ITF_AlarmHandler_Config : implements
 ```
-
-
-
-
-
-
 
 
 

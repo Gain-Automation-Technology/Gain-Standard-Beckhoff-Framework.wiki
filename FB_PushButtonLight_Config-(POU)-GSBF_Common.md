@@ -24,10 +24,10 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/PushButtonLight/_Config/FB_PushButtonLi
 ```mermaid
 classDiagram
     class FB_PushButtonLight_Config {
-        +m_Main() : FB_Base
         +p_itfLight
         +p_itfPushButton
         +p_sInstancePath : FB_Base
+        +m_Main() : FB_Base
     }
 
     class FB_BaseExt_Config {
@@ -41,12 +41,6 @@ classDiagram
 
     FB_PushButtonLight_Config ..|> ITF_PushButtonLight_Config : implements
 ```
-
-
-
-
-
-
 
 
 

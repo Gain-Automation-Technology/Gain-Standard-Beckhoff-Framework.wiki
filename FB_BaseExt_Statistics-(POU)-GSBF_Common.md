@@ -24,9 +24,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Base/_Statistics/FB_BaseExt_Statistics.TcP
 ```mermaid
 classDiagram
     class FB_BaseExt_Statistics {
+        +p_sInstancePath : FB_Base
         +m_Reset()
         +m_Main() : FB_Base
-        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -40,12 +40,6 @@ classDiagram
 
     FB_BaseExt_Statistics ..|> ITF_BaseExt_Statistics : implements
 ```
-
-
-
-
-
-
 
 
 

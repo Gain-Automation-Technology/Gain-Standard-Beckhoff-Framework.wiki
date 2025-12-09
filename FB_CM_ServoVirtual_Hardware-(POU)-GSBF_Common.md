@@ -24,8 +24,8 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_ServoVirtual/_Hardware/FB_
 ```mermaid
 classDiagram
     class FB_CM_ServoVirtual_Hardware {
-        +m_Main() : FB_Base
         +p_sInstancePath : FB_Base
+        +m_Main() : FB_Base
     }
 
     class FB_Base {
@@ -39,12 +39,6 @@ classDiagram
 
     FB_CM_ServoVirtual_Hardware ..|> ITF_CM_ServoVirtual_Hardware : implements
 ```
-
-
-
-
-
-
 
 
 

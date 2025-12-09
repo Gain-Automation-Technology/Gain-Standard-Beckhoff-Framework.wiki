@@ -29,9 +29,6 @@ Additionally, it can turn the light on/off or flash the light (ST_PushButtonLigh
 ```mermaid
 classDiagram
     class FB_PushButtonLight {
-        +m_Main()
-        +p_itfConfig
-        +p_sInstancePath : FB_Base
         +i_bReqLightOn : BOOL
         +i_bReqFlashLight : BOOL
         +q_bStaInput : BOOL
@@ -40,6 +37,9 @@ classDiagram
         +q_bStaInputOsf : BOOL
         +q_bStaInputRawOsr : BOOL
         +q_bStaInputRawOsf : BOOL
+        +p_itfConfig
+        +p_sInstancePath : FB_Base
+        +m_Main()
     }
 
     class FB_BaseExt {
@@ -54,30 +54,24 @@ classDiagram
     FB_PushButtonLight ..|> ITF_PushButtonLight : implements
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_bReqLightOn` | `BOOL` | Request light on |
-| `i_bReqFlashLight` | `BOOL` | Request to flash light |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_bReqLightOn` | `BOOL` |  | Request light on |
+| `i_bReqFlashLight` | `BOOL` |  | Request to flash light |
 
 
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_bStaInput` | `BOOL` | Filtered value input (can be inverted) |
-| `q_bStaInputRaw` | `BOOL` | Raw value input (can be inverted), without filtering |
-| `q_bStaInputOsr` | `BOOL` | one shot rising edge value input |
-| `q_bStaInputOsf` | `BOOL` | one shot falling edge value input |
-| `q_bStaInputRawOsr` | `BOOL` | one shot rising edge raw value input, without filtering |
-| `q_bStaInputRawOsf` | `BOOL` | one shot falling edge raw value input, without filtering |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `q_bStaInput` | `BOOL` |  | Filtered value input (can be inverted) |
+| `q_bStaInputRaw` | `BOOL` |  | Raw value input (can be inverted), without filtering |
+| `q_bStaInputOsr` | `BOOL` |  | one shot rising edge value input |
+| `q_bStaInputOsf` | `BOOL` |  | one shot falling edge value input |
+| `q_bStaInputRawOsr` | `BOOL` |  | one shot rising edge raw value input, without filtering |
+| `q_bStaInputRawOsf` | `BOOL` |  | one shot falling edge raw value input, without filtering |
 
 
 

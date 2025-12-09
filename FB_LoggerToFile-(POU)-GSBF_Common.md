@@ -29,11 +29,6 @@ This string can then be written to a file.
 ```mermaid
 classDiagram
     class FB_LoggerToFile {
-        +FB_Init()
-        +m_AddParam()
-        +m_Finish()
-        +m_InitLog()
-        +m_Main()
         +p_bCfgAddColumn_Instance
         +p_bCfgAddColumn_Position
         +p_bCfgAddColumn_PouName
@@ -48,6 +43,11 @@ classDiagram
         +p_sCfgFileName
         +p_sCfgSeparationChars
         +p_sInstancePath : FB_Base
+        +FB_Init()
+        +m_AddParam()
+        +m_Finish()
+        +m_InitLog()
+        +m_Main()
     }
 
     class FB_Base {
@@ -61,12 +61,6 @@ classDiagram
 
     FB_LoggerToFile ..|> ITF_FB_LogWriter : implements
 ```
-
-
-
-
-
-
 
 
 

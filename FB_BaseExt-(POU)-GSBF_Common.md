@@ -25,8 +25,8 @@ This FB is the Base for other FB's.
 ```mermaid
 classDiagram
     class FB_BaseExt {
-        +m_Main() : FB_Base
         +p_sInstancePath : FB_Base
+        +m_Main() : FB_Base
     }
 
     class FB_Base {
@@ -40,12 +40,6 @@ classDiagram
 
     FB_BaseExt ..|> ITF_Base : implements
 ```
-
-
-
-
-
-
 
 
 

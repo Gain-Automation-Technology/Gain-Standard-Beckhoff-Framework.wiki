@@ -24,7 +24,6 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Confi
 ```mermaid
 classDiagram
     class FB_CM_MotorDol_Config {
-        +m_Main() : FB_Base
         +p_itfAlmFeedbackFwd
         +p_itfAlmFeedbackRev
         +p_itfAlmThermal
@@ -40,6 +39,7 @@ classDiagram
         +p_tmCfgStartDelay : FB_CM_Motor_Base_Config
         +p_stCfgEventEntry : FB_CM_Base_Config
         +p_sInstancePath : FB_Base
+        +m_Main() : FB_Base
     }
 
     class FB_CM_Motor_Base_Config {
@@ -53,12 +53,6 @@ classDiagram
 
     FB_CM_MotorDol_Config ..|> ITF_CM_MotorDol_Config : implements
 ```
-
-
-
-
-
-
 
 
 

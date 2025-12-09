@@ -26,7 +26,9 @@ No return value
 ```mermaid
 classDiagram
     class FB_System {
-        +m_Main()
+        +p_anEcMasterCfgSlaveCount
+        +p_anEcMasterDeviceId
+        +p_asEcMasterAmsNetId
         +p_bPulse1Hz
         +p_bPulse2Hz
         +p_bPulse4Hz
@@ -43,6 +45,7 @@ classDiagram
         +p_stLocalTime
         +p_tmTaskCycleTime
         +p_sInstancePath : FB_Base
+        +m_Main()
     }
 
     class FB_Base {
@@ -60,15 +63,12 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Properties
 | Name | Type | DataType | Description |
 | ---- | ---- | ---------- | ----------- |
+| `p_anEcMasterCfgSlaveCount` | `ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF UINT` | FB_System | Property to get number of configured slaves for the EtherCAT Masters. |
+| `p_anEcMasterDeviceId` | `ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF UINT` | FB_System | Property to get device ID's of the EtherCAT Masters. |
+| `p_asEcMasterAmsNetId` | `` | FB_System | Property to get AMS net ID's of the EtherCAT Masters. |
 | `p_bPulse1Hz` | `BOOL` | FB_System | Property to get s_bPulse1Hz (Flash pulse at 1 Hz). |
 | `p_bPulse2Hz` | `BOOL` | FB_System | Property to get s_bPulse2Hz (Flash pulse at 2 Hz). |
 | `p_bPulse4Hz` | `BOOL` | FB_System | Property to get s_bPulse4Hz (Flash pulse at 4 Hz). |

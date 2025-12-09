@@ -24,7 +24,6 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorVFD/_Hardware/FB_CM_Mo
 ```mermaid
 classDiagram
     class FB_CM_MotorVFD_Hardware {
-        +m_Main() : FB_Base
         +p_itfActCurrent
         +p_itfActSpeed
         +p_itfDirection
@@ -35,6 +34,7 @@ classDiagram
         +p_itfSetSpeed
         +p_itfThThermOk
         +p_sInstancePath : FB_Base
+        +m_Main() : FB_Base
     }
 
     class FB_Base {
@@ -48,12 +48,6 @@ classDiagram
 
     FB_CM_MotorVFD_Hardware ..|> ITF_CM_MotorVFD_Hardware : implements
 ```
-
-
-
-
-
-
 
 
 

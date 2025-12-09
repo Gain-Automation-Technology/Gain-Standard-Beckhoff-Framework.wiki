@@ -31,13 +31,9 @@ This control module also gives the possibility to move the motor to a specific p
 ```mermaid
 classDiagram
     class CM_MotorDol_AF {
-        +m_Main()
-        +m_MoveToPosition()
-        +m_SetPosition()
-        +m_Stop()
-        +m_StartFwd() : CM_Motor_Base
-        +m_StartRev() : CM_Motor_Base
-        +m_AddHmi() : FB_CM_Base
+        +i_stConfig_AF : ST_CM_MotorDol_AF_Config
+        +q_bStaInPosition : BOOL
+        +q_fStaPosition : LREAL
         +p_bStaInPosition
         +p_fStaPosition
         +p_rstConfigAF
@@ -51,13 +47,16 @@ classDiagram
         +p_bStaStandstill : CM_Motor_Base
         +p_bAlwManualCtrl : FB_CM_Base
         +p_bStaEnable : FB_CM_Base
-        +p_bStaSimulation : FB_CM_Base
         +p_eAlarmState : FB_CM_Base
         +p_itfAlarmCollector : FB_CM_Base
         +p_sInstancePath : FB_Base
-        +i_stConfig_AF : ST_CM_MotorDol_AF_Config
-        +q_bStaInPosition : BOOL
-        +q_fStaPosition : LREAL
+        +m_Main()
+        +m_MoveToPosition()
+        +m_SetPosition()
+        +m_Stop()
+        +m_StartFwd() : CM_Motor_Base
+        +m_StartRev() : CM_Motor_Base
+        +m_AddHmi() : FB_CM_Base
     }
 
     class CM_MotorDol {
@@ -72,25 +71,24 @@ classDiagram
     CM_MotorDol_AF ..|> ITF_CM_MotorDol_AF : implements
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_stConfig_AF` | `` | Configuration |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_stConfig_AF` | `` |  | Configuration |
+| `i_bReqEnable` | `BOOL` | FB_CM_Base | Request to enable the module. When not enabled then all actions and alarms are disabled. |
+| `i_bReqReset` | `BOOL` | FB_CM_Base | Request reset of all alarms. |
+| `i_bAlwManualCtrl` | `BOOL` | FB_CM_Base | Allow manual control from HMI block |
+| `i_bReqSimulation` | `BOOL` | FB_CM_Base | Request simulation, no hardware used/needed |
+| `i_itfAlarmCollector_Parent` | `` | FB_CM_Base | Interface of the parent alarm collector |
 
 
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_bStaInPosition` | `BOOL` | Motor is in position (and standing still) |
-| `q_fStaPosition` | `LREAL` | Motor position |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `q_bStaInPosition` | `BOOL` |  | Motor is in position (and standing still) |
+| `q_fStaPosition` | `LREAL` |  | Motor position |
 
 
 
@@ -112,7 +110,6 @@ classDiagram
 | `p_bStaStandstill` | `BOOL` | CM_Motor_Base | Get a BOOLEAN indicating whether the motor is in standstill or not |
 | `p_bAlwManualCtrl` | `bool` | FB_CM_Base | Get 'Allow Manual Control'  status |
 | `p_bStaEnable` | `BOOL` | FB_CM_Base | Get 'Enabled'  status |
-| `p_bStaSimulation` | `BOOL` | FB_CM_Base |  |
 | `p_eAlarmState` | `` | FB_CM_Base | Highest active alarm state |
 | `p_itfAlarmCollector` | `` | FB_CM_Base | Status of the Alarm Collector |
 | `p_sInstancePath` | `` | FB_Base |  |

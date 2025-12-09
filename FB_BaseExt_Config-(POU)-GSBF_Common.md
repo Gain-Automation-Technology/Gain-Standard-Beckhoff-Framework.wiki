@@ -24,8 +24,8 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Base/_Config/FB_BaseExt_Config.TcPOU](http
 ```mermaid
 classDiagram
     class FB_BaseExt_Config {
-        +m_Main() : FB_Base
         +p_sInstancePath : FB_Base
+        +m_Main() : FB_Base
     }
 
     class FB_Base {
@@ -39,12 +39,6 @@ classDiagram
 
     FB_BaseExt_Config ..|> ITF_BaseExt_Config : implements
 ```
-
-
-
-
-
-
 
 
 

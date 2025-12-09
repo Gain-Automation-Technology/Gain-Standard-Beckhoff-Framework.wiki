@@ -28,13 +28,13 @@ This means if when i_bIN changes from true to false, the timer stops timing but 
 ```mermaid
 classDiagram
     class FB_TON_Retentive {
-        +m_Main()
-        +p_sInstancePath : FB_Base
         +i_bIN : BOOL
         +i_bReset : BOOL
         +i_tmPT : TIME
         +q_bQ : BOOL
         +q_tmET : TIME
+        +p_sInstancePath : FB_Base
+        +m_Main()
     }
 
     class FB_Base {
@@ -43,27 +43,21 @@ classDiagram
     FB_TON_Retentive --|> FB_Base : extends
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_bIN` | `BOOL` | Start Timer |
-| `i_bReset` | `BOOL` | Reset Timer |
-| `i_tmPT` | `TIME` | Total delay Time |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_bIN` | `BOOL` |  | Start Timer |
+| `i_bReset` | `BOOL` |  | Reset Timer |
+| `i_tmPT` | `TIME` |  | Total delay Time |
 
 
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_bQ` | `BOOL` | Output |
-| `q_tmET` | `TIME` | Time count |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `q_bQ` | `BOOL` |  | Output |
+| `q_tmET` | `TIME` |  | Time count |
 
 
 

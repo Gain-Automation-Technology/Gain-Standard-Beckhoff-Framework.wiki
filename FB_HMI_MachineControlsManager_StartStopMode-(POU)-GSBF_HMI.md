@@ -16,6 +16,7 @@ Source: [GSBF_HMI/POUs/1_Management_Layer/MachineControlsManagement/FB_HMI_Machi
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
 - [Outputs](#outputs)
 - [Methods](#methods)
 
@@ -31,8 +32,8 @@ With the following base functionality:
 ```mermaid
 classDiagram
     class FB_HMI_MachineControlsManager_StartStopMode {
-        +m_HmiControl()
         +q_bReqReset : BOOL
+        +m_HmiControl()
     }
 
     class FB_HMI_Base {
@@ -41,20 +42,18 @@ classDiagram
     FB_HMI_MachineControlsManager_StartStopMode --|> FB_HMI_Base : extends
 ```
 
-
-
-
-
-
-
+## Inputs
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_itfModule` | `` | FB_HMI_Base | Interface of the linked CM, EM, unit or other function which has ITF_Hmi_ModuleBase implemented |
 
 
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_bReqReset` | `BOOL` |  |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `q_bReqReset` | `BOOL` |  |  |
 
 
 

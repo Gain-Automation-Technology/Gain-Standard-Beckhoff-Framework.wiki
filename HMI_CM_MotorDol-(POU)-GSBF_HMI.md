@@ -16,6 +16,7 @@ Source: [GSBF_HMI/POUs/4_Control_Modules/HMI_CM_MotorDol/HMI_CM_MotorDol.TcPOU](
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
 - [Methods](#methods)
 
 This function is used to send HMI requests from the HMI to CM_MotorDol (located in GBL)
@@ -34,12 +35,10 @@ classDiagram
     HMI_CM_MotorDol --|> FB_HMI_Base : extends
 ```
 
-
-
-
-
-
-
+## Inputs
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_itfModule` | `` | FB_HMI_Base | Interface of the linked CM, EM, unit or other function which has ITF_Hmi_ModuleBase implemented |
 
 
 

@@ -24,7 +24,8 @@ classDiagram
         +p_fStaValueRaw : LREAL
         +p_fValue : LREAL
         +p_itfConfig : ITF_AnalogOutput_Config
-        +m_Force() BOOL
+        +m_ForceOff() BOOL
+        +m_ForceOn() BOOL
     }
 
     %% Styling
@@ -35,16 +36,24 @@ classDiagram
 ## Methods
 
 <details>
-<summary><strong>m_Force</strong> → BOOL</summary>
+<summary><strong>m_ForceOff</strong> → BOOL</summary>
 
-Force
+Force off
+
+#### Returns
+**BOOL**
+</details>
+
+<details>
+<summary><strong>m_ForceOn</strong> → BOOL</summary>
+
+Force on
 
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bForce` | `BOOL` | INPUT | Set in force mode |
-| `i_fValue` | `LREAL` | INPUT | force value |
+| `i_fValue` | `LREAL` | INPUT |  |
 
 #### Returns
 **BOOL**

@@ -24,8 +24,8 @@ Source: [GSBF_Common/POUs/FB_ProgramBase.TcPOU](https://github.com/Gain-Automati
 ```mermaid
 classDiagram
     class FB_ProgramBase {
-        +m_Main() : FB_Base
         +p_sInstancePath : FB_Base
+        +m_Main() : FB_Base
     }
 
     class FB_Base {
@@ -33,12 +33,6 @@ classDiagram
 
     FB_ProgramBase --|> FB_Base : extends
 ```
-
-
-
-
-
-
 
 
 

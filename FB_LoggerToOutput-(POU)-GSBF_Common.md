@@ -28,13 +28,13 @@ This string can then be written to the systems output.
 ```mermaid
 classDiagram
     class FB_LoggerToOutput {
+        +p_eSeverityLevel
+        +p_sCfgSeparationChars
+        +p_sInstancePath : FB_Base
         +m_AddParam()
         +m_Finish()
         +m_InitLog()
         +m_Main()
-        +p_eSeverityLevel
-        +p_sCfgSeparationChars
-        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -48,12 +48,6 @@ classDiagram
 
     FB_LoggerToOutput ..|> ITF_FB_LogWriter : implements
 ```
-
-
-
-
-
-
 
 
 

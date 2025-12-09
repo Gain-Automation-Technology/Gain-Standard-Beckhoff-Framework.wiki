@@ -24,7 +24,6 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Servo_Base/_Config/FB_CM_S
 ```mermaid
 classDiagram
     class FB_CM_Servo_Base_Config {
-        +m_Main() : FB_Base
         +p_bEnableManualForward
         +p_bEnableManualReverse
         +p_itfAlmNotReady
@@ -36,6 +35,7 @@ classDiagram
         +p_itfAlmWriteEncoderOffset : FB_CM_Encoder_Base_Config
         +p_stCfgEventEntry : FB_CM_Base_Config
         +p_sInstancePath : FB_Base
+        +m_Main() : FB_Base
     }
 
     class FB_CM_Encoder_Base_Config {
@@ -49,12 +49,6 @@ classDiagram
 
     FB_CM_Servo_Base_Config ..|> ITF_CM_Servo_Base_Config : implements
 ```
-
-
-
-
-
-
 
 
 

@@ -24,7 +24,6 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Hardw
 ```mermaid
 classDiagram
     class FB_CM_MotorDol_Hardware {
-        +m_Main() : FB_Base
         +p_itfFbForward
         +p_itfFbReverse
         +p_itfForward
@@ -32,6 +31,7 @@ classDiagram
         +p_itfStart
         +p_itfThThermOk
         +p_sInstancePath : FB_Base
+        +m_Main() : FB_Base
     }
 
     class FB_Base {
@@ -45,12 +45,6 @@ classDiagram
 
     FB_CM_MotorDol_Hardware ..|> ITF_CM_MotorDol_Hardware : implements
 ```
-
-
-
-
-
-
 
 
 

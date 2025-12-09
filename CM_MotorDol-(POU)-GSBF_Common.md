@@ -16,8 +16,10 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/CM_Mot
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
 - [Properties](#properties)
 - [Methods](#methods)
+- [Implementation Notes](#implementation-notes)
 
 CM_MotorDol is used for controlling Direct On Line (DOL) motors.
 This control module needs as input the configuration (ST_CM_MotorDol_Config) of the motor.
@@ -29,11 +31,6 @@ This control module also gives the possibility to move the motor forwards, in re
 ```mermaid
 classDiagram
     class CM_MotorDol {
-        +m_StartFwd() : CM_Motor_Base
-        +m_StartRev() : CM_Motor_Base
-        +m_Stop() : CM_Motor_Base
-        +m_AddHmi() : FB_CM_Base
-        +m_Main() : FB_CM_Base
         +p_itfAlarms
         +p_itfConfig
         +p_itfHardware
@@ -44,10 +41,14 @@ classDiagram
         +p_bStaStandstill : CM_Motor_Base
         +p_bAlwManualCtrl : FB_CM_Base
         +p_bStaEnable : FB_CM_Base
-        +p_bStaSimulation : FB_CM_Base
         +p_eAlarmState : FB_CM_Base
         +p_itfAlarmCollector : FB_CM_Base
         +p_sInstancePath : FB_Base
+        +m_StartFwd() : CM_Motor_Base
+        +m_StartRev() : CM_Motor_Base
+        +m_Stop() : CM_Motor_Base
+        +m_AddHmi() : FB_CM_Base
+        +m_Main() : FB_CM_Base
     }
 
     class CM_Motor_Base {
@@ -62,12 +63,14 @@ classDiagram
     CM_MotorDol ..|> ITF_CM_MotorDol : implements
 ```
 
-
-
-
-
-
-
+## Inputs
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_bReqEnable` | `BOOL` | FB_CM_Base | Request to enable the module. When not enabled then all actions and alarms are disabled. |
+| `i_bReqReset` | `BOOL` | FB_CM_Base | Request reset of all alarms. |
+| `i_bAlwManualCtrl` | `BOOL` | FB_CM_Base | Allow manual control from HMI block |
+| `i_bReqSimulation` | `BOOL` | FB_CM_Base | Request simulation, no hardware used/needed |
+| `i_itfAlarmCollector_Parent` | `` | FB_CM_Base | Interface of the parent alarm collector |
 
 
 
@@ -90,7 +93,6 @@ classDiagram
 | `p_bStaStandstill` | `BOOL` | CM_Motor_Base | Get a BOOLEAN indicating whether the motor is in standstill or not |
 | `p_bAlwManualCtrl` | `bool` | FB_CM_Base | Get 'Allow Manual Control'  status |
 | `p_bStaEnable` | `BOOL` | FB_CM_Base | Get 'Enabled'  status |
-| `p_bStaSimulation` | `BOOL` | FB_CM_Base |  |
 | `p_eAlarmState` | `` | FB_CM_Base | Highest active alarm state |
 | `p_itfAlarmCollector` | `` | FB_CM_Base | Status of the Alarm Collector |
 | `p_sInstancePath` | `` | FB_Base |  |

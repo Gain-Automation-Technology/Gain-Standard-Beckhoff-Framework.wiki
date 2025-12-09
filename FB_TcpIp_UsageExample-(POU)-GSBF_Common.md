@@ -26,9 +26,9 @@ In this example an connection with a remote server is made and data can be recei
 ```mermaid
 classDiagram
     class FB_TcpIp_UsageExample {
+        +p_sInstancePath : FB_Base
         +m_TcpIp_Responder()
         +m_Main() : FB_Base
-        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -42,12 +42,6 @@ classDiagram
 
     FB_TcpIp_UsageExample ..|> ITF_TcpIp_Responder : implements
 ```
-
-
-
-
-
-
 
 
 

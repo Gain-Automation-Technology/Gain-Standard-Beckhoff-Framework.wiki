@@ -24,7 +24,6 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_ServoEL72xx/_Config/FB_CM_
 ```mermaid
 classDiagram
     class FB_CM_ServoEL72XX_Config {
-        +m_Main() : FB_Base
         +p_bEnableManualReference
         +p_bMotorHasBrake
         +p_bReqPosAfterReference
@@ -50,6 +49,7 @@ classDiagram
         +p_itfAlmWriteEncoderOffset : FB_CM_Encoder_Base_Config
         +p_stCfgEventEntry : FB_CM_Base_Config
         +p_sInstancePath : FB_Base
+        +m_Main() : FB_Base
     }
 
     class FB_CM_Servo_Base_Config {
@@ -63,12 +63,6 @@ classDiagram
 
     FB_CM_ServoEL72XX_Config ..|> ITF_CM_ServoEL72XX_Config : implements
 ```
-
-
-
-
-
-
 
 
 

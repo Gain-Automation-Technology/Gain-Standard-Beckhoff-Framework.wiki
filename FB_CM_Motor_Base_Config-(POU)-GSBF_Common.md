@@ -24,13 +24,13 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_Motor_Base/_Config/FB_CM_Mo
 ```mermaid
 classDiagram
     class FB_CM_Motor_Base_Config {
-        +m_Main() : FB_Base
         +p_bCfgEnableReverse
         +p_tmCfgOutputStartDelay
         +p_tmCfgReversingDelay
         +p_tmCfgStartDelay
         +p_stCfgEventEntry : FB_CM_Base_Config
         +p_sInstancePath : FB_Base
+        +m_Main() : FB_Base
     }
 
     class FB_CM_Base_Config {
@@ -44,12 +44,6 @@ classDiagram
 
     FB_CM_Motor_Base_Config ..|> ITF_CM_Motor_Base_Config : implements
 ```
-
-
-
-
-
-
 
 
 

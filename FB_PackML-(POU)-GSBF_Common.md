@@ -26,21 +26,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/PackML/FB_PackML.TcPOU](https://github.com
 ```mermaid
 classDiagram
     class FB_PackML {
-        +m_AddChild()
-        +m_Main()
-        +m_ReqAbort()
-        +m_ReqClear()
-        +m_ReqComplete()
-        +m_ReqHold()
-        +m_ReqMode()
-        +m_ReqReset()
-        +m_ReqStart()
-        +m_ReqStop()
-        +m_ReqSuspend()
-        +m_ReqUnhold()
-        +m_ReqUnsuspend()
-        +m_SetChildCommand()
-        +m_UpdateStatus()
+        +i_itfPackML_Parent : ITF_PackML_Parent
+        +i_stPackML_Command : ST_PackML_Command
+        +q_stStatus : ST_PackML_Status
         +p_bAlwStateChange
         +p_bCfgEnable
         +p_bStaEnabled
@@ -58,9 +46,21 @@ classDiagram
         +p_nActSubState
         +p_tmStateTime
         +p_sInstancePath : FB_Base
-        +i_itfPackML_Parent : ITF_PackML_Parent
-        +i_stPackML_Command : ST_PackML_Command
-        +q_stStatus : ST_PackML_Status
+        +m_AddChild()
+        +m_Main()
+        +m_ReqAbort()
+        +m_ReqClear()
+        +m_ReqComplete()
+        +m_ReqHold()
+        +m_ReqMode()
+        +m_ReqReset()
+        +m_ReqStart()
+        +m_ReqStop()
+        +m_ReqSuspend()
+        +m_ReqUnhold()
+        +m_ReqUnsuspend()
+        +m_SetChildCommand()
+        +m_UpdateStatus()
     }
 
     class FB_Base {
@@ -93,25 +93,19 @@ classDiagram
     FB_PackML ..|> ITF_PackML_Child : implements
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_itfPackML_Parent` | `` | Interface to the parent Omac PackML |
-| `i_stPackML_Command` | `` | Commands from a manager (Unit only) |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_itfPackML_Parent` | `` |  | Interface to the parent Omac PackML |
+| `i_stPackML_Command` | `` |  | Commands from a manager (Unit only) |
 
 
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_stStatus` | `` |  |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `q_stStatus` | `` |  |  |
 
 
 

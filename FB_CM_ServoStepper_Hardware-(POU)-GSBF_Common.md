@@ -24,10 +24,10 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_ServoStepper/_Hardware/FB_
 ```mermaid
 classDiagram
     class FB_CM_ServoStepper_Hardware {
-        +m_Main() : FB_Base
         +p_itfDtReference
         +p_nDriveDiagCode
         +p_sInstancePath : FB_Base
+        +m_Main() : FB_Base
     }
 
     class FB_Base {
@@ -41,12 +41,6 @@ classDiagram
 
     FB_CM_ServoStepper_Hardware ..|> ITF_CM_ServoStepper_Hardware : implements
 ```
-
-
-
-
-
-
 
 
 

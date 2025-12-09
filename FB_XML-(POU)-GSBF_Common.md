@@ -26,19 +26,19 @@ The Functionblock FB_XML can be used to read/write data (values of PLC-variables
 ```mermaid
 classDiagram
     class FB_XML {
-        +m_Main()
-        +m_Read()
-        +m_ReadByName()
-        +m_ResetError()
-        +m_Write()
-        +m_WriteByName()
-        +p_sInstancePath : FB_Base
         +q_bStaReading : BOOL
         +q_bStaWriting : BOOL
         +q_bStaError : BOOL
         +q_nErrorCode : UDINT
         +i_sCfgAmsNetID : T_AmsNetID
         +i_tmCfgTimeOut : TIME
+        +p_sInstancePath : FB_Base
+        +m_Main()
+        +m_Read()
+        +m_ReadByName()
+        +m_ResetError()
+        +m_Write()
+        +m_WriteByName()
     }
 
     class FB_Base {
@@ -51,19 +51,13 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_bStaReading` | `BOOL` | Busy reading XML |
-| `q_bStaWriting` | `BOOL` | Busy writing XML |
-| `q_bStaError` | `BOOL` | Error status |
-| `q_nErrorCode` | `UDINT` | TC3 XML error code |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `q_bStaReading` | `BOOL` |  | Busy reading XML |
+| `q_bStaWriting` | `BOOL` |  | Busy writing XML |
+| `q_bStaError` | `BOOL` |  | Error status |
+| `q_nErrorCode` | `UDINT` |  | TC3 XML error code |
 
 
 

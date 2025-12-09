@@ -24,11 +24,11 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_ServoEL72xx/_Hardware/FB_C
 ```mermaid
 classDiagram
     class FB_CM_ServoEL72xx_Hardware {
-        +m_Main() : FB_Base
         +p_itfDtReference
         +p_nDriveDiagCode
         +p_nSetTorque
         +p_sInstancePath : FB_Base
+        +m_Main() : FB_Base
     }
 
     class FB_Base {
@@ -42,12 +42,6 @@ classDiagram
 
     FB_CM_ServoEL72xx_Hardware ..|> ITF_CM_ServoEL72xx_Hardware : implements
 ```
-
-
-
-
-
-
 
 
 

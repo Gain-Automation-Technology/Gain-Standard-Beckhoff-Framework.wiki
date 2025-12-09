@@ -24,11 +24,11 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/DigitalInput/_Config/FB_DigitalInput_Co
 ```mermaid
 classDiagram
     class FB_DigitalInput_Config {
-        +m_Main() : FB_Base
         +p_bCfgInvert
         +p_tmOffDelay
         +p_tmOnDelay
         +p_sInstancePath : FB_Base
+        +m_Main() : FB_Base
     }
 
     class FB_BaseExt_Config {
@@ -42,12 +42,6 @@ classDiagram
 
     FB_DigitalInput_Config ..|> ITF_DigitalInput_Config : implements
 ```
-
-
-
-
-
-
 
 
 

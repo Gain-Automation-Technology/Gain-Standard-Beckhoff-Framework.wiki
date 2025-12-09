@@ -24,10 +24,10 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorVFD/_Alarms/FB_CM_Moto
 ```mermaid
 classDiagram
     class FB_CM_MotorVFD_Alarms {
-        +m_Main() : FB_Base
         +p_itfAlmDriveOverload
         +p_itfAlmThermal
         +p_sInstancePath : FB_Base
+        +m_Main() : FB_Base
     }
 
     class FB_Base {
@@ -41,12 +41,6 @@ classDiagram
 
     FB_CM_MotorVFD_Alarms ..|> ITF_CM_MotorVFD_Alarms : implements
 ```
-
-
-
-
-
-
 
 
 

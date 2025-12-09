@@ -30,6 +30,8 @@ This string can then be written to a DB, file or the systems output.
 ```mermaid
 classDiagram
     class FB_LoggerCore {
+        +p_eSeverityLevel
+        +p_sInstancePath : FB_Base
         +m_AddBoolParam()
         +m_AddIntParam()
         +m_AddLogger()
@@ -49,8 +51,6 @@ classDiagram
         +m_FinishWarn()
         +m_InitLog()
         +m_Main()
-        +p_eSeverityLevel
-        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -64,12 +64,6 @@ classDiagram
 
     FB_LoggerCore ..|> ITF_FB_Logger : implements
 ```
-
-
-
-
-
-
 
 
 

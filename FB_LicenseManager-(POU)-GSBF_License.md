@@ -25,11 +25,11 @@ Source: [GSBF_License/POUs/1_Management_Layer/LicenseManagement/FB_LicenseManage
 ```mermaid
 classDiagram
     class FB_LicenseManager {
-        +FB_init()
-        +m_Main()
+        +q_bReqomacPackml_Stop : BOOL
         +p_bValid
         +p_tmRemainingShutDownTime
-        +q_bReqomacPackml_Stop : BOOL
+        +FB_init()
+        +m_Main()
     }
 ```
 
@@ -37,16 +37,10 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_bReqomacPackml_Stop` | `BOOL` | Request to omac packml to go to the stop state |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `q_bReqomacPackml_Stop` | `BOOL` |  | Request to omac packml to go to the stop state |
 
 
 

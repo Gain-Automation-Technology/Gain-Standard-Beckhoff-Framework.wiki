@@ -24,11 +24,11 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Encoder/_Alarms/FB_CM_Enco
 ```mermaid
 classDiagram
     class FB_CM_Encoder_Alarms {
-        +m_Main() : FB_Base
         +p_itfAlmAxis : FB_CM_Encoder_Base_Alarms
         +p_itfAlmServoCommand : FB_CM_Encoder_Base_Alarms
         +p_itfAlmWriteEncoderOffset : FB_CM_Encoder_Base_Alarms
         +p_sInstancePath : FB_Base
+        +m_Main() : FB_Base
     }
 
     class FB_CM_Encoder_Base_Alarms {
@@ -42,12 +42,6 @@ classDiagram
 
     FB_CM_Encoder_Alarms ..|> ITF_CM_Encoder_Alarms : implements
 ```
-
-
-
-
-
-
 
 
 

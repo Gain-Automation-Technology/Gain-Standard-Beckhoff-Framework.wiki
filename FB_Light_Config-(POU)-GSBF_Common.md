@@ -24,11 +24,11 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/Light/_Config/FB_Light_Config.TcPOU](ht
 ```mermaid
 classDiagram
     class FB_Light_Config {
-        +m_Main() : FB_Base
         +p_itfLight
         +p_tmCfgFlashTimeOff
         +p_tmCfgFlashTimeOn
         +p_sInstancePath : FB_Base
+        +m_Main() : FB_Base
     }
 
     class FB_BaseExt_Config {
@@ -42,12 +42,6 @@ classDiagram
 
     FB_Light_Config ..|> ITF_Light_Config : implements
 ```
-
-
-
-
-
-
 
 
 

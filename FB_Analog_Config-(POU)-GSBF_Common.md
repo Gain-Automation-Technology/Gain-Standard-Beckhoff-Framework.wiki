@@ -24,13 +24,13 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/_DUTs/FB_Analog_Config.TcPOU](https://g
 ```mermaid
 classDiagram
     class FB_Analog_Config {
-        +m_Main() : FB_Base
         +p_bLimitValToMinMax
         +p_fInMax
         +p_fInMin
         +p_fOutMax
         +p_fOutMin
         +p_sInstancePath : FB_Base
+        +m_Main() : FB_Base
     }
 
     class FB_Base {
@@ -44,12 +44,6 @@ classDiagram
 
     FB_Analog_Config ..|> ITF_Analog_Config : implements
 ```
-
-
-
-
-
-
 
 
 

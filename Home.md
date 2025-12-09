@@ -16,6 +16,9 @@ This documentation is your gateway to the Gain Standard Beckhoff Framework. A co
 >
 > **🐞 Found a bug or want to request a feature?**  
 > Please use the [GitHub Issues tab](https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework/issues) to report bugs or suggest new features.
+>
+> **🤝 Want to contribute?**  
+> Check out our [How to Contribute](How-to-Contribute) guide to get started!
 
 ---
 ## 📚 Quick Reference
@@ -57,6 +60,11 @@ This documentation uses standard TwinCAT terminology:
 <a href="ReleaseNotes" style="flex:1 1 240px; text-decoration:none;">
 <div style="border:1px solid #ddd; border-radius:8px; padding:16px; text-align:center;">
   <strong>ReleaseNotes</strong>
+</div>
+</a>
+<a href="How-to-Contribute" style="flex:1 1 240px; text-decoration:none;">
+<div style="border:1px solid #ddd; border-radius:8px; padding:16px; text-align:center;">
+  <strong>🤝 How to Contribute</strong>
 </div>
 </a>
 </div>

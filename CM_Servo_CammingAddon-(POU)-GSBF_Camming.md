@@ -27,12 +27,12 @@ This CM adds the functionality to a CM_ServoX to use camming functions.
 ```mermaid
 classDiagram
     class CM_Servo_CammingAddon {
+        +q_bCamInSync : BOOL
+        +p_itfAxis
         +FB_init()
         +m_CamIn()
         +m_CamScale()
         +m_Main()
-        +p_itfAxis
-        +q_bCamInSync : BOOL
     }
 
     class FB_Base {
@@ -51,16 +51,10 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_bCamInSync` | `BOOL` | CAM IN in sync > axis is coupled and cam is queued |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `q_bCamInSync` | `BOOL` |  | CAM IN in sync > axis is coupled and cam is queued |
 
 
 

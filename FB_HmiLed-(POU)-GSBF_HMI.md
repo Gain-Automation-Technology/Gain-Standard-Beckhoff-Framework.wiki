@@ -26,10 +26,10 @@ This FB allows to enable the LED, make the LED invisible and determine the color
 ```mermaid
 classDiagram
     class FB_HmiLed {
-        +m_Main()
         +i_bEnable : BOOL
         +i_bInvisible : BOOL
         +i_eLedColor : E_Hmi_Color
+        +m_Main()
     }
 
     class FB_Base {
@@ -38,18 +38,12 @@ classDiagram
     FB_HmiLed --|> FB_Base : extends
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_bEnable` | `BOOL` | enable the state of the LED	(grayed-out) |
-| `i_bInvisible` | `BOOL` | make the led invisible on the HMI |
-| `i_eLedColor` | `` | Color to be displayed on the HMI |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_bEnable` | `BOOL` |  | enable the state of the LED	(grayed-out) |
+| `i_bInvisible` | `BOOL` |  | make the led invisible on the HMI |
+| `i_eLedColor` | `` |  | Color to be displayed on the HMI |
 
 
 

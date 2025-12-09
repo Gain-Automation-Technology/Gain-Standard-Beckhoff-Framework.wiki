@@ -26,15 +26,15 @@ Source: [GSBF_Common/POUs/1_Management_Layer/AlarmManagement/ProgramError/FB_Pro
 ```mermaid
 classDiagram
     class FB_ProgramError {
-        +m_CmdReset()
-        +m_CmdSet()
-        +m_Main()
-        +p_bStaError
-        +p_stLastErrorData
-        +p_sInstancePath : FB_Base
         +i_bReqReset : BOOL
         +q_bStaError : BOOL
         +q_bStaArrayFull : BOOL
+        +p_bStaError
+        +p_stLastErrorData
+        +p_sInstancePath : FB_Base
+        +m_CmdReset()
+        +m_CmdSet()
+        +m_Main()
     }
 
     class FB_Base {
@@ -49,25 +49,19 @@ classDiagram
     FB_ProgramError ..|> ITF_ProgramError : implements
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_bReqReset` | `BOOL` | Reset all program errors on rising edge |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_bReqReset` | `BOOL` |  | Reset all program errors on rising edge |
 
 
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_bStaError` | `BOOL` | One or more program errors are active |
-| `q_bStaArrayFull` | `BOOL` | Maximum number of program errors has been exceeded, no more errors are logged |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `q_bStaError` | `BOOL` |  | One or more program errors are active |
+| `q_bStaArrayFull` | `BOOL` |  | Maximum number of program errors has been exceeded, no more errors are logged |
 
 
 

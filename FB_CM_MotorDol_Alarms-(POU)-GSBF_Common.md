@@ -24,11 +24,11 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Alarm
 ```mermaid
 classDiagram
     class FB_CM_MotorDol_Alarms {
-        +m_Main() : FB_Base
         +p_itfAlmFeedbackFwd
         +p_itfAlmFeedbackRev
         +p_itfAlmThermal
         +p_sInstancePath : FB_Base
+        +m_Main() : FB_Base
     }
 
     class FB_Base {
@@ -42,12 +42,6 @@ classDiagram
 
     FB_CM_MotorDol_Alarms ..|> ITF_CM_MotorDol_Alarms : implements
 ```
-
-
-
-
-
-
 
 
 

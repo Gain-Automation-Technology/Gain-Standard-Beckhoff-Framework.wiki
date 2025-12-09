@@ -27,12 +27,12 @@ Collects all alarm handlers into a list, Collects all alarm action states of con
 ```mermaid
 classDiagram
     class FB_AlarmCollector {
-        +m_AddAlarmCollector()
-        +m_AddAlarmHandler()
-        +m_CmdClear()
-        +m_GetActiveAlarms()
-        +m_GetCfgEventEntries()
-        +m_Main()
+        +i_bReqEnable : BOOL
+        +i_bReqReset : BOOL
+        +i_itfAlarmCollector_Parent : ITF_AlarmCollector
+        +q_bReqReset : BOOL
+        +q_bOsrReset : BOOL
+        +q_bOsfReset : BOOL
         +p_bStaDisabled
         +p_bStaRaised
         +p_eAlarmState
@@ -40,12 +40,12 @@ classDiagram
         +p_raitfAlarmHandlers
         +p_stCfgEventEntry
         +p_sInstancePath : FB_Base
-        +i_bReqEnable : BOOL
-        +i_bReqReset : BOOL
-        +i_itfAlarmCollector_Parent : ITF_AlarmCollector
-        +q_bReqReset : BOOL
-        +q_bOsrReset : BOOL
-        +q_bOsfReset : BOOL
+        +m_AddAlarmCollector()
+        +m_AddAlarmHandler()
+        +m_CmdClear()
+        +m_GetActiveAlarms()
+        +m_GetCfgEventEntries()
+        +m_Main()
     }
 
     class FB_BaseExt {
@@ -60,28 +60,22 @@ classDiagram
     FB_AlarmCollector ..|> ITF_AlarmCollector : implements
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_bReqEnable` | `BOOL` | Enable (1 = enabled) |
-| `i_bReqReset` | `BOOL` | Reset message (1 = reset) |
-| `i_itfAlarmCollector_Parent` | `` | Interface to parent alarm collector |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_bReqEnable` | `BOOL` |  | Enable (1 = enabled) |
+| `i_bReqReset` | `BOOL` |  | Reset message (1 = reset) |
+| `i_itfAlarmCollector_Parent` | `` |  | Interface to parent alarm collector |
 
 
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_bReqReset` | `BOOL` |  |
-| `q_bOsrReset` | `BOOL` |  |
-| `q_bOsfReset` | `BOOL` |  |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `q_bReqReset` | `BOOL` |  |  |
+| `q_bOsrReset` | `BOOL` |  |  |
+| `q_bOsfReset` | `BOOL` |  |  |
 
 
 

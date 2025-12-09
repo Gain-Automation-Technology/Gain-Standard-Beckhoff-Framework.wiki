@@ -24,7 +24,6 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/AnalogInput/_Config/FB_AnalogInput_Conf
 ```mermaid
 classDiagram
     class FB_AnalogInput_Config {
-        +m_Main() : FB_Base
         +p_tmFilterTime
         +p_bLimitValToMinMax : FB_Analog_Config
         +p_fInMax : FB_Analog_Config
@@ -32,6 +31,7 @@ classDiagram
         +p_fOutMax : FB_Analog_Config
         +p_fOutMin : FB_Analog_Config
         +p_sInstancePath : FB_Base
+        +m_Main() : FB_Base
     }
 
     class FB_Analog_Config {
@@ -45,12 +45,6 @@ classDiagram
 
     FB_AnalogInput_Config ..|> ITF_AnalogInput_Config : implements
 ```
-
-
-
-
-
-
 
 
 

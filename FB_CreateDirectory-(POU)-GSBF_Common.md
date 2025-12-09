@@ -24,9 +24,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/FileHandling/FB_CreateDirectory/FB_CreateD
 ```mermaid
 classDiagram
     class FB_CreateDirectory {
+        +p_sInstancePath : FB_Base
         +m_CreateDirectory()
         +m_Main() : FB_Base
-        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -34,12 +34,6 @@ classDiagram
 
     FB_CreateDirectory --|> FB_Base : extends
 ```
-
-
-
-
-
-
 
 
 

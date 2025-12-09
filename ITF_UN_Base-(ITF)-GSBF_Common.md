@@ -21,8 +21,9 @@ classDiagram
     class ITF_UN_Base {
         <<interface>>
         +p_bStaEnable : BOOL
-        +p_bStaSimulation : BOOL
+        +p_bStaSimulation_On : BOOL
         +p_itfAlarmCollector : ITF_AlarmCollector
+        +p_rstStaPackML : REFERENCE TO ST_PackML_Status
     }
 
     %% Styling
@@ -44,10 +45,10 @@ PROPERTY p_bStaEnable : BOOL
 </details>
 
 <details>
-<summary><strong>p_bStaSimulation</strong> : BOOL</summary>
+<summary><strong>p_bStaSimulation_On</strong> : BOOL</summary>
 
 ```st
-PROPERTY p_bStaSimulation : BOOL
+PROPERTY p_bStaSimulation_On : BOOL
 ```
 
 **Access:** Read
@@ -61,6 +62,17 @@ Property to get Alarm Collector status
 
 ```st
 PROPERTY p_itfAlarmCollector
+```
+
+**Access:** Read
+
+</details>
+
+<details>
+<summary><strong>p_rstStaPackML</strong></summary>
+
+```st
+PROPERTY p_rstStaPackML
 ```
 
 **Access:** Read

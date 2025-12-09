@@ -29,10 +29,6 @@ Locally, simulation value can be set to overwrite the hardware value
 ```mermaid
 classDiagram
     class FB_AnalogInput {
-        +m_Filter()
-        +m_Force()
-        +m_Main()
-        +m_Simulation()
         +p_bStaError
         +p_bStaOverrange
         +p_bStaUnderrange
@@ -40,6 +36,9 @@ classDiagram
         +p_fStaValueRaw
         +p_itfConfig
         +p_sInstancePath : FB_Base
+        +m_Filter()
+        +m_Main()
+        +m_Simulation()
     }
 
     class FB_BaseExt {
@@ -53,12 +52,6 @@ classDiagram
 
     FB_AnalogInput ..|> ITF_AnalogInput : implements
 ```
-
-
-
-
-
-
 
 
 
@@ -92,18 +85,6 @@ Filter the scaled value by as filtertime
 | `i_fValue` | `LREAL` | INPUT | Scaled value |
 #### Returns
 **LREAL // Filtered value used at q_fStaValue and p_fStaValue**
-</details>
-<details>
-<summary><strong>m_Force</strong></summary>
-
-Method to turn the forcing on and set force value with i_bValue, overrules simulation mode.
-Returns TRUE if forcing is turned ON.
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_bForce` | `BOOL` | INPUT | Set in force mode |
-| `i_fValue` | `LREAL` | INPUT | force value |
 </details>
 <details>
 <summary><strong>m_Main</strong></summary>

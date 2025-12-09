@@ -24,6 +24,12 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_Motor_Base/_Statistics/FB_C
 ```mermaid
 classDiagram
     class FB_CM_Motor_Base_Statistics {
+        +p_nCntStartFwd
+        +p_nCntStartRev
+        +p_tmRunTimeFwd
+        +p_tmRunTimeRev
+        +p_nCntFaults : FB_CM_Base_Statistics
+        +p_sInstancePath : FB_Base
         +m_AddRunTimeFwd()
         +m_AddRunTimeRev()
         +m_IncStartFwd()
@@ -31,12 +37,6 @@ classDiagram
         +m_Reset()
         +m_IncCntFaults() : FB_CM_Base_Statistics
         +m_Main() : FB_Base
-        +p_nCntStartFwd
-        +p_nCntStartRev
-        +p_tmRunTimeFwd
-        +p_tmRunTimeRev
-        +p_nCntFaults : FB_CM_Base_Statistics
-        +p_sInstancePath : FB_Base
     }
 
     class FB_CM_Base_Statistics {
@@ -50,12 +50,6 @@ classDiagram
 
     FB_CM_Motor_Base_Statistics ..|> ITF_CM_Motor_Base_Statistics : implements
 ```
-
-
-
-
-
-
 
 
 

@@ -24,12 +24,12 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Valve/CM_Valve_Base/_Config/FB_CM_Va
 ```mermaid
 classDiagram
     class FB_CM_Valve_Base_Config {
-        +m_Main() : FB_Base
         +p_bCfgBiStable
         +p_bCfgStateOnError
         +p_tmCfgBiStableDelay
         +p_stCfgEventEntry : FB_CM_Base_Config
         +p_sInstancePath : FB_Base
+        +m_Main() : FB_Base
     }
 
     class FB_CM_Base_Config {
@@ -43,12 +43,6 @@ classDiagram
 
     FB_CM_Valve_Base_Config ..|> ITF_CM_Valve_Base_Config : implements
 ```
-
-
-
-
-
-
 
 
 

@@ -24,11 +24,11 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Valve/CM_Valve/_Alarms/FB_CM_Valve_A
 ```mermaid
 classDiagram
     class FB_CM_Valve_Alarms {
-        +m_Main() : FB_Base
         +p_itfAlmFeedbackBothOn
         +p_itfAlmFeedbackOff
         +p_itfAlmFeedbackOn
         +p_sInstancePath : FB_Base
+        +m_Main() : FB_Base
     }
 
     class FB_Base {
@@ -42,12 +42,6 @@ classDiagram
 
     FB_CM_Valve_Alarms ..|> ITF_CM_Valve_Alarms : implements
 ```
-
-
-
-
-
-
 
 
 

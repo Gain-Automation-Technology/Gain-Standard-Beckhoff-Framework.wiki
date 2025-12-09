@@ -28,10 +28,6 @@ This string can then be written to the systems output.
 ```mermaid
 classDiagram
     class FB_LoggerToTcEvent {
-        +m_AddParam()
-        +m_Finish()
-        +m_InitLog()
-        +m_Main()
         +p_eSeverityLevel
         +p_sCfgSeparationChars
         +p_stDebugEventEntry
@@ -41,6 +37,10 @@ classDiagram
         +p_stTraceEventEntry
         +p_stWarningEventEntry
         +p_sInstancePath : FB_Base
+        +m_AddParam()
+        +m_Finish()
+        +m_InitLog()
+        +m_Main()
     }
 
     class FB_Base {
@@ -54,12 +54,6 @@ classDiagram
 
     FB_LoggerToTcEvent ..|> ITF_FB_LogWriter : implements
 ```
-
-
-
-
-
-
 
 
 

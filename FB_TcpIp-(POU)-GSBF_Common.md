@@ -29,12 +29,6 @@ FB_TcpIp also gives the possibility to receive or send data from/to a remote cli
 ```mermaid
 classDiagram
     class FB_TcpIp {
-        +m_AcknowledgeNewDataInBuffer()
-        +m_Main()
-        +m_Send()
-        +m_SendAcknowledgeReceived()
-        +m_SendReset()
-        +p_sInstancePath : FB_Base
         +i_sSrvNetId : T_AmsNetID
         +i_sRemoteHost : T_IPv4Addr
         +i_nRemotePort : UDINT
@@ -46,6 +40,12 @@ classDiagram
         +q_nSocketHandle : t_HSOCKET
         +q_bNewDataInBuffer : BOOL
         +iq_sReceiveBuffer : STRING(255)
+        +p_sInstancePath : FB_Base
+        +m_AcknowledgeNewDataInBuffer()
+        +m_Main()
+        +m_Send()
+        +m_SendAcknowledgeReceived()
+        +m_SendReset()
     }
 
     class FB_Base {
@@ -54,40 +54,34 @@ classDiagram
     FB_TcpIp --|> FB_Base : extends
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_sSrvNetId` | `` | AMS ID of TwinCAT TCP IP server. Leave blank when this is the localhost. |
-| `i_sRemoteHost` | `` | IP address of remote server |
-| `i_nRemotePort` | `UDINT` | Remote server port |
-| `i_bEnable` | `BOOL` | TRUE => Enable/connect, FALSE => Disable/disconnect |
-| `i_tmReconnect` | `TIME` | Try to reconnect after this time |
-| `i_tmReceiveTimeout` | `TIME` | Receive time-out. When a receive time-out occurs, the connection will be disconnected. After twice this time reconnecting is attempted at intervals of twice or three times this time. |
-| `i_tmSendTimeout` | `TIME` | Send time-out. |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_sSrvNetId` | `` |  | AMS ID of TwinCAT TCP IP server. Leave blank when this is the localhost. |
+| `i_sRemoteHost` | `` |  | IP address of remote server |
+| `i_nRemotePort` | `UDINT` |  | Remote server port |
+| `i_bEnable` | `BOOL` |  | TRUE => Enable/connect, FALSE => Disable/disconnect |
+| `i_tmReconnect` | `TIME` |  | Try to reconnect after this time |
+| `i_tmReceiveTimeout` | `TIME` |  | Receive time-out. When a receive time-out occurs, the connection will be disconnected. After twice this time reconnecting is attempted at intervals of twice or three times this time. |
+| `i_tmSendTimeout` | `TIME` |  | Send time-out. |
 
 
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_eState` | `` | TCP/IP connection state |
-| `q_nSocketHandle` | `` | Socket handle of established connection |
-| `q_bNewDataInBuffer` | `BOOL` | flag indicating new data is added to the buffer. Use the method 'm_AcknowledgeNewDataInBuffer' to reset this flag. |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `q_eState` | `` |  | TCP/IP connection state |
+| `q_nSocketHandle` | `` |  | Socket handle of established connection |
+| `q_bNewDataInBuffer` | `BOOL` |  | flag indicating new data is added to the buffer. Use the method 'm_AcknowledgeNewDataInBuffer' to reset this flag. |
 
 
 
 
 ## InOuts
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `iq_sReceiveBuffer` | `STRING(255)` | Buffer to which received data is added. Their is no overflow protection, make sure the received message will still fit in the buffer's available space. |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `iq_sReceiveBuffer` | `STRING(255)` |  | Buffer to which received data is added. Their is no overflow protection, make sure the received message will still fit in the buffer's available space. |
 
 ## Properties
 | Name | Type | DataType | Description |

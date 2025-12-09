@@ -28,13 +28,9 @@ As output the FB gives a BOOL for when a sequencer is entering a step, exiting a
 ```mermaid
 classDiagram
     class FB_SeqControl {
-        +m_getResult()
-        +m_Main()
-        +m_ReqStep()
-        +m_SubSeq()
-        +m_SubSeqOnError()
-        +m_SubSeqOnReady()
-        +m_Update()
+        +i_bReqStart : BOOL
+        +i_rnActSeqStep : REFERENCE TO INT
+        +i_sActSeqStep : STRING
         +p_bStaEntry
         +p_bStaError
         +p_bStaIdle
@@ -44,9 +40,13 @@ classDiagram
         +p_sActStep
         +p_tmStepTime
         +p_sInstancePath : FB_Base
-        +i_bReqStart : BOOL
-        +i_rnActSeqStep : REFERENCE TO INT
-        +i_sActSeqStep : STRING
+        +m_getResult()
+        +m_Main()
+        +m_ReqStep()
+        +m_SubSeq()
+        +m_SubSeqOnError()
+        +m_SubSeqOnReady()
+        +m_Update()
     }
 
     class FB_Base {
@@ -61,18 +61,12 @@ classDiagram
     FB_SeqControl ..|> ITF_FB_SeqControl : implements
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_bReqStart` | `BOOL` | Request go to start step at rising edge |
-| `i_rnActSeqStep` | `REFERENCE TO INT` |  |
-| `i_sActSeqStep` | `STRING` | String value of requested step, only used for stephistory. Use {attribute 'to_string'} by ENUM of sequencesteps |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_bReqStart` | `BOOL` |  | Request go to start step at rising edge |
+| `i_rnActSeqStep` | `REFERENCE TO INT` |  |  |
+| `i_sActSeqStep` | `STRING` |  | String value of requested step, only used for stephistory. Use {attribute 'to_string'} by ENUM of sequencesteps |
 
 
 

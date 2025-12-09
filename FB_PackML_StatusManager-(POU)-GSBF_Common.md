@@ -25,12 +25,12 @@ Source: [GSBF_Common/POUs/1_Management_Layer/PackMLManagement/PackMLStatusManage
 ```mermaid
 classDiagram
     class FB_PackML_StatusManager {
-        +m_AddChild()
-        +m_Main()
+        +q_astPackML_status : ARRAY[1..Param_packML.c_nMaxNrOfChildren] OF ST_PackML_Status
         +p_bStaEnabled
         +p_itfStatusManager
         +p_sInstancePath : FB_Base
-        +q_astPackML_status : ARRAY[1..Param_packML.c_nMaxNrOfChildren] OF ST_PackML_Status
+        +m_AddChild()
+        +m_Main()
     }
 
     class FB_Base {
@@ -49,16 +49,10 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_astPackML_status` | `` | Array with PackML statusses per FB_PackML |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `q_astPackML_status` | `` |  | Array with PackML statusses per FB_PackML |
 
 
 

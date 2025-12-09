@@ -27,12 +27,13 @@ It also gives the possibility to locally force the analog output.
 ```mermaid
 classDiagram
     class FB_AnalogOutput {
-        +m_Force()
-        +m_Main()
         +p_fStaValueRaw
         +p_fValue
         +p_itfConfig
         +p_sInstancePath : FB_Base
+        +m_ForceOff()
+        +m_ForceOn()
+        +m_Main()
     }
 
     class FB_BaseExt {
@@ -56,12 +57,6 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Properties
 | Name | Type | DataType | Description |
 | ---- | ---- | ---------- | ----------- |
@@ -72,16 +67,21 @@ classDiagram
 
 ## Methods
 <details>
-<summary><strong>m_Force</strong></summary>
+<summary><strong>m_ForceOff</strong></summary>
 
-Method to turn the forcing on and set force value with i_bValue, overrules simulation mode.
-Returns TRUE if forcing is turned ON.
+Turn force value off and reset the force value.
+Returns TRUE if forcing is not turned off.
+</details>
+<details>
+<summary><strong>m_ForceOn</strong></summary>
+
+Turn force value on and set the value with i_fValue.
+Returns TRUE if forcing is turned on.
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bForce` | `BOOL` | INPUT | Set in force mode |
-| `i_fValue` | `LREAL` | INPUT | force value |
+| `i_fValue` | `LREAL` | INPUT |  |
 </details>
 <details>
 <summary><strong>m_Main</strong></summary>

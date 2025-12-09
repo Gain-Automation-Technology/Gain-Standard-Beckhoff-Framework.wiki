@@ -24,7 +24,6 @@ Source: [GSBF_Common/POUs/1_Management_Layer/MachineControlsManagement/_Config/F
 ```mermaid
 classDiagram
     class FB_MachineControlsManager_Config {
-        +m_Main() : FB_Base
         +p_aItfDiBtnStart
         +p_aItfDiBtnStop
         +p_itfDoStartButtonLight
@@ -32,6 +31,7 @@ classDiagram
         +p_itfStackLight
         +p_tmStartButtonLight_FlashTime
         +p_sInstancePath : FB_Base
+        +m_Main() : FB_Base
     }
 
     class FB_BaseExt_Config {
@@ -45,12 +45,6 @@ classDiagram
 
     FB_MachineControlsManager_Config ..|> ITF_MachineControlsManager_Config : implements
 ```
-
-
-
-
-
-
 
 
 

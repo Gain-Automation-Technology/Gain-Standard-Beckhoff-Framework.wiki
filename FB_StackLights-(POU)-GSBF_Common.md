@@ -32,9 +32,6 @@ Available stacklight colors are:
 ```mermaid
 classDiagram
     class FB_StackLights {
-        +m_Main()
-        +p_itfConfig
-        +p_sInstancePath : FB_Base
         +i_bCmdHornOn_Continuous : BOOL
         +i_bCmdHornOn_Flashing : BOOL
         +i_bCmdRedLightOn_Continuous : BOOL
@@ -47,6 +44,9 @@ classDiagram
         +i_bCmdBlueLightOn_Flashing : BOOL
         +i_bCmdGreenLightOn_Flashing : BOOL
         +i_bCmdWhiteLightOn_Flashing : BOOL
+        +p_itfConfig
+        +p_sInstancePath : FB_Base
+        +m_Main()
     }
 
     class FB_BaseExt {
@@ -61,27 +61,21 @@ classDiagram
     FB_StackLights ..|> ITF_StackLights : implements
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_bCmdHornOn_Continuous` | `BOOL` |  |
-| `i_bCmdHornOn_Flashing` | `BOOL` |  |
-| `i_bCmdRedLightOn_Continuous` | `BOOL` |  |
-| `i_bCmdOrangeLightOn_Continuous` | `BOOL` |  |
-| `i_bCmdBlueLightOn_Continuous` | `BOOL` |  |
-| `i_bCmdGreenLightOn_Continuous` | `BOOL` |  |
-| `i_bCmdWhiteLightOn_Continuous` | `BOOL` |  |
-| `i_bCmdRedLightOn_Flashing` | `BOOL` |  |
-| `i_bCmdOrangeLightOn_Flashing` | `BOOL` |  |
-| `i_bCmdBlueLightOn_Flashing` | `BOOL` |  |
-| `i_bCmdGreenLightOn_Flashing` | `BOOL` |  |
-| `i_bCmdWhiteLightOn_Flashing` | `BOOL` |  |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_bCmdHornOn_Continuous` | `BOOL` |  |  |
+| `i_bCmdHornOn_Flashing` | `BOOL` |  |  |
+| `i_bCmdRedLightOn_Continuous` | `BOOL` |  |  |
+| `i_bCmdOrangeLightOn_Continuous` | `BOOL` |  |  |
+| `i_bCmdBlueLightOn_Continuous` | `BOOL` |  |  |
+| `i_bCmdGreenLightOn_Continuous` | `BOOL` |  |  |
+| `i_bCmdWhiteLightOn_Continuous` | `BOOL` |  |  |
+| `i_bCmdRedLightOn_Flashing` | `BOOL` |  |  |
+| `i_bCmdOrangeLightOn_Flashing` | `BOOL` |  |  |
+| `i_bCmdBlueLightOn_Flashing` | `BOOL` |  |  |
+| `i_bCmdGreenLightOn_Flashing` | `BOOL` |  |  |
+| `i_bCmdWhiteLightOn_Flashing` | `BOOL` |  |  |
 
 
 

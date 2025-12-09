@@ -24,9 +24,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/DigitalOutput/_Config/FB_DigitalOutput_
 ```mermaid
 classDiagram
     class FB_DigitalOutput_Config {
-        +m_Main() : FB_Base
         +p_bCfgInvert
         +p_sInstancePath : FB_Base
+        +m_Main() : FB_Base
     }
 
     class FB_Base {
@@ -40,12 +40,6 @@ classDiagram
 
     FB_DigitalOutput_Config ..|> ITF_DigitalOutput_Config : implements
 ```
-
-
-
-
-
-
 
 
 

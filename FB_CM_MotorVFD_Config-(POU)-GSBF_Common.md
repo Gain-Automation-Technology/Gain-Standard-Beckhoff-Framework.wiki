@@ -24,7 +24,6 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorVFD/_Config/FB_CM_Moto
 ```mermaid
 classDiagram
     class FB_CM_MotorVFD_Config {
-        +m_Main() : FB_Base
         +p_bCfgEnableActSpeedFeedBack
         +p_itfActCurrent
         +p_itfActSpeed
@@ -43,6 +42,7 @@ classDiagram
         +p_tmCfgStartDelay : FB_CM_Motor_Base_Config
         +p_stCfgEventEntry : FB_CM_Base_Config
         +p_sInstancePath : FB_Base
+        +m_Main() : FB_Base
     }
 
     class FB_CM_Motor_Base_Config {
@@ -56,12 +56,6 @@ classDiagram
 
     FB_CM_MotorVFD_Config ..|> ITF_CM_MotorVFD_Config : implements
 ```
-
-
-
-
-
-
 
 
 
