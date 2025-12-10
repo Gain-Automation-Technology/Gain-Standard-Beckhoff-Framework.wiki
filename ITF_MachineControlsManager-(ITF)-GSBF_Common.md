@@ -12,7 +12,6 @@ Source: [GSBF_Common/POUs/1_Management_Layer/MachineControlsManagement/_DUTs/ITF
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Methods](#methods)
 - [Properties](#properties)
 
 ## Class Diagram
@@ -27,31 +26,12 @@ classDiagram
         +p_eActState : E_PackML_State
         +p_eReqMode : E_PackML_Mode
         +p_itfConfig : ITF_MachineControlsManager_Config
-        +m_AddHmi() BOOL
     }
 
     %% Styling
     classDef interfaceClass fill:#e1bee7,stroke:#8e24aa,stroke-width:2px,stroke-dasharray: 5 5
     class ITF_MachineControlsManager interfaceClass
 ```
-
-## Methods
-
-<details>
-<summary><strong>m_AddHmi</strong> → BOOL</summary>
-
-Method to add HMI
-Hmi interface
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_itfHmi` | [ITF_Hmi_Base](ITF_Hmi_Base-%28ITF%29-GSBF_Common) | INPUT | Hmi interface |
-
-#### Returns
-**BOOL**
-</details>
 
 ## Properties
 

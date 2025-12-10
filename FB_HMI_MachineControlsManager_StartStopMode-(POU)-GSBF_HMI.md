@@ -16,6 +16,7 @@ Source: [GSBF_HMI/POUs/1_Management_Layer/MachineControlsManagement/FB_HMI_Machi
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
 - [Outputs](#outputs)
 - [Methods](#methods)
 
@@ -31,16 +32,21 @@ With the following base functionality:
 ```mermaid
 classDiagram
     class FB_HMI_MachineControlsManager_StartStopMode {
+        +i_itfMachineControl : ITF_MachineControlsManager
         +q_bReqReset : BOOL
-        +m_HmiControl()
+        +m_Main()
     }
 
-    class FB_HMI_Base {
+    class FB_Base {
     }
 
-    FB_HMI_MachineControlsManager_StartStopMode --|> FB_HMI_Base : extends
+    FB_HMI_MachineControlsManager_StartStopMode --|> FB_Base : extends
 ```
 
+## Inputs
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_itfMachineControl` | `ITF_MachineControlsManager` |  | Upgraded Interface |
 
 
 
@@ -57,12 +63,7 @@ classDiagram
 
 ## Methods
 <details>
-<summary><strong>m_HmiControl</strong></summary>
+<summary><strong>m_Main</strong></summary>
 
-Process inputs from HMI (e.g., buttons). If applicable, apply limitations and conversion to local variables.
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_bAlwControl` | `BOOL` | INPUT |  |
+Auto-generated description for Main.
 </details>

@@ -16,23 +16,26 @@ Source: [GSBF_HMI/POUs/4_Control_Modules/HMI_CM_Valve/HMI_CM_Valve.TcPOU](https:
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Methods](#methods)
+- [Inputs](#inputs)
 
 
 ## Class Diagram
 ```mermaid
 classDiagram
     class HMI_CM_Valve {
-        +m_HmiControl()
-        +m_HmiUpdateStates()
+        +i_itfCM_Valve : ITF_CM_Valve
     }
 
-    class FB_HMI_Base {
+    class FB_BaseExt {
     }
 
-    HMI_CM_Valve --|> FB_HMI_Base : extends
+    HMI_CM_Valve --|> FB_BaseExt : extends
 ```
 
+## Inputs
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_itfCM_Valve` | `ITF_CM_Valve` |  | Upgraded Interface from Control module |
 
 
 
@@ -43,19 +46,3 @@ classDiagram
 
 
 
-## Methods
-<details>
-<summary><strong>m_HmiControl</strong></summary>
-
-Auto-generated description for HmiControl.
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_bAlwControl` | `BOOL` | INPUT |  |
-</details>
-<details>
-<summary><strong>m_HmiUpdateStates</strong></summary>
-
-Auto-generated description for HmiUpdateStates.
-</details>

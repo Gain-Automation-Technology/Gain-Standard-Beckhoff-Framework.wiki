@@ -16,7 +16,7 @@ Source: [GSBF_HMI/POUs/4_Control_Modules/HMI_CM_MotorDol/HMI_CM_MotorDol.TcPOU](
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Methods](#methods)
+- [Inputs](#inputs)
 
 This function is used to send HMI requests from the HMI to CM_MotorDol (located in GBL)
 
@@ -24,16 +24,19 @@ This function is used to send HMI requests from the HMI to CM_MotorDol (located 
 ```mermaid
 classDiagram
     class HMI_CM_MotorDol {
-        +m_HmiControl()
-        +m_HmiUpdateStates()
+        +i_itfCM_MotorDol : ITF_CM_MotorDol
     }
 
-    class FB_HMI_Base {
+    class FB_BaseExt {
     }
 
-    HMI_CM_MotorDol --|> FB_HMI_Base : extends
+    HMI_CM_MotorDol --|> FB_BaseExt : extends
 ```
 
+## Inputs
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_itfCM_MotorDol` | `ITF_CM_MotorDol` |  | Upgraded Interface from Control module |
 
 
 
@@ -44,19 +47,3 @@ classDiagram
 
 
 
-## Methods
-<details>
-<summary><strong>m_HmiControl</strong></summary>
-
-Auto-generated description for HmiControl.
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_bAlwControl` | `BOOL` | INPUT |  |
-</details>
-<details>
-<summary><strong>m_HmiUpdateStates</strong></summary>
-
-Auto-generated description for HmiUpdateStates.
-</details>

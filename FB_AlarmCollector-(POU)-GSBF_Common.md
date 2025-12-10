@@ -30,6 +30,7 @@ classDiagram
         +i_bReqEnable : BOOL
         +i_bReqReset : BOOL
         +i_itfAlarmCollector_Parent : ITF_AlarmCollector
+        +i_bReqEnableHmiControls : BOOL [FB_BaseExt]
         +q_bReqReset : BOOL
         +q_bOsrReset : BOOL
         +q_bOsfReset : BOOL
@@ -39,6 +40,7 @@ classDiagram
         +p_nStaNrOfAlarmHandlers : UINT
         +p_raitfAlarmHandlers : REFERENCE TO ARRAY[1..Param_Alarms.c_nMaxHandlersPerCollector] OF ITF_AlarmHandler
         +p_stCfgEventEntry : TcEventEntry
+        +p_bEnableHmiControls : BOOL [FB_BaseExt]
         +p_sInstancePath : T_MaxString [FB_Base]
         +m_AddAlarmCollector() : BOOL
         +m_AddAlarmHandler() : BOOL
@@ -66,6 +68,7 @@ classDiagram
 | `i_bReqEnable` | `BOOL` |  | Enable (1 = enabled) |
 | `i_bReqReset` | `BOOL` |  | Reset message (1 = reset) |
 | `i_itfAlarmCollector_Parent` | `ITF_AlarmCollector` |  | Interface to parent alarm collector |
+| `i_bReqEnableHmiControls` | `BOOL` | FB_BaseExt | Allow manual control from HMI block |
 
 
 
@@ -90,6 +93,7 @@ classDiagram
 | `p_nStaNrOfAlarmHandlers` | `UINT` |  | Actual number of assigned alarm handlers to the list of alarm handlers |
 | `p_raitfAlarmHandlers` | `REFERENCE TO ARRAY[1..Param_Alarms.c_nMaxHandlersPerCollector] OF ITF_AlarmHandler` |  | Reference to list of interfaces of alarm handlers |
 | `p_stCfgEventEntry` | `TcEventEntry` |  | Optional. Event entry |
+| `p_bEnableHmiControls` | `BOOL` | FB_BaseExt |  |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods

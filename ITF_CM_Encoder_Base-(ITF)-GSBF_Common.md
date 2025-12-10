@@ -21,7 +21,6 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Encoder_Base/_DUTs/ITF_CM_
 classDiagram
     class ITF_CM_Encoder_Base {
         <<interface>>
-        +p_bAlwManualCtrl : BOOL
         +p_bStaHomed : BOOL
         +p_bStaReady : BOOL
         +p_fStaActAcc : LREAL
@@ -222,19 +221,6 @@ Auto-generated description for WritePositionBias (returns BOOL).
 </details>
 
 ## Properties
-
-<details>
-<summary><strong>p_bAlwManualCtrl</strong> : BOOL</summary>
-
-Get i_bAlwManualCtrl
-
-```st
-PROPERTY p_bAlwManualCtrl : BOOL
-```
-
-**Access:** Read
-
-</details>
 
 <details>
 <summary><strong>p_bStaHomed</strong> : BOOL</summary>

@@ -29,6 +29,7 @@ classDiagram
         +i_bCmdRaise : BOOL
         +i_sMessage : STRING(Param_Alarms.c_nMaxMessageLength)
         +i_itfAlarmCollector : ITF_AlarmCollector
+        +i_bReqEnableHmiControls : BOOL [FB_BaseExt]
         +p_bStaClearable : BOOL
         +p_bStaEnabled : BOOL
         +p_bStaRaised : BOOL
@@ -39,6 +40,7 @@ classDiagram
         +p_stIpSourceInfo : I_TcSourceInfo
         +p_tmTimeCleared : LTIME
         +p_tmTimeRaised : LTIME
+        +p_bEnableHmiControls : BOOL [FB_BaseExt]
         +p_sInstancePath : T_MaxString [FB_Base]
         +m_AddExtension() : BOOL
         +m_CmdClear()
@@ -65,6 +67,7 @@ classDiagram
 | `i_bCmdRaise` | `BOOL` |  | True: Raise message after delay time |
 | `i_sMessage` | `STRING(Param_Alarms.c_nMaxMessageLength)` |  | Aditional alarm variable/text |
 | `i_itfAlarmCollector` | `ITF_AlarmCollector` |  | Connection to alarm collector |
+| `i_bReqEnableHmiControls` | `BOOL` | FB_BaseExt | Allow manual control from HMI block |
 
 
 
@@ -87,6 +90,7 @@ classDiagram
 | `p_stIpSourceInfo` | `I_TcSourceInfo` |  | Interface to the alarm source |
 | `p_tmTimeCleared` | `LTIME` |  | Tiime when alarm is cleared |
 | `p_tmTimeRaised` | `LTIME` |  | Time when alarm is raised |
+| `p_bEnableHmiControls` | `BOOL` | FB_BaseExt |  |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods

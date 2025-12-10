@@ -23,8 +23,6 @@
 
 - [5 Auxiliary-GSBF Common / Filters (GSBF_Common)](5_Auxiliary-Filters-GSBF_Common)
 
-- [5 Auxiliary-GSBF Common / HMI (GSBF_Common)](5_Auxiliary-HMI-GSBF_Common)
-
 - [5 Auxiliary-GSBF Common / Instance Path (GSBF_Common)](5_Auxiliary-InstancePath-GSBF_Common)
 
 - [5 Auxiliary-GSBF Common / IO (GSBF_Common)](5_Auxiliary-IO-GSBF_Common)
@@ -36,8 +34,6 @@
 - [5 Auxiliary-GSBF Common / PID (GSBF_Common)](5_Auxiliary-PID-GSBF_Common)
 
 - [5 Auxiliary-GSBF Common / Sequence (GSBF_Common)](5_Auxiliary-Sequence-GSBF_Common)
-
-- [5 Auxiliary-GSBF Common / Simulation (GSBF_Common)](5_Auxiliary-Simulation-GSBF_Common)
 
 - [5 Auxiliary-GSBF Common / Stack Light (GSBF_Common)](5_Auxiliary-StackLight-GSBF_Common)
 

@@ -21,9 +21,8 @@ classDiagram
     class ITF_EM_Base {
         <<interface>>
         +p_bStaEnable : BOOL
-        +p_bStaSimulation_On : BOOL
+        +p_bStaSimulation : BOOL
         +p_itfAlarmCollector : ITF_AlarmCollector
-        +p_rstStaPackML : REFERENCE TO ST_PackML_Status
     }
 
     %% Styling
@@ -47,10 +46,10 @@ PROPERTY p_bStaEnable : BOOL
 </details>
 
 <details>
-<summary><strong>p_bStaSimulation_On</strong> : BOOL</summary>
+<summary><strong>p_bStaSimulation</strong> : BOOL</summary>
 
 ```st
-PROPERTY p_bStaSimulation_On : BOOL
+PROPERTY p_bStaSimulation : BOOL
 ```
 
 **Access:** Read
@@ -64,17 +63,6 @@ Property to get Alarm Collector status
 
 ```st
 PROPERTY p_itfAlarmCollector : ITF_AlarmCollector
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_rstStaPackML</strong> : <a href="ST_PackML_Status-%28DUT%29-GSBF_Common">REFERENCE TO ST_PackML_Status</a></summary>
-
-```st
-PROPERTY p_rstStaPackML : REFERENCE TO ST_PackML_Status
 ```
 
 **Access:** Read
