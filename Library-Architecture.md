@@ -9,7 +9,7 @@ The following diagram shows the relationships between libraries:
 ```mermaid
 graph TD
     GSBF_Camming["GSBF_Camming"]:::module
-    GSBF_Common["GSBF_Common"]:::module
+    GSBF_Common["GSBF_Common"]:::base
     GSBF_FlyingSaw["GSBF_FlyingSaw"]:::module
     GSBF_HMI["GSBF_HMI"]:::module
     GSBF_License["GSBF_License"]:::base
@@ -18,7 +18,6 @@ graph TD
     GSBF_Camming --> GSBF_Common
 
     classDef base fill:#e1f5e1,stroke:#4caf50,stroke-width:3px
-    classDef core fill:#e3f2fd,stroke:#2196f3,stroke-width:3px
     classDef module fill:#fff3e0,stroke:#ff9800,stroke-width:2px
 ```
 
