@@ -16,6 +16,7 @@ graph TD
     GSBF_HMI --> GSBF_Common
     GSBF_FlyingSaw --> GSBF_Common
     GSBF_Camming --> GSBF_Common
+    GSBF_License ~~~ GSBF_Common
 
     classDef base fill:#e1f5e1,stroke:#4caf50,stroke-width:3px
     classDef module fill:#fff3e0,stroke:#ff9800,stroke-width:2px
@@ -24,7 +25,6 @@ graph TD
 ### Legend
 
 - **Green boxes**: Base libraries (foundational components)
-- **Blue boxes**: Core libraries (main functionality)
 - **Orange boxes**: Specialized modules (specific applications)
 - **Arrows**: Dependencies (pointing from dependent to dependency)
 
