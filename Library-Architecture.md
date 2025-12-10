@@ -31,13 +31,13 @@ graph TD
 ## Library Descriptions
 
 ### [GSBF_Camming](GSBF_Camming-library)
-_No description available_
+Gain Standard Beckhoff Framework or GSBF in shorthand. Contains many generic building blocks for implementing control software for machine and process installations.
 
 **Dependencies:**
 - [GSBF_Common](GSBF_Common-library)
 
 ### [GSBF_Common](GSBF_Common-library)
-_No description available_
+Gain Standard Beckhoff Framework or GSBF in shorthand. Contains generic building blocks for implementing control software for machine and process installations.
 
 **Used By:**
 - [GSBF_HMI](GSBF_HMI-library)
@@ -45,19 +45,19 @@ _No description available_
 - [GSBF_Camming](GSBF_Camming-library)
 
 ### [GSBF_FlyingSaw](GSBF_FlyingSaw-library)
-_No description available_
+Gain Standard Beckhoff Framwork or GSBF in shorthand. Contains generic building blocks for implementing control software for machine and process installations.
 
 **Dependencies:**
 - [GSBF_Common](GSBF_Common-library)
 
 ### [GSBF_HMI](GSBF_HMI-library)
-_No description available_
+Gain Standard Beckhoff Framework or GSBF in shorthand. Contains generic building blocks for implementing control software for machine and process installations.
 
 **Dependencies:**
 - [GSBF_Common](GSBF_Common-library)
 
 ### [GSBF_License](GSBF_License-library)
-_No description available_
+Gain Standard Beckhoff Framwork or GSBF in shorthand. Contains generic building blocks for implementing control software for machine and process installations.
 
 ## External Dependencies
 

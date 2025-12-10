@@ -8,6 +8,7 @@
 
 **Version:** 1.0.7.0
 
+Gain Standard Beckhoff Framework or GSBF in shorthand. Contains generic building blocks for implementing control software for machine and process installations.
 
 ---
 
