@@ -16,7 +16,6 @@ Source: [GSBF_HMI/POUs/4_Control_Modules/HMI_CM_MotorDol_AF/HMI_CM_MotorDol_AF.T
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
 - [Methods](#methods)
 
 
@@ -24,7 +23,6 @@ Source: [GSBF_HMI/POUs/4_Control_Modules/HMI_CM_MotorDol_AF/HMI_CM_MotorDol_AF.T
 ```mermaid
 classDiagram
     class HMI_CM_MotorDol_AF {
-        +i_itfCM_MotorDol : ITF_CM_MotorDol [HMI_CM_MotorDol]
         +m_HmiControl()
         +m_HmiUpdateStates()
     }
@@ -35,10 +33,6 @@ classDiagram
     HMI_CM_MotorDol_AF --|> HMI_CM_MotorDol : extends
 ```
 
-## Inputs
-| Name | Type | Inherited From | Description |
-| ---- | ---- | -------------- | ----------- |
-| `i_itfCM_MotorDol` | `ITF_CM_MotorDol` | HMI_CM_MotorDol | Upgraded Interface from Control module |
 
 
 

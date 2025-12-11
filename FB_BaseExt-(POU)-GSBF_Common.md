@@ -16,7 +16,6 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Base/FB_BaseExt.TcPOU](https://github.com/
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -26,10 +25,8 @@ This FB is the Base for other FB's.
 ```mermaid
 classDiagram
     class FB_BaseExt {
-        +i_bReqEnableHmiControls : BOOL
-        +p_bEnableHmiControls : BOOL
         +p_sInstancePath : T_MaxString [FB_Base]
-        +m_Main()
+        +m_Main() [FB_Base]
     }
 
     class FB_Base {
@@ -44,10 +41,6 @@ classDiagram
     FB_BaseExt ..|> ITF_Base : implements
 ```
 
-## Inputs
-| Name | Type | Inherited From | Description |
-| ---- | ---- | -------------- | ----------- |
-| `i_bReqEnableHmiControls` | `BOOL` |  | Allow manual control from HMI block |
 
 
 
@@ -60,12 +53,11 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bEnableHmiControls` | `BOOL` |  |  |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>
-<summary><strong>m_Main</strong></summary>
+<summary><strong>m_Main <em>(inherited from <a href="FB_Base-%28POU%29-GSBF_Common">FB_Base</a>)</em></strong></summary>
 
 Main method of the FB
 </details>

@@ -20,8 +20,8 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Base/_DUTs/ITF_CM_Base.TcIO](https:/
 classDiagram
     class ITF_CM_Base {
         <<interface>>
+        +p_bAlwManualCtrl : bool
         +p_bStaEnable : BOOL
-        +p_bStaSimulation : BOOL
         +p_eAlarmState : E_Alarm_Severity
         +p_itfAlarmCollector : ITF_AlarmCollector
     }
@@ -34,12 +34,12 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_bStaEnable</strong> : BOOL</summary>
+<summary><strong>p_bAlwManualCtrl</strong> : bool</summary>
 
-Get 'Enabled'  status
+Get 'Allow Manual Control'  status
 
 ```st
-PROPERTY p_bStaEnable : BOOL
+PROPERTY p_bAlwManualCtrl : bool
 ```
 
 **Access:** Read
@@ -47,10 +47,12 @@ PROPERTY p_bStaEnable : BOOL
 </details>
 
 <details>
-<summary><strong>p_bStaSimulation</strong> : BOOL</summary>
+<summary><strong>p_bStaEnable</strong> : BOOL</summary>
+
+Get 'Enabled'  status
 
 ```st
-PROPERTY p_bStaSimulation : BOOL
+PROPERTY p_bStaEnable : BOOL
 ```
 
 **Access:** Read

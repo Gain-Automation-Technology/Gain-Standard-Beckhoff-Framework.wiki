@@ -6,7 +6,7 @@
 
 # GSBF_Common Library
 
-**Version:** 1.0.7.0
+**Version:** 1.0.0.0
 
 Gain Standard Beckhoff Framework or GSBF in shorthand. Contains generic building blocks for implementing control software for machine and process installations.
 
@@ -63,6 +63,7 @@ The following libraries depend on this library:
 <ul>
 <li>GVL_GSBF_Common.TcGVL</li>
 <li>GVL_Logger.TcGVL</li>
+<li>GVL_Network.TcGVL</li>
 <li>GVL_TwinCatChecks.TcGVL</li>
 </ul>
 </details></li>
@@ -182,13 +183,11 @@ The following libraries depend on this library:
 <li><details><summary>Base</summary>
 <ul>
 <li>FB_UN_Base.TcPOU</li>
-<li>FB_UN_PackML_Base.TcPOU</li>
 </ul>
 <ul>
 <li><details><summary>_DUTs</summary>
 <ul>
 <li>ITF_UN_Base.TcIO</li>
-<li>ITF_UN_PackML_Base.TcIO</li>
 </ul>
 </details></li>
 </ul>
@@ -200,13 +199,11 @@ The following libraries depend on this library:
 <li><details><summary>Base</summary>
 <ul>
 <li>FB_EM_Base.TcPOU</li>
-<li>FB_EM_PackML_Base.TcPOU</li>
 </ul>
 <ul>
 <li><details><summary>_DUTs</summary>
 <ul>
 <li>ITF_EM_Base.TcIO</li>
-<li>ITF_EM_PackML_Base.TcIO</li>
 </ul>
 </details></li>
 </ul>
@@ -790,36 +787,68 @@ The following libraries depend on this library:
 </details></li>
 <li><details><summary>Ethercat</summary>
 <ul>
-<li>FB_EthercatDiagnositics.TcPOU</li>
-<li>FB_EtherCatMasterDiag.TcPOU</li>
-</ul>
-<ul>
-<li><details><summary>_Alarms</summary>
-<ul>
-<li>FB_EtherCatMasterDiag_Alarms.TcPOU</li>
-<li>ITF_FB_EtherCatMasterDiag_Alarms.TcIO</li>
-</ul>
-</details></li>
-<li><details><summary>_Config</summary>
-<ul>
-<li>FB_EtherCatMasterDiag_Config.TcPOU</li>
-<li>ITF_FB_EtherCatMasterDiag_Config.TcIO</li>
-</ul>
-</details></li>
 <li><details><summary>_DUTs</summary>
 <ul>
-<li>E_EtherCATDiagManager.TcDUT</li>
-<li>E_EtherCATMasterDiag.TcDUT</li>
-<li>E_FB_GetDevices.TcDUT</li>
-<li>ST_DeviceInfo.TcDUT</li>
-<li>ST_EtherCATMasterInfo.TcDUT</li>
-<li>ST_EtherCATMasterSlaveInfo.TcDUT</li>
+<li>ST_ECAT_ExcludeSlaveAlarm.TcDUT</li>
+<li>ST_ECAT_PortAddr.TcDUT</li>
 </ul>
 </details></li>
-<li><details><summary>_Statistics</summary>
+<li><details><summary>EtherCat_Diagnostics</summary>
 <ul>
-<li>FB_EtherCatMasterDiag_Statistics.TcPOU</li>
-<li>ITF_FB_EtherCatMasterDiag_Statistics.TcIO</li>
+<li>FB_EtherCat_Diag.TcPOU</li>
+</ul>
+<ul>
+<li><details><summary>DUTs</summary>
+<ul>
+<li>E_ECAT_CommState.TcDUT</li>
+<li>E_ECAT_SeqResetSlaves.TcDUT</li>
+<li>ST_ECAT_MasterDevState.TcDUT</li>
+<li>ST_ECAT_SlaveState.TcDUT</li>
+<li>ST_ECAT_SlaveStateInfo.TcDUT</li>
+<li>ST_ECAT_SlaveStateInfoScanned.TcDUT</li>
+<li>ST_ECAT_TopologyData.TcDUT</li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li><details><summary>EtherCat_DisableSlaveAlarm</summary>
+<ul>
+<li>FB_EtherCat_DisableSlaveAlarm.TcPOU</li>
+</ul>
+<ul>
+<li><details><summary>DUTs</summary>
+<ul>
+<li>E_ECAT_StateChange.TcDUT</li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li><details><summary>EtherCat_FrameDiag</summary>
+<ul>
+<li>FB_EtherCat_FrameDiag.TcPOU</li>
+</ul>
+</details></li>
+<li><details><summary>EtherCat_Master</summary>
+<ul>
+<li>FB_EtherCat_Master.TcPOU</li>
+</ul>
+</details></li>
+<li><details><summary>EtherCat_MasterInfo</summary>
+<ul>
+<li>FB_EthercatMasterInfo.TcPOU</li>
+</ul>
+</details></li>
+<li><details><summary>EtherCat_NetworkStatus</summary>
+<ul>
+<li>FB_EtherCat_NetworkStatus.TcPOU</li>
+</ul>
+<ul>
+<li><details><summary>DUTs</summary>
+<ul>
+<li>FB_EtherCat_NetworkStatus_Config.TcPOU</li>
+<li>ITF_EtherCat_NetworkStatus_Config.TcIO</li>
+</ul>
+</details></li>
 </ul>
 </details></li>
 </ul>
@@ -847,6 +876,23 @@ The following libraries depend on this library:
 <li>FB_FilterShifting_MultiplePulse.TcPOU</li>
 <li>FB_FilterShifting_SinglePulse.TcPOU</li>
 <li>FB_Scale.TcPOU</li>
+</ul>
+</details></li>
+<li><details><summary>HMI</summary>
+<ul>
+<li><details><summary>HMI_Base</summary>
+<ul>
+<li>FB_HMI_Base.TcPOU</li>
+</ul>
+<ul>
+<li><details><summary>_DUTs</summary>
+<ul>
+<li>ITF_Hmi_Base.TcIO</li>
+<li>ITF_Hmi_ModuleBase.TcIO</li>
+</ul>
+</details></li>
+</ul>
+</details></li>
 </ul>
 </details></li>
 <li><details><summary>InstancePath</summary>
@@ -1043,6 +1089,11 @@ The following libraries depend on this library:
 </details></li>
 </ul>
 </details></li>
+<li><details><summary>Simulation</summary>
+<ul>
+<li>FB_Simulation.TcPOU</li>
+</ul>
+</details></li>
 <li><details><summary>StackLight</summary>
 <ul>
 <li>FB_StackLights.TcPOU</li>
@@ -1112,7 +1163,7 @@ The following libraries depend on this library:
 
 ---
 
-<details><summary><strong>🔧 POUs</strong> (146)</summary>
+<details><summary><strong>🔧 POUs</strong> (148)</summary>
 
 ### Function Blocks (FB)
 - [CM_Encoder](CM_Encoder-(POU)-GSBF_Common)
@@ -1193,17 +1244,19 @@ The following libraries depend on this library:
 - [FB_DigitalOutput](FB_DigitalOutput-(POU)-GSBF_Common)
 - [FB_DigitalOutput_Config](FB_DigitalOutput_Config-(POU)-GSBF_Common)
 - [FB_EM_Base](FB_EM_Base-(POU)-GSBF_Common)
-- [FB_EM_PackML_Base](FB_EM_PackML_Base-(POU)-GSBF_Common)
-- [FB_EthercatDiagnositics](FB_EthercatDiagnositics-(POU)-GSBF_Common)
-- [FB_EtherCatMasterDiag](FB_EtherCatMasterDiag-(POU)-GSBF_Common)
-- [FB_EtherCatMasterDiag_Alarms](FB_EtherCatMasterDiag_Alarms-(POU)-GSBF_Common)
-- [FB_EtherCatMasterDiag_Config](FB_EtherCatMasterDiag_Config-(POU)-GSBF_Common)
-- [FB_EtherCatMasterDiag_Statistics](FB_EtherCatMasterDiag_Statistics-(POU)-GSBF_Common)
+- [FB_EtherCat_Diag](FB_EtherCat_Diag-(POU)-GSBF_Common)
+- [FB_EtherCat_DisableSlaveAlarm](FB_EtherCat_DisableSlaveAlarm-(POU)-GSBF_Common)
+- [FB_EtherCat_FrameDiag](FB_EtherCat_FrameDiag-(POU)-GSBF_Common)
+- [FB_EtherCat_Master](FB_EtherCat_Master-(POU)-GSBF_Common)
+- [FB_EtherCat_NetworkStatus](FB_EtherCat_NetworkStatus-(POU)-GSBF_Common)
+- [FB_EtherCat_NetworkStatus_Config](FB_EtherCat_NetworkStatus_Config-(POU)-GSBF_Common)
+- [FB_EthercatMasterInfo](FB_EthercatMasterInfo-(POU)-GSBF_Common)
 - [FB_FilterOnOffDelay](FB_FilterOnOffDelay-(POU)-GSBF_Common)
 - [FB_FilterRunningAverage](FB_FilterRunningAverage-(POU)-GSBF_Common)
 - [FB_FilterShifting_MultiplePulse](FB_FilterShifting_MultiplePulse-(POU)-GSBF_Common)
 - [FB_FilterShifting_SinglePulse](FB_FilterShifting_SinglePulse-(POU)-GSBF_Common)
 - [FB_FlashPulse](FB_FlashPulse-(POU)-GSBF_Common)
+- [FB_HMI_Base](FB_HMI_Base-(POU)-GSBF_Common)
 - [FB_Light](FB_Light-(POU)-GSBF_Common)
 - [FB_Light_Config](FB_Light_Config-(POU)-GSBF_Common)
 - [FB_LoggerCore](FB_LoggerCore-(POU)-GSBF_Common)
@@ -1227,6 +1280,7 @@ The following libraries depend on this library:
 - [FB_SeqControl](FB_SeqControl-(POU)-GSBF_Common)
 - [FB_SeqLogger](FB_SeqLogger-(POU)-GSBF_Common)
 - [FB_SeqTimer](FB_SeqTimer-(POU)-GSBF_Common)
+- [FB_Simulation](FB_Simulation-(POU)-GSBF_Common)
 - [FB_StackLight_Config](FB_StackLight_Config-(POU)-GSBF_Common)
 - [FB_StackLights](FB_StackLights-(POU)-GSBF_Common)
 - [FB_System](FB_System-(POU)-GSBF_Common)
@@ -1235,7 +1289,6 @@ The following libraries depend on this library:
 - [FB_TOF_Retentive](FB_TOF_Retentive-(POU)-GSBF_Common)
 - [FB_TON_Retentive](FB_TON_Retentive-(POU)-GSBF_Common)
 - [FB_UN_Base](FB_UN_Base-(POU)-GSBF_Common)
-- [FB_UN_PackML_Base](FB_UN_PackML_Base-(POU)-GSBF_Common)
 - [FB_XML](FB_XML-(POU)-GSBF_Common)
 
 ### Functions (FUN)
@@ -1276,7 +1329,7 @@ _No other POUs found._
 
 ---
 
-<details><summary><strong>📊 Data Types (DUTs)</strong> (46)</summary>
+<details><summary><strong>📊 Data Types (DUTs)</strong> (50)</summary>
 
 ### Enumerations (ENUM)
 - [E_Alarm_Severity](E_Alarm_Severity-(DUT)-GSBF_Common)
@@ -1295,9 +1348,9 @@ _No other POUs found._
 - [E_CM_Servo_Seq_WritePositionBias](E_CM_Servo_Seq_WritePositionBias-(DUT)-GSBF_Common)
 - [E_CM_Valve_Base_StateOnError_Type](E_CM_Valve_Base_StateOnError_Type-(DUT)-GSBF_Common)
 - [E_CreateDirectorySeq](E_CreateDirectorySeq-(DUT)-GSBF_Common)
-- [E_EtherCATDiagManager](E_EtherCATDiagManager-(DUT)-GSBF_Common)
-- [E_EtherCATMasterDiag](E_EtherCATMasterDiag-(DUT)-GSBF_Common)
-- [E_FB_GetDevices](E_FB_GetDevices-(DUT)-GSBF_Common)
+- [E_ECAT_CommState](E_ECAT_CommState-(DUT)-GSBF_Common)
+- [E_ECAT_SeqResetSlaves](E_ECAT_SeqResetSlaves-(DUT)-GSBF_Common)
+- [E_ECAT_StateChange](E_ECAT_StateChange-(DUT)-GSBF_Common)
 - [E_FB_Logger_Seq_Logic](E_FB_Logger_Seq_Logic-(DUT)-GSBF_Common)
 - [E_LogSeverity](E_LogSeverity-(DUT)-GSBF_Common)
 - [E_LogToFile_FileInterval](E_LogToFile_FileInterval-(DUT)-GSBF_Common)
@@ -1316,9 +1369,13 @@ _No other POUs found._
 - [ST_3DPoint](ST_3DPoint-(DUT)-GSBF_Common)
 - [ST_CM_MotorDol_AF_Config](ST_CM_MotorDol_AF_Config-(DUT)-GSBF_Common)
 - [ST_ComplexValue](ST_ComplexValue-(DUT)-GSBF_Common)
-- [ST_DeviceInfo](ST_DeviceInfo-(DUT)-GSBF_Common)
-- [ST_EtherCATMasterInfo](ST_EtherCATMasterInfo-(DUT)-GSBF_Common)
-- [ST_EtherCATMasterSlaveInfo](ST_EtherCATMasterSlaveInfo-(DUT)-GSBF_Common)
+- [ST_ECAT_ExcludeSlaveAlarm](ST_ECAT_ExcludeSlaveAlarm-(DUT)-GSBF_Common)
+- [ST_ECAT_MasterDevState](ST_ECAT_MasterDevState-(DUT)-GSBF_Common)
+- [ST_ECAT_PortAddr](ST_ECAT_PortAddr-(DUT)-GSBF_Common)
+- [ST_ECAT_SlaveState](ST_ECAT_SlaveState-(DUT)-GSBF_Common)
+- [ST_ECAT_SlaveStateInfo](ST_ECAT_SlaveStateInfo-(DUT)-GSBF_Common)
+- [ST_ECAT_SlaveStateInfoScanned](ST_ECAT_SlaveStateInfoScanned-(DUT)-GSBF_Common)
+- [ST_ECAT_TopologyData](ST_ECAT_TopologyData-(DUT)-GSBF_Common)
 - [ST_FB_LoggerToRemote](ST_FB_LoggerToRemote-(DUT)-GSBF_Common)
 - [ST_PackML_Child](ST_PackML_Child-(DUT)-GSBF_Common)
 - [ST_PackML_CntrlCmdBits](ST_PackML_CntrlCmdBits-(DUT)-GSBF_Common)
@@ -1340,10 +1397,11 @@ _No other Data Types found._
 
 ---
 
-<details><summary><strong>🌐 Global Variable Lists (GVLs)</strong> (9)</summary>
+<details><summary><strong>🌐 Global Variable Lists (GVLs)</strong> (10)</summary>
 
 - [GVL_GSBF_Common](GVL_GSBF_Common-(GVL)-GSBF_Common)
 - [GVL_Logger](GVL_Logger-(GVL)-GSBF_Common)
+- [GVL_Network](GVL_Network-(GVL)-GSBF_Common)
 - [GVL_TcpIpResponder](GVL_TcpIpResponder-(GVL)-GSBF_Common)
 - [GVL_TwinCatChecks](GVL_TwinCatChecks-(GVL)-GSBF_Common)
 - [Param_Alarms](Param_Alarms-(GVL)-GSBF_Common)

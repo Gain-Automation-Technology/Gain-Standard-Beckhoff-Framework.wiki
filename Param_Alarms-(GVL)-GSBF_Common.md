@@ -32,8 +32,6 @@ classDiagram
         UINT c_nCriticalStart = 50
         UINT c_nCriticalEnd = 59
         UINT c_nMaxValueOfSeverity = c_nCriticalEnd
-        ARRAY[1..10] OF STRING[10] c_saCharBetweenEventEntryArguments = [' ',' ',' ',' ',' ',' ',' ',' ',' ',' ']
-        BOOL c_bForwardResetToChildCollectors = TRUE
     }
 
     %% Styling
@@ -63,6 +61,4 @@ classDiagram
 | `c_nCriticalStart` |`UINT`| `50` | Start number Critical alarms |E_Alarm_Severity|
 | `c_nCriticalEnd` |`UINT`| `59` | End number Critical alarms |-|
 | `c_nMaxValueOfSeverity` |`UINT`| `c_nCriticalEnd` |  |-|
-| `c_saCharBetweenEventEntryArguments` |`ARRAY[1..10] OF STRING[10]`| `[' ',' ',' ',' ',' ',' ',' ',' ',' ',' ']` | Character placed between event entry arguments |-|
-| `c_bForwardResetToChildCollectors` |`BOOL`| `TRUE` | Reset also all child collectors when i_bReqReset is set |-|
 

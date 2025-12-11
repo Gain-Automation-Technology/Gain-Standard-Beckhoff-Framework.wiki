@@ -27,7 +27,6 @@ classDiagram
         +p_fStaValue : LREAL
         +p_fStaValueRaw : LREAL
         +p_itfConfig : ITF_AnalogInput_Config
-        +m_Force() BOOL
         +m_Simulation() BOOL
     }
 
@@ -37,22 +36,6 @@ classDiagram
 ```
 
 ## Methods
-
-<details>
-<summary><strong>m_Force</strong> → BOOL</summary>
-
-Auto-generated description for Force (returns BOOL).
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_bForce` | `BOOL` | INPUT | Set in force mode |
-| `i_fValue` | `LREAL` | INPUT | force value |
-
-#### Returns
-**BOOL** - s BOOL).
-</details>
 
 <details>
 <summary><strong>m_Simulation</strong> → BOOL</summary>

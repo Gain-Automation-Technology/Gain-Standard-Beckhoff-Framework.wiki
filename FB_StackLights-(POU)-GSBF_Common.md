@@ -44,9 +44,7 @@ classDiagram
         +i_bCmdBlueLightOn_Flashing : BOOL
         +i_bCmdGreenLightOn_Flashing : BOOL
         +i_bCmdWhiteLightOn_Flashing : BOOL
-        +i_bReqEnableHmiControls : BOOL [FB_BaseExt]
         +p_itfConfig : ITF_StackLight_Config
-        +p_bEnableHmiControls : BOOL [FB_BaseExt]
         +p_sInstancePath : T_MaxString [FB_Base]
         +m_Main()
     }
@@ -78,7 +76,6 @@ classDiagram
 | `i_bCmdBlueLightOn_Flashing` | `BOOL` |  |  |
 | `i_bCmdGreenLightOn_Flashing` | `BOOL` |  |  |
 | `i_bCmdWhiteLightOn_Flashing` | `BOOL` |  |  |
-| `i_bReqEnableHmiControls` | `BOOL` | FB_BaseExt | Allow manual control from HMI block |
 
 
 
@@ -92,7 +89,6 @@ classDiagram
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_itfConfig` | `ITF_StackLight_Config` |  | Gets the interface to the configuration |
-| `p_bEnableHmiControls` | `BOOL` | FB_BaseExt |  |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods

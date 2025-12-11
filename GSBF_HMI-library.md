@@ -6,7 +6,7 @@
 
 # GSBF_HMI Library
 
-**Version:** 1.0.2.0
+**Version:** 1.0.0.0
 
 Gain Standard Beckhoff Framework or GSBF in shorthand. Contains generic building blocks for implementing control software for machine and process installations.
 

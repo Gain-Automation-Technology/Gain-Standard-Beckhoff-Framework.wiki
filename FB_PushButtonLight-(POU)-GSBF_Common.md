@@ -31,7 +31,6 @@ classDiagram
     class FB_PushButtonLight {
         +i_bReqLightOn : BOOL
         +i_bReqFlashLight : BOOL
-        +i_bReqEnableHmiControls : BOOL [FB_BaseExt]
         +q_bStaInput : BOOL
         +q_bStaInputRaw : BOOL
         +q_bStaInputOsr : BOOL
@@ -39,7 +38,6 @@ classDiagram
         +q_bStaInputRawOsr : BOOL
         +q_bStaInputRawOsf : BOOL
         +p_itfConfig : ITF_PushButtonLight_Config
-        +p_bEnableHmiControls : BOOL [FB_BaseExt]
         +p_sInstancePath : T_MaxString [FB_Base]
         +m_Main()
     }
@@ -61,7 +59,6 @@ classDiagram
 | ---- | ---- | -------------- | ----------- |
 | `i_bReqLightOn` | `BOOL` |  | Request light on |
 | `i_bReqFlashLight` | `BOOL` |  | Request to flash light |
-| `i_bReqEnableHmiControls` | `BOOL` | FB_BaseExt | Allow manual control from HMI block |
 
 
 
@@ -84,7 +81,6 @@ classDiagram
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_itfConfig` | `ITF_PushButtonLight_Config` |  | Gets the interface to the configuration |
-| `p_bEnableHmiControls` | `BOOL` | FB_BaseExt |  |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods

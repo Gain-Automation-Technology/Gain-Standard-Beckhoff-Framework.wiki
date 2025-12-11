@@ -16,7 +16,6 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/AnalogInput/FB_AnalogInput.TcPOU](https
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -30,17 +29,14 @@ Locally, simulation value can be set to overwrite the hardware value
 ```mermaid
 classDiagram
     class FB_AnalogInput {
-        +i_bReqEnableHmiControls : BOOL [FB_BaseExt]
         +p_bStaError : BOOL
         +p_bStaOverrange : BOOL
         +p_bStaUnderrange : BOOL
         +p_fStaValue : LREAL
         +p_fStaValueRaw : LREAL
         +p_itfConfig : ITF_AnalogInput_Config
-        +p_bEnableHmiControls : BOOL [FB_BaseExt]
         +p_sInstancePath : T_MaxString [FB_Base]
         +m_Filter() : LREAL // Filtered value used at q_fStaValue and p_fStaValue
-        +m_Force()
         +m_Main()
         +m_Simulation() : BOOL
     }
@@ -57,10 +53,6 @@ classDiagram
     FB_AnalogInput ..|> ITF_AnalogInput : implements
 ```
 
-## Inputs
-| Name | Type | Inherited From | Description |
-| ---- | ---- | -------------- | ----------- |
-| `i_bReqEnableHmiControls` | `BOOL` | FB_BaseExt | Allow manual control from HMI block |
 
 
 
@@ -79,7 +71,6 @@ classDiagram
 | `p_fStaValue` | `LREAL` |  | Scaled  value of analogue input in engineering units |
 | `p_fStaValueRaw` | `LREAL` |  | Raw value of analogue input |
 | `p_itfConfig` | `ITF_AnalogInput_Config` |  | Gets the interface to the configuration |
-| `p_bEnableHmiControls` | `BOOL` | FB_BaseExt |  |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
@@ -94,18 +85,6 @@ Filter the scaled value by as filtertime
 | `i_fValue` | `LREAL` | INPUT | Scaled value |
 #### Returns
 **LREAL // Filtered value used at q_fStaValue and p_fStaValue**
-</details>
-<details>
-<summary><strong>m_Force</strong></summary>
-
-Method to turn the forcing on and set force value with i_bValue, overrules simulation mode.
-Returns TRUE if forcing is turned ON.
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_bForce` | `BOOL` | INPUT | Set in force mode |
-| `i_fValue` | `LREAL` | INPUT | force value |
 </details>
 <details>
 <summary><strong>m_Main</strong></summary>

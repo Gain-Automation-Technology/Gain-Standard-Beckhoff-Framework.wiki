@@ -48,7 +48,6 @@ classDiagram
         +i_bStaDownStream_NotRunning : BOOL
         +i_bStaUpStream_NotRunning : BOOL
         +i_bStaLowOnMaterials : BOOL
-        +i_bReqEnableHmiControls : BOOL [FB_BaseExt]
         +q_stPackML_Command : ST_PackML_Command
         +p_bReqStart : BOOL
         +p_bReqStop : BOOL
@@ -56,8 +55,8 @@ classDiagram
         +p_eActState : E_PackML_State
         +p_eReqMode : E_PackML_Mode
         +p_itfConfig : ITF_MachineControlsManager_Config
-        +p_bEnableHmiControls : BOOL [FB_BaseExt]
         +p_sInstancePath : T_MaxString [FB_Base]
+        +m_AddHmi() : BOOL
         +m_Main()
     }
 
@@ -83,7 +82,6 @@ classDiagram
 | `i_bStaDownStream_NotRunning` | `BOOL` |  | Status needed to control the stack-light |
 | `i_bStaUpStream_NotRunning` | `BOOL` |  | Status needed to control the stack-light |
 | `i_bStaLowOnMaterials` | `BOOL` |  | Status needed to control the stack-light |
-| `i_bReqEnableHmiControls` | `BOOL` | FB_BaseExt | Allow manual control from HMI block |
 
 
 
@@ -106,10 +104,21 @@ classDiagram
 | `p_eActState` | `E_PackML_State` |  |  |
 | `p_eReqMode` | `E_PackML_Mode` |  |  |
 | `p_itfConfig` | `ITF_MachineControlsManager_Config` |  | Gets the interface to the configuration |
-| `p_bEnableHmiControls` | `BOOL` | FB_BaseExt |  |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
+<details>
+<summary><strong>m_AddHmi</strong> → BOOL</summary>
+
+Method to add HMI
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_itfHmi` | `ITF_Hmi_Base` | INPUT | Hmi interface |
+#### Returns
+**BOOL**
+</details>
 <details>
 <summary><strong>m_Main</strong></summary>
 

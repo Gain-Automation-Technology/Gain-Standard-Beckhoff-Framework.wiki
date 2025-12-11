@@ -12,7 +12,6 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Base/_DUTs/ITF_BaseExt.TcIO](https://githu
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Properties](#properties)
 
 ## Class Diagram
 
@@ -20,24 +19,10 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Base/_DUTs/ITF_BaseExt.TcIO](https://githu
 classDiagram
     class ITF_BaseExt {
         <<interface>>
-        +p_bEnableHmiControls : BOOL
     }
 
     %% Styling
     classDef interfaceClass fill:#e1bee7,stroke:#8e24aa,stroke-width:2px,stroke-dasharray: 5 5
     class ITF_BaseExt interfaceClass
 ```
-
-## Properties
-
-<details>
-<summary><strong>p_bEnableHmiControls</strong> : BOOL</summary>
-
-```st
-PROPERTY p_bEnableHmiControls : BOOL
-```
-
-**Access:** Read
-
-</details>
 

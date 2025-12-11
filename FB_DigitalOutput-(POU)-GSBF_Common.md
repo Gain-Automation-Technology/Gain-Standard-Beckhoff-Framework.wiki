@@ -16,7 +16,6 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/DigitalOutput/FB_DigitalOutput.TcPOU](h
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Inputs](#inputs)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -28,12 +27,11 @@ It also gives the possibility to locally force the digital output.
 ```mermaid
 classDiagram
     class FB_DigitalOutput {
-        +i_bReqEnableHmiControls : BOOL [FB_BaseExt]
         +p_bValue : BOOL
         +p_itfConfig : ITF_DigitalOutput_Config
-        +p_bEnableHmiControls : BOOL [FB_BaseExt]
         +p_sInstancePath : T_MaxString [FB_Base]
-        +m_Force()
+        +m_ForceOff()
+        +m_ForceOn()
         +m_Main()
     }
 
@@ -49,10 +47,6 @@ classDiagram
     FB_DigitalOutput ..|> ITF_DigitalOutput : implements
 ```
 
-## Inputs
-| Name | Type | Inherited From | Description |
-| ---- | ---- | -------------- | ----------- |
-| `i_bReqEnableHmiControls` | `BOOL` | FB_BaseExt | Allow manual control from HMI block |
 
 
 
@@ -67,21 +61,25 @@ classDiagram
 | ---- | ---- | ---------- | ----------- |
 | `p_bValue` | `BOOL` |  | Requested value for output (can be inverted) |
 | `p_itfConfig` | `ITF_DigitalOutput_Config` |  | Gets the interface to the configuration |
-| `p_bEnableHmiControls` | `BOOL` | FB_BaseExt |  |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>
-<summary><strong>m_Force</strong></summary>
+<summary><strong>m_ForceOff</strong></summary>
 
-Method to turn the forcing on and set force value with i_bValue, overrules simulation mode.
-Returns TRUE if forcing is turned ON.
+Turn force value off and reset the force value.
+Returns TRUE if forcing is not turned off.
+</details>
+<details>
+<summary><strong>m_ForceOn</strong></summary>
+
+Turn force value on and set the value with i_bValue.
+Returns TRUE if forcing is turned on.
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bForce` | `BOOL` | INPUT | Set in force mode |
-| `i_bValue` | `BOOL` | INPUT | force value |
+| `i_bValue` | `BOOL` | INPUT |  |
 </details>
 <details>
 <summary><strong>m_Main</strong></summary>

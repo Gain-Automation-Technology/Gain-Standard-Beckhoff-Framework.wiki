@@ -31,10 +31,8 @@ classDiagram
     class FB_Light {
         +i_bReqLightOn : BOOL
         +i_bReqFlashLight : BOOL
-        +i_bReqEnableHmiControls : BOOL [FB_BaseExt]
         +q_bStaLightOn : BOOL
         +p_itfConfig : ITF_Light_Config
-        +p_bEnableHmiControls : BOOL [FB_BaseExt]
         +p_sInstancePath : T_MaxString [FB_Base]
         +m_Main()
     }
@@ -56,7 +54,6 @@ classDiagram
 | ---- | ---- | -------------- | ----------- |
 | `i_bReqLightOn` | `BOOL` |  | Request light on |
 | `i_bReqFlashLight` | `BOOL` |  | Request light on (flashing) |
-| `i_bReqEnableHmiControls` | `BOOL` | FB_BaseExt | Allow manual control from HMI block |
 
 
 
@@ -74,7 +71,6 @@ classDiagram
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_itfConfig` | `ITF_Light_Config` |  | Gets the interface to the configuration |
-| `p_bEnableHmiControls` | `BOOL` | FB_BaseExt |  |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
