@@ -29,7 +29,7 @@
 
 ---
 
-### [Alarm management](Alarm-management)
+### [Alarm management](how-to/alarm-management)
 
 ---
 
