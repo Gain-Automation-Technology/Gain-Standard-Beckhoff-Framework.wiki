@@ -178,6 +178,89 @@ _No libraries depend on this library._
 </div>
 
 
+---
+
+<details><summary><strong>🔧 POUs</strong> (7)</summary>
+
+### Function Blocks (FB)
+- [FB_HMI_MachineControlsManager_StartStopMode](FB_HMI_MachineControlsManager_StartStopMode-(POU)-GSBF_HMI)
+- [FB_HmiButton](FB_HmiButton-(POU)-GSBF_HMI)
+- [FB_HmiLed](FB_HmiLed-(POU)-GSBF_HMI)
+- [HMI_CM_MotorDol](HMI_CM_MotorDol-(POU)-GSBF_HMI)
+- [HMI_CM_MotorDol_AF](HMI_CM_MotorDol_AF-(POU)-GSBF_HMI)
+- [HMI_CM_ServoAX8000](HMI_CM_ServoAX8000-(POU)-GSBF_HMI)
+- [HMI_CM_Valve](HMI_CM_Valve-(POU)-GSBF_HMI)
+
+### Functions (FUN)
+_No Functions found._
+
+### Programs (PRG)
+_No Programs found._
+
+### Other POUs
+_No other POUs found._
+
+
+ </details>
+
+
+---
+
+<details><summary><strong>📊 Data Types (DUTs)</strong> (18)</summary>
+
+### Enumerations (ENUM)
+- [E_HMI_CM_Servo_MoveAbsMode_Direction](E_HMI_CM_Servo_MoveAbsMode_Direction-(DUT)-GSBF_HMI)
+- [E_HMI_CM_Servo_Seq_Buttons](E_HMI_CM_Servo_Seq_Buttons-(DUT)-GSBF_HMI)
+- [E_Hmi_Color](E_Hmi_Color-(DUT)-GSBF_HMI)
+- [E_HmiButtonType](E_HmiButtonType-(DUT)-GSBF_HMI)
+
+### Structures (STRUCT)
+- [ST_HMI_CM_MotorDol_AF_Parameters](ST_HMI_CM_MotorDol_AF_Parameters-(DUT)-GSBF_HMI)
+- [ST_HMI_CM_MotorDol_AF_Values](ST_HMI_CM_MotorDol_AF_Values-(DUT)-GSBF_HMI)
+- [ST_HMI_CM_Servo_Parameters](ST_HMI_CM_Servo_Parameters-(DUT)-GSBF_HMI)
+- [ST_HMI_CM_Servo_Values](ST_HMI_CM_Servo_Values-(DUT)-GSBF_HMI)
+- [ST_HmiButton](ST_HmiButton-(DUT)-GSBF_HMI)
+- [ST_HmiButtonFromHmi](ST_HmiButtonFromHmi-(DUT)-GSBF_HMI)
+- [ST_HmiButtonToHmi](ST_HmiButtonToHmi-(DUT)-GSBF_HMI)
+- [ST_HmiLed](ST_HmiLed-(DUT)-GSBF_HMI)
+- [ST_HmiLedtoHmi](ST_HmiLedtoHmi-(DUT)-GSBF_HMI)
+- [ST_Parameter_DINT_Hmi](ST_Parameter_DINT_Hmi-(DUT)-GSBF_HMI)
+- [ST_Parameter_INT_Hmi](ST_Parameter_INT_Hmi-(DUT)-GSBF_HMI)
+- [ST_Parameter_LREAL_Hmi](ST_Parameter_LREAL_Hmi-(DUT)-GSBF_HMI)
+- [ST_Parameter_REAL_Hmi](ST_Parameter_REAL_Hmi-(DUT)-GSBF_HMI)
+- [ST_Parameter_UDINT_Hmi](ST_Parameter_UDINT_Hmi-(DUT)-GSBF_HMI)
+
+### Unions (UNION)
+_No Unions found._
+
+### Other Data Types
+_No other Data Types found._
+
+
+ </details>
+
+
+---
+
+<details><summary><strong>🌐 Global Variable Lists (GVLs)</strong> (1)</summary>
+
+- [Param_GBL_AlarmHmi](Param_GBL_AlarmHmi-(GVL)-GSBF_HMI)
+
+
+ </details>
+
+
+---
+
+<details><summary><strong>⚙️ Parameter Lists</strong> (1)</summary>
+
+- [Param_GBL_AlarmHmi](Param_GBL_AlarmHmi-(GVL)-GSBF_HMI)
+
+
+ </details>
+
+---
+
 
 ## 🔗 Quick Links
 
