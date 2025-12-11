@@ -1271,7 +1271,7 @@ _No Programs found._
 _No other POUs found._
 
 
- </details>
+</details>
 
 
 ---
@@ -1335,7 +1335,7 @@ _No Unions found._
 _No other Data Types found._
 
 
- </details>
+</details>
 
 
 ---
@@ -1353,7 +1353,7 @@ _No other Data Types found._
 - [Param_System](Param_System-(GVL)-GSBF_Common)
 
 
- </details>
+</details>
 
 
 ---
@@ -1367,7 +1367,7 @@ _No other Data Types found._
 - [Param_System](Param_System-(GVL)-GSBF_Common)
 
 
- </details>
+</details>
 
 ---
 

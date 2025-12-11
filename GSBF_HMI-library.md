@@ -201,7 +201,7 @@ _No Programs found._
 _No other POUs found._
 
 
- </details>
+</details>
 
 
 ---
@@ -237,7 +237,7 @@ _No Unions found._
 _No other Data Types found._
 
 
- </details>
+</details>
 
 
 ---
@@ -247,7 +247,7 @@ _No other Data Types found._
 - [Param_GBL_AlarmHmi](Param_GBL_AlarmHmi-(GVL)-GSBF_HMI)
 
 
- </details>
+</details>
 
 
 ---
@@ -257,7 +257,7 @@ _No other Data Types found._
 - [Param_GBL_AlarmHmi](Param_GBL_AlarmHmi-(GVL)-GSBF_HMI)
 
 
- </details>
+</details>
 
 ---
 

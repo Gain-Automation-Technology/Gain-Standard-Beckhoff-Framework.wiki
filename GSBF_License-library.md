@@ -95,7 +95,7 @@ _No Programs found._
 _No other POUs found._
 
 
- </details>
+</details>
 
 
 ---
@@ -117,7 +117,7 @@ _No Unions found._
 _No other Data Types found._
 
 
- </details>
+</details>
 
 
 ---
@@ -129,10 +129,10 @@ _No other Data Types found._
 - [GVL_License](GVL_License-(GVL)-GSBF_License)
 
 
- </details>
+</details>
 
 
- </details>
+</details>
 
 ---
 
