@@ -13,7 +13,7 @@ For each alarm an alarm handler has to be created. An example is given below:
 
 ### Declaration:
 ```pascal
-    s_fbAlmThermal		 				: FB_AlarmHandler;
+s_fbAlmThermal		 				: FB_AlarmHandler;
 ```
 
 ### Initialization in method _m_Init:
@@ -80,6 +80,7 @@ Sublevels are useful for converting alarm action to machine actions. For example
 
 ## Alarm collector
 
+The alarm collector, collects the status of multiple alarms and other collectors to an alarm status. As result the collector gives the highest active alarm level from all handles behind the collector or other child collectors. This result can be used in the mode management of the machine or installation to do some actions. For example to do a stop when there is an alarm with severity level _Error_ active. Normally every module, unit, equipment or control, has it's one collector. The equipment modules collector, collect the status of all the control module collectors and alarm handlers used in the equipment. The unit collector, collects the status of all equipment module collector and alarm handlers in the unit. See the figure below for an example:
 ```mermaid
 flowchart LR
 
