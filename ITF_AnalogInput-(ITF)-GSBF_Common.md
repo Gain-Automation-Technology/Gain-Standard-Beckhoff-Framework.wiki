@@ -27,7 +27,6 @@ classDiagram
         +p_fStaValue : LREAL
         +p_fStaValueRaw : LREAL
         +p_itfConfig : ITF_AnalogInput_Config
-        +m_Force() BOOL
         +m_Simulation() BOOL
     }
 
@@ -39,25 +38,9 @@ classDiagram
 ## Methods
 
 <details>
-<summary><strong>m_Force</strong> → BOOL</summary>
-
-Force
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_bForce` | `BOOL` | INPUT | Set in force mode |
-| `i_fValue` | `LREAL` | INPUT | force value |
-
-#### Returns
-**BOOL**
-</details>
-
-<details>
 <summary><strong>m_Simulation</strong> → BOOL</summary>
 
-Simulation
+Auto-generated description for Simulation (returns BOOL).
 
 #### Parameters
 
@@ -67,7 +50,7 @@ Simulation
 | `i_fValue` | `LREAL` | INPUT | Simulation value |
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 ## Properties
@@ -138,12 +121,12 @@ PROPERTY p_fStaValueRaw : LREAL
 </details>
 
 <details>
-<summary><strong>p_itfConfig</strong></summary>
+<summary><strong>p_itfConfig</strong> : <a href="ITF_AnalogInput_Config-%28ITF%29-GSBF_Common">ITF_AnalogInput_Config</a></summary>
 
 Gets the interface to the configuration
 
 ```st
-PROPERTY p_itfConfig
+PROPERTY p_itfConfig : ITF_AnalogInput_Config
 ```
 
 **Access:** Read

@@ -24,7 +24,7 @@ Calculate the master position from the actual slave position and cam table.
 ```mermaid
 classDiagram
     class FB_CamTableCalcMasterPosition {
-        +m_CalcMasterPosition()
+        +m_CalcMasterPosition() : BOOL
     }
 
     class FB_Base {
@@ -32,12 +32,6 @@ classDiagram
 
     FB_CamTableCalcMasterPosition --|> FB_Base : extends
 ```
-
-
-
-
-
-
 
 
 

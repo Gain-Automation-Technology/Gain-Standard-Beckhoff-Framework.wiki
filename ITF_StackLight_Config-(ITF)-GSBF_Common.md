@@ -37,12 +37,12 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_itfDoHorn</strong></summary>
+<summary><strong>p_itfDoHorn</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common">ITF_DigitalOutput_Config</a></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfDoHorn
+PROPERTY p_itfDoHorn : ITF_DigitalOutput_Config
 ```
 
 **Access:** Read/Write
@@ -50,12 +50,12 @@ PROPERTY p_itfDoHorn
 </details>
 
 <details>
-<summary><strong>p_itfDoStackLight_Blue</strong></summary>
+<summary><strong>p_itfDoStackLight_Blue</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common">ITF_DigitalOutput_Config</a></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfDoStackLight_Blue
+PROPERTY p_itfDoStackLight_Blue : ITF_DigitalOutput_Config
 ```
 
 **Access:** Read/Write
@@ -63,12 +63,12 @@ PROPERTY p_itfDoStackLight_Blue
 </details>
 
 <details>
-<summary><strong>p_itfDoStackLight_Green</strong></summary>
+<summary><strong>p_itfDoStackLight_Green</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common">ITF_DigitalOutput_Config</a></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfDoStackLight_Green
+PROPERTY p_itfDoStackLight_Green : ITF_DigitalOutput_Config
 ```
 
 **Access:** Read/Write
@@ -76,12 +76,12 @@ PROPERTY p_itfDoStackLight_Green
 </details>
 
 <details>
-<summary><strong>p_itfDoStackLight_Orange</strong></summary>
+<summary><strong>p_itfDoStackLight_Orange</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common">ITF_DigitalOutput_Config</a></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfDoStackLight_Orange
+PROPERTY p_itfDoStackLight_Orange : ITF_DigitalOutput_Config
 ```
 
 **Access:** Read/Write
@@ -89,12 +89,12 @@ PROPERTY p_itfDoStackLight_Orange
 </details>
 
 <details>
-<summary><strong>p_itfDoStackLight_Red</strong></summary>
+<summary><strong>p_itfDoStackLight_Red</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common">ITF_DigitalOutput_Config</a></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfDoStackLight_Red
+PROPERTY p_itfDoStackLight_Red : ITF_DigitalOutput_Config
 ```
 
 **Access:** Read/Write
@@ -102,12 +102,12 @@ PROPERTY p_itfDoStackLight_Red
 </details>
 
 <details>
-<summary><strong>p_itfDoStackLight_White</strong></summary>
+<summary><strong>p_itfDoStackLight_White</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common">ITF_DigitalOutput_Config</a></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfDoStackLight_White
+PROPERTY p_itfDoStackLight_White : ITF_DigitalOutput_Config
 ```
 
 **Access:** Read/Write

@@ -24,19 +24,19 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_Motor_Base/_Statistics/FB_C
 ```mermaid
 classDiagram
     class FB_CM_Motor_Base_Statistics {
+        +p_nCntStartFwd : ULINT
+        +p_nCntStartRev : ULINT
+        +p_tmRunTimeFwd : LTIME
+        +p_tmRunTimeRev : LTIME
+        +p_nCntFaults : ULINT [FB_CM_Base_Statistics]
+        +p_sInstancePath : T_MaxString [FB_Base]
         +m_AddRunTimeFwd()
         +m_AddRunTimeRev()
         +m_IncStartFwd()
         +m_IncStartRev()
         +m_Reset()
-        +m_IncCntFaults() : FB_CM_Base_Statistics
-        +m_Main() : FB_Base
-        +p_nCntStartFwd
-        +p_nCntStartRev
-        +p_tmRunTimeFwd
-        +p_tmRunTimeRev
-        +p_nCntFaults : FB_CM_Base_Statistics
-        +p_sInstancePath : FB_Base
+        +m_IncCntFaults() [FB_CM_Base_Statistics]
+        +m_Main() [FB_Base]
     }
 
     class FB_CM_Base_Statistics {
@@ -60,27 +60,21 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_nCntStartFwd` | `ULINT` | FB_CM_Motor_Base_Statistics |  |
-| `p_nCntStartRev` | `ULINT` | FB_CM_Motor_Base_Statistics |  |
-| `p_tmRunTimeFwd` | `LTIME` | FB_CM_Motor_Base_Statistics |  |
-| `p_tmRunTimeRev` | `LTIME` | FB_CM_Motor_Base_Statistics |  |
+| `p_nCntStartFwd` | `ULINT` |  |  |
+| `p_nCntStartRev` | `ULINT` |  |  |
+| `p_tmRunTimeFwd` | `LTIME` |  |  |
+| `p_tmRunTimeRev` | `LTIME` |  |  |
 | `p_nCntFaults` | `ULINT` | FB_CM_Base_Statistics | Get/Set configuration |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>
 <summary><strong>m_AddRunTimeFwd</strong></summary>
 
-Add run time fwd
+Auto-generated description for AddRunTimeFwd.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -90,7 +84,7 @@ Add run time fwd
 <details>
 <summary><strong>m_AddRunTimeRev</strong></summary>
 
-Add run time rev
+Auto-generated description for AddRunTimeRev.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -100,22 +94,22 @@ Add run time rev
 <details>
 <summary><strong>m_IncStartFwd</strong></summary>
 
-Inc start fwd
+Auto-generated description for IncStartFwd.
 </details>
 <details>
 <summary><strong>m_IncStartRev</strong></summary>
 
-Inc start rev
+Auto-generated description for IncStartRev.
 </details>
 <details>
 <summary><strong>m_Reset</strong></summary>
 
-Reset state
+Auto-generated description for Reset.
 </details>
 <details>
 <summary><strong>m_IncCntFaults <em>(inherited from <a href="FB_CM_Base_Statistics-%28POU%29-GSBF_Common">FB_CM_Base_Statistics</a>)</em></strong></summary>
 
-Inc cnt faults
+Auto-generated description for IncCntFaults.
 </details>
 <details>
 <summary><strong>m_Main <em>(inherited from <a href="FB_Base-%28POU%29-GSBF_Common">FB_Base</a>)</em></strong></summary>

@@ -34,27 +34,21 @@ classDiagram
     }
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_fa` | `LREAL` |  |
-| `i_fb` | `LREAL` |  |
-| `i_fc` | `LREAL` |  |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_fa` | `LREAL` |  |  |
+| `i_fb` | `LREAL` |  |  |
+| `i_fc` | `LREAL` |  |  |
 
 
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_stx` | `` |  |
-| `q_stx2` | `` |  |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `q_stx` | `ST_ComplexValue` |  |  |
+| `q_stx2` | `ST_ComplexValue` |  |  |
 
 
 

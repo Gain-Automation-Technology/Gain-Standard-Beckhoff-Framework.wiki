@@ -24,10 +24,10 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/PushButtonLight/_Config/FB_PushButtonLi
 ```mermaid
 classDiagram
     class FB_PushButtonLight_Config {
-        +m_Main() : FB_Base
-        +p_itfLight
-        +p_itfPushButton
-        +p_sInstancePath : FB_Base
+        +p_itfLight : ITF_Light_Config
+        +p_itfPushButton : ITF_DigitalInput_Config
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main() [FB_Base]
     }
 
     class FB_BaseExt_Config {
@@ -51,18 +51,12 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfLight` | `` | FB_PushButtonLight_Config | Get/Set configuration |
-| `p_itfPushButton` | `` | FB_PushButtonLight_Config | Get/Set configuration |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_itfLight` | `ITF_Light_Config` |  | Get/Set configuration |
+| `p_itfPushButton` | `ITF_DigitalInput_Config` |  | Get/Set configuration |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

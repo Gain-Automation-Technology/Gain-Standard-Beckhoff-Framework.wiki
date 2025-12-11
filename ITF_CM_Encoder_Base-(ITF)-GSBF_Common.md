@@ -188,7 +188,7 @@ Set the actual Position with i_fPosition
 <details>
 <summary><strong>m_SetServoCommandError</strong></summary>
 
-Set servo command error
+Auto-generated description for SetServoCommandError.
 
 #### Parameters
 
@@ -208,7 +208,7 @@ Update the axis state.
 <details>
 <summary><strong>m_WritePositionBias</strong> → BOOL</summary>
 
-Set position bias
+Auto-generated description for WritePositionBias (returns BOOL).
 
 #### Parameters
 
@@ -218,7 +218,7 @@ Set position bias
 | `i_bForceReference` | `BOOL` | INPUT | Do allways a reference also when the axis is already referenced |
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 ## Properties
@@ -354,10 +354,10 @@ PROPERTY p_nStaNCErrorCode : UDINT
 </details>
 
 <details>
-<summary><strong>p_pIQAxis</strong></summary>
+<summary><strong>p_pIQAxis</strong> : POINTER TO AXIS_REF</summary>
 
 ```st
-PROPERTY p_pIQAxis
+PROPERTY p_pIQAxis : POINTER TO AXIS_REF
 ```
 
 **Access:** Read
@@ -365,12 +365,12 @@ PROPERTY p_pIQAxis
 </details>
 
 <details>
-<summary><strong>p_rstAxisParameterSet</strong></summary>
+<summary><strong>p_rstAxisParameterSet</strong> : REFERENCE TO ST_AxisParameterSet</summary>
 
 Get reference of s_stParameterSet
 
 ```st
-PROPERTY p_rstAxisParameterSet
+PROPERTY p_rstAxisParameterSet : REFERENCE TO ST_AxisParameterSet
 ```
 
 **Access:** Read
@@ -378,12 +378,12 @@ PROPERTY p_rstAxisParameterSet
 </details>
 
 <details>
-<summary><strong>p_rstAxisRef</strong></summary>
+<summary><strong>p_rstAxisRef</strong> : REFERENCE TO AXIS_REF</summary>
 
 Get reference of IQ_Axis
 
 ```st
-PROPERTY p_rstAxisRef
+PROPERTY p_rstAxisRef : REFERENCE TO AXIS_REF
 ```
 
 **Access:** Read
@@ -391,12 +391,12 @@ PROPERTY p_rstAxisRef
 </details>
 
 <details>
-<summary><strong>p_rstAxisStatus</strong></summary>
+<summary><strong>p_rstAxisStatus</strong> : REFERENCE TO ST_AxisStatus</summary>
 
 Get reference of IQ_Axis.Status
 
 ```st
-PROPERTY p_rstAxisStatus
+PROPERTY p_rstAxisStatus : REFERENCE TO ST_AxisStatus
 ```
 
 **Access:** Read
@@ -404,12 +404,12 @@ PROPERTY p_rstAxisStatus
 </details>
 
 <details>
-<summary><strong>p_stNcToPlc</strong></summary>
+<summary><strong>p_stNcToPlc</strong> : NCTOPLC_AXIS_REF</summary>
 
 Get values of NCTOPLC
 
 ```st
-PROPERTY p_stNcToPlc
+PROPERTY p_stNcToPlc : NCTOPLC_AXIS_REF
 ```
 
 **Access:** Read

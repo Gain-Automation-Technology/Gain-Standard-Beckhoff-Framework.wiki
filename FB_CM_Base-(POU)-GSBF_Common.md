@@ -30,19 +30,18 @@ Finally, the function indicates whether the Module is enabled or disabled.
 ```mermaid
 classDiagram
     class FB_CM_Base {
-        +m_AddHmi()
-        +m_Main()
-        +p_bAlwManualCtrl
-        +p_bStaEnable
-        +p_bStaSimulation
-        +p_eAlarmState
-        +p_itfAlarmCollector
-        +p_sInstancePath : FB_Base
         +i_bReqEnable : BOOL
         +i_bReqReset : BOOL
         +i_bAlwManualCtrl : BOOL
         +i_bReqSimulation : BOOL
         +i_itfAlarmCollector_Parent : ITF_AlarmCollector
+        +p_bAlwManualCtrl : bool
+        +p_bStaEnable : BOOL
+        +p_eAlarmState : E_Alarm_Severity
+        +p_itfAlarmCollector : ITF_AlarmCollector
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_AddHmi()
+        +m_Main()
     }
 
     class FB_BaseExt {
@@ -57,20 +56,14 @@ classDiagram
     FB_CM_Base ..|> ITF_CM_Base : implements
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_bReqEnable` | `BOOL` | Request to enable the module. When not enabled then all actions and alarms are disabled. |
-| `i_bReqReset` | `BOOL` | Request reset of all alarms. |
-| `i_bAlwManualCtrl` | `BOOL` | Allow manual control from HMI block |
-| `i_bReqSimulation` | `BOOL` | Request simulation, no hardware used/needed |
-| `i_itfAlarmCollector_Parent` | `` | Interface of the parent alarm collector |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_bReqEnable` | `BOOL` |  | Request to enable the module. When not enabled then all actions and alarms are disabled. |
+| `i_bReqReset` | `BOOL` |  | Request reset of all alarms. |
+| `i_bAlwManualCtrl` | `BOOL` |  | Allow manual control from HMI block |
+| `i_bReqSimulation` | `BOOL` |  | Request simulation, no hardware used/needed |
+| `i_itfAlarmCollector_Parent` | `ITF_AlarmCollector` |  | Interface of the parent alarm collector |
 
 
 
@@ -81,14 +74,13 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bAlwManualCtrl` | `bool` | FB_CM_Base | Get 'Allow Manual Control'  status |
-| `p_bStaEnable` | `BOOL` | FB_CM_Base | Get 'Enabled'  status |
-| `p_bStaSimulation` | `BOOL` | FB_CM_Base |  |
-| `p_eAlarmState` | `` | FB_CM_Base | Highest active alarm state |
-| `p_itfAlarmCollector` | `` | FB_CM_Base | Status of the Alarm Collector |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_bAlwManualCtrl` | `bool` |  | Get 'Allow Manual Control'  status |
+| `p_bStaEnable` | `BOOL` |  | Get 'Enabled'  status |
+| `p_eAlarmState` | `E_Alarm_Severity` |  | Highest active alarm state |
+| `p_itfAlarmCollector` | `ITF_AlarmCollector` |  | Status of the Alarm Collector |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>
@@ -100,7 +92,7 @@ Returns TRUE if HMI is added.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfHmi` | `` | INPUT | Hmi interface |
+| `i_itfHmi` | `ITF_Hmi_Base` | INPUT | Hmi interface |
 </details>
 <details>
 <summary><strong>m_Main</strong></summary>

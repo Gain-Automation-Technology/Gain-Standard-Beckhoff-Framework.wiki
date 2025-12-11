@@ -25,11 +25,11 @@ Source: [GSBF_License/POUs/1_Management_Layer/LicenseManagement/FB_LicenseManage
 ```mermaid
 classDiagram
     class FB_LicenseManager {
-        +FB_init()
-        +m_Main()
-        +p_bValid
-        +p_tmRemainingShutDownTime
         +q_bReqomacPackml_Stop : BOOL
+        +p_bValid : BOOL
+        +p_tmRemainingShutDownTime : TIME
+        +FB_init() : BOOL
+        +m_Main()
     }
 ```
 
@@ -37,32 +37,26 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_bReqomacPackml_Stop` | `BOOL` | Request to omac packml to go to the stop state |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `q_bReqomacPackml_Stop` | `BOOL` |  | Request to omac packml to go to the stop state |
 
 
 
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bValid` | `BOOL` | FB_LicenseManager |  |
-| `p_tmRemainingShutDownTime` | `TIME` | FB_LicenseManager |  |
+| `p_bValid` | `BOOL` |  |  |
+| `p_tmRemainingShutDownTime` | `TIME` |  |  |
 
 ## Methods
 <details>
 <summary><strong>FB_init</strong> → BOOL</summary>
 
-Fb init
+Auto-generated description for FB init (returns BOOL).
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -75,5 +69,5 @@ Fb init
 <details>
 <summary><strong>m_Main</strong></summary>
 
-Main method implementation
+Auto-generated description for Main.
 </details>

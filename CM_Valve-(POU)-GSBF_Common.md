@@ -16,6 +16,7 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Valve/CM_Valve/CM_Valve.TcPOU](https
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -29,24 +30,28 @@ These 2 inputs and 2 outputs has to be linked to be able to use them.
 ```mermaid
 classDiagram
     class CM_Valve {
-        +m_Off() : CM_Valve_Base
-        +m_On() : CM_Valve_Base
-        +m_Release() : CM_Valve_Base
-        +m_AddHmi() : FB_CM_Base
-        +m_Main() : FB_CM_Base
-        +p_itfAlarms
-        +p_itfConfig
-        +p_itfHardware
-        +p_itfStatistics
-        +p_bStaPosOff : CM_Valve_Base
-        +p_bStaPosOn : CM_Valve_Base
-        +p_bStaPosReleased : CM_Valve_Base
-        +p_bAlwManualCtrl : FB_CM_Base
-        +p_bStaEnable : FB_CM_Base
-        +p_bStaSimulation : FB_CM_Base
-        +p_eAlarmState : FB_CM_Base
-        +p_itfAlarmCollector : FB_CM_Base
-        +p_sInstancePath : FB_Base
+        +i_bReqEnable : BOOL [FB_CM_Base]
+        +i_bReqReset : BOOL [FB_CM_Base]
+        +i_bAlwManualCtrl : BOOL [FB_CM_Base]
+        +i_bReqSimulation : BOOL [FB_CM_Base]
+        +i_itfAlarmCollector_Parent : ITF_AlarmCollector [FB_CM_Base]
+        +p_itfAlarms : ITF_CM_Valve_Alarms
+        +p_itfConfig : ITF_CM_Valve_Config
+        +p_itfHardware : ITF_CM_Valve_Hardware
+        +p_itfStatistics : ITF_CM_Valve_Statistics
+        +p_bStaPosOff : BOOL [CM_Valve_Base]
+        +p_bStaPosOn : BOOL [CM_Valve_Base]
+        +p_bStaPosReleased : BOOL [CM_Valve_Base]
+        +p_bAlwManualCtrl : bool [FB_CM_Base]
+        +p_bStaEnable : BOOL [FB_CM_Base]
+        +p_eAlarmState : E_Alarm_Severity [FB_CM_Base]
+        +p_itfAlarmCollector : ITF_AlarmCollector [FB_CM_Base]
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Off() [CM_Valve_Base]
+        +m_On() [CM_Valve_Base]
+        +m_Release() [CM_Valve_Base]
+        +m_AddHmi() : ITF_Hmi_Base [FB_CM_Base]
+        +m_Main() [FB_CM_Base]
     }
 
     class CM_Valve_Base {
@@ -61,12 +66,14 @@ classDiagram
     CM_Valve ..|> ITF_CM_Valve : implements
 ```
 
-
-
-
-
-
-
+## Inputs
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_bReqEnable` | `BOOL` | FB_CM_Base | Request to enable the module. When not enabled then all actions and alarms are disabled. |
+| `i_bReqReset` | `BOOL` | FB_CM_Base | Request reset of all alarms. |
+| `i_bAlwManualCtrl` | `BOOL` | FB_CM_Base | Allow manual control from HMI block |
+| `i_bReqSimulation` | `BOOL` | FB_CM_Base | Request simulation, no hardware used/needed |
+| `i_itfAlarmCollector_Parent` | `ITF_AlarmCollector` | FB_CM_Base | Interface of the parent alarm collector |
 
 
 
@@ -77,21 +84,20 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfAlarms` | `` | CM_Valve | Gets the interface to the alarms |
-| `p_itfConfig` | `` | CM_Valve | Gets the interface to the configuration |
-| `p_itfHardware` | `` | CM_Valve | Gets the interface to the hardware |
-| `p_itfStatistics` | `` | CM_Valve | Gets the interface to the Statistics |
+| `p_itfAlarms` | `ITF_CM_Valve_Alarms` |  | Gets the interface to the alarms |
+| `p_itfConfig` | `ITF_CM_Valve_Config` |  | Gets the interface to the configuration |
+| `p_itfHardware` | `ITF_CM_Valve_Hardware` |  | Gets the interface to the hardware |
+| `p_itfStatistics` | `ITF_CM_Valve_Statistics` |  | Gets the interface to the Statistics |
 | `p_bStaPosOff` | `BOOL` | CM_Valve_Base | Get the status of the valve when in OFF position. Returns TRUE when valve in OFF position, return FALSE when valve is not in OFF Position |
 | `p_bStaPosOn` | `BOOL` | CM_Valve_Base | Get the status of the valve when in ON position. Returns TRUE when valve in ON position, return FALSE when valve is not in ON Position |
 | `p_bStaPosReleased` | `BOOL` | CM_Valve_Base | Get the status of the valve when released. Returns TRUE when valve is released, return FALSE when valve is not released |
 | `p_bAlwManualCtrl` | `bool` | FB_CM_Base | Get 'Allow Manual Control'  status |
 | `p_bStaEnable` | `BOOL` | FB_CM_Base | Get 'Enabled'  status |
-| `p_bStaSimulation` | `BOOL` | FB_CM_Base |  |
-| `p_eAlarmState` | `` | FB_CM_Base | Highest active alarm state |
-| `p_itfAlarmCollector` | `` | FB_CM_Base | Status of the Alarm Collector |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_eAlarmState` | `E_Alarm_Severity` | FB_CM_Base | Highest active alarm state |
+| `p_itfAlarmCollector` | `ITF_AlarmCollector` | FB_CM_Base | Status of the Alarm Collector |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>
@@ -121,7 +127,7 @@ Returns TRUE if HMI is added.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfHmi` | `` | INPUT | Hmi interface |
+| `i_itfHmi` | `ITF_Hmi_Base` | INPUT | Hmi interface |
 #### Returns
 **ITF_Hmi_Base**
 </details>

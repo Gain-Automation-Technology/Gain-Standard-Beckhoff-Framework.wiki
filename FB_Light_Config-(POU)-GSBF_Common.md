@@ -24,11 +24,11 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/Light/_Config/FB_Light_Config.TcPOU](ht
 ```mermaid
 classDiagram
     class FB_Light_Config {
-        +m_Main() : FB_Base
-        +p_itfLight
-        +p_tmCfgFlashTimeOff
-        +p_tmCfgFlashTimeOn
-        +p_sInstancePath : FB_Base
+        +p_itfLight : ITF_DigitalOutput_Config
+        +p_tmCfgFlashTimeOff : TIME
+        +p_tmCfgFlashTimeOn : TIME
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main() [FB_Base]
     }
 
     class FB_BaseExt_Config {
@@ -52,19 +52,13 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfLight` | `` | FB_Light_Config | Get/Set configuration |
-| `p_tmCfgFlashTimeOff` | `TIME` | FB_Light_Config | Get/Set configuration |
-| `p_tmCfgFlashTimeOn` | `TIME` | FB_Light_Config | Get/Set configuration |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_itfLight` | `ITF_DigitalOutput_Config` |  | Get/Set configuration |
+| `p_tmCfgFlashTimeOff` | `TIME` |  | Get/Set configuration |
+| `p_tmCfgFlashTimeOn` | `TIME` |  | Get/Set configuration |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

@@ -24,11 +24,11 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Alarm
 ```mermaid
 classDiagram
     class FB_CM_MotorDol_Alarms {
-        +m_Main() : FB_Base
-        +p_itfAlmFeedbackFwd
-        +p_itfAlmFeedbackRev
-        +p_itfAlmThermal
-        +p_sInstancePath : FB_Base
+        +p_itfAlmFeedbackFwd : ITF_AlarmHandler
+        +p_itfAlmFeedbackRev : ITF_AlarmHandler
+        +p_itfAlmThermal : ITF_AlarmHandler
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main() [FB_Base]
     }
 
     class FB_Base {
@@ -52,19 +52,13 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfAlmFeedbackFwd` | `` | FB_CM_MotorDol_Alarms | Get/Set alarm interface |
-| `p_itfAlmFeedbackRev` | `` | FB_CM_MotorDol_Alarms | Get/Set alarm interface |
-| `p_itfAlmThermal` | `` | FB_CM_MotorDol_Alarms | Get/Set alarm interface |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_itfAlmFeedbackFwd` | `ITF_AlarmHandler` |  | Get/Set alarm interface |
+| `p_itfAlmFeedbackRev` | `ITF_AlarmHandler` |  | Get/Set alarm interface |
+| `p_itfAlmThermal` | `ITF_AlarmHandler` |  | Get/Set alarm interface |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

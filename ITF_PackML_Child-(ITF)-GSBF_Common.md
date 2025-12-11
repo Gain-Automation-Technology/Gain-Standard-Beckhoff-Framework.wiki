@@ -33,7 +33,7 @@ classDiagram
 <details>
 <summary><strong>m_SetChildCommand</strong> → BOOL</summary>
 
-Set child command
+Auto-generated description for SetChildCommand (returns BOOL).
 
 #### Parameters
 
@@ -44,6 +44,6 @@ Set child command
 | `i_bAlwStateChange` | `BOOL` | INPUT |  |
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 

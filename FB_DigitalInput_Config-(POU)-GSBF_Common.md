@@ -24,11 +24,11 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/DigitalInput/_Config/FB_DigitalInput_Co
 ```mermaid
 classDiagram
     class FB_DigitalInput_Config {
-        +m_Main() : FB_Base
-        +p_bCfgInvert
-        +p_tmOffDelay
-        +p_tmOnDelay
-        +p_sInstancePath : FB_Base
+        +p_bCfgInvert : Bool
+        +p_tmOffDelay : TIME
+        +p_tmOnDelay : TIME
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main() [FB_Base]
     }
 
     class FB_BaseExt_Config {
@@ -52,19 +52,13 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bCfgInvert` | `Bool` | FB_DigitalInput_Config | Get/Set configuration |
-| `p_tmOffDelay` | `TIME` | FB_DigitalInput_Config | Get/Set configuration |
-| `p_tmOnDelay` | `TIME` | FB_DigitalInput_Config | Get/Set configuration |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_bCfgInvert` | `Bool` |  | Get/Set configuration |
+| `p_tmOffDelay` | `TIME` |  | Get/Set configuration |
+| `p_tmOnDelay` | `TIME` |  | Get/Set configuration |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

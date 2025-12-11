@@ -31,8 +31,8 @@ With the following base functionality:
 ```mermaid
 classDiagram
     class FB_HMI_MachineControlsManager_StartStopMode {
-        +m_HmiControl()
         +q_bReqReset : BOOL
+        +m_HmiControl()
     }
 
     class FB_HMI_Base {
@@ -45,16 +45,10 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_bReqReset` | `BOOL` |  |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `q_bReqReset` | `BOOL` |  |  |
 
 
 
@@ -66,4 +60,9 @@ classDiagram
 <summary><strong>m_HmiControl</strong></summary>
 
 Process inputs from HMI (e.g., buttons). If applicable, apply limitations and conversion to local variables.
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_bAlwControl` | `BOOL` | INPUT |  |
 </details>

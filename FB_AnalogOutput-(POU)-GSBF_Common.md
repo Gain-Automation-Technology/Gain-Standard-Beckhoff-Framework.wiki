@@ -27,12 +27,13 @@ It also gives the possibility to locally force the analog output.
 ```mermaid
 classDiagram
     class FB_AnalogOutput {
-        +m_Force()
+        +p_fStaValueRaw : LREAL
+        +p_fValue : LREAL
+        +p_itfConfig : ITF_AnalogOutput_Config
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_ForceOff()
+        +m_ForceOn()
         +m_Main()
-        +p_fStaValueRaw
-        +p_fValue
-        +p_itfConfig
-        +p_sInstancePath : FB_Base
     }
 
     class FB_BaseExt {
@@ -56,32 +57,31 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_fStaValueRaw` | `LREAL` | FB_AnalogOutput | Raw value of analogue output |
-| `p_fValue` | `LREAL` | FB_AnalogOutput | Output data value in engineering units |
-| `p_itfConfig` | `` | FB_AnalogOutput | Gets the interface to the configuration |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_fStaValueRaw` | `LREAL` |  | Raw value of analogue output |
+| `p_fValue` | `LREAL` |  | Output data value in engineering units |
+| `p_itfConfig` | `ITF_AnalogOutput_Config` |  | Gets the interface to the configuration |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>
-<summary><strong>m_Force</strong></summary>
+<summary><strong>m_ForceOff</strong></summary>
 
-Method to turn the forcing on and set force value with i_bValue, overrules simulation mode.
-Returns TRUE if forcing is turned ON.
+Turn force value off and reset the force value.
+Returns TRUE if forcing is not turned off.
+</details>
+<details>
+<summary><strong>m_ForceOn</strong></summary>
+
+Turn force value on and set the value with i_fValue.
+Returns TRUE if forcing is turned on.
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bForce` | `BOOL` | INPUT | Set in force mode |
-| `i_fValue` | `LREAL` | INPUT | force value |
+| `i_fValue` | `LREAL` | INPUT |  |
 </details>
 <details>
 <summary><strong>m_Main</strong></summary>

@@ -33,7 +33,7 @@ classDiagram
 <details>
 <summary><strong>m_Reset</strong></summary>
 
-Reset state
+Auto-generated description for Reset.
 
 </details>
 

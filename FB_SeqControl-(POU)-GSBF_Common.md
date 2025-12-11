@@ -28,25 +28,25 @@ As output the FB gives a BOOL for when a sequencer is entering a step, exiting a
 ```mermaid
 classDiagram
     class FB_SeqControl {
-        +m_getResult()
+        +i_bReqStart : BOOL
+        +i_rnActSeqStep : REFERENCE TO INT
+        +i_sActSeqStep : STRING
+        +p_bStaEntry : BOOL
+        +p_bStaError : BOOL
+        +p_bStaIdle : BOOL
+        +p_bStaReady : BOOL
+        +p_nActStep : INT
+        +p_rstaHistory : REFERENCE TO ARRAY[1..10] OF T_MaxString
+        +p_sActStep : T_MaxString
+        +p_tmStepTime : TIME
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_getResult() : ITF_FB_SeqControl
         +m_Main()
         +m_ReqStep()
         +m_SubSeq()
         +m_SubSeqOnError()
         +m_SubSeqOnReady()
         +m_Update()
-        +p_bStaEntry
-        +p_bStaError
-        +p_bStaIdle
-        +p_bStaReady
-        +p_nActStep
-        +p_rstaHistory
-        +p_sActStep
-        +p_tmStepTime
-        +p_sInstancePath : FB_Base
-        +i_bReqStart : BOOL
-        +i_rnActSeqStep : REFERENCE TO INT
-        +i_sActSeqStep : STRING
     }
 
     class FB_Base {
@@ -61,18 +61,12 @@ classDiagram
     FB_SeqControl ..|> ITF_FB_SeqControl : implements
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_bReqStart` | `BOOL` | Request go to start step at rising edge |
-| `i_rnActSeqStep` | `REFERENCE TO INT` |  |
-| `i_sActSeqStep` | `STRING` | String value of requested step, only used for stephistory. Use {attribute 'to_string'} by ENUM of sequencesteps |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_bReqStart` | `BOOL` |  | Request go to start step at rising edge |
+| `i_rnActSeqStep` | `REFERENCE TO INT` |  |  |
+| `i_sActSeqStep` | `STRING` |  | String value of requested step, only used for stephistory. Use {attribute 'to_string'} by ENUM of sequencesteps |
 
 
 
@@ -83,17 +77,17 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bStaEntry` | `BOOL` | FB_SeqControl | Entry of step is active, First pc scan a sequencer step is called |
-| `p_bStaError` | `BOOL` | FB_SeqControl | Error step is active |
-| `p_bStaIdle` | `BOOL` | FB_SeqControl | Idle step is active |
-| `p_bStaReady` | `BOOL` | FB_SeqControl | Ready step is active |
-| `p_nActStep` | `INT` | FB_SeqControl | Active step number |
-| `p_rstaHistory` | `` | FB_SeqControl | History information of the last 10 steps |
-| `p_sActStep` | `` | FB_SeqControl | Active step name |
-| `p_tmStepTime` | `TIME` | FB_SeqControl | Active step time |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_bStaEntry` | `BOOL` |  | Entry of step is active, First pc scan a sequencer step is called |
+| `p_bStaError` | `BOOL` |  | Error step is active |
+| `p_bStaIdle` | `BOOL` |  | Idle step is active |
+| `p_bStaReady` | `BOOL` |  | Ready step is active |
+| `p_nActStep` | `INT` |  | Active step number |
+| `p_rstaHistory` | `REFERENCE TO ARRAY[1..10] OF T_MaxString` |  | History information of the last 10 steps |
+| `p_sActStep` | `T_MaxString` |  | Active step name |
+| `p_tmStepTime` | `TIME` |  | Active step time |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>
@@ -134,7 +128,7 @@ Method for calling another method with a sequencer. Methode has to give back ITF
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfSubSequencer` | `` | INPUT |  |
+| `i_itfSubSequencer` | `ITF_FB_SeqControl` | INPUT |  |
 | `i_nOnReady` | `INT` | INPUT |  |
 | `i_nOnError` | `INT` | INPUT |  |
 | `i_nOnTimeOut` | `INT` | INPUT |  |
@@ -148,7 +142,7 @@ Method for calling another method with a sequencer. Methode has to give back ITF
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfSubSequencer` | `` | INPUT |  |
+| `i_itfSubSequencer` | `ITF_FB_SeqControl` | INPUT |  |
 | `i_nOnError` | `INT` | INPUT |  |
 </details>
 <details>
@@ -159,7 +153,7 @@ Method for calling another method with a sequencer. Methode has to give back ITF
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfSubSequencer` | `` | INPUT |  |
+| `i_itfSubSequencer` | `ITF_FB_SeqControl` | INPUT |  |
 | `i_nOnReady` | `INT` | INPUT |  |
 </details>
 <details>

@@ -97,10 +97,10 @@ Get all alarms with a higher or same severity level as i_eMinSeverity
 <details>
 <summary><strong>m_GetCfgEventEntries</strong> → ARRAY[1..10] OF TcEventEntry</summary>
 
-Get cfg event entries
+Auto-generated description for GetCfgEventEntries (returns ARRAY[1..10] OF TcEventEntry).
 
 #### Returns
-**ARRAY[1..10] OF TcEventEntry**
+**ARRAY[1..10] OF TcEventEntry** - s ARRAY[1..10] OF TcEventEntry).
 </details>
 
 ## Properties
@@ -132,12 +132,12 @@ PROPERTY p_bStaRaised : BOOL
 </details>
 
 <details>
-<summary><strong>p_eAlarmState</strong></summary>
+<summary><strong>p_eAlarmState</strong> : <a href="E_Alarm_Severity-%28DUT%29-GSBF_Common">E_Alarm_Severity</a></summary>
 
 Highest active alarm state
 
 ```st
-PROPERTY p_eAlarmState
+PROPERTY p_eAlarmState : E_Alarm_Severity
 ```
 
 **Access:** Read
@@ -158,12 +158,12 @@ PROPERTY p_nStaNrOfAlarmHandlers : UINT
 </details>
 
 <details>
-<summary><strong>p_raitfAlarmHandlers</strong></summary>
+<summary><strong>p_raitfAlarmHandlers</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GSBF_Common">REFERENCE TO ARRAY[1..Param_Alarms.c_nMaxHandlersPerCollector] OF ITF_AlarmHandler</a></summary>
 
 Reference to list of interfaces of alarm handlers
 
 ```st
-PROPERTY p_raitfAlarmHandlers
+PROPERTY p_raitfAlarmHandlers : REFERENCE TO ARRAY[1..Param_Alarms.c_nMaxHandlersPerCollector] OF ITF_AlarmHandler
 ```
 
 **Access:** Read

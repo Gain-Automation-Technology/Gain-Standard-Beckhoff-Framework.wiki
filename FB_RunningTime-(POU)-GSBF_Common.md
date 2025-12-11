@@ -29,13 +29,13 @@ The total number of running hours, minuts and seconds can be reset.
 ```mermaid
 classDiagram
     class FB_RunningTime {
-        +m_Main()
-        +p_sInstancePath : FB_Base
         +i_bCmdReset : BOOL
         +i_bStaRunning : BOOL
         +q_nRunningHours : DINT
         +q_nRunningMinutes : DINT
         +q_nRunningSeconds : DINT
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main()
     }
 
     class FB_Base {
@@ -44,36 +44,30 @@ classDiagram
     FB_RunningTime --|> FB_Base : extends
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_bCmdReset` | `BOOL` | Request reset running hours |
-| `i_bStaRunning` | `BOOL` | Status running (enable counting) |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_bCmdReset` | `BOOL` |  | Request reset running hours |
+| `i_bStaRunning` | `BOOL` |  | Status running (enable counting) |
 
 
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_nRunningHours` | `DINT` | Actual running hours |
-| `q_nRunningMinutes` | `DINT` | Actual running minuts |
-| `q_nRunningSeconds` | `DINT` | Actual running seconds |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `q_nRunningHours` | `DINT` |  | Actual running hours |
+| `q_nRunningMinutes` | `DINT` |  | Actual running minuts |
+| `q_nRunningSeconds` | `DINT` |  | Actual running seconds |
 
 
 
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

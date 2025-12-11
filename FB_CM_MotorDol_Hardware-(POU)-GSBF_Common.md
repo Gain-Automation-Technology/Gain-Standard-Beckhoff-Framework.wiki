@@ -24,14 +24,14 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol/_Hardw
 ```mermaid
 classDiagram
     class FB_CM_MotorDol_Hardware {
-        +m_Main() : FB_Base
-        +p_itfFbForward
-        +p_itfFbReverse
-        +p_itfForward
-        +p_itfReverse
-        +p_itfStart
-        +p_itfThThermOk
-        +p_sInstancePath : FB_Base
+        +p_itfFbForward : ITF_DigitalInput
+        +p_itfFbReverse : ITF_DigitalInput
+        +p_itfForward : ITF_DigitalOutput
+        +p_itfReverse : ITF_DigitalOutput
+        +p_itfStart : ITF_DigitalOutput
+        +p_itfThThermOk : ITF_DigitalInput
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main() [FB_Base]
     }
 
     class FB_Base {
@@ -55,22 +55,16 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfFbForward` | `` | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
-| `p_itfFbReverse` | `` | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
-| `p_itfForward` | `` | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
-| `p_itfReverse` | `` | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
-| `p_itfStart` | `` | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
-| `p_itfThThermOk` | `` | FB_CM_MotorDol_Hardware | Get/Set hardware interface |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_itfFbForward` | `ITF_DigitalInput` |  | Get/Set hardware interface |
+| `p_itfFbReverse` | `ITF_DigitalInput` |  | Get/Set hardware interface |
+| `p_itfForward` | `ITF_DigitalOutput` |  | Get/Set hardware interface |
+| `p_itfReverse` | `ITF_DigitalOutput` |  | Get/Set hardware interface |
+| `p_itfStart` | `ITF_DigitalOutput` |  | Get/Set hardware interface |
+| `p_itfThThermOk` | `ITF_DigitalInput` |  | Get/Set hardware interface |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

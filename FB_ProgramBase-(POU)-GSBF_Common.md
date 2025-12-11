@@ -24,8 +24,8 @@ Source: [GSBF_Common/POUs/FB_ProgramBase.TcPOU](https://github.com/Gain-Automati
 ```mermaid
 classDiagram
     class FB_ProgramBase {
-        +m_Main() : FB_Base
-        +p_sInstancePath : FB_Base
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main() [FB_Base]
     }
 
     class FB_Base {
@@ -43,16 +43,10 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

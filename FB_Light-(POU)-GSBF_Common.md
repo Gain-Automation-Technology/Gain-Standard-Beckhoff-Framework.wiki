@@ -29,12 +29,12 @@ The time the light is on and/or off can be set for each.
 ```mermaid
 classDiagram
     class FB_Light {
-        +m_Main()
-        +p_itfConfig
-        +p_sInstancePath : FB_Base
         +i_bReqLightOn : BOOL
         +i_bReqFlashLight : BOOL
         +q_bStaLightOn : BOOL
+        +p_itfConfig : ITF_Light_Config
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main()
     }
 
     class FB_BaseExt {
@@ -49,35 +49,29 @@ classDiagram
     FB_Light ..|> ITF_Light : implements
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_bReqLightOn` | `BOOL` | Request light on |
-| `i_bReqFlashLight` | `BOOL` | Request light on (flashing) |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_bReqLightOn` | `BOOL` |  | Request light on |
+| `i_bReqFlashLight` | `BOOL` |  | Request light on (flashing) |
 
 
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_bStaLightOn` | `BOOL` | Status of the Light in button |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `q_bStaLightOn` | `BOOL` |  | Status of the Light in button |
 
 
 
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfConfig` | `` | FB_Light | Gets the interface to the configuration |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_itfConfig` | `ITF_Light_Config` |  | Gets the interface to the configuration |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

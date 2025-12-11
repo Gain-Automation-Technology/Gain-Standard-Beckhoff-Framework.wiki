@@ -23,7 +23,8 @@ classDiagram
         <<interface>>
         +p_bValue : BOOL
         +p_itfConfig : ITF_DigitalOutput_Config
-        +m_Force() BOOL
+        +m_ForceOff() BOOL
+        +m_ForceOn() BOOL
     }
 
     %% Styling
@@ -34,19 +35,27 @@ classDiagram
 ## Methods
 
 <details>
-<summary><strong>m_Force</strong> → BOOL</summary>
+<summary><strong>m_ForceOff</strong> → BOOL</summary>
 
-Force
+Auto-generated description for ForceOff (returns BOOL).
+
+#### Returns
+**BOOL** - s BOOL).
+</details>
+
+<details>
+<summary><strong>m_ForceOn</strong> → BOOL</summary>
+
+Auto-generated description for ForceOn (returns BOOL).
 
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bForce` | `BOOL` | INPUT | Set in force mode |
-| `i_bValue` | `BOOL` | INPUT | force value |
+| `i_bValue` | `BOOL` | INPUT |  |
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 ## Properties
@@ -65,12 +74,12 @@ PROPERTY p_bValue : BOOL
 </details>
 
 <details>
-<summary><strong>p_itfConfig</strong></summary>
+<summary><strong>p_itfConfig</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common">ITF_DigitalOutput_Config</a></summary>
 
 Gets the interface to the configuration
 
 ```st
-PROPERTY p_itfConfig
+PROPERTY p_itfConfig : ITF_DigitalOutput_Config
 ```
 
 **Access:** Read

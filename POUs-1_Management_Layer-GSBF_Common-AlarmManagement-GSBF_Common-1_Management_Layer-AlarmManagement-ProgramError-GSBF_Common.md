@@ -13,3 +13,6 @@
 - [F_ProgramError_Reset](F_ProgramError_Reset-(POU)-GSBF_Common)
 - [F_ProgramError_Set](F_ProgramError_Set-(POU)-GSBF_Common)
 
+## Related Data Types
+
+- [ST_ProgramError](ST_ProgramError-(DUT)-GSBF_Common)

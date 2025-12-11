@@ -28,17 +28,11 @@ classDiagram
     }
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_stCntrlBits` | `` |  |
-| `i_eActState` | `` |  |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_stCntrlBits` | `ST_PackML_CntrlCmdBits` |  |  |
+| `i_eActState` | `E_PackML_State` |  |  |
 
 
 

@@ -24,11 +24,11 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Base/_Statistics/FB_CM_Base_Statisti
 ```mermaid
 classDiagram
     class FB_CM_Base_Statistics {
+        +p_nCntFaults : ULINT
+        +p_sInstancePath : T_MaxString [FB_Base]
         +m_IncCntFaults()
         +m_Reset()
-        +m_Main() : FB_Base
-        +p_nCntFaults
-        +p_sInstancePath : FB_Base
+        +m_Main() [FB_Base]
     }
 
     class FB_BaseExt_Statistics {
@@ -52,28 +52,22 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_nCntFaults` | `ULINT` | FB_CM_Base_Statistics | Get/Set configuration |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_nCntFaults` | `ULINT` |  | Get/Set configuration |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>
 <summary><strong>m_IncCntFaults</strong></summary>
 
-Inc cnt faults
+Auto-generated description for IncCntFaults.
 </details>
 <details>
 <summary><strong>m_Reset</strong></summary>
 
-Reset state
+Auto-generated description for Reset.
 </details>
 <details>
 <summary><strong>m_Main <em>(inherited from <a href="FB_Base-%28POU%29-GSBF_Common">FB_Base</a>)</em></strong></summary>

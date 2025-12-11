@@ -25,12 +25,12 @@ Source: [GSBF_Common/POUs/1_Management_Layer/PackMLManagement/PackMLStatusManage
 ```mermaid
 classDiagram
     class FB_PackML_StatusManager {
-        +m_AddChild()
-        +m_Main()
-        +p_bStaEnabled
-        +p_itfStatusManager
-        +p_sInstancePath : FB_Base
         +q_astPackML_status : ARRAY[1..Param_packML.c_nMaxNrOfChildren] OF ST_PackML_Status
+        +p_bStaEnabled : BOOL
+        +p_itfStatusManager : ITF_PackML_StatusManager
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_AddChild() : BOOL
+        +m_Main()
     }
 
     class FB_Base {
@@ -49,38 +49,32 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_astPackML_status` | `` | Array with PackML statusses per FB_PackML |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `q_astPackML_status` | `ARRAY[1..Param_packML.c_nMaxNrOfChildren] OF ST_PackML_Status` |  | Array with PackML statusses per FB_PackML |
 
 
 
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bStaEnabled` | `BOOL` | FB_PackML_StatusManager |  |
-| `p_itfStatusManager` | `` | FB_PackML_StatusManager |  |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_bStaEnabled` | `BOOL` |  |  |
+| `p_itfStatusManager` | `ITF_PackML_StatusManager` |  |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>
 <summary><strong>m_AddChild</strong> → BOOL</summary>
 
-Add child
+Auto-generated description for AddChild (returns BOOL).
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfChild` | `` | INPUT |  |
+| `i_itfChild` | `ITF_PackML_Child` | INPUT |  |
 #### Returns
 **BOOL**
 </details>

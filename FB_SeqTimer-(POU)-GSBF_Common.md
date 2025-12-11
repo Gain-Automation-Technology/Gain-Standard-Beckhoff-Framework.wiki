@@ -29,11 +29,11 @@ As an output the FB gives the active step time and a boolean whether the step is
 ```mermaid
 classDiagram
     class FB_SeqTimer {
-        +m_Main()
-        +p_sInstancePath : FB_Base
         +i_nSeq : INT
         +q_tmStepTime : TIME
         +q_bEntry : BOOL
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main()
     }
 
     class FB_Base {
@@ -42,34 +42,28 @@ classDiagram
     FB_SeqTimer --|> FB_Base : extends
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_nSeq` | `INT` | Current Sequencer state |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_nSeq` | `INT` |  | Current Sequencer state |
 
 
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_tmStepTime` | `TIME` | Step active time |
-| `q_bEntry` | `BOOL` | 1st time step active (Entry) |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `q_tmStepTime` | `TIME` |  | Step active time |
+| `q_bEntry` | `BOOL` |  | 1st time step active (Entry) |
 
 
 
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

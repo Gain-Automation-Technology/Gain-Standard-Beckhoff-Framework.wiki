@@ -51,12 +51,12 @@ Unlocks the brake of the servo.
 ## Properties
 
 <details>
-<summary><strong>p_itfConfig</strong></summary>
+<summary><strong>p_itfConfig</strong> : <a href="ITF_CM_ServoAX5000_Config-%28ITF%29-GSBF_Common">ITF_CM_ServoAX5000_Config</a></summary>
 
 Gets the interface to the configuration
 
 ```st
-PROPERTY p_itfConfig
+PROPERTY p_itfConfig : ITF_CM_ServoAX5000_Config
 ```
 
 **Access:** Read
@@ -64,12 +64,12 @@ PROPERTY p_itfConfig
 </details>
 
 <details>
-<summary><strong>p_itfStatistics</strong></summary>
+<summary><strong>p_itfStatistics</strong> : <a href="ITF_CM_Base_Statistics-%28ITF%29-GSBF_Common">ITF_CM_Base_Statistics</a></summary>
 
 Gets the interface to the Statistics
 
 ```st
-PROPERTY p_itfStatistics
+PROPERTY p_itfStatistics : ITF_CM_Base_Statistics
 ```
 
 **Access:** Read

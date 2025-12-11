@@ -40,28 +40,28 @@ classDiagram
 <details>
 <summary><strong>m_StartFwd</strong> → BOOL</summary>
 
-Enable fwd
+Auto-generated description for StartFwd (returns BOOL).
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_StartRev</strong> → BOOL</summary>
 
-Enable rev
+Auto-generated description for StartRev (returns BOOL).
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_Stop</strong> → BOOL</summary>
 
-Disable functionality
+Auto-generated description for Stop (returns BOOL).
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 ## Properties

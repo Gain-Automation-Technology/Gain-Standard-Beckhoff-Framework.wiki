@@ -53,7 +53,7 @@ Move the motor to a specific position
 <details>
 <summary><strong>m_SetPosition</strong> → BOOL</summary>
 
-Set position
+Auto-generated description for SetPosition (returns BOOL).
 
 #### Parameters
 
@@ -62,7 +62,7 @@ Set position
 | `i_fActPosition` | `LREAL` | INPUT | Wanted actual position |
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 ## Properties
@@ -94,12 +94,12 @@ PROPERTY p_fStaPosition : LREAL
 </details>
 
 <details>
-<summary><strong>p_rstConfigAF</strong></summary>
+<summary><strong>p_rstConfigAF</strong> : <a href="ST_CM_MotorDol_AF_Config-%28DUT%29-GSBF_Common">REFERENCE TO ST_CM_MotorDol_AF_Config</a></summary>
 
 Property that returns reference to the motors configuration (ST_CM_MotorDol_AF_Config)
 
 ```st
-PROPERTY p_rstConfigAF
+PROPERTY p_rstConfigAF : REFERENCE TO ST_CM_MotorDol_AF_Config
 ```
 
 **Access:** Read

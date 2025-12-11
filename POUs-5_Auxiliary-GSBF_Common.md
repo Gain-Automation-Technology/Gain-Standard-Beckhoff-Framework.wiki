@@ -37,6 +37,8 @@
 
 - [5 Auxiliary-GSBF Common / Sequence (GSBF_Common)](5_Auxiliary-Sequence-GSBF_Common)
 
+- [5 Auxiliary-GSBF Common / Simulation (GSBF_Common)](5_Auxiliary-Simulation-GSBF_Common)
+
 - [5 Auxiliary-GSBF Common / Stack Light (GSBF_Common)](5_Auxiliary-StackLight-GSBF_Common)
 
 - [5 Auxiliary-GSBF Common / Statistics (GSBF_Common)](5_Auxiliary-Statistics-GSBF_Common)

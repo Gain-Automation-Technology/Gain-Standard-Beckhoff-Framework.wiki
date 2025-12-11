@@ -31,12 +31,12 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_stCfgEventEntry</strong></summary>
+<summary><strong>p_stCfgEventEntry</strong> : TcEventEntry</summary>
 
 Optional. Event entry
 
 ```st
-PROPERTY p_stCfgEventEntry
+PROPERTY p_stCfgEventEntry : TcEventEntry
 ```
 
 **Access:** Read/Write

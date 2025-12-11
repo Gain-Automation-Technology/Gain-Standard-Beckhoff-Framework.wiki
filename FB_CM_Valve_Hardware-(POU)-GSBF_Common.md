@@ -24,12 +24,12 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Valve/CM_Valve/_Hardware/FB_CM_Valve
 ```mermaid
 classDiagram
     class FB_CM_Valve_Hardware {
-        +m_Main() : FB_Base
-        +p_ItfFbOff
-        +p_ItfFbOn
-        +p_itfVvOff
-        +p_itfVvOn
-        +p_sInstancePath : FB_Base
+        +p_ItfFbOff : ITF_DigitalInput
+        +p_ItfFbOn : ITF_DigitalInput
+        +p_itfVvOff : ITF_DigitalOutput
+        +p_itfVvOn : ITF_DigitalOutput
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main() [FB_Base]
     }
 
     class FB_Base {
@@ -53,20 +53,14 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_ItfFbOff` | `` | FB_CM_Valve_Hardware | Get/Set hardware interface |
-| `p_ItfFbOn` | `` | FB_CM_Valve_Hardware | Get/Set hardware interface |
-| `p_itfVvOff` | `` | FB_CM_Valve_Hardware | Get/Set hardware interface |
-| `p_itfVvOn` | `` | FB_CM_Valve_Hardware | Get/Set hardware interface |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_ItfFbOff` | `ITF_DigitalInput` |  | Get/Set hardware interface |
+| `p_ItfFbOn` | `ITF_DigitalInput` |  | Get/Set hardware interface |
+| `p_itfVvOff` | `ITF_DigitalOutput` |  | Get/Set hardware interface |
+| `p_itfVvOn` | `ITF_DigitalOutput` |  | Get/Set hardware interface |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

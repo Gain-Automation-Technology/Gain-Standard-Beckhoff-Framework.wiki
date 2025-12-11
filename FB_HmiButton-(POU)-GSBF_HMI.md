@@ -28,9 +28,6 @@ As output, the FB gives the status of the button, as well as the rising and fall
 ```mermaid
 classDiagram
     class FB_HmiButton {
-        +m_Main()
-        +m_Reset()
-        +m_Set()
         +i_bEnable : BOOL
         +i_bProcessState : BOOL
         +i_bInvisible : BOOL
@@ -38,6 +35,9 @@ classDiagram
         +q_bState : BOOL
         +q_bStateOsr : BOOL
         +q_bStateOsf : BOOL
+        +m_Main()
+        +m_Reset()
+        +m_Set()
     }
 
     class FB_Base {
@@ -46,29 +46,23 @@ classDiagram
     FB_HmiButton --|> FB_Base : extends
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_bEnable` | `BOOL` | enable the operation of the button |
-| `i_bProcessState` | `BOOL` | Process state of the button	(i.e. feedback contact) |
-| `i_bInvisible` | `BOOL` | make the button invisible on the HMI |
-| `i_eCfgButtonType` | `` | configuration of the button: PUSHBUTTON or TOGGLEBUTTON |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_bEnable` | `BOOL` |  | enable the operation of the button |
+| `i_bProcessState` | `BOOL` |  | Process state of the button	(i.e. feedback contact) |
+| `i_bInvisible` | `BOOL` |  | make the button invisible on the HMI |
+| `i_eCfgButtonType` | `E_HmiButtonType` |  | configuration of the button: PUSHBUTTON or TOGGLEBUTTON |
 
 
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_bState` | `BOOL` | The actual status of the button: TRUE = pressed down |
-| `q_bStateOsr` | `BOOL` | Rising edge of the button state |
-| `q_bStateOsf` | `BOOL` | Falling edge of the button state |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `q_bState` | `BOOL` |  | The actual status of the button: TRUE = pressed down |
+| `q_bStateOsr` | `BOOL` |  | Rising edge of the button state |
+| `q_bStateOsf` | `BOOL` |  | Falling edge of the button state |
 
 
 
@@ -84,7 +78,7 @@ Main method of the FB
 <details>
 <summary><strong>m_Reset</strong></summary>
 
-Reset state
+Auto-generated description for Reset.
 </details>
 <details>
 <summary><strong>m_Set</strong></summary>

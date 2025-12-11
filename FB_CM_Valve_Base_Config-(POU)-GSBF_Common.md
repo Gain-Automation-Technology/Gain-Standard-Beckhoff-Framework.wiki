@@ -24,12 +24,12 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Valve/CM_Valve_Base/_Config/FB_CM_Va
 ```mermaid
 classDiagram
     class FB_CM_Valve_Base_Config {
-        +m_Main() : FB_Base
-        +p_bCfgBiStable
-        +p_bCfgStateOnError
-        +p_tmCfgBiStableDelay
-        +p_stCfgEventEntry : FB_CM_Base_Config
-        +p_sInstancePath : FB_Base
+        +p_bCfgBiStable : BOOL
+        +p_bCfgStateOnError : E_CM_Valve_Base_StateOnError_Type
+        +p_tmCfgBiStableDelay : TIME
+        +p_stCfgEventEntry : TcEventEntry [FB_CM_Base_Config]
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main() [FB_Base]
     }
 
     class FB_CM_Base_Config {
@@ -53,20 +53,14 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bCfgBiStable` | `BOOL` | FB_CM_Valve_Base_Config | Get/Set configuration |
-| `p_bCfgStateOnError` | `` | FB_CM_Valve_Base_Config | Get/Set configuration |
-| `p_tmCfgBiStableDelay` | `TIME` | FB_CM_Valve_Base_Config | Get/Set configuration |
-| `p_stCfgEventEntry` | `` | FB_CM_Base_Config | Optional. Event entry |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_bCfgBiStable` | `BOOL` |  | Get/Set configuration |
+| `p_bCfgStateOnError` | `E_CM_Valve_Base_StateOnError_Type` |  | Get/Set configuration |
+| `p_tmCfgBiStableDelay` | `TIME` |  | Get/Set configuration |
+| `p_stCfgEventEntry` | `TcEventEntry` | FB_CM_Base_Config | Optional. Event entry |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

@@ -24,14 +24,14 @@ Source: [GSBF_Common/POUs/1_Management_Layer/MachineControlsManagement/_Config/F
 ```mermaid
 classDiagram
     class FB_MachineControlsManager_Config {
-        +m_Main() : FB_Base
-        +p_aItfDiBtnStart
-        +p_aItfDiBtnStop
-        +p_itfDoStartButtonLight
-        +p_itfDoStopButtonLight
-        +p_itfStackLight
-        +p_tmStartButtonLight_FlashTime
-        +p_sInstancePath : FB_Base
+        +p_aItfDiBtnStart : ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStartButtons] OF ITF_DigitalInput_Config
+        +p_aItfDiBtnStop : ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStopButtons] OF ITF_DigitalInput_Config
+        +p_itfDoStartButtonLight : ITF_DigitalOutput_Config
+        +p_itfDoStopButtonLight : ITF_DigitalOutput_Config
+        +p_itfStackLight : ITF_StackLight_Config
+        +p_tmStartButtonLight_FlashTime : TIME
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main() [FB_Base]
     }
 
     class FB_BaseExt_Config {
@@ -55,22 +55,16 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_aItfDiBtnStart` | `` | FB_MachineControlsManager_Config | Get/Set configuration |
-| `p_aItfDiBtnStop` | `` | FB_MachineControlsManager_Config | Get/Set configuration |
-| `p_itfDoStartButtonLight` | `` | FB_MachineControlsManager_Config | Get/Set configuration |
-| `p_itfDoStopButtonLight` | `` | FB_MachineControlsManager_Config | Get/Set configuration |
-| `p_itfStackLight` | `` | FB_MachineControlsManager_Config | Get/Set configuration |
-| `p_tmStartButtonLight_FlashTime` | `TIME` | FB_MachineControlsManager_Config | Get/Set configuration |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_aItfDiBtnStart` | `ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStartButtons] OF ITF_DigitalInput_Config` |  | Get/Set configuration |
+| `p_aItfDiBtnStop` | `ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStopButtons] OF ITF_DigitalInput_Config` |  | Get/Set configuration |
+| `p_itfDoStartButtonLight` | `ITF_DigitalOutput_Config` |  | Get/Set configuration |
+| `p_itfDoStopButtonLight` | `ITF_DigitalOutput_Config` |  | Get/Set configuration |
+| `p_itfStackLight` | `ITF_StackLight_Config` |  | Get/Set configuration |
+| `p_tmStartButtonLight_FlashTime` | `TIME` |  | Get/Set configuration |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

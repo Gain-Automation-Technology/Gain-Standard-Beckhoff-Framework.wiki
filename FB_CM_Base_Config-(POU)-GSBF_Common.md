@@ -24,9 +24,9 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Base/_Config/FB_CM_Base_Config.TcPOU
 ```mermaid
 classDiagram
     class FB_CM_Base_Config {
-        +m_Main() : FB_Base
-        +p_stCfgEventEntry
-        +p_sInstancePath : FB_Base
+        +p_stCfgEventEntry : TcEventEntry
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main() [FB_Base]
     }
 
     class FB_BaseExt_Config {
@@ -50,17 +50,11 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_stCfgEventEntry` | `` | FB_CM_Base_Config | Optional. Event entry |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_stCfgEventEntry` | `TcEventEntry` |  | Optional. Event entry |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

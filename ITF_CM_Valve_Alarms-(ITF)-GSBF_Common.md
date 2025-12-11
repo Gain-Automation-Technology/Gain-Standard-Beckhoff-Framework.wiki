@@ -33,12 +33,12 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_itfAlmFeedbackBothOn</strong></summary>
+<summary><strong>p_itfAlmFeedbackBothOn</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GSBF_Common">ITF_AlarmHandler</a></summary>
 
 Get Alarm
 
 ```st
-PROPERTY p_itfAlmFeedbackBothOn
+PROPERTY p_itfAlmFeedbackBothOn : ITF_AlarmHandler
 ```
 
 **Access:** Read
@@ -46,12 +46,12 @@ PROPERTY p_itfAlmFeedbackBothOn
 </details>
 
 <details>
-<summary><strong>p_itfAlmFeedbackOff</strong></summary>
+<summary><strong>p_itfAlmFeedbackOff</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GSBF_Common">ITF_AlarmHandler</a></summary>
 
 Get Alarm
 
 ```st
-PROPERTY p_itfAlmFeedbackOff
+PROPERTY p_itfAlmFeedbackOff : ITF_AlarmHandler
 ```
 
 **Access:** Read
@@ -59,12 +59,12 @@ PROPERTY p_itfAlmFeedbackOff
 </details>
 
 <details>
-<summary><strong>p_itfAlmFeedbackOn</strong></summary>
+<summary><strong>p_itfAlmFeedbackOn</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GSBF_Common">ITF_AlarmHandler</a></summary>
 
 Get Alarm
 
 ```st
-PROPERTY p_itfAlmFeedbackOn
+PROPERTY p_itfAlmFeedbackOn : ITF_AlarmHandler
 ```
 
 **Access:** Read

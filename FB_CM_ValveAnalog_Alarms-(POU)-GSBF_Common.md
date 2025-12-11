@@ -24,10 +24,10 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Valve/CM_ValveAnalog/_Alarms/FB_CM_V
 ```mermaid
 classDiagram
     class FB_CM_ValveAnalog_Alarms {
-        +m_Main() : FB_Base
-        +p_itfAlmFeedbackPosition
-        +p_itfAlmNotMoving
-        +p_sInstancePath : FB_Base
+        +p_itfAlmFeedbackPosition : ITF_AlarmHandler
+        +p_itfAlmNotMoving : ITF_AlarmHandler
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main() [FB_Base]
     }
 
     class FB_Base {
@@ -51,18 +51,12 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfAlmFeedbackPosition` | `` | FB_CM_ValveAnalog_Alarms | Get Alarm |
-| `p_itfAlmNotMoving` | `` | FB_CM_ValveAnalog_Alarms | Get Alarm |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_itfAlmFeedbackPosition` | `ITF_AlarmHandler` |  | Get Alarm |
+| `p_itfAlmNotMoving` | `ITF_AlarmHandler` |  | Get Alarm |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

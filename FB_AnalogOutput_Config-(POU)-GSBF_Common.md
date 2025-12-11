@@ -24,13 +24,13 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/AnalogOutput/_Config/FB_AnalogOutput_Co
 ```mermaid
 classDiagram
     class FB_AnalogOutput_Config {
-        +m_Main() : FB_Base
-        +p_bLimitValToMinMax : FB_Analog_Config
-        +p_fInMax : FB_Analog_Config
-        +p_fInMin : FB_Analog_Config
-        +p_fOutMax : FB_Analog_Config
-        +p_fOutMin : FB_Analog_Config
-        +p_sInstancePath : FB_Base
+        +p_bLimitValToMinMax : Bool [FB_Analog_Config]
+        +p_fInMax : LReal [FB_Analog_Config]
+        +p_fInMin : LReal [FB_Analog_Config]
+        +p_fOutMax : LReal [FB_Analog_Config]
+        +p_fOutMin : LReal [FB_Analog_Config]
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main() [FB_Base]
     }
 
     class FB_Analog_Config {
@@ -54,21 +54,15 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_bLimitValToMinMax` | `Bool` | FB_Analog_Config | Get/Set configuration |
 | `p_fInMax` | `LReal` | FB_Analog_Config | Get/Set configuration |
 | `p_fInMin` | `LReal` | FB_Analog_Config | Get/Set configuration |
 | `p_fOutMax` | `LReal` | FB_Analog_Config | Get/Set configuration |
 | `p_fOutMin` | `LReal` | FB_Analog_Config | Get/Set configuration |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

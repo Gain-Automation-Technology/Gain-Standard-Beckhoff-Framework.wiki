@@ -16,6 +16,9 @@ This documentation is your gateway to the Gain Standard Beckhoff Framework. A co
 >
 > **🐞 Found a bug or want to request a feature?**  
 > Please use the [GitHub Issues tab](https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework/issues) to report bugs or suggest new features.
+>
+> **🤝 Want to contribute?**  
+> Check out our [How to Contribute](Contribute) guide to get started!
 
 ---
 ## 📚 Quick Reference

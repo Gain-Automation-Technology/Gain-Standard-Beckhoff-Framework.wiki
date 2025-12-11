@@ -27,13 +27,13 @@ Function to create a pulse with an adjustable time ON and OFF.
 ```mermaid
 classDiagram
     class FB_FlashPulse {
-        +m_Main()
-        +p_sInstancePath : FB_Base
         +i_bEnable : BOOL
         +i_tmON : TIME
         +i_tmOFF : TIME
         +q_bStaActive : BOOL
         +q_bStaActiveOsr : BOOL
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main()
     }
 
     class FB_Base {
@@ -42,36 +42,30 @@ classDiagram
     FB_FlashPulse --|> FB_Base : extends
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_bEnable` | `BOOL` | Enable |
-| `i_tmON` | `TIME` | Time Q = TRUE |
-| `i_tmOFF` | `TIME` | Time Q = FALSE |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_bEnable` | `BOOL` |  | Enable |
+| `i_tmON` | `TIME` |  | Time Q = TRUE |
+| `i_tmOFF` | `TIME` |  | Time Q = FALSE |
 
 
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_bStaActive` | `BOOL` | Output pulse on. |
-| `q_bStaActiveOsr` | `BOOL` | One shot rising at pulse on. |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `q_bStaActive` | `BOOL` |  | Output pulse on. |
+| `q_bStaActiveOsr` | `BOOL` |  | One shot rising at pulse on. |
 
 
 
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

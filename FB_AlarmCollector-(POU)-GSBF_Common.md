@@ -27,25 +27,25 @@ Collects all alarm handlers into a list, Collects all alarm action states of con
 ```mermaid
 classDiagram
     class FB_AlarmCollector {
-        +m_AddAlarmCollector()
-        +m_AddAlarmHandler()
-        +m_CmdClear()
-        +m_GetActiveAlarms()
-        +m_GetCfgEventEntries()
-        +m_Main()
-        +p_bStaDisabled
-        +p_bStaRaised
-        +p_eAlarmState
-        +p_nStaNrOfAlarmHandlers
-        +p_raitfAlarmHandlers
-        +p_stCfgEventEntry
-        +p_sInstancePath : FB_Base
         +i_bReqEnable : BOOL
         +i_bReqReset : BOOL
         +i_itfAlarmCollector_Parent : ITF_AlarmCollector
         +q_bReqReset : BOOL
         +q_bOsrReset : BOOL
         +q_bOsfReset : BOOL
+        +p_bStaDisabled : BOOL
+        +p_bStaRaised : BOOL
+        +p_eAlarmState : E_Alarm_Severity
+        +p_nStaNrOfAlarmHandlers : UINT
+        +p_raitfAlarmHandlers : REFERENCE TO ARRAY[1..Param_Alarms.c_nMaxHandlersPerCollector] OF ITF_AlarmHandler
+        +p_stCfgEventEntry : TcEventEntry
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_AddAlarmCollector() : BOOL
+        +m_AddAlarmHandler() : BOOL
+        +m_CmdClear()
+        +m_GetActiveAlarms() : UINT
+        +m_GetCfgEventEntries() : ARRAY[1..10] OF TcEventEntry
+        +m_Main()
     }
 
     class FB_BaseExt {
@@ -60,43 +60,37 @@ classDiagram
     FB_AlarmCollector ..|> ITF_AlarmCollector : implements
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_bReqEnable` | `BOOL` | Enable (1 = enabled) |
-| `i_bReqReset` | `BOOL` | Reset message (1 = reset) |
-| `i_itfAlarmCollector_Parent` | `` | Interface to parent alarm collector |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_bReqEnable` | `BOOL` |  | Enable (1 = enabled) |
+| `i_bReqReset` | `BOOL` |  | Reset message (1 = reset) |
+| `i_itfAlarmCollector_Parent` | `ITF_AlarmCollector` |  | Interface to parent alarm collector |
 
 
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_bReqReset` | `BOOL` |  |
-| `q_bOsrReset` | `BOOL` |  |
-| `q_bOsfReset` | `BOOL` |  |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `q_bReqReset` | `BOOL` |  |  |
+| `q_bOsrReset` | `BOOL` |  |  |
+| `q_bOsfReset` | `BOOL` |  |  |
 
 
 
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bStaDisabled` | `BOOL` | FB_AlarmCollector | If true, the alarmcollector is disabled. |
-| `p_bStaRaised` | `BOOL` | FB_AlarmCollector | An alarm is raised |
-| `p_eAlarmState` | `` | FB_AlarmCollector | Highest active alarm state |
-| `p_nStaNrOfAlarmHandlers` | `UINT` | FB_AlarmCollector | Actual number of assigned alarm handlers to the list of alarm handlers |
-| `p_raitfAlarmHandlers` | `` | FB_AlarmCollector | Reference to list of interfaces of alarm handlers |
-| `p_stCfgEventEntry` | `` | FB_AlarmCollector | Optional. Event entry |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_bStaDisabled` | `BOOL` |  | If true, the alarmcollector is disabled. |
+| `p_bStaRaised` | `BOOL` |  | An alarm is raised |
+| `p_eAlarmState` | `E_Alarm_Severity` |  | Highest active alarm state |
+| `p_nStaNrOfAlarmHandlers` | `UINT` |  | Actual number of assigned alarm handlers to the list of alarm handlers |
+| `p_raitfAlarmHandlers` | `REFERENCE TO ARRAY[1..Param_Alarms.c_nMaxHandlersPerCollector] OF ITF_AlarmHandler` |  | Reference to list of interfaces of alarm handlers |
+| `p_stCfgEventEntry` | `TcEventEntry` |  | Optional. Event entry |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>
@@ -107,7 +101,7 @@ Method to assign a child alarm collector to the list of child alarm collectors a
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfAlarmCollector` | `` | INPUT |  |
+| `i_itfAlarmCollector` | `ITF_AlarmCollector` | INPUT |  |
 #### Returns
 **BOOL**
 </details>
@@ -119,7 +113,7 @@ Method to assign an alarm handler to the list of alarm handlers at the alarm col
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfAlarmHandler` | `` | INPUT |  |
+| `i_itfAlarmHandler` | `ITF_AlarmHandler` | INPUT |  |
 #### Returns
 **BOOL**
 </details>
@@ -136,16 +130,16 @@ Get all alarms with a higher or same severity level as i_eMinSeverity
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_eMinSeverity` | `` | INPUT | Minimum serverity level of alarm to add to list |
-| `i_eMaxSeverity` | `` | INPUT | Minimum serverity level of alarm to add to list |
-| `q_aitfAlarms` | `` | OUTPUT | Result |
+| `i_eMinSeverity` | `E_Alarm_Severity` | INPUT | Minimum serverity level of alarm to add to list |
+| `i_eMaxSeverity` | `E_Alarm_Severity` | INPUT | Minimum serverity level of alarm to add to list |
+| `q_aitfAlarms` | `ARRAY[1..Param_Alarms.c_nMaxNrOfListEntries] OF ITF_AlarmHandler` | OUTPUT | Result |
 #### Returns
 **UINT**
 </details>
 <details>
 <summary><strong>m_GetCfgEventEntries</strong> → ARRAY[1..10] OF TcEventEntry</summary>
 
-Get cfg event entries
+Auto-generated description for GetCfgEventEntries (returns ARRAY[1..10] OF TcEventEntry).
 #### Returns
 **ARRAY[1..10] OF TcEventEntry**
 </details>

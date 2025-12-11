@@ -32,26 +32,20 @@ classDiagram
     }
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_bValue` | `BOOL` | Unfiltered input value |
-| `i_tmOnDelay` | `TIME` | Delay time on |
-| `i_tmOffDelay` | `TIME` | Delay time off |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_bValue` | `BOOL` |  | Unfiltered input value |
+| `i_tmOnDelay` | `TIME` |  | Delay time on |
+| `i_tmOffDelay` | `TIME` |  | Delay time off |
 
 
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_bValueFiltered` | `BOOL` | Filtered output value |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `q_bValueFiltered` | `BOOL` |  | Filtered output value |
 
 
 

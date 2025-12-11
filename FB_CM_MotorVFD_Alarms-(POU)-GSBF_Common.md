@@ -24,10 +24,10 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorVFD/_Alarms/FB_CM_Moto
 ```mermaid
 classDiagram
     class FB_CM_MotorVFD_Alarms {
-        +m_Main() : FB_Base
-        +p_itfAlmDriveOverload
-        +p_itfAlmThermal
-        +p_sInstancePath : FB_Base
+        +p_itfAlmDriveOverload : ITF_AlarmHandler
+        +p_itfAlmThermal : ITF_AlarmHandler
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main() [FB_Base]
     }
 
     class FB_Base {
@@ -51,18 +51,12 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfAlmDriveOverload` | `` | FB_CM_MotorVFD_Alarms | Get/Set alarm interface |
-| `p_itfAlmThermal` | `` | FB_CM_MotorVFD_Alarms | Get/Set alarm interface |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_itfAlmDriveOverload` | `ITF_AlarmHandler` |  | Get/Set alarm interface |
+| `p_itfAlmThermal` | `ITF_AlarmHandler` |  | Get/Set alarm interface |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

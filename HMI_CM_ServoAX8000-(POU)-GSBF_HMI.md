@@ -24,8 +24,8 @@ Source: [GSBF_HMI/POUs/4_Control_Modules/HMI_CM_Servo/HMI_CM_ServoAX8000.TcPOU](
 ```mermaid
 classDiagram
     class HMI_CM_ServoAX8000 {
-        +m_HmiUpdateStates()
         +i_eCfgMoveAbs : E_HMI_CM_SERVO_MoveAbsMode_Direction
+        +m_HmiUpdateStates()
     }
 
     class FB_HMI_Base {
@@ -34,16 +34,10 @@ classDiagram
     HMI_CM_ServoAX8000 --|> FB_HMI_Base : extends
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_eCfgMoveAbs` | `` | Used move function to move to a requested position |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_eCfgMoveAbs` | `E_HMI_CM_SERVO_MoveAbsMode_Direction` |  | Used move function to move to a requested position |
 
 
 
@@ -58,5 +52,5 @@ classDiagram
 <details>
 <summary><strong>m_HmiUpdateStates</strong></summary>
 
-Hmi update states
+Auto-generated description for HmiUpdateStates.
 </details>

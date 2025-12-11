@@ -24,15 +24,15 @@ Source: [GSBF_Common/POUs/5_Auxiliary/StackLight/_Config/FB_StackLight_Config.Tc
 ```mermaid
 classDiagram
     class FB_StackLight_Config {
-        +m_Main() : FB_Base
-        +p_itfDoHorn
-        +p_itfDoStackLight_Blue
-        +p_itfDoStackLight_Green
-        +p_itfDoStackLight_Orange
-        +p_itfDoStackLight_Red
-        +p_itfDoStackLight_White
-        +p_tmStackLight_FlashTime
-        +p_sInstancePath : FB_Base
+        +p_itfDoHorn : ITF_DigitalOutput_Config
+        +p_itfDoStackLight_Blue : ITF_DigitalOutput_Config
+        +p_itfDoStackLight_Green : ITF_DigitalOutput_Config
+        +p_itfDoStackLight_Orange : ITF_DigitalOutput_Config
+        +p_itfDoStackLight_Red : ITF_DigitalOutput_Config
+        +p_itfDoStackLight_White : ITF_DigitalOutput_Config
+        +p_tmStackLight_FlashTime : TIME
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main() [FB_Base]
     }
 
     class FB_BaseExt_Config {
@@ -56,23 +56,17 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfDoHorn` | `` | FB_StackLight_Config | Get/Set configuration |
-| `p_itfDoStackLight_Blue` | `` | FB_StackLight_Config | Get/Set configuration |
-| `p_itfDoStackLight_Green` | `` | FB_StackLight_Config | Get/Set configuration |
-| `p_itfDoStackLight_Orange` | `` | FB_StackLight_Config | Get/Set configuration |
-| `p_itfDoStackLight_Red` | `` | FB_StackLight_Config | Get/Set configuration |
-| `p_itfDoStackLight_White` | `` | FB_StackLight_Config | Get/Set configuration |
-| `p_tmStackLight_FlashTime` | `TIME` | FB_StackLight_Config | Get/Set configuration |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_itfDoHorn` | `ITF_DigitalOutput_Config` |  | Get/Set configuration |
+| `p_itfDoStackLight_Blue` | `ITF_DigitalOutput_Config` |  | Get/Set configuration |
+| `p_itfDoStackLight_Green` | `ITF_DigitalOutput_Config` |  | Get/Set configuration |
+| `p_itfDoStackLight_Orange` | `ITF_DigitalOutput_Config` |  | Get/Set configuration |
+| `p_itfDoStackLight_Red` | `ITF_DigitalOutput_Config` |  | Get/Set configuration |
+| `p_itfDoStackLight_White` | `ITF_DigitalOutput_Config` |  | Get/Set configuration |
+| `p_tmStackLight_FlashTime` | `TIME` |  | Get/Set configuration |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

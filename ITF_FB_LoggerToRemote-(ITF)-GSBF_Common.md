@@ -59,12 +59,12 @@ PROPERTY p_nIdReaded : UDINT
 </details>
 
 <details>
-<summary><strong>p_stLogData</strong></summary>
+<summary><strong>p_stLogData</strong> : <a href="ST_FB_LoggerToRemote-%28DUT%29-GSBF_Common">ST_FB_LoggerToRemote</a></summary>
 
 Data that can be readed by remote
 
 ```st
-PROPERTY p_stLogData
+PROPERTY p_stLogData : ST_FB_LoggerToRemote
 ```
 
 **Access:** Read/Write

@@ -27,8 +27,6 @@ PID Controller.
 ```mermaid
 classDiagram
     class FB_PidController {
-        +m_Main()
-        +p_sInstancePath : FB_Base
         +i_bEnable : BOOL
         +i_fMinOutputValue : LREAL
         +i_fMaxOutputValue : LREAL
@@ -42,6 +40,8 @@ classDiagram
         +i_tmDt : TIME
         +q_fStaOutput : LREAL
         +q_fErrorValue : LREAL
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main()
     }
 
     class FB_Base {
@@ -50,44 +50,38 @@ classDiagram
     FB_PidController --|> FB_Base : extends
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_bEnable` | `BOOL` | Enable |
-| `i_fMinOutputValue` | `LREAL` | Minimal limit for output value |
-| `i_fMaxOutputValue` | `LREAL` | Maximum limit for output value |
-| `i_fOutputOffsetValue` | `LREAL` | Output offset |
-| `i_fSetpoint` | `LREAL` | Setpoint value, target value |
-| `i_fProcesValue` | `LREAL` | Proces value, actual value |
-| `i_fDeadbandWidthSetpointRatio` | `LREAL` | ratio : 1.0 = 100% , 0.0 = 0% |
-| `i_fKp` | `LREAL` | Proportional gain constant |
-| `i_fKi` | `LREAL` | Integral gain constant |
-| `i_fKd` | `LREAL` | Derivative gain constant |
-| `i_tmDt` | `TIME` | PID cycle time |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_bEnable` | `BOOL` |  | Enable |
+| `i_fMinOutputValue` | `LREAL` |  | Minimal limit for output value |
+| `i_fMaxOutputValue` | `LREAL` |  | Maximum limit for output value |
+| `i_fOutputOffsetValue` | `LREAL` |  | Output offset |
+| `i_fSetpoint` | `LREAL` |  | Setpoint value, target value |
+| `i_fProcesValue` | `LREAL` |  | Proces value, actual value |
+| `i_fDeadbandWidthSetpointRatio` | `LREAL` |  | ratio : 1.0 = 100% , 0.0 = 0% |
+| `i_fKp` | `LREAL` |  | Proportional gain constant |
+| `i_fKi` | `LREAL` |  | Integral gain constant |
+| `i_fKd` | `LREAL` |  | Derivative gain constant |
+| `i_tmDt` | `TIME` |  | PID cycle time |
 
 
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_fStaOutput` | `LREAL` | Output value |
-| `q_fErrorValue` | `LREAL` | Error value |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `q_fStaOutput` | `LREAL` |  | Output value |
+| `q_fErrorValue` | `LREAL` |  | Error value |
 
 
 
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

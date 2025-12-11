@@ -8,6 +8,7 @@
 
 **Version:** 1.0.0.0
 
+Gain Standard Beckhoff Framework or GSBF in shorthand. Contains many generic building blocks for implementing control software for machine and process installations.
 
 ---
 
@@ -72,8 +73,55 @@ _No libraries depend on this library._
 </ul>
 </div>
 
+
 ---
 
+<details><summary><strong>🔧 POUs</strong> (3)</summary>
+
+### Function Blocks (FB)
+- [CM_Servo_CammingAddon](CM_Servo_CammingAddon-(POU)-GSBF_Camming)
+- [FB_CalcMasterPosFromCamTable](FB_CalcMasterPosFromCamTable-(POU)-GSBF_Camming)
+- [FB_CamTableCalcMasterPosition](FB_CamTableCalcMasterPosition-(POU)-GSBF_Camming)
+
+### Functions (FUN)
+_No Functions found._
+
+### Programs (PRG)
+_No Programs found._
+
+### Other POUs
+_No other POUs found._
+
+
+</details>
+
+
+---
+
+<details><summary><strong>📊 Data Types (DUTs)</strong> (1)</summary>
+
+### Enumerations (ENUM)
+- [E_CalcMasterPos](E_CalcMasterPos-(DUT)-GSBF_Camming)
+
+### Structures (STRUCT)
+_No Structures found._
+
+### Unions (UNION)
+_No Unions found._
+
+### Other Data Types
+_No other Data Types found._
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+---
 
 
 ## 🔗 Quick Links

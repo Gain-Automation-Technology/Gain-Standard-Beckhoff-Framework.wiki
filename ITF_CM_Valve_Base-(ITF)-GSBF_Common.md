@@ -39,28 +39,28 @@ classDiagram
 <details>
 <summary><strong>m_Off</strong> → BOOL</summary>
 
-Off
+Auto-generated description for Off (returns BOOL).
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_On</strong> → BOOL</summary>
 
-On
+Auto-generated description for On (returns BOOL).
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_Release</strong> → BOOL</summary>
 
-Release
+Auto-generated description for Release (returns BOOL).
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 ## Properties

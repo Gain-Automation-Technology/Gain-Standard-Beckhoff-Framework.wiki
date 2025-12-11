@@ -31,12 +31,12 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_itfAlmNotReady</strong></summary>
+<summary><strong>p_itfAlmNotReady</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GSBF_Common">ITF_AlarmHandler</a></summary>
 
 Get/Set alarm interface
 
 ```st
-PROPERTY p_itfAlmNotReady
+PROPERTY p_itfAlmNotReady : ITF_AlarmHandler
 ```
 
 **Access:** Read

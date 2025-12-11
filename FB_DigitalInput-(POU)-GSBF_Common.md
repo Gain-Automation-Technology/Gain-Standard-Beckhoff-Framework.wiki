@@ -28,18 +28,17 @@ Locally, simulation value can be set to overwrite the hardware value
 ```mermaid
 classDiagram
     class FB_DigitalInput {
+        +p_bStaValue : BOOL
+        +p_bStaValueOsf : BOOL
+        +p_bStaValueOsr : BOOL
+        +p_bStaValueRaw : BOOL
+        +p_bStaValueRawOsf : BOOL
+        +p_bStaValueRawOsr : BOOL
+        +p_itfConfig : ITF_DigitalInput_Config
+        +p_sInstancePath : T_MaxString [FB_Base]
         +m_Filter()
-        +m_Force()
         +m_Main()
         +m_Simulation()
-        +p_bStaValue
-        +p_bStaValueOsf
-        +p_bStaValueOsr
-        +p_bStaValueRaw
-        +p_bStaValueRawOsf
-        +p_bStaValueRawOsr
-        +p_itfConfig
-        +p_sInstancePath : FB_Base
     }
 
     class FB_BaseExt {
@@ -63,23 +62,17 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bStaValue` | `BOOL` | FB_DigitalInput | Filtered value input (can be inverted) |
-| `p_bStaValueOsf` | `BOOL` | FB_DigitalInput | Filtered value input (can be inverted) one shot falling edge value input |
-| `p_bStaValueOsr` | `BOOL` | FB_DigitalInput | Filtered value input (can be inverted) one shot rising edge value input |
-| `p_bStaValueRaw` | `BOOL` | FB_DigitalInput | Unfiltered value input (can be inverted) |
-| `p_bStaValueRawOsf` | `BOOL` | FB_DigitalInput | Unfiltered value input (can be inverted) one shot falling edge raw value input |
-| `p_bStaValueRawOsr` | `BOOL` | FB_DigitalInput | Unfiltered value input (can be inverted) one shot rising edge raw value input |
-| `p_itfConfig` | `` | FB_DigitalInput | Gets the interface to the configuration |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_bStaValue` | `BOOL` |  | Filtered value input (can be inverted) |
+| `p_bStaValueOsf` | `BOOL` |  | Filtered value input (can be inverted) one shot falling edge value input |
+| `p_bStaValueOsr` | `BOOL` |  | Filtered value input (can be inverted) one shot rising edge value input |
+| `p_bStaValueRaw` | `BOOL` |  | Unfiltered value input (can be inverted) |
+| `p_bStaValueRawOsf` | `BOOL` |  | Unfiltered value input (can be inverted) one shot falling edge raw value input |
+| `p_bStaValueRawOsr` | `BOOL` |  | Unfiltered value input (can be inverted) one shot rising edge raw value input |
+| `p_itfConfig` | `ITF_DigitalInput_Config` |  | Gets the interface to the configuration |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>
@@ -94,18 +87,6 @@ The other osr and osf signals during the 60s are ignored! Loss of signals is pos
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_bValue` | `BOOL` | INPUT |  |
-</details>
-<details>
-<summary><strong>m_Force</strong></summary>
-
-Method to turn the forcing on and set force value with i_bValue, overrules simulation mode.
-Returns TRUE if forcing is turned ON.
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_bForce` | `BOOL` | INPUT | Set in force mode |
-| `i_bValue` | `BOOL` | INPUT | force value |
 </details>
 <details>
 <summary><strong>m_Main</strong></summary>

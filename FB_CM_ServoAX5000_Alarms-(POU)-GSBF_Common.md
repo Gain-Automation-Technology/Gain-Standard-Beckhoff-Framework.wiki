@@ -24,16 +24,16 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_ServoAX5000/_Alarms/FB_CM_
 ```mermaid
 classDiagram
     class FB_CM_ServoAX5000_Alarms {
-        +m_Main() : FB_Base
-        +p_itfAlmNotRef
-        +p_itfAlmRefRunning
-        +p_itfAlmRefToLong
-        +p_itfAlmServoDrive
-        +p_itfAlmNotReady : FB_CM_Servo_Base_Alarms
-        +p_itfAlmAxis : FB_CM_Encoder_Base_Alarms
-        +p_itfAlmServoCommand : FB_CM_Encoder_Base_Alarms
-        +p_itfAlmWriteEncoderOffset : FB_CM_Encoder_Base_Alarms
-        +p_sInstancePath : FB_Base
+        +p_itfAlmNotRef : ITF_AlarmHandler
+        +p_itfAlmRefRunning : ITF_AlarmHandler
+        +p_itfAlmRefToLong : ITF_AlarmHandler
+        +p_itfAlmServoDrive : ITF_AlarmHandler
+        +p_itfAlmNotReady : ITF_AlarmHandler [FB_CM_Servo_Base_Alarms]
+        +p_itfAlmAxis : ITF_AlarmHandler [FB_CM_Encoder_Base_Alarms]
+        +p_itfAlmServoCommand : ITF_AlarmHandler [FB_CM_Encoder_Base_Alarms]
+        +p_itfAlmWriteEncoderOffset : ITF_AlarmHandler [FB_CM_Encoder_Base_Alarms]
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main() [FB_Base]
     }
 
     class FB_CM_Servo_Base_Alarms {
@@ -57,24 +57,18 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfAlmNotRef` | `` | FB_CM_ServoAX5000_Alarms | Get/Set alarm interface |
-| `p_itfAlmRefRunning` | `` | FB_CM_ServoAX5000_Alarms | Get/Set alarm interface |
-| `p_itfAlmRefToLong` | `` | FB_CM_ServoAX5000_Alarms | Get/Set alarm interface |
-| `p_itfAlmServoDrive` | `` | FB_CM_ServoAX5000_Alarms | Get/Set alarm interface |
-| `p_itfAlmNotReady` | `` | FB_CM_Servo_Base_Alarms | Get/Set alarm interface |
-| `p_itfAlmAxis` | `` | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
-| `p_itfAlmServoCommand` | `` | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
-| `p_itfAlmWriteEncoderOffset` | `` | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_itfAlmNotRef` | `ITF_AlarmHandler` |  | Get/Set alarm interface |
+| `p_itfAlmRefRunning` | `ITF_AlarmHandler` |  | Get/Set alarm interface |
+| `p_itfAlmRefToLong` | `ITF_AlarmHandler` |  | Get/Set alarm interface |
+| `p_itfAlmServoDrive` | `ITF_AlarmHandler` |  | Get/Set alarm interface |
+| `p_itfAlmNotReady` | `ITF_AlarmHandler` | FB_CM_Servo_Base_Alarms | Get/Set alarm interface |
+| `p_itfAlmAxis` | `ITF_AlarmHandler` | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
+| `p_itfAlmServoCommand` | `ITF_AlarmHandler` | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
+| `p_itfAlmWriteEncoderOffset` | `ITF_AlarmHandler` | FB_CM_Encoder_Base_Alarms | Get/Set alarm interface |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

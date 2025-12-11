@@ -27,12 +27,12 @@ This CM adds the functionality to a CM_ServoX to use camming functions.
 ```mermaid
 classDiagram
     class CM_Servo_CammingAddon {
-        +FB_init()
+        +q_bCamInSync : BOOL
+        +p_itfAxis : ITF_CM_Encoder_Base
+        +FB_init() : BOOL
         +m_CamIn()
         +m_CamScale()
         +m_Main()
-        +p_itfAxis
-        +q_bCamInSync : BOOL
     }
 
     class FB_Base {
@@ -51,25 +51,19 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_bCamInSync` | `BOOL` | CAM IN in sync > axis is coupled and cam is queued |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `q_bCamInSync` | `BOOL` |  | CAM IN in sync > axis is coupled and cam is queued |
 
 
 
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfAxis` | `` | CM_Servo_CammingAddon |  |
+| `p_itfAxis` | `ITF_CM_Encoder_Base` |  |  |
 
 ## Methods
 <details>
@@ -82,7 +76,7 @@ Module initialization, set initial data, set interface connection to base CM.
 |------|------|-----------|-------------|
 | `bInitRetains` | `BOOL` | INPUT | if TRUE, the retain variables are initialized (warm start / cold start) |
 | `bInCopyCode` | `BOOL` | INPUT | if TRUE, the instance afterwards gets moved into the copy code (online change) |
-| `i_itfCM_Encoder` | `` | INPUT | Interface to Axis |
+| `i_itfCM_Encoder` | `ITF_CM_Encoder_Base` | INPUT | Interface to Axis |
 #### Returns
 **BOOL**
 </details>
@@ -105,13 +99,13 @@ Returns TRUE if cam-coupling was succesful
 | `i_bSlaveOffsetIsRelative` | `BOOL` | INPUT | slave offset is relative |
 | `i_nCamTableId` | `UINT` | INPUT | Cam table ID |
 | `i_fMasterActivationPos` | `LREAL` | INPUT | Scaling pos on Master Cam |
-| `i_mcCamOperationMode` | `` | INPUT | Cam operation mode |
-| `i_InterpolationType` | `` | INPUT | Cam Interpolation type |
+| `i_mcCamOperationMode` | `MC_CamOperationMode` | INPUT | Cam operation mode |
+| `i_InterpolationType` | `MC_InterpolationType` | INPUT | Cam Interpolation type |
 | `i_nReferenceCamTableID` | `UINT` | INPUT | Referenced cam id |
-| `i_mcCamActivationMode` | `` | INPUT | Cam Activation mode > default instantaneous |
-| `i_mcMasterScalingMode` | `` | INPUT | Master scaling mode > default scaling off |
-| `i_mcSlaveScalingMode` | `` | INPUT | Slave scaling mode > default auto offset |
-| `i_itfMaster` | `` | INPUT |  |
+| `i_mcCamActivationMode` | `MC_CamActivationMode` | INPUT | Cam Activation mode > default instantaneous |
+| `i_mcMasterScalingMode` | `MC_CamScalingMode` | INPUT | Master scaling mode > default scaling off |
+| `i_mcSlaveScalingMode` | `MC_CamScalingMode` | INPUT | Slave scaling mode > default auto offset |
+| `i_itfMaster` | `ITF_CM_Encoder_Base` | INPUT |  |
 </details>
 <details>
 <summary><strong>m_CamScale</strong></summary>
@@ -132,9 +126,9 @@ Returns TRUE if scale adjustment was succesful
 | `i_bSlaveOffsetIsRelative` | `BOOL` | INPUT |  |
 | `i_nCamTableId` | `UINT` | INPUT | Cam table ID |
 | `i_fMasterActivationPos` | `LREAL` | INPUT | Scaling pos on Master Cam |
-| `i_mcCamActivationMode` | `` | INPUT | Cam Activation mode > default instantaneous |
-| `i_mcMasterScalingMode` | `` | INPUT | Master scaling mode > default scaling off |
-| `i_mcSlaveScalingMode` | `` | INPUT | Slave scaling mode > default auto offset |
+| `i_mcCamActivationMode` | `MC_CamActivationMode` | INPUT | Cam Activation mode > default instantaneous |
+| `i_mcMasterScalingMode` | `MC_CamScalingMode` | INPUT | Master scaling mode > default scaling off |
+| `i_mcSlaveScalingMode` | `MC_CamScalingMode` | INPUT | Slave scaling mode > default auto offset |
 </details>
 <details>
 <summary><strong>m_Main</strong></summary>

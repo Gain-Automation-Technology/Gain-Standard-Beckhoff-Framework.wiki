@@ -38,14 +38,14 @@ classDiagram
 <details>
 <summary><strong>m_Reset</strong></summary>
 
-Reset state
+Auto-generated description for Reset.
 
 </details>
 
 <details>
 <summary><strong>m_SetMoveOffTime</strong></summary>
 
-Set move off time
+Auto-generated description for SetMoveOffTime.
 
 #### Parameters
 
@@ -58,7 +58,7 @@ Set move off time
 <details>
 <summary><strong>m_SetMoveOnTime</strong></summary>
 
-Set move on time
+Auto-generated description for SetMoveOnTime.
 
 #### Parameters
 

@@ -25,8 +25,8 @@ This FB is the Base for other FB's.
 ```mermaid
 classDiagram
     class FB_Base {
+        +p_sInstancePath : T_MaxString
         +m_Main()
-        +p_sInstancePath
     }
 
     class ITF_Base {
@@ -45,16 +45,10 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` |  |  |
 
 ## Methods
 <details>

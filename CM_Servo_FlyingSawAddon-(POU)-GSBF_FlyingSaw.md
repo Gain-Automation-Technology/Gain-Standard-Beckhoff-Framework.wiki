@@ -26,11 +26,11 @@ This CM adds the functionality to a CM_ServoX to use flying saw functions.
 ```mermaid
 classDiagram
     class CM_Servo_FlyingSawAddon {
-        +FB_init()
+        +p_itfAxis : ITF_CM_Encoder_Base
+        +FB_init() : BOOL
         +m_GearInPos()
         +m_GearInSpeed()
         +m_Main()
-        +p_itfAxis
     }
 
     class FB_Base {
@@ -54,16 +54,10 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfAxis` | `` | CM_Servo_FlyingSawAddon |  |
+| `p_itfAxis` | `ITF_CM_Encoder_Base` |  |  |
 
 ## Methods
 <details>
@@ -76,7 +70,7 @@ Module initialization, set initial data, set interface connection to base CM.
 |------|------|-----------|-------------|
 | `bInitRetains` | `BOOL` | INPUT | if TRUE, the retain variables are initialized (warm start / cold start) |
 | `bInCopyCode` | `BOOL` | INPUT | if TRUE, the instance afterwards gets moved into the copy code (online change) |
-| `i_itfCM_Encoder` | `` | INPUT | Interface to Axis |
+| `i_itfCM_Encoder` | `ITF_CM_Encoder_base` | INPUT | Interface to Axis |
 #### Returns
 **BOOL**
 </details>
@@ -97,10 +91,10 @@ Returns TRUE if coupling was succesful
 | `i_fSpeed` | `LREAL` | INPUT | New Speed |
 | `i_fMasterSyncPosition` | `LREAL` | INPUT | Master synchronisation position |
 | `i_fSlaveSyncPosition` | `LREAL` | INPUT | Slave synchronisation position |
-| `i_stSyncMode` | `` | INPUT | Synchronisation mode |
+| `i_stSyncMode` | `ST_SyncMode` | INPUT | Synchronisation mode |
 | `i_fRatioNumerator` | `LREAL` | INPUT | Scale Numerator, Scale = Numerator/Denomerator |
 | `i_nRatioDenominator` | `UINT` | INPUT | Scale Denomerator, Scale = Numerator/Denomerator |
-| `i_itfMaster` | `` | INPUT |  |
+| `i_itfMaster` | `ITF_CM_Encoder_Base` | INPUT |  |
 </details>
 <details>
 <summary><strong>m_GearInSpeed</strong></summary>
@@ -117,10 +111,10 @@ Returns TRUE if coupling was succesful
 | `i_fDeceleration` | `LREAL` | INPUT | New deceleration |
 | `i_fJerk` | `LREAL` | INPUT | New Jerk |
 | `i_fSpeed` | `LREAL` | INPUT | New Speed |
-| `i_stSyncMode` | `` | INPUT | Synchronisation mode |
+| `i_stSyncMode` | `ST_SyncMode` | INPUT | Synchronisation mode |
 | `i_fRatioNumerator` | `LREAL` | INPUT | Scale Numerator, Scale = Numerator/Denomerator |
 | `i_nRatioDenominator` | `UINT` | INPUT | Scale Denomerator, Scale = Numerator/Denomerator |
-| `i_itfMaster` | `` | INPUT |  |
+| `i_itfMaster` | `ITF_CM_Encoder_Base` | INPUT |  |
 </details>
 <details>
 <summary><strong>m_Main</strong></summary>

@@ -29,8 +29,6 @@ This scale factor is then used to calculate the output value.
 ```mermaid
 classDiagram
     class FB_Scale {
-        +m_Main()
-        +p_sInstancePath : FB_Base
         +i_fRawValue : LREAL
         +i_fRawMinValue : LREAL
         +i_fRawMaxValue : LREAL
@@ -38,6 +36,8 @@ classDiagram
         +i_fScaledMaxValue : LREAL
         +i_bCfgLimitValToMinMax : BOOL
         +q_fOutputValue : LREAL
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main()
     }
 
     class FB_Base {
@@ -46,38 +46,32 @@ classDiagram
     FB_Scale --|> FB_Base : extends
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_fRawValue` | `LREAL` | Raw/Un-scaled value of analogue input in engineering units |
-| `i_fRawMinValue` | `LREAL` | Min value of input |
-| `i_fRawMaxValue` | `LREAL` | Max value of input |
-| `i_fScaledMinValue` | `LREAL` | Min value of output |
-| `i_fScaledMaxValue` | `LREAL` | Max value of output |
-| `i_bCfgLimitValToMinMax` | `BOOL` | Limit the scaled value to the min max scaled value |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_fRawValue` | `LREAL` |  | Raw/Un-scaled value of analogue input in engineering units |
+| `i_fRawMinValue` | `LREAL` |  | Min value of input |
+| `i_fRawMaxValue` | `LREAL` |  | Max value of input |
+| `i_fScaledMinValue` | `LREAL` |  | Min value of output |
+| `i_fScaledMaxValue` | `LREAL` |  | Max value of output |
+| `i_bCfgLimitValToMinMax` | `BOOL` |  | Limit the scaled value to the min max scaled value |
 
 
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_fOutputValue` | `LREAL` | Scaled value output |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `q_fOutputValue` | `LREAL` |  | Scaled value output |
 
 
 
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>

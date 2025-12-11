@@ -43,17 +43,11 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Methods
 <details>
 <summary><strong>m_HmiControl</strong></summary>
 
-Hmi control
+Auto-generated description for HmiControl.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -63,5 +57,5 @@ Hmi control
 <details>
 <summary><strong>m_HmiUpdateStates</strong></summary>
 
-Hmi update states
+Auto-generated description for HmiUpdateStates.
 </details>

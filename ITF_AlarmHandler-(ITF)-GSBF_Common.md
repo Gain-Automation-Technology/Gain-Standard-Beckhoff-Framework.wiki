@@ -47,7 +47,7 @@ classDiagram
 <details>
 <summary><strong>m_AddExtension</strong> → BOOL</summary>
 
-Add extension
+Auto-generated description for AddExtension (returns BOOL).
 
 #### Parameters
 
@@ -56,7 +56,7 @@ Add extension
 | `i_ItfExtension` | [ITF_AlarmHandlerExtension](ITF_AlarmHandlerExtension-%28ITF%29-GSBF_Common) | INPUT |  |
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
@@ -82,7 +82,7 @@ Methode to set the alarm with optional message texts, with adjustable delay time
 <details>
 <summary><strong>m_Update</strong></summary>
 
-Set value
+Auto-generated description for Update.
 
 #### Parameters
 
@@ -135,12 +135,12 @@ PROPERTY p_bStaRaised : BOOL
 </details>
 
 <details>
-<summary><strong>p_eAlarmState</strong></summary>
+<summary><strong>p_eAlarmState</strong> : <a href="E_Alarm_Severity-%28DUT%29-GSBF_Common">E_Alarm_Severity</a></summary>
 
 Active alarm state
 
 ```st
-PROPERTY p_eAlarmState
+PROPERTY p_eAlarmState : E_Alarm_Severity
 ```
 
 **Access:** Read
@@ -148,12 +148,12 @@ PROPERTY p_eAlarmState
 </details>
 
 <details>
-<summary><strong>p_itfAlarmCollector</strong></summary>
+<summary><strong>p_itfAlarmCollector</strong> : <a href="ITF_AlarmCollector-%28ITF%29-GSBF_Common">ITF_AlarmCollector</a></summary>
 
 Gets the interface to the configuration
 
 ```st
-PROPERTY p_itfAlarmCollector
+PROPERTY p_itfAlarmCollector : ITF_AlarmCollector
 ```
 
 **Access:** Read/Write
@@ -161,12 +161,12 @@ PROPERTY p_itfAlarmCollector
 </details>
 
 <details>
-<summary><strong>p_itfConfig</strong></summary>
+<summary><strong>p_itfConfig</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
 
 Gets the interface to the configuration
 
 ```st
-PROPERTY p_itfConfig
+PROPERTY p_itfConfig : ITF_AlarmHandler_Config
 ```
 
 **Access:** Read
@@ -187,12 +187,12 @@ PROPERTY p_sEventText : STRING(255)
 </details>
 
 <details>
-<summary><strong>p_stIpSourceInfo</strong></summary>
+<summary><strong>p_stIpSourceInfo</strong> : I_TcSourceInfo</summary>
 
 Interface to the alarm source
 
 ```st
-PROPERTY p_stIpSourceInfo
+PROPERTY p_stIpSourceInfo : I_TcSourceInfo
 ```
 
 **Access:** Read

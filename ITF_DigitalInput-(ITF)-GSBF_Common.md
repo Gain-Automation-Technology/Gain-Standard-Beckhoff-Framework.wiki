@@ -28,7 +28,6 @@ classDiagram
         +p_bStaValueRawOsf : BOOL
         +p_bStaValueRawOsr : BOOL
         +p_itfConfig : ITF_DigitalInput_Config
-        +m_Force() BOOL
         +m_Simulation() BOOL
     }
 
@@ -40,25 +39,9 @@ classDiagram
 ## Methods
 
 <details>
-<summary><strong>m_Force</strong> → BOOL</summary>
-
-Force
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_bForce` | `BOOL` | INPUT | Set in force mode |
-| `i_bValue` | `BOOL` | INPUT | force value |
-
-#### Returns
-**BOOL**
-</details>
-
-<details>
 <summary><strong>m_Simulation</strong> → BOOL</summary>
 
-Simulation
+Auto-generated description for Simulation (returns BOOL).
 
 #### Parameters
 
@@ -68,7 +51,7 @@ Simulation
 | `i_bValue` | `BOOL` | INPUT | Simulation value |
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 ## Properties
@@ -152,12 +135,12 @@ PROPERTY p_bStaValueRawOsr : BOOL
 </details>
 
 <details>
-<summary><strong>p_itfConfig</strong></summary>
+<summary><strong>p_itfConfig</strong> : <a href="ITF_DigitalInput_Config-%28ITF%29-GSBF_Common">ITF_DigitalInput_Config</a></summary>
 
 Gets the interface to the configuration
 
 ```st
-PROPERTY p_itfConfig
+PROPERTY p_itfConfig : ITF_DigitalInput_Config
 ```
 
 **Access:** Read

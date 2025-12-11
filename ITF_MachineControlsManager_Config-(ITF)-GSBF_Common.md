@@ -36,10 +36,10 @@ classDiagram
 ## Properties
 
 <details>
-<summary><strong>p_aItfDiBtnStart</strong></summary>
+<summary><strong>p_aItfDiBtnStart</strong> : <a href="ITF_DigitalInput_Config-%28ITF%29-GSBF_Common">ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStartButtons] OF ITF_DigitalInput_Config</a></summary>
 
 ```st
-PROPERTY p_aItfDiBtnStart
+PROPERTY p_aItfDiBtnStart : ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStartButtons] OF ITF_DigitalInput_Config
 ```
 
 **Access:** Read/Write
@@ -47,10 +47,10 @@ PROPERTY p_aItfDiBtnStart
 </details>
 
 <details>
-<summary><strong>p_aItfDiBtnStop</strong></summary>
+<summary><strong>p_aItfDiBtnStop</strong> : <a href="ITF_DigitalInput_Config-%28ITF%29-GSBF_Common">ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStopButtons] OF ITF_DigitalInput_Config</a></summary>
 
 ```st
-PROPERTY p_aItfDiBtnStop
+PROPERTY p_aItfDiBtnStop : ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStopButtons] OF ITF_DigitalInput_Config
 ```
 
 **Access:** Read/Write
@@ -58,12 +58,12 @@ PROPERTY p_aItfDiBtnStop
 </details>
 
 <details>
-<summary><strong>p_itfDoStartButtonLight</strong></summary>
+<summary><strong>p_itfDoStartButtonLight</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common">ITF_DigitalOutput_Config</a></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfDoStartButtonLight
+PROPERTY p_itfDoStartButtonLight : ITF_DigitalOutput_Config
 ```
 
 **Access:** Read/Write
@@ -71,12 +71,12 @@ PROPERTY p_itfDoStartButtonLight
 </details>
 
 <details>
-<summary><strong>p_itfDoStopButtonLight</strong></summary>
+<summary><strong>p_itfDoStopButtonLight</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common">ITF_DigitalOutput_Config</a></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfDoStopButtonLight
+PROPERTY p_itfDoStopButtonLight : ITF_DigitalOutput_Config
 ```
 
 **Access:** Read/Write
@@ -84,12 +84,12 @@ PROPERTY p_itfDoStopButtonLight
 </details>
 
 <details>
-<summary><strong>p_itfStackLight</strong></summary>
+<summary><strong>p_itfStackLight</strong> : <a href="ITF_StackLight_Config-%28ITF%29-GSBF_Common">ITF_StackLight_Config</a></summary>
 
 Get/Set configuration
 
 ```st
-PROPERTY p_itfStackLight
+PROPERTY p_itfStackLight : ITF_StackLight_Config
 ```
 
 **Access:** Read/Write

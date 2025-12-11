@@ -36,14 +36,14 @@ classDiagram
 <details>
 <summary><strong>m_Reset</strong></summary>
 
-Reset state
+Auto-generated description for Reset.
 
 </details>
 
 <details>
 <summary><strong>m_SetMovingTime</strong></summary>
 
-Set moving time
+Auto-generated description for SetMovingTime.
 
 #### Parameters
 

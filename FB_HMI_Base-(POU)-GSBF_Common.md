@@ -26,11 +26,11 @@ FunctionBlock to control, update statusses for HMI and to link an HMI block to a
 ```mermaid
 classDiagram
     class FB_HMI_Base {
+        +i_itfModule : ITF_Hmi_ModuleBase
+        +p_sInstancePath : T_MaxString [FB_Base]
         +m_HmiControl()
         +m_HmiUpdateStates()
-        +m_Main() : FB_Base
-        +p_sInstancePath : FB_Base
-        +i_itfModule : ITF_Hmi_ModuleBase
+        +m_Main() [FB_Base]
     }
 
     class FB_Base {
@@ -45,16 +45,10 @@ classDiagram
     FB_HMI_Base ..|> ITF_Hmi_Base : implements
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_itfModule` | `` | Interface of the linked CM, EM, unit or other function which has ITF_Hmi_ModuleBase implemented |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_itfModule` | `ITF_Hmi_ModuleBase` |  | Interface of the linked CM, EM, unit or other function which has ITF_Hmi_ModuleBase implemented |
 
 
 
@@ -65,15 +59,20 @@ classDiagram
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>
 <summary><strong>m_HmiControl</strong></summary>
 
 Process inputs from HMI (e.g., buttons). If applicable, apply limitations and conversion to local variables.
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_bAlwControl` | `BOOL` | INPUT |  |
 </details>
 <details>
 <summary><strong>m_HmiUpdateStates</strong></summary>

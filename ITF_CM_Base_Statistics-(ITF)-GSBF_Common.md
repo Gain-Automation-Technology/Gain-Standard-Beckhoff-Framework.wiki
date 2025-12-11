@@ -35,7 +35,7 @@ classDiagram
 <details>
 <summary><strong>m_IncCntFaults</strong></summary>
 
-Inc cnt faults
+Auto-generated description for IncCntFaults.
 
 </details>
 

@@ -35,7 +35,7 @@ classDiagram
 <details>
 <summary><strong>m_AddParam</strong> → BOOL</summary>
 
-Add param
+Auto-generated description for AddParam (returns BOOL).
 
 #### Parameters
 
@@ -45,13 +45,13 @@ Add param
 | `i_sValue` | `T_MaxString` | INPUT |  |
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_Finish</strong> → BOOL</summary>
 
-Finish
+Auto-generated description for Finish (returns BOOL).
 
 #### Parameters
 
@@ -60,13 +60,13 @@ Finish
 | `i_eSeverity` | [E_LogSeverity](E_LogSeverity-%28DUT%29-GSBF_Common) | INPUT |  |
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_InitLog</strong></summary>
 
-Initialize log
+Auto-generated description for InitLog.
 
 #### Parameters
 

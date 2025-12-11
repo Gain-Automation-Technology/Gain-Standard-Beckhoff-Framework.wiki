@@ -29,17 +29,16 @@ Locally, simulation value can be set to overwrite the hardware value
 ```mermaid
 classDiagram
     class FB_AnalogInput {
-        +m_Filter()
-        +m_Force()
+        +p_bStaError : BOOL
+        +p_bStaOverrange : BOOL
+        +p_bStaUnderrange : BOOL
+        +p_fStaValue : LREAL
+        +p_fStaValueRaw : LREAL
+        +p_itfConfig : ITF_AnalogInput_Config
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Filter() : LREAL // Filtered value used at q_fStaValue and p_fStaValue
         +m_Main()
-        +m_Simulation()
-        +p_bStaError
-        +p_bStaOverrange
-        +p_bStaUnderrange
-        +p_fStaValue
-        +p_fStaValueRaw
-        +p_itfConfig
-        +p_sInstancePath : FB_Base
+        +m_Simulation() : BOOL
     }
 
     class FB_BaseExt {
@@ -63,22 +62,16 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bStaError` | `BOOL` | FB_AnalogInput | Analogue input error status from hardware |
-| `p_bStaOverrange` | `BOOL` | FB_AnalogInput | Status overrange analogue input |
-| `p_bStaUnderrange` | `BOOL` | FB_AnalogInput | Status underrange analogue input |
-| `p_fStaValue` | `LREAL` | FB_AnalogInput | Scaled  value of analogue input in engineering units |
-| `p_fStaValueRaw` | `LREAL` | FB_AnalogInput | Raw value of analogue input |
-| `p_itfConfig` | `` | FB_AnalogInput | Gets the interface to the configuration |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_bStaError` | `BOOL` |  | Analogue input error status from hardware |
+| `p_bStaOverrange` | `BOOL` |  | Status overrange analogue input |
+| `p_bStaUnderrange` | `BOOL` |  | Status underrange analogue input |
+| `p_fStaValue` | `LREAL` |  | Scaled  value of analogue input in engineering units |
+| `p_fStaValueRaw` | `LREAL` |  | Raw value of analogue input |
+| `p_itfConfig` | `ITF_AnalogInput_Config` |  | Gets the interface to the configuration |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>
@@ -92,18 +85,6 @@ Filter the scaled value by as filtertime
 | `i_fValue` | `LREAL` | INPUT | Scaled value |
 #### Returns
 **LREAL // Filtered value used at q_fStaValue and p_fStaValue**
-</details>
-<details>
-<summary><strong>m_Force</strong></summary>
-
-Method to turn the forcing on and set force value with i_bValue, overrules simulation mode.
-Returns TRUE if forcing is turned ON.
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_bForce` | `BOOL` | INPUT | Set in force mode |
-| `i_fValue` | `LREAL` | INPUT | force value |
 </details>
 <details>
 <summary><strong>m_Main</strong></summary>

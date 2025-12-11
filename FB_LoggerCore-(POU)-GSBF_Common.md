@@ -30,9 +30,11 @@ This string can then be written to a DB, file or the systems output.
 ```mermaid
 classDiagram
     class FB_LoggerCore {
+        +p_eSeverityLevel : E_LogSeverity
+        +p_sInstancePath : T_MaxString [FB_Base]
         +m_AddBoolParam()
         +m_AddIntParam()
-        +m_AddLogger()
+        +m_AddLogger() : BOOL
         +m_AddParam()
         +m_AddRealParam()
         +m_AddRealParamRound()
@@ -49,8 +51,6 @@ classDiagram
         +m_FinishWarn()
         +m_InitLog()
         +m_Main()
-        +p_eSeverityLevel
-        +p_sInstancePath : FB_Base
     }
 
     class FB_Base {
@@ -74,17 +74,11 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_eSeverityLevel` | `` | FB_LoggerCore | minimum Severity level to log |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_eSeverityLevel` | `E_LogSeverity` |  | minimum Severity level to log |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>
@@ -96,7 +90,7 @@ Takes parameter name and value as input.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sParamName` | `` | INPUT |  |
+| `i_sParamName` | `T_MaxString` | INPUT |  |
 | `i_bValue` | `BOOL` | INPUT |  |
 </details>
 <details>
@@ -108,18 +102,18 @@ Takes parameter name and value as input.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sParamName` | `` | INPUT |  |
+| `i_sParamName` | `T_MaxString` | INPUT |  |
 | `i_nValue` | `LINT` | INPUT |  |
 </details>
 <details>
 <summary><strong>m_AddLogger</strong> → BOOL</summary>
 
-Add logger
+Auto-generated description for AddLogger (returns BOOL).
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfLogger` | `` | INPUT |  |
+| `i_itfLogger` | `ITF_FB_LogWriter` | INPUT |  |
 #### Returns
 **BOOL**
 </details>
@@ -133,8 +127,8 @@ Returns TRUE when parameters is added.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sParamName` | `` | INPUT |  |
-| `i_Value` | `` | INPUT |  |
+| `i_sParamName` | `T_MaxString` | INPUT |  |
+| `i_Value` | `ANY` | INPUT |  |
 </details>
 <details>
 <summary><strong>m_AddRealParam</strong></summary>
@@ -145,7 +139,7 @@ Takes parameter name and value as input.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sParamName` | `` | INPUT |  |
+| `i_sParamName` | `T_MaxString` | INPUT |  |
 | `i_fValue` | `LREAL` | INPUT |  |
 </details>
 <details>
@@ -157,7 +151,7 @@ Takes parameter name, parameters value and number of decimals parameter has to b
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sParamName` | `` | INPUT |  |
+| `i_sParamName` | `T_MaxString` | INPUT |  |
 | `i_fValue` | `LREAL` | INPUT |  |
 | `i_nNumerOfDecimals` | `INT` | INPUT |  |
 </details>
@@ -170,8 +164,8 @@ Takes parameter name and value as input.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sParamName` | `` | INPUT |  |
-| `i_sValue` | `` | INPUT |  |
+| `i_sParamName` | `T_MaxString` | INPUT |  |
+| `i_sValue` | `T_MaxString` | INPUT |  |
 </details>
 <details>
 <summary><strong>m_AddUIntParam</strong></summary>
@@ -182,7 +176,7 @@ Takes parameter name and value as input.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sParamName` | `` | INPUT |  |
+| `i_sParamName` | `T_MaxString` | INPUT |  |
 | `i_nValue` | `ULINT` | INPUT |  |
 </details>
 <details>
@@ -194,7 +188,7 @@ Takes parameter name and value as input.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sParamName` | `` | INPUT |  |
+| `i_sParamName` | `T_MaxString` | INPUT |  |
 | `i_nValue` | `LWORD` | INPUT |  |
 </details>
 <details>
@@ -206,11 +200,11 @@ As input it takes the severity of the message, the instance name, the method nam
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_eSeverity` | `` | INPUT |  |
-| `i_sPosition` | `` | INPUT |  |
-| `i_sPouName` | `` | INPUT |  |
-| `i_sInstance` | `` | INPUT |  |
-| `i_sDescription` | `` | INPUT |  |
+| `i_eSeverity` | `E_LogSeverity` | INPUT |  |
+| `i_sPosition` | `T_MaxString` | INPUT |  |
+| `i_sPouName` | `T_MaxString` | INPUT |  |
+| `i_sInstance` | `T_MaxString` | INPUT |  |
+| `i_sDescription` | `T_MaxString` | INPUT |  |
 </details>
 <details>
 <summary><strong>m_Finish</strong></summary>
@@ -221,7 +215,7 @@ Takes the severity as input.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_eSeverity` | `` | INPUT |  |
+| `i_eSeverity` | `E_LogSeverity` | INPUT |  |
 </details>
 <details>
 <summary><strong>m_FinishDebug</strong></summary>
@@ -262,10 +256,10 @@ Takes as input the instance name, the method name, function name and a descripti
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sPosition` | `` | INPUT |  |
-| `i_sPouName` | `` | INPUT |  |
-| `i_sInstance` | `` | INPUT |  |
-| `i_sDescription` | `` | INPUT |  |
+| `i_sPosition` | `T_MaxString` | INPUT |  |
+| `i_sPouName` | `T_MaxString` | INPUT |  |
+| `i_sInstance` | `T_MaxString` | INPUT |  |
+| `i_sDescription` | `T_MaxString` | INPUT |  |
 </details>
 <details>
 <summary><strong>m_Main</strong></summary>

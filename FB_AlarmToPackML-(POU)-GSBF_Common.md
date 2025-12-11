@@ -34,17 +34,11 @@ classDiagram
     FB_AlarmToPackML --|> fb_base : extends
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_eAlarmState` | `` | Severity statusses of all connected alarm handlers |
-| `i_itfPackML_Command` | `` |  |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_eAlarmState` | `E_Alarm_Severity` |  | Severity statusses of all connected alarm handlers |
+| `i_itfPackML_Command` | `ITF_PackML_Command` |  |  |
 
 
 

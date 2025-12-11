@@ -62,10 +62,10 @@ PROPERTY p_bCfgEnable : BOOL
 </details>
 
 <details>
-<summary><strong>p_eCfgSeverity</strong></summary>
+<summary><strong>p_eCfgSeverity</strong> : <a href="E_Alarm_Severity-%28DUT%29-GSBF_Common">E_Alarm_Severity</a></summary>
 
 ```st
-PROPERTY p_eCfgSeverity
+PROPERTY p_eCfgSeverity : E_Alarm_Severity
 ```
 
 **Access:** Read/Write
@@ -86,12 +86,12 @@ PROPERTY p_nCfgId : LINT
 </details>
 
 <details>
-<summary><strong>p_stCfgEventEntry</strong></summary>
+<summary><strong>p_stCfgEventEntry</strong> : TcEventEntry</summary>
 
 Optional. Event entry
 
 ```st
-PROPERTY p_stCfgEventEntry
+PROPERTY p_stCfgEventEntry : TcEventEntry
 ```
 
 **Access:** Read/Write

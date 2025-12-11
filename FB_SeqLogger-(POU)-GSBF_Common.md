@@ -28,12 +28,12 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Sequence/FB_SeqLogger.TcPOU](https://githu
 ```mermaid
 classDiagram
     class FB_SeqLogger {
-        +m_Main()
-        +p_sInstancePath : FB_Base
         +i_nSeq : INT
         +i_sTextSeqName : STRING(50)
         +i_sTextSeqStep : STRING(100)
         +q_bEntry : BOOL
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main()
     }
 
     class FB_Base {
@@ -42,39 +42,33 @@ classDiagram
     FB_SeqLogger --|> FB_Base : extends
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_nSeq` | `INT` | Current Sequencer state |
-| `i_sTextSeqName` | `STRING(50)` | text with Sequencer name to be printed within the message |
-| `i_sTextSeqStep` | `STRING(100)` | text with Sequencer step name to be printen within the message |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_nSeq` | `INT` |  | Current Sequencer state |
+| `i_sTextSeqName` | `STRING(50)` |  | text with Sequencer name to be printed within the message |
+| `i_sTextSeqStep` | `STRING(100)` |  | text with Sequencer step name to be printen within the message |
 
 
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_bEntry` | `BOOL` | 1st time step active (Entry) |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `q_bEntry` | `BOOL` |  | 1st time step active (Entry) |
 
 
 
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>
 <summary><strong>m_Main</strong></summary>
 
-Main method implementation
+Auto-generated description for Main.
 </details>

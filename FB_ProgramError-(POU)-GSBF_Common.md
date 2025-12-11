@@ -26,15 +26,15 @@ Source: [GSBF_Common/POUs/1_Management_Layer/AlarmManagement/ProgramError/FB_Pro
 ```mermaid
 classDiagram
     class FB_ProgramError {
-        +m_CmdReset()
-        +m_CmdSet()
-        +m_Main()
-        +p_bStaError
-        +p_stLastErrorData
-        +p_sInstancePath : FB_Base
         +i_bReqReset : BOOL
         +q_bStaError : BOOL
         +q_bStaArrayFull : BOOL
+        +p_bStaError : BOOL
+        +p_stLastErrorData : ST_ProgramError
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_CmdReset()
+        +m_CmdSet()
+        +m_Main()
     }
 
     class FB_Base {
@@ -49,36 +49,30 @@ classDiagram
     FB_ProgramError ..|> ITF_ProgramError : implements
 ```
 
-
-
-
-
-
-
 ## Inputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `i_bReqReset` | `BOOL` | Reset all program errors on rising edge |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_bReqReset` | `BOOL` |  | Reset all program errors on rising edge |
 
 
 
 
 ## Outputs
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `q_bStaError` | `BOOL` | One or more program errors are active |
-| `q_bStaArrayFull` | `BOOL` | Maximum number of program errors has been exceeded, no more errors are logged |
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `q_bStaError` | `BOOL` |  | One or more program errors are active |
+| `q_bStaArrayFull` | `BOOL` |  | Maximum number of program errors has been exceeded, no more errors are logged |
 
 
 
 
 
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bStaError` | `BOOL` | FB_ProgramError | If true, the alarm is active. |
-| `p_stLastErrorData` | `` | FB_ProgramError | Data of the last program error |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_bStaError` | `BOOL` |  | If true, the alarm is active. |
+| `p_stLastErrorData` | `ST_ProgramError` |  | Data of the last program error |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>
@@ -94,10 +88,10 @@ Methode to set a program error and write to the logs
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sInstancePath` | `` | INPUT |  |
-| `i_sMsgVar1` | `` | INPUT | 1th aditional alarm variable/text |
-| `i_sMsgVar2` | `` | INPUT | 2nd aditional alarm variable/text |
-| `i_sMsgVar3` | `` | INPUT | 3rd aditional alarm variable/text |
+| `i_sInstancePath` | `T_MaxString` | INPUT |  |
+| `i_sMsgVar1` | `T_MaxString` | INPUT | 1th aditional alarm variable/text |
+| `i_sMsgVar2` | `T_MaxString` | INPUT | 2nd aditional alarm variable/text |
+| `i_sMsgVar3` | `T_MaxString` | INPUT | 3rd aditional alarm variable/text |
 </details>
 <details>
 <summary><strong>m_Main</strong></summary>

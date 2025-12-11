@@ -43,43 +43,43 @@ classDiagram
 <details>
 <summary><strong>m_ReqAbort</strong> → BOOL</summary>
 
-Req abort
+Auto-generated description for ReqAbort (returns BOOL).
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_ReqClear</strong> → BOOL</summary>
 
-Req clear
+Auto-generated description for ReqClear (returns BOOL).
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_ReqComplete</strong> → BOOL</summary>
 
-Req complete
+Auto-generated description for ReqComplete (returns BOOL).
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_ReqHold</strong> → BOOL</summary>
 
-Req hold
+Auto-generated description for ReqHold (returns BOOL).
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_ReqMode</strong> → BOOL</summary>
 
-Req mode
+Auto-generated description for ReqMode (returns BOOL).
 
 #### Parameters
 
@@ -88,60 +88,60 @@ Req mode
 | `i_eReqMode` | [E_PackML_Mode](E_PackML_Mode-%28DUT%29-GSBF_Common) | INPUT |  |
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_ReqReset</strong> → BOOL</summary>
 
-Req reset
+Auto-generated description for ReqReset (returns BOOL).
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_ReqStart</strong> → BOOL</summary>
 
-Req start
+Auto-generated description for ReqStart (returns BOOL).
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_ReqStop</strong> → BOOL</summary>
 
-Req stop
+Auto-generated description for ReqStop (returns BOOL).
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_ReqSuspend</strong> → BOOL</summary>
 
-Req suspend
+Auto-generated description for ReqSuspend (returns BOOL).
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_ReqUnhold</strong> → BOOL</summary>
 
-Req unhold
+Auto-generated description for ReqUnhold (returns BOOL).
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_ReqUnsuspend</strong> → BOOL</summary>
 
-Req unsuspend
+Auto-generated description for ReqUnsuspend (returns BOOL).
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 

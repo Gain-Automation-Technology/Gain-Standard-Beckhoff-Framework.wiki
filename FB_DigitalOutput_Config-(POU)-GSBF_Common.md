@@ -24,9 +24,9 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/DigitalOutput/_Config/FB_DigitalOutput_
 ```mermaid
 classDiagram
     class FB_DigitalOutput_Config {
-        +m_Main() : FB_Base
-        +p_bCfgInvert
-        +p_sInstancePath : FB_Base
+        +p_bCfgInvert : Bool
+        +p_sInstancePath : T_MaxString [FB_Base]
+        +m_Main() [FB_Base]
     }
 
     class FB_Base {
@@ -50,17 +50,11 @@ classDiagram
 
 
 
-
-
-
-
-
-
 ## Properties
-| Name | Type | DataType | Description |
+| Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bCfgInvert` | `Bool` | FB_DigitalOutput_Config | Get/Set configuration |
-| `p_sInstancePath` | `` | FB_Base |  |
+| `p_bCfgInvert` | `Bool` |  | Get/Set configuration |
+| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
 ## Methods
 <details>
