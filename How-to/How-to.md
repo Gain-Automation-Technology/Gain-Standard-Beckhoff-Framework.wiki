@@ -29,6 +29,10 @@
 
 ---
 
+### [Alarm management](alarm-management)
+
+---
+
 ### [How to use and configure PackML](How-to-use-and-configure-PackML)
 
 ---
@@ -61,15 +65,11 @@
 
 ---
 
-### [How to license with a Gain license](How-to-license-with-a-Gain-license)
-
----
-
 
 
 <div style="margin-top: 48px; padding-top: 24px; border-top: 2px solid #e1e5e9; text-align: center; color: #8b949e;">
   <p style="margin: 0; font-size: 14px;">
-    <em>Generated: 12-12-2025 11:58 UTC +02:00</em> • 
+    <em>Generated: 05-12-2025 11:16 UTC +02:00</em> • 
     <a href="https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework-Internal" style="color: #0969da; text-decoration: none;">View Repository</a>
   </p>
 </div>
