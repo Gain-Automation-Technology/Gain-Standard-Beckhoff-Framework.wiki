@@ -37,8 +37,6 @@ This documentation uses standard TwinCAT terminology:
 - **GVL** (Global Variable List): Global variables and parameters
 - **ITF** (Interface): Contracts for Function Block implementation
 
-📖 **See the [Glossary](Glossary) for complete terminology reference, naming conventions, and abbreviations.**
-
 ---
 
 <div style="display:flex; gap:16px; flex-wrap:wrap;">

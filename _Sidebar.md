@@ -5,7 +5,6 @@
 - [📖 PLC Library Documentation](PLC-Library-documentation)
 - [🏗️ Library Architecture](Library-Architecture)
 - [📚 How to Guides](How-to)
-- [📘 Glossary](Glossary)
 - [📝 Release Notes](ReleaseNotes)
 # 📁 Documentation
 - [📄 All POUs](All-POUs)
@@ -1267,4 +1266,4 @@
 
 
 ---
-*Generated: 12-12-2025 12:31 UTC+02:00*
+*Generated: 12-12-2025 15:22 UTC+02:00*
