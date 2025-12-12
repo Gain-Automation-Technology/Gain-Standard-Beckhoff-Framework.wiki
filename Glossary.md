@@ -150,5 +150,3 @@ The **Management Layer** provides system-wide services:
 - [All Interfaces](All-Interfaces)
 
 ---
-
-<!-- generated: 11-12-2025 16:00 UTC +02:00 -->
