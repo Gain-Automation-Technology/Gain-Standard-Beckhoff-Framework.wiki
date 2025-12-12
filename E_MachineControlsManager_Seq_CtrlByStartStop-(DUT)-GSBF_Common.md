@@ -43,25 +43,3 @@ classDiagram
 | `Ready` |``| `c_nSeqReady` |  |
 | `Error` |``| `c_nSeqError` |  |
 
-## Declaration
-
-```st
-{attribute 'qualified_only'}
-{attribute 'strict'}
-{attribute 'to_string'}
-TYPE E_MachineControlsManager_Seq_CtrlByStartStop :
-(
-	Idle	:= c_nSeqIdle,
-	Start	:= c_nSeqStart,
-	
-	GoToMode_CheckActModeAndState,
-	GoToMode_SetMode,
-	GoToMode_Stop,
-	GoToMode_Start,
-	
-	Ready	:= c_nSeqReady,
-	Error	:= c_nSeqError
-);
-END_TYPE
-```
-

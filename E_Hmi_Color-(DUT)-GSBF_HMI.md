@@ -29,31 +29,3 @@ classDiagram
 | ---- | ---- | ---- | ----------- |
 | `Gray,			(* 0 *` |``| `` |  |
 
-## Declaration
-
-```st
-(* Enumeration used for HMI LEDs, color of the LED *)
-{attribute 'qualified_only'}
-{attribute 'strict'}
-{attribute 'to_string'} 
-TYPE E_Hmi_Color :
-(
-	Gray,			(* 0 *)
-	Red,			(* 1 *)
-	Green,			(* 2 *)
-	Blue,			(* 3 *)
-	Orange,			(* 4 *)
-	Yellow,			(* 5 *)
-	Black,			(* 6 *)
-	White,			(* 7 *)
-	LightGrey,		(* 8 *)
-	LightRed,		(* 9 *)
-	LightGreen,		(* 10 *)
-	LightBlue,		(* 11 *)
-	LightOrange,	(* 12 *)
-	LightYellow,	(* 13 *)
-	DarkGrey		(* 14 *)
-);
-END_TYPE
-```
-

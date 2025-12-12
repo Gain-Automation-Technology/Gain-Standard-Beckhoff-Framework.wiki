@@ -37,23 +37,3 @@ classDiagram
 | `Ready` |``| `c_nSeqReady` | Module is ready, ready step is only executed once |
 | `Error` |``| `c_nSeqError` | Module has an error, error step is only executed once |
 
-## Declaration
-
-```st
-(* Enum for CM_Servo_Base, base sequence *)
-{attribute 'qualified_only'}
-{attribute 'strict'}
-{attribute 'to_string'}
-TYPE E_CM_Servo_Seq_Base :
-(
-	Idle				:= c_nSeqIdle,		// Idle step, do nothing
-	Start				:= c_nSeqStart,		// First step executed after a reset of the sequence
-	
-	Busy,
-	
-	Ready				:= c_nSeqReady,	// Module is ready, ready step is only executed once
-	Error				:= c_nSeqError	// Module has an error, error step is only executed once	
-);
-END_TYPE
-```
-

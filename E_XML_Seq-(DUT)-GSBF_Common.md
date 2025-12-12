@@ -43,24 +43,3 @@ classDiagram
 | `Ready` |``| `` |  |
 | `Error` |``| `` |  |
 
-## Declaration
-
-```st
-(* Enumeration for FB_XML, Sequence for XML *)
-{attribute 'qualified_only'}
-{attribute 'strict'}
-{attribute 'to_string'}
-TYPE E_XML_Seq :
-(
-	Init := 0,
-	Idle,
-	Read,
-	ReadDone,
-	Write,
-	WriteDone,
-	Ready,
-	Error
-);
-END_TYPE
-```
-

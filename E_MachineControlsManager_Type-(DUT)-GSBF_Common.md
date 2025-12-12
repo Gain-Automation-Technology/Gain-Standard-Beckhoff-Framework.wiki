@@ -31,18 +31,3 @@ classDiagram
 | `UserDefined` |``| `0` | Mode manager type: undefined by default. Create a sequence in _m_ControlUserDefined |
 | `StartBtnAndStopBtn` |``| `1` | Mode manage type: Control by Start button(Run in production mode |
 
-## Declaration
-
-```st
-{attribute 'qualified_only'}
-{attribute 'strict'}
-{attribute 'to_string'}
-TYPE E_MachineControlsManager_Type :
-(
-	UserDefined							:= 0,	// Mode manager type: undefined by default. Create a sequence in _m_ControlUserDefined 
-	StartBtnAndStopBtn					:= 1,	// Mode manage type: Control by Start button(Run in production mode) and Stop button(Run in manual mode)
-	StartBtnAndStopBtnAndModeSelector	:= 2	// Mode manage type: Control by Start button(Go to Execute state from Idle State), Stop button(Go to Stop/Idle state) and Mode request from HMI
-);
-END_TYPE
-```
-

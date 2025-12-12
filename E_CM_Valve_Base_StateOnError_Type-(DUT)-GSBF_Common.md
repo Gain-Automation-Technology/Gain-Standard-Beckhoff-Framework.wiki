@@ -35,18 +35,3 @@ classDiagram
 | `RELEASE` |``| `` |  |
 | `HOLD` |``| `` |  |
 
-## Declaration
-
-```st
-(* Enum for CM_Valve_Base *)
-{attribute 'qualified_only'}
-TYPE E_CM_Valve_Base_StateOnError_Type :
-(
-	OPEN,
-	CLOSE,
-	RELEASE,
-	HOLD
-);
-END_TYPE
-```
-

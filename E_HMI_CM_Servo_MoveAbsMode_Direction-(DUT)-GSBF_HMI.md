@@ -31,18 +31,3 @@ classDiagram
 | `MoveToAbsPosition,				// Move to an absolute position` |``| `` |  |
 | `MoveToModuloPosShortestWay,		// Move to a modulo position with the shortest way (forward or reverse` |``| `` |  |
 
-## Declaration
-
-```st
-{attribute 'qualified_only'}
-{attribute 'strict'}
-TYPE E_HMI_CM_Servo_MoveAbsMode_Direction :
-(
-	MoveToAbsPosition,				// Move to an absolute position
-	MoveToModuloPosShortestWay,		// Move to a modulo position with the shortest way (forward or reverse)
-	MoveToModuloPosAllwaysPositive,	// Move to a modulo position allways forwards
-	MoveToModuloPosAllwaysNegative	// Move to a modulo position always reverse
-);
-END_TYPE
-```
-

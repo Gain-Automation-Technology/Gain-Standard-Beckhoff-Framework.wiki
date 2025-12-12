@@ -30,15 +30,3 @@ classDiagram
 | `stToHmi` |[ST_HmiButtonToHmi](ST_HmiButtonToHmi-%28DUT%29-GSBF_HMI)| `` |  |
 | `stFromHmi` |[ST_HmiButtonFromHmi](ST_HmiButtonFromHmi-%28DUT%29-GSBF_HMI)| `` |  |
 
-## Declaration
-
-```st
-TYPE ST_HmiButton :
-STRUCT
-	stToHmi		: ST_HmiButtonToHmi;
-	stFromHmi	: ST_HmiButtonFromHmi;		
-END_STRUCT
-
-END_TYPE
-```
-

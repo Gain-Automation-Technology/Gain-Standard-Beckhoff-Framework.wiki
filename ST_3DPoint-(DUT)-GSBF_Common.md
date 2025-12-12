@@ -32,16 +32,3 @@ classDiagram
 | `fY` |`LREAL`| `` |  |
 | `fZ` |`LREAL`| `` |  |
 
-## Declaration
-
-```st
-(* Struct used for matrix calculations*)
-TYPE ST_3DPoint :
-STRUCT
-	fX	:	LREAL;
-	fY	:	LREAL;
-	fZ	:	LREAL;
-END_STRUCT
-END_TYPE
-```
-

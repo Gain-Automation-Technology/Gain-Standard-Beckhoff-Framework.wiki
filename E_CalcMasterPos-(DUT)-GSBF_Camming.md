@@ -39,20 +39,3 @@ classDiagram
 | `READY` |``| `c_nSeqReady` |  |
 | `ERROR` |``| `c_nSeqError` |  |
 
-## Declaration
-
-```st
-{attribute 'qualified_only'}
-{attribute 'strict'}
-TYPE E_CalcMasterPos :
-(
-	SETUP_CAMTABLE			:= 0,
-	READ_CAMTABLE			:= 10,
-	WAIT_FOR_READREQUEST	:= 20,
-	FIND_MASTER_POSITION	:= 100,
-	READY					:= c_nSeqReady,
-	ERROR					:= c_nSeqError
-);
-END_TYPE
-```
-

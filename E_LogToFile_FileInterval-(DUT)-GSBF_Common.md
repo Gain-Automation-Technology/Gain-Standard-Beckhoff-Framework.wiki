@@ -33,19 +33,3 @@ classDiagram
 | `Week` |``| `` |  |
 | `Month` |``| `` |  |
 
-## Declaration
-
-```st
-(* Enum for indicating severity of the log message *)
-{attribute 'qualified_only'}
-{attribute 'strict'}
-{attribute 'to_string'} 
-TYPE E_LogToFile_FileInterval :
-(
-	Day,
-	Week,
-	Month
-);
-END_TYPE
-```
-

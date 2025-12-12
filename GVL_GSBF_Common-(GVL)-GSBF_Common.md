@@ -14,7 +14,7 @@ Source: [GSBF_Common/GVLs/GVL_GSBF_Common.TcGVL](https://github.com/Gain-Automat
 
 | Name | Type | Init | Description | Used By |
 | ---- | ---- | ---- | ----------- | ------- |
-| `g_fbSystem` |`FB_System`| `` | System variables |-|
-| `g_fbProgramError` |`FB_ProgramError`| `` | Alarming |-|
+| `g_fbSystem` |`FB_System`| `` | System variables |FB_ProgramBase, CM_MotorDol_AF, FB_RunningTime|
+| `g_fbProgramError` |`FB_ProgramError`| `` | Alarming |FB_ProgramBase, F_ProgramError_Reset, F_ProgramError_Set|
 | `g_nLanguageId` |`INT`| `1033` | Translation |-|
 

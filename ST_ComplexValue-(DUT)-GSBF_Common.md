@@ -32,16 +32,3 @@ classDiagram
 | `fi` |`LREAL`| `` | Imaginair part first result |
 | `bValid` |`BOOL`| `` | Value is valid |
 
-## Declaration
-
-```st
-(* STRUCT used for complex values. *)
-TYPE ST_ComplexValue :
-STRUCT
-	fr		: LREAL;	// Real part first result
-	fi 		: LREAL;	// Imaginair part first result
-	bValid	: BOOL;		// Value is valid
-END_STRUCT
-END_TYPE
-```
-

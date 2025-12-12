@@ -33,20 +33,3 @@ classDiagram
 | `Start` |``| `1` | Start |
 | `Ready` |``| `10` | Ready |
 
-## Declaration
-
-```st
-(* Enumeration used by FB_TcpIp, sequencer for sending data *)
-{attribute 'qualified_only'}
-{attribute 'strict'}
-{attribute 'to_string'} 
-TYPE E_TCP_SeqSend :
-(
-	Init 	:= 0,		// Init
-	Start 	:= 1,		// Start
-	
-	Ready 	:= 10		// Ready
-);
-END_TYPE
-```
-

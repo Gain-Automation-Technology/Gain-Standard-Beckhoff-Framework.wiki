@@ -51,29 +51,3 @@ classDiagram
 | `Ready` |``| `c_nSeqReady` | Sequence is ready. |
 | `Error` |``| `c_nSeqError` | Sequence is in error step. |
 
-## Declaration
-
-```st
-(* Enumeration that is used for sequencers. *)
-{attribute 'qualified_only'}
-{attribute 'strict'}
-{attribute 'to_string'}
-TYPE E_FB_Logger_Seq_Logic :
-(
-	Idle		:= c_nSeqIdle,		// Idle step, do nothing
-	Start		:= c_nSeqStart,		// First step executed after a start osr of the sequence
-	Init,
-	OpenFile,
-	WriteToFile,
-	WriteHeader,
-	WaitWriteHeader,
-	WriteData,
-	WaitWriteData,
-	ClosingFile,
-	
-	Ready		:= c_nSeqReady,		// Sequence is ready.
-	Error		:= c_nSeqError		// Sequence is in error step.
-);
-END_TYPE
-```
-

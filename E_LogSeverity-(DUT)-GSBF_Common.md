@@ -41,23 +41,3 @@ classDiagram
 | `Debug` |``| `5` |  |
 | `Trace` |``| `6` |  |
 
-## Declaration
-
-```st
-(* Enum for indicating severity of the log message *)
-{attribute 'qualified_only'}
-{attribute 'strict'}
-{attribute 'to_string'} 
-TYPE E_LogSeverity :
-(
-	None	:= 0,
-	Fatal	:= 1,
-	Error	:= 2,
-	Warn	:= 3,
-	Info	:= 4,
-	Debug	:= 5,
-	Trace	:= 6
-);
-END_TYPE
-```
-

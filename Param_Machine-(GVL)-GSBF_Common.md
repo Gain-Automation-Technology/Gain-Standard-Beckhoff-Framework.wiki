@@ -42,5 +42,5 @@ classDiagram
 | `c_nCmValve_MaxNrOfFeedbacks` |`INT`| `10` | CM_Valve max number of feedbacks (On and Off together is 1 feedback) |-|
 | `c_nCmMotorVfdLenzeI5xx_NrOfDriveParams` |`INT`| `5` | CM_MotorVFD_Lenze_i5xx number of drive parameters |-|
 | `c_nCmMotorVfdLenzeI5xx_NrOfMotorParams` |`INT`| `9` | CM_MotorVFD_Lenze_i5xx number of motor parameters |-|
-| `c_bIOLoggerEnable` |`BOOL`| `FALSE` | Write data of digital and analoge IO to the logger |-|
+| `c_bIOLoggerEnable` |`BOOL`| `FALSE` | Write data of digital and analoge IO to the logger |FB_AnalogInput, FB_AnalogOutput, FB_DigitalInput, FB_DigitalOutput|
 

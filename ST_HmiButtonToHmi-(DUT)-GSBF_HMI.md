@@ -36,17 +36,3 @@ classDiagram
 | `bInvisible` |`BOOL`| `` |  |
 | `eCfgButtonType` |[E_HmiButtonType](E_HmiButtonType-%28DUT%29-GSBF_HMI)| `` |  |
 
-## Declaration
-
-```st
-TYPE ST_HmiButtonToHmi :
-STRUCT
-	bEnabled		: BOOL;
-	bState			: BOOL;
-	bProcessState	: BOOL;
-	bInvisible		: BOOL;
-	eCfgButtonType	: E_HmiButtonType;
-END_STRUCT
-END_TYPE
-```
-

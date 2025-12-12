@@ -49,26 +49,3 @@ classDiagram
 | `Clear` |``| `9` |  |
 | `Complete` |``| `10` |  |
 
-## Declaration
-
-```st
-{attribute 'qualified_only'}
-{attribute 'strict'}
-{attribute 'to_string'}
-TYPE E_PackML_CntrlCmd :
-(
-	Undefined		:= 0,  // No PackML command set
-	Reset			:= 1,
-	Start			:= 2,
-	Stop			:= 3,
-	Hold			:= 4,
-	Unhold			:= 5,	
-	Suspend			:= 6,
-	Unsuspend		:= 7,
-	Abort			:= 8,
-	Clear			:= 9,
-	Complete		:= 10	
-) ;
-END_TYPE
-```
-

@@ -32,16 +32,3 @@ classDiagram
 | `bRequireAcknowledgement` |`BOOL`| `` | Should the send sequenc wait untill the send acknowledge is seen by the user code. |
 | `bSendAcknowledgementReceived` |`BOOL`| `` | Flag indicating the acknowledgement of the send message is received. |
 
-## Declaration
-
-```st
-(* Struct used by FB_Tcp_Ip for sending data *)
-TYPE ST_TCP_SendVariables :
-STRUCT
-	sDataToSend						: STRING(255); //Buffer with the data to send.
-	bRequireAcknowledgement			: BOOL; //Should the send sequenc wait untill the send acknowledge is seen by the user code.
-	bSendAcknowledgementReceived	: BOOL; //Flag indicating the acknowledgement of the send message is received.
-END_STRUCT
-END_TYPE
-```
-

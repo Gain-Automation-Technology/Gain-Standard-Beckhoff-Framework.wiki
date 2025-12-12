@@ -28,14 +28,3 @@ classDiagram
 | ---- | ---- | ---- | ----------- |
 | `fActualPos` |`LREAL`| `` | Values to HMI; Actual servo position |
 
-## Declaration
-
-```st
-TYPE ST_HMI_CM_MotorDol_AF_Values :
-STRUCT
-	// Values to HMI
-	fActualPos			: LREAL;	// Actual servo position
-END_STRUCT
-END_TYPE
-```
-

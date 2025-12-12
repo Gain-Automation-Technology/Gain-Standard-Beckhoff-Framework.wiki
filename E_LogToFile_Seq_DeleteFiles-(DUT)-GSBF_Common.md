@@ -45,29 +45,3 @@ classDiagram
 | `Ready` |``| `c_nSeqReady` |  |
 | `Error` |``| `c_nSeqError` |  |
 
-## Declaration
-
-```st
-(* Enum for indicating severity of the log message *)
-{attribute 'qualified_only'}
-{attribute 'strict'}
-{attribute 'to_string'} 
-TYPE E_LogToFile_Seq_DeleteFiles :
-(
-	Idle	:= c_nSeqIdle,
-	Start	:= c_nSeqStart,
-	
-	GetFileInfo,
-	CheckFileInfo,
-	GetNextFile,
-	
-	DeleteFile,
-	
-	AbortFileSearch,
-	
-	Ready	:= c_nSeqReady,
-	Error	:= c_nSeqError
-);
-END_TYPE
-```
-

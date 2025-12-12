@@ -39,22 +39,3 @@ classDiagram
 | `Ready` |``| `10000` |  |
 | `Error` |``| `20000` |  |
 
-## Declaration
-
-```st
-{attribute 'qualified_only'}
-{attribute 'strict'}
-TYPE E_CreateDirectorySeq :
-(
-	Init := 0,
-	Start,
-
-	CreatePath,
-	CreatePathBusy,
-	
-	Ready			:= 10000,
-	Error			:= 20000
-);
-END_TYPE
-```
-

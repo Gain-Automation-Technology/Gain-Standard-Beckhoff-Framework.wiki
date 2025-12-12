@@ -14,8 +14,8 @@ Source: [GSBF_License/GVLs/GVL_Constants.TcGVL](https://github.com/Gain-Automati
 
 | Name | Type | Init | Description | Used By |
 | ---- | ---- | ---- | ----------- | ------- |
-| `c_nMaxOemLicenses` |`UDINT`| `5` |  |-|
-| `c_nMaxFingerPrints` |`UDINT`| `5` |  |-|
-| `c_sEmptyLicense` |`STRING(36)`| `'00000000-0000-0000-0000-000000000000'` |  |-|
-| `c_sEmptyFingerPrint` |`STRING(36)`| `'00000000-0000-0000-0000-000000000000'` |  |-|
+| `c_nMaxOemLicenses` |`UDINT`| `5` |  |FB_LicenseManager|
+| `c_nMaxFingerPrints` |`UDINT`| `5` |  |FB_LicenseManager|
+| `c_sEmptyLicense` |`STRING(36)`| `'00000000-0000-0000-0000-000000000000'` |  |FB_LicenseManager|
+| `c_sEmptyFingerPrint` |`STRING(36)`| `'00000000-0000-0000-0000-000000000000'` |  |FB_LicenseManager|
 

@@ -41,19 +41,3 @@ classDiagram
 | `SC_DONE` |``| `5` |  |
 | `SC_ERROR` |``| `6` |  |
 
-## Declaration
-
-```st
-TYPE E_ECAT_StateChange :
-(
-	SC_INIT			:= 0,
-	SC_START		:= 1,
-	SC_CHANGETOINIT	:= 2,
-	SC_CHANGETOOP	:= 3,
-	SC_ENABLEALARM	:= 4,
-	SC_DONE			:= 5,
-	SC_ERROR		:= 6
-);
-END_TYPE
-```
-

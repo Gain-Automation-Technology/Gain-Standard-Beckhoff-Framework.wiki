@@ -39,18 +39,3 @@ classDiagram
 | `eEcState_SAFEOP` |``| `4` |  |
 | `eEcState_OP` |``| `8` |  |
 
-## Declaration
-
-```st
-TYPE E_ECAT_CommState :
-(
-	eEcState_UNDEFINED	:= 0,
-	eEcState_INIT 		:= 1,
-	eEcState_PREOP		:= 2,
-	eEcState_BOOT		:= 3,
-	eEcState_SAFEOP		:= 4,
-	eEcState_OP			:= 8
-);
-END_TYPE
-```
-

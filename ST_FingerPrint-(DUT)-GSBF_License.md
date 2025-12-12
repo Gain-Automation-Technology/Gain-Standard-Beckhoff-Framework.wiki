@@ -33,19 +33,3 @@ classDiagram
 | `tmActionDelay` |`TIME`| `T#1D` |  |
 | `eNotValidAction` |[E_LicenseNotValidAction](E_LicenseNotValidAction-%28DUT%29-GSBF_License)| `E_LicenseNotValidAction.Invalid` |  |
 
-## Declaration
-
-```st
-{attribute 'qualified_only'}
-{attribute 'strict'}
-{attribute 'conditionalshow'}
-{attribute 'conditionalshow_all_locals'}
-TYPE ST_FingerPrint :
-STRUCT
-	sId					: STRING(36) := '00000000-0000-0000-0000-000000000000';						 
-	tmActionDelay		: TIME := T#1D;	
-	eNotValidAction		: E_LicenseNotValidAction := E_LicenseNotValidAction.Invalid;
-END_STRUCT
-END_TYPE
-```
-

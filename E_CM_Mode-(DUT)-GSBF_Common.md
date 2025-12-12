@@ -33,19 +33,3 @@ classDiagram
 | `CmdAuto` |``| `` |  |
 | `CmdManual` |``| `` |  |
 
-## Declaration
-
-```st
-(* Enum for the mode of the control module (Idle, Auto or Manual) *)
-{attribute 'qualified_only'}
-{attribute 'strict'}
-{attribute 'to_string'}
-TYPE E_CM_Mode :
-(
-	CmdIdle,
-	CmdAuto,
-	CmdManual
-);
-END_TYPE
-```
-

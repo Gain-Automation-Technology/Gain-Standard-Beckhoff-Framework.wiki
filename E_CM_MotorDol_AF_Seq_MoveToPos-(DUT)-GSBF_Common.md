@@ -41,24 +41,3 @@ classDiagram
 | `Ready` |``| `c_nSeqReady` | Module is ready, ready step is only executed once |
 | `Error` |``| `c_nSeqError` | Module has an error, error step is only executed once |
 
-## Declaration
-
-```st
-(* Enum for CM_MotorDol_AF sequencer *)
-{attribute 'qualified_only'}
-{attribute 'strict'}
-TYPE E_CM_MotorDol_AF_Seq_MoveToPos :
-(
-	Idle				:= c_nSeqIdle,		// Idle step, do nothing
-	Start				:= c_nSeqStart,		// First step executed after a reset of the sequence
-	
-	Move_Fwd,
-	Move_Rev,
-	InPosition,
-	
-	Ready				:= c_nSeqReady,	// Module is ready, ready step is only executed once
-	Error				:= c_nSeqError	// Module has an error, error step is only executed once	
-);
-END_TYPE
-```
-

@@ -35,20 +35,3 @@ classDiagram
 | `ToggleButton` |``| `20` |  |
 | `Maintained` |``| `30` |  |
 
-## Declaration
-
-```st
-(* Enumeration used for HMI buttons, type of button (Push, Toggle, Maintained) *)
-{attribute 'qualified_only'}
-{attribute 'strict'}
-{attribute 'to_string'}
-TYPE E_HmiButtonType :
-(
-	None 			:= 0,
-	PushButton 		:= 10,
-	ToggleButton	:= 20,
-	Maintained		:= 30
-);
-END_TYPE
-```
-

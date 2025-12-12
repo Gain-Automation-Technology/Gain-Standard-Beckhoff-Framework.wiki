@@ -47,27 +47,3 @@ classDiagram
 | `ShutDown_WaitPackmlState` |``| `` |  |
 | `ShutDown_Execute` |``| `` |  |
 
-## Declaration
-
-```st
-{attribute 'qualified_only'}
-{attribute 'strict'}
-{attribute 'conditionalshow'}
-{attribute 'conditionalshow_all_locals'}
-TYPE E_FB_License_ShutDown :
-(
-	Idle,
-	CheckForManipulation,
-	Wait10s,
-	GetAllLicensesFromSystem,
-	CheckOemLicense,
-	CheckFingerPrint,
-	ShutDown_Wait,
-	ShutDown_ShowMessage, 
-	ShutDown_WaitPackmlState,
-	ShutDown_Execute
-	
-);
-END_TYPE
-```
-

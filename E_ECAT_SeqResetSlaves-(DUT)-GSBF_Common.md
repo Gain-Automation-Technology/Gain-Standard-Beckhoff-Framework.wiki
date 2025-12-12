@@ -43,20 +43,3 @@ classDiagram
 | `NEXTSLAVE` |``| `` |  |
 | `RDY` |``| `` |  |
 
-## Declaration
-
-```st
-TYPE E_ECAT_SeqResetSlaves :
-(
-	INIT,
-	START,
-	CHANGETOINIT,
-	CHANGETOINITWAIT,
-	CHANGETOOP,
-	CHANGETOOPWAIT,
-	NEXTSLAVE,
-	RDY
-);
-END_TYPE
-```
-

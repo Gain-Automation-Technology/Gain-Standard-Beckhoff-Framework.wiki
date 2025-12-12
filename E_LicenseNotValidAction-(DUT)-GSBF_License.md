@@ -29,19 +29,3 @@ classDiagram
 | ---- | ---- | ---- | ----------- |
 | `Invalid,				// Default/invalid value (should not be used` |``| `` |  |
 
-## Declaration
-
-```st
-{attribute 'qualified_only'}
-{attribute 'strict'}
-{attribute 'conditionalshow'}
-{attribute 'conditionalshow_all_locals'}
-TYPE E_LicenseNotValidAction :
-(
-	Invalid,				// Default/invalid value (should not be used)
-	NoAction,				// No action at invalid license
-	ConfigMode				// Go to Twincat configmode after xx time
-);
-END_TYPE
-```
-
