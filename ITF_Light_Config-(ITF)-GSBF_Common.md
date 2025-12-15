@@ -32,42 +32,8 @@ classDiagram
 
 ## Properties
 
-<details>
-<summary><strong>p_itfLight</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common">ITF_DigitalOutput_Config</a></summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfLight : ITF_DigitalOutput_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_tmCfgFlashTimeOff</strong> : Time</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_tmCfgFlashTimeOff : Time
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_tmCfgFlashTimeOn</strong> : Time</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_tmCfgFlashTimeOn : Time
-```
-
-**Access:** Read/Write
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_itfLight` | [ITF_DigitalOutput_Config](ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |
+| `p_tmCfgFlashTimeOff` | `Time` | Get/Set configuration |
+| `p_tmCfgFlashTimeOn` | `Time` | Get/Set configuration |

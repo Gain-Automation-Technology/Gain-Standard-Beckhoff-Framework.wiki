@@ -30,16 +30,6 @@ classDiagram
 
 ## Properties
 
-<details>
-<summary><strong>p_tmFilterTime</strong> : Time</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_tmFilterTime : Time
-```
-
-**Access:** Read/Write
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_tmFilterTime` | `Time` | Get/Set configuration |

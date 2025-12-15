@@ -33,51 +33,9 @@ classDiagram
 
 ## Properties
 
-<details>
-<summary><strong>p_bStaEnable</strong> : BOOL</summary>
-
-Get 'Enabled'  status
-
-```st
-PROPERTY p_bStaEnable : BOOL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_bStaSimulation_On</strong> : BOOL</summary>
-
-```st
-PROPERTY p_bStaSimulation_On : BOOL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_itfAlarmCollector</strong> : <a href="ITF_AlarmCollector-%28ITF%29-GSBF_Common">ITF_AlarmCollector</a></summary>
-
-Property to get Alarm Collector status
-
-```st
-PROPERTY p_itfAlarmCollector : ITF_AlarmCollector
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_rstStaPackML</strong> : <a href="ST_PackML_Status-%28DUT%29-GSBF_Common">REFERENCE TO ST_PackML_Status</a></summary>
-
-```st
-PROPERTY p_rstStaPackML : REFERENCE TO ST_PackML_Status
-```
-
-**Access:** Read
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bStaEnable` | `BOOL` | Get 'Enabled'  status |
+| `p_bStaSimulation_On` | `BOOL` |  |
+| `p_itfAlarmCollector` | [ITF_AlarmCollector](ITF_AlarmCollector-%28ITF%29-GSBF_Common) | Property to get Alarm Collector status |
+| `p_rstStaPackML` | [REFERENCE TO ST_PackML_Status](ST_PackML_Status-%28DUT%29-GSBF_Common) |  |

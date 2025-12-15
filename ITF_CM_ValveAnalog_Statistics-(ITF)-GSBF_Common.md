@@ -55,14 +55,6 @@ Auto-generated description for SetMovingTime.
 
 ## Properties
 
-<details>
-<summary><strong>p_tmMoving</strong> : TIME</summary>
-
-```st
-PROPERTY p_tmMoving : TIME
-```
-
-**Access:** Read/Write
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_tmMoving` | `TIME` |  |

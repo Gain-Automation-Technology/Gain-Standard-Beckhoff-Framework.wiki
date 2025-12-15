@@ -38,120 +38,14 @@ classDiagram
 
 ## Properties
 
-<details>
-<summary><strong>p_itfAlmFeedbackFwd</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfAlmFeedbackFwd : ITF_AlarmHandler_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_itfAlmFeedbackRev</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfAlmFeedbackRev : ITF_AlarmHandler_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_itfAlmThermal</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfAlmThermal : ITF_AlarmHandler_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_itfFbForward</strong> : itf_DigitalInput_Config</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfFbForward : itf_DigitalInput_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_itfFbReverse</strong> : itf_DigitalInput_Config</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfFbReverse : itf_DigitalInput_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_itfForward</strong> : itf_DigitalOutput_Config</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfForward : itf_DigitalOutput_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_itfReverse</strong> : itf_DigitalOutput_Config</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfReverse : itf_DigitalOutput_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_itfStart</strong> : itf_DigitalOutput_Config</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfStart : itf_DigitalOutput_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_itfThThermOk</strong> : itf_DigitalInput_Config</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfThThermOk : itf_DigitalInput_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_itfAlmFeedbackFwd` | [ITF_AlarmHandler_Config](ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |
+| `p_itfAlmFeedbackRev` | [ITF_AlarmHandler_Config](ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |
+| `p_itfAlmThermal` | [ITF_AlarmHandler_Config](ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |
+| `p_itfFbForward` | `itf_DigitalInput_Config` | Get/Set configuration |
+| `p_itfFbReverse` | `itf_DigitalInput_Config` | Get/Set configuration |
+| `p_itfForward` | `itf_DigitalOutput_Config` | Get/Set configuration |
+| `p_itfReverse` | `itf_DigitalOutput_Config` | Get/Set configuration |
+| `p_itfStart` | `itf_DigitalOutput_Config` | Get/Set configuration |
+| `p_itfThThermOk` | `itf_DigitalInput_Config` | Get/Set configuration |

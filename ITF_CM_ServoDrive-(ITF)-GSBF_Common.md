@@ -52,55 +52,9 @@ Unlocks the brake of the servo.
 
 ## Properties
 
-<details>
-<summary><strong>p_bStaBrakeUnlocked</strong> : BOOL</summary>
-
-Get the status of the brake. TRUE = unlocked, FALSE = locked.
-
-```st
-PROPERTY p_bStaBrakeUnlocked : BOOL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_fStaActTorque</strong> : LREAL</summary>
-
-Get fActualTorque
-
-```st
-PROPERTY p_fStaActTorque : LREAL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_itfStaReferenceSensor</strong> : <a href="ITF_DigitalInput-%28ITF%29-GSBF_Common">ITF_DigitalInput</a></summary>
-
-Get the interface of the reference sensor.
-
-```st
-PROPERTY p_itfStaReferenceSensor : ITF_DigitalInput
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_nStaDriveErrorCode</strong> : UDINT</summary>
-
-Get s_nDriveError
-
-```st
-PROPERTY p_nStaDriveErrorCode : UDINT
-```
-
-**Access:** Read
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bStaBrakeUnlocked` | `BOOL` | Get the status of the brake. TRUE = unlocked, FALSE = locked. |
+| `p_fStaActTorque` | `LREAL` | Get fActualTorque |
+| `p_itfStaReferenceSensor` | [ITF_DigitalInput](ITF_DigitalInput-%28ITF%29-GSBF_Common) | Get the interface of the reference sensor. |
+| `p_nStaDriveErrorCode` | `UDINT` | Get s_nDriveError |

@@ -31,29 +31,7 @@ classDiagram
 
 ## Properties
 
-<details>
-<summary><strong>p_fActSpeed</strong> : LREAL</summary>
-
-Actual speed
-
-```st
-PROPERTY p_fActSpeed : LREAL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_fReqSpeed</strong> : LREAL</summary>
-
-Set speed to drive
-
-```st
-PROPERTY p_fReqSpeed : LREAL
-```
-
-**Access:** Read/Write
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_fActSpeed` | `LREAL` | Actual speed |
+| `p_fReqSpeed` | `LREAL` | Set speed to drive |

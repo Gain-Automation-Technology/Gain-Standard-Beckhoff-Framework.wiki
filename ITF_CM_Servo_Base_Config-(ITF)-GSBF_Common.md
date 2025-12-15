@@ -32,42 +32,8 @@ classDiagram
 
 ## Properties
 
-<details>
-<summary><strong>p_bEnableManualForward</strong> : BOOL</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_bEnableManualForward : BOOL
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_bEnableManualReverse</strong> : BOOL</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_bEnableManualReverse : BOOL
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_itfAlmNotReady</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfAlmNotReady : ITF_AlarmHandler_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bEnableManualForward` | `BOOL` | Get/Set configuration |
+| `p_bEnableManualReverse` | `BOOL` | Get/Set configuration |
+| `p_itfAlmNotReady` | [ITF_AlarmHandler_Config](ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |

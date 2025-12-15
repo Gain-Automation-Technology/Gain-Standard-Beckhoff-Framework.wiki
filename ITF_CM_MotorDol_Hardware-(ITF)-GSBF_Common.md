@@ -35,81 +35,11 @@ classDiagram
 
 ## Properties
 
-<details>
-<summary><strong>p_itfFbForward</strong> : <a href="ITF_DigitalInput-%28ITF%29-GSBF_Common">ITF_DigitalInput</a></summary>
-
-Get/Set hardware interface
-
-```st
-PROPERTY p_itfFbForward : ITF_DigitalInput
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_itfFbReverse</strong> : <a href="ITF_DigitalInput-%28ITF%29-GSBF_Common">ITF_DigitalInput</a></summary>
-
-Get/Set hardware interface
-
-```st
-PROPERTY p_itfFbReverse : ITF_DigitalInput
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_itfForward</strong> : <a href="ITF_DigitalOutput-%28ITF%29-GSBF_Common">ITF_DigitalOutput</a></summary>
-
-Get/Set hardware interface
-
-```st
-PROPERTY p_itfForward : ITF_DigitalOutput
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_itfReverse</strong> : <a href="ITF_DigitalOutput-%28ITF%29-GSBF_Common">ITF_DigitalOutput</a></summary>
-
-Get/Set hardware interface
-
-```st
-PROPERTY p_itfReverse : ITF_DigitalOutput
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_itfStart</strong> : <a href="ITF_DigitalOutput-%28ITF%29-GSBF_Common">ITF_DigitalOutput</a></summary>
-
-Get/Set hardware interface
-
-```st
-PROPERTY p_itfStart : ITF_DigitalOutput
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_itfThThermOk</strong> : <a href="ITF_DigitalInput-%28ITF%29-GSBF_Common">ITF_DigitalInput</a></summary>
-
-Get/Set hardware interface
-
-```st
-PROPERTY p_itfThThermOk : ITF_DigitalInput
-```
-
-**Access:** Read
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_itfFbForward` | [ITF_DigitalInput](ITF_DigitalInput-%28ITF%29-GSBF_Common) | Get/Set hardware interface |
+| `p_itfFbReverse` | [ITF_DigitalInput](ITF_DigitalInput-%28ITF%29-GSBF_Common) | Get/Set hardware interface |
+| `p_itfForward` | [ITF_DigitalOutput](ITF_DigitalOutput-%28ITF%29-GSBF_Common) | Get/Set hardware interface |
+| `p_itfReverse` | [ITF_DigitalOutput](ITF_DigitalOutput-%28ITF%29-GSBF_Common) | Get/Set hardware interface |
+| `p_itfStart` | [ITF_DigitalOutput](ITF_DigitalOutput-%28ITF%29-GSBF_Common) | Get/Set hardware interface |
+| `p_itfThThermOk` | [ITF_DigitalInput](ITF_DigitalInput-%28ITF%29-GSBF_Common) | Get/Set hardware interface |

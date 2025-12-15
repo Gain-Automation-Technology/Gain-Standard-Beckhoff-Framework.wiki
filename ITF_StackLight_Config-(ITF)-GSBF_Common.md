@@ -36,94 +36,12 @@ classDiagram
 
 ## Properties
 
-<details>
-<summary><strong>p_itfDoHorn</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common">ITF_DigitalOutput_Config</a></summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfDoHorn : ITF_DigitalOutput_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_itfDoStackLight_Blue</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common">ITF_DigitalOutput_Config</a></summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfDoStackLight_Blue : ITF_DigitalOutput_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_itfDoStackLight_Green</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common">ITF_DigitalOutput_Config</a></summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfDoStackLight_Green : ITF_DigitalOutput_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_itfDoStackLight_Orange</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common">ITF_DigitalOutput_Config</a></summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfDoStackLight_Orange : ITF_DigitalOutput_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_itfDoStackLight_Red</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common">ITF_DigitalOutput_Config</a></summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfDoStackLight_Red : ITF_DigitalOutput_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_itfDoStackLight_White</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common">ITF_DigitalOutput_Config</a></summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfDoStackLight_White : ITF_DigitalOutput_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_tmStackLight_FlashTime</strong> : Time</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_tmStackLight_FlashTime : Time
-```
-
-**Access:** Read/Write
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_itfDoHorn` | [ITF_DigitalOutput_Config](ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |
+| `p_itfDoStackLight_Blue` | [ITF_DigitalOutput_Config](ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |
+| `p_itfDoStackLight_Green` | [ITF_DigitalOutput_Config](ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |
+| `p_itfDoStackLight_Orange` | [ITF_DigitalOutput_Config](ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |
+| `p_itfDoStackLight_Red` | [ITF_DigitalOutput_Config](ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |
+| `p_itfDoStackLight_White` | [ITF_DigitalOutput_Config](ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |
+| `p_tmStackLight_FlashTime` | `Time` | Get/Set configuration |

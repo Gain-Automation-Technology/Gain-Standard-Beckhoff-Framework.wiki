@@ -34,68 +34,10 @@ classDiagram
 
 ## Properties
 
-<details>
-<summary><strong>p_bLimitValToMinMax</strong> : BOOL</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_bLimitValToMinMax : BOOL
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_fInMax</strong> : LReal</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_fInMax : LReal
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_fInMin</strong> : LReal</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_fInMin : LReal
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_fOutMax</strong> : LReal</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_fOutMax : LReal
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_fOutMin</strong> : LReal</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_fOutMin : LReal
-```
-
-**Access:** Read/Write
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bLimitValToMinMax` | `BOOL` | Get/Set configuration |
+| `p_fInMax` | `LReal` | Get/Set configuration |
+| `p_fInMin` | `LReal` | Get/Set configuration |
+| `p_fOutMax` | `LReal` | Get/Set configuration |
+| `p_fOutMin` | `LReal` | Get/Set configuration |

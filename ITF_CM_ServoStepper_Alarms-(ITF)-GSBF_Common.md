@@ -33,55 +33,9 @@ classDiagram
 
 ## Properties
 
-<details>
-<summary><strong>p_itfAlmNotRef</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GSBF_Common">ITF_AlarmHandler</a></summary>
-
-Get/Set alarm interface
-
-```st
-PROPERTY p_itfAlmNotRef : ITF_AlarmHandler
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_itfAlmRefRunning</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GSBF_Common">ITF_AlarmHandler</a></summary>
-
-Get/Set alarm interface
-
-```st
-PROPERTY p_itfAlmRefRunning : ITF_AlarmHandler
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_itfAlmRefToLong</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GSBF_Common">ITF_AlarmHandler</a></summary>
-
-Get/Set alarm interface
-
-```st
-PROPERTY p_itfAlmRefToLong : ITF_AlarmHandler
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_itfAlmServoDrive</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GSBF_Common">ITF_AlarmHandler</a></summary>
-
-Get/Set alarm interface
-
-```st
-PROPERTY p_itfAlmServoDrive : ITF_AlarmHandler
-```
-
-**Access:** Read
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_itfAlmNotRef` | [ITF_AlarmHandler](ITF_AlarmHandler-%28ITF%29-GSBF_Common) | Get/Set alarm interface |
+| `p_itfAlmRefRunning` | [ITF_AlarmHandler](ITF_AlarmHandler-%28ITF%29-GSBF_Common) | Get/Set alarm interface |
+| `p_itfAlmRefToLong` | [ITF_AlarmHandler](ITF_AlarmHandler-%28ITF%29-GSBF_Common) | Get/Set alarm interface |
+| `p_itfAlmServoDrive` | [ITF_AlarmHandler](ITF_AlarmHandler-%28ITF%29-GSBF_Common) | Get/Set alarm interface |

@@ -70,25 +70,7 @@ Auto-generated description for SetMoveOnTime.
 
 ## Properties
 
-<details>
-<summary><strong>p_tmMoveOffTime</strong> : TIME</summary>
-
-```st
-PROPERTY p_tmMoveOffTime : TIME
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_tmMoveOnTime</strong> : TIME</summary>
-
-```st
-PROPERTY p_tmMoveOnTime : TIME
-```
-
-**Access:** Read/Write
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_tmMoveOffTime` | `TIME` |  |
+| `p_tmMoveOnTime` | `TIME` |  |

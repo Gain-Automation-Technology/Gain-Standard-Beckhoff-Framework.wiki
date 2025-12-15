@@ -369,172 +369,18 @@ Auto-generated description for Stop (returns BOOL).
 
 ## Properties
 
-<details>
-<summary><strong>p_bStaAxisPowerOn</strong> : BOOL</summary>
-
-Get the status of the Axis. TRUE = enabled, FALSE = disabled.
-
-```st
-PROPERTY p_bStaAxisPowerOn : BOOL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_bStaInPos</strong> : BOOL</summary>
-
-Get the status of the position of the axis. TRUE = in position, FALSE = not in position.
-
-```st
-PROPERTY p_bStaInPos : BOOL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_bStaInPositionTolerance</strong> : BOOL</summary>
-
-Get the status of the position of the axis with tolerance. TRUE = in position, FALSE = not in position.
-
-```st
-PROPERTY p_bStaInPositionTolerance : BOOL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_bStaInSynchronizedMotion</strong> : BOOL</summary>
-
-Get the status of servo is synchronised and moves synchronously
-
-```st
-PROPERTY p_bStaInSynchronizedMotion : BOOL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_eStaCoupleState</strong> : <a href="E_CM_Servo_CoupleState-%28DUT%29-GSBF_Common">E_CM_Servo_CoupleState</a></summary>
-
-Get couple state
-
-```st
-PROPERTY p_eStaCoupleState : E_CM_Servo_CoupleState
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_fStaModuloSetPos</strong> : LREAL</summary>
-
-Get the commanded position modulo
-
-```st
-PROPERTY p_fStaModuloSetPos : LREAL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_fStaPosDiff</strong> : LREAL</summary>
-
-Get actual lag distance
-
-```st
-PROPERTY p_fStaPosDiff : LREAL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_fStaReqPosition</strong> : LREAL</summary>
-
-Requested position at the start of a command
-
-```st
-PROPERTY p_fStaReqPosition : LREAL
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_fStaSetAcc</strong> : LREAL</summary>
-
-Get commanded Acceleration
-
-```st
-PROPERTY p_fStaSetAcc : LREAL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_fStaSetJerk</strong> : LREAL</summary>
-
-Get commanded position
-
-```st
-PROPERTY p_fStaSetJerk : LREAL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_fStaSetPos</strong> : LREAL</summary>
-
-Get commanded position
-
-```st
-PROPERTY p_fStaSetPos : LREAL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_fStaSetVelo</strong> : LREAL</summary>
-
-Get the commanded speed
-
-```st
-PROPERTY p_fStaSetVelo : LREAL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_nModuloSetTurns</strong> : DINT</summary>
-
-Get commanded turns modulo
-
-```st
-PROPERTY p_nModuloSetTurns : DINT
-```
-
-**Access:** Read
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bStaAxisPowerOn` | `BOOL` | Get the status of the Axis. TRUE = enabled, FALSE = disabled. |
+| `p_bStaInPos` | `BOOL` | Get the status of the position of the axis. TRUE = in position, FALSE = not in position. |
+| `p_bStaInPositionTolerance` | `BOOL` | Get the status of the position of the axis with tolerance. TRUE = in position, FALSE = not in position. |
+| `p_bStaInSynchronizedMotion` | `BOOL` | Get the status of servo is synchronised and moves synchronously |
+| `p_eStaCoupleState` | [E_CM_Servo_CoupleState](E_CM_Servo_CoupleState-%28DUT%29-GSBF_Common) | Get couple state |
+| `p_fStaModuloSetPos` | `LREAL` | Get the commanded position modulo |
+| `p_fStaPosDiff` | `LREAL` | Get actual lag distance |
+| `p_fStaReqPosition` | `LREAL` | Requested position at the start of a command |
+| `p_fStaSetAcc` | `LREAL` | Get commanded Acceleration |
+| `p_fStaSetJerk` | `LREAL` | Get commanded position |
+| `p_fStaSetPos` | `LREAL` | Get commanded position |
+| `p_fStaSetVelo` | `LREAL` | Get the commanded speed |
+| `p_nModuloSetTurns` | `DINT` | Get commanded turns modulo |

@@ -35,77 +35,11 @@ classDiagram
 
 ## Properties
 
-<details>
-<summary><strong>p_aItfDiBtnStart</strong> : <a href="ITF_DigitalInput_Config-%28ITF%29-GSBF_Common">ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStartButtons] OF ITF_DigitalInput_Config</a></summary>
-
-```st
-PROPERTY p_aItfDiBtnStart : ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStartButtons] OF ITF_DigitalInput_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_aItfDiBtnStop</strong> : <a href="ITF_DigitalInput_Config-%28ITF%29-GSBF_Common">ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStopButtons] OF ITF_DigitalInput_Config</a></summary>
-
-```st
-PROPERTY p_aItfDiBtnStop : ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStopButtons] OF ITF_DigitalInput_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_itfDoStartButtonLight</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common">ITF_DigitalOutput_Config</a></summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfDoStartButtonLight : ITF_DigitalOutput_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_itfDoStopButtonLight</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common">ITF_DigitalOutput_Config</a></summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfDoStopButtonLight : ITF_DigitalOutput_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_itfStackLight</strong> : <a href="ITF_StackLight_Config-%28ITF%29-GSBF_Common">ITF_StackLight_Config</a></summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfStackLight : ITF_StackLight_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_tmStartButtonLight_FlashTime</strong> : TIME</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_tmStartButtonLight_FlashTime : TIME
-```
-
-**Access:** Read/Write
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_aItfDiBtnStart` | [ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStartButtons] OF ITF_DigitalInput_Config](ITF_DigitalInput_Config-%28ITF%29-GSBF_Common) |  |
+| `p_aItfDiBtnStop` | [ARRAY[1..Param_Machine.c_nMachineControlsManager_NrOfStopButtons] OF ITF_DigitalInput_Config](ITF_DigitalInput_Config-%28ITF%29-GSBF_Common) |  |
+| `p_itfDoStartButtonLight` | [ITF_DigitalOutput_Config](ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |
+| `p_itfDoStopButtonLight` | [ITF_DigitalOutput_Config](ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |
+| `p_itfStackLight` | [ITF_StackLight_Config](ITF_StackLight_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |
+| `p_tmStartButtonLight_FlashTime` | `TIME` | Get/Set configuration |

@@ -43,157 +43,19 @@ classDiagram
 
 ## Properties
 
-<details>
-<summary><strong>p_bAlwStateChange</strong> : BOOL</summary>
-
-```st
-PROPERTY p_bAlwStateChange : BOOL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_bCfgEnable</strong> : BOOL</summary>
-
-```st
-PROPERTY p_bCfgEnable : BOOL
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_bStateComplete</strong> : BOOL</summary>
-
-```st
-PROPERTY p_bStateComplete : BOOL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_bStateEntry</strong> : BOOL</summary>
-
-```st
-PROPERTY p_bStateEntry : BOOL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_bSubStateEntry</strong> : BOOL</summary>
-
-```st
-PROPERTY p_bSubStateEntry : BOOL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_eActCntrlCmd</strong> : <a href="E_PackML_CntrlCmd-%28DUT%29-GSBF_Common">E_PackML_CntrlCmd</a></summary>
-
-```st
-PROPERTY p_eActCntrlCmd : E_PackML_CntrlCmd
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_eActMode</strong> : <a href="E_PackML_Mode-%28DUT%29-GSBF_Common">E_PackML_Mode</a></summary>
-
-```st
-PROPERTY p_eActMode : E_PackML_Mode
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_eActReqMode</strong> : <a href="E_PackML_Mode-%28DUT%29-GSBF_Common">E_PackML_Mode</a></summary>
-
-```st
-PROPERTY p_eActReqMode : E_PackML_Mode
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_eActReqState</strong> : <a href="E_PackML_State-%28DUT%29-GSBF_Common">E_PackML_State</a></summary>
-
-```st
-PROPERTY p_eActReqState : E_PackML_State
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_eActState</strong> : <a href="E_PackML_State-%28DUT%29-GSBF_Common">E_PackML_State</a></summary>
-
-```st
-PROPERTY p_eActState : E_PackML_State
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_eReqMode</strong> : <a href="E_PackML_Mode-%28DUT%29-GSBF_Common">E_PackML_Mode</a></summary>
-
-```st
-PROPERTY p_eReqMode : E_PackML_Mode
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_nActReqSubState</strong> : INT</summary>
-
-```st
-PROPERTY p_nActReqSubState : INT
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_nActSubState</strong> : INT</summary>
-
-```st
-PROPERTY p_nActSubState : INT
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_tmStateTime</strong> : TIME</summary>
-
-```st
-PROPERTY p_tmStateTime : TIME
-```
-
-**Access:** Read
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bAlwStateChange` | `BOOL` |  |
+| `p_bCfgEnable` | `BOOL` |  |
+| `p_bStateComplete` | `BOOL` |  |
+| `p_bStateEntry` | `BOOL` |  |
+| `p_bSubStateEntry` | `BOOL` |  |
+| `p_eActCntrlCmd` | [E_PackML_CntrlCmd](E_PackML_CntrlCmd-%28DUT%29-GSBF_Common) |  |
+| `p_eActMode` | [E_PackML_Mode](E_PackML_Mode-%28DUT%29-GSBF_Common) |  |
+| `p_eActReqMode` | [E_PackML_Mode](E_PackML_Mode-%28DUT%29-GSBF_Common) |  |
+| `p_eActReqState` | [E_PackML_State](E_PackML_State-%28DUT%29-GSBF_Common) |  |
+| `p_eActState` | [E_PackML_State](E_PackML_State-%28DUT%29-GSBF_Common) |  |
+| `p_eReqMode` | [E_PackML_Mode](E_PackML_Mode-%28DUT%29-GSBF_Common) |  |
+| `p_nActReqSubState` | `INT` |  |
+| `p_nActSubState` | `INT` |  |
+| `p_tmStateTime` | `TIME` |  |

@@ -66,55 +66,9 @@ Auto-generated description for Stop (returns BOOL).
 
 ## Properties
 
-<details>
-<summary><strong>p_bStaReady</strong> : BOOL</summary>
-
-Get a BOOLEAN indicating whether the motor is ready or not
-
-```st
-PROPERTY p_bStaReady : BOOL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_bStaRunningFwd</strong> : BOOL</summary>
-
-Get a BOOLEAN indicating whether the motor is moving forward or not
-
-```st
-PROPERTY p_bStaRunningFwd : BOOL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_bStaRunningRev</strong> : BOOL</summary>
-
-Get a BOOLEAN indicating whether the motor is moving in reverse or not
-
-```st
-PROPERTY p_bStaRunningRev : BOOL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_bStaStandstill</strong> : BOOL</summary>
-
-Get a BOOLEAN indicating whether the motor is in standstill or not
-
-```st
-PROPERTY p_bStaStandstill : BOOL
-```
-
-**Access:** Read
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bStaReady` | `BOOL` | Get a BOOLEAN indicating whether the motor is ready or not |
+| `p_bStaRunningFwd` | `BOOL` | Get a BOOLEAN indicating whether the motor is moving forward or not |
+| `p_bStaRunningRev` | `BOOL` | Get a BOOLEAN indicating whether the motor is moving in reverse or not |
+| `p_bStaStandstill` | `BOOL` | Get a BOOLEAN indicating whether the motor is in standstill or not |

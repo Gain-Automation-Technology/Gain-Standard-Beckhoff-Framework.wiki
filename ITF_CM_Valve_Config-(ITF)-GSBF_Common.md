@@ -36,94 +36,12 @@ classDiagram
 
 ## Properties
 
-<details>
-<summary><strong>p_itfCfgAlmFeedbackBothOn</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfCfgAlmFeedbackBothOn : ITF_AlarmHandler_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_itfCfgAlmFeedbackOff</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfCfgAlmFeedbackOff : ITF_AlarmHandler_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_itfCfgAlmFeedbackOn</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfCfgAlmFeedbackOn : ITF_AlarmHandler_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_ItfFeedbackOff</strong> : <a href="ITF_DigitalInput_Config-%28ITF%29-GSBF_Common">ITF_DigitalInput_Config</a></summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_ItfFeedbackOff : ITF_DigitalInput_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_ItfFeedbackOn</strong> : <a href="ITF_DigitalInput_Config-%28ITF%29-GSBF_Common">ITF_DigitalInput_Config</a></summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_ItfFeedbackOn : ITF_DigitalInput_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_itfVvOff</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common">ITF_DigitalOutput_Config</a></summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfVvOff : ITF_DigitalOutput_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_itfVvOn</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common">ITF_DigitalOutput_Config</a></summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfVvOn : ITF_DigitalOutput_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_itfCfgAlmFeedbackBothOn` | [ITF_AlarmHandler_Config](ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |
+| `p_itfCfgAlmFeedbackOff` | [ITF_AlarmHandler_Config](ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |
+| `p_itfCfgAlmFeedbackOn` | [ITF_AlarmHandler_Config](ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |
+| `p_ItfFeedbackOff` | [ITF_DigitalInput_Config](ITF_DigitalInput_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |
+| `p_ItfFeedbackOn` | [ITF_DigitalInput_Config](ITF_DigitalInput_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |
+| `p_itfVvOff` | [ITF_DigitalOutput_Config](ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |
+| `p_itfVvOn` | [ITF_DigitalOutput_Config](ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |

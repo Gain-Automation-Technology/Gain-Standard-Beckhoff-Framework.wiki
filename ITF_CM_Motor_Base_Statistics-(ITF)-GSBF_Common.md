@@ -80,47 +80,9 @@ Auto-generated description for IncStartRev.
 
 ## Properties
 
-<details>
-<summary><strong>p_nCntStartFwd</strong> : ULINT</summary>
-
-```st
-PROPERTY p_nCntStartFwd : ULINT
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_nCntStartRev</strong> : ULINT</summary>
-
-```st
-PROPERTY p_nCntStartRev : ULINT
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_tmRunTimeFwd</strong> : LTIME</summary>
-
-```st
-PROPERTY p_tmRunTimeFwd : LTIME
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_tmRunTimeRev</strong> : LTIME</summary>
-
-```st
-PROPERTY p_tmRunTimeRev : LTIME
-```
-
-**Access:** Read/Write
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_nCntStartFwd` | `ULINT` |  |
+| `p_nCntStartRev` | `ULINT` |  |
+| `p_tmRunTimeFwd` | `LTIME` |  |
+| `p_tmRunTimeRev` | `LTIME` |  |

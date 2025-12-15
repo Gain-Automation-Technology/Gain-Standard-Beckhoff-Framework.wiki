@@ -67,42 +67,8 @@ Auto-generated description for SetPosition (returns BOOL).
 
 ## Properties
 
-<details>
-<summary><strong>p_bStaInPosition</strong> : BOOL</summary>
-
-Property that returns BOOLEAN whether the motor is in position or not
-
-```st
-PROPERTY p_bStaInPosition : BOOL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_fStaPosition</strong> : LREAL</summary>
-
-Property that returns LREAL with the position of the motor
-
-```st
-PROPERTY p_fStaPosition : LREAL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_rstConfigAF</strong> : <a href="ST_CM_MotorDol_AF_Config-%28DUT%29-GSBF_Common">REFERENCE TO ST_CM_MotorDol_AF_Config</a></summary>
-
-Property that returns reference to the motors configuration (ST_CM_MotorDol_AF_Config)
-
-```st
-PROPERTY p_rstConfigAF : REFERENCE TO ST_CM_MotorDol_AF_Config
-```
-
-**Access:** Read
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bStaInPosition` | `BOOL` | Property that returns BOOLEAN whether the motor is in position or not |
+| `p_fStaPosition` | `LREAL` | Property that returns LREAL with the position of the motor |
+| `p_rstConfigAF` | [REFERENCE TO ST_CM_MotorDol_AF_Config](ST_CM_MotorDol_AF_Config-%28DUT%29-GSBF_Common) | Property that returns reference to the motors configuration (ST_CM_MotorDol_AF_Config) |

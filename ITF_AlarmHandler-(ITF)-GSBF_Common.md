@@ -95,133 +95,15 @@ Auto-generated description for Update.
 
 ## Properties
 
-<details>
-<summary><strong>p_bStaClearable</strong> : BOOL</summary>
-
-Alarm can be cleared
-
-```st
-PROPERTY p_bStaClearable : BOOL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_bStaEnabled</strong> : BOOL</summary>
-
-Alarm is enabled
-
-```st
-PROPERTY p_bStaEnabled : BOOL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_bStaRaised</strong> : BOOL</summary>
-
-If true, the alarm is raised/active.
-
-```st
-PROPERTY p_bStaRaised : BOOL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_eAlarmState</strong> : <a href="E_Alarm_Severity-%28DUT%29-GSBF_Common">E_Alarm_Severity</a></summary>
-
-Active alarm state
-
-```st
-PROPERTY p_eAlarmState : E_Alarm_Severity
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_itfAlarmCollector</strong> : <a href="ITF_AlarmCollector-%28ITF%29-GSBF_Common">ITF_AlarmCollector</a></summary>
-
-Gets the interface to the configuration
-
-```st
-PROPERTY p_itfAlarmCollector : ITF_AlarmCollector
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_itfConfig</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
-
-Gets the interface to the configuration
-
-```st
-PROPERTY p_itfConfig : ITF_AlarmHandler_Config
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_sEventText</strong> : STRING(255)</summary>
-
-Additional event text of the alarm
-
-```st
-PROPERTY p_sEventText : STRING(255)
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_stIpSourceInfo</strong> : I_TcSourceInfo</summary>
-
-Interface to the alarm source
-
-```st
-PROPERTY p_stIpSourceInfo : I_TcSourceInfo
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_tmTimeCleared</strong> : LTIME</summary>
-
-Tiime when alarm is cleared
-
-```st
-PROPERTY p_tmTimeCleared : LTIME
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_tmTimeRaised</strong> : LTIME</summary>
-
-Time when alarm is raised
-
-```st
-PROPERTY p_tmTimeRaised : LTIME
-```
-
-**Access:** Read
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bStaClearable` | `BOOL` | Alarm can be cleared |
+| `p_bStaEnabled` | `BOOL` | Alarm is enabled |
+| `p_bStaRaised` | `BOOL` | If true, the alarm is raised/active. |
+| `p_eAlarmState` | [E_Alarm_Severity](E_Alarm_Severity-%28DUT%29-GSBF_Common) | Active alarm state |
+| `p_itfAlarmCollector` | [ITF_AlarmCollector](ITF_AlarmCollector-%28ITF%29-GSBF_Common) | Gets the interface to the configuration |
+| `p_itfConfig` | [ITF_AlarmHandler_Config](ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common) | Gets the interface to the configuration |
+| `p_sEventText` | `STRING(255)` | Additional event text of the alarm |
+| `p_stIpSourceInfo` | `I_TcSourceInfo` | Interface to the alarm source |
+| `p_tmTimeCleared` | `LTIME` | Tiime when alarm is cleared |
+| `p_tmTimeRaised` | `LTIME` | Time when alarm is raised |

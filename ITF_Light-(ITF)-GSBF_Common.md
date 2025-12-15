@@ -30,16 +30,6 @@ classDiagram
 
 ## Properties
 
-<details>
-<summary><strong>p_itfConfig</strong> : <a href="ITF_Light_Config-%28ITF%29-GSBF_Common">ITF_Light_Config</a></summary>
-
-Gets the interface to the configuration
-
-```st
-PROPERTY p_itfConfig : ITF_Light_Config
-```
-
-**Access:** Read
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_itfConfig` | [ITF_Light_Config](ITF_Light_Config-%28ITF%29-GSBF_Common) | Gets the interface to the configuration |

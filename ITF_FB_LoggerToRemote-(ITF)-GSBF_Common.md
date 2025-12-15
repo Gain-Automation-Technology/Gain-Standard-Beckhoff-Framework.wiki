@@ -32,42 +32,8 @@ classDiagram
 
 ## Properties
 
-<details>
-<summary><strong>p_nId</strong> : UDINT</summary>
-
-Data readed by remote response
-
-```st
-PROPERTY p_nId : UDINT
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_nIdReaded</strong> : UDINT</summary>
-
-Data readed by remote response
-
-```st
-PROPERTY p_nIdReaded : UDINT
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_stLogData</strong> : <a href="ST_FB_LoggerToRemote-%28DUT%29-GSBF_Common">ST_FB_LoggerToRemote</a></summary>
-
-Data that can be readed by remote
-
-```st
-PROPERTY p_stLogData : ST_FB_LoggerToRemote
-```
-
-**Access:** Read/Write
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_nId` | `UDINT` | Data readed by remote response |
+| `p_nIdReaded` | `UDINT` | Data readed by remote response |
+| `p_stLogData` | [ST_FB_LoggerToRemote](ST_FB_LoggerToRemote-%28DUT%29-GSBF_Common) | Data that can be readed by remote |

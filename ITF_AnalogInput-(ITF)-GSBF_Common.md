@@ -55,81 +55,11 @@ Auto-generated description for Simulation (returns BOOL).
 
 ## Properties
 
-<details>
-<summary><strong>p_bStaError</strong> : BOOL</summary>
-
-Analogue input error status from hardware
-
-```st
-PROPERTY p_bStaError : BOOL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_bStaOverrange</strong> : BOOL</summary>
-
-Status overrange analogue input
-
-```st
-PROPERTY p_bStaOverrange : BOOL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_bStaUnderrange</strong> : BOOL</summary>
-
-Status underrange analogue input
-
-```st
-PROPERTY p_bStaUnderrange : BOOL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_fStaValue</strong> : LREAL</summary>
-
-Scaled  value of analogue input in engineering units
-
-```st
-PROPERTY p_fStaValue : LREAL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_fStaValueRaw</strong> : LREAL</summary>
-
-Raw value of analogue input
-
-```st
-PROPERTY p_fStaValueRaw : LREAL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_itfConfig</strong> : <a href="ITF_AnalogInput_Config-%28ITF%29-GSBF_Common">ITF_AnalogInput_Config</a></summary>
-
-Gets the interface to the configuration
-
-```st
-PROPERTY p_itfConfig : ITF_AnalogInput_Config
-```
-
-**Access:** Read
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bStaError` | `BOOL` | Analogue input error status from hardware |
+| `p_bStaOverrange` | `BOOL` | Status overrange analogue input |
+| `p_bStaUnderrange` | `BOOL` | Status underrange analogue input |
+| `p_fStaValue` | `LREAL` | Scaled  value of analogue input in engineering units |
+| `p_fStaValueRaw` | `LREAL` | Raw value of analogue input |
+| `p_itfConfig` | [ITF_AnalogInput_Config](ITF_AnalogInput_Config-%28ITF%29-GSBF_Common) | Gets the interface to the configuration |

@@ -35,81 +35,11 @@ classDiagram
 
 ## Properties
 
-<details>
-<summary><strong>p_bEnableCalibration</strong> : BOOL</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_bEnableCalibration : BOOL
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_eAxisType</strong> : <a href="E_CM_Encoder_AxisType-%28DUT%29-GSBF_Common">E_CM_Encoder_AxisType</a></summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_eAxisType : E_CM_Encoder_AxisType
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_fSetReferencePos</strong> : LREAL</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_fSetReferencePos : LREAL
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_itfAlmAxis</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfAlmAxis : ITF_AlarmHandler_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_itfAlmServoCommand</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfAlmServoCommand : ITF_AlarmHandler_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_itfAlmWriteEncoderOffset</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfAlmWriteEncoderOffset : ITF_AlarmHandler_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bEnableCalibration` | `BOOL` | Get/Set configuration |
+| `p_eAxisType` | [E_CM_Encoder_AxisType](E_CM_Encoder_AxisType-%28DUT%29-GSBF_Common) | Get/Set configuration |
+| `p_fSetReferencePos` | `LREAL` | Get/Set configuration |
+| `p_itfAlmAxis` | [ITF_AlarmHandler_Config](ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |
+| `p_itfAlmServoCommand` | [ITF_AlarmHandler_Config](ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |
+| `p_itfAlmWriteEncoderOffset` | [ITF_AlarmHandler_Config](ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |

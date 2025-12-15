@@ -32,42 +32,8 @@ classDiagram
 
 ## Properties
 
-<details>
-<summary><strong>p_bCfgInvert</strong> : Bool</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_bCfgInvert : Bool
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_tmOffDelay</strong> : Time</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_tmOffDelay : Time
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_tmOnDelay</strong> : Time</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_tmOnDelay : Time
-```
-
-**Access:** Read/Write
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bCfgInvert` | `Bool` | Get/Set configuration |
+| `p_tmOffDelay` | `Time` | Get/Set configuration |
+| `p_tmOnDelay` | `Time` | Get/Set configuration |

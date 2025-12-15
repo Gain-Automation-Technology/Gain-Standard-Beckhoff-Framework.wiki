@@ -31,29 +31,7 @@ classDiagram
 
 ## Properties
 
-<details>
-<summary><strong>p_itfAlmFeedbackPosition</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GSBF_Common">ITF_AlarmHandler</a></summary>
-
-Get Alarm
-
-```st
-PROPERTY p_itfAlmFeedbackPosition : ITF_AlarmHandler
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_itfAlmNotMoving</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GSBF_Common">ITF_AlarmHandler</a></summary>
-
-Get Alarm
-
-```st
-PROPERTY p_itfAlmNotMoving : ITF_AlarmHandler
-```
-
-**Access:** Read
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_itfAlmFeedbackPosition` | [ITF_AlarmHandler](ITF_AlarmHandler-%28ITF%29-GSBF_Common) | Get Alarm |
+| `p_itfAlmNotMoving` | [ITF_AlarmHandler](ITF_AlarmHandler-%28ITF%29-GSBF_Common) | Get Alarm |

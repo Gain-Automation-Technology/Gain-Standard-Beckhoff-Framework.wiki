@@ -9,6 +9,7 @@
 # 📁 Documentation
 - [📄 All POUs](All-POUs)
 - [📄 All Data Types](All-Data-Types)
+- [📄 All GVLs](All-GVLs)
 - [📄 All Interfaces](All-Interfaces)
 
 # 📁 Libraries
@@ -1266,4 +1267,4 @@
 
 
 ---
-*Generated: 15-12-2025 11:11 UTC+02:00*
+*Generated: 15-12-2025 11:23 UTC+02:00*

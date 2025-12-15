@@ -60,29 +60,7 @@ Auto-generated description for ForceOn (returns BOOL).
 
 ## Properties
 
-<details>
-<summary><strong>p_bValue</strong> : BOOL</summary>
-
-Requested value for output (can be inverted)
-
-```st
-PROPERTY p_bValue : BOOL
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_itfConfig</strong> : <a href="ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common">ITF_DigitalOutput_Config</a></summary>
-
-Gets the interface to the configuration
-
-```st
-PROPERTY p_itfConfig : ITF_DigitalOutput_Config
-```
-
-**Access:** Read
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bValue` | `BOOL` | Requested value for output (can be inverted) |
+| `p_itfConfig` | [ITF_DigitalOutput_Config](ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common) | Gets the interface to the configuration |

@@ -31,29 +31,7 @@ classDiagram
 
 ## Properties
 
-<details>
-<summary><strong>p_bStaError</strong> : BOOL</summary>
-
-If true, the alarm is active.
-
-```st
-PROPERTY p_bStaError : BOOL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_stLastErrorData</strong> : <a href="ST_ProgramError-%28DUT%29-GSBF_Common">ST_ProgramError</a></summary>
-
-Data of the last program error
-
-```st
-PROPERTY p_stLastErrorData : ST_ProgramError
-```
-
-**Access:** Read
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bStaError` | `BOOL` | If true, the alarm is active. |
+| `p_stLastErrorData` | [ST_ProgramError](ST_ProgramError-%28DUT%29-GSBF_Common) | Data of the last program error |

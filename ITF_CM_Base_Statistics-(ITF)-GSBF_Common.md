@@ -41,16 +41,6 @@ Auto-generated description for IncCntFaults.
 
 ## Properties
 
-<details>
-<summary><strong>p_nCntFaults</strong> : ULINT</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_nCntFaults : ULINT
-```
-
-**Access:** Read/Write
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_nCntFaults` | `ULINT` | Get/Set configuration |

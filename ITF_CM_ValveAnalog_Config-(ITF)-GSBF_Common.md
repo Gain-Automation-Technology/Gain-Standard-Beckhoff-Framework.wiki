@@ -37,107 +37,13 @@ classDiagram
 
 ## Properties
 
-<details>
-<summary><strong>p_fInPosMargin</strong> : LREAL</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_fInPosMargin : LREAL
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_fMaxPosition</strong> : LREAL</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_fMaxPosition : LREAL
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_fMinPosition</strong> : LREAL</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_fMinPosition : LREAL
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_itfCfgaiActPosition</strong> : <a href="ITF_AnalogInput_Config-%28ITF%29-GSBF_Common">ITF_AnalogInput_Config</a></summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfCfgaiActPosition : ITF_AnalogInput_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_itfCfgAlmFeedbackPosition</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfCfgAlmFeedbackPosition : ITF_AlarmHandler_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_itfCfgAlmNotMoving</strong> : <a href="ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common">ITF_AlarmHandler_Config</a></summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfCfgAlmNotMoving : ITF_AlarmHandler_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_itfCfgaoReqPosition</strong> : <a href="ITF_AnalogOutput_config-%28ITF%29-GSBF_Common">ITF_AnalogOutput_config</a></summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfCfgaoReqPosition : ITF_AnalogOutput_config
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_tmTotalMovingTime</strong> : TIME</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_tmTotalMovingTime : TIME
-```
-
-**Access:** Read/Write
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_fInPosMargin` | `LREAL` | Get/Set configuration |
+| `p_fMaxPosition` | `LREAL` | Get/Set configuration |
+| `p_fMinPosition` | `LREAL` | Get/Set configuration |
+| `p_itfCfgaiActPosition` | [ITF_AnalogInput_Config](ITF_AnalogInput_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |
+| `p_itfCfgAlmFeedbackPosition` | [ITF_AlarmHandler_Config](ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |
+| `p_itfCfgAlmNotMoving` | [ITF_AlarmHandler_Config](ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |
+| `p_itfCfgaoReqPosition` | [ITF_AnalogOutput_config](ITF_AnalogOutput_config-%28ITF%29-GSBF_Common) | Get/Set configuration |
+| `p_tmTotalMovingTime` | `TIME` | Get/Set configuration |

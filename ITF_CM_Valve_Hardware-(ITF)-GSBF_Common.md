@@ -33,55 +33,9 @@ classDiagram
 
 ## Properties
 
-<details>
-<summary><strong>p_ItfFbOff</strong> : <a href="ITF_DigitalInput-%28ITF%29-GSBF_Common">ITF_DigitalInput</a></summary>
-
-Get/Set hardware interface
-
-```st
-PROPERTY p_ItfFbOff : ITF_DigitalInput
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_ItfFbOn</strong> : <a href="ITF_DigitalInput-%28ITF%29-GSBF_Common">ITF_DigitalInput</a></summary>
-
-Get/Set hardware interface
-
-```st
-PROPERTY p_ItfFbOn : ITF_DigitalInput
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_itfVvOff</strong> : <a href="ITF_DigitalOutput-%28ITF%29-GSBF_Common">ITF_DigitalOutput</a></summary>
-
-Get/Set hardware interface
-
-```st
-PROPERTY p_itfVvOff : ITF_DigitalOutput
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_itfVvOn</strong> : <a href="ITF_DigitalOutput-%28ITF%29-GSBF_Common">ITF_DigitalOutput</a></summary>
-
-Get/Set hardware interface
-
-```st
-PROPERTY p_itfVvOn : ITF_DigitalOutput
-```
-
-**Access:** Read
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_ItfFbOff` | [ITF_DigitalInput](ITF_DigitalInput-%28ITF%29-GSBF_Common) | Get/Set hardware interface |
+| `p_ItfFbOn` | [ITF_DigitalInput](ITF_DigitalInput-%28ITF%29-GSBF_Common) | Get/Set hardware interface |
+| `p_itfVvOff` | [ITF_DigitalOutput](ITF_DigitalOutput-%28ITF%29-GSBF_Common) | Get/Set hardware interface |
+| `p_itfVvOn` | [ITF_DigitalOutput](ITF_DigitalOutput-%28ITF%29-GSBF_Common) | Get/Set hardware interface |

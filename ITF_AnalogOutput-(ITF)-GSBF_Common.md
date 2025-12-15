@@ -61,42 +61,8 @@ Auto-generated description for ForceOn (returns BOOL).
 
 ## Properties
 
-<details>
-<summary><strong>p_fStaValueRaw</strong> : LREAL</summary>
-
-Raw value of analogue output
-
-```st
-PROPERTY p_fStaValueRaw : LREAL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_fValue</strong> : LREAL</summary>
-
-Output data value in engineering units
-
-```st
-PROPERTY p_fValue : LREAL
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_itfConfig</strong> : ITF_AnalogOutput_Config</summary>
-
-Gets the interface to the configuration
-
-```st
-PROPERTY p_itfConfig : ITF_AnalogOutput_Config
-```
-
-**Access:** Read
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_fStaValueRaw` | `LREAL` | Raw value of analogue output |
+| `p_fValue` | `LREAL` | Output data value in engineering units |
+| `p_itfConfig` | `ITF_AnalogOutput_Config` | Gets the interface to the configuration |

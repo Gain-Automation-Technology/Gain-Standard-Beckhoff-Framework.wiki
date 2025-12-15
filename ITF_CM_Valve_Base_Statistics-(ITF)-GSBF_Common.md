@@ -59,36 +59,8 @@ Auto-generated description for IncRelease.
 
 ## Properties
 
-<details>
-<summary><strong>p_nCntOff</strong> : ULINT</summary>
-
-```st
-PROPERTY p_nCntOff : ULINT
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_nCntOn</strong> : ULINT</summary>
-
-```st
-PROPERTY p_nCntOn : ULINT
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_nCntRelease</strong> : ULINT</summary>
-
-```st
-PROPERTY p_nCntRelease : ULINT
-```
-
-**Access:** Read/Write
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_nCntOff` | `ULINT` |  |
+| `p_nCntOn` | `ULINT` |  |
+| `p_nCntRelease` | `ULINT` |  |

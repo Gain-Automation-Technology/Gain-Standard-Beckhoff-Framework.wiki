@@ -105,68 +105,10 @@ Auto-generated description for GetCfgEventEntries (returns ARRAY[1..10] OF TcEve
 
 ## Properties
 
-<details>
-<summary><strong>p_bStaDisabled</strong> : bool</summary>
-
-If true, the alarmcollector is disabled.
-
-```st
-PROPERTY p_bStaDisabled : bool
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_bStaRaised</strong> : BOOL</summary>
-
-An alarm is raised
-
-```st
-PROPERTY p_bStaRaised : BOOL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_eAlarmState</strong> : <a href="E_Alarm_Severity-%28DUT%29-GSBF_Common">E_Alarm_Severity</a></summary>
-
-Highest active alarm state
-
-```st
-PROPERTY p_eAlarmState : E_Alarm_Severity
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_nStaNrOfAlarmHandlers</strong> : UINT</summary>
-
-Actual number of assigned alarm handlers to the list of alarm handlers
-
-```st
-PROPERTY p_nStaNrOfAlarmHandlers : UINT
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_raitfAlarmHandlers</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GSBF_Common">REFERENCE TO ARRAY[1..Param_Alarms.c_nMaxHandlersPerCollector] OF ITF_AlarmHandler</a></summary>
-
-Reference to list of interfaces of alarm handlers
-
-```st
-PROPERTY p_raitfAlarmHandlers : REFERENCE TO ARRAY[1..Param_Alarms.c_nMaxHandlersPerCollector] OF ITF_AlarmHandler
-```
-
-**Access:** Read
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bStaDisabled` | `bool` | If true, the alarmcollector is disabled. |
+| `p_bStaRaised` | `BOOL` | An alarm is raised |
+| `p_eAlarmState` | [E_Alarm_Severity](E_Alarm_Severity-%28DUT%29-GSBF_Common) | Highest active alarm state |
+| `p_nStaNrOfAlarmHandlers` | `UINT` | Actual number of assigned alarm handlers to the list of alarm handlers |
+| `p_raitfAlarmHandlers` | [REFERENCE TO ARRAY[1..Param_Alarms.c_nMaxHandlersPerCollector] OF ITF_AlarmHandler](ITF_AlarmHandler-%28ITF%29-GSBF_Common) | Reference to list of interfaces of alarm handlers |

@@ -32,42 +32,8 @@ classDiagram
 
 ## Properties
 
-<details>
-<summary><strong>p_bCfgBiStable</strong> : BOOL</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_bCfgBiStable : BOOL
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_bCfgStateOnError</strong> : <a href="E_CM_Valve_Base_StateOnError_Type-%28DUT%29-GSBF_Common">E_CM_Valve_Base_StateOnError_Type</a></summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_bCfgStateOnError : E_CM_Valve_Base_StateOnError_Type
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_tmCfgBiStableDelay</strong> : TIME</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_tmCfgBiStableDelay : TIME
-```
-
-**Access:** Read/Write
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bCfgBiStable` | `BOOL` | Get/Set configuration |
+| `p_bCfgStateOnError` | [E_CM_Valve_Base_StateOnError_Type](E_CM_Valve_Base_StateOnError_Type-%28DUT%29-GSBF_Common) | Get/Set configuration |
+| `p_tmCfgBiStableDelay` | `TIME` | Get/Set configuration |

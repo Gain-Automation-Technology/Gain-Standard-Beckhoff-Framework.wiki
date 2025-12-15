@@ -31,29 +31,7 @@ classDiagram
 
 ## Properties
 
-<details>
-<summary><strong>p_itfActPosition</strong> : <a href="ITF_AnalogInput-%28ITF%29-GSBF_Common">ITF_AnalogInput</a></summary>
-
-Get/Set hardware interface
-
-```st
-PROPERTY p_itfActPosition : ITF_AnalogInput
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_itfReqPosition</strong> : <a href="ITF_AnalogOutput-%28ITF%29-GSBF_Common">ITF_AnalogOutput</a></summary>
-
-Get/Set hardware interface
-
-```st
-PROPERTY p_itfReqPosition : ITF_AnalogOutput
-```
-
-**Access:** Read
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_itfActPosition` | [ITF_AnalogInput](ITF_AnalogInput-%28ITF%29-GSBF_Common) | Get/Set hardware interface |
+| `p_itfReqPosition` | [ITF_AnalogOutput](ITF_AnalogOutput-%28ITF%29-GSBF_Common) | Get/Set hardware interface |

@@ -30,16 +30,6 @@ classDiagram
 
 ## Properties
 
-<details>
-<summary><strong>p_bCfgInvert</strong> : Bool</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_bCfgInvert : Bool
-```
-
-**Access:** Read/Write
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bCfgInvert` | `Bool` | Get/Set configuration |

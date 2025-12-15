@@ -30,16 +30,6 @@ classDiagram
 
 ## Properties
 
-<details>
-<summary><strong>p_stCfgEventEntry</strong> : TcEventEntry</summary>
-
-Optional. Event entry
-
-```st
-PROPERTY p_stCfgEventEntry : TcEventEntry
-```
-
-**Access:** Read/Write
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_stCfgEventEntry` | `TcEventEntry` | Optional. Event entry |

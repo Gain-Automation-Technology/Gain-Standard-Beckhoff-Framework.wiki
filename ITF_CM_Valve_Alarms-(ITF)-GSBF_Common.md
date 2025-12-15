@@ -32,42 +32,8 @@ classDiagram
 
 ## Properties
 
-<details>
-<summary><strong>p_itfAlmFeedbackBothOn</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GSBF_Common">ITF_AlarmHandler</a></summary>
-
-Get Alarm
-
-```st
-PROPERTY p_itfAlmFeedbackBothOn : ITF_AlarmHandler
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_itfAlmFeedbackOff</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GSBF_Common">ITF_AlarmHandler</a></summary>
-
-Get Alarm
-
-```st
-PROPERTY p_itfAlmFeedbackOff : ITF_AlarmHandler
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_itfAlmFeedbackOn</strong> : <a href="ITF_AlarmHandler-%28ITF%29-GSBF_Common">ITF_AlarmHandler</a></summary>
-
-Get Alarm
-
-```st
-PROPERTY p_itfAlmFeedbackOn : ITF_AlarmHandler
-```
-
-**Access:** Read
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_itfAlmFeedbackBothOn` | [ITF_AlarmHandler](ITF_AlarmHandler-%28ITF%29-GSBF_Common) | Get Alarm |
+| `p_itfAlmFeedbackOff` | [ITF_AlarmHandler](ITF_AlarmHandler-%28ITF%29-GSBF_Common) | Get Alarm |
+| `p_itfAlmFeedbackOn` | [ITF_AlarmHandler](ITF_AlarmHandler-%28ITF%29-GSBF_Common) | Get Alarm |

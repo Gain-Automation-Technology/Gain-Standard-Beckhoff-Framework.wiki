@@ -37,107 +37,13 @@ classDiagram
 
 ## Properties
 
-<details>
-<summary><strong>p_bStaEntry</strong> : BOOL</summary>
-
-Entry of step is active, First pc scan a sequencer step is called
-
-```st
-PROPERTY p_bStaEntry : BOOL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_bStaError</strong> : BOOL</summary>
-
-Entry of step is active, First pc scan a sequencer step is called
-
-```st
-PROPERTY p_bStaError : BOOL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_bStaIdle</strong> : BOOL</summary>
-
-Idle step is active
-
-```st
-PROPERTY p_bStaIdle : BOOL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_bStaReady</strong> : BOOL</summary>
-
-Entry of step is active, First pc scan a sequencer step is called
-
-```st
-PROPERTY p_bStaReady : BOOL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_nActStep</strong> : INT</summary>
-
-Active step number
-
-```st
-PROPERTY p_nActStep : INT
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_rstaHistory</strong> : REFERENCE TO ARRAY[1..10] OF T_MaxString</summary>
-
-Active step time
-
-```st
-PROPERTY p_rstaHistory : REFERENCE TO ARRAY[1..10] OF T_MaxString
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_sActStep</strong> : T_MaxString</summary>
-
-Active step name
-
-```st
-PROPERTY p_sActStep : T_MaxString
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_tmStepTime</strong> : TIME</summary>
-
-Active step time
-
-```st
-PROPERTY p_tmStepTime : TIME
-```
-
-**Access:** Read
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bStaEntry` | `BOOL` | Entry of step is active, First pc scan a sequencer step is called |
+| `p_bStaError` | `BOOL` | Entry of step is active, First pc scan a sequencer step is called |
+| `p_bStaIdle` | `BOOL` | Idle step is active |
+| `p_bStaReady` | `BOOL` | Entry of step is active, First pc scan a sequencer step is called |
+| `p_nActStep` | `INT` | Active step number |
+| `p_rstaHistory` | `REFERENCE TO ARRAY[1..10] OF T_MaxString` | Active step time |
+| `p_sActStep` | `T_MaxString` | Active step name |
+| `p_tmStepTime` | `TIME` | Active step time |

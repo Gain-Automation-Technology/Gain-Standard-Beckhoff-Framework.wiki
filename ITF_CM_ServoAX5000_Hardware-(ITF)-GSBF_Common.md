@@ -33,55 +33,9 @@ classDiagram
 
 ## Properties
 
-<details>
-<summary><strong>p_itfDtReference</strong> : <a href="ITF_DigitalInput-%28ITF%29-GSBF_Common">ITF_DigitalInput</a></summary>
-
-Get/Set hardware interface
-
-```st
-PROPERTY p_itfDtReference : ITF_DigitalInput
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_nActTorque</strong> : INT</summary>
-
-Get the actual torque the hardware
-
-```st
-PROPERTY p_nActTorque : INT
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_nDriveDiagCode</strong> : UDINT</summary>
-
-Get the drive diagnose from the hardware
-
-```st
-PROPERTY p_nDriveDiagCode : UDINT
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_nSetTorque</strong> : INT</summary>
-
-Get the actual torque the hardware
-
-```st
-PROPERTY p_nSetTorque : INT
-```
-
-**Access:** Read/Write
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_itfDtReference` | [ITF_DigitalInput](ITF_DigitalInput-%28ITF%29-GSBF_Common) | Get/Set hardware interface |
+| `p_nActTorque` | `INT` | Get the actual torque the hardware |
+| `p_nDriveDiagCode` | `UDINT` | Get the drive diagnose from the hardware |
+| `p_nSetTorque` | `INT` | Get the actual torque the hardware |

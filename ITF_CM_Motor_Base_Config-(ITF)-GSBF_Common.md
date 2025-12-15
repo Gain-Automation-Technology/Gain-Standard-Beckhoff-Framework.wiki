@@ -33,55 +33,9 @@ classDiagram
 
 ## Properties
 
-<details>
-<summary><strong>p_bCfgEnableReverse</strong> : BOOL</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_bCfgEnableReverse : BOOL
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_tmCfgOutputStartDelay</strong> : TIME</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_tmCfgOutputStartDelay : TIME
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_tmCfgReversingDelay</strong> : TIME</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_tmCfgReversingDelay : TIME
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_tmCfgStartDelay</strong> : TIME</summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_tmCfgStartDelay : TIME
-```
-
-**Access:** Read/Write
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bCfgEnableReverse` | `BOOL` | Get/Set configuration |
+| `p_tmCfgOutputStartDelay` | `TIME` | Get/Set configuration |
+| `p_tmCfgReversingDelay` | `TIME` | Get/Set configuration |
+| `p_tmCfgStartDelay` | `TIME` | Get/Set configuration |

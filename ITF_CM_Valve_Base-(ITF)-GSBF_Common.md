@@ -65,42 +65,8 @@ Auto-generated description for Release (returns BOOL).
 
 ## Properties
 
-<details>
-<summary><strong>p_bStaPosOff</strong> : BOOL</summary>
-
-Get the status of the valve when in OFF position. Returns TRUE when valve in OFF position, return FALSE when valve is not in OFF Position
-
-```st
-PROPERTY p_bStaPosOff : BOOL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_bStaPosOn</strong> : BOOL</summary>
-
-Get the status of the valve when in ON position. Returns TRUE when valve in ON position, return FALSE when valve is not in ON Position
-
-```st
-PROPERTY p_bStaPosOn : BOOL
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_bStaPosReleased</strong> : BOOL</summary>
-
-Get the status of the valve when released. Returns TRUE when valve is released, return FALSE when valve is not released
-
-```st
-PROPERTY p_bStaPosReleased : BOOL
-```
-
-**Access:** Read
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bStaPosOff` | `BOOL` | Get the status of the valve when in OFF position. Returns TRUE when valve in OFF position, return FALSE when valve is not in OFF Position |
+| `p_bStaPosOn` | `BOOL` | Get the status of the valve when in ON position. Returns TRUE when valve in ON position, return FALSE when valve is not in ON Position |
+| `p_bStaPosReleased` | `BOOL` | Get the status of the valve when released. Returns TRUE when valve is released, return FALSE when valve is not released |

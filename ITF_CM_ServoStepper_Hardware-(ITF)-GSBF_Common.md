@@ -31,29 +31,7 @@ classDiagram
 
 ## Properties
 
-<details>
-<summary><strong>p_itfDtReference</strong> : <a href="ITF_DigitalInput-%28ITF%29-GSBF_Common">ITF_DigitalInput</a></summary>
-
-Get/Set hardware interface
-
-```st
-PROPERTY p_itfDtReference : ITF_DigitalInput
-```
-
-**Access:** Read
-
-</details>
-
-<details>
-<summary><strong>p_nDriveDiagCode</strong> : UDINT</summary>
-
-Get the drive diagnose from the hardware
-
-```st
-PROPERTY p_nDriveDiagCode : UDINT
-```
-
-**Access:** Read
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_itfDtReference` | [ITF_DigitalInput](ITF_DigitalInput-%28ITF%29-GSBF_Common) | Get/Set hardware interface |
+| `p_nDriveDiagCode` | `UDINT` | Get the drive diagnose from the hardware |

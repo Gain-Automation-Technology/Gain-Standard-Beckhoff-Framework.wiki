@@ -31,29 +31,7 @@ classDiagram
 
 ## Properties
 
-<details>
-<summary><strong>p_itfLight</strong> : <a href="ITF_Light_Config-%28ITF%29-GSBF_Common">ITF_Light_Config</a></summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfLight : ITF_Light_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_itfPushButton</strong> : <a href="ITF_DigitalInput_Config-%28ITF%29-GSBF_Common">ITF_DigitalInput_Config</a></summary>
-
-Get/Set configuration
-
-```st
-PROPERTY p_itfPushButton : ITF_DigitalInput_Config
-```
-
-**Access:** Read/Write
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_itfLight` | [ITF_Light_Config](ITF_Light_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |
+| `p_itfPushButton` | [ITF_DigitalInput_Config](ITF_DigitalInput_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |

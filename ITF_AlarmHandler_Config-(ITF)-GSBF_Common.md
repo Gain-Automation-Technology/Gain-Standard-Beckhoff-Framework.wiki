@@ -35,79 +35,11 @@ classDiagram
 
 ## Properties
 
-<details>
-<summary><strong>p_bCfgAutoReset</strong> : BOOL</summary>
-
-If true, the alarm will reset itself when CmdRaise is inactive.
-
-```st
-PROPERTY p_bCfgAutoReset : BOOL
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_bCfgEnable</strong> : BOOL</summary>
-
-If true, the alarm is enabled.
-
-```st
-PROPERTY p_bCfgEnable : BOOL
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_eCfgSeverity</strong> : <a href="E_Alarm_Severity-%28DUT%29-GSBF_Common">E_Alarm_Severity</a></summary>
-
-```st
-PROPERTY p_eCfgSeverity : E_Alarm_Severity
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_nCfgId</strong> : LINT</summary>
-
-Optional event Id
-
-```st
-PROPERTY p_nCfgId : LINT
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_stCfgEventEntry</strong> : TcEventEntry</summary>
-
-Optional. Event entry
-
-```st
-PROPERTY p_stCfgEventEntry : TcEventEntry
-```
-
-**Access:** Read/Write
-
-</details>
-
-<details>
-<summary><strong>p_tmCfgDelay</strong> : TIME</summary>
-
-Alarm delay time
-
-```st
-PROPERTY p_tmCfgDelay : TIME
-```
-
-**Access:** Read/Write
-
-</details>
-
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bCfgAutoReset` | `BOOL` | If true, the alarm will reset itself when CmdRaise is inactive. |
+| `p_bCfgEnable` | `BOOL` | If true, the alarm is enabled. |
+| `p_eCfgSeverity` | [E_Alarm_Severity](E_Alarm_Severity-%28DUT%29-GSBF_Common) |  |
+| `p_nCfgId` | `LINT` | Optional event Id |
+| `p_stCfgEventEntry` | `TcEventEntry` | Optional. Event entry |
+| `p_tmCfgDelay` | `TIME` | Alarm delay time |
