@@ -1061,6 +1061,186 @@
 
 </details>
 
+<details>
+<summary>  📁 Data Types</summary>
+
+<details>
+<summary>  📁 <a href="DUTs">DUTs</a></summary>
+
+- [📄 E_Alarm_Severity](E_Alarm_Severity-(DUT)-GSBF_Common)
+- [📄 E_CM_Encoder_AxisType](E_CM_Encoder_AxisType-(DUT)-GSBF_Common)
+- [📄 E_CM_Encoder_SeqWriteBias](E_CM_Encoder_SeqWriteBias-(DUT)-GSBF_Common)
+- [📄 E_CM_Encoder_SeqWriteEncoderSettings](E_CM_Encoder_SeqWriteEncoderSettings-(DUT)-GSBF_Common)
+- [📄 E_CM_Mode](E_CM_Mode-(DUT)-GSBF_Common)
+- [📄 E_CM_MotorDol_AF_Seq_MoveToPos](E_CM_MotorDol_AF_Seq_MoveToPos-(DUT)-GSBF_Common)
+- [📄 E_CM_Servo_CoupleState](E_CM_Servo_CoupleState-(DUT)-GSBF_Common)
+- [📄 E_CM_Servo_ReferenceSwitchType](E_CM_Servo_ReferenceSwitchType-(DUT)-GSBF_Common)
+- [📄 E_CM_Servo_Seq_Base](E_CM_Servo_Seq_Base-(DUT)-GSBF_Common)
+- [📄 E_CM_Servo_Seq_Home](E_CM_Servo_Seq_Home-(DUT)-GSBF_Common)
+- [📄 E_CM_Servo_Seq_Main](E_CM_Servo_Seq_Main-(DUT)-GSBF_Common)
+- [📄 E_CM_Servo_Seq_NCWriteBoolParam](E_CM_Servo_Seq_NCWriteBoolParam-(DUT)-GSBF_Common)
+- [📄 E_CM_Servo_Seq_Reset](E_CM_Servo_Seq_Reset-(DUT)-GSBF_Common)
+- [📄 E_CM_Servo_Seq_WritePositionBias](E_CM_Servo_Seq_WritePositionBias-(DUT)-GSBF_Common)
+- [📄 E_CM_Valve_Base_StateOnError_Type](E_CM_Valve_Base_StateOnError_Type-(DUT)-GSBF_Common)
+- [📄 E_CreateDirectorySeq](E_CreateDirectorySeq-(DUT)-GSBF_Common)
+- [📄 E_ECAT_CommState](E_ECAT_CommState-(DUT)-GSBF_Common)
+- [📄 E_ECAT_SeqResetSlaves](E_ECAT_SeqResetSlaves-(DUT)-GSBF_Common)
+- [📄 E_ECAT_StateChange](E_ECAT_StateChange-(DUT)-GSBF_Common)
+- [📄 E_FB_Logger_Seq_Logic](E_FB_Logger_Seq_Logic-(DUT)-GSBF_Common)
+- [📄 E_LogSeverity](E_LogSeverity-(DUT)-GSBF_Common)
+- [📄 E_LogToFile_FileInterval](E_LogToFile_FileInterval-(DUT)-GSBF_Common)
+- [📄 E_LogToFile_Seq_DeleteFiles](E_LogToFile_Seq_DeleteFiles-(DUT)-GSBF_Common)
+- [📄 E_MachineControlsManager_Seq_CtrlByStartStop](E_MachineControlsManager_Seq_CtrlByStartStop-(DUT)-GSBF_Common)
+- [📄 E_MachineControlsManager_Seq_CtrlByStartStopMode](E_MachineControlsManager_Seq_CtrlByStartStopMode-(DUT)-GSBF_Common)
+- [📄 E_MachineControlsManager_Type](E_MachineControlsManager_Type-(DUT)-GSBF_Common)
+- [📄 E_PackML_CntrlCmd](E_PackML_CntrlCmd-(DUT)-GSBF_Common)
+- [📄 E_PackML_Mode](E_PackML_Mode-(DUT)-GSBF_Common)
+- [📄 E_PackML_State](E_PackML_State-(DUT)-GSBF_Common)
+- [📄 E_SeqBase](E_SeqBase-(DUT)-GSBF_Common)
+- [📄 E_TCP_SeqSend](E_TCP_SeqSend-(DUT)-GSBF_Common)
+- [📄 E_XML_Seq](E_XML_Seq-(DUT)-GSBF_Common)
+- [📄 ST_3DPoint](ST_3DPoint-(DUT)-GSBF_Common)
+- [📄 ST_CM_MotorDol_AF_Config](ST_CM_MotorDol_AF_Config-(DUT)-GSBF_Common)
+- [📄 ST_ComplexValue](ST_ComplexValue-(DUT)-GSBF_Common)
+- [📄 ST_ECAT_ExcludeSlaveAlarm](ST_ECAT_ExcludeSlaveAlarm-(DUT)-GSBF_Common)
+- [📄 ST_ECAT_MasterDevState](ST_ECAT_MasterDevState-(DUT)-GSBF_Common)
+- [📄 ST_ECAT_PortAddr](ST_ECAT_PortAddr-(DUT)-GSBF_Common)
+- [📄 ST_ECAT_SlaveState](ST_ECAT_SlaveState-(DUT)-GSBF_Common)
+- [📄 ST_ECAT_SlaveStateInfo](ST_ECAT_SlaveStateInfo-(DUT)-GSBF_Common)
+- [📄 ST_ECAT_SlaveStateInfoScanned](ST_ECAT_SlaveStateInfoScanned-(DUT)-GSBF_Common)
+- [📄 ST_ECAT_TopologyData](ST_ECAT_TopologyData-(DUT)-GSBF_Common)
+- [📄 ST_FB_LoggerToRemote](ST_FB_LoggerToRemote-(DUT)-GSBF_Common)
+- [📄 ST_PackML_Child](ST_PackML_Child-(DUT)-GSBF_Common)
+- [📄 ST_PackML_CntrlCmdBits](ST_PackML_CntrlCmdBits-(DUT)-GSBF_Common)
+- [📄 ST_PackML_Command](ST_PackML_Command-(DUT)-GSBF_Common)
+- [📄 ST_PackML_Config](ST_PackML_Config-(DUT)-GSBF_Common)
+- [📄 ST_PackML_Status](ST_PackML_Status-(DUT)-GSBF_Common)
+- [📄 ST_ProgramError](ST_ProgramError-(DUT)-GSBF_Common)
+- [📄 ST_TCP_SendVariables](ST_TCP_SendVariables-(DUT)-GSBF_Common)
+
+
+</details>
+
+
+</details>
+
+
+<details>
+<summary>  📁 Interfaces</summary>
+
+<details>
+<summary>  📁 <a href="Interfaces">Interfaces</a></summary>
+
+- [📄 ITF_AlarmCollector](ITF_AlarmCollector-(ITF)-GSBF_Common)
+- [📄 ITF_AlarmHandler](ITF_AlarmHandler-(ITF)-GSBF_Common)
+- [📄 ITF_AlarmHandler_Config](ITF_AlarmHandler_Config-(ITF)-GSBF_Common)
+- [📄 ITF_AlarmHandlerExtension](ITF_AlarmHandlerExtension-(ITF)-GSBF_Common)
+- [📄 ITF_Analog_Config](ITF_Analog_Config-(ITF)-GSBF_Common)
+- [📄 ITF_AnalogInput](ITF_AnalogInput-(ITF)-GSBF_Common)
+- [📄 ITF_AnalogInput_Config](ITF_AnalogInput_Config-(ITF)-GSBF_Common)
+- [📄 ITF_AnalogOutput](ITF_AnalogOutput-(ITF)-GSBF_Common)
+- [📄 ITF_AnalogOutput_config](ITF_AnalogOutput_config-(ITF)-GSBF_Common)
+- [📄 ITF_Base](ITF_Base-(ITF)-GSBF_Common)
+- [📄 ITF_BaseExt](ITF_BaseExt-(ITF)-GSBF_Common)
+- [📄 ITF_BaseExt_Config](ITF_BaseExt_Config-(ITF)-GSBF_Common)
+- [📄 ITF_BaseExt_Statistics](ITF_BaseExt_Statistics-(ITF)-GSBF_Common)
+- [📄 ITF_CM_Base](ITF_CM_Base-(ITF)-GSBF_Common)
+- [📄 ITF_CM_Base_Config](ITF_CM_Base_Config-(ITF)-GSBF_Common)
+- [📄 ITF_CM_Base_Statistics](ITF_CM_Base_Statistics-(ITF)-GSBF_Common)
+- [📄 ITF_CM_Encoder](ITF_CM_Encoder-(ITF)-GSBF_Common)
+- [📄 ITF_CM_Encoder_Alarms](ITF_CM_Encoder_Alarms-(ITF)-GSBF_Common)
+- [📄 ITF_CM_Encoder_Base](ITF_CM_Encoder_Base-(ITF)-GSBF_Common)
+- [📄 ITF_CM_Encoder_Base_Alarms](ITF_CM_Encoder_Base_Alarms-(ITF)-GSBF_Common)
+- [📄 ITF_CM_Encoder_Base_Config](ITF_CM_Encoder_Base_Config-(ITF)-GSBF_Common)
+- [📄 ITF_CM_Encoder_Config](ITF_CM_Encoder_Config-(ITF)-GSBF_Common)
+- [📄 ITF_CM_Encoder_Hardware](ITF_CM_Encoder_Hardware-(ITF)-GSBF_Common)
+- [📄 ITF_CM_Motor_Base](ITF_CM_Motor_Base-(ITF)-GSBF_Common)
+- [📄 ITF_CM_Motor_Base_Config](ITF_CM_Motor_Base_Config-(ITF)-GSBF_Common)
+- [📄 ITF_CM_Motor_Base_Statistics](ITF_CM_Motor_Base_Statistics-(ITF)-GSBF_Common)
+- [📄 ITF_CM_MotorDol](ITF_CM_MotorDol-(ITF)-GSBF_Common)
+- [📄 ITF_CM_MotorDol_AF](ITF_CM_MotorDol_AF-(ITF)-GSBF_Common)
+- [📄 ITF_CM_MotorDol_Alarms](ITF_CM_MotorDol_Alarms-(ITF)-GSBF_Common)
+- [📄 ITF_CM_MotorDol_Config](ITF_CM_MotorDol_Config-(ITF)-GSBF_Common)
+- [📄 ITF_CM_MotorDol_Hardware](ITF_CM_MotorDol_Hardware-(ITF)-GSBF_Common)
+- [📄 ITF_CM_MotorVFD](ITF_CM_MotorVFD-(ITF)-GSBF_Common)
+- [📄 ITF_CM_MotorVFD_Alarms](ITF_CM_MotorVFD_Alarms-(ITF)-GSBF_Common)
+- [📄 ITF_CM_MotorVFD_Base](ITF_CM_MotorVFD_Base-(ITF)-GSBF_Common)
+- [📄 ITF_CM_MotorVFD_Config](ITF_CM_MotorVFD_Config-(ITF)-GSBF_Common)
+- [📄 ITF_CM_MotorVFD_Hardware](ITF_CM_MotorVFD_Hardware-(ITF)-GSBF_Common)
+- [📄 ITF_CM_Servo_Base](ITF_CM_Servo_Base-(ITF)-GSBF_Common)
+- [📄 ITF_CM_Servo_Base_Alarms](ITF_CM_Servo_Base_Alarms-(ITF)-GSBF_Common)
+- [📄 ITF_CM_Servo_Base_Config](ITF_CM_Servo_Base_Config-(ITF)-GSBF_Common)
+- [📄 ITF_CM_ServoAddOn](ITF_CM_ServoAddOn-(ITF)-GSBF_Common)
+- [📄 ITF_CM_ServoAX5000](ITF_CM_ServoAX5000-(ITF)-GSBF_Common)
+- [📄 ITF_CM_ServoAX5000_Alarms](ITF_CM_ServoAX5000_Alarms-(ITF)-GSBF_Common)
+- [📄 ITF_CM_ServoAX5000_Config](ITF_CM_ServoAX5000_Config-(ITF)-GSBF_Common)
+- [📄 ITF_CM_ServoAX5000_Hardware](ITF_CM_ServoAX5000_Hardware-(ITF)-GSBF_Common)
+- [📄 ITF_CM_ServoAX8000](ITF_CM_ServoAX8000-(ITF)-GSBF_Common)
+- [📄 ITF_CM_ServoAX8000_Alarms](ITF_CM_ServoAX8000_Alarms-(ITF)-GSBF_Common)
+- [📄 ITF_CM_ServoAX8000_Config](ITF_CM_ServoAX8000_Config-(ITF)-GSBF_Common)
+- [📄 ITF_CM_ServoAX8000_Hardware](ITF_CM_ServoAX8000_Hardware-(ITF)-GSBF_Common)
+- [📄 ITF_CM_ServoDrive](ITF_CM_ServoDrive-(ITF)-GSBF_Common)
+- [📄 ITF_CM_ServoEL72XX](ITF_CM_ServoEL72XX-(ITF)-GSBF_Common)
+- [📄 ITF_CM_ServoEL72xx_Alarms](ITF_CM_ServoEL72xx_Alarms-(ITF)-GSBF_Common)
+- [📄 ITF_CM_ServoEL72XX_Config](ITF_CM_ServoEL72XX_Config-(ITF)-GSBF_Common)
+- [📄 ITF_CM_ServoEL72xx_Hardware](ITF_CM_ServoEL72xx_Hardware-(ITF)-GSBF_Common)
+- [📄 ITF_CM_ServoStepper](ITF_CM_ServoStepper-(ITF)-GSBF_Common)
+- [📄 ITF_CM_ServoStepper_Alarms](ITF_CM_ServoStepper_Alarms-(ITF)-GSBF_Common)
+- [📄 ITF_CM_ServoStepper_Config](ITF_CM_ServoStepper_Config-(ITF)-GSBF_Common)
+- [📄 ITF_CM_ServoStepper_Hardware](ITF_CM_ServoStepper_Hardware-(ITF)-GSBF_Common)
+- [📄 ITF_CM_ServoVirtual](ITF_CM_ServoVirtual-(ITF)-GSBF_Common)
+- [📄 ITF_CM_ServoVirtual](ITF_CM_ServoVirtual-(ITF)-GSBF_Common)
+- [📄 ITF_CM_ServoVirtual_Alarms](ITF_CM_ServoVirtual_Alarms-(ITF)-GSBF_Common)
+- [📄 ITF_CM_ServoVirtual_Config](ITF_CM_ServoVirtual_Config-(ITF)-GSBF_Common)
+- [📄 ITF_CM_ServoVirtual_Hardware](ITF_CM_ServoVirtual_Hardware-(ITF)-GSBF_Common)
+- [📄 ITF_CM_Valve](ITF_CM_Valve-(ITF)-GSBF_Common)
+- [📄 ITF_CM_Valve_Alarms](ITF_CM_Valve_Alarms-(ITF)-GSBF_Common)
+- [📄 ITF_CM_Valve_Base](ITF_CM_Valve_Base-(ITF)-GSBF_Common)
+- [📄 ITF_CM_Valve_Base_Config](ITF_CM_Valve_Base_Config-(ITF)-GSBF_Common)
+- [📄 ITF_CM_Valve_Base_Statistics](ITF_CM_Valve_Base_Statistics-(ITF)-GSBF_Common)
+- [📄 ITF_CM_Valve_Config](ITF_CM_Valve_Config-(ITF)-GSBF_Common)
+- [📄 ITF_CM_Valve_Hardware](ITF_CM_Valve_Hardware-(ITF)-GSBF_Common)
+- [📄 ITF_CM_Valve_Statistics](ITF_CM_Valve_Statistics-(ITF)-GSBF_Common)
+- [📄 ITF_CM_ValveAnalog](ITF_CM_ValveAnalog-(ITF)-GSBF_Common)
+- [📄 ITF_CM_ValveAnalog_Alarms](ITF_CM_ValveAnalog_Alarms-(ITF)-GSBF_Common)
+- [📄 ITF_CM_ValveAnalog_Config](ITF_CM_ValveAnalog_Config-(ITF)-GSBF_Common)
+- [📄 ITF_CM_ValveAnalog_Hardware](ITF_CM_ValveAnalog_Hardware-(ITF)-GSBF_Common)
+- [📄 ITF_CM_ValveAnalog_Statistics](ITF_CM_ValveAnalog_Statistics-(ITF)-GSBF_Common)
+- [📄 ITF_DigitalInput](ITF_DigitalInput-(ITF)-GSBF_Common)
+- [📄 ITF_DigitalInput_Config](ITF_DigitalInput_Config-(ITF)-GSBF_Common)
+- [📄 ITF_DigitalOutput](ITF_DigitalOutput-(ITF)-GSBF_Common)
+- [📄 ITF_DigitalOutput_Config](ITF_DigitalOutput_Config-(ITF)-GSBF_Common)
+- [📄 ITF_EM_Base](ITF_EM_Base-(ITF)-GSBF_Common)
+- [📄 ITF_EtherCat_NetworkStatus_Config](ITF_EtherCat_NetworkStatus_Config-(ITF)-GSBF_Common)
+- [📄 ITF_FB_Logger](ITF_FB_Logger-(ITF)-GSBF_Common)
+- [📄 ITF_FB_LoggerToRemote](ITF_FB_LoggerToRemote-(ITF)-GSBF_Common)
+- [📄 ITF_FB_LogWriter](ITF_FB_LogWriter-(ITF)-GSBF_Common)
+- [📄 ITF_FB_SeqControl](ITF_FB_SeqControl-(ITF)-GSBF_Common)
+- [📄 ITF_Hmi_Base](ITF_Hmi_Base-(ITF)-GSBF_Common)
+- [📄 ITF_Hmi_ModuleBase](ITF_Hmi_ModuleBase-(ITF)-GSBF_Common)
+- [📄 ITF_Light](ITF_Light-(ITF)-GSBF_Common)
+- [📄 ITF_Light_Config](ITF_Light_Config-(ITF)-GSBF_Common)
+- [📄 ITF_MachineControlsManager](ITF_MachineControlsManager-(ITF)-GSBF_Common)
+- [📄 ITF_MachineControlsManager_Config](ITF_MachineControlsManager_Config-(ITF)-GSBF_Common)
+- [📄 ITF_PackML_Child](ITF_PackML_Child-(ITF)-GSBF_Common)
+- [📄 ITF_PackML_Command](ITF_PackML_Command-(ITF)-GSBF_Common)
+- [📄 ITF_PackML_Data](ITF_PackML_Data-(ITF)-GSBF_Common)
+- [📄 ITF_PackML_Parent](ITF_PackML_Parent-(ITF)-GSBF_Common)
+- [📄 ITF_PackML_StatusManager](ITF_PackML_StatusManager-(ITF)-GSBF_Common)
+- [📄 ITF_ProgramError](ITF_ProgramError-(ITF)-GSBF_Common)
+- [📄 ITF_PushButtonLight](ITF_PushButtonLight-(ITF)-GSBF_Common)
+- [📄 ITF_PushButtonLight_Config](ITF_PushButtonLight_Config-(ITF)-GSBF_Common)
+- [📄 ITF_StackLight_Config](ITF_StackLight_Config-(ITF)-GSBF_Common)
+- [📄 ITF_StackLights](ITF_StackLights-(ITF)-GSBF_Common)
+- [📄 ITF_TcpIp_Responder](ITF_TcpIp_Responder-(ITF)-GSBF_Common)
+- [📄 ITF_UN_Base](ITF_UN_Base-(ITF)-GSBF_Common)
+
+
+</details>
+
+
+</details>
+
 </details>
 
 
@@ -1089,6 +1269,25 @@
 
 
 </details>
+
+<details>
+<summary>  📁 Data Types</summary>
+
+<details>
+<summary>  📁 <a href="DUTs">DUTs</a></summary>
+
+- [📄 E_FB_License_ShutDown](E_FB_License_ShutDown-(DUT)-GSBF_License)
+- [📄 E_LicenseNotValidAction](E_LicenseNotValidAction-(DUT)-GSBF_License)
+- [📄 ST_FingerPrint](ST_FingerPrint-(DUT)-GSBF_License)
+- [📄 ST_OemLicense](ST_OemLicense-(DUT)-GSBF_License)
+
+
+</details>
+
+
+</details>
+
+
 
 </details>
 
@@ -1188,6 +1387,22 @@
 
 </details>
 
+
+<details>
+<summary>  📁 Global Variables</summary>
+
+<details>
+<summary>  📁 <a href="GVLs">GVLs</a></summary>
+
+- [📄 Param_GBL_AlarmHmi](Param_GBL_AlarmHmi-(GVL)-GSBF_HMI)
+
+
+</details>
+
+
+</details>
+
+
 </details>
 
 
@@ -1216,6 +1431,9 @@
 
 
 </details>
+
+
+
 
 </details>
 
@@ -1262,9 +1480,25 @@
 
 </details>
 
+<details>
+<summary>  📁 Data Types</summary>
+
+<details>
+<summary>  📁 <a href="DUTs">DUTs</a></summary>
+
+- [📄 E_CalcMasterPos](E_CalcMasterPos-(DUT)-GSBF_Camming)
+
+
+</details>
+
+
+</details>
+
+
+
 </details>
 
 
 
 ---
-*Generated: 15-12-2025 14:37 UTC+02:00*
+*Generated: 15-12-2025 14:53 UTC+02:00*
