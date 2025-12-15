@@ -269,6 +269,7 @@ _No other Data Types found._
 
 - [📄 All POUs Overview](All-POUs)
 - [📄 All Data Types Overview](All-Data-Types)
+- [📄 All GVLs Overview](All-GVLs)
 - [📄 All Interfaces Overview](All-Interfaces)
 - [🏠 Return to Home](Home)
 - [📚 Library Documentation](PLC-Library-documentation)
