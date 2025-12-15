@@ -1,9 +1,5 @@
 
 
-<div style="margin-bottom: 12px;">
-	<a href="PLC-Library-documentation" style="text-decoration:none;">⬅️ Back to PLC Library documentation</a>
-</div>
-
 # GSBF_HMI Library
 
 **Version:** 1.0.0.0
