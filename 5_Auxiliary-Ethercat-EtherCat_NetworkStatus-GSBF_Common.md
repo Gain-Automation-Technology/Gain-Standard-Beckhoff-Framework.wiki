@@ -8,8 +8,8 @@
 
 ## 📄 Program Organization Units (POUs)
 
-- [📄 FB_EtherCat_NetworkStatus_Config](FB_EtherCat_NetworkStatus_Config-(POU)-GSBF_Common)
+- [📄 FB_EtherCat_NetworkStatus](FB_EtherCat_NetworkStatus-(POU)-GSBF_Common)
 
-## 🔌 Interfaces
+## 📁 Subfolders
 
-- [🔌 ITF_EtherCat_NetworkStatus_Config](ITF_EtherCat_NetworkStatus_Config-(ITF)-GSBF_Common)
+- [5_Auxiliary / Ethercat / EtherCat_NetworkStatus](5_Auxiliary-Ethercat-EtherCat_NetworkStatus-GSBF_Common)
