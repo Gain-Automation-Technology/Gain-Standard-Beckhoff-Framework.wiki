@@ -9,7 +9,7 @@
 # 📁 Documentation
 - [📄 All POUs](All-POUs)
 - [📄 All Data Types](All-Data-Types)
-- [📄 All GVLs](All-GVLs)
+- [📄 GVLs](All-GVLs)
 - [📄 All Interfaces](All-Interfaces)
 
 # 📁 Libraries
@@ -23,20 +23,6 @@
 <summary>  📁 POUs</summary>
 
     - [All POUs](POUs)
-
-</details>
-
-<details>
-<summary>  📁 Data Types</summary>
-
-    - [All Data Types](Data-Types)
-
-</details>
-
-<details>
-<summary>  📁 Global Variables</summary>
-
-    - [All GVLs](GVLs)
 
 </details>
 
@@ -55,20 +41,6 @@
 
 </details>
 
-<details>
-<summary>  📁 Data Types</summary>
-
-    - [All Data Types](Data-Types)
-
-</details>
-
-<details>
-<summary>  📁 Global Variables</summary>
-
-    - [All GVLs](GVLs)
-
-</details>
-
 </details>
 
 
@@ -81,20 +53,6 @@
 <summary>  📁 POUs</summary>
 
     - [All POUs](POUs)
-
-</details>
-
-<details>
-<summary>  📁 Data Types</summary>
-
-    - [All Data Types](Data-Types)
-
-</details>
-
-<details>
-<summary>  📁 Global Variables</summary>
-
-    - [All GVLs](GVLs)
 
 </details>
 
@@ -113,20 +71,6 @@
 
 </details>
 
-<details>
-<summary>  📁 Data Types</summary>
-
-    - [All Data Types](Data-Types)
-
-</details>
-
-<details>
-<summary>  📁 Global Variables</summary>
-
-    - [All GVLs](GVLs)
-
-</details>
-
 </details>
 
 
@@ -142,23 +86,9 @@
 
 </details>
 
-<details>
-<summary>  📁 Data Types</summary>
-
-    - [All Data Types](Data-Types)
-
-</details>
-
-<details>
-<summary>  📁 Global Variables</summary>
-
-    - [All GVLs](GVLs)
-
-</details>
-
 </details>
 
 
 
 ---
-*Generated: 15-12-2025 13:26 UTC+02:00*
+*Generated: 15-12-2025 14:20 UTC+02:00*
