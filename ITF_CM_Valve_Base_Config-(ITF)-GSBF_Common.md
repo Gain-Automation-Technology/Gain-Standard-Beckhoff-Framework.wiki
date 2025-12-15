@@ -27,7 +27,7 @@ classDiagram
 
     %% Styling
     classDef interfaceClass fill:#e1bee7,stroke:#8e24aa,stroke-width:2px,stroke-dasharray: 5 5
-    class ITF_CM_Valve_Base_Config interfaceClass
+    class ITF_CM_Valve_Base_Config:::interfaceClass
 ```
 
 ## Properties

@@ -31,7 +31,7 @@ classDiagram
 
     %% Styling
     classDef paramClass fill:#e1f5fe,stroke:#01579b,stroke-width:2px
-    class Param_PackML paramClass
+    class Param_PackML:::paramClass
 ```
 
 ## Variables

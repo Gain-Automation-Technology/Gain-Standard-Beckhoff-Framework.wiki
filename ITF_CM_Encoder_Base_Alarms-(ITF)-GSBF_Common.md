@@ -27,7 +27,7 @@ classDiagram
 
     %% Styling
     classDef interfaceClass fill:#e1bee7,stroke:#8e24aa,stroke-width:2px,stroke-dasharray: 5 5
-    class ITF_CM_Encoder_Base_Alarms interfaceClass
+    class ITF_CM_Encoder_Base_Alarms:::interfaceClass
 ```
 
 ## Properties

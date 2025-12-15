@@ -35,7 +35,7 @@ classDiagram
 
     %% Styling
     classDef interfaceClass fill:#e1bee7,stroke:#8e24aa,stroke-width:2px,stroke-dasharray: 5 5
-    class ITF_PackML_Command interfaceClass
+    class ITF_PackML_Command:::interfaceClass
 ```
 
 ## Methods

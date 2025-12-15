@@ -20,7 +20,7 @@ classDiagram
 
     %% Styling
     classDef structClass fill:#d5e8d4,stroke:#82b366,stroke-width:2px
-    class ST_PackML_Child structClass
+    class ST_PackML_Child:::structClass
 ```
 
 ## Members
