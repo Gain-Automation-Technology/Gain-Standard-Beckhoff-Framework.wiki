@@ -26,7 +26,6 @@ classDiagram
 
     %% Styling
     classDef enumClass fill:#fff2cc,stroke:#d6b656,stroke-width:2px
-    class E_CM_MotorDol_AF_Seq_MoveToPos enumClass
 ```
 
 ## Members

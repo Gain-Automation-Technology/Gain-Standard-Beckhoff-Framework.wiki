@@ -31,7 +31,6 @@ classDiagram
 
     %% Styling
     classDef enumClass fill:#fff2cc,stroke:#d6b656,stroke-width:2px
-    class E_FB_Logger_Seq_Logic enumClass
 ```
 
 ## Members

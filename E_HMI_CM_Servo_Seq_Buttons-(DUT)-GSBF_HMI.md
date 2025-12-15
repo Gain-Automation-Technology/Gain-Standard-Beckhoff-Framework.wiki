@@ -36,7 +36,6 @@ classDiagram
 
     %% Styling
     classDef enumClass fill:#fff2cc,stroke:#d6b656,stroke-width:2px
-    class E_HMI_CM_Servo_Seq_Buttons enumClass
 ```
 
 ## Members
