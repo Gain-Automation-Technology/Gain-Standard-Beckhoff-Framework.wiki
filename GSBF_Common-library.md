@@ -45,11 +45,11 @@ The following libraries depend on this library:
 ## 📁 Major Categories
 
 ### Primary Library Sections
-- [📁 1. Management Layer](POUs-1_Management_Layer-GSBF_Common)
-- [📁 2. Units](POUs-2_Units-GSBF_Common)
-- [📁 3. Equipment Modules](POUs-3_Equipment_Modules-GSBF_Common)
-- [📁 4. Control Modules](POUs-4_Control_Modules-GSBF_Common)
-- [📁 5. Auxiliary](POUs-5_Auxiliary-GSBF_Common)
+- [📁 1. Management Layer](1_Management_Layer-GSBF_Common)
+- [📁 2. Units](2_Units-GSBF_Common)
+- [📁 3. Equipment Modules](3_Equipment_Modules-GSBF_Common)
+- [📁 4. Control Modules](4_Control_Modules-GSBF_Common)
+- [📁 5. Auxiliary](5_Auxiliary-GSBF_Common)
 
 
 ---

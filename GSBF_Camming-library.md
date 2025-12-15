@@ -35,8 +35,8 @@ _No libraries depend on this library._
 ## 📁 Major Categories
 
 ### Primary Library Sections
-- [📁 4. Control Modules](POUs-4_Control_Modules-GSBF_Camming)
-- [📁 5. Auxiliary](POUs-5_Auxiliary-GSBF_Camming)
+- [📁 4. Control Modules](4_Control_Modules-GSBF_Camming)
+- [📁 5. Auxiliary](5_Auxiliary-GSBF_Camming)
 
 
 ---

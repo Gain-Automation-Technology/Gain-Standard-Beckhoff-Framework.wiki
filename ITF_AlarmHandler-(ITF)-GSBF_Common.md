@@ -12,8 +12,8 @@ Source: [GSBF_Common/POUs/1_Management_Layer/AlarmManagement/AlarmHandler/_DUTs/
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Methods](#methods)
 - [Properties](#properties)
+- [Methods](#methods)
 
 ## Class Diagram
 
@@ -42,6 +42,20 @@ classDiagram
     class ITF_AlarmHandler:::interfaceClass
 ```
 
+## Properties
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bStaClearable` | `BOOL` | Alarm can be cleared |
+| `p_bStaEnabled` | `BOOL` | Alarm is enabled |
+| `p_bStaRaised` | `BOOL` | If true, the alarm is raised/active. |
+| `p_eAlarmState` | [E_Alarm_Severity](E_Alarm_Severity-%28DUT%29-GSBF_Common) | Active alarm state |
+| `p_itfAlarmCollector` | [ITF_AlarmCollector](ITF_AlarmCollector-%28ITF%29-GSBF_Common) | Gets the interface to the configuration |
+| `p_itfConfig` | [ITF_AlarmHandler_Config](ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common) | Gets the interface to the configuration |
+| `p_sEventText` | `STRING(255)` | Additional event text of the alarm |
+| `p_stIpSourceInfo` | `I_TcSourceInfo` | Interface to the alarm source |
+| `p_tmTimeCleared` | `LTIME` | Tiime when alarm is cleared |
+| `p_tmTimeRaised` | `LTIME` | Time when alarm is raised |
 ## Methods
 
 <details>
@@ -93,17 +107,3 @@ Auto-generated description for Update.
 
 </details>
 
-## Properties
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `p_bStaClearable` | `BOOL` | Alarm can be cleared |
-| `p_bStaEnabled` | `BOOL` | Alarm is enabled |
-| `p_bStaRaised` | `BOOL` | If true, the alarm is raised/active. |
-| `p_eAlarmState` | [E_Alarm_Severity](E_Alarm_Severity-%28DUT%29-GSBF_Common) | Active alarm state |
-| `p_itfAlarmCollector` | [ITF_AlarmCollector](ITF_AlarmCollector-%28ITF%29-GSBF_Common) | Gets the interface to the configuration |
-| `p_itfConfig` | [ITF_AlarmHandler_Config](ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common) | Gets the interface to the configuration |
-| `p_sEventText` | `STRING(255)` | Additional event text of the alarm |
-| `p_stIpSourceInfo` | `I_TcSourceInfo` | Interface to the alarm source |
-| `p_tmTimeCleared` | `LTIME` | Tiime when alarm is cleared |
-| `p_tmTimeRaised` | `LTIME` | Time when alarm is raised |

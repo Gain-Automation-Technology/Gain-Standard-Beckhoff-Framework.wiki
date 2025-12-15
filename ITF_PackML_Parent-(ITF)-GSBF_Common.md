@@ -12,8 +12,8 @@ Source: [GSBF_Common/POUs/5_Auxiliary/PackML/_DUTs/ITF_PackML_Parent.TcIO](https
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Methods](#methods)
 - [Properties](#properties)
+- [Methods](#methods)
 
 ## Class Diagram
 
@@ -31,6 +31,12 @@ classDiagram
     class ITF_PackML_Parent:::interfaceClass
 ```
 
+## Properties
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bStaEnabled` | `BOOL` |  |
+| `p_itfStatusManager` | [ITF_PackML_StatusManager](ITF_PackML_StatusManager-%28ITF%29-GSBF_Common) |  |
 ## Methods
 
 <details>
@@ -48,9 +54,3 @@ Add PackML child to list at PackML parent
 **BOOL**
 </details>
 
-## Properties
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `p_bStaEnabled` | `BOOL` |  |
-| `p_itfStatusManager` | [ITF_PackML_StatusManager](ITF_PackML_StatusManager-%28ITF%29-GSBF_Common) |  |

@@ -12,8 +12,8 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_Analog
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Methods](#methods)
 - [Properties](#properties)
+- [Methods](#methods)
 
 ## Class Diagram
 
@@ -33,6 +33,13 @@ classDiagram
     class ITF_CM_MotorDol_AF:::interfaceClass
 ```
 
+## Properties
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bStaInPosition` | `BOOL` | Property that returns BOOLEAN whether the motor is in position or not |
+| `p_fStaPosition` | `LREAL` | Property that returns LREAL with the position of the motor |
+| `p_rstConfigAF` | [REFERENCE TO ST_CM_MotorDol_AF_Config](ST_CM_MotorDol_AF_Config-%28DUT%29-GSBF_Common) | Property that returns reference to the motors configuration (ST_CM_MotorDol_AF_Config) |
 ## Methods
 
 <details>
@@ -65,10 +72,3 @@ Auto-generated description for SetPosition (returns BOOL).
 **BOOL** - s BOOL).
 </details>
 
-## Properties
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `p_bStaInPosition` | `BOOL` | Property that returns BOOLEAN whether the motor is in position or not |
-| `p_fStaPosition` | `LREAL` | Property that returns LREAL with the position of the motor |
-| `p_rstConfigAF` | [REFERENCE TO ST_CM_MotorDol_AF_Config](ST_CM_MotorDol_AF_Config-%28DUT%29-GSBF_Common) | Property that returns reference to the motors configuration (ST_CM_MotorDol_AF_Config) |

@@ -12,8 +12,8 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Base/_DUTs/ITF_Base.TcIO](https://github.c
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Methods](#methods)
 - [Properties](#properties)
+- [Methods](#methods)
 
 ## Class Diagram
 
@@ -30,6 +30,11 @@ classDiagram
     class ITF_Base:::interfaceClass
 ```
 
+## Properties
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_sInstancePath` | `T_MaxString` |  |
 ## Methods
 
 <details>
@@ -39,8 +44,3 @@ Main method of the FB
 
 </details>
 
-## Properties
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `p_sInstancePath` | `T_MaxString` |  |

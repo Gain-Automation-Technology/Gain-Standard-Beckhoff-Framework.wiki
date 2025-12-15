@@ -12,8 +12,8 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Valve/CM_Valve/_Statistics/ITF_CM_Va
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Methods](#methods)
 - [Properties](#properties)
+- [Methods](#methods)
 
 ## Class Diagram
 
@@ -33,6 +33,12 @@ classDiagram
     class ITF_CM_Valve_Statistics:::interfaceClass
 ```
 
+## Properties
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_tmMoveOffTime` | `TIME` |  |
+| `p_tmMoveOnTime` | `TIME` |  |
 ## Methods
 
 <details>
@@ -68,9 +74,3 @@ Auto-generated description for SetMoveOnTime.
 
 </details>
 
-## Properties
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `p_tmMoveOffTime` | `TIME` |  |
-| `p_tmMoveOnTime` | `TIME` |  |

@@ -12,8 +12,8 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Servo_Base/_DUTs/ITF_CM_Se
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Methods](#methods)
 - [Properties](#properties)
+- [Methods](#methods)
 
 ## Class Diagram
 
@@ -30,6 +30,11 @@ classDiagram
     class ITF_CM_ServoAddOn:::interfaceClass
 ```
 
+## Properties
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_itfAxis` | [ITF_CM_Encoder_Base](ITF_CM_Encoder_Base-%28ITF%29-GSBF_Common) |  |
 ## Methods
 
 <details>
@@ -39,8 +44,3 @@ Auto-generated description for Main.
 
 </details>
 
-## Properties
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `p_itfAxis` | [ITF_CM_Encoder_Base](ITF_CM_Encoder_Base-%28ITF%29-GSBF_Common) |  |

@@ -12,8 +12,8 @@ Source: [GSBF_Common/POUs/1_Management_Layer/MachineControlsManagement/_DUTs/ITF
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Methods](#methods)
 - [Properties](#properties)
+- [Methods](#methods)
 
 ## Class Diagram
 
@@ -35,6 +35,16 @@ classDiagram
     class ITF_MachineControlsManager:::interfaceClass
 ```
 
+## Properties
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bReqStart` | `BOOL` |  |
+| `p_bReqStop` | `BOOL` |  |
+| `p_eActMode` | [E_PackML_Mode](E_PackML_Mode-%28DUT%29-GSBF_Common) |  |
+| `p_eActState` | [E_PackML_State](E_PackML_State-%28DUT%29-GSBF_Common) |  |
+| `p_eReqMode` | [E_PackML_Mode](E_PackML_Mode-%28DUT%29-GSBF_Common) |  |
+| `p_itfConfig` | [ITF_MachineControlsManager_Config](ITF_MachineControlsManager_Config-%28ITF%29-GSBF_Common) | Gets the interface to the configuration |
 ## Methods
 
 <details>
@@ -53,13 +63,3 @@ Hmi interface
 **BOOL**
 </details>
 
-## Properties
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `p_bReqStart` | `BOOL` |  |
-| `p_bReqStop` | `BOOL` |  |
-| `p_eActMode` | [E_PackML_Mode](E_PackML_Mode-%28DUT%29-GSBF_Common) |  |
-| `p_eActState` | [E_PackML_State](E_PackML_State-%28DUT%29-GSBF_Common) |  |
-| `p_eReqMode` | [E_PackML_Mode](E_PackML_Mode-%28DUT%29-GSBF_Common) |  |
-| `p_itfConfig` | [ITF_MachineControlsManager_Config](ITF_MachineControlsManager_Config-%28ITF%29-GSBF_Common) | Gets the interface to the configuration |

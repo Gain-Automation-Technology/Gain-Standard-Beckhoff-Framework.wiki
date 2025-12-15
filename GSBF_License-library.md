@@ -34,7 +34,7 @@ _No libraries depend on this library._
 ## 📁 Major Categories
 
 ### Primary Library Sections
-- [📁 1. Management Layer](POUs-1_Management_Layer-GSBF_License)
+- [📁 1. Management Layer](1_Management_Layer-GSBF_License)
 
 
 ---

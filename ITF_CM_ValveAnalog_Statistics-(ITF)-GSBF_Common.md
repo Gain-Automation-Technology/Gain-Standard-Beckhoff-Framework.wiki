@@ -12,8 +12,8 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Valve/CM_ValveAnalog/_Statistics/ITF
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Methods](#methods)
 - [Properties](#properties)
+- [Methods](#methods)
 
 ## Class Diagram
 
@@ -31,6 +31,11 @@ classDiagram
     class ITF_CM_ValveAnalog_Statistics:::interfaceClass
 ```
 
+## Properties
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_tmMoving` | `TIME` |  |
 ## Methods
 
 <details>
@@ -53,8 +58,3 @@ Auto-generated description for SetMovingTime.
 
 </details>
 
-## Properties
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `p_tmMoving` | `TIME` |  |

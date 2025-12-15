@@ -12,8 +12,8 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/AnalogInput/_DUTs/ITF_AnalogInput.TcIO]
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Methods](#methods)
 - [Properties](#properties)
+- [Methods](#methods)
 
 ## Class Diagram
 
@@ -35,6 +35,16 @@ classDiagram
     class ITF_AnalogInput:::interfaceClass
 ```
 
+## Properties
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bStaError` | `BOOL` | Analogue input error status from hardware |
+| `p_bStaOverrange` | `BOOL` | Status overrange analogue input |
+| `p_bStaUnderrange` | `BOOL` | Status underrange analogue input |
+| `p_fStaValue` | `LREAL` | Scaled  value of analogue input in engineering units |
+| `p_fStaValueRaw` | `LREAL` | Raw value of analogue input |
+| `p_itfConfig` | [ITF_AnalogInput_Config](ITF_AnalogInput_Config-%28ITF%29-GSBF_Common) | Gets the interface to the configuration |
 ## Methods
 
 <details>
@@ -53,13 +63,3 @@ Auto-generated description for Simulation (returns BOOL).
 **BOOL** - s BOOL).
 </details>
 
-## Properties
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `p_bStaError` | `BOOL` | Analogue input error status from hardware |
-| `p_bStaOverrange` | `BOOL` | Status overrange analogue input |
-| `p_bStaUnderrange` | `BOOL` | Status underrange analogue input |
-| `p_fStaValue` | `LREAL` | Scaled  value of analogue input in engineering units |
-| `p_fStaValueRaw` | `LREAL` | Raw value of analogue input |
-| `p_itfConfig` | [ITF_AnalogInput_Config](ITF_AnalogInput_Config-%28ITF%29-GSBF_Common) | Gets the interface to the configuration |

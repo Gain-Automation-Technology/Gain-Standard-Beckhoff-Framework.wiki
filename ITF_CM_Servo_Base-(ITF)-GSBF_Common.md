@@ -12,8 +12,8 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Servo_Base/_DUTs/ITF_CM_Se
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Methods](#methods)
 - [Properties](#properties)
+- [Methods](#methods)
 
 ## Class Diagram
 
@@ -57,6 +57,23 @@ classDiagram
     class ITF_CM_Servo_Base:::interfaceClass
 ```
 
+## Properties
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bStaAxisPowerOn` | `BOOL` | Get the status of the Axis. TRUE = enabled, FALSE = disabled. |
+| `p_bStaInPos` | `BOOL` | Get the status of the position of the axis. TRUE = in position, FALSE = not in position. |
+| `p_bStaInPositionTolerance` | `BOOL` | Get the status of the position of the axis with tolerance. TRUE = in position, FALSE = not in position. |
+| `p_bStaInSynchronizedMotion` | `BOOL` | Get the status of servo is synchronised and moves synchronously |
+| `p_eStaCoupleState` | [E_CM_Servo_CoupleState](E_CM_Servo_CoupleState-%28DUT%29-GSBF_Common) | Get couple state |
+| `p_fStaModuloSetPos` | `LREAL` | Get the commanded position modulo |
+| `p_fStaPosDiff` | `LREAL` | Get actual lag distance |
+| `p_fStaReqPosition` | `LREAL` | Requested position at the start of a command |
+| `p_fStaSetAcc` | `LREAL` | Get commanded Acceleration |
+| `p_fStaSetJerk` | `LREAL` | Get commanded position |
+| `p_fStaSetPos` | `LREAL` | Get commanded position |
+| `p_fStaSetVelo` | `LREAL` | Get the commanded speed |
+| `p_nModuloSetTurns` | `DINT` | Get commanded turns modulo |
 ## Methods
 
 <details>
@@ -367,20 +384,3 @@ Auto-generated description for Stop (returns BOOL).
 **BOOL** - s BOOL).
 </details>
 
-## Properties
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `p_bStaAxisPowerOn` | `BOOL` | Get the status of the Axis. TRUE = enabled, FALSE = disabled. |
-| `p_bStaInPos` | `BOOL` | Get the status of the position of the axis. TRUE = in position, FALSE = not in position. |
-| `p_bStaInPositionTolerance` | `BOOL` | Get the status of the position of the axis with tolerance. TRUE = in position, FALSE = not in position. |
-| `p_bStaInSynchronizedMotion` | `BOOL` | Get the status of servo is synchronised and moves synchronously |
-| `p_eStaCoupleState` | [E_CM_Servo_CoupleState](E_CM_Servo_CoupleState-%28DUT%29-GSBF_Common) | Get couple state |
-| `p_fStaModuloSetPos` | `LREAL` | Get the commanded position modulo |
-| `p_fStaPosDiff` | `LREAL` | Get actual lag distance |
-| `p_fStaReqPosition` | `LREAL` | Requested position at the start of a command |
-| `p_fStaSetAcc` | `LREAL` | Get commanded Acceleration |
-| `p_fStaSetJerk` | `LREAL` | Get commanded position |
-| `p_fStaSetPos` | `LREAL` | Get commanded position |
-| `p_fStaSetVelo` | `LREAL` | Get the commanded speed |
-| `p_nModuloSetTurns` | `DINT` | Get commanded turns modulo |

@@ -12,8 +12,8 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Valve/CM_Valve_Base/_DUTs/ITF_CM_Val
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Methods](#methods)
 - [Properties](#properties)
+- [Methods](#methods)
 
 ## Class Diagram
 
@@ -34,6 +34,13 @@ classDiagram
     class ITF_CM_Valve_Base:::interfaceClass
 ```
 
+## Properties
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bStaPosOff` | `BOOL` | Get the status of the valve when in OFF position. Returns TRUE when valve in OFF position, return FALSE when valve is not in OFF Position |
+| `p_bStaPosOn` | `BOOL` | Get the status of the valve when in ON position. Returns TRUE when valve in ON position, return FALSE when valve is not in ON Position |
+| `p_bStaPosReleased` | `BOOL` | Get the status of the valve when released. Returns TRUE when valve is released, return FALSE when valve is not released |
 ## Methods
 
 <details>
@@ -63,10 +70,3 @@ Auto-generated description for Release (returns BOOL).
 **BOOL** - s BOOL).
 </details>
 
-## Properties
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `p_bStaPosOff` | `BOOL` | Get the status of the valve when in OFF position. Returns TRUE when valve in OFF position, return FALSE when valve is not in OFF Position |
-| `p_bStaPosOn` | `BOOL` | Get the status of the valve when in ON position. Returns TRUE when valve in ON position, return FALSE when valve is not in ON Position |
-| `p_bStaPosReleased` | `BOOL` | Get the status of the valve when released. Returns TRUE when valve is released, return FALSE when valve is not released |

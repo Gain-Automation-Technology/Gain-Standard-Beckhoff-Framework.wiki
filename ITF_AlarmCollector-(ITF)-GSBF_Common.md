@@ -12,8 +12,8 @@ Source: [GSBF_Common/POUs/1_Management_Layer/AlarmManagement/AlarmCollector/_DUT
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Methods](#methods)
 - [Properties](#properties)
+- [Methods](#methods)
 
 ## Class Diagram
 
@@ -38,6 +38,15 @@ classDiagram
     class ITF_AlarmCollector:::interfaceClass
 ```
 
+## Properties
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bStaDisabled` | `bool` | If true, the alarmcollector is disabled. |
+| `p_bStaRaised` | `BOOL` | An alarm is raised |
+| `p_eAlarmState` | [E_Alarm_Severity](E_Alarm_Severity-%28DUT%29-GSBF_Common) | Highest active alarm state |
+| `p_nStaNrOfAlarmHandlers` | `UINT` | Actual number of assigned alarm handlers to the list of alarm handlers |
+| `p_raitfAlarmHandlers` | [REFERENCE TO ARRAY[1..Param_Alarms.c_nMaxHandlersPerCollector] OF ITF_AlarmHandler](ITF_AlarmHandler-%28ITF%29-GSBF_Common) | Reference to list of interfaces of alarm handlers |
 ## Methods
 
 <details>
@@ -103,12 +112,3 @@ Auto-generated description for GetCfgEventEntries (returns ARRAY[1..10] OF TcEve
 **ARRAY[1..10] OF TcEventEntry** - s ARRAY[1..10] OF TcEventEntry).
 </details>
 
-## Properties
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `p_bStaDisabled` | `bool` | If true, the alarmcollector is disabled. |
-| `p_bStaRaised` | `BOOL` | An alarm is raised |
-| `p_eAlarmState` | [E_Alarm_Severity](E_Alarm_Severity-%28DUT%29-GSBF_Common) | Highest active alarm state |
-| `p_nStaNrOfAlarmHandlers` | `UINT` | Actual number of assigned alarm handlers to the list of alarm handlers |
-| `p_raitfAlarmHandlers` | [REFERENCE TO ARRAY[1..Param_Alarms.c_nMaxHandlersPerCollector] OF ITF_AlarmHandler](ITF_AlarmHandler-%28ITF%29-GSBF_Common) | Reference to list of interfaces of alarm handlers |

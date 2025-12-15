@@ -12,8 +12,8 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/DigitalOutput/_DUTs/ITF_DigitalOutput.T
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Methods](#methods)
 - [Properties](#properties)
+- [Methods](#methods)
 
 ## Class Diagram
 
@@ -32,6 +32,12 @@ classDiagram
     class ITF_DigitalOutput:::interfaceClass
 ```
 
+## Properties
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bValue` | `BOOL` | Requested value for output (can be inverted) |
+| `p_itfConfig` | [ITF_DigitalOutput_Config](ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common) | Gets the interface to the configuration |
 ## Methods
 
 <details>
@@ -58,9 +64,3 @@ Auto-generated description for ForceOn (returns BOOL).
 **BOOL** - s BOOL).
 </details>
 
-## Properties
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `p_bValue` | `BOOL` | Requested value for output (can be inverted) |
-| `p_itfConfig` | [ITF_DigitalOutput_Config](ITF_DigitalOutput_Config-%28ITF%29-GSBF_Common) | Gets the interface to the configuration |

@@ -12,8 +12,8 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_Motor_Base/_DUTs/ITF_CM_Mot
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Methods](#methods)
 - [Properties](#properties)
+- [Methods](#methods)
 
 ## Class Diagram
 
@@ -35,6 +35,14 @@ classDiagram
     class ITF_CM_Motor_Base:::interfaceClass
 ```
 
+## Properties
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bStaReady` | `BOOL` | Get a BOOLEAN indicating whether the motor is ready or not |
+| `p_bStaRunningFwd` | `BOOL` | Get a BOOLEAN indicating whether the motor is moving forward or not |
+| `p_bStaRunningRev` | `BOOL` | Get a BOOLEAN indicating whether the motor is moving in reverse or not |
+| `p_bStaStandstill` | `BOOL` | Get a BOOLEAN indicating whether the motor is in standstill or not |
 ## Methods
 
 <details>
@@ -64,11 +72,3 @@ Auto-generated description for Stop (returns BOOL).
 **BOOL** - s BOOL).
 </details>
 
-## Properties
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `p_bStaReady` | `BOOL` | Get a BOOLEAN indicating whether the motor is ready or not |
-| `p_bStaRunningFwd` | `BOOL` | Get a BOOLEAN indicating whether the motor is moving forward or not |
-| `p_bStaRunningRev` | `BOOL` | Get a BOOLEAN indicating whether the motor is moving in reverse or not |
-| `p_bStaStandstill` | `BOOL` | Get a BOOLEAN indicating whether the motor is in standstill or not |

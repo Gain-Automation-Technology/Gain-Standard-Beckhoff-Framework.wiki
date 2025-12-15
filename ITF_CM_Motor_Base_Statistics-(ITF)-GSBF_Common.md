@@ -12,8 +12,8 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_Motor_Base/_Statistics/ITF_
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Methods](#methods)
 - [Properties](#properties)
+- [Methods](#methods)
 
 ## Class Diagram
 
@@ -36,6 +36,14 @@ classDiagram
     class ITF_CM_Motor_Base_Statistics:::interfaceClass
 ```
 
+## Properties
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_nCntStartFwd` | `ULINT` |  |
+| `p_nCntStartRev` | `ULINT` |  |
+| `p_tmRunTimeFwd` | `LTIME` |  |
+| `p_tmRunTimeRev` | `LTIME` |  |
 ## Methods
 
 <details>
@@ -78,11 +86,3 @@ Auto-generated description for IncStartRev.
 
 </details>
 
-## Properties
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `p_nCntStartFwd` | `ULINT` |  |
-| `p_nCntStartRev` | `ULINT` |  |
-| `p_tmRunTimeFwd` | `LTIME` |  |
-| `p_tmRunTimeRev` | `LTIME` |  |

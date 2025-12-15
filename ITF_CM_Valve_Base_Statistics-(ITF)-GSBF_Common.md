@@ -12,8 +12,8 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Valve/CM_Valve_Base/_Statistics/ITF_
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Methods](#methods)
 - [Properties](#properties)
+- [Methods](#methods)
 
 ## Class Diagram
 
@@ -34,6 +34,13 @@ classDiagram
     class ITF_CM_Valve_Base_Statistics:::interfaceClass
 ```
 
+## Properties
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_nCntOff` | `ULINT` |  |
+| `p_nCntOn` | `ULINT` |  |
+| `p_nCntRelease` | `ULINT` |  |
 ## Methods
 
 <details>
@@ -57,10 +64,3 @@ Auto-generated description for IncRelease.
 
 </details>
 
-## Properties
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `p_nCntOff` | `ULINT` |  |
-| `p_nCntOn` | `ULINT` |  |
-| `p_nCntRelease` | `ULINT` |  |

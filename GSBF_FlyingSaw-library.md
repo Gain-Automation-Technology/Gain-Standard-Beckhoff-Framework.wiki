@@ -34,7 +34,7 @@ _No libraries depend on this library._
 ## 📁 Major Categories
 
 ### Primary Library Sections
-- [📁 4. Control Modules](POUs-4_Control_Modules-GSBF_FlyingSaw)
+- [📁 4. Control Modules](4_Control_Modules-GSBF_FlyingSaw)
 
 
 ---

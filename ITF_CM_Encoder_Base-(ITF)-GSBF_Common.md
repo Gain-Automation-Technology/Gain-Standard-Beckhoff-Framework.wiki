@@ -12,8 +12,8 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Encoder_Base/_DUTs/ITF_CM_
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Methods](#methods)
 - [Properties](#properties)
+- [Methods](#methods)
 
 ## Class Diagram
 
@@ -54,6 +54,25 @@ classDiagram
     class ITF_CM_Encoder_Base:::interfaceClass
 ```
 
+## Properties
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bAlwManualCtrl` | `BOOL` | Get i_bAlwManualCtrl |
+| `p_bStaHomed` | `BOOL` | Get the status of the axis reference. TRUE = Axis is referenced, FALSE = Axis is not referenced. |
+| `p_bStaReady` | `BOOL` | Get status servo is ready to move |
+| `p_fStaActAcc` | `LREAL` | Get actual acceleration |
+| `p_fStaActPos` | `LREAL` | Get actual position |
+| `p_fStaActSpeed` | `LREAL` | Get actual velocity |
+| `p_fStaActTorque` | `LREAL` | Get fActualTorque |
+| `p_fStaModuloActPos` | `LREAL` | Get actual position modulo |
+| `p_nStaModuloActTurns` | `DINT` | Get turns modulo |
+| `p_nStaNCErrorCode` | `UDINT` | Get s_nNCError |
+| `p_pIQAxis` | `POINTER TO AXIS_REF` |  |
+| `p_rstAxisParameterSet` | `REFERENCE TO ST_AxisParameterSet` | Get reference of s_stParameterSet |
+| `p_rstAxisRef` | `REFERENCE TO AXIS_REF` | Get reference of IQ_Axis |
+| `p_rstAxisStatus` | `REFERENCE TO ST_AxisStatus` | Get reference of IQ_Axis.Status |
+| `p_stNcToPlc` | `NCTOPLC_AXIS_REF` | Get values of NCTOPLC |
 ## Methods
 
 <details>
@@ -221,22 +240,3 @@ Auto-generated description for WritePositionBias (returns BOOL).
 **BOOL** - s BOOL).
 </details>
 
-## Properties
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `p_bAlwManualCtrl` | `BOOL` | Get i_bAlwManualCtrl |
-| `p_bStaHomed` | `BOOL` | Get the status of the axis reference. TRUE = Axis is referenced, FALSE = Axis is not referenced. |
-| `p_bStaReady` | `BOOL` | Get status servo is ready to move |
-| `p_fStaActAcc` | `LREAL` | Get actual acceleration |
-| `p_fStaActPos` | `LREAL` | Get actual position |
-| `p_fStaActSpeed` | `LREAL` | Get actual velocity |
-| `p_fStaActTorque` | `LREAL` | Get fActualTorque |
-| `p_fStaModuloActPos` | `LREAL` | Get actual position modulo |
-| `p_nStaModuloActTurns` | `DINT` | Get turns modulo |
-| `p_nStaNCErrorCode` | `UDINT` | Get s_nNCError |
-| `p_pIQAxis` | `POINTER TO AXIS_REF` |  |
-| `p_rstAxisParameterSet` | `REFERENCE TO ST_AxisParameterSet` | Get reference of s_stParameterSet |
-| `p_rstAxisRef` | `REFERENCE TO AXIS_REF` | Get reference of IQ_Axis |
-| `p_rstAxisStatus` | `REFERENCE TO ST_AxisStatus` | Get reference of IQ_Axis.Status |
-| `p_stNcToPlc` | `NCTOPLC_AXIS_REF` | Get values of NCTOPLC |

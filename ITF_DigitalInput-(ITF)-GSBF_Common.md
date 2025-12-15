@@ -12,8 +12,8 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/DigitalInput/_DUTs/ITF_DigitalInput.TcI
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Methods](#methods)
 - [Properties](#properties)
+- [Methods](#methods)
 
 ## Class Diagram
 
@@ -36,6 +36,17 @@ classDiagram
     class ITF_DigitalInput:::interfaceClass
 ```
 
+## Properties
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bStaValue` | `BOOL` | Filtered value input (can be inverted) |
+| `p_bStaValueOsf` | `BOOL` | Filtered value input (can be inverted) one shot falling edge value input |
+| `p_bStaValueOsr` | `BOOL` | Filtered value input (can be inverted) one shot rising edge value input |
+| `p_bStaValueRaw` | `BOOL` | Unfiltered value input (can be inverted) |
+| `p_bStaValueRawOsf` | `BOOL` | Unfiltered value input (can be inverted) one shot falling edge raw value input |
+| `p_bStaValueRawOsr` | `BOOL` | Unfiltered value input (can be inverted) one shot rising edge raw value input |
+| `p_itfConfig` | [ITF_DigitalInput_Config](ITF_DigitalInput_Config-%28ITF%29-GSBF_Common) | Gets the interface to the configuration |
 ## Methods
 
 <details>
@@ -54,14 +65,3 @@ Auto-generated description for Simulation (returns BOOL).
 **BOOL** - s BOOL).
 </details>
 
-## Properties
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `p_bStaValue` | `BOOL` | Filtered value input (can be inverted) |
-| `p_bStaValueOsf` | `BOOL` | Filtered value input (can be inverted) one shot falling edge value input |
-| `p_bStaValueOsr` | `BOOL` | Filtered value input (can be inverted) one shot rising edge value input |
-| `p_bStaValueRaw` | `BOOL` | Unfiltered value input (can be inverted) |
-| `p_bStaValueRawOsf` | `BOOL` | Unfiltered value input (can be inverted) one shot falling edge raw value input |
-| `p_bStaValueRawOsr` | `BOOL` | Unfiltered value input (can be inverted) one shot rising edge raw value input |
-| `p_itfConfig` | [ITF_DigitalInput_Config](ITF_DigitalInput_Config-%28ITF%29-GSBF_Common) | Gets the interface to the configuration |

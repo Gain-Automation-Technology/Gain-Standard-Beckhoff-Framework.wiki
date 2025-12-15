@@ -12,8 +12,8 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/AnalogOutput/_DUTs/ITF_AnalogOutput.TcI
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Methods](#methods)
 - [Properties](#properties)
+- [Methods](#methods)
 
 ## Class Diagram
 
@@ -33,6 +33,13 @@ classDiagram
     class ITF_AnalogOutput:::interfaceClass
 ```
 
+## Properties
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_fStaValueRaw` | `LREAL` | Raw value of analogue output |
+| `p_fValue` | `LREAL` | Output data value in engineering units |
+| `p_itfConfig` | `ITF_AnalogOutput_Config` | Gets the interface to the configuration |
 ## Methods
 
 <details>
@@ -59,10 +66,3 @@ Auto-generated description for ForceOn (returns BOOL).
 **BOOL** - s BOOL).
 </details>
 
-## Properties
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `p_fStaValueRaw` | `LREAL` | Raw value of analogue output |
-| `p_fValue` | `LREAL` | Output data value in engineering units |
-| `p_itfConfig` | `ITF_AnalogOutput_Config` | Gets the interface to the configuration |

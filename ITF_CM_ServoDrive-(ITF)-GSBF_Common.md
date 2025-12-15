@@ -12,8 +12,8 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Servo_Base/_DUTs/ITF_CM_Se
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Methods](#methods)
 - [Properties](#properties)
+- [Methods](#methods)
 
 ## Class Diagram
 
@@ -34,6 +34,14 @@ classDiagram
     class ITF_CM_ServoDrive:::interfaceClass
 ```
 
+## Properties
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_bStaBrakeUnlocked` | `BOOL` | Get the status of the brake. TRUE = unlocked, FALSE = locked. |
+| `p_fStaActTorque` | `LREAL` | Get fActualTorque |
+| `p_itfStaReferenceSensor` | [ITF_DigitalInput](ITF_DigitalInput-%28ITF%29-GSBF_Common) | Get the interface of the reference sensor. |
+| `p_nStaDriveErrorCode` | `UDINT` | Get s_nDriveError |
 ## Methods
 
 <details>
@@ -50,11 +58,3 @@ Unlocks the brake of the servo.
 
 </details>
 
-## Properties
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `p_bStaBrakeUnlocked` | `BOOL` | Get the status of the brake. TRUE = unlocked, FALSE = locked. |
-| `p_fStaActTorque` | `LREAL` | Get fActualTorque |
-| `p_itfStaReferenceSensor` | [ITF_DigitalInput](ITF_DigitalInput-%28ITF%29-GSBF_Common) | Get the interface of the reference sensor. |
-| `p_nStaDriveErrorCode` | `UDINT` | Get s_nDriveError |

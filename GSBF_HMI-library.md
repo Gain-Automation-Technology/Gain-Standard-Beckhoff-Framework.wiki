@@ -44,9 +44,9 @@ _No libraries depend on this library._
 ## 📁 Major Categories
 
 ### Primary Library Sections
-- [📁 1. Management Layer](POUs-1_Management_Layer-GSBF_HMI)
-- [📁 4. Control Modules](POUs-4_Control_Modules-GSBF_HMI)
-- [📁 5. Auxiliary](POUs-5_Auxiliary-GSBF_HMI)
+- [📁 1. Management Layer](1_Management_Layer-GSBF_HMI)
+- [📁 4. Control Modules](4_Control_Modules-GSBF_HMI)
+- [📁 5. Auxiliary](5_Auxiliary-GSBF_HMI)
 
 
 ---

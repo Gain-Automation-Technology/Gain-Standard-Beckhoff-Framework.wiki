@@ -12,8 +12,8 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_ServoAX5000/_DUTs/ITF_CM_S
 ## Contents
 
 - [Class Diagram](#class-diagram)
-- [Methods](#methods)
 - [Properties](#properties)
+- [Methods](#methods)
 
 ## Class Diagram
 
@@ -32,6 +32,12 @@ classDiagram
     class ITF_CM_ServoAX5000:::interfaceClass
 ```
 
+## Properties
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_itfConfig` | [ITF_CM_ServoAX5000_Config](ITF_CM_ServoAX5000_Config-%28ITF%29-GSBF_Common) | Gets the interface to the configuration |
+| `p_itfStatistics` | [ITF_CM_Base_Statistics](ITF_CM_Base_Statistics-%28ITF%29-GSBF_Common) | Gets the interface to the Statistics |
 ## Methods
 
 <details>
@@ -48,9 +54,3 @@ Unlocks the brake of the servo.
 
 </details>
 
-## Properties
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `p_itfConfig` | [ITF_CM_ServoAX5000_Config](ITF_CM_ServoAX5000_Config-%28ITF%29-GSBF_Common) | Gets the interface to the configuration |
-| `p_itfStatistics` | [ITF_CM_Base_Statistics](ITF_CM_Base_Statistics-%28ITF%29-GSBF_Common) | Gets the interface to the Statistics |
