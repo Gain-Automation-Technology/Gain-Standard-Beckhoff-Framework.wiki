@@ -15,7 +15,7 @@ Source: [GSBF_License/POUs/1_Management_Layer/LicenseManagement/DUTs/E_LicenseNo
 classDiagram
     class E_LicenseNotValidAction {
         <<enumeration>>
-        Invalid,				// Default/invalid value (should not be used
+        Invalid,
     }
 
     %% Styling
@@ -27,5 +27,5 @@ classDiagram
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
-| `Invalid,				// Default/invalid value (should not be used` |``| `` |  |
+| `Invalid,` |``| `` | Default/invalid value (should not be used |
 

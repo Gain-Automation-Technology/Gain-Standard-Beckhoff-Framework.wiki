@@ -15,8 +15,8 @@ Source: [GSBF_HMI/POUs/4_Control_Modules/HMI_CM_Servo/DUT/E_HMI_CM_Servo_MoveAbs
 classDiagram
     class E_HMI_CM_Servo_MoveAbsMode_Direction {
         <<enumeration>>
-        MoveToAbsPosition,				// Move to an absolute position
-        MoveToModuloPosShortestWay,		// Move to a modulo position with the shortest way (forward or reverse
+        MoveToAbsPosition,
+        MoveToModuloPosShortestWay,
     }
 
     %% Styling
@@ -28,6 +28,6 @@ classDiagram
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
-| `MoveToAbsPosition,				// Move to an absolute position` |``| `` |  |
-| `MoveToModuloPosShortestWay,		// Move to a modulo position with the shortest way (forward or reverse` |``| `` |  |
+| `MoveToAbsPosition,` |``| `` | Move to an absolute position |
+| `MoveToModuloPosShortestWay,` |``| `` | Move to a modulo position with the shortest way (forward or reverse |
 
