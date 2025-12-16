@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/PackML/_DUTs/ST_PackML_Status.TcDUT](https
 
 # ST_PackML_Status (STRUCT)
 
-## 🏗️ Structure
+## Structure
 
 ```mermaid
 classDiagram
@@ -38,7 +38,7 @@ classDiagram
     class ST_PackML_Status:::structClass
 ```
 
-## 🔷 Members
+## Members
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |

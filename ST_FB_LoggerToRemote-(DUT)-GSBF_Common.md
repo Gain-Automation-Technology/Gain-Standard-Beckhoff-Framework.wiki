@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Logging/_DUTs/ST_FB_LoggerToRemote.TcDUT](
 
 # ST_FB_LoggerToRemote (STRUCT)
 
-## 🏗️ Structure
+## Structure
 
 ```mermaid
 classDiagram
@@ -28,7 +28,7 @@ classDiagram
     class ST_FB_LoggerToRemote:::structClass
 ```
 
-## 🔷 Members
+## Members
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |

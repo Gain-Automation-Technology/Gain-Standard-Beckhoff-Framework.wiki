@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/_DUTs/E_CM_Servo_Seq_Main.TcD
 
 # E_CM_Servo_Seq_Main (ENUM)
 
-## 🏗️ Structure
+## Structure
 
 ```mermaid
 classDiagram
@@ -31,7 +31,7 @@ classDiagram
     class E_CM_Servo_Seq_Main:::enumClass
 ```
 
-## 🔷 Members
+## Members
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |

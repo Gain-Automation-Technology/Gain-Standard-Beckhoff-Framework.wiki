@@ -54,7 +54,7 @@ classDiagram
     FB_TcpIp --|> FB_Base : extends
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_sSrvNetId` | `T_AmsNetID` |  | AMS ID of TwinCAT TCP IP server. Leave blank when this is the localhost. |
@@ -68,7 +68,7 @@ classDiagram
 
 
 
-## 📤 Outputs
+## Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `q_eState` | `E_SocketConnectionState` |  | TCP/IP connection state |
@@ -78,17 +78,17 @@ classDiagram
 
 
 
-## 🔄 InOuts
+## InOuts
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `iq_sReceiveBuffer` | `STRING(255)` |  | Buffer to which received data is added. Their is no overflow protection, make sure the received message will still fit in the buffer's available space. |
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_AcknowledgeNewDataInBuffer</strong></summary>
 

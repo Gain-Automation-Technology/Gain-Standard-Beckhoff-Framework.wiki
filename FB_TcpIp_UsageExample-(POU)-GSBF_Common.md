@@ -52,12 +52,12 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_TcpIp_Responder</strong></summary>
 

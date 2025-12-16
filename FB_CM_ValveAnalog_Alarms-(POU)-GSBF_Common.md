@@ -51,14 +51,14 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_itfAlmFeedbackPosition` | `ITF_AlarmHandler` |  | Get Alarm |
 | `p_itfAlmNotMoving` | `ITF_AlarmHandler` |  | Get Alarm |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_Main <em>(inherited from <a href="FB_Base-%28POU%29-GSBF_Common">FB_Base</a>)</em></strong></summary>
 

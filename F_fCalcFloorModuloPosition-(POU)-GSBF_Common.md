@@ -52,7 +52,7 @@ classDiagram
     }
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_fActualPosition` | `LREAL` |  |  |

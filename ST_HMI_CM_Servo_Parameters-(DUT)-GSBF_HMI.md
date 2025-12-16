@@ -9,7 +9,7 @@ Source: [GSBF_HMI/POUs/4_Control_Modules/HMI_CM_Servo/DUT/ST_HMI_CM_Servo_Parame
 
 # ST_HMI_CM_Servo_Parameters (STRUCT)
 
-## 🏗️ Structure
+## Structure
 
 ```mermaid
 classDiagram
@@ -23,7 +23,7 @@ classDiagram
     class ST_HMI_CM_Servo_Parameters:::structClass
 ```
 
-## 🔷 Members
+## Members
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |

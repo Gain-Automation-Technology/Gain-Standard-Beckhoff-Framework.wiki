@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/XML/E_XML_Seq.TcDUT](https://github.com/Ga
 
 # E_XML_Seq (ENUM)
 
-## 🏗️ Structure
+## Structure
 
 ```mermaid
 classDiagram
@@ -30,7 +30,7 @@ classDiagram
     class E_XML_Seq:::enumClass
 ```
 
-## 🔷 Members
+## Members
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |

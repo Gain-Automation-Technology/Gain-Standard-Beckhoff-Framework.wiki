@@ -76,7 +76,7 @@ classDiagram
     CM_MotorDol_AF ..|> ITF_CM_MotorDol_AF : implements
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_stConfig_AF` | `ST_CM_MotorDol_AF_Config` |  | Configuration |
@@ -89,7 +89,7 @@ classDiagram
 
 
 
-## 📤 Outputs
+## Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `q_bStaInPosition` | `BOOL` |  | Motor is in position (and standing still) |
@@ -99,7 +99,7 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_bStaInPosition` | `BOOL` |  | Property that returns BOOLEAN whether the motor is in position or not |
@@ -119,7 +119,7 @@ classDiagram
 | `p_itfAlarmCollector` | `ITF_AlarmCollector` | FB_CM_Base | Status of the Alarm Collector |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_Main</strong></summary>
 

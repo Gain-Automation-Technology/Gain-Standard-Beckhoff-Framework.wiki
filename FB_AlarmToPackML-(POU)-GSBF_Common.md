@@ -34,7 +34,7 @@ classDiagram
     FB_AlarmToPackML --|> fb_base : extends
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_eAlarmState` | `E_Alarm_Severity` |  | Severity statusses of all connected alarm handlers |

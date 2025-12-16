@@ -84,7 +84,7 @@ classDiagram
     CM_Encoder_Base ..|> ITF_CM_Encoder_Base : implements
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_bReqEnable` | `BOOL` | FB_CM_Base | Request to enable the module. When not enabled then all actions and alarms are disabled. |
@@ -101,7 +101,7 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_anActiveCamTables` | `ARRAY [0..7] OF UINT` |  | // Active cam tables |
@@ -126,7 +126,7 @@ classDiagram
 | `p_itfAlarmCollector` | `ITF_AlarmCollector` | FB_CM_Base | Status of the Alarm Collector |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_AddAddOn</strong></summary>
 

@@ -125,7 +125,7 @@ classDiagram
     CM_ServoAX5000 ..|> ITF_CM_ServoAX5000 : implements
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_bExtReferenceSignal` | `BOOL` |  | External reference signal for custom reference methodes |
@@ -148,7 +148,7 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_bStaBrakeUnlocked` | `BOOL` |  | Get the status of the brake. TRUE = unlocked, FALSE = locked. |
@@ -193,7 +193,7 @@ classDiagram
 | `p_itfAlarmCollector` | `ITF_AlarmCollector` | FB_CM_Base | Status of the Alarm Collector |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_BrakeLock</strong></summary>
 

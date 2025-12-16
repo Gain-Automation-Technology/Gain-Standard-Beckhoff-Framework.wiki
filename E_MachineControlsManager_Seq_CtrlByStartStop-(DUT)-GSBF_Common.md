@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/1_Management_Layer/MachineControlsManagement/_DUTs/E_M
 
 # E_MachineControlsManager_Seq_CtrlByStartStop (ENUM)
 
-## 🏗️ Structure
+## Structure
 
 ```mermaid
 classDiagram
@@ -30,7 +30,7 @@ classDiagram
     class E_MachineControlsManager_Seq_CtrlByStartStop:::enumClass
 ```
 
-## 🔷 Members
+## Members
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |

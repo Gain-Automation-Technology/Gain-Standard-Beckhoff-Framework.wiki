@@ -51,7 +51,7 @@ classDiagram
 
 
 
-## 📤 Outputs
+## Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `q_bCamInSync` | `BOOL` |  | CAM IN in sync > axis is coupled and cam is queued |
@@ -60,12 +60,12 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_itfAxis` | `ITF_CM_Encoder_Base` |  |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>FB_init</strong> → BOOL</summary>
 

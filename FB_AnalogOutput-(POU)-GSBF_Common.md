@@ -57,7 +57,7 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_fStaValueRaw` | `LREAL` |  | Raw value of analogue output |
@@ -65,7 +65,7 @@ classDiagram
 | `p_itfConfig` | `ITF_AnalogOutput_Config` |  | Gets the interface to the configuration |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_ForceOff</strong></summary>
 

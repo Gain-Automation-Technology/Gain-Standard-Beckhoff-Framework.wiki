@@ -45,12 +45,12 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_sInstancePath` | `T_MaxString` |  |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_Main</strong></summary>
 

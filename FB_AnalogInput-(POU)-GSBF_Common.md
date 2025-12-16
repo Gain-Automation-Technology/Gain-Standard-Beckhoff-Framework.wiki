@@ -62,7 +62,7 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_bStaError` | `BOOL` |  | Analogue input error status from hardware |
@@ -73,7 +73,7 @@ classDiagram
 | `p_itfConfig` | `ITF_AnalogInput_Config` |  | Gets the interface to the configuration |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_Filter</strong> → LREAL // Filtered value used at q_fStaValue and p_fStaValue</summary>
 

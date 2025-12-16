@@ -32,7 +32,7 @@ classDiagram
     }
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_bReqReset` | `BOOL` |  | Reset from AlarmManager |
@@ -47,7 +47,7 @@ classDiagram
 
 
 
-## 🔄 InOuts
+## InOuts
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `iq_astExcludedSlaveAddresses` | `ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_ExcludeSlaveAlarm` |  |  |

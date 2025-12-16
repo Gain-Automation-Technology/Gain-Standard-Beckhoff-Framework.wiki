@@ -46,7 +46,7 @@ classDiagram
     FB_Scale --|> FB_Base : extends
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_fRawValue` | `LREAL` |  | Raw/Un-scaled value of analogue input in engineering units |
@@ -59,7 +59,7 @@ classDiagram
 
 
 
-## 📤 Outputs
+## Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `q_fOutputValue` | `LREAL` |  | Scaled value output |
@@ -68,12 +68,12 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_Main</strong></summary>
 

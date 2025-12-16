@@ -44,7 +44,7 @@ classDiagram
     FB_RunningTime --|> FB_Base : extends
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_bCmdReset` | `BOOL` |  | Request reset running hours |
@@ -53,7 +53,7 @@ classDiagram
 
 
 
-## 📤 Outputs
+## Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `q_nRunningHours` | `DINT` |  | Actual running hours |
@@ -64,12 +64,12 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_Main</strong></summary>
 

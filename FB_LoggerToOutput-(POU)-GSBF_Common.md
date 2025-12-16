@@ -58,14 +58,14 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_eSeverityLevel` | `E_LogSeverity` |  | minimum Severity level to log |
 | `p_sCfgSeparationChars` | `STRING(5)` |  | Separation chars between variables. Example ', ' |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_AddParam</strong></summary>
 

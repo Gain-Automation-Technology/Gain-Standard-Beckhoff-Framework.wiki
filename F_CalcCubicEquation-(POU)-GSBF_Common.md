@@ -36,7 +36,7 @@ classDiagram
     }
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_fa` | `LREAL` |  |  |
@@ -47,7 +47,7 @@ classDiagram
 
 
 
-## 📤 Outputs
+## Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `q_stx` | `ST_ComplexValue` |  |  |

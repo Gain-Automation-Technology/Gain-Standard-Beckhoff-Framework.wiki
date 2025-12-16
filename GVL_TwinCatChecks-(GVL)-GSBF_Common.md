@@ -9,7 +9,7 @@ Source: [GSBF_Common/GVLs/GVL_TwinCatChecks.TcGVL](https://github.com/Gain-Autom
 
 # GVL_TwinCatChecks (GVL)
 
-## 🌐 Variables
+## Variables
 
 
 | Name | Type | Init | Description | Used By |

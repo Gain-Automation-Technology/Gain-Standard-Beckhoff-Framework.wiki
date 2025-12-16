@@ -38,7 +38,7 @@ classDiagram
     }
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_bStart` | `BOOL` |  |  |
@@ -51,7 +51,7 @@ classDiagram
 
 
 
-## 📤 Outputs
+## Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `q_bDone` | `BOOL` |  |  |

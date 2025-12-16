@@ -71,7 +71,7 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_bCfgAddColumn_Instance` | `BOOL` |  | Configuration: Add column to logfile |
@@ -89,7 +89,7 @@ classDiagram
 | `p_sCfgSeparationChars` | `STRING(5)` |  | Separation chars between variables. Example ', ' |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>FB_Init</strong> → BOOL</summary>
 

@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/TcpIp/_DUTs/ST_TCP_SendVariables.TcDUT](ht
 
 # ST_TCP_SendVariables (STRUCT)
 
-## 🏗️ Structure
+## Structure
 
 ```mermaid
 classDiagram
@@ -24,7 +24,7 @@ classDiagram
     class ST_TCP_SendVariables:::structClass
 ```
 
-## 🔷 Members
+## Members
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |

@@ -74,13 +74,13 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_eSeverityLevel` | `E_LogSeverity` |  | minimum Severity level to log |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_AddBoolParam</strong></summary>
 

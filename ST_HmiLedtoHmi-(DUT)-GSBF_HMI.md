@@ -9,7 +9,7 @@ Source: [GSBF_HMI/POUs/5_Auxiliary/HMI/Hmi_Led/DUTs/ST_HmiLedtoHmi.TcDUT](https:
 
 # ST_HmiLedtoHmi (STRUCT)
 
-## 🏗️ Structure
+## Structure
 
 ```mermaid
 classDiagram
@@ -29,7 +29,7 @@ classDiagram
     class ST_HmiLedtoHmi:::structClass
 ```
 
-## 🔷 Members
+## Members
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |

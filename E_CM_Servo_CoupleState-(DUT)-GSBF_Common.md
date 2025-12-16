@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/_DUTs/E_CM_Servo_CoupleState.
 
 # E_CM_Servo_CoupleState (ENUM)
 
-## 🏗️ Structure
+## Structure
 
 ```mermaid
 classDiagram
@@ -26,7 +26,7 @@ classDiagram
     class E_CM_Servo_CoupleState:::enumClass
 ```
 
-## 🔷 Members
+## Members
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |

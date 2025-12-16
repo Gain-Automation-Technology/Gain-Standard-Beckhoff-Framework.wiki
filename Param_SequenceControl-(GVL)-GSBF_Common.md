@@ -27,7 +27,7 @@ classDiagram
     class Param_SequenceControl:::paramClass
 ```
 
-## 🌐 Variables
+## Variables
 
 
 | Name | Type | Init | Description | Used By |

@@ -30,7 +30,7 @@ classDiagram
     class Param_Machine:::paramClass
 ```
 
-## 🌐 Variables
+## Variables
 
 
 | Name | Type | Init | Description | Used By |

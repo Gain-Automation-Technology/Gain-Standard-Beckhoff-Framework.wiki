@@ -9,7 +9,7 @@ Source: [GSBF_License/GVLs/GVL_Constants.TcGVL](https://github.com/Gain-Automati
 
 # GVL_Constants (GVL)
 
-## 🌐 Variables
+## Variables
 
 
 | Name | Type | Init | Description | Used By |

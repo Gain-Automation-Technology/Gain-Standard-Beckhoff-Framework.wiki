@@ -35,7 +35,7 @@ classDiagram
 
 
 
-## 📤 Outputs
+## Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `q_sAmsNetId` | `T_AmsNetId` |  | AMS net ID of the Ethercat Master |

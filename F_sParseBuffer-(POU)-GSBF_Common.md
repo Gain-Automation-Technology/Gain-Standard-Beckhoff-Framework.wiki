@@ -36,7 +36,7 @@ classDiagram
     }
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_sStartCharacters` | `STRING` |  |  |
@@ -53,7 +53,7 @@ classDiagram
 
 
 
-## 🔄 InOuts
+## InOuts
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `iq_sBuffer` | `STRING(255)` |  |  |

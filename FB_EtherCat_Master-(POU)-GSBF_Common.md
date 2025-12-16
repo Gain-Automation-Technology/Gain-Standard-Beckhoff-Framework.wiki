@@ -34,7 +34,7 @@ classDiagram
     }
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_bReqEnable` | `BOOL` |  | Enable modules and alarms |
@@ -44,7 +44,7 @@ classDiagram
 
 
 
-## 📤 Outputs
+## Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `q_bStaNetworkOk` | `BOOL` |  | Network is Ok |
@@ -53,7 +53,7 @@ classDiagram
 
 
 
-## 🔄 InOuts
+## InOuts
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `iq_astExcludedSlaveAddresses` | `ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_ExcludeSlaveAlarm` |  |  |

@@ -41,7 +41,7 @@ classDiagram
     FB_EtherCat_NetworkStatus --|> FB_Base : extends
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_bReqEnable` | `BOOL` |  | Enable modules and alarms |
@@ -51,7 +51,7 @@ classDiagram
 
 
 
-## 📤 Outputs
+## Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `q_bStaNetworkOk` | `BOOL` |  | Network is Ok |
@@ -60,13 +60,13 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_itfConfig` | `ITF_EtherCat_NetworkStatus_Config` |  | Gets the interface to the configuration |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_Main</strong></summary>
 

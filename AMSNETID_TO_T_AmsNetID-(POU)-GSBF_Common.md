@@ -36,7 +36,7 @@ classDiagram
     }
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_stAmsNetID` | `AMSNETID` |  | / AMS NET ID. For example '5.86.218.150.2.3'. |

@@ -31,7 +31,7 @@ classDiagram
     }
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_afMatrix1` | `ARRAY[1..3] OF ARRAY[1..3] OF LREAL` |  |  |

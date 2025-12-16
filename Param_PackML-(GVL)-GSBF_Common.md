@@ -34,7 +34,7 @@ classDiagram
     class Param_PackML:::paramClass
 ```
 
-## 🌐 Variables
+## Variables
 
 
 | Name | Type | Init | Description | Used By |

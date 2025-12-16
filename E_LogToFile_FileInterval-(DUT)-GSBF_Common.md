@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Logging/_DUTs/E_LogToFile_FileInterval.TcD
 
 # E_LogToFile_FileInterval (ENUM)
 
-## 🏗️ Structure
+## Structure
 
 ```mermaid
 classDiagram
@@ -25,7 +25,7 @@ classDiagram
     class E_LogToFile_FileInterval:::enumClass
 ```
 
-## 🔷 Members
+## Members
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |

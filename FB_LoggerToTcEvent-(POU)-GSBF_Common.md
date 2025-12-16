@@ -64,7 +64,7 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_eSeverityLevel` | `E_LogSeverity` |  | minimum Severity level to log |
@@ -77,7 +77,7 @@ classDiagram
 | `p_stWarningEventEntry` | `TcEventEntry` |  | Set Warning event entry |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_AddParam</strong></summary>
 

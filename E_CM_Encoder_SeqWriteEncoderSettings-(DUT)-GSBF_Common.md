@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Encoder/_DUTs/E_CM_Encoder
 
 # E_CM_Encoder_SeqWriteEncoderSettings (ENUM)
 
-## 🏗️ Structure
+## Structure
 
 ```mermaid
 classDiagram
@@ -28,7 +28,7 @@ classDiagram
     class E_CM_Encoder_SeqWriteEncoderSettings:::enumClass
 ```
 
-## 🔷 Members
+## Members
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |

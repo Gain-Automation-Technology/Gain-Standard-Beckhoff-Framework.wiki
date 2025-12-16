@@ -43,7 +43,7 @@ classDiagram
     }
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_fV1` | `LREAL` |  | Start speed v1[<0, =0, >0] |
@@ -56,7 +56,7 @@ classDiagram
 
 
 
-## 📤 Outputs
+## Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `q_fDistance` | `LREAL` |  | Calculated distance |

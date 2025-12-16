@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Ethercat/_DUTs/ST_ECAT_ExcludeSlaveAlarm.T
 
 # ST_ECAT_ExcludeSlaveAlarm (STRUCT)
 
-## 🏗️ Structure
+## Structure
 
 ```mermaid
 classDiagram
@@ -23,7 +23,7 @@ classDiagram
     class ST_ECAT_ExcludeSlaveAlarm:::structClass
 ```
 
-## 🔷 Members
+## Members
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |

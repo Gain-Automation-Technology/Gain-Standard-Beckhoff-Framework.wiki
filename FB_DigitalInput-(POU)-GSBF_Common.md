@@ -62,7 +62,7 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_bStaValue` | `BOOL` |  | Filtered value input (can be inverted) |
@@ -74,7 +74,7 @@ classDiagram
 | `p_itfConfig` | `ITF_DigitalInput_Config` |  | Gets the interface to the configuration |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_Filter</strong></summary>
 

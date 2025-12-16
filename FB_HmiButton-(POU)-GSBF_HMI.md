@@ -46,7 +46,7 @@ classDiagram
     FB_HmiButton --|> FB_Base : extends
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_bEnable` | `BOOL` |  | enable the operation of the button |
@@ -57,7 +57,7 @@ classDiagram
 
 
 
-## 📤 Outputs
+## Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `q_bState` | `BOOL` |  | The actual status of the button: TRUE = pressed down |
@@ -69,7 +69,7 @@ classDiagram
 
 
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_Main</strong></summary>
 

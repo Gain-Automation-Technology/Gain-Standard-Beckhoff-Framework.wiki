@@ -72,7 +72,7 @@ classDiagram
     FB_MachineControlsManager ..|> ITF_MachineControlsManager : implements
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_eCfgCtrlType` | `E_MachineControlsManager_Type` |  | Mode manage type, selection by enum E_ModeManager_Type |
@@ -86,7 +86,7 @@ classDiagram
 
 
 
-## 📤 Outputs
+## Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `q_stPackML_Command` | `ST_PackML_Command` |  |  |
@@ -95,7 +95,7 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_bReqStart` | `BOOL` |  |  |
@@ -106,7 +106,7 @@ classDiagram
 | `p_itfConfig` | `ITF_MachineControlsManager_Config` |  | Gets the interface to the configuration |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_AddHmi</strong> → BOOL</summary>
 

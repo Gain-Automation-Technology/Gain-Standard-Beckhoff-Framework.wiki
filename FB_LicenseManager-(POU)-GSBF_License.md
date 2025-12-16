@@ -37,7 +37,7 @@ classDiagram
 
 
 
-## 📤 Outputs
+## Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `q_bReqomacPackml_Stop` | `BOOL` |  | Request to omac packml to go to the stop state |
@@ -46,13 +46,13 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_bValid` | `BOOL` |  |  |
 | `p_tmRemainingShutDownTime` | `TIME` |  |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>FB_init</strong> → BOOL</summary>
 

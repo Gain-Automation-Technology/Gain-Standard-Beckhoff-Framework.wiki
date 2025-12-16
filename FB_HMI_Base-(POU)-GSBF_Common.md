@@ -45,7 +45,7 @@ classDiagram
     FB_HMI_Base ..|> ITF_Hmi_Base : implements
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_itfModule` | `ITF_Hmi_ModuleBase` |  | Interface of the linked CM, EM, unit or other function which has ITF_Hmi_ModuleBase implemented |
@@ -58,12 +58,12 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_HmiControl</strong></summary>
 

@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/FileHandling/FB_CreateDirectory/DUTs/E_Cre
 
 # E_CreateDirectorySeq (ENUM)
 
-## 🏗️ Structure
+## Structure
 
 ```mermaid
 classDiagram
@@ -28,7 +28,7 @@ classDiagram
     class E_CreateDirectorySeq:::enumClass
 ```
 
-## 🔷 Members
+## Members
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |

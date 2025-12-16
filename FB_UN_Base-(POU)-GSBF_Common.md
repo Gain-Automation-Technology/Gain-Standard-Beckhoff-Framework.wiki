@@ -55,7 +55,7 @@ classDiagram
     FB_UN_Base ..|> ITF_UN_Base : implements
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_bReqEnable` | `BOOL` |  |  |
@@ -68,7 +68,7 @@ classDiagram
 
 
 
-## 📤 Outputs
+## Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `q_bStaEnabled` | `BOOL` |  |  |
@@ -78,7 +78,7 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_bStaEnable` | `BOOL` |  |  |
@@ -87,7 +87,7 @@ classDiagram
 | `p_rstStaPackML` | `REFERENCE TO ST_PackML_Status` |  |  |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_AddHmi</strong></summary>
 

@@ -54,12 +54,12 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_itfAxis` | `ITF_CM_Encoder_Base` |  |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>FB_init</strong> → BOOL</summary>
 

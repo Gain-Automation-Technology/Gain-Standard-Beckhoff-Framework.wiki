@@ -34,7 +34,7 @@ classDiagram
     HMI_CM_ServoAX8000 --|> FB_HMI_Base : extends
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_eCfgMoveAbs` | `E_HMI_CM_SERVO_MoveAbsMode_Direction` |  | Used move function to move to a requested position |
@@ -48,7 +48,7 @@ classDiagram
 
 
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_HmiUpdateStates</strong></summary>
 

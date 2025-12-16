@@ -9,7 +9,7 @@ Source: [GSBF_License/GVLs/GVL_GSBF_License.TcGVL](https://github.com/Gain-Autom
 
 # GVL_GSBF_License (GVL)
 
-## 🌐 Variables
+## Variables
 
 
 | Name | Type | Init | Description | Used By |

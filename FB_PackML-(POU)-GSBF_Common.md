@@ -93,7 +93,7 @@ classDiagram
     FB_PackML ..|> ITF_PackML_Child : implements
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_itfPackML_Parent` | `ITF_PackML_Parent` |  | Interface to the parent Omac PackML |
@@ -102,7 +102,7 @@ classDiagram
 
 
 
-## 📤 Outputs
+## Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `q_stStatus` | `ST_PackML_Status` |  |  |
@@ -111,7 +111,7 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_bAlwStateChange` | `BOOL` |  |  |
@@ -132,7 +132,7 @@ classDiagram
 | `p_tmStateTime` | `TIME` |  |  |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_AddChild</strong> → BOOL</summary>
 

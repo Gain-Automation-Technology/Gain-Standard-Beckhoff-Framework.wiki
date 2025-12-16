@@ -60,7 +60,7 @@ classDiagram
     FB_AlarmCollector ..|> ITF_AlarmCollector : implements
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_bReqEnable` | `BOOL` |  | Enable (1 = enabled) |
@@ -70,7 +70,7 @@ classDiagram
 
 
 
-## 📤 Outputs
+## Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `q_bReqReset` | `BOOL` |  |  |
@@ -81,7 +81,7 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_bStaDisabled` | `BOOL` |  | If true, the alarmcollector is disabled. |
@@ -92,7 +92,7 @@ classDiagram
 | `p_stCfgEventEntry` | `TcEventEntry` |  | Optional. Event entry |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_AddAlarmCollector</strong> → BOOL</summary>
 

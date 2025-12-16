@@ -119,7 +119,7 @@ classDiagram
     CM_ServoVirtual ..|> ITF_CM_ServoVirtual : implements
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_bEmrStopOk` | `BOOL` | CM_Servo_Base | Emergency stop OK |
@@ -141,7 +141,7 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_itfAlarms` | `ITF_CM_ServoVirtual_Alarms` |  | Gets the interface to the alarms |
@@ -183,7 +183,7 @@ classDiagram
 | `p_itfAlarmCollector` | `ITF_AlarmCollector` | FB_CM_Base | Status of the Alarm Collector |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_EmrStop <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GSBF_Common">CM_Servo_Base</a>)</em></strong> → BOOL</summary>
 

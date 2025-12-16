@@ -24,7 +24,7 @@ classDiagram
     class Param_System:::paramClass
 ```
 
-## 🌐 Variables
+## Variables
 
 
 | Name | Type | Init | Description | Used By |

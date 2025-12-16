@@ -51,14 +51,14 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_itfDtReference` | `ITF_DigitalInput` |  | Get/Set hardware interface |
 | `p_nDriveDiagCode` | `UDINT` |  | Get the drive diagnose from the hardware |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_Main <em>(inherited from <a href="FB_Base-%28POU%29-GSBF_Common">FB_Base</a>)</em></strong></summary>
 

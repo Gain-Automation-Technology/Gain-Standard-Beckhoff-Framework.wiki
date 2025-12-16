@@ -38,7 +38,7 @@ classDiagram
     FB_Simulation --|> fb_base : extends
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_bReqSimulationOn` | `BOOL` |  | Request simulation, no hardware used/needed |
@@ -46,7 +46,7 @@ classDiagram
 
 
 
-## 📤 Outputs
+## Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `q_bStaOn` | `BOOL` |  | Status simulation is on/active |

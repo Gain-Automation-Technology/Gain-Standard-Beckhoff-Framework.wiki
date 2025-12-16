@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Calc Math/_DUTs/ST_ComplexValue.TcDUT](htt
 
 # ST_ComplexValue (STRUCT)
 
-## 🏗️ Structure
+## Structure
 
 ```mermaid
 classDiagram
@@ -24,7 +24,7 @@ classDiagram
     class ST_ComplexValue:::structClass
 ```
 
-## 🔷 Members
+## Members
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |

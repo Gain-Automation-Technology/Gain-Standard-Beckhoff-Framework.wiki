@@ -9,7 +9,7 @@ Source: [GSBF_HMI/POUs/4_Control_Modules/HMI_CM_Servo/DUT/E_HMI_CM_Servo_Seq_But
 
 # E_HMI_CM_Servo_Seq_Buttons (ENUM)
 
-## 🏗️ Structure
+## Structure
 
 ```mermaid
 classDiagram
@@ -39,7 +39,7 @@ classDiagram
     class E_HMI_CM_Servo_Seq_Buttons:::enumClass
 ```
 
-## 🔷 Members
+## Members
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |

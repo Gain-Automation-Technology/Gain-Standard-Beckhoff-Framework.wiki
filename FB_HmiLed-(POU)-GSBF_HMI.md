@@ -38,7 +38,7 @@ classDiagram
     FB_HmiLed --|> FB_Base : extends
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_bEnable` | `BOOL` |  | enable the state of the LED	(grayed-out) |
@@ -54,7 +54,7 @@ classDiagram
 
 
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_Main</strong></summary>
 

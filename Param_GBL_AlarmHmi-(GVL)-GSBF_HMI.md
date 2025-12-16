@@ -25,7 +25,7 @@ classDiagram
     class Param_GBL_AlarmHmi:::paramClass
 ```
 
-## 🌐 Variables
+## Variables
 
 
 | Name | Type | Init | Description | Used By |

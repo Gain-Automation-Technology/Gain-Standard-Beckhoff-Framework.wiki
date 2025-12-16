@@ -59,7 +59,7 @@ classDiagram
     FB_AlarmHandler ..|> ITF_AlarmHandler : implements
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_bCmdRaise` | `BOOL` |  | True: Raise message after delay time |
@@ -74,7 +74,7 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_bStaClearable` | `BOOL` |  | Alarm can be cleared |
@@ -89,7 +89,7 @@ classDiagram
 | `p_tmTimeRaised` | `LTIME` |  | Time when alarm is raised |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_AddExtension</strong> → BOOL</summary>
 

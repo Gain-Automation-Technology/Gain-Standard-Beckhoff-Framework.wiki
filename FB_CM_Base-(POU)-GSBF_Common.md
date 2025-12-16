@@ -56,7 +56,7 @@ classDiagram
     FB_CM_Base ..|> ITF_CM_Base : implements
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_bReqEnable` | `BOOL` |  | Request to enable the module. When not enabled then all actions and alarms are disabled. |
@@ -73,7 +73,7 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_bAlwManualCtrl` | `bool` |  | Get 'Allow Manual Control'  status |
@@ -82,7 +82,7 @@ classDiagram
 | `p_itfAlarmCollector` | `ITF_AlarmCollector` |  | Status of the Alarm Collector |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_AddHmi</strong></summary>
 

@@ -56,14 +56,14 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_bValue` | `BOOL` |  | Requested value for output (can be inverted) |
 | `p_itfConfig` | `ITF_DigitalOutput_Config` |  | Gets the interface to the configuration |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_ForceOff</strong></summary>
 

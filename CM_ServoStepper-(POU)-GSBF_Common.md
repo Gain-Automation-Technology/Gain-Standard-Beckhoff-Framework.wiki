@@ -122,7 +122,7 @@ classDiagram
     CM_ServoStepper ..|> ITF_CM_ServoStepper : implements
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_bExtReferenceSignal` | `BOOL` |  | External reference signal for custom reference methodes |
@@ -145,7 +145,7 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_itfAlarms` | `ITF_CM_ServoStepper_Alarms` |  | Gets the interface to the alarms |
@@ -189,7 +189,7 @@ classDiagram
 | `p_itfAlarmCollector` | `ITF_AlarmCollector` | FB_CM_Base | Status of the Alarm Collector |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_Home</strong></summary>
 

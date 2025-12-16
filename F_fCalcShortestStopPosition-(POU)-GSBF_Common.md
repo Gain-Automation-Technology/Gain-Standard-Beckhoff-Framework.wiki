@@ -35,7 +35,7 @@ classDiagram
     }
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_fActualSpeed` | `LREAL` |  | Actual speed, must be constant |

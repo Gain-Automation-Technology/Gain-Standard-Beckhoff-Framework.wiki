@@ -45,7 +45,7 @@ classDiagram
 
 
 
-## 📤 Outputs
+## Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `q_bReqReset` | `BOOL` |  |  |
@@ -55,7 +55,7 @@ classDiagram
 
 
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_HmiControl</strong></summary>
 

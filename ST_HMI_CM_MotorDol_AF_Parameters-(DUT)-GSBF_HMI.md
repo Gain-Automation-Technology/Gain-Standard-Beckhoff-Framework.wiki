@@ -9,7 +9,7 @@ Source: [GSBF_HMI/POUs/4_Control_Modules/HMI_CM_MotorDol_AF/DUT/ST_HMI_CM_MotorD
 
 # ST_HMI_CM_MotorDol_AF_Parameters (STRUCT)
 
-## 🏗️ Structure
+## Structure
 
 ```mermaid
 classDiagram
@@ -22,7 +22,7 @@ classDiagram
     class ST_HMI_CM_MotorDol_AF_Parameters:::structClass
 ```
 
-## 🔷 Members
+## Members
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |

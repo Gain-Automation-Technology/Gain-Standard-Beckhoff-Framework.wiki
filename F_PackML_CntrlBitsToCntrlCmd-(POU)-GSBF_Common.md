@@ -28,7 +28,7 @@ classDiagram
     }
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_stCntrlBits` | `ST_PackML_CntrlCmdBits` |  |  |

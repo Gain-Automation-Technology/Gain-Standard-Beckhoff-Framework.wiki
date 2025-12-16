@@ -117,7 +117,7 @@ classDiagram
     CM_Servo_Base ..|> ITF_CM_Servo_Base : implements
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_bEmrStopOk` | `BOOL` |  | Emergency stop OK |
@@ -139,7 +139,7 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_anActiveCamTables` | `ARRAY [0..7] OF UINT` |  | // Active cam tables |
@@ -177,7 +177,7 @@ classDiagram
 | `p_itfAlarmCollector` | `ITF_AlarmCollector` | FB_CM_Base | Status of the Alarm Collector |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_EmrStop</strong></summary>
 

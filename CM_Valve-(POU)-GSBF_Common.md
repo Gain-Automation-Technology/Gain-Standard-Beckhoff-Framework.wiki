@@ -66,7 +66,7 @@ classDiagram
     CM_Valve ..|> ITF_CM_Valve : implements
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_bReqEnable` | `BOOL` | FB_CM_Base | Request to enable the module. When not enabled then all actions and alarms are disabled. |
@@ -83,7 +83,7 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_itfAlarms` | `ITF_CM_Valve_Alarms` |  | Gets the interface to the alarms |
@@ -99,7 +99,7 @@ classDiagram
 | `p_itfAlarmCollector` | `ITF_AlarmCollector` | FB_CM_Base | Status of the Alarm Collector |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_Off <em>(inherited from <a href="CM_Valve_Base-%28POU%29-GSBF_Common">CM_Valve_Base</a>)</em></strong></summary>
 

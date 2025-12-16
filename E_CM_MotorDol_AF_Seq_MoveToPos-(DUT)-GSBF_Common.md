@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_Analog
 
 # E_CM_MotorDol_AF_Seq_MoveToPos (ENUM)
 
-## 🏗️ Structure
+## Structure
 
 ```mermaid
 classDiagram
@@ -29,7 +29,7 @@ classDiagram
     class E_CM_MotorDol_AF_Seq_MoveToPos:::enumClass
 ```
 
-## 🔷 Members
+## Members
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |

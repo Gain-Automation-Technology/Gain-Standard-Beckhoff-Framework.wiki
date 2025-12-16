@@ -63,7 +63,7 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_anEcMasterCfgSlaveCount` | `ARRAY[1..Param_Machine.c_nNrOfEthercatMasters] OF UINT` |  | Property to get number of configured slaves for the EtherCAT Masters. |
@@ -86,7 +86,7 @@ classDiagram
 | `p_tmTaskCycleTime` | `TIME` |  | Property to get the task cycle time. |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_Main</strong></summary>
 

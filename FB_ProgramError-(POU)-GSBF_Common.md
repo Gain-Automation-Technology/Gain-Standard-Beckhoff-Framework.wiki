@@ -49,7 +49,7 @@ classDiagram
     FB_ProgramError ..|> ITF_ProgramError : implements
 ```
 
-## 📥 Inputs
+## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_bReqReset` | `BOOL` |  | Reset all program errors on rising edge |
@@ -57,7 +57,7 @@ classDiagram
 
 
 
-## 📤 Outputs
+## Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `q_bStaError` | `BOOL` |  | One or more program errors are active |
@@ -67,14 +67,14 @@ classDiagram
 
 
 
-## 📋 Properties
+## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_bStaError` | `BOOL` |  | If true, the alarm is active. |
 | `p_stLastErrorData` | `ST_ProgramError` |  | Data of the last program error |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## 🔧 Methods
+## Methods
 <details>
 <summary><strong>m_CmdReset</strong></summary>
 

@@ -9,7 +9,7 @@ Source: [GSBF_Common/GVLs/GVL_GSBF_Common.TcGVL](https://github.com/Gain-Automat
 
 # GVL_GSBF_Common (GVL)
 
-## 🌐 Variables
+## Variables
 
 
 | Name | Type | Init | Description | Used By |
