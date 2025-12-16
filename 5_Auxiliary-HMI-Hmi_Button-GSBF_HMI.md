@@ -6,10 +6,10 @@
 
 ---
 
-## 🔷 Data Types (DUTs)
+## 📁 Subfolders
 
-- [🔷 E_Hmi_Color](E_Hmi_Color-(DUT)-GSBF_HMI)
-- [🔷 E_HmiButtonType](E_HmiButtonType-(DUT)-GSBF_HMI)
-- [🔷 ST_HmiButton](ST_HmiButton-(DUT)-GSBF_HMI)
-- [🔷 ST_HmiButtonFromHmi](ST_HmiButtonFromHmi-(DUT)-GSBF_HMI)
-- [🔷 ST_HmiButtonToHmi](ST_HmiButtonToHmi-(DUT)-GSBF_HMI)
+- [5_Auxiliary / HMI / Hmi_Button](5_Auxiliary-HMI-Hmi_Button-GSBF_HMI)
+
+## 📄 Program Organization Units (POUs)
+
+- [📄 FB_HmiButton](FB_HmiButton-(POU)-GSBF_HMI)
