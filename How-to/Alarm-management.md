@@ -27,7 +27,6 @@ ___
     - [Alarm diagram](#alarm-diagram)
     - [Alarm collector usage](#alarm-collector-usage)
 - [Alarm text](#alarm-text)
-  - [](#)
 
 
 # Introduction
@@ -210,5 +209,5 @@ Explanation of the fields:
 When there isn't an alarm collector the arguments is filled with an empty strings ('')
 
 </div>
----
+
 ---
