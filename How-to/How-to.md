@@ -164,7 +164,6 @@ Read the full guide → [Use CM Servo (examples)](How-to-use-CM_Servo-with-examp
 
 <div style="margin-top: 48px; padding-top: 24px; border-top: 2px solid #e1e5e9; text-align: center; color: #8b949e;">
   <p style="margin: 0; font-size: 14px;">
-    <em>Generated: 16-12-2025</em> • 
     <a href="https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework-Internal" style="color: #0969da; text-decoration: none;">View Repository</a>
   </p>
 </div>
