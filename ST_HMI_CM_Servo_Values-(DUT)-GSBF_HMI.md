@@ -9,7 +9,7 @@ Source: [GSBF_HMI/POUs/4_Control_Modules/HMI_CM_Servo/DUT/ST_HMI_CM_Servo_Values
 
 # ST_HMI_CM_Servo_Values (STRUCT)
 
-## Structure
+## Class Diagram
 
 ```mermaid
 classDiagram

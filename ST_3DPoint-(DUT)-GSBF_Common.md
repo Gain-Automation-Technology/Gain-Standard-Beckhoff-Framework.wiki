@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Calc Math Matrix/ST_3DPoint.TcDUT](https:/
 
 # ST_3DPoint (STRUCT)
 
-## Structure
+## Class Diagram
 
 ```mermaid
 classDiagram

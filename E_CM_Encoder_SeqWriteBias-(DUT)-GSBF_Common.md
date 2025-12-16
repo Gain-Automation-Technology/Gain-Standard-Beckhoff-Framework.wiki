@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Encoder_Base/_DUTs/E_CM_En
 
 # E_CM_Encoder_SeqWriteBias (ENUM)
 
-## Structure
+## Class Diagram
 
 ```mermaid
 classDiagram

@@ -9,7 +9,7 @@ Source: [GSBF_HMI/POUs/4_Control_Modules/HMI_CM_Servo/DUT/E_HMI_CM_Servo_MoveAbs
 
 # E_HMI_CM_Servo_MoveAbsMode_Direction (ENUM)
 
-## Structure
+## Class Diagram
 
 ```mermaid
 classDiagram

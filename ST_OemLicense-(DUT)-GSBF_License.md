@@ -9,7 +9,7 @@ Source: [GSBF_License/POUs/1_Management_Layer/LicenseManagement/DUTs/ST_OemLicen
 
 # ST_OemLicense (ENUM)
 
-## Structure
+## Class Diagram
 
 ```mermaid
 classDiagram

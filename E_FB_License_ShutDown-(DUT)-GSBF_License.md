@@ -9,7 +9,7 @@ Source: [GSBF_License/POUs/1_Management_Layer/LicenseManagement/DUTs/E_FB_Licens
 
 # E_FB_License_ShutDown (ENUM)
 
-## Structure
+## Class Diagram
 
 ```mermaid
 classDiagram

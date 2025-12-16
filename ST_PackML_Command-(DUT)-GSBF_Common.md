@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/PackML/_DUTs/ST_PackML_Command.TcDUT](http
 
 # ST_PackML_Command (STRUCT)
 
-## Structure
+## Class Diagram
 
 ```mermaid
 classDiagram

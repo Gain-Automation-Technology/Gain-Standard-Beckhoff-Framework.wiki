@@ -9,7 +9,7 @@ Source: [GSBF_HMI/POUs/5_Auxiliary/HMI/Hmi_Button/DUTs/ST_HmiButtonFromHmi.TcDUT
 
 # ST_HmiButtonFromHmi (STRUCT)
 
-## Structure
+## Class Diagram
 
 ```mermaid
 classDiagram

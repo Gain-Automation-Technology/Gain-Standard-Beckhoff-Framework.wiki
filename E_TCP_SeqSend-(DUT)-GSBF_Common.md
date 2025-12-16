@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/TcpIp/_DUTs/E_TCP_SeqSend.TcDUT](https://g
 
 # E_TCP_SeqSend (ENUM)
 
-## Structure
+## Class Diagram
 
 ```mermaid
 classDiagram

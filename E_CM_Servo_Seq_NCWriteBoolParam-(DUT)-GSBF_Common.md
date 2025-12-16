@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/_DUTs/E_CM_Servo_Seq_NCWriteB
 
 # E_CM_Servo_Seq_NCWriteBoolParam (ENUM)
 
-## Structure
+## Class Diagram
 
 ```mermaid
 classDiagram

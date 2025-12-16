@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_Analog
 
 # ST_CM_MotorDol_AF_Config (STRUCT)
 
-## Structure
+## Class Diagram
 
 ```mermaid
 classDiagram

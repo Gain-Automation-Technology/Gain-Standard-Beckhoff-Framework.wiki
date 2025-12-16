@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/1_Management_Layer/AlarmManagement/_DUTs/E_Alarm_Sever
 
 # E_Alarm_Severity (ENUM)
 
-## Structure
+## Class Diagram
 
 ```mermaid
 classDiagram

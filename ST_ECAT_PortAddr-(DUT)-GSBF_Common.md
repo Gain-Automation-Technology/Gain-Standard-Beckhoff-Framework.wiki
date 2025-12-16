@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Ethercat/_DUTs/ST_ECAT_PortAddr.TcDUT](htt
 
 # ST_ECAT_PortAddr (STRUCT)
 
-## Structure
+## Class Diagram
 
 ```mermaid
 classDiagram

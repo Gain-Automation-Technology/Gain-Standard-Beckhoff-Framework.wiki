@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Ethercat/EtherCat_Diagnostics/DUTs/ST_ECAT
 
 # ST_ECAT_MasterDevState (STRUCT)
 
-## Structure
+## Class Diagram
 
 ```mermaid
 classDiagram

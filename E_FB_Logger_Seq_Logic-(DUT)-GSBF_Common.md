@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Logging/_DUTs/E_FB_Logger_Seq_Logic.TcDUT]
 
 # E_FB_Logger_Seq_Logic (ENUM)
 
-## Structure
+## Class Diagram
 
 ```mermaid
 classDiagram

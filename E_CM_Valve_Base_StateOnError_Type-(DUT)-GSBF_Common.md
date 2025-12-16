@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Valve/CM_Valve_Base/_DUTs/E_CM_Valve
 
 # E_CM_Valve_Base_StateOnError_Type (ENUM)
 
-## Structure
+## Class Diagram
 
 ```mermaid
 classDiagram

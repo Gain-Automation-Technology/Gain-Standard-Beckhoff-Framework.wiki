@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/1_Management_Layer/AlarmManagement/ProgramError/_DUTs/
 
 # ST_ProgramError (STRUCT)
 
-## Structure
+## Class Diagram
 
 ```mermaid
 classDiagram

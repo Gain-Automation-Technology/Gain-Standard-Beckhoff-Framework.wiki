@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Base/_DUTs/E_CM_Mode.TcDUT](https://
 
 # E_CM_Mode (ENUM)
 
-## Structure
+## Class Diagram
 
 ```mermaid
 classDiagram

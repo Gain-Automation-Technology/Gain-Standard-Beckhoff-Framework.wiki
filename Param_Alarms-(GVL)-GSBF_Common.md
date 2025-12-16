@@ -9,7 +9,7 @@ Source: [GSBF_Common/PARAMs/Param_Alarms.TcGVL](https://github.com/Gain-Automati
 
 # Param_Alarms (GVL)
 
-## 🏗️ Parameter Structure
+## Class Diagram
 
 ```mermaid
 classDiagram

@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Ethercat/EtherCat_DisableSlaveAlarm/DUTs/E
 
 # E_ECAT_StateChange (ENUM)
 
-## Structure
+## Class Diagram
 
 ```mermaid
 classDiagram

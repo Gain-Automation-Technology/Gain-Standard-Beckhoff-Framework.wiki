@@ -9,7 +9,7 @@ Source: [GSBF_Camming/POUs/5_Auxiliary/NC functions/E_CalcMasterPos.TcDUT](https
 
 # E_CalcMasterPos (ENUM)
 
-## Structure
+## Class Diagram
 
 ```mermaid
 classDiagram

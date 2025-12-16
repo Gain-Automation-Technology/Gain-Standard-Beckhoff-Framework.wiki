@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/_DUTs/E_CM_Servo_ReferenceSwi
 
 # E_CM_Servo_ReferenceSwitchType (ENUM)
 
-## Structure
+## Class Diagram
 
 ```mermaid
 classDiagram

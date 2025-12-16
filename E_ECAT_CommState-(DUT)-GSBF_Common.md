@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Ethercat/EtherCat_Diagnostics/DUTs/E_ECAT_
 
 # E_ECAT_CommState (ENUM)
 
-## Structure
+## Class Diagram
 
 ```mermaid
 classDiagram

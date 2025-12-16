@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Logging/_DUTs/E_LogSeverity.TcDUT](https:/
 
 # E_LogSeverity (ENUM)
 
-## Structure
+## Class Diagram
 
 ```mermaid
 classDiagram

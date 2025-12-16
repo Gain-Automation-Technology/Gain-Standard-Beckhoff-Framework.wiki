@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/PackML/_DUTs/E_PackML_Mode.TcDUT](https://
 
 # E_PackML_Mode (ENUM)
 
-## Structure
+## Class Diagram
 
 ```mermaid
 classDiagram

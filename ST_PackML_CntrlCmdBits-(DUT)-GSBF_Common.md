@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/PackML/_DUTs/ST_PackML_CntrlCmdBits.TcDUT]
 
 # ST_PackML_CntrlCmdBits (STRUCT)
 
-## Structure
+## Class Diagram
 
 ```mermaid
 classDiagram

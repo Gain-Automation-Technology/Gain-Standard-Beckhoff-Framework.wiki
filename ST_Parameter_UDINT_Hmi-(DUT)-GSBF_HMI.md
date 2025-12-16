@@ -9,7 +9,7 @@ Source: [GSBF_HMI/DUTs/ST_Parameter_UDINT_Hmi.TcDUT](https://github.com/Gain-Aut
 
 # ST_Parameter_UDINT_Hmi (STRUCT)
 
-## Structure
+## Class Diagram
 
 ```mermaid
 classDiagram

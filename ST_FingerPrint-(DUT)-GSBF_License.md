@@ -9,7 +9,7 @@ Source: [GSBF_License/POUs/1_Management_Layer/LicenseManagement/DUTs/ST_FingerPr
 
 # ST_FingerPrint (ENUM)
 
-## Structure
+## Class Diagram
 
 ```mermaid
 classDiagram

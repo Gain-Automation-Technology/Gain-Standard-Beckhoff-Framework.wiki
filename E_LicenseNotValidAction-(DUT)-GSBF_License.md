@@ -9,7 +9,7 @@ Source: [GSBF_License/POUs/1_Management_Layer/LicenseManagement/DUTs/E_LicenseNo
 
 # E_LicenseNotValidAction (ENUM)
 
-## Structure
+## Class Diagram
 
 ```mermaid
 classDiagram

@@ -9,7 +9,7 @@ Source: [GSBF_Common/PARAMs/Param_Machine.TcGVL](https://github.com/Gain-Automat
 
 # Param_Machine (GVL)
 
-## 🏗️ Parameter Structure
+## Class Diagram
 
 ```mermaid
 classDiagram

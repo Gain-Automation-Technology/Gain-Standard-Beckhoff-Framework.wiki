@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Sequence/_DUTs/E_SeqBase.TcDUT](https://gi
 
 # E_SeqBase (ENUM)
 
-## Structure
+## Class Diagram
 
 ```mermaid
 classDiagram

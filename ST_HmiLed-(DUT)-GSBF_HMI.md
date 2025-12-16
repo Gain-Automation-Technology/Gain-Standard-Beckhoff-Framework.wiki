@@ -9,7 +9,7 @@ Source: [GSBF_HMI/POUs/5_Auxiliary/HMI/Hmi_Led/DUTs/ST_HmiLed.TcDUT](https://git
 
 # ST_HmiLed (STRUCT)
 
-## Structure
+## Class Diagram
 
 ```mermaid
 classDiagram

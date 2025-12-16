@@ -9,7 +9,7 @@ Source: [GSBF_HMI/POUs/5_Auxiliary/HMI/Hmi_Button/DUTs/E_Hmi_Color.TcDUT](https:
 
 # E_Hmi_Color (ENUM)
 
-## Structure
+## Class Diagram
 
 ```mermaid
 classDiagram

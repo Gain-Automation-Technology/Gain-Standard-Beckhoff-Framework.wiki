@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Logging/_DUTs/E_LogToFile_Seq_DeleteFiles.
 
 # E_LogToFile_Seq_DeleteFiles (ENUM)
 
-## Structure
+## Class Diagram
 
 ```mermaid
 classDiagram
