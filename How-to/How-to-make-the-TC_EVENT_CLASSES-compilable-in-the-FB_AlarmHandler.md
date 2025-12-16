@@ -2,7 +2,7 @@
   <a href="How-to" style="text-decoration:none;">⬅️ Back to How-to Guides</a>
 </div>
 <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 20px; border-radius: 8px; margin-bottom: 24px; color: white;">
-  <h1 style="margin: 0; color: white; font-size: 28px;">📚 make the TC EVENT CLASSES compilable in the FB AlarmHandler</h1>
+  <h1 style="margin: 0; color: white; font-size: 28px;">📚 How to make the TC EVENT CLASSES compilable in the FB AlarmHandler</h1>
   <p style="margin: 8px 0 0 0; opacity: 0.9; font-size: 16px;">Gain Standard Beckhoff Framework - How-to Guide</p>
 </div>
 
@@ -23,5 +23,4 @@ At this tab select in the tree the NewEventClass. At Name type 'ecLocation'. Sav
 Thats it!!
 
 </div>
----
 ---
