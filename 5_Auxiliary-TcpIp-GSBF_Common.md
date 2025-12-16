@@ -6,12 +6,12 @@
 
 ---
 
-## 📄 Program Organization Units (POUs)
-
-- [📄 FB_TcpIp](FB_TcpIp-(POU)-GSBF_Common)
-- [📄 FB_TcpIp_UsageExample](FB_TcpIp_UsageExample-(POU)-GSBF_Common)
-
 ## 📁 Subfolders
 
 - [5_Auxiliary / TcpIp / _DUTs](5_Auxiliary-TcpIp-_DUTs-GSBF_Common)
 - [5_Auxiliary / TcpIp / TcpIpResponder](5_Auxiliary-TcpIp-TcpIpResponder-GSBF_Common)
+
+## 📄 Program Organization Units (POUs)
+
+- [📄 FB_TcpIp](FB_TcpIp-(POU)-GSBF_Common)
+- [📄 FB_TcpIp_UsageExample](FB_TcpIp_UsageExample-(POU)-GSBF_Common)

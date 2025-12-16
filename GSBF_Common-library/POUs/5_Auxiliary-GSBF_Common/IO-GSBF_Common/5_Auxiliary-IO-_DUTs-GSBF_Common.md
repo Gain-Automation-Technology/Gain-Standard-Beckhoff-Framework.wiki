@@ -3,7 +3,7 @@
 	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
 </div>
 
-# 5 Auxiliary-GSBF Common / IO-GSBF Common / DUTs-GSBF Common (GSBF_Common)
+# 5_Auxiliary / IO / _DUTs (GSBF_Common)
 
 
 ### Function Blocks

@@ -3,7 +3,7 @@
 	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
 </div>
 
-# 2 Units-GSBF Common / Base-GSBF Common (GSBF_Common)
+# 2_Units / Base (GSBF_Common)
 
 
 ### Function Blocks

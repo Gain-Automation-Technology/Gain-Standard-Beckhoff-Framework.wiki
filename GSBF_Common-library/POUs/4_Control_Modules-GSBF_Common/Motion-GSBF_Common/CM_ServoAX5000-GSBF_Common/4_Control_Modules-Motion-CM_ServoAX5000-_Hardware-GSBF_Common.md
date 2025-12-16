@@ -3,7 +3,7 @@
 	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
 </div>
 
-# 4 Control Modules-GSBF Common / Motion-GSBF Common / CM ServoAX5000-GSBF Common / Hardware-GSBF Common (GSBF_Common)
+# 4_Control_Modules / Motion / CM_ServoAX5000 / _Hardware (GSBF_Common)
 
 
 ### Function Blocks

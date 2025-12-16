@@ -3,7 +3,7 @@
 	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
 </div>
 
-# 1 Management Layer-GSBF Common / System-GSBF Common (GSBF_Common)
+# 1_Management_Layer / System (GSBF_Common)
 
 
 ### Function Blocks

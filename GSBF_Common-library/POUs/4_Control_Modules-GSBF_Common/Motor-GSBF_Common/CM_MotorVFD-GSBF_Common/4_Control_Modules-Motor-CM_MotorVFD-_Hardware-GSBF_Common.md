@@ -3,7 +3,7 @@
 	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
 </div>
 
-# 4 Control Modules-GSBF Common / Motor-GSBF Common / CM MotorVFD-GSBF Common / Hardware-GSBF Common (GSBF_Common)
+# 4_Control_Modules / Motor / CM_MotorVFD / _Hardware (GSBF_Common)
 
 
 ### Function Blocks

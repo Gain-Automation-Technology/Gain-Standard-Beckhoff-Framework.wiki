@@ -3,7 +3,7 @@
 	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
 </div>
 
-# 5 Auxiliary-GSBF Common / Base-GSBF Common / Config-GSBF Common (GSBF_Common)
+# 5_Auxiliary / Base / _Config (GSBF_Common)
 
 
 ### Function Blocks

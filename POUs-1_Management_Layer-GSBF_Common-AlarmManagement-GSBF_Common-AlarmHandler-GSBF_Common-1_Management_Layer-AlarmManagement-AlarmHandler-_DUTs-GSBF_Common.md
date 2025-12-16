@@ -3,7 +3,7 @@
 	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
 </div>
 
-# 1 Management Layer-GSBF Common / AlarmManagement-GSBF Common / AlarmHandler-GSBF Common / DUTs-GSBF Common (GSBF_Common)
+# 1_Management_Layer / AlarmManagement / AlarmHandler / _DUTs (GSBF_Common)
 
 
 ### Function Blocks

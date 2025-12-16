@@ -3,7 +3,7 @@
 	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
 </div>
 
-# 5 Auxiliary-GSBF Common / TcpIp-GSBF Common / Tcp Ip Responder-GSBF Common (GSBF_Common)
+# 5_Auxiliary / TcpIp / TcpIpResponder (GSBF_Common)
 
 
 ### Functions

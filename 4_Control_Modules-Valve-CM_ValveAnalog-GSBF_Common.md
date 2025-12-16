@@ -6,10 +6,6 @@
 
 ---
 
-## 📄 Program Organization Units (POUs)
-
-- [📄 CM_ValveAnalog](CM_ValveAnalog-(POU)-GSBF_Common)
-
 ## 📁 Subfolders
 
 - [4_Control_Modules / Valve / CM_ValveAnalog / _Alarms](4_Control_Modules-Valve-CM_ValveAnalog-_Alarms-GSBF_Common)
@@ -17,3 +13,7 @@
 - [4_Control_Modules / Valve / CM_ValveAnalog / _DUTs](4_Control_Modules-Valve-CM_ValveAnalog-_DUTs-GSBF_Common)
 - [4_Control_Modules / Valve / CM_ValveAnalog / _Hardware](4_Control_Modules-Valve-CM_ValveAnalog-_Hardware-GSBF_Common)
 - [4_Control_Modules / Valve / CM_ValveAnalog / _Statistics](4_Control_Modules-Valve-CM_ValveAnalog-_Statistics-GSBF_Common)
+
+## 📄 Program Organization Units (POUs)
+
+- [📄 CM_ValveAnalog](CM_ValveAnalog-(POU)-GSBF_Common)

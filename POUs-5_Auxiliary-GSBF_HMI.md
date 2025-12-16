@@ -3,9 +3,9 @@
 	<a href="GSBF_HMI-library" style="text-decoration:none;">⬅️ Back to GSBF_HMI Library</a>
 </div>
 
-# 5. Auxiliary-GSBF HMI (GSBF_HMI)
+# 5_Auxiliary (GSBF_HMI)
 
 
-### Subfolders
-- [5 Auxiliary-GSBF HMI / HMI (GSBF_HMI)](5_Auxiliary-HMI-GSBF_HMI)
+## 📁 Subfolders
+- [5_Auxiliary / HMI (GSBF_HMI)](5_Auxiliary-HMI-GSBF_HMI)
 

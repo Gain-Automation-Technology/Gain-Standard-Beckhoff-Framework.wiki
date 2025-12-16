@@ -3,7 +3,7 @@
 	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
 </div>
 
-# 5 Auxiliary-GSBF Common / Convertors-GSBF Common (GSBF_Common)
+# 5_Auxiliary / Convertors (GSBF_Common)
 
 
 ### Functions

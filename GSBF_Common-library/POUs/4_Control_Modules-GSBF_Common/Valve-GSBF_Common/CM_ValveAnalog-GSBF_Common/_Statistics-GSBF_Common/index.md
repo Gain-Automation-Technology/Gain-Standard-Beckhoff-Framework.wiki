@@ -3,7 +3,7 @@
 	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
 </div>
 
-# 4 Control Modules-GSBF Common / Valve-GSBF Common / CM ValveAnalog-GSBF Common / Statistics-GSBF Common (GSBF_Common)
+# 4_Control_Modules / Valve / CM_ValveAnalog / _Statistics (GSBF_Common)
 
 
 ### Function Blocks

@@ -3,7 +3,7 @@
 	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
 </div>
 
-# 5 Auxiliary-GSBF Common / HMI-GSBF Common / HMI Base-GSBF Common (GSBF_Common)
+# 5_Auxiliary / HMI / HMI_Base (GSBF_Common)
 
 
 ### Function Blocks

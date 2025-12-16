@@ -6,8 +6,8 @@
 # POUs (GSBF_Camming)
 
 
-### Subfolders
-- [4. Control Modules (GSBF_Camming)](4_Control_Modules-GSBF_Camming)
+## 📁 Subfolders
+- [4_Control_Modules (GSBF_Camming)](4_Control_Modules-GSBF_Camming)
 
-- [5. Auxiliary (GSBF_Camming)](5_Auxiliary-GSBF_Camming)
+- [5_Auxiliary (GSBF_Camming)](5_Auxiliary-GSBF_Camming)
 

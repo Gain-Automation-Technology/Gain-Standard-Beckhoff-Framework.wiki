@@ -6,10 +6,10 @@
 
 ---
 
-## 📄 Program Organization Units (POUs)
-
-- [📄 CM_MotorDol_AF](CM_MotorDol_AF-(POU)-GSBF_Common)
-
 ## 📁 Subfolders
 
 - [4_Control_Modules / Motor / CM_MotorDol / CM_MotorDol_AnalogPositionFeedback / _DUTs](4_Control_Modules-Motor-CM_MotorDol-CM_MotorDol_AnalogPositionFeedback-_DUTs-GSBF_Common)
+
+## 📄 Program Organization Units (POUs)
+
+- [📄 CM_MotorDol_AF](CM_MotorDol_AF-(POU)-GSBF_Common)

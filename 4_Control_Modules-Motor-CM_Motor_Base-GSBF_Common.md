@@ -6,12 +6,12 @@
 
 ---
 
-## 📄 Program Organization Units (POUs)
-
-- [📄 CM_Motor_Base](CM_Motor_Base-(POU)-GSBF_Common)
-
 ## 📁 Subfolders
 
 - [4_Control_Modules / Motor / CM_Motor_Base / _Config](4_Control_Modules-Motor-CM_Motor_Base-_Config-GSBF_Common)
 - [4_Control_Modules / Motor / CM_Motor_Base / _DUTs](4_Control_Modules-Motor-CM_Motor_Base-_DUTs-GSBF_Common)
 - [4_Control_Modules / Motor / CM_Motor_Base / _Statistics](4_Control_Modules-Motor-CM_Motor_Base-_Statistics-GSBF_Common)
+
+## 📄 Program Organization Units (POUs)
+
+- [📄 CM_Motor_Base](CM_Motor_Base-(POU)-GSBF_Common)

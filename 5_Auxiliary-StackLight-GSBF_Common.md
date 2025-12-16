@@ -6,11 +6,11 @@
 
 ---
 
-## 📄 Program Organization Units (POUs)
-
-- [📄 FB_StackLights](FB_StackLights-(POU)-GSBF_Common)
-
 ## 📁 Subfolders
 
 - [5_Auxiliary / StackLight / _Config](5_Auxiliary-StackLight-_Config-GSBF_Common)
 - [5_Auxiliary / StackLight / _DUTs](5_Auxiliary-StackLight-_DUTs-GSBF_Common)
+
+## 📄 Program Organization Units (POUs)
+
+- [📄 FB_StackLights](FB_StackLights-(POU)-GSBF_Common)

@@ -6,6 +6,10 @@
 
 ---
 
+## 📁 Subfolders
+
+- [5_Auxiliary / Logging / _DUTs](5_Auxiliary-Logging-_DUTs-GSBF_Common)
+
 ## 📄 Program Organization Units (POUs)
 
 - [📄 FB_LoggerCore](FB_LoggerCore-(POU)-GSBF_Common)
@@ -14,7 +18,3 @@
 - [📄 FB_LoggerToOutput](FB_LoggerToOutput-(POU)-GSBF_Common)
 - [📄 FB_LoggerToRemote](FB_LoggerToRemote-(POU)-GSBF_Common)
 - [📄 FB_LoggerToTcEvent](FB_LoggerToTcEvent-(POU)-GSBF_Common)
-
-## 📁 Subfolders
-
-- [5_Auxiliary / Logging / _DUTs](5_Auxiliary-Logging-_DUTs-GSBF_Common)

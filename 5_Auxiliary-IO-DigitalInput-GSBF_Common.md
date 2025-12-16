@@ -6,11 +6,11 @@
 
 ---
 
-## 📄 Program Organization Units (POUs)
-
-- [📄 FB_DigitalInput](FB_DigitalInput-(POU)-GSBF_Common)
-
 ## 📁 Subfolders
 
 - [5_Auxiliary / IO / DigitalInput / _Config](5_Auxiliary-IO-DigitalInput-_Config-GSBF_Common)
 - [5_Auxiliary / IO / DigitalInput / _DUTs](5_Auxiliary-IO-DigitalInput-_DUTs-GSBF_Common)
+
+## 📄 Program Organization Units (POUs)
+
+- [📄 FB_DigitalInput](FB_DigitalInput-(POU)-GSBF_Common)
