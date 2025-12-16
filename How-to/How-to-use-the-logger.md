@@ -17,17 +17,18 @@ ___
 ## Table Of Contents
 
 - [Introduction](#introduction)
-  - [Working principle](#working-principle)
+	- [Working principle](#working-principle)
 - [Using the logger](#using-the-logger)
 - [Adding addons](#adding-addons)
-  - [File logger](#file-logger)
-    - [Example](#example)
-  - [Output logger](#output-logger)
-    - [Example](#example)
-  - [Event logger](#event-logger)
-    - [Example](#example)
+	- [File logger](#file-logger)
+		- [Example](#example)
+	- [Output logger](#output-logger)
+		- [Example](#example-1)
+	- [Event logger](#event-logger)
+		- [Example](#example-2)
 - [Severity](#severity)
-  - [Example](#example)
+	- [Example](#example-3)
+	- [](#)
 ___
 # Introduction
 For debugging and logging the functions in the library uses a default logger. Not only exceptions are logged but also start, stopping of motors, sending servo commands etc. The logger has various severity levels. The levels are:
@@ -210,5 +211,5 @@ g_fbLogger.p_eSeverityLevel := E_LogSeverity.Trace;
 
 
 </div>
----
+
 ---

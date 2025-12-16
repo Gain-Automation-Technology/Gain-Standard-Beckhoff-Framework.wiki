@@ -18,10 +18,10 @@ ___
 
 - [Introduction](#introduction)
 - [How to](#how-to)
-  - [Declarations](#declarations)
-  - [Calls](#calls)
-    - [CMs](#cms)
-    - [Other HMI functions](#other-hmi-functions)
+	- [Declarations](#declarations)
+	- [Calls](#calls)
+		- [CMs](#cms)
+		- [Other HMI functions](#other-hmi-functions)
 ___
 # Introduction
 This wiki describes how to build the HMI part of an Equipment Module(EM) based on the HMI_EM_Template_Gain. The assumption is that the Gain HMI is being used...
@@ -90,5 +90,5 @@ s_fbLedRun(
 ```
 
 </div>
----
+
 ---

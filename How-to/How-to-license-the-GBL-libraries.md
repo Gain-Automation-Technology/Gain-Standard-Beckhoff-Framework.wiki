@@ -94,5 +94,5 @@ GVL_GBL_License.g_sFingerPrintGUID := '12345678-ABCD-EF12-1234-123456789ABC'; //
 Note that the GUID format must be according the example code.
 
 </div>
----
+
 ---

@@ -21,11 +21,11 @@ ___
   - [States](#states)
   - [Modes](#modes)
 - [Configuration options](#configuration-options)
-  - [c_nMaxNrOfChildren](#cnmaxnrofchildren)
-  - [c_nMaxNrOfChildrenPerParent](#cnmaxnrofchildrenperparent)
-  - [c_nNrOfSubStates_Starting](#cnnrofsubstatesstarting)
-  - [c_nNrOfSubStates_Unholding](#cnnrofsubstatesunholding)
-  - [c_nNrOfSubStates_Unsuspending](#cnnrofsubstatesunsuspending)
+  - [c\_nMaxNrOfChildren](#c_nmaxnrofchildren)
+  - [c\_nMaxNrOfChildrenPerParent](#c_nmaxnrofchildrenperparent)
+  - [c\_nNrOfSubStates\_Starting](#c_nnrofsubstates_starting)
+  - [c\_nNrOfSubStates\_Unholding](#c_nnrofsubstates_unholding)
+  - [c\_nNrOfSubStates\_Unsuspending](#c_nnrofsubstates_unsuspending)
 ___
 # Introduction
 The PackML can be configured to to the projects needs.
@@ -68,5 +68,5 @@ Set the number of sub-states for the state 'Unsuspending'.
 See [c_nNrOfSubStates_Starting](/How-to/How-to-use-and-configure-PackML#c_nNrOfSubStates_Starting) for value information.
 
 </div>
----
+
 ---
