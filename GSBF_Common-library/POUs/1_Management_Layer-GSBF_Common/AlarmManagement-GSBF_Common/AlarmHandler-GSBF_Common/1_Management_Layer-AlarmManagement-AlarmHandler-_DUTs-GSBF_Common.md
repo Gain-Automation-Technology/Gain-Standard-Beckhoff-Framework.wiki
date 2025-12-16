@@ -6,6 +6,6 @@
 # 1_Management_Layer / AlarmManagement / AlarmHandler / _DUTs (GSBF_Common)
 
 
-### Function Blocks
+## Function Blocks
 - [FB_AlarmHandler_Config](FB_AlarmHandler_Config-(POU)-GSBF_Common)
 

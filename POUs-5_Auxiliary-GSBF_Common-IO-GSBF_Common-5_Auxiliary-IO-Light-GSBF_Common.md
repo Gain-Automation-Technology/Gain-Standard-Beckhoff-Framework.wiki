@@ -9,6 +9,6 @@
 ## 📁 Subfolders
 - [5_Auxiliary / IO / Light / _Config (GSBF_Common)](5_Auxiliary-IO-Light-_Config-GSBF_Common)
 
-### Function Blocks
+## Function Blocks
 - [FB_Light](FB_Light-(POU)-GSBF_Common)
 

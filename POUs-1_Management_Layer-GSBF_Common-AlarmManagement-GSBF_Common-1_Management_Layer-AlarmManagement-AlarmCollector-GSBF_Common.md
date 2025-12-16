@@ -6,7 +6,7 @@
 # 1_Management_Layer / AlarmManagement / AlarmCollector (GSBF_Common)
 
 
-### Function Blocks
+## Function Blocks
 - [FB_AlarmCollector](FB_AlarmCollector-(POU)-GSBF_Common)
 
 ## Related Data Types

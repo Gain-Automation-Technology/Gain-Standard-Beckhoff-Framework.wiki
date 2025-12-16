@@ -3,7 +3,7 @@
 	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
 </div>
 
-[Home](Home) · [POUs](all-POUs) · [GSBF_Common](GSBF_Common-library)
+[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
 
 Source: [GSBF_Common/POUs/5_Auxiliary/F_bInRange.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/F_bInRange.TcPOU)
 
@@ -31,7 +31,7 @@ classDiagram
     }
 ```
 
-## Inputs
+## 📥 Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_fMin` | `LREAL` |  | Minimum value |

@@ -3,7 +3,7 @@
 	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
 </div>
 
-[Home](Home) · [POUs](all-POUs) · [GSBF_Common](GSBF_Common-library)
+[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
 
 Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_ServoAX5000/CM_ServoAX5000.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/4_Control_Modules/Motion/CM_ServoAX5000/CM_ServoAX5000.TcPOU)
 
@@ -125,7 +125,7 @@ classDiagram
     CM_ServoAX5000 ..|> ITF_CM_ServoAX5000 : implements
 ```
 
-## Inputs
+## 📥 Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_bExtReferenceSignal` | `BOOL` |  | External reference signal for custom reference methodes |
@@ -148,7 +148,7 @@ classDiagram
 
 
 
-## Properties
+## 📋 Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_bStaBrakeUnlocked` | `BOOL` |  | Get the status of the brake. TRUE = unlocked, FALSE = locked. |
@@ -193,7 +193,7 @@ classDiagram
 | `p_itfAlarmCollector` | `ITF_AlarmCollector` | FB_CM_Base | Status of the Alarm Collector |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## Methods
+## 🔧 Methods
 <details>
 <summary><strong>m_BrakeLock</strong></summary>
 

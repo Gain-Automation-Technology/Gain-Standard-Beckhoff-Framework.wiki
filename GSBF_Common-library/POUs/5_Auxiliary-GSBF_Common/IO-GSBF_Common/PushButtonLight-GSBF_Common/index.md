@@ -9,6 +9,6 @@
 ## 📁 Subfolders
 - [5_Auxiliary / IO / PushButtonLight / _Config (GSBF_Common)](5_Auxiliary-IO-PushButtonLight-_Config-GSBF_Common)
 
-### Function Blocks
+## Function Blocks
 - [FB_PushButtonLight](FB_PushButtonLight-(POU)-GSBF_Common)
 

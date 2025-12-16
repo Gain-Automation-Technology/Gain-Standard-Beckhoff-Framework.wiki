@@ -3,7 +3,7 @@
 	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
 </div>
 
-[Home](Home) · [POUs](all-POUs) · [GSBF_Common](GSBF_Common-library)
+[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
 
 Source: [GSBF_Common/POUs/4_Control_Modules/Valve/CM_Valve_Base/CM_Valve_Base.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/4_Control_Modules/Valve/CM_Valve_Base/CM_Valve_Base.TcPOU)
 
@@ -62,7 +62,7 @@ classDiagram
     CM_Valve_Base ..|> ITF_CM_Valve_Base : implements
 ```
 
-## Inputs
+## 📥 Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_bReqEnable` | `BOOL` | FB_CM_Base | Request to enable the module. When not enabled then all actions and alarms are disabled. |
@@ -79,7 +79,7 @@ classDiagram
 
 
 
-## Properties
+## 📋 Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_bStaPosOff` | `BOOL` |  | Get the status of the valve when in OFF position. Returns TRUE when valve in OFF position, return FALSE when valve is not in OFF Position |
@@ -91,7 +91,7 @@ classDiagram
 | `p_itfAlarmCollector` | `ITF_AlarmCollector` | FB_CM_Base | Status of the Alarm Collector |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## Methods
+## 🔧 Methods
 <details>
 <summary><strong>m_Off</strong></summary>
 

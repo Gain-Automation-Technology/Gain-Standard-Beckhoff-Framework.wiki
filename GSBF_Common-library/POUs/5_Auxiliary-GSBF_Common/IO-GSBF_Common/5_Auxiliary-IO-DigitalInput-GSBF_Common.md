@@ -9,6 +9,6 @@
 ## 📁 Subfolders
 - [5_Auxiliary / IO / DigitalInput / _Config (GSBF_Common)](5_Auxiliary-IO-DigitalInput-_Config-GSBF_Common)
 
-### Function Blocks
+## Function Blocks
 - [FB_DigitalInput](FB_DigitalInput-(POU)-GSBF_Common)
 

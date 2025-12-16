@@ -9,7 +9,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/TcpIp/TcpIpResponder/GVL_TcpIpResponder.Tc
 
 # GVL_TcpIpResponder (GVL)
 
-## Variables
+## 🌐 Variables
 
 
 | Name | Type | Init | Description | Used By |

@@ -3,7 +3,7 @@
 	<a href="GSBF_FlyingSaw-library" style="text-decoration:none;">⬅️ Back to GSBF_FlyingSaw Library</a>
 </div>
 
-[Home](Home) · [POUs](all-POUs) · [GSBF_FlyingSaw](GSBF_FlyingSaw-library)
+[Home](Home) · [POUs](POUs) · [GSBF_FlyingSaw](GSBF_FlyingSaw-library)
 
 Source: [GSBF_FlyingSaw/POUs/4_Control_Modules/CM_Servo_FlyingSaw/CM_Servo_FlyingSawAddon.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_FlyingSaw/blob/main/GSBF_FlyingSaw/POUs/4_Control_Modules/CM_Servo_FlyingSaw/CM_Servo_FlyingSawAddon.TcPOU)
 
@@ -54,12 +54,12 @@ classDiagram
 
 
 
-## Properties
+## 📋 Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_itfAxis` | `ITF_CM_Encoder_Base` |  |  |
 
-## Methods
+## 🔧 Methods
 <details>
 <summary><strong>FB_init</strong> → BOOL</summary>
 

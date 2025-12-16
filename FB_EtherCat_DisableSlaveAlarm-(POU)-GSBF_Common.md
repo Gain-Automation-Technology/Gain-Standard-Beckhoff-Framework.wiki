@@ -3,7 +3,7 @@
 	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
 </div>
 
-[Home](Home) · [POUs](all-POUs) · [GSBF_Common](GSBF_Common-library)
+[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
 
 Source: [GSBF_Common/POUs/5_Auxiliary/Ethercat/EtherCat_DisableSlaveAlarm/FB_EtherCat_DisableSlaveAlarm.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/Ethercat/EtherCat_DisableSlaveAlarm/FB_EtherCat_DisableSlaveAlarm.TcPOU)
 
@@ -32,7 +32,7 @@ classDiagram
     }
 ```
 
-## Inputs
+## 📥 Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_bReqReset` | `BOOL` |  | Reset from AlarmManager |
@@ -47,7 +47,7 @@ classDiagram
 
 
 
-## InOuts
+## 🔄 InOuts
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `iq_astExcludedSlaveAddresses` | `ARRAY[0..GVL_Network.g_nSLAVEADDR_ARR_SIZE] OF ST_ECAT_ExcludeSlaveAlarm` |  |  |

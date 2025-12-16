@@ -6,7 +6,7 @@
 # DUTs (GSBF_HMI)
 
 
-### Items
+## Items
 - [E_HMI_CM_Servo_MoveAbsMode_Direction](E_HMI_CM_Servo_MoveAbsMode_Direction-(DUT)-GSBF_HMI)
 - [E_HMI_CM_Servo_Seq_Buttons](E_HMI_CM_Servo_Seq_Buttons-(DUT)-GSBF_HMI)
 - [E_Hmi_Color](E_Hmi_Color-(DUT)-GSBF_HMI)

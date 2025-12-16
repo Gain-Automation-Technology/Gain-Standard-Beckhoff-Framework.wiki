@@ -13,6 +13,6 @@
 
 - [4_Control_Modules / Motion / CM_Encoder / _Hardware (GSBF_Common)](4_Control_Modules-Motion-CM_Encoder-_Hardware-GSBF_Common)
 
-### Function Blocks
+## Function Blocks
 - [CM_Encoder](CM_Encoder-(POU)-GSBF_Common)
 

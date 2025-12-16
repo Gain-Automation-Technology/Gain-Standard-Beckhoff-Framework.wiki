@@ -3,7 +3,7 @@
 	<a href="GSBF_HMI-library" style="text-decoration:none;">⬅️ Back to GSBF_HMI Library</a>
 </div>
 
-[Home](Home) · [POUs](all-POUs) · [GSBF_HMI](GSBF_HMI-library)
+[Home](Home) · [POUs](POUs) · [GSBF_HMI](GSBF_HMI-library)
 
 Source: [GSBF_HMI/POUs/5_Auxiliary/HMI/Hmi_Button/FB_HmiButton.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_HMI/blob/main/GSBF_HMI/POUs/5_Auxiliary/HMI/Hmi_Button/FB_HmiButton.TcPOU)
 
@@ -46,7 +46,7 @@ classDiagram
     FB_HmiButton --|> FB_Base : extends
 ```
 
-## Inputs
+## 📥 Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_bEnable` | `BOOL` |  | enable the operation of the button |
@@ -57,7 +57,7 @@ classDiagram
 
 
 
-## Outputs
+## 📤 Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `q_bState` | `BOOL` |  | The actual status of the button: TRUE = pressed down |
@@ -69,7 +69,7 @@ classDiagram
 
 
 
-## Methods
+## 🔧 Methods
 <details>
 <summary><strong>m_Main</strong></summary>
 

@@ -3,7 +3,7 @@
 	<a href="GSBF_HMI-library" style="text-decoration:none;">⬅️ Back to GSBF_HMI Library</a>
 </div>
 
-[Home](Home) · [POUs](all-POUs) · [GSBF_HMI](GSBF_HMI-library)
+[Home](Home) · [POUs](POUs) · [GSBF_HMI](GSBF_HMI-library)
 
 Source: [GSBF_HMI/POUs/1_Management_Layer/MachineControlsManagement/FB_HMI_MachineControlsManager_StartStopMode.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_HMI/blob/main/GSBF_HMI/POUs/1_Management_Layer/MachineControlsManagement/FB_HMI_MachineControlsManager_StartStopMode.TcPOU)
 
@@ -45,7 +45,7 @@ classDiagram
 
 
 
-## Outputs
+## 📤 Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `q_bReqReset` | `BOOL` |  |  |
@@ -55,7 +55,7 @@ classDiagram
 
 
 
-## Methods
+## 🔧 Methods
 <details>
 <summary><strong>m_HmiControl</strong></summary>
 

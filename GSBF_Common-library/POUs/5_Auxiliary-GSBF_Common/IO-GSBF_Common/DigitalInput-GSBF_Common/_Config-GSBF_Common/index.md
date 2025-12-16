@@ -6,6 +6,6 @@
 # 5_Auxiliary / IO / DigitalInput / _Config (GSBF_Common)
 
 
-### Function Blocks
+## Function Blocks
 - [FB_DigitalInput_Config](FB_DigitalInput_Config-(POU)-GSBF_Common)
 

@@ -9,7 +9,7 @@
 ## 📁 Subfolders
 - [1_Management_Layer / MachineControlsManagement / _Config (GSBF_Common)](1_Management_Layer-MachineControlsManagement-_Config-GSBF_Common)
 
-### Function Blocks
+## Function Blocks
 - [FB_MachineControlsManager](FB_MachineControlsManager-(POU)-GSBF_Common)
 
 ## Related Data Types

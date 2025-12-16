@@ -6,7 +6,7 @@
 # 5_Auxiliary / HMI / Hmi_Button (GSBF_HMI)
 
 
-### Function Blocks
+## Function Blocks
 - [FB_HmiButton](FB_HmiButton-(POU)-GSBF_HMI)
 
 ## Related Data Types

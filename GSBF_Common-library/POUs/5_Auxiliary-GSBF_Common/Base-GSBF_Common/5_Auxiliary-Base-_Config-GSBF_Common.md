@@ -6,6 +6,6 @@
 # 5_Auxiliary / Base / _Config (GSBF_Common)
 
 
-### Function Blocks
+## Function Blocks
 - [FB_BaseExt_Config](FB_BaseExt_Config-(POU)-GSBF_Common)
 

@@ -13,6 +13,6 @@
 
 - [4_Control_Modules / Motion / CM_ServoVirtual / _Hardware (GSBF_Common)](4_Control_Modules-Motion-CM_ServoVirtual-_Hardware-GSBF_Common)
 
-### Function Blocks
+## Function Blocks
 - [CM_ServoVirtual](CM_ServoVirtual-(POU)-GSBF_Common)
 

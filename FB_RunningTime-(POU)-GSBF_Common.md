@@ -3,7 +3,7 @@
 	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
 </div>
 
-[Home](Home) · [POUs](all-POUs) · [GSBF_Common](GSBF_Common-library)
+[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
 
 Source: [GSBF_Common/POUs/5_Auxiliary/Statistics/FB_RunningTime.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/Statistics/FB_RunningTime.TcPOU)
 
@@ -44,7 +44,7 @@ classDiagram
     FB_RunningTime --|> FB_Base : extends
 ```
 
-## Inputs
+## 📥 Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_bCmdReset` | `BOOL` |  | Request reset running hours |
@@ -53,7 +53,7 @@ classDiagram
 
 
 
-## Outputs
+## 📤 Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `q_nRunningHours` | `DINT` |  | Actual running hours |
@@ -64,12 +64,12 @@ classDiagram
 
 
 
-## Properties
+## 📋 Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## Methods
+## 🔧 Methods
 <details>
 <summary><strong>m_Main</strong></summary>
 

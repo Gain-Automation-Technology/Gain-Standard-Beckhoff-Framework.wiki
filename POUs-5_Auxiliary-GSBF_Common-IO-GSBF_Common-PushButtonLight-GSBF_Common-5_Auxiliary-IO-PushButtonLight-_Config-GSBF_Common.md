@@ -6,6 +6,6 @@
 # 5_Auxiliary / IO / PushButtonLight / _Config (GSBF_Common)
 
 
-### Function Blocks
+## Function Blocks
 - [FB_PushButtonLight_Config](FB_PushButtonLight_Config-(POU)-GSBF_Common)
 

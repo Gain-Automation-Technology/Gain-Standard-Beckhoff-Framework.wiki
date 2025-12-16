@@ -13,7 +13,7 @@
 
 - [4_Control_Modules / Motion / CM_ServoAX8000 / _Hardware (GSBF_Common)](4_Control_Modules-Motion-CM_ServoAX8000-_Hardware-GSBF_Common)
 
-### Function Blocks
+## Function Blocks
 - [CM_ServoAX8000](CM_ServoAX8000-(POU)-GSBF_Common)
 
 ## Related Data Types

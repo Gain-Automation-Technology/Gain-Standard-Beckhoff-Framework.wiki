@@ -6,6 +6,6 @@
 # 5_Auxiliary / Ethercat / EtherCat_FrameDiag (GSBF_Common)
 
 
-### Function Blocks
+## Function Blocks
 - [FB_EtherCat_FrameDiag](FB_EtherCat_FrameDiag-(POU)-GSBF_Common)
 

@@ -9,6 +9,6 @@
 ## 📁 Subfolders
 - [1_Management_Layer / AlarmManagement / AlarmHandler / _DUTs (GSBF_Common)](1_Management_Layer-AlarmManagement-AlarmHandler-_DUTs-GSBF_Common)
 
-### Function Blocks
+## Function Blocks
 - [FB_AlarmHandler](FB_AlarmHandler-(POU)-GSBF_Common)
 

@@ -6,6 +6,6 @@
 # 4_Control_Modules / Motor / CM_MotorVFD / _Config (GSBF_Common)
 
 
-### Function Blocks
+## Function Blocks
 - [FB_CM_MotorVFD_Config](FB_CM_MotorVFD_Config-(POU)-GSBF_Common)
 

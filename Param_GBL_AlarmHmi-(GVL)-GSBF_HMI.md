@@ -9,7 +9,7 @@ Source: [GSBF_HMI/PARAMs/Param_GSBF_AlarmHmi.TcGVL](https://github.com/Gain-Auto
 
 # Param_GBL_AlarmHmi (GVL)
 
-## Parameter Structure
+## 🏗️ Parameter Structure
 
 ```mermaid
 classDiagram
@@ -25,7 +25,7 @@ classDiagram
     class Param_GBL_AlarmHmi:::paramClass
 ```
 
-## Variables
+## 🌐 Variables
 
 
 | Name | Type | Init | Description | Used By |

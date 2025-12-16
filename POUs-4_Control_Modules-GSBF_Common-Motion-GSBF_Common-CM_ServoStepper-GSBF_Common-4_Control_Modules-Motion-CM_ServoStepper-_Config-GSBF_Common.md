@@ -6,7 +6,7 @@
 # 4_Control_Modules / Motion / CM_ServoStepper / _Config (GSBF_Common)
 
 
-### Function Blocks
+## Function Blocks
 - [FB_CM_ServoStepper_Config](FB_CM_ServoStepper_Config-(POU)-GSBF_Common)
 
 ## Related Data Types

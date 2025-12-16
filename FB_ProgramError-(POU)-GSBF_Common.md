@@ -3,7 +3,7 @@
 	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
 </div>
 
-[Home](Home) · [POUs](all-POUs) · [GSBF_Common](GSBF_Common-library)
+[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
 
 Source: [GSBF_Common/POUs/1_Management_Layer/AlarmManagement/ProgramError/FB_ProgramError.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/1_Management_Layer/AlarmManagement/ProgramError/FB_ProgramError.TcPOU)
 
@@ -49,7 +49,7 @@ classDiagram
     FB_ProgramError ..|> ITF_ProgramError : implements
 ```
 
-## Inputs
+## 📥 Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_bReqReset` | `BOOL` |  | Reset all program errors on rising edge |
@@ -57,7 +57,7 @@ classDiagram
 
 
 
-## Outputs
+## 📤 Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `q_bStaError` | `BOOL` |  | One or more program errors are active |
@@ -67,14 +67,14 @@ classDiagram
 
 
 
-## Properties
+## 📋 Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_bStaError` | `BOOL` |  | If true, the alarm is active. |
 | `p_stLastErrorData` | `ST_ProgramError` |  | Data of the last program error |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## Methods
+## 🔧 Methods
 <details>
 <summary><strong>m_CmdReset</strong></summary>
 

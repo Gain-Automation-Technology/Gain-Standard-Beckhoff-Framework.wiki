@@ -3,7 +3,7 @@
 	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
 </div>
 
-[Home](Home) · [POUs](all-POUs) · [GSBF_Common](GSBF_Common-library)
+[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
 
 Source: [GSBF_Common/POUs/5_Auxiliary/Sequence/FB_SeqControl.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/Sequence/FB_SeqControl.TcPOU)
 
@@ -61,7 +61,7 @@ classDiagram
     FB_SeqControl ..|> ITF_FB_SeqControl : implements
 ```
 
-## Inputs
+## 📥 Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_bReqStart` | `BOOL` |  | Request go to start step at rising edge |
@@ -76,7 +76,7 @@ classDiagram
 
 
 
-## Properties
+## 📋 Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_bStaEntry` | `BOOL` |  | Entry of step is active, First pc scan a sequencer step is called |
@@ -89,7 +89,7 @@ classDiagram
 | `p_tmStepTime` | `TIME` |  | Active step time |
 | `p_sInstancePath` | `T_MaxString` | FB_Base |  |
 
-## Methods
+## 🔧 Methods
 <details>
 <summary><strong>m_getResult</strong> → <a href="ITF_FB_SeqControl-%28ITF%29-GSBF_Common">ITF_FB_SeqControl</a></summary>
 

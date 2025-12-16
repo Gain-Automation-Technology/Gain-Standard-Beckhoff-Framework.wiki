@@ -6,6 +6,6 @@
 # 1_Management_Layer / MachineControlsManagement / _Config (GSBF_Common)
 
 
-### Function Blocks
+## Function Blocks
 - [FB_MachineControlsManager_Config](FB_MachineControlsManager_Config-(POU)-GSBF_Common)
 

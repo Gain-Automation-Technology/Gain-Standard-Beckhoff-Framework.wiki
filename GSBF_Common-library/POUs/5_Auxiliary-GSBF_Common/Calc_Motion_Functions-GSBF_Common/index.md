@@ -6,7 +6,7 @@
 # 5_Auxiliary / Calc Motion Functions (GSBF_Common)
 
 
-### Functions
+## Functions
 - [F_bCalcDistanceAndTimeToChangeSpeed](F_bCalcDistanceAndTimeToChangeSpeed-(POU)-GSBF_Common)
 - [F_fCalcFloorModuloPosition](F_fCalcFloorModuloPosition-(POU)-GSBF_Common)
 - [F_fCalcShortestModuloStopPosition](F_fCalcShortestModuloStopPosition-(POU)-GSBF_Common)

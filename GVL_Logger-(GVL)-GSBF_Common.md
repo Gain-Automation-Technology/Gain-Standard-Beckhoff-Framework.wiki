@@ -9,7 +9,7 @@ Source: [GSBF_Common/GVLs/GVL_Logger.TcGVL](https://github.com/Gain-Automation-T
 
 # GVL_Logger (GVL)
 
-## Variables
+## 🌐 Variables
 
 
 | Name | Type | Init | Description | Used By |

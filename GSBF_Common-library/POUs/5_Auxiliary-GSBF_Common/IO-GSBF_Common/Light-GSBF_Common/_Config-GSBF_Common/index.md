@@ -6,6 +6,6 @@
 # 5_Auxiliary / IO / Light / _Config (GSBF_Common)
 
 
-### Function Blocks
+## Function Blocks
 - [FB_Light_Config](FB_Light_Config-(POU)-GSBF_Common)
 

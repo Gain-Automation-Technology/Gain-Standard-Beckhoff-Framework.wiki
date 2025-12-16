@@ -49,7 +49,7 @@
 
 - [5_Auxiliary / XML (GSBF_Common)](5_Auxiliary-XML-GSBF_Common)
 
-### Functions
+## Functions
 - [F_bInRange](F_bInRange-(POU)-GSBF_Common)
 - [F_bInWindow](F_bInWindow-(POU)-GSBF_Common)
 - [F_sAnyToString](F_sAnyToString-(POU)-GSBF_Common)

@@ -3,13 +3,13 @@
 	<a href="GSBF_HMI-library" style="text-decoration:none;">⬅️ Back to GSBF_HMI Library</a>
 </div>
 
-[Home](Home) · [Data Types](all-Data-Types) · [GSBF_HMI](GSBF_HMI-library)
+[Home](Home) · [Data Types](Data-Types) · [GSBF_HMI](GSBF_HMI-library)
 
 Source: [GSBF_HMI/POUs/5_Auxiliary/HMI/Hmi_Led/DUTs/ST_HmiLedtoHmi.TcDUT](https://github.com/Gain-Automation-Technology/GSBF_HMI/blob/main/GSBF_HMI/POUs/5_Auxiliary/HMI/Hmi_Led/DUTs/ST_HmiLedtoHmi.TcDUT)
 
 # ST_HmiLedtoHmi (STRUCT)
 
-## Structure
+## 🏗️ Structure
 
 ```mermaid
 classDiagram
@@ -29,7 +29,7 @@ classDiagram
     class ST_HmiLedtoHmi:::structClass
 ```
 
-## Members
+## 🔷 Members
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |

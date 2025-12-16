@@ -3,13 +3,13 @@
 	<a href="GSBF_License-library" style="text-decoration:none;">⬅️ Back to GSBF_License Library</a>
 </div>
 
-[Home](Home) · [Data Types](all-Data-Types) · [GSBF_License](GSBF_License-library)
+[Home](Home) · [Data Types](Data-Types) · [GSBF_License](GSBF_License-library)
 
 Source: [GSBF_License/POUs/1_Management_Layer/LicenseManagement/DUTs/E_LicenseNotValidAction.TcDUT](https://github.com/Gain-Automation-Technology/GSBF_License/blob/main/GSBF_License/POUs/1_Management_Layer/LicenseManagement/DUTs/E_LicenseNotValidAction.TcDUT)
 
 # E_LicenseNotValidAction (ENUM)
 
-## Structure
+## 🏗️ Structure
 
 ```mermaid
 classDiagram
@@ -23,7 +23,7 @@ classDiagram
     class E_LicenseNotValidAction:::enumClass
 ```
 
-## Members
+## 🔷 Members
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |

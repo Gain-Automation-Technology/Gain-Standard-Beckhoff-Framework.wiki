@@ -6,7 +6,7 @@
 # 4_Control_Modules / Valve / CM_ValveAnalog / _Config (GSBF_Common)
 
 
-### Function Blocks
+## Function Blocks
 - [FB_CM_ValveAnalog_Config](FB_CM_ValveAnalog_Config-(POU)-GSBF_Common)
 
 ## Related Data Types

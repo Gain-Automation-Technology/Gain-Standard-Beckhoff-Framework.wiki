@@ -15,7 +15,7 @@
 
 - [4_Control_Modules / Valve / CM_Valve / _Statistics (GSBF_Common)](4_Control_Modules-Valve-CM_Valve-_Statistics-GSBF_Common)
 
-### Function Blocks
+## Function Blocks
 - [CM_Valve](CM_Valve-(POU)-GSBF_Common)
 
 ## Related Data Types

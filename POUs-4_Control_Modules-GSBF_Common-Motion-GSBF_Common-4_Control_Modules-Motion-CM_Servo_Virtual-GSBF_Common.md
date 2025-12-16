@@ -6,7 +6,7 @@
 # 4_Control_Modules / Motion / CM_Servo_Virtual (GSBF_Common)
 
 
-### Function Blocks
+## Function Blocks
 - [CM_ServoVirtual](CM_ServoVirtual-(POU)-GSBF_Common)
 
 ## Related Data Types

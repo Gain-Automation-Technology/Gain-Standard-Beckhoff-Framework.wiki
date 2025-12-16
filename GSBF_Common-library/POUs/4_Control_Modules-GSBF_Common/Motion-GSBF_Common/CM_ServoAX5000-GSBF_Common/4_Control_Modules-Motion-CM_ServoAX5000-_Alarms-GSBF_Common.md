@@ -6,6 +6,6 @@
 # 4_Control_Modules / Motion / CM_ServoAX5000 / _Alarms (GSBF_Common)
 
 
-### Function Blocks
+## Function Blocks
 - [FB_CM_ServoAX5000_Alarms](FB_CM_ServoAX5000_Alarms-(POU)-GSBF_Common)
 

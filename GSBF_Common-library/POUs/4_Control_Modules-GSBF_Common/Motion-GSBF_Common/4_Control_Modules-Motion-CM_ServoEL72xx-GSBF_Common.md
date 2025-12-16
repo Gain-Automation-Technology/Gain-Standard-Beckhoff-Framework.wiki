@@ -13,6 +13,6 @@
 
 - [4_Control_Modules / Motion / CM_ServoEL72xx / _Hardware (GSBF_Common)](4_Control_Modules-Motion-CM_ServoEL72xx-_Hardware-GSBF_Common)
 
-### Function Blocks
+## Function Blocks
 - [CM_ServoEL72XX](CM_ServoEL72XX-(POU)-GSBF_Common)
 

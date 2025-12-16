@@ -9,7 +9,7 @@ Source: [GSBF_Common/PARAMs/Param_PackML.TcGVL](https://github.com/Gain-Automati
 
 # Param_PackML (GVL)
 
-## Parameter Structure
+## 🏗️ Parameter Structure
 
 ```mermaid
 classDiagram
@@ -34,7 +34,7 @@ classDiagram
     class Param_PackML:::paramClass
 ```
 
-## Variables
+## 🌐 Variables
 
 
 | Name | Type | Init | Description | Used By |

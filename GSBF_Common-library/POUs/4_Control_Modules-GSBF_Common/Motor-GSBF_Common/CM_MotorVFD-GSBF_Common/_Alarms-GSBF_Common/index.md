@@ -6,6 +6,6 @@
 # 4_Control_Modules / Motor / CM_MotorVFD / _Alarms (GSBF_Common)
 
 
-### Function Blocks
+## Function Blocks
 - [FB_CM_MotorVFD_Alarms](FB_CM_MotorVFD_Alarms-(POU)-GSBF_Common)
 

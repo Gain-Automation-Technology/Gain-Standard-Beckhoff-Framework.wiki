@@ -9,6 +9,6 @@
 ## 📁 Subfolders
 - [5_Auxiliary / IO / AnalogInput / _Config (GSBF_Common)](5_Auxiliary-IO-AnalogInput-_Config-GSBF_Common)
 
-### Function Blocks
+## Function Blocks
 - [FB_AnalogInput](FB_AnalogInput-(POU)-GSBF_Common)
 

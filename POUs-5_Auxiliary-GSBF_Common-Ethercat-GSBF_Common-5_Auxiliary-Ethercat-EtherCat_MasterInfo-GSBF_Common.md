@@ -6,6 +6,6 @@
 # 5_Auxiliary / Ethercat / EtherCat_MasterInfo (GSBF_Common)
 
 
-### Function Blocks
+## Function Blocks
 - [FB_EthercatMasterInfo](FB_EthercatMasterInfo-(POU)-GSBF_Common)
 

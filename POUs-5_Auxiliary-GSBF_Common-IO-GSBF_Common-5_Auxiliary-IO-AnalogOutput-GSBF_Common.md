@@ -9,6 +9,6 @@
 ## 📁 Subfolders
 - [5_Auxiliary / IO / AnalogOutput / _Config (GSBF_Common)](5_Auxiliary-IO-AnalogOutput-_Config-GSBF_Common)
 
-### Function Blocks
+## Function Blocks
 - [FB_AnalogOutput](FB_AnalogOutput-(POU)-GSBF_Common)
 

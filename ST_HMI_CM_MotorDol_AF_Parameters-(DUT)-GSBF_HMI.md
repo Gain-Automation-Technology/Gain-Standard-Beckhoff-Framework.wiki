@@ -3,13 +3,13 @@
 	<a href="GSBF_HMI-library" style="text-decoration:none;">⬅️ Back to GSBF_HMI Library</a>
 </div>
 
-[Home](Home) · [Data Types](all-Data-Types) · [GSBF_HMI](GSBF_HMI-library)
+[Home](Home) · [Data Types](Data-Types) · [GSBF_HMI](GSBF_HMI-library)
 
 Source: [GSBF_HMI/POUs/4_Control_Modules/HMI_CM_MotorDol_AF/DUT/ST_HMI_CM_MotorDol_AF_Parameters.TcDUT](https://github.com/Gain-Automation-Technology/GSBF_HMI/blob/main/GSBF_HMI/POUs/4_Control_Modules/HMI_CM_MotorDol_AF/DUT/ST_HMI_CM_MotorDol_AF_Parameters.TcDUT)
 
 # ST_HMI_CM_MotorDol_AF_Parameters (STRUCT)
 
-## Structure
+## 🏗️ Structure
 
 ```mermaid
 classDiagram
@@ -22,7 +22,7 @@ classDiagram
     class ST_HMI_CM_MotorDol_AF_Parameters:::structClass
 ```
 
-## Members
+## 🔷 Members
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |

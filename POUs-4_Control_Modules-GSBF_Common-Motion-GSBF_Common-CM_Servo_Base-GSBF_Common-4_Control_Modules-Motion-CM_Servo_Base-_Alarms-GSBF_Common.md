@@ -6,6 +6,6 @@
 # 4_Control_Modules / Motion / CM_Servo_Base / _Alarms (GSBF_Common)
 
 
-### Function Blocks
+## Function Blocks
 - [FB_CM_Servo_Base_Alarms](FB_CM_Servo_Base_Alarms-(POU)-GSBF_Common)
 

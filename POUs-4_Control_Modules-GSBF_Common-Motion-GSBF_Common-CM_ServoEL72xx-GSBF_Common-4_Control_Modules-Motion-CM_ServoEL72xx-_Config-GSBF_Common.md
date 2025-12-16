@@ -6,7 +6,7 @@
 # 4_Control_Modules / Motion / CM_ServoEL72xx / _Config (GSBF_Common)
 
 
-### Function Blocks
+## Function Blocks
 - [FB_CM_ServoEL72XX_Config](FB_CM_ServoEL72XX_Config-(POU)-GSBF_Common)
 
 ## Related Data Types

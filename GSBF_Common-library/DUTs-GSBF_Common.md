@@ -6,7 +6,7 @@
 # DUTs (GSBF_Common)
 
 
-### Items
+## Items
 - [E_Alarm_Severity](E_Alarm_Severity-(DUT)-GSBF_Common)
 - [E_CM_Encoder_AxisType](E_CM_Encoder_AxisType-(DUT)-GSBF_Common)
 - [E_CM_Encoder_SeqWriteBias](E_CM_Encoder_SeqWriteBias-(DUT)-GSBF_Common)

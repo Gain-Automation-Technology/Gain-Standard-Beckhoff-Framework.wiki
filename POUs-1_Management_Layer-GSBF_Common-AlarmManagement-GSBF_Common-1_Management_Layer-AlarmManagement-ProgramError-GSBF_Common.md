@@ -6,10 +6,10 @@
 # 1_Management_Layer / AlarmManagement / ProgramError (GSBF_Common)
 
 
-### Function Blocks
+## Function Blocks
 - [FB_ProgramError](FB_ProgramError-(POU)-GSBF_Common)
 
-### Functions
+## Functions
 - [F_ProgramError_Reset](F_ProgramError_Reset-(POU)-GSBF_Common)
 - [F_ProgramError_Set](F_ProgramError_Set-(POU)-GSBF_Common)
 

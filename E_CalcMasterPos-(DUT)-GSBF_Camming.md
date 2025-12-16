@@ -3,13 +3,13 @@
 	<a href="GSBF_Camming-library" style="text-decoration:none;">⬅️ Back to GSBF_Camming Library</a>
 </div>
 
-[Home](Home) · [Data Types](all-Data-Types) · [GSBF_Camming](GSBF_Camming-library)
+[Home](Home) · [Data Types](Data-Types) · [GSBF_Camming](GSBF_Camming-library)
 
 Source: [GSBF_Camming/POUs/5_Auxiliary/NC functions/E_CalcMasterPos.TcDUT](https://github.com/Gain-Automation-Technology/GSBF_Camming/blob/main/GSBF_Camming/POUs/5_Auxiliary/NC%20functions/E_CalcMasterPos.TcDUT)
 
 # E_CalcMasterPos (ENUM)
 
-## Structure
+## 🏗️ Structure
 
 ```mermaid
 classDiagram
@@ -28,7 +28,7 @@ classDiagram
     class E_CalcMasterPos:::enumClass
 ```
 
-## Members
+## 🔷 Members
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |

@@ -6,7 +6,7 @@
 # 5_Auxiliary / Ethercat / EtherCat_DisableSlaveAlarm (GSBF_Common)
 
 
-### Function Blocks
+## Function Blocks
 - [FB_EtherCat_DisableSlaveAlarm](FB_EtherCat_DisableSlaveAlarm-(POU)-GSBF_Common)
 
 ## Related Data Types

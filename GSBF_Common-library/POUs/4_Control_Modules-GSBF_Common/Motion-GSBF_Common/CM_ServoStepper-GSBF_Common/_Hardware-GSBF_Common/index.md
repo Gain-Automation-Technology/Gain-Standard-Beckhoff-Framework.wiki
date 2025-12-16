@@ -6,6 +6,6 @@
 # 4_Control_Modules / Motion / CM_ServoStepper / _Hardware (GSBF_Common)
 
 
-### Function Blocks
+## Function Blocks
 - [FB_CM_ServoStepper_Hardware](FB_CM_ServoStepper_Hardware-(POU)-GSBF_Common)
 

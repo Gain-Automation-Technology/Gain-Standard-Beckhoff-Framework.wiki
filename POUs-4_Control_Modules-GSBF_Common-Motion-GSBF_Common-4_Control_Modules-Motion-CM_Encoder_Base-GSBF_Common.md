@@ -11,7 +11,7 @@
 
 - [4_Control_Modules / Motion / CM_Encoder_Base / _Config (GSBF_Common)](4_Control_Modules-Motion-CM_Encoder_Base-_Config-GSBF_Common)
 
-### Function Blocks
+## Function Blocks
 - [CM_Encoder_Base](CM_Encoder_Base-(POU)-GSBF_Common)
 
 ## Related Data Types

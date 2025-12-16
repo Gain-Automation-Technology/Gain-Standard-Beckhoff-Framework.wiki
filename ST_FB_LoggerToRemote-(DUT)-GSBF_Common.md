@@ -3,13 +3,13 @@
 	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
 </div>
 
-[Home](Home) · [Data Types](all-Data-Types) · [GSBF_Common](GSBF_Common-library)
+[Home](Home) · [Data Types](Data-Types) · [GSBF_Common](GSBF_Common-library)
 
 Source: [GSBF_Common/POUs/5_Auxiliary/Logging/_DUTs/ST_FB_LoggerToRemote.TcDUT](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/Logging/_DUTs/ST_FB_LoggerToRemote.TcDUT)
 
 # ST_FB_LoggerToRemote (STRUCT)
 
-## Structure
+## 🏗️ Structure
 
 ```mermaid
 classDiagram
@@ -28,7 +28,7 @@ classDiagram
     class ST_FB_LoggerToRemote:::structClass
 ```
 
-## Members
+## 🔷 Members
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |

@@ -17,6 +17,6 @@
 
 - [5_Auxiliary (GSBF_Common)](5_Auxiliary-GSBF_Common)
 
-### Function Blocks
+## Function Blocks
 - [FB_ProgramBase](FB_ProgramBase-(POU)-GSBF_Common)
 

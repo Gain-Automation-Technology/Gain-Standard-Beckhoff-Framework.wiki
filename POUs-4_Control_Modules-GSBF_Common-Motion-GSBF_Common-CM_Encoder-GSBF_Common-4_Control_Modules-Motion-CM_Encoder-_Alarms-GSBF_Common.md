@@ -6,6 +6,6 @@
 # 4_Control_Modules / Motion / CM_Encoder / _Alarms (GSBF_Common)
 
 
-### Function Blocks
+## Function Blocks
 - [FB_CM_Encoder_Alarms](FB_CM_Encoder_Alarms-(POU)-GSBF_Common)
 

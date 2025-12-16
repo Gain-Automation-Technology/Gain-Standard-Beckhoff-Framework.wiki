@@ -9,6 +9,6 @@
 ## 📁 Subfolders
 - [5_Auxiliary / Ethercat / EtherCat_NetworkStatus / DUTs (GSBF_Common)](5_Auxiliary-Ethercat-EtherCat_NetworkStatus-DUTs-GSBF_Common)
 
-### Function Blocks
+## Function Blocks
 - [FB_EtherCat_NetworkStatus](FB_EtherCat_NetworkStatus-(POU)-GSBF_Common)
 

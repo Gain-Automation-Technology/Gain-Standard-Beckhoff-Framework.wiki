@@ -11,6 +11,6 @@
 
 - [4_Control_Modules / Motion / CM_Servo_Base / _Config (GSBF_Common)](4_Control_Modules-Motion-CM_Servo_Base-_Config-GSBF_Common)
 
-### Function Blocks
+## Function Blocks
 - [CM_Servo_Base](CM_Servo_Base-(POU)-GSBF_Common)
 

@@ -11,7 +11,7 @@
 
 - [4_Control_Modules / Base / _Statistics (GSBF_Common)](4_Control_Modules-Base-_Statistics-GSBF_Common)
 
-### Function Blocks
+## Function Blocks
 - [FB_CM_Base](FB_CM_Base-(POU)-GSBF_Common)
 
 ## Related Data Types

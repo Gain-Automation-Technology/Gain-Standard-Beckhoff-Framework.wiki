@@ -11,7 +11,7 @@
 
 - [5_Auxiliary / Base / _Statistics (GSBF_Common)](5_Auxiliary-Base-_Statistics-GSBF_Common)
 
-### Function Blocks
+## Function Blocks
 - [FB_Base](FB_Base-(POU)-GSBF_Common)
 - [FB_BaseExt](FB_BaseExt-(POU)-GSBF_Common)
 

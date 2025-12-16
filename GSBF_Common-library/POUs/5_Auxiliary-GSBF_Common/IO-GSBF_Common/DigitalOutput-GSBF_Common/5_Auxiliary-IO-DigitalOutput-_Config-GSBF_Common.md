@@ -6,6 +6,6 @@
 # 5_Auxiliary / IO / DigitalOutput / _Config (GSBF_Common)
 
 
-### Function Blocks
+## Function Blocks
 - [FB_DigitalOutput_Config](FB_DigitalOutput_Config-(POU)-GSBF_Common)
 

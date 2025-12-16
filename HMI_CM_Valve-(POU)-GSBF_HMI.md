@@ -3,7 +3,7 @@
 	<a href="GSBF_HMI-library" style="text-decoration:none;">⬅️ Back to GSBF_HMI Library</a>
 </div>
 
-[Home](Home) · [POUs](all-POUs) · [GSBF_HMI](GSBF_HMI-library)
+[Home](Home) · [POUs](POUs) · [GSBF_HMI](GSBF_HMI-library)
 
 Source: [GSBF_HMI/POUs/4_Control_Modules/HMI_CM_Valve/HMI_CM_Valve.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_HMI/blob/main/GSBF_HMI/POUs/4_Control_Modules/HMI_CM_Valve/HMI_CM_Valve.TcPOU)
 
@@ -43,7 +43,7 @@ classDiagram
 
 
 
-## Methods
+## 🔧 Methods
 <details>
 <summary><strong>m_HmiControl</strong></summary>
 

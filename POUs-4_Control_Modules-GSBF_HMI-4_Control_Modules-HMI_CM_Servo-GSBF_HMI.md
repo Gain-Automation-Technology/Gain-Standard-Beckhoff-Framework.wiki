@@ -6,6 +6,6 @@
 # 4_Control_Modules / HMI_CM_Servo (GSBF_HMI)
 
 
-### Function Blocks
+## Function Blocks
 - [HMI_CM_ServoAX8000](HMI_CM_ServoAX8000-(POU)-GSBF_HMI)
 

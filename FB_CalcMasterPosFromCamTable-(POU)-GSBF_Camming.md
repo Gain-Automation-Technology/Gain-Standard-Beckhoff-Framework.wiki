@@ -3,7 +3,7 @@
 	<a href="GSBF_Camming-library" style="text-decoration:none;">⬅️ Back to GSBF_Camming Library</a>
 </div>
 
-[Home](Home) · [POUs](all-POUs) · [GSBF_Camming](GSBF_Camming-library)
+[Home](Home) · [POUs](POUs) · [GSBF_Camming](GSBF_Camming-library)
 
 Source: [GSBF_Camming/POUs/5_Auxiliary/NC%20functions/FB_CalcMasterPosFromCamTable.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Camming/blob/main/GSBF_Camming/POUs/5_Auxiliary/NC%20functions/FB_CalcMasterPosFromCamTable.TcPOU)
 
@@ -38,7 +38,7 @@ classDiagram
     }
 ```
 
-## Inputs
+## 📥 Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_bStart` | `BOOL` |  |  |
@@ -51,7 +51,7 @@ classDiagram
 
 
 
-## Outputs
+## 📤 Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `q_bDone` | `BOOL` |  |  |

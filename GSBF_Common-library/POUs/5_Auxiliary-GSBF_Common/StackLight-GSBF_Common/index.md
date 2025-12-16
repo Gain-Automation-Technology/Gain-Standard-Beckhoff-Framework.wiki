@@ -9,6 +9,6 @@
 ## 📁 Subfolders
 - [5_Auxiliary / StackLight / _Config (GSBF_Common)](5_Auxiliary-StackLight-_Config-GSBF_Common)
 
-### Function Blocks
+## Function Blocks
 - [FB_StackLights](FB_StackLights-(POU)-GSBF_Common)
 

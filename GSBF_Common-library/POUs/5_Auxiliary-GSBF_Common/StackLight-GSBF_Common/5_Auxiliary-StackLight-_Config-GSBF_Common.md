@@ -6,6 +6,6 @@
 # 5_Auxiliary / StackLight / _Config (GSBF_Common)
 
 
-### Function Blocks
+## Function Blocks
 - [FB_StackLight_Config](FB_StackLight_Config-(POU)-GSBF_Common)
 

@@ -9,7 +9,7 @@ Source: [GSBF_Common/PARAMs/Param_SequenceControl.TcGVL](https://github.com/Gain
 
 # Param_SequenceControl (GVL)
 
-## Parameter Structure
+## 🏗️ Parameter Structure
 
 ```mermaid
 classDiagram
@@ -27,7 +27,7 @@ classDiagram
     class Param_SequenceControl:::paramClass
 ```
 
-## Variables
+## 🌐 Variables
 
 
 | Name | Type | Init | Description | Used By |

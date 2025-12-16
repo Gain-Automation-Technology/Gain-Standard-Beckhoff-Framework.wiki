@@ -6,7 +6,7 @@
 # 5_Auxiliary / Ethercat / EtherCat_Diagnostics (GSBF_Common)
 
 
-### Function Blocks
+## Function Blocks
 - [FB_EtherCat_Diag](FB_EtherCat_Diag-(POU)-GSBF_Common)
 
 ## Related Data Types

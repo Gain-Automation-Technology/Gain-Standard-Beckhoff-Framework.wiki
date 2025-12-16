@@ -3,7 +3,7 @@
 	<a href="GSBF_HMI-library" style="text-decoration:none;">⬅️ Back to GSBF_HMI Library</a>
 </div>
 
-[Home](Home) · [POUs](all-POUs) · [GSBF_HMI](GSBF_HMI-library)
+[Home](Home) · [POUs](POUs) · [GSBF_HMI](GSBF_HMI-library)
 
 Source: [GSBF_HMI/POUs/5_Auxiliary/HMI/Hmi_Led/FB_HmiLed.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_HMI/blob/main/GSBF_HMI/POUs/5_Auxiliary/HMI/Hmi_Led/FB_HmiLed.TcPOU)
 
@@ -38,7 +38,7 @@ classDiagram
     FB_HmiLed --|> FB_Base : extends
 ```
 
-## Inputs
+## 📥 Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_bEnable` | `BOOL` |  | enable the state of the LED	(grayed-out) |
@@ -54,7 +54,7 @@ classDiagram
 
 
 
-## Methods
+## 🔧 Methods
 <details>
 <summary><strong>m_Main</strong></summary>
 

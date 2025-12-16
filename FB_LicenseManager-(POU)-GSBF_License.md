@@ -3,7 +3,7 @@
 	<a href="GSBF_License-library" style="text-decoration:none;">⬅️ Back to GSBF_License Library</a>
 </div>
 
-[Home](Home) · [POUs](all-POUs) · [GSBF_License](GSBF_License-library)
+[Home](Home) · [POUs](POUs) · [GSBF_License](GSBF_License-library)
 
 Source: [GSBF_License/POUs/1_Management_Layer/LicenseManagement/FB_LicenseManager.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_License/blob/main/GSBF_License/POUs/1_Management_Layer/LicenseManagement/FB_LicenseManager.TcPOU)
 
@@ -37,7 +37,7 @@ classDiagram
 
 
 
-## Outputs
+## 📤 Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `q_bReqomacPackml_Stop` | `BOOL` |  | Request to omac packml to go to the stop state |
@@ -46,13 +46,13 @@ classDiagram
 
 
 
-## Properties
+## 📋 Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_bValid` | `BOOL` |  |  |
 | `p_tmRemainingShutDownTime` | `TIME` |  |  |
 
-## Methods
+## 🔧 Methods
 <details>
 <summary><strong>FB_init</strong> → BOOL</summary>
 

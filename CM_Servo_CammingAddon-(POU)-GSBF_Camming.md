@@ -3,7 +3,7 @@
 	<a href="GSBF_Camming-library" style="text-decoration:none;">⬅️ Back to GSBF_Camming Library</a>
 </div>
 
-[Home](Home) · [POUs](all-POUs) · [GSBF_Camming](GSBF_Camming-library)
+[Home](Home) · [POUs](POUs) · [GSBF_Camming](GSBF_Camming-library)
 
 Source: [GSBF_Camming/POUs/4_Control_Modules/CM_Servo_Camming/CM_Servo_CammingAddon.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Camming/blob/main/GSBF_Camming/POUs/4_Control_Modules/CM_Servo_Camming/CM_Servo_CammingAddon.TcPOU)
 
@@ -51,7 +51,7 @@ classDiagram
 
 
 
-## Outputs
+## 📤 Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `q_bCamInSync` | `BOOL` |  | CAM IN in sync > axis is coupled and cam is queued |
@@ -60,12 +60,12 @@ classDiagram
 
 
 
-## Properties
+## 📋 Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_itfAxis` | `ITF_CM_Encoder_Base` |  |  |
 
-## Methods
+## 🔧 Methods
 <details>
 <summary><strong>FB_init</strong> → BOOL</summary>
 

@@ -6,10 +6,9 @@
 
 ---
 
-## 📁 Subfolders
+## 🔷 Data Types (DUTs)
 
-- [1_Management_Layer / LicenseManagement](1_Management_Layer-LicenseManagement-GSBF_License)
-
-## 📄 Program Organization Units (POUs)
-
-- [📄 FB_LicenseManager](FB_LicenseManager-(POU)-GSBF_License)
+- [🔷 E_FB_License_ShutDown](E_FB_License_ShutDown-(DUT)-GSBF_License)
+- [🔷 E_LicenseNotValidAction](E_LicenseNotValidAction-(DUT)-GSBF_License)
+- [🔷 ST_FingerPrint](ST_FingerPrint-(DUT)-GSBF_License)
+- [🔷 ST_OemLicense](ST_OemLicense-(DUT)-GSBF_License)

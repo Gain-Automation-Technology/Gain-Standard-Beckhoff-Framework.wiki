@@ -6,6 +6,6 @@
 # 4_Control_Modules / Motion / CM_ServoAX5000 / _Hardware (GSBF_Common)
 
 
-### Function Blocks
+## Function Blocks
 - [FB_CM_ServoAX5000_Hardware](FB_CM_ServoAX5000_Hardware-(POU)-GSBF_Common)
 

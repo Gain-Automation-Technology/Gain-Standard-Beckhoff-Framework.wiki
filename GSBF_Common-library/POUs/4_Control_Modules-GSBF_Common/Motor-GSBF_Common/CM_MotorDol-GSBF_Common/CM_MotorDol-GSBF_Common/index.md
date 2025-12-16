@@ -13,6 +13,6 @@
 
 - [4_Control_Modules / Motor / CM_MotorDol / CM_MotorDol / _Hardware (GSBF_Common)](4_Control_Modules-Motor-CM_MotorDol-CM_MotorDol-_Hardware-GSBF_Common)
 
-### Function Blocks
+## Function Blocks
 - [CM_MotorDol](CM_MotorDol-(POU)-GSBF_Common)
 

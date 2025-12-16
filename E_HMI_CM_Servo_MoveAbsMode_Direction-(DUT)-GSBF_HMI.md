@@ -3,13 +3,13 @@
 	<a href="GSBF_HMI-library" style="text-decoration:none;">⬅️ Back to GSBF_HMI Library</a>
 </div>
 
-[Home](Home) · [Data Types](all-Data-Types) · [GSBF_HMI](GSBF_HMI-library)
+[Home](Home) · [Data Types](Data-Types) · [GSBF_HMI](GSBF_HMI-library)
 
 Source: [GSBF_HMI/POUs/4_Control_Modules/HMI_CM_Servo/DUT/E_HMI_CM_Servo_MoveAbsMode_Direction.TcDUT](https://github.com/Gain-Automation-Technology/GSBF_HMI/blob/main/GSBF_HMI/POUs/4_Control_Modules/HMI_CM_Servo/DUT/E_HMI_CM_Servo_MoveAbsMode_Direction.TcDUT)
 
 # E_HMI_CM_Servo_MoveAbsMode_Direction (ENUM)
 
-## Structure
+## 🏗️ Structure
 
 ```mermaid
 classDiagram
@@ -24,7 +24,7 @@ classDiagram
     class E_HMI_CM_Servo_MoveAbsMode_Direction:::enumClass
 ```
 
-## Members
+## 🔷 Members
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
