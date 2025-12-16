@@ -8,6 +8,30 @@ The Gain Standard Beckhoff Framework (GSBF) is a modular collection of TwinCAT l
 
 ---
 
+# Contents
+
+- [How to Contribute](#how-to-contribute)
+  - [Introduction](#introduction)
+- [Contents](#contents)
+  - [Ways to Contribute](#ways-to-contribute)
+    - [1. Report Bugs](#1-report-bugs)
+    - [2. Request Features](#2-request-features)
+    - [3. Submit Code (Pull Requests)](#3-submit-code-pull-requests)
+      - [3.1 Request Direct Access (optional)](#31-request-direct-access-optional)
+      - [3.2 Submit Code Contributions](#32-submit-code-contributions)
+      - [3.3 Improve Documentation](#33-improve-documentation)
+  - [Coding Standards](#coding-standards)
+    - [Naming Conventions](#naming-conventions)
+    - [Documentation Requirements](#documentation-requirements)
+    - [Code Quality](#code-quality)
+  - [Testing](#testing)
+  - [License and Copyright](#license-and-copyright)
+  - [Getting Help](#getting-help)
+  - [Code of Conduct](#code-of-conduct)
+  - [Recognition](#recognition)
+
+---
+
 ## Ways to Contribute
 
 ### 1. Report Bugs
