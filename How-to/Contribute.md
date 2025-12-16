@@ -19,7 +19,6 @@ If you encounter a bug or unexpected behavior:
   - Steps to reproduce the problem
   - Expected vs actual behavior
   - TwinCAT version and library version
-  - Code snippets or screenshots if applicable
 
 ### 2. Request Features
 Have an idea for a new feature or enhancement?
@@ -30,11 +29,18 @@ Have an idea for a new feature or enhancement?
   - Use case and benefits
   - Any relevant examples or mockups
 
-### 3. Submit Code Contributions
+### 3. Submit Code (Pull Requests)
+Most contributors should fork the repo and open pull requests. If you need direct write access (e.g., as a partner or employee), request it via the [Gain website](https://www.gain.nl/).
+
+#### 3.1 Request Direct Access (optional)
+- Use the Gain website contact form to request contributor access to the main repositories.
+- Mention your organization, project, and the scope of the changes you plan to contribute.
+
+#### 3.2 Submit Code Contributions
 We accept pull requests for bug fixes, new features, and improvements.
 
 **Before submitting:**
-- Discuss significant changes in GitHub Discussions or Issues first
+- Discuss significant changes in GitHub Discussions or Issues first, and link the issue in the PR
 - Follow the coding standards and naming conventions (see below)
 - Test your changes thoroughly
 - Update documentation as needed
@@ -45,9 +51,9 @@ We accept pull requests for bug fixes, new features, and improvements.
 3. Make your changes following the coding standards
 4. Commit with clear, descriptive messages: `feat: Add new servo control feature`
 5. Push to your fork: `git push origin feature/your-feature-name`
-6. Open a Pull Request with a detailed description
+6. Open a Pull Request with a clear scope, linked issue/discussion, and test results
 
-### 4. Improve Documentation
+#### 3.3 Improve Documentation
 Documentation contributions are highly valued:
 
 - Fix typos or unclear explanations
@@ -62,134 +68,8 @@ Documentation contributions are highly valued:
 ### Naming Conventions
 
 The framework follows strict naming conventions for consistency based on the **Gain PLC Software Standard v2.4**.
+**Gain PLC Software Standard v2.4** is found on the [Gain PLC Standard](Gain-PLC-Standard) Page.
 
-#### Object Naming (POU's)
-
-All programmable objects must use **PascalCasing** with a type prefix:
-
-| Prefix | Object Type | Example |
-|--------|-------------|---------|
-| `PRG_` | Program | `PRG_Main` |
-| `FB_` | Function Block | `FB_TcpIp`, `FB_System` |
-| `F_` | Function | `F_fLimit`, `F_sParseMessage` |
-| `CM_` | Control Module | `CM_Servo`, `CM_Motor_Base` |
-| `EM_` | Equipment Module | `EM_Conveyor`, `EM_Station` |
-| `UN_` | Unit | `UN_ProductionLine` |
-| `ST_` | Structure/UDT | `ST_Config`, `ST_IPv4Addr` |
-| `E_` | Enumeration | `E_CM_Mode`, `E_Alarm_Severity` |
-| `ITF_` | Interface | `ITF_CM_Motor`, `ITF_Alarm` |
-| `GVL_` | Global Variable List | `GVL_Constants` |
-| `DB_` | Data Block | `DB_Constants` |
-
-#### Object Extensions
-
-| Prefix | Description | Access |
-|--------|-------------|--------|
-| `m_` | Method | Public (external/internal) |
-| `_m_` | Method | Private/Protected (internal only) |
-| `p_` | Property | Public (external/internal) |
-| `_p_` | Property | Private/Protected (internal only) |
-| `a_` | Action | Public (external/internal) |
-| `_a_` | Action | Private (internal only) |
-
-#### Variable Naming
-
-Variables must include both **scope** and **type** prefixes:
-
-**Scope Prefixes:**
-
-| Prefix | Scope | Description |
-|--------|-------|-------------|
-| `I_` | Hardware input | Physical input parameter |
-| `Q_` | Hardware output | Physical output parameter |
-| `i_` | Input parameter | Function/FB/Program input |
-| `q_` | Output parameter | Function/FB/Program output |
-| `iq_` | InOut parameter | Function/FB/Program in-out |
-| `g_` | Global variable | Global scope |
-| `s_` | Local variable | Static (with memory) |
-| `t_` | Temporary variable | Local (no memory) |
-| `c_` | Constant | Local or global constant |
-
-**Type Prefixes:**
-
-| Prefix | Data Type | Examples |
-|--------|-----------|----------|
-| `b` | Boolean/Bit | `i_bEnable`, `s_bRunning` |
-| `n` | Integer types | `i_nSpeed`, `s_nCounter` |
-| `f` | Real/LReal | `i_fVelocity`, `s_fPosition` |
-| `s` | String | `i_sMessage`, `s_sFileName` |
-| `tm` | Time | `i_tmTimeout`, `c_tmCycleTime` |
-| `dt` | Date/DateTime | `s_dtStartTime` |
-| `p` | Pointer | `i_pstConfig` |
-| `a` | Array | `s_anValues`, `g_acmMotors` |
-| `r` | Reference | `i_rfbController` |
-| `x` | Any type | `i_xValue` |
-
-**Instance Prefixes:**
-
-| Prefix | Instance Type | Example |
-|--------|---------------|---------|
-| `fb` | Function Block instance | `s_fbTimer` |
-| `cm` | Control Module instance | `s_cmMotorM101` |
-| `em` | Equipment Module instance | `s_emConveyor` |
-| `un` | Unit instance | `s_unStation1` |
-| `st` | Structure instance | `s_stConfig` |
-| `e` | Enumeration instance | `s_eUnitStatus` |
-| `itf` | Interface reference | `i_itfAlarm` |
-
-**Standard Component Prefixes:**
-
-| Prefix | Component | Example |
-|--------|-----------|---------|
-| `rs` | Reset-Set | `s_rsEnable` |
-| `sr` | Set-Reset | `s_srLatch` |
-| `ton` | On-Delay Timer | `s_tonReady` |
-| `tof` | Off-Delay Timer | `s_tofDelay` |
-| `osr` | Rising Edge Trigger | `s_osrResetButton` |
-| `osf` | Falling Edge Trigger | `s_osfStopButton` |
-| `cu` | Counter Up | `s_cuCycles` |
-| `cd` | Counter Down | `s_cdRetries` |
-| `cud` | Counter Up-Down | `s_cudPosition` |
-
-**Standard Abbreviations:**
-
-| Abbreviation | Meaning |
-|--------------|---------|
-| `Act` | Actual |
-| `Alm` | Alarm |
-| `Alw` | Allow |
-| `Cfg` | Configuration |
-| `Cmd` | Command |
-| `Err` | Error |
-| `Ilck` | Interlock |
-| `Req` | Request |
-| `Set` | Setting |
-| `Sta` | Status |
-| `Wrn` | Warning |
-
-**Complete Variable Examples:**
-- `i_bReqStart` - Input, Boolean, Request to Start
-- `q_bAlwStart` - Output, Boolean, Allowed to Start
-- `s_tonStandstill` - Static, Timer On-Delay, Standstill
-- `s_cmMotorM101` - Static, Control Module instance, Motor M101
-- `g_acmConveyors` - Global, Array of Control Modules, Conveyors
-- `i_nCfgMaxRetries` - Input, Integer, Configuration Max Retries
-- `s_fActPosition` - Static, Real, Actual Position
-
-### ISA-88 Hierarchy
-
-The framework follows the ISA-88 hierarchical equipment model:
-
-```
-POUs/
-├── 1_Management_Layer/       # High-level orchestration
-├── 2_Units/                  # Production units (PackML)
-├── 3_Equipment_Modules/      # Equipment modules
-├── 4_Control_Modules/        # Low-level control
-└── 5_Auxiliary/              # Helper functions
-```
-
-Place new POUs in the appropriate folder based on their role.
 
 ### Documentation Requirements
 
