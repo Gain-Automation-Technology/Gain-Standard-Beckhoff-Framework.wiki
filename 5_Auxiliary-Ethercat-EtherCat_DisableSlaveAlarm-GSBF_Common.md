@@ -6,6 +6,10 @@
 
 ---
 
-## 🔷 Data Types (DUTs)
+## 📁 Subfolders
 
-- [🔷 E_ECAT_StateChange](E_ECAT_StateChange-(DUT)-GSBF_Common)
+- [5_Auxiliary / Ethercat / EtherCat_DisableSlaveAlarm](5_Auxiliary-Ethercat-EtherCat_DisableSlaveAlarm-GSBF_Common)
+
+## 📄 Program Organization Units (POUs)
+
+- [📄 FB_EtherCat_DisableSlaveAlarm](FB_EtherCat_DisableSlaveAlarm-(POU)-GSBF_Common)

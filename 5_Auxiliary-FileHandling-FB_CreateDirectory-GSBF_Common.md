@@ -6,6 +6,10 @@
 
 ---
 
-## 🔷 Data Types (DUTs)
+## 📁 Subfolders
 
-- [🔷 E_CreateDirectorySeq](E_CreateDirectorySeq-(DUT)-GSBF_Common)
+- [5_Auxiliary / FileHandling / FB_CreateDirectory](5_Auxiliary-FileHandling-FB_CreateDirectory-GSBF_Common)
+
+## 📄 Program Organization Units (POUs)
+
+- [📄 FB_CreateDirectory](FB_CreateDirectory-(POU)-GSBF_Common)
