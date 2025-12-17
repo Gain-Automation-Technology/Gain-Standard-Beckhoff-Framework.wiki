@@ -50,7 +50,7 @@ _No libraries depend on this library._
 ## Structure
 
 <div>
-<p><em>Source:</em> <code>D:/a/GSBF_Automation/GSBF_Automation/GSBF_HMI/GSBF_HMI</code></p>
+<p><em>Source:</em> <code>/home/runner/work/GSBF_Automation/GSBF_Automation/GSBF_HMI/GSBF_HMI</code></p>
 <ul>
 <li><details><summary>Root files (1)</summary>
 <ul>

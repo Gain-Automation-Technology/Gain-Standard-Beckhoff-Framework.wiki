@@ -5,7 +5,7 @@
 
 [Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
 
-Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Servo_Virtual/CM_ServoVirtual.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/4_Control_Modules/Motion/CM_Servo_Virtual/CM_ServoVirtual.TcPOU)
+Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_ServoVirtual/CM_ServoVirtual.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/4_Control_Modules/Motion/CM_ServoVirtual/CM_ServoVirtual.TcPOU)
 
 
 # CM_ServoVirtual (FUNCTION_BLOCK)

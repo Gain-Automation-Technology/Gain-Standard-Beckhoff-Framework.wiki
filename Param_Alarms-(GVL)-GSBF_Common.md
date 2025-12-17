@@ -49,7 +49,7 @@ classDiagram
 | `c_nMaxChildCollectorsPerCollector` |`UINT`| `50` | Maximum number of child alarm collectors allowed to connect to a parent alarm collector |FB_AlarmCollector|
 | `c_nMaxNrOfListEntries` |`UINT`| `100` | Alarm list manager: Max number of active alarms for the list(array) length |FB_AlarmCollector|
 | `c_nMaxNumberHandlerExtentions` |`UINT`| `5` | Maximum number of extentions that can be added to an alarmhandler |FB_AlarmHandler|
-| `c_nMaxMessageLength` |`UINT`| `30` | Maximum length of a message text at a alarm handler |FB_AlarmHandler, FB_EtherCat_Master|
+| `c_nMaxMessageLength` |`UINT`| `30` | Maximum length of a message text at a alarm handler |FB_EtherCat_Master, FB_AlarmHandler|
 | `c_nVerboseStart` |`UINT`| `10` | Start number verbrose alarms |FB_AlarmHandler, E_Alarm_Severity|
 | `c_nVerboseEnd` |`UINT`| `19` | End number verbrose alarms |FB_AlarmHandler|
 | `c_nInfoStart` |`UINT`| `20` | Start number Info alarms |FB_AlarmHandler, E_Alarm_Severity|

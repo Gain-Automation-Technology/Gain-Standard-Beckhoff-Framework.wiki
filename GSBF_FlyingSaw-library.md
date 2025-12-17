@@ -38,7 +38,7 @@ _No libraries depend on this library._
 ## Structure
 
 <div>
-<p><em>Source:</em> <code>D:/a/GSBF_Automation/GSBF_Automation/GSBF_FlyingSaw/GSBF_FlyingSaw</code></p>
+<p><em>Source:</em> <code>/home/runner/work/GSBF_Automation/GSBF_Automation/GSBF_FlyingSaw/GSBF_FlyingSaw</code></p>
 <ul>
 <li><details><summary>POUs</summary>
 <ul>
