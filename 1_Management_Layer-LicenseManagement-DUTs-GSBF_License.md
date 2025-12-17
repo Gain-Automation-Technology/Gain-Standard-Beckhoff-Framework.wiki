@@ -1,4 +1,5 @@
 <div style="margin-bottom: 12px;">
+	<a href="1_Management_Layer-LicenseManagement-GSBF_License" style="text-decoration:none;">⬅️ Back to 1_Management_Layer / LicenseManagement</a>
 	<a href="GSBF_License-library" style="text-decoration:none;">⬅️ Back to GSBF_License Library</a>
 </div>
 

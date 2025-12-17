@@ -1,4 +1,5 @@
 <div style="margin-bottom: 12px;">
+	<a href="1_Management_Layer-AlarmManagement-AlarmHandler-GSBF_Common" style="text-decoration:none;">⬅️ Back to 1_Management_Layer / AlarmManagement / AlarmHandler</a>
 	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
 </div>
 

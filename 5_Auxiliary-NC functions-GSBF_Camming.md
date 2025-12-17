@@ -1,4 +1,5 @@
 <div style="margin-bottom: 12px;">
+	<a href="5_Auxiliary-GSBF_Camming" style="text-decoration:none;">⬅️ Back to 5_Auxiliary</a>
 	<a href="GSBF_Camming-library" style="text-decoration:none;">⬅️ Back to GSBF_Camming Library</a>
 </div>
 

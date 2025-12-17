@@ -1,4 +1,5 @@
 <div style="margin-bottom: 12px;">
+	<a href="4_Control_Modules-GSBF_HMI" style="text-decoration:none;">⬅️ Back to 4_Control_Modules</a>
 	<a href="GSBF_HMI-library" style="text-decoration:none;">⬅️ Back to GSBF_HMI Library</a>
 </div>
 

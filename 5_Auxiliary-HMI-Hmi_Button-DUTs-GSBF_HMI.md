@@ -1,4 +1,5 @@
 <div style="margin-bottom: 12px;">
+	<a href="5_Auxiliary-HMI-Hmi_Button-GSBF_HMI" style="text-decoration:none;">⬅️ Back to 5_Auxiliary / HMI / Hmi_Button</a>
 	<a href="GSBF_HMI-library" style="text-decoration:none;">⬅️ Back to GSBF_HMI Library</a>
 </div>
 
