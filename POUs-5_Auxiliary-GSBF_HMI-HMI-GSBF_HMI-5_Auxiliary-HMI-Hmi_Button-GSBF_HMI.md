@@ -9,3 +9,6 @@
 ## Function Blocks
 - [FB_HmiButton](FB_HmiButton-(POU)-GSBF_HMI)
 
+## Related Data Types
+
+- [E_HmiButtonType](E_HmiButtonType-(DUT)-GSBF_HMI)

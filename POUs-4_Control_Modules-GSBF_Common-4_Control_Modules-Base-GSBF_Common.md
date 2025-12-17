@@ -14,3 +14,6 @@
 ## Function Blocks
 - [FB_CM_Base](FB_CM_Base-(POU)-GSBF_Common)
 
+## Related Data Types
+
+- [E_Alarm_Severity](E_Alarm_Severity-(DUT)-GSBF_Common)

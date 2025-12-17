@@ -12,3 +12,10 @@
 ## Function Blocks
 - [FB_MachineControlsManager](FB_MachineControlsManager-(POU)-GSBF_Common)
 
+## Related Data Types
+
+- [E_MachineControlsManager_Type](E_MachineControlsManager_Type-(DUT)-GSBF_Common)
+- [E_PackML_Mode](E_PackML_Mode-(DUT)-GSBF_Common)
+- [E_PackML_State](E_PackML_State-(DUT)-GSBF_Common)
+- [ST_PackML_Command](ST_PackML_Command-(DUT)-GSBF_Common)
+- [ST_PackML_Status](ST_PackML_Status-(DUT)-GSBF_Common)

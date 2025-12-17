@@ -9,3 +9,7 @@
 ## Function Blocks
 - [CM_MotorDol_AF](CM_MotorDol_AF-(POU)-GSBF_Common)
 
+## Related Data Types
+
+- [E_Alarm_Severity](E_Alarm_Severity-(DUT)-GSBF_Common)
+- [ST_CM_MotorDol_AF_Config](ST_CM_MotorDol_AF_Config-(DUT)-GSBF_Common)
