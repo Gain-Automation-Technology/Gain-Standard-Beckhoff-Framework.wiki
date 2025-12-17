@@ -1,6 +1,6 @@
 <div style="margin-bottom: 12px;">
-	<a href="5_Auxiliary-Ethercat-EtherCat_Diagnostics-GSBF_Common" style="text-decoration:none;">⬅️ Back to 5_Auxiliary / Ethercat / EtherCat_Diagnostics</a>
-	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+<div><a href="5_Auxiliary-Ethercat-EtherCat_Diagnostics-GSBF_Common" style="text-decoration:none;">⬅️ Back to 5_Auxiliary / Ethercat / EtherCat_Diagnostics</a></div>
+<div><a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a></div>
 </div>
 
 # 5_Auxiliary / Ethercat / EtherCat_Diagnostics / DUTs (GSBF_Common)

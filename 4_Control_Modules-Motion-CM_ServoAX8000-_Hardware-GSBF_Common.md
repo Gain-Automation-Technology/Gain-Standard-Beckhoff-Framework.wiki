@@ -1,6 +1,6 @@
 <div style="margin-bottom: 12px;">
-	<a href="4_Control_Modules-Motion-CM_ServoAX8000-GSBF_Common" style="text-decoration:none;">⬅️ Back to 4_Control_Modules / Motion / CM_ServoAX8000</a>
-	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+<div><a href="4_Control_Modules-Motion-CM_ServoAX8000-GSBF_Common" style="text-decoration:none;">⬅️ Back to 4_Control_Modules / Motion / CM_ServoAX8000</a></div>
+<div><a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a></div>
 </div>
 
 # 4_Control_Modules / Motion / CM_ServoAX8000 / _Hardware (GSBF_Common)
