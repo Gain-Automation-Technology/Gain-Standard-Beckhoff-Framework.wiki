@@ -12,6 +12,3 @@
 ## Function Blocks
 - [FB_AlarmHandler](FB_AlarmHandler-(POU)-GSBF_Common)
 
-## Related Data Types
-
-- [E_Alarm_Severity](E_Alarm_Severity-(DUT)-GSBF_Common)

@@ -9,6 +9,3 @@
 ## Function Blocks
 - [FB_EtherCat_DisableSlaveAlarm](FB_EtherCat_DisableSlaveAlarm-(POU)-GSBF_Common)
 
-## Related Data Types
-
-- [ST_ECAT_ExcludeSlaveAlarm](ST_ECAT_ExcludeSlaveAlarm-(DUT)-GSBF_Common)

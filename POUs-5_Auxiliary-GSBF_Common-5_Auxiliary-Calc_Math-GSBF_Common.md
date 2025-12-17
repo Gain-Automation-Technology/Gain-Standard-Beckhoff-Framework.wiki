@@ -12,6 +12,3 @@
 - [F_CalcLinearFunctionFrom2Points](F_CalcLinearFunctionFrom2Points-(POU)-GSBF_Common)
 - [F_CalcQuadraticEquation](F_CalcQuadraticEquation-(POU)-GSBF_Common)
 
-## Related Data Types
-
-- [ST_ComplexValue](ST_ComplexValue-(DUT)-GSBF_Common)

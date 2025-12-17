@@ -1,0 +1,35 @@
+
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
+
+# ITF_StackLights (INTERFACE)
+
+[Home](Home) · [Interfaces](Interfaces) · [GSBF_Common](GSBF_Common-library)
+
+Source: [GSBF_Common/POUs/5_Auxiliary/StackLight/_DUTs/ITF_StackLights.TcIO](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/StackLight/_DUTs/ITF_StackLights.TcIO)
+
+## Contents
+
+- [Class Diagram](#class-diagram)
+- [Properties](#properties)
+
+## Class Diagram
+
+```mermaid
+classDiagram
+    class ITF_StackLights {
+        <<interface>>
+        +p_itfConfig : ITF_StackLight_Config
+    }
+
+    %% Styling
+    classDef interfaceClass fill:#e1bee7,stroke:#8e24aa,stroke-width:2px,stroke-dasharray: 5 5
+    class ITF_StackLights:::interfaceClass
+```
+
+## Properties
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_itfConfig` | [ITF_StackLight_Config](GSBF_Common/POUs/5_Auxiliary/StackLight/_Config/ITF_StackLight_Config) | Gets the interface to the configuration |

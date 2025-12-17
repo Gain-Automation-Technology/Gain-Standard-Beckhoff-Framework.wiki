@@ -9,6 +9,3 @@
 ## Function Blocks
 - [FB_PackML_StatusManager](FB_PackML_StatusManager-(POU)-GSBF_Common)
 
-## Related Data Types
-
-- [ST_PackML_Status](ST_PackML_Status-(DUT)-GSBF_Common)

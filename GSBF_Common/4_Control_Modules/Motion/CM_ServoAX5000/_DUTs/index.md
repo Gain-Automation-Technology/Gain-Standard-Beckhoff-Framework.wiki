@@ -1,0 +1,11 @@
+<div style="margin-bottom: 12px;">
+	<a href="../../../../Overview" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
+
+# 4_Control_Modules / Motion / CM_ServoAX5000 / _DUTs (GSBF_Common)
+
+---
+
+## 🔌 Interfaces
+
+- [🔌 ITF_CM_ServoAX5000](ITF_CM_ServoAX5000)

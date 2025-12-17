@@ -9,7 +9,3 @@
 ## Function Blocks
 - [FB_CM_ServoAX8000_Config](FB_CM_ServoAX8000_Config-(POU)-GSBF_Common)
 
-## Related Data Types
-
-- [E_CM_Encoder_AxisType](E_CM_Encoder_AxisType-(DUT)-GSBF_Common)
-- [E_CM_Servo_ReferenceSwitchType](E_CM_Servo_ReferenceSwitchType-(DUT)-GSBF_Common)

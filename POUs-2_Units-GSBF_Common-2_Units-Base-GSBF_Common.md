@@ -9,7 +9,3 @@
 ## Function Blocks
 - [FB_UN_Base](FB_UN_Base-(POU)-GSBF_Common)
 
-## Related Data Types
-
-- [ST_PackML_Command](ST_PackML_Command-(DUT)-GSBF_Common)
-- [ST_PackML_Status](ST_PackML_Status-(DUT)-GSBF_Common)

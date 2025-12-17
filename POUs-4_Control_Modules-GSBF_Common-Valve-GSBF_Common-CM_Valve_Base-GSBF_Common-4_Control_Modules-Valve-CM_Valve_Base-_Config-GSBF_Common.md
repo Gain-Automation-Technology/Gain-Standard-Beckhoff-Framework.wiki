@@ -9,6 +9,3 @@
 ## Function Blocks
 - [FB_CM_Valve_Base_Config](FB_CM_Valve_Base_Config-(POU)-GSBF_Common)
 
-## Related Data Types
-
-- [E_CM_Valve_Base_StateOnError_Type](E_CM_Valve_Base_StateOnError_Type-(DUT)-GSBF_Common)
