@@ -8,7 +8,7 @@
 
 ## 📁 Subfolders
 
-- [5_Auxiliary / Ethercat / EtherCat_DisableSlaveAlarm](5_Auxiliary-Ethercat-EtherCat_DisableSlaveAlarm-GSBF_Common)
+- [5_Auxiliary / Ethercat / EtherCat_DisableSlaveAlarm / DUTs](5_Auxiliary-Ethercat-EtherCat_DisableSlaveAlarm-DUTs-GSBF_Common)
 
 ## 📄 Program Organization Units (POUs)
 

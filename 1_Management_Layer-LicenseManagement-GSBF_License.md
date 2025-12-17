@@ -8,7 +8,7 @@
 
 ## 📁 Subfolders
 
-- [1_Management_Layer / LicenseManagement](1_Management_Layer-LicenseManagement-GSBF_License)
+- [1_Management_Layer / LicenseManagement / DUTs](1_Management_Layer-LicenseManagement-DUTs-GSBF_License)
 
 ## 📄 Program Organization Units (POUs)
 

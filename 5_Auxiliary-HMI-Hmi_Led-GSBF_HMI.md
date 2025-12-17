@@ -6,7 +6,10 @@
 
 ---
 
-## 🔷 Data Types (DUTs)
+## 📁 Subfolders
 
-- [🔷 ST_HmiLed](ST_HmiLed-(DUT)-GSBF_HMI)
-- [🔷 ST_HmiLedtoHmi](ST_HmiLedtoHmi-(DUT)-GSBF_HMI)
+- [5_Auxiliary / HMI / Hmi_Led / DUTs](5_Auxiliary-HMI-Hmi_Led-DUTs-GSBF_HMI)
+
+## 📄 Program Organization Units (POUs)
+
+- [📄 FB_HmiLed](FB_HmiLed-(POU)-GSBF_HMI)

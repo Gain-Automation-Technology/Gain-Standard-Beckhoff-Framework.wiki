@@ -8,7 +8,7 @@
 
 ## 📁 Subfolders
 
-- [5_Auxiliary / Ethercat / EtherCat_Diagnostics](5_Auxiliary-Ethercat-EtherCat_Diagnostics-GSBF_Common)
+- [5_Auxiliary / Ethercat / EtherCat_Diagnostics / DUTs](5_Auxiliary-Ethercat-EtherCat_Diagnostics-DUTs-GSBF_Common)
 
 ## 📄 Program Organization Units (POUs)
 
