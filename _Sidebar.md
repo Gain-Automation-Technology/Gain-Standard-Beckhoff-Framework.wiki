@@ -994,7 +994,7 @@
 </details>
 
 <details>
-<summary>      📁 <a href="5_Auxiliary-Calc Math-GSBF_Common">Calc Math</a></summary>
+<summary>      📁 <a href="5_Auxiliary-Calc-Math-GSBF_Common">Calc Math</a></summary>
 
 - [📄 F_CalcCubicEquation](F_CalcCubicEquation-(POU)-GSBF_Common)
 - [📄 F_CalcLinearEquation](F_CalcLinearEquation-(POU)-GSBF_Common)
@@ -1002,7 +1002,7 @@
 - [📄 F_CalcQuadraticEquation](F_CalcQuadraticEquation-(POU)-GSBF_Common)
 
 <details>
-<summary>        📁 <a href="5_Auxiliary-Calc Math-_DUTs-GSBF_Common">_DUTs</a></summary>
+<summary>        📁 <a href="5_Auxiliary-Calc-Math-_DUTs-GSBF_Common">_DUTs</a></summary>
 
 - [🔷 ST_ComplexValue](ST_ComplexValue-(DUT)-GSBF_Common)
 
@@ -1013,7 +1013,7 @@
 </details>
 
 <details>
-<summary>      📁 <a href="5_Auxiliary-Calc Math Matrix-GSBF_Common">Calc Math Matrix</a></summary>
+<summary>      📁 <a href="5_Auxiliary-Calc-Math-Matrix-GSBF_Common">Calc Math Matrix</a></summary>
 
 - [🔷 ST_3DPoint](ST_3DPoint-(DUT)-GSBF_Common)
 - [📄 F_afMulMatrix33_33](F_afMulMatrix33_33-(POU)-GSBF_Common)
@@ -1023,7 +1023,7 @@
 </details>
 
 <details>
-<summary>      📁 <a href="5_Auxiliary-Calc Motion Functions-GSBF_Common">Calc Motion Functions</a></summary>
+<summary>      📁 <a href="5_Auxiliary-Calc-Motion-Functions-GSBF_Common">Calc Motion Functions</a></summary>
 
 - [📄 F_bCalcDistanceAndTimeToChangeSpeed](F_bCalcDistanceAndTimeToChangeSpeed-(POU)-GSBF_Common)
 - [📄 F_fCalcFloorModuloPosition](F_fCalcFloorModuloPosition-(POU)-GSBF_Common)
@@ -1848,7 +1848,7 @@
 
 
 <details>
-<summary>      📁 <a href="5_Auxiliary-NC functions-GSBF_Camming">NC functions</a></summary>
+<summary>      📁 <a href="5_Auxiliary-NC-functions-GSBF_Camming">NC functions</a></summary>
 
 - [🔷 E_CalcMasterPos](E_CalcMasterPos-(DUT)-GSBF_Camming)
 - [📄 FB_CalcMasterPosFromCamTable](FB_CalcMasterPosFromCamTable-(POU)-GSBF_Camming)
@@ -1871,4 +1871,4 @@
 
 
 ---
-*Generated: 17-12-2025 16:32 UTC+02:00*
+*Generated: 18-12-2025 10:45 UTC+02:00*
