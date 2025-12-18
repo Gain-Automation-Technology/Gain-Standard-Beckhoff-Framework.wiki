@@ -8,6 +8,8 @@
 - [GVL_Network](GVL_Network-(GVL)-GSBF_Common)
 - [GVL_TcpIpResponder](GVL_TcpIpResponder-(GVL)-GSBF_Common)
 - [GVL_TwinCatChecks](GVL_TwinCatChecks-(GVL)-GSBF_Common)
+
+### Parameter Lists
 - [Param_Alarms](Param_Alarms-(GVL)-GSBF_Common)
 - [Param_Machine](Param_Machine-(GVL)-GSBF_Common)
 - [Param_PackML](Param_PackML-(GVL)-GSBF_Common)
@@ -23,6 +25,6 @@
 
 ## GSBF_HMI
 
-### Global Variable Lists
+### Parameter Lists
 - [Param_GBL_AlarmHmi](Param_GBL_AlarmHmi-(GVL)-GSBF_HMI)
 

@@ -2,7 +2,27 @@
 
 ## GSBF_Common
 
-### Other Types
+### Structures
+- [ST_3DPoint](ST_3DPoint-(DUT)-GSBF_Common)
+- [ST_CM_MotorDol_AF_Config](ST_CM_MotorDol_AF_Config-(DUT)-GSBF_Common)
+- [ST_ComplexValue](ST_ComplexValue-(DUT)-GSBF_Common)
+- [ST_ECAT_ExcludeSlaveAlarm](ST_ECAT_ExcludeSlaveAlarm-(DUT)-GSBF_Common)
+- [ST_ECAT_MasterDevState](ST_ECAT_MasterDevState-(DUT)-GSBF_Common)
+- [ST_ECAT_PortAddr](ST_ECAT_PortAddr-(DUT)-GSBF_Common)
+- [ST_ECAT_SlaveState](ST_ECAT_SlaveState-(DUT)-GSBF_Common)
+- [ST_ECAT_SlaveStateInfo](ST_ECAT_SlaveStateInfo-(DUT)-GSBF_Common)
+- [ST_ECAT_SlaveStateInfoScanned](ST_ECAT_SlaveStateInfoScanned-(DUT)-GSBF_Common)
+- [ST_ECAT_TopologyData](ST_ECAT_TopologyData-(DUT)-GSBF_Common)
+- [ST_FB_LoggerToRemote](ST_FB_LoggerToRemote-(DUT)-GSBF_Common)
+- [ST_PackML_Child](ST_PackML_Child-(DUT)-GSBF_Common)
+- [ST_PackML_CntrlCmdBits](ST_PackML_CntrlCmdBits-(DUT)-GSBF_Common)
+- [ST_PackML_Command](ST_PackML_Command-(DUT)-GSBF_Common)
+- [ST_PackML_Config](ST_PackML_Config-(DUT)-GSBF_Common)
+- [ST_PackML_Status](ST_PackML_Status-(DUT)-GSBF_Common)
+- [ST_ProgramError](ST_ProgramError-(DUT)-GSBF_Common)
+- [ST_TCP_SendVariables](ST_TCP_SendVariables-(DUT)-GSBF_Common)
+
+### Enums
 - [E_Alarm_Severity](E_Alarm_Severity-(DUT)-GSBF_Common)
 - [E_CM_Encoder_AxisType](E_CM_Encoder_AxisType-(DUT)-GSBF_Common)
 - [E_CM_Encoder_SeqWriteBias](E_CM_Encoder_SeqWriteBias-(DUT)-GSBF_Common)
@@ -35,28 +55,10 @@
 - [E_SeqBase](E_SeqBase-(DUT)-GSBF_Common)
 - [E_TCP_SeqSend](E_TCP_SeqSend-(DUT)-GSBF_Common)
 - [E_XML_Seq](E_XML_Seq-(DUT)-GSBF_Common)
-- [ST_3DPoint](ST_3DPoint-(DUT)-GSBF_Common)
-- [ST_CM_MotorDol_AF_Config](ST_CM_MotorDol_AF_Config-(DUT)-GSBF_Common)
-- [ST_ComplexValue](ST_ComplexValue-(DUT)-GSBF_Common)
-- [ST_ECAT_ExcludeSlaveAlarm](ST_ECAT_ExcludeSlaveAlarm-(DUT)-GSBF_Common)
-- [ST_ECAT_MasterDevState](ST_ECAT_MasterDevState-(DUT)-GSBF_Common)
-- [ST_ECAT_PortAddr](ST_ECAT_PortAddr-(DUT)-GSBF_Common)
-- [ST_ECAT_SlaveState](ST_ECAT_SlaveState-(DUT)-GSBF_Common)
-- [ST_ECAT_SlaveStateInfo](ST_ECAT_SlaveStateInfo-(DUT)-GSBF_Common)
-- [ST_ECAT_SlaveStateInfoScanned](ST_ECAT_SlaveStateInfoScanned-(DUT)-GSBF_Common)
-- [ST_ECAT_TopologyData](ST_ECAT_TopologyData-(DUT)-GSBF_Common)
-- [ST_FB_LoggerToRemote](ST_FB_LoggerToRemote-(DUT)-GSBF_Common)
-- [ST_PackML_Child](ST_PackML_Child-(DUT)-GSBF_Common)
-- [ST_PackML_CntrlCmdBits](ST_PackML_CntrlCmdBits-(DUT)-GSBF_Common)
-- [ST_PackML_Command](ST_PackML_Command-(DUT)-GSBF_Common)
-- [ST_PackML_Config](ST_PackML_Config-(DUT)-GSBF_Common)
-- [ST_PackML_Status](ST_PackML_Status-(DUT)-GSBF_Common)
-- [ST_ProgramError](ST_ProgramError-(DUT)-GSBF_Common)
-- [ST_TCP_SendVariables](ST_TCP_SendVariables-(DUT)-GSBF_Common)
 
 ## GSBF_License
 
-### Other Types
+### Enums
 - [E_FB_License_ShutDown](E_FB_License_ShutDown-(DUT)-GSBF_License)
 - [E_LicenseNotValidAction](E_LicenseNotValidAction-(DUT)-GSBF_License)
 - [ST_FingerPrint](ST_FingerPrint-(DUT)-GSBF_License)
@@ -64,11 +66,7 @@
 
 ## GSBF_HMI
 
-### Other Types
-- [E_HMI_CM_Servo_MoveAbsMode_Direction](E_HMI_CM_Servo_MoveAbsMode_Direction-(DUT)-GSBF_HMI)
-- [E_HMI_CM_Servo_Seq_Buttons](E_HMI_CM_Servo_Seq_Buttons-(DUT)-GSBF_HMI)
-- [E_HmiButtonType](E_HmiButtonType-(DUT)-GSBF_HMI)
-- [E_Hmi_Color](E_Hmi_Color-(DUT)-GSBF_HMI)
+### Structures
 - [ST_HMI_CM_MotorDol_AF_Parameters](ST_HMI_CM_MotorDol_AF_Parameters-(DUT)-GSBF_HMI)
 - [ST_HMI_CM_MotorDol_AF_Values](ST_HMI_CM_MotorDol_AF_Values-(DUT)-GSBF_HMI)
 - [ST_HMI_CM_Servo_Parameters](ST_HMI_CM_Servo_Parameters-(DUT)-GSBF_HMI)
@@ -84,8 +82,14 @@
 - [ST_Parameter_REAL_Hmi](ST_Parameter_REAL_Hmi-(DUT)-GSBF_HMI)
 - [ST_Parameter_UDINT_Hmi](ST_Parameter_UDINT_Hmi-(DUT)-GSBF_HMI)
 
+### Enums
+- [E_HMI_CM_Servo_MoveAbsMode_Direction](E_HMI_CM_Servo_MoveAbsMode_Direction-(DUT)-GSBF_HMI)
+- [E_HMI_CM_Servo_Seq_Buttons](E_HMI_CM_Servo_Seq_Buttons-(DUT)-GSBF_HMI)
+- [E_HmiButtonType](E_HmiButtonType-(DUT)-GSBF_HMI)
+- [E_Hmi_Color](E_Hmi_Color-(DUT)-GSBF_HMI)
+
 ## GSBF_Camming
 
-### Other Types
+### Enums
 - [E_CalcMasterPos](E_CalcMasterPos-(DUT)-GSBF_Camming)
 

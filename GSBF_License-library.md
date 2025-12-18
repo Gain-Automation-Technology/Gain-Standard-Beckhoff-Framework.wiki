@@ -101,6 +101,8 @@ _No other POUs found._
 ### Enumerations (ENUM)
 - [E_FB_License_ShutDown](E_FB_License_ShutDown-(DUT)-GSBF_License)
 - [E_LicenseNotValidAction](E_LicenseNotValidAction-(DUT)-GSBF_License)
+- [ST_FingerPrint](ST_FingerPrint-(DUT)-GSBF_License)
+- [ST_OemLicense](ST_OemLicense-(DUT)-GSBF_License)
 
 ### Structures (STRUCT)
 - [ST_FingerPrint](ST_FingerPrint-(DUT)-GSBF_License)
