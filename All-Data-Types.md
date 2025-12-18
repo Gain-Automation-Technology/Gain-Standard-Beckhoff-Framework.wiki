@@ -1,6 +1,8 @@
 # All Data Types
 
 ## GSBF_Common
+
+### Other Types
 - [E_Alarm_Severity](E_Alarm_Severity-(DUT)-GSBF_Common)
 - [E_CM_Encoder_AxisType](E_CM_Encoder_AxisType-(DUT)-GSBF_Common)
 - [E_CM_Encoder_SeqWriteBias](E_CM_Encoder_SeqWriteBias-(DUT)-GSBF_Common)
@@ -53,12 +55,16 @@
 - [ST_TCP_SendVariables](ST_TCP_SendVariables-(DUT)-GSBF_Common)
 
 ## GSBF_License
+
+### Other Types
 - [E_FB_License_ShutDown](E_FB_License_ShutDown-(DUT)-GSBF_License)
 - [E_LicenseNotValidAction](E_LicenseNotValidAction-(DUT)-GSBF_License)
 - [ST_FingerPrint](ST_FingerPrint-(DUT)-GSBF_License)
 - [ST_OemLicense](ST_OemLicense-(DUT)-GSBF_License)
 
 ## GSBF_HMI
+
+### Other Types
 - [E_HMI_CM_Servo_MoveAbsMode_Direction](E_HMI_CM_Servo_MoveAbsMode_Direction-(DUT)-GSBF_HMI)
 - [E_HMI_CM_Servo_Seq_Buttons](E_HMI_CM_Servo_Seq_Buttons-(DUT)-GSBF_HMI)
 - [E_HmiButtonType](E_HmiButtonType-(DUT)-GSBF_HMI)
@@ -79,4 +85,7 @@
 - [ST_Parameter_UDINT_Hmi](ST_Parameter_UDINT_Hmi-(DUT)-GSBF_HMI)
 
 ## GSBF_Camming
+
+### Other Types
 - [E_CalcMasterPos](E_CalcMasterPos-(DUT)-GSBF_Camming)
+
