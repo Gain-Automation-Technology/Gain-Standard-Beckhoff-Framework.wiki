@@ -9,7 +9,7 @@
 
 ## 📁 Subfolders
 
-- [5_Auxiliary / Calc Math / _DUTs](5_Auxiliary-Calc Math-_DUTs-GSBF_Common)
+- [5_Auxiliary / Calc Math / _DUTs](5_Auxiliary-Calc-Math-_DUTs-GSBF_Common)
 
 ## 📄 Program Organization Units (POUs)
 

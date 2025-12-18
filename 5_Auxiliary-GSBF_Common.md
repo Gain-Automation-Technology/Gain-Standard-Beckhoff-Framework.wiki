@@ -9,9 +9,9 @@
 ## 📁 Subfolders
 
 - [5_Auxiliary / Base](5_Auxiliary-Base-GSBF_Common)
-- [5_Auxiliary / Calc Math](5_Auxiliary-Calc Math-GSBF_Common)
-- [5_Auxiliary / Calc Math Matrix](5_Auxiliary-Calc Math Matrix-GSBF_Common)
-- [5_Auxiliary / Calc Motion Functions](5_Auxiliary-Calc Motion Functions-GSBF_Common)
+- [5_Auxiliary / Calc Math](5_Auxiliary-Calc-Math-GSBF_Common)
+- [5_Auxiliary / Calc Math Matrix](5_Auxiliary-Calc-Math-Matrix-GSBF_Common)
+- [5_Auxiliary / Calc Motion Functions](5_Auxiliary-Calc-Motion-Functions-GSBF_Common)
 - [5_Auxiliary / Convertors](5_Auxiliary-Convertors-GSBF_Common)
 - [5_Auxiliary / Ethercat](5_Auxiliary-Ethercat-GSBF_Common)
 - [5_Auxiliary / FileHandling](5_Auxiliary-FileHandling-GSBF_Common)

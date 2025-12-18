@@ -8,4 +8,4 @@
 
 ## 📁 Subfolders
 
-- [5_Auxiliary / NC functions](5_Auxiliary-NC functions-GSBF_Camming)
+- [5_Auxiliary / NC functions](5_Auxiliary-NC-functions-GSBF_Camming)
