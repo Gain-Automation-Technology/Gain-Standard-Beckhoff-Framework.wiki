@@ -4,8 +4,6 @@
 
 # Welcome to the Gain Standard Beckhoff Framework
 
-
----
 ## 📚 Quick Reference
 
 ### About Gain Automation Technology
@@ -13,6 +11,8 @@
 Gain Automation Technology delivers innovative automation solutions for machine builders, OEMs, and industrial end-users. With a focus on quality, support, and continuous improvement, we help our partners achieve faster time-to-market and long-term operational excellence.
 
 - Website: [gain.nl](https://www.gain.nl/)
+- Telefoonnummer: T. 0183 820 300
+
 
 ---
 
@@ -52,3 +52,5 @@ This documentation is your gateway to the Gain Standard Beckhoff Framework. A co
 >
 > **🤝 Want to contribute?**  
 > Check out our [How to Contribute](Contribute) guide to get started!
+
+---
