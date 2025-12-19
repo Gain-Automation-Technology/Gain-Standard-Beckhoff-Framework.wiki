@@ -4,18 +4,6 @@
 
 # Welcome to the Gain Standard Beckhoff Framework
 
-Gain Automation Technology is a leading provider of advanced automation solutions, specializing in Beckhoff TwinCAT PLC systems and industrial software. Our mission is to empower machine builders and system integrators with robust, modular, and scalable automation libraries that accelerate development and ensure reliability in demanding industrial environments.
-
-This documentation is your gateway to the Gain Standard Beckhoff Framework. A comprehensive suite of reusable PLC components, HMI controls, and automation tools designed to streamline your engineering workflow.
-
-> **💬 Have a question or want to start a discussion?**  
-> Please use the [GitHub Discussions tab](https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework/discussions) to ask questions, share ideas, or connect with the community.
->
-> **🐞 Found a bug or want to request a feature?**  
-> Please use the [GitHub Issues tab](https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework/issues) to report bugs or suggest new features.
->
-> **🤝 Want to contribute?**  
-> Check out our [How to Contribute](Contribute) guide to get started!
 
 ---
 ## 📚 Quick Reference
@@ -25,14 +13,6 @@ This documentation is your gateway to the Gain Standard Beckhoff Framework. A co
 Gain Automation Technology delivers innovative automation solutions for machine builders, OEMs, and industrial end-users. With a focus on quality, support, and continuous improvement, we help our partners achieve faster time-to-market and long-term operational excellence.
 
 - Website: [gain.nl](https://www.gain.nl/)
-
-### Terminology
-This documentation uses standard TwinCAT terminology:
-
-- **POU** (Program Organization Unit): Function Blocks (FB), Functions (FUN), Programs (PRG)
-- **DUT** (Data Unit Type): Enums, Structs, Unions, Aliases  
-- **GVL** (Global Variable List): Global variables and parameters
-- **ITF** (Interface): Contracts for Function Block implementation
 
 ---
 
@@ -60,3 +40,15 @@ This documentation uses standard TwinCAT terminology:
 </div>
 
 ---
+Gain Automation Technology is a leading provider of advanced automation solutions, specializing in Beckhoff TwinCAT PLC systems and industrial software. Our mission is to empower machine builders and system integrators with robust, modular, and scalable automation libraries that accelerate development and ensure reliability in demanding industrial environments.
+
+This documentation is your gateway to the Gain Standard Beckhoff Framework. A comprehensive suite of reusable PLC components, HMI controls, and automation tools designed to streamline your engineering workflow.
+
+> **💬 Have a question or want to start a discussion?**  
+> Please use the [GitHub Discussions tab](https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework/discussions) to ask questions, share ideas, or connect with the community.
+>
+> **🐞 Found a bug or want to request a feature?**  
+> Please use the [GitHub Issues tab](https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework/issues) to report bugs or suggest new features.
+>
+> **🤝 Want to contribute?**  
+> Check out our [How to Contribute](Contribute) guide to get started!
