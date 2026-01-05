@@ -42,18 +42,6 @@ Read the full guide → [How to use the logger](How-to-use-the-logger)
 
 ---
 
-### [How to license the GSBF libraries](How-to-license-the-GSBF-libraries)
-
-End-to-end process for OEM certificate setup and licensing the GSBF libraries across environments. Includes request/extend certificate steps and activation at machines.
-
-- Environments: Machine, Engineering, Certificate
-- Request/extend OEM certificate (TC0007)
-- Create request/response files and activate license
-
-Read the full guide → [How to license the GBSF libraries](How-to-license-the-GSBF-libraries)
-
----
-
 ### [Alarm management](alarm-management)
 
 Implement alarms using `FB_AlarmHandler` and aggregate states with `FB_AlarmCollector`. Configure severity, delays, and event classes; includes examples for declaration and update.
