@@ -36,7 +36,7 @@ The PackML states model allows you to use different states, such as 'Idle', 'Sta
 
 The list of available states can be found here: [E_PackML_State (ENUM)](/PLC-Library-documentation/GBL-library/POUs/5_Auxiliary/PackML/_DUTs/E_PackML_State-\(ENUM\)).
 
-![TwinCatOnline_PackMLstate.png](/.attachments/Images/TwinCatOnline_PackMLstate.png)
+<img src="https://github.com/user-attachments/assets/f073dd9d-88fa-4398-8a12-96a993eaef4a" />
 
 ## Modes
 At the states 'Undefined', 'Idle', 'Aborted' and 'Stopped' is it possible to change the current mode. A mode change can be done by a request from the [Machine Controls Management](/PLC-Library-documentation/GBL-library/POUs/1_Management_Layer/MachineControlsManagement).
