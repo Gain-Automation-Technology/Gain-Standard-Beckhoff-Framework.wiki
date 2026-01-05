@@ -2,7 +2,7 @@
   <a href="How-to" style="text-decoration:none;">⬅️ Back to How-to Guides</a>
 </div>
 <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 20px; border-radius: 8px; margin-bottom: 24px; color: white;">
-  <h1 style="margin: 0; color: white; font-size: 28px;">📚 debug a PLC project with GSBF libraries</h1>
+  <h1 style="margin: 0; color: white; font-size: 28px;">📚 debug a PLC project with GBL libraries</h1>
   <p style="margin: 8px 0 0 0; opacity: 0.9; font-size: 16px;">Gain Standard Beckhoff Framework - How-to Guide</p>
 </div>
 
@@ -31,7 +31,7 @@
 
 # Introduction
 
-This 'How to' describes some hint and tips about debugging a PLC program which is using the GSBF libraries.
+This 'How to' describes some hint and tips about debugging a PLC program which is using the GBL libraries.
 
 # How to
 ## Alarms
@@ -94,5 +94,5 @@ If the Beckhoff TwinCat checks are available in the project (just as in the Gain
 
 
 </div>
-
+---
 ---
