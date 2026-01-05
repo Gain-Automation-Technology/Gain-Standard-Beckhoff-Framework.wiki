@@ -94,6 +94,11 @@ __POSITION and __POUNAME are new Twincat version 4026 functions. In a 4024 versi
 
 <font size=5>⚠️</font>Do not write log information every plc cycle. This will overload the Beckhoff system. It's possible to write multiple message in 1 plc scan, but not to many. 
 
+<font size=5>⚠️</font> Make sure to also write the severity of the main logger instance:
+```pascal
+g_fbLogger.p_eSeverityLevel := E_LogSeverity.Trace; 'E.g level' 
+```
+
 # Adding addons
 When the library is used with the default settings, there is no output logger added as addon. With the method _m_AddLogger_ output loggers can be added.
 
