@@ -42,15 +42,15 @@ Read the full guide → [How to use the logger](How-to-use-the-logger)
 
 ---
 
-### [How to license the GBL libraries](How-to-license-the-GBL-libraries)
+### [How to license the GSBF libraries](How-to-license-the-GSBF-libraries)
 
-End-to-end process for OEM certificate setup and licensing the GBL libraries across environments. Includes request/extend certificate steps and activation at machines.
+End-to-end process for OEM certificate setup and licensing the GSBF libraries across environments. Includes request/extend certificate steps and activation at machines.
 
 - Environments: Machine, Engineering, Certificate
 - Request/extend OEM certificate (TC0007)
 - Create request/response files and activate license
 
-Read the full guide → [How to license the GBL libraries](How-to-license-the-GBL-libraries)
+Read the full guide → [How to license the GBSF libraries](How-to-license-the-GSBF-libraries)
 
 ---
 
@@ -136,7 +136,7 @@ Read the full guide → [Build an Equipment Module](How-to-build-an-Equipment-Mo
 
 ---
 
-### [How to debug a PLC project with GBL libraries](How-to-debug-a-PLC-project-with-GBL-libraries)
+### [How to debug a PLC project with GSBF libraries](How-to-debug-a-PLC-project-with-GSBF-libraries)
 
 Practical tips to inspect alarms, PackML states, and sequencer history directly in TwinCAT while online; includes where to expand managers and collectors.
 
@@ -144,7 +144,7 @@ Practical tips to inspect alarms, PackML states, and sequencer history directly 
 - PackML status manager inspection
 - Sequencer step history
 
-Read the full guide → [Debug PLC with GBL](How-to-debug-a-PLC-project-with-GBL-libraries)
+Read the full guide → [Debug PLC with GSBF](How-to-debug-a-PLC-project-with-GSBF-libraries)
 
 ---
 
