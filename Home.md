@@ -11,7 +11,7 @@
 Gain Automation Technology delivers innovative automation solutions for machine builders, OEMs, and industrial end-users. With a focus on quality, support, and continuous improvement, we help our partners achieve faster time-to-market and long-term operational excellence.
 
 - Website: [gain.nl](https://www.gain.nl/)
-- Telefoonnummer: T. 0183 820 300
+- Telephone number: +31 183 820 300
 
 **Version Availability:**  
 This framework is built for TwinCAT 4026. On request, we can also provide a TwinCAT 4024 version. Please contact us.
