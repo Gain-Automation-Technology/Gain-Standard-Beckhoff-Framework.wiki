@@ -88,30 +88,6 @@ Read the full guide → [TC Event Classes compilable](How-to-make-the-TC_EVENT_C
 
 ---
 
-### [How to build a HMI Equipment module](How-to-build-a-HMI-Equipment-module)
-
-Create the HMI side of an Equipment Module using Gain HMI templates. Covers declarations for HMI_CMs and common HMI functions plus how to wire calls in `m_Hmi`.
-
-- Declarations: HMI_CMs and HMI functions
-- Calls for Servo, Valve, MotorDOL
-- Button/LED examples
-
-Read the full guide → [Build HMI Equipment Module](How-to-build-a-HMI-Equipment-module)
-
----
-
-### [How to build a HMI function for a manager](How-to-build-a-HMI-function-for-a-manager)
-
-Attach an HMI function to a manager via interfaces (`ITF_Hmi_ModuleBase`, `ITF_CM_*`), enabling control/update methods to be called every cycle.
-
-- HMI and manager requirements
-- `m_AddHmi` implementation
-- Control and status update calls
-
-Read the full guide → [HMI function for a manager](How-to-build-a-HMI-function-for-a-manager)
-
----
-
 ### [How to build an Equipment Module](How-to-build-an-Equipment-Module)
 
 Step-by-step from template to a working EM: declarations, inputs/outputs, modules, alarms, plus PackML and logic method structure.
