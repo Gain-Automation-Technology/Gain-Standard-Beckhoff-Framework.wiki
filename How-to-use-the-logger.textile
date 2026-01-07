@@ -181,19 +181,21 @@ Result:
 <img src="https://github.com/user-attachments/assets/b527dfe4-80ed-44d4-813a-1ef9ca5223b9" />
 
 # Severity
-The maximum severity can be set for each logger and the core logger. The severity can be changed in the cycle of the program. This use full to log only debug data for a specific piece of code.
+The maximum severity can be set for each logger and the core logger. To include/exclude certain elements to the active log the severity can be changed within the program cycle. ('None' highest severity, 'Trace' lowest severity). Before something is logged it must comply to both severity, must be higher than main logger severity and higher than the add-on severity.
 
 ## Example
 Code:
 ```pascal
+//Set the most used severity for the loggers
 s_fbOutput_Logger.p_eSeverityLevel := E_LogSeverity.Debug;
 s_fbFile_Logger.p_eSeverityLevel := E_LogSeverity.Error;
+
 g_fbLogger.p_eSeverityLevel := E_LogSeverity.Trace;
 
-//Write to Output logger and NOT to file
+//Direct log, writes to the output logger, but not the file logger
 g_fbLogger.m_Direct(i_eSeverity := E_LogSeverity.Debug)
 
-//Write to Output logger and to file
+//Direct log, writes to both the output and file logger
 g_fbLogger.m_Direct(i_eSeverity := E_LogSeverity.Error)
 
 /////////////////////////////////////
@@ -201,14 +203,15 @@ g_fbLogger.m_Direct(i_eSeverity := E_LogSeverity.Error)
 /////////////////////////////////////
 g_fbLogger.p_eSeverityLevel := E_LogSeverity.Error;
 
-//Write to NOT Output logger and NOT to file
+//Same direct log functions but this time the output is different due to change of main logger severity above
+//Direct log, does not write to any logger as main logger has a lower severity
 g_fbLogger.m_Direct(i_eSeverity := E_LogSeverity.Debug)
 
-//Write to Output logger and to file
+//Direct log, writes to both the output and file logger
 g_fbLogger.m_Direct(i_eSeverity := E_LogSeverity.Error)
 
 /////////////////////////////////////
-//Change global severity level back to Trace
+//Change global severity level back to Trace within same cycle
 /////////////////////////////////////
 g_fbLogger.p_eSeverityLevel := E_LogSeverity.Trace;
 ```
