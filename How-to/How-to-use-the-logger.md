@@ -17,17 +17,17 @@ ___
 ## Table Of Contents
 
 - [Introduction](#introduction)
-	- [Working principle](#working-principle)
+  - [Working principle](#working-principle)
 - [Using the logger](#using-the-logger)
 - [Adding addons](#adding-addons)
-	- [File logger](#file-logger)
-		- [Example](#example)
-	- [Output logger](#output-logger)
-		- [Example](#example-1)
-	- [Event logger](#event-logger)
-		- [Example](#example-2)
+  - [File logger](#file-logger)
+    - [Example](#example)
+  - [Output logger](#output-logger)
+    - [Example](#example)
+  - [Event logger](#event-logger)
+    - [Example](#example)
 - [Severity](#severity)
-	- [Example](#example-3)
+  - [Example](#example)
 ___
 # Introduction
 For debugging and logging the functions in the library uses a default logger. Not only exceptions are logged but also start, stopping of motors, sending servo commands etc. The logger has various severity levels. The levels are:
@@ -92,11 +92,6 @@ g_fbLogger.m_Direct(
 __POSITION and __POUNAME are new Twincat version 4026 functions. In a 4024 version type a string value.
 
 <font size=5>⚠️</font>Do not write log information every plc cycle. This will overload the Beckhoff system. It's possible to write multiple message in 1 plc scan, but not to many. 
-
-<font size=5>⚠️</font> Make sure to also write the severity of the main logger instance:
-```pascal
-g_fbLogger.p_eSeverityLevel := E_LogSeverity.Trace; 'E.g level' 
-```
 
 # Adding addons
 When the library is used with the default settings, there is no output logger added as addon. With the method _m_AddLogger_ output loggers can be added.
@@ -180,21 +175,19 @@ Result:
 <img src="https://github.com/user-attachments/assets/b527dfe4-80ed-44d4-813a-1ef9ca5223b9" />
 
 # Severity
-The maximum severity can be set for each logger and the core logger. To include/exclude certain elements to the active log the severity can be changed within the program cycle. ('None' highest severity, 'Trace' lowest severity). Before something is logged it must comply to both severity, must be higher than main logger severity and higher than the add-on severity.
+The maximum severity can be set for each logger and the core logger. The severity can be changed in the cycle of the program. This use full to log only debug data for a specific piece of code.
 
 ## Example
 Code:
 ```pascal
-//Set the most used severity for the loggers
 s_fbOutput_Logger.p_eSeverityLevel := E_LogSeverity.Debug;
 s_fbFile_Logger.p_eSeverityLevel := E_LogSeverity.Error;
-
 g_fbLogger.p_eSeverityLevel := E_LogSeverity.Trace;
 
-//Direct log, writes to the output logger, but not the file logger
+//Write to Output logger and NOT to file
 g_fbLogger.m_Direct(i_eSeverity := E_LogSeverity.Debug)
 
-//Direct log, writes to both the output and file logger
+//Write to Output logger and to file
 g_fbLogger.m_Direct(i_eSeverity := E_LogSeverity.Error)
 
 /////////////////////////////////////
@@ -202,15 +195,14 @@ g_fbLogger.m_Direct(i_eSeverity := E_LogSeverity.Error)
 /////////////////////////////////////
 g_fbLogger.p_eSeverityLevel := E_LogSeverity.Error;
 
-//Same direct log functions but this time the output is different due to change of main logger severity above
-//Direct log, does not write to any logger as main logger has a lower severity
+//Write to NOT Output logger and NOT to file
 g_fbLogger.m_Direct(i_eSeverity := E_LogSeverity.Debug)
 
-//Direct log, writes to both the output and file logger
+//Write to Output logger and to file
 g_fbLogger.m_Direct(i_eSeverity := E_LogSeverity.Error)
 
 /////////////////////////////////////
-//Change global severity level back to Trace within same cycle
+//Change global severity level back to Trace
 /////////////////////////////////////
 g_fbLogger.p_eSeverityLevel := E_LogSeverity.Trace;
 ```
@@ -218,5 +210,5 @@ g_fbLogger.p_eSeverityLevel := E_LogSeverity.Trace;
 
 
 </div>
-
+---
 ---
