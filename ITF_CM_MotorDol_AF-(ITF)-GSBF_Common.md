@@ -51,7 +51,7 @@ Move the motor to a specific position
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_fPosition` | `LREAL` | INPUT |  |
+| `i_fPosition` | `LREAL` | INPUT | New end position |
 
 #### Returns
 **BOOL**

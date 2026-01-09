@@ -33,11 +33,11 @@ classDiagram
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
-| `None` |``| `0` |  |
-| `Fatal` |``| `1` |  |
-| `Error` |``| `2` |  |
-| `Warn` |``| `3` |  |
-| `Info` |``| `4` |  |
-| `Debug` |``| `5` |  |
-| `Trace` |``| `6` |  |
+| `None` |``| `0` | No logging |
+| `Fatal` |``| `1` | Fatal error, system likely unusable |
+| `Error` |``| `2` | Error condition |
+| `Warn` |``| `3` | Warning condition |
+| `Info` |``| `4` | Informational message |
+| `Debug` |``| `5` | Debug-level detail |
+| `Trace` |``| `6` | Most verbose tracing |
 

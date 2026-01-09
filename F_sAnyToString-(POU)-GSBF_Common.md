@@ -31,7 +31,7 @@ classDiagram
 ## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
-| `i_xData` | `ANY` |  | / Input data |
+| `i_xData` | `ANY` |  | Data |
 
 
 

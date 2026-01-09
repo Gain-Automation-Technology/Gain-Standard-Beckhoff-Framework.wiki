@@ -29,7 +29,6 @@ classDiagram
     class CM_MotorDol {
         +i_bReqEnable : BOOL [FB_CM_Base]
         +i_bReqReset : BOOL [FB_CM_Base]
-        +i_bAlwManualCtrl : BOOL [FB_CM_Base]
         +i_bReqSimulation : BOOL [FB_CM_Base]
         +i_itfAlarmCollector_Parent : ITF_AlarmCollector [FB_CM_Base]
         +p_itfAlarms : ITF_CM_MotorDol_Alarms
@@ -40,15 +39,14 @@ classDiagram
         +p_bStaRunningFwd : BOOL [CM_Motor_Base]
         +p_bStaRunningRev : BOOL [CM_Motor_Base]
         +p_bStaStandstill : BOOL [CM_Motor_Base]
-        +p_bAlwManualCtrl : bool [FB_CM_Base]
         +p_bStaEnable : BOOL [FB_CM_Base]
+        +p_bStaSimulation : BOOL [FB_CM_Base]
         +p_eAlarmState : E_Alarm_Severity [FB_CM_Base]
         +p_itfAlarmCollector : ITF_AlarmCollector [FB_CM_Base]
         +p_sInstancePath : T_MaxString [FB_Base]
         +m_StartFwd() [CM_Motor_Base]
         +m_StartRev() [CM_Motor_Base]
         +m_Stop() [CM_Motor_Base]
-        +m_AddHmi() : ITF_Hmi_Base [FB_CM_Base]
         +m_Main() [FB_CM_Base]
     }
 
@@ -69,7 +67,6 @@ classDiagram
 | ---- | ---- | -------------- | ----------- |
 | `i_bReqEnable` | `BOOL` | FB_CM_Base | Request to enable the module. When not enabled then all actions and alarms are disabled. |
 | `i_bReqReset` | `BOOL` | FB_CM_Base | Request reset of all alarms. |
-| `i_bAlwManualCtrl` | `BOOL` | FB_CM_Base | Allow manual control from HMI block |
 | `i_bReqSimulation` | `BOOL` | FB_CM_Base | Request simulation, no hardware used/needed |
 | `i_itfAlarmCollector_Parent` | `ITF_AlarmCollector` | FB_CM_Base | Interface of the parent alarm collector |
 
@@ -92,11 +89,11 @@ classDiagram
 | `p_bStaRunningFwd` | `BOOL` | CM_Motor_Base | Get a BOOLEAN indicating whether the motor is moving forward or not |
 | `p_bStaRunningRev` | `BOOL` | CM_Motor_Base | Get a BOOLEAN indicating whether the motor is moving in reverse or not |
 | `p_bStaStandstill` | `BOOL` | CM_Motor_Base | Get a BOOLEAN indicating whether the motor is in standstill or not |
-| `p_bAlwManualCtrl` | `bool` | FB_CM_Base | Get 'Allow Manual Control'  status |
-| `p_bStaEnable` | `BOOL` | FB_CM_Base | Get 'Enabled'  status |
+| `p_bStaEnable` | `BOOL` | FB_CM_Base | Get 'Enabled' status. |
+| `p_bStaSimulation` | `BOOL` | FB_CM_Base | Simulation active status. |
 | `p_eAlarmState` | `E_Alarm_Severity` | FB_CM_Base | Highest active alarm state |
 | `p_itfAlarmCollector` | `ITF_AlarmCollector` | FB_CM_Base | Status of the Alarm Collector |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>
@@ -113,18 +110,6 @@ Start moving the motor in reverse<br>Returns TRUE if motor is running in reverse
 <summary><strong>m_Stop <em>(inherited from <a href="CM_Motor_Base-%28POU%29-GSBF_Common">CM_Motor_Base</a>)</em></strong></summary>
 
 Stop the motor. <br>Returns TRUE if motor has stopped.
-</details>
-<details>
-<summary><strong>m_AddHmi <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong> → <a href="ITF_Hmi_Base-%28ITF%29-GSBF_Common">ITF_Hmi_Base</a></summary>
-
-Method to add HMI.<br>Returns TRUE if HMI is added.
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_itfHmi` | `ITF_Hmi_Base` | INPUT | Hmi interface |
-#### Returns
-**ITF_Hmi_Base**
 </details>
 <details>
 <summary><strong>m_Main <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong></summary>
@@ -144,5 +129,3 @@ CM_MotorDol.Start();
 ```
 
 This demonstrates how to invoke the Start method for the CM_MotorDol control module in your TwinCAT project.
-
-// ...existing content...

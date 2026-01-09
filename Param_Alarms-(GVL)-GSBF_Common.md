@@ -15,7 +15,6 @@ Source: [GSBF_Common/PARAMs/Param_Alarms.TcGVL](https://github.com/Gain-Automati
 classDiagram
     class Param_Alarms {
         <<GVL Parameters>>
-        INT c_nAlarmManager_MaxNrOfResetBtn = 1
         UINT c_nMaxHandlersPerCollector = 50
         UINT c_nMaxChildCollectorsPerCollector = 50
         UINT c_nMaxNrOfListEntries = 100
@@ -32,6 +31,8 @@ classDiagram
         UINT c_nCriticalStart = 50
         UINT c_nCriticalEnd = 59
         UINT c_nMaxValueOfSeverity = c_nCriticalEnd
+        ARRAY[1..10] OF STRING[10] c_saCharBetweenEventEntryArguments = [' ',' ',' ',' ',' ',' ',' ',' ',' ',' ']
+        BOOL c_bForwardResetToChildCollectors = TRUE
     }
 
     %% Styling
@@ -44,12 +45,11 @@ classDiagram
 
 | Name | Type | Init | Description | Used By |
 | ---- | ---- | ---- | ----------- | ------- |
-| `c_nAlarmManager_MaxNrOfResetBtn` |`INT`| `1` | Maximum number of reset buttons available at a alarm manager |-|
 | `c_nMaxHandlersPerCollector` |`UINT`| `50` | Maximum number of alarm handlers allowed to connect to a alarm collector. |FB_AlarmCollector|
 | `c_nMaxChildCollectorsPerCollector` |`UINT`| `50` | Maximum number of child alarm collectors allowed to connect to a parent alarm collector |FB_AlarmCollector|
 | `c_nMaxNrOfListEntries` |`UINT`| `100` | Alarm list manager: Max number of active alarms for the list(array) length |FB_AlarmCollector|
 | `c_nMaxNumberHandlerExtentions` |`UINT`| `5` | Maximum number of extentions that can be added to an alarmhandler |FB_AlarmHandler|
-| `c_nMaxMessageLength` |`UINT`| `30` | Maximum length of a message text at a alarm handler |FB_EtherCat_Master, FB_AlarmHandler|
+| `c_nMaxMessageLength` |`UINT`| `30` | Maximum length of a message text at a alarm handler |FB_AlarmHandler|
 | `c_nVerboseStart` |`UINT`| `10` | Start number verbrose alarms |FB_AlarmHandler, E_Alarm_Severity|
 | `c_nVerboseEnd` |`UINT`| `19` | End number verbrose alarms |FB_AlarmHandler|
 | `c_nInfoStart` |`UINT`| `20` | Start number Info alarms |FB_AlarmHandler, E_Alarm_Severity|
@@ -61,4 +61,6 @@ classDiagram
 | `c_nCriticalStart` |`UINT`| `50` | Start number Critical alarms |FB_AlarmHandler, E_Alarm_Severity|
 | `c_nCriticalEnd` |`UINT`| `59` | End number Critical alarms |FB_AlarmHandler|
 | `c_nMaxValueOfSeverity` |`UINT`| `c_nCriticalEnd` |  |-|
+| `c_saCharBetweenEventEntryArguments` |`ARRAY[1..10] OF STRING[10]`| `[' ',' ',' ',' ',' ',' ',' ',' ',' ',' ']` | Character placed between event entry arguments |FB_AlarmHandler|
+| `c_bForwardResetToChildCollectors` |`BOOL`| `TRUE` | Reset also all child collectors when i_bReqReset is set |FB_AlarmCollector|
 

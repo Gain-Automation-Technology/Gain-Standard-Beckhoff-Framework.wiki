@@ -58,7 +58,7 @@ classDiagram
 | `p_bCfgInvert` | `Bool` |  | Get/Set configuration |
 | `p_tmOffDelay` | `TIME` |  | Get/Set configuration |
 | `p_tmOnDelay` | `TIME` |  | Get/Set configuration |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>

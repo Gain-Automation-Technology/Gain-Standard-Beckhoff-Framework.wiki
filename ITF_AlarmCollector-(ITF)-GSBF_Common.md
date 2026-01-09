@@ -58,7 +58,7 @@ Method to assign a child alarm collector to the list of child alarm collectors a
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfAlarmCollector` | [ITF_AlarmCollector](ITF_AlarmCollector-%28ITF%29-GSBF_Common) | INPUT |  |
+| `i_itfAlarmCollector` | [ITF_AlarmCollector](ITF_AlarmCollector-%28ITF%29-GSBF_Common) | INPUT | Interface with alarm collector |
 
 #### Returns
 **BOOL**

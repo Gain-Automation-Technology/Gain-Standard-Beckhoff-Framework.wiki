@@ -28,8 +28,7 @@ classDiagram
         +p_bValue : BOOL
         +p_itfConfig : ITF_DigitalOutput_Config
         +p_sInstancePath : T_MaxString [FB_Base]
-        +m_ForceOff()
-        +m_ForceOn()
+        +m_Force()
         +m_Main()
     }
 
@@ -59,23 +58,19 @@ classDiagram
 | ---- | ---- | ---------- | ----------- |
 | `p_bValue` | `BOOL` |  | Requested value for output (can be inverted) |
 | `p_itfConfig` | `ITF_DigitalOutput_Config` |  | Gets the interface to the configuration |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>
-<summary><strong>m_ForceOff</strong></summary>
+<summary><strong>m_Force</strong></summary>
 
-Turn force value off and reset the force value.<br>Returns TRUE if forcing is not turned off.
-</details>
-<details>
-<summary><strong>m_ForceOn</strong></summary>
-
-Turn force value on and set the value with i_bValue.<br>Returns TRUE if forcing is turned on.
+Method to turn the forcing on and set force value with i_bValue, overrules simulation mode.<br>Returns TRUE if forcing is turned ON.
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bValue` | `BOOL` | INPUT |  |
+| `i_bForce` | `BOOL` | INPUT | Set in force mode |
+| `i_bValue` | `BOOL` | INPUT | force value |
 </details>
 <details>
 <summary><strong>m_Main</strong></summary>

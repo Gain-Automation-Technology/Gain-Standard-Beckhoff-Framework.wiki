@@ -319,7 +319,7 @@ Auto-generated description for MoveSuperImposed (returns BOOL).
 | `i_fVelocityProcess` | `LREAL` | INPUT | Mean process speed in the axis (>0).If the basic velocity during superposition is constant, the set axis velocity can be specified |
 | `i_fDistance` | `LREAL` | INPUT | Relative distance to catch up, may be positive and negative |
 | `i_fLength` | `LREAL` | INPUT | Distance over which the superimposed movement is available. |
-| `i_eAbortOption` | `E_SuperpositionAbortOption` | INPUT |  |
+| `i_eAbortOption` | `E_SuperpositionAbortOption` | INPUT | Abort option |
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 
 #### Returns

@@ -58,7 +58,7 @@ classDiagram
 | `p_itfLight` | `ITF_DigitalOutput_Config` |  | Get/Set configuration |
 | `p_tmCfgFlashTimeOff` | `TIME` |  | Get/Set configuration |
 | `p_tmCfgFlashTimeOn` | `TIME` |  | Get/Set configuration |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>

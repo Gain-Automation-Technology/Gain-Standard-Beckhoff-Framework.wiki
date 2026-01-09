@@ -5,12 +5,12 @@
 ### Global Variable Lists
 - [GVL_GSBF_Common](GVL_GSBF_Common-(GVL)-GSBF_Common)
 - [GVL_Logger](GVL_Logger-(GVL)-GSBF_Common)
-- [GVL_Network](GVL_Network-(GVL)-GSBF_Common)
 - [GVL_TcpIpResponder](GVL_TcpIpResponder-(GVL)-GSBF_Common)
 - [GVL_TwinCatChecks](GVL_TwinCatChecks-(GVL)-GSBF_Common)
 
 ### Parameter Lists
 - [Param_Alarms](Param_Alarms-(GVL)-GSBF_Common)
+- [Param_EtherCatDiagnostics](Param_EtherCatDiagnostics-(GVL)-GSBF_Common)
 - [Param_Machine](Param_Machine-(GVL)-GSBF_Common)
 - [Param_PackML](Param_PackML-(GVL)-GSBF_Common)
 - [Param_SequenceControl](Param_SequenceControl-(GVL)-GSBF_Common)

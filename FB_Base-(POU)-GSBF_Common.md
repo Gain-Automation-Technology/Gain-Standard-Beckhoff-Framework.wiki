@@ -48,7 +48,7 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_sInstancePath` | `T_MaxString` |  |  |
+| `p_sInstancePath` | `T_MaxString` |  | Instance path of this FB. |
 
 ## Methods
 <details>

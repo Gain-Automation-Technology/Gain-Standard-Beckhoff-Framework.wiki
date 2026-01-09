@@ -27,12 +27,6 @@ classDiagram
         Aborted = 9
         Holding = 10
         Held = 11
-        Unholding = 12
-        Suspending = 13
-        Unsuspending = 14
-        Resetting = 15
-        Completing = 16
-        Completed = 17
     }
 
     %% Styling
@@ -45,21 +39,15 @@ classDiagram
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `Undefined` |``| `0` | Init/Invalid, not a valid PML state |
-| `Clearing` |``| `1` |  |
-| `Stopped` |``| `2` |  |
-| `Starting` |``| `3` |  |
-| `Idle` |``| `4` |  |
-| `Suspended` |``| `5` |  |
-| `Execute` |``| `6` |  |
-| `Stopping` |``| `7` |  |
-| `Aborting` |``| `8` |  |
-| `Aborted` |``| `9` |  |
-| `Holding` |``| `10` |  |
-| `Held` |``| `11` |  |
-| `Unholding` |``| `12` |  |
-| `Suspending` |``| `13` |  |
-| `Unsuspending` |``| `14` |  |
-| `Resetting` |``| `15` |  |
-| `Completing` |``| `16` |  |
-| `Completed` |``| `17` |  |
+| `Clearing` |``| `1` | Clearing state |
+| `Stopped` |``| `2` | Stopped state |
+| `Starting` |``| `3` | Transition to Execute |
+| `Idle` |``| `4` | Idle/ready state |
+| `Suspended` |``| `5` | Suspended state |
+| `Execute` |``| `6` | Executing/running state |
+| `Stopping` |``| `7` | Transition to Stopped |
+| `Aborting` |``| `8` | Transition to Aborted |
+| `Aborted` |``| `9` | Aborted state |
+| `Holding` |``| `10` | Transition to Held |
+| `Held` |``| `11` | Held (paused |
 

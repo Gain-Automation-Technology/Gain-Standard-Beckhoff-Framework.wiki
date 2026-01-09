@@ -54,7 +54,7 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>
@@ -66,7 +66,7 @@ Method for processing a message of type AC1, reconstruct the message and writes 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_bEnableLogging` | `BOOL` | INPUT | Write some debug information to output window |
-| `iq_asMessageSegments` | `ARRAY [1..GVL_TcpIpResponder.c_nMaxMessageSeqments] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)` | INOUT |  |
+| `iq_asMessageSegments` | `ARRAY [1..GVL_TcpIpResponder.c_nMaxMessageSeqments] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)` | INOUT | Iq as message segments |
 </details>
 <details>
 <summary><strong>m_Main <em>(inherited from <a href="FB_Base-%28POU%29-GSBF_Common">FB_Base</a>)</em></strong></summary>

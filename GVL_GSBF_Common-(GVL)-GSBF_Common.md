@@ -14,7 +14,7 @@ Source: [GSBF_Common/GVLs/GVL_GSBF_Common.TcGVL](https://github.com/Gain-Automat
 
 | Name | Type | Init | Description | Used By |
 | ---- | ---- | ---- | ----------- | ------- |
-| `g_fbSystem` |`FB_System`| `` | System variables |FB_ProgramBase, FB_RunningTime, CM_MotorDol_AF|
-| `g_fbProgramError` |`FB_ProgramError`| `` | Alarming |FB_ProgramBase, F_ProgramError_Set, F_ProgramError_Reset|
-| `g_nLanguageId` |`INT`| `1033` | Translation |-|
+| `g_fbSystem` |`FB_System`| `` | System variables like clock, triggers, etc. |FB_ProgramBase, FB_RunningTime, CM_MotorDol_AF|
+| `g_fbProgramError` |`FB_ProgramError`| `` | Some programerror is activated. See Twincat output for details |FB_ProgramBase, F_ProgramError_Set, F_ProgramError_Reset|
+| `g_nLanguageId` |`INT`| `1033` | Translation id, can be used to get eventtranslation |FB_AlarmHandler|
 

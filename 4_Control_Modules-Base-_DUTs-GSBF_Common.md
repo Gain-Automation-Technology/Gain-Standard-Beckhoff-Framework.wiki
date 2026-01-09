@@ -7,10 +7,6 @@
 
 ---
 
-## 🔷 Data Types (DUTs)
-
-- [🔷 E_CM_Mode](E_CM_Mode-(DUT)-GSBF_Common)
-
 ## 🔌 Interfaces
 
 - [🔌 ITF_CM_Base](ITF_CM_Base-(ITF)-GSBF_Common)

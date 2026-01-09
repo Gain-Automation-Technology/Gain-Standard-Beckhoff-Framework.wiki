@@ -87,7 +87,7 @@ classDiagram
 | `p_stIpSourceInfo` | `I_TcSourceInfo` |  | Interface to the alarm source |
 | `p_tmTimeCleared` | `LTIME` |  | Tiime when alarm is cleared |
 | `p_tmTimeRaised` | `LTIME` |  | Time when alarm is raised |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>
@@ -98,7 +98,7 @@ Add a extension to the alarm handler<br>Returns TRUE when extension is added or 
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_ItfExtension` | `ITF_AlarmHandlerExtension` | INPUT |  |
+| `i_ItfExtension` | `ITF_AlarmHandlerExtension` | INPUT | Extension interface |
 #### Returns
 **BOOL**
 </details>

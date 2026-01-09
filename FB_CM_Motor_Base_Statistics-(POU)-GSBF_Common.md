@@ -63,12 +63,12 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_nCntStartFwd` | `ULINT` |  |  |
-| `p_nCntStartRev` | `ULINT` |  |  |
-| `p_tmRunTimeFwd` | `LTIME` |  |  |
-| `p_tmRunTimeRev` | `LTIME` |  |  |
+| `p_nCntStartFwd` | `ULINT` |  | Number of forward starts. |
+| `p_nCntStartRev` | `ULINT` |  | Number of reverse starts. |
+| `p_tmRunTimeFwd` | `LTIME` |  | Total run time forward. |
+| `p_tmRunTimeRev` | `LTIME` |  | Total run time reverse. |
 | `p_nCntFaults` | `ULINT` | FB_CM_Base_Statistics | Get/Set configuration |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>
@@ -79,7 +79,7 @@ Auto-generated description for AddRunTimeFwd.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_tmTime` | `LTIME` | INPUT |  |
+| `i_tmTime` | `LTIME` | INPUT | Time |
 </details>
 <details>
 <summary><strong>m_AddRunTimeRev</strong></summary>
@@ -89,7 +89,7 @@ Auto-generated description for AddRunTimeRev.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_tmTime` | `LTIME` | INPUT |  |
+| `i_tmTime` | `LTIME` | INPUT | Time |
 </details>
 <details>
 <summary><strong>m_IncStartFwd</strong></summary>

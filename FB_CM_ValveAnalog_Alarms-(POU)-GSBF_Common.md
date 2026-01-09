@@ -56,7 +56,7 @@ classDiagram
 | ---- | ---- | ---------- | ----------- |
 | `p_itfAlmFeedbackPosition` | `ITF_AlarmHandler` |  | Get Alarm |
 | `p_itfAlmNotMoving` | `ITF_AlarmHandler` |  | Get Alarm |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>

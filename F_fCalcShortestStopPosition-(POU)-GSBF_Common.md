@@ -37,7 +37,7 @@ classDiagram
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_fActualSpeed` | `LREAL` |  | Actual speed, must be constant |
-| `i_fActualAcceleration` | `LREAL` |  |  |
+| `i_fActualAcceleration` | `LREAL` |  | Actual acceleration |
 | `i_fActualPosition` | `LREAL` |  | Actual position |
 | `i_fDeceleration` | `LREAL` |  | Deceleration [>0] |
 | `i_fJerk` | `LREAL` |  | Jerk [>0] |

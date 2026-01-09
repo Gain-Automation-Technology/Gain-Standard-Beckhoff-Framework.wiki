@@ -85,7 +85,7 @@ Auto-generated description for ReqMode (returns BOOL).
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_eReqMode` | [E_PackML_Mode](E_PackML_Mode-%28DUT%29-GSBF_Common) | INPUT |  |
+| `i_eReqMode` | [E_PackML_Mode](E_PackML_Mode-%28DUT%29-GSBF_Common) | INPUT | Request mode |
 
 #### Returns
 **BOOL** - s BOOL).

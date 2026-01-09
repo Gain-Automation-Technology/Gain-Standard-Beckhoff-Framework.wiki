@@ -17,16 +17,9 @@ classDiagram
         <<enumeration>>
         Idle = c_nSeqIdle
         Start = c_nSeqStart
-        Init
-        OpenFile
-        WriteToFile
-        WriteHeader
-        WaitWriteHeader
-        WriteData
-        WaitWriteData
-        ClosingFile
-        Ready = c_nSeqReady
-        Error = c_nSeqError
+        Init,
+        OpenFile,
+        WriteToFile,
     }
 
     %% Styling
@@ -40,14 +33,7 @@ classDiagram
 | ---- | ---- | ---- | ----------- |
 | `Idle` |``| `c_nSeqIdle` | Idle step, do nothing |
 | `Start` |``| `c_nSeqStart` | First step executed after a start osr of the sequence |
-| `Init` |``| `` |  |
-| `OpenFile` |``| `` |  |
-| `WriteToFile` |``| `` |  |
-| `WriteHeader` |``| `` |  |
-| `WaitWriteHeader` |``| `` |  |
-| `WriteData` |``| `` |  |
-| `WaitWriteData` |``| `` |  |
-| `ClosingFile` |``| `` |  |
-| `Ready` |``| `c_nSeqReady` | Sequence is ready. |
-| `Error` |``| `c_nSeqError` | Sequence is in error step. |
+| `Init,` |``| `` | Initialize logger state and buffers |
+| `OpenFile,` |``| `` | Open the log file for writing |
+| `WriteToFile,` |``| `` | Decide what to write (header/data |
 

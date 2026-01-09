@@ -42,21 +42,21 @@ classDiagram
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
-| `sPackML_InstancePath` |`STRING`| `` | Local & Children |
-| `eActMode` |[E_PackML_Mode](E_PackML_Mode-%28DUT%29-GSBF_Common)| `E_PackML_Mode.Production` |  |
-| `eReqMode` |[E_PackML_Mode](E_PackML_Mode-%28DUT%29-GSBF_Common)| `E_PackML_Mode.Production` |  |
-| `eActState` |[E_PackML_State](E_PackML_State-%28DUT%29-GSBF_Common)| `` |  |
-| `eReqState` |[E_PackML_State](E_PackML_State-%28DUT%29-GSBF_Common)| `` |  |
+| `sPackML_InstancePath` |`STRING`| `` | Local & Children; Instance path in the PackML hierarchy |
+| `eActMode` |[E_PackML_Mode](E_PackML_Mode-%28DUT%29-GSBF_Common)| `E_PackML_Mode.Production` | Actual mode |
+| `eReqMode` |[E_PackML_Mode](E_PackML_Mode-%28DUT%29-GSBF_Common)| `E_PackML_Mode.Production` | Requested mode |
+| `eActState` |[E_PackML_State](E_PackML_State-%28DUT%29-GSBF_Common)| `` | Actual state |
+| `eReqState` |[E_PackML_State](E_PackML_State-%28DUT%29-GSBF_Common)| `` | Requested state |
 | `bStateComplete` |`BOOL`| `` | SC; Local state and children have state complete (to parent) |
-| `nActSubState` |`INT`| `` |  |
+| `nActSubState` |`INT`| `` | Active substate |
 | `bAlwStateChange` |`BOOL`| `` | From parent |
-| `bModeChangeInProcess` |`BOOL`| `` |  |
-| `stReqCntrlCmd` |[ST_PackML_CntrlCmdBits](ST_PackML_CntrlCmdBits-%28DUT%29-GSBF_Common)| `` |  |
-| `eActCntrlCmd` |[E_PackML_CntrlCmd](E_PackML_CntrlCmd-%28DUT%29-GSBF_Common)| `` |  |
-| `bStateEntry` |`BOOL`| `` |  |
-| `bStateChangeInProcess` |`BOOL`| `` |  |
-| `tmStateTime` |`TIME`| `` |  |
-| `nReqSubState` |`INT`| `` |  |
-| `bSubStateEntry` |`BOOL`| `` |  |
-| `bChildrenStateComplete` |`BOOL`| `` |  |
+| `bModeChangeInProcess` |`BOOL`| `` | Mode change in progress |
+| `stReqCntrlCmd` |[ST_PackML_CntrlCmdBits](ST_PackML_CntrlCmdBits-%28DUT%29-GSBF_Common)| `` | Requested control command bits |
+| `eActCntrlCmd` |[E_PackML_CntrlCmd](E_PackML_CntrlCmd-%28DUT%29-GSBF_Common)| `` | Active control command |
+| `bStateEntry` |`BOOL`| `` | TRUE on state entry |
+| `bStateChangeInProcess` |`BOOL`| `` | State change in progress |
+| `tmStateTime` |`TIME`| `` | Time in current state |
+| `nReqSubState` |`INT`| `` | Requested substate |
+| `bSubStateEntry` |`BOOL`| `` | TRUE on substate entry |
+| `bChildrenStateComplete` |`BOOL`| `` | All children state complete |
 

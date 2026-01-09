@@ -28,6 +28,7 @@ classDiagram
         +p_bStaValueRawOsf : BOOL
         +p_bStaValueRawOsr : BOOL
         +p_itfConfig : ITF_DigitalInput_Config
+        +m_Force() BOOL
         +m_Simulation() BOOL
     }
 
@@ -48,6 +49,22 @@ classDiagram
 | `p_bStaValueRawOsr` | `BOOL` | Unfiltered value input (can be inverted) one shot rising edge raw value input |
 | `p_itfConfig` | [ITF_DigitalInput_Config](ITF_DigitalInput_Config-%28ITF%29-GSBF_Common) | Gets the interface to the configuration |
 ## Methods
+
+<details>
+<summary><strong>m_Force</strong> → BOOL</summary>
+
+Auto-generated description for Force (returns BOOL).
+
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_bForce` | `BOOL` | INPUT | Set in force mode |
+| `i_bValue` | `BOOL` | INPUT | force value |
+
+#### Returns
+**BOOL** - s BOOL).
+</details>
 
 <details>
 <summary><strong>m_Simulation</strong> → BOOL</summary>

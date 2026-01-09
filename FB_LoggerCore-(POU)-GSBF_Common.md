@@ -73,7 +73,7 @@ classDiagram
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_eSeverityLevel` | `E_LogSeverity` |  | minimum Severity level to log |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>
@@ -84,8 +84,8 @@ Method to add BOOL parameter to logger.<br>Takes parameter name and value as inp
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sParamName` | `T_MaxString` | INPUT |  |
-| `i_bValue` | `BOOL` | INPUT |  |
+| `i_sParamName` | `T_MaxString` | INPUT | Parameter name |
+| `i_bValue` | `BOOL` | INPUT | force value |
 </details>
 <details>
 <summary><strong>m_AddIntParam</strong></summary>
@@ -95,8 +95,8 @@ Method to add INT parameter to logger.<br>Takes parameter name and value as inpu
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sParamName` | `T_MaxString` | INPUT |  |
-| `i_nValue` | `LINT` | INPUT |  |
+| `i_sParamName` | `T_MaxString` | INPUT | Parameter name |
+| `i_nValue` | `LINT` | INPUT | Value |
 </details>
 <details>
 <summary><strong>m_AddLogger</strong> → BOOL</summary>
@@ -106,7 +106,7 @@ Auto-generated description for AddLogger (returns BOOL).
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfLogger` | `ITF_FB_LogWriter` | INPUT |  |
+| `i_itfLogger` | `ITF_FB_LogWriter` | INPUT | Logger interface |
 #### Returns
 **BOOL**
 </details>
@@ -118,8 +118,8 @@ Method to add parameters to logger.<br>Takes parameters name and value as input.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sParamName` | `T_MaxString` | INPUT |  |
-| `i_Value` | `ANY` | INPUT |  |
+| `i_sParamName` | `T_MaxString` | INPUT | Parameter name |
+| `i_Value` | `ANY` | INPUT | Value |
 </details>
 <details>
 <summary><strong>m_AddRealParam</strong></summary>
@@ -129,8 +129,8 @@ Method to add REAL parameter to logger.<br>Takes parameter name and value as inp
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sParamName` | `T_MaxString` | INPUT |  |
-| `i_fValue` | `LREAL` | INPUT |  |
+| `i_sParamName` | `T_MaxString` | INPUT | Parameter name |
+| `i_fValue` | `LREAL` | INPUT | force value |
 </details>
 <details>
 <summary><strong>m_AddRealParamRound</strong></summary>
@@ -140,9 +140,9 @@ Method to add rounded REAL parameter to logger.<br>Takes parameter name, paramet
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sParamName` | `T_MaxString` | INPUT |  |
-| `i_fValue` | `LREAL` | INPUT |  |
-| `i_nNumerOfDecimals` | `INT` | INPUT |  |
+| `i_sParamName` | `T_MaxString` | INPUT | Parameter name |
+| `i_fValue` | `LREAL` | INPUT | force value |
+| `i_nNumerOfDecimals` | `INT` | INPUT | Numer of decimals |
 </details>
 <details>
 <summary><strong>m_AddStringParam</strong></summary>
@@ -152,8 +152,8 @@ Method to add STRING parameter to logger.<br>Takes parameter name and value as i
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sParamName` | `T_MaxString` | INPUT |  |
-| `i_sValue` | `T_MaxString` | INPUT |  |
+| `i_sParamName` | `T_MaxString` | INPUT | Parameter name |
+| `i_sValue` | `T_MaxString` | INPUT | Value |
 </details>
 <details>
 <summary><strong>m_AddUIntParam</strong></summary>
@@ -163,8 +163,8 @@ Method to add UINT parameter to logger.<br>Takes parameter name and value as inp
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sParamName` | `T_MaxString` | INPUT |  |
-| `i_nValue` | `ULINT` | INPUT |  |
+| `i_sParamName` | `T_MaxString` | INPUT | Parameter name |
+| `i_nValue` | `ULINT` | INPUT | Value |
 </details>
 <details>
 <summary><strong>m_AddWordParam</strong></summary>
@@ -174,8 +174,8 @@ Method to add WORD parameter to logger.<br>Takes parameter name and value as inp
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sParamName` | `T_MaxString` | INPUT |  |
-| `i_nValue` | `LWORD` | INPUT |  |
+| `i_sParamName` | `T_MaxString` | INPUT | Parameter name |
+| `i_nValue` | `LWORD` | INPUT | Value |
 </details>
 <details>
 <summary><strong>m_Direct</strong></summary>
@@ -185,11 +185,11 @@ Method that logs the message directly, it only writes the header of the logger w
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_eSeverity` | `E_LogSeverity` | INPUT |  |
-| `i_sPosition` | `T_MaxString` | INPUT |  |
-| `i_sPouName` | `T_MaxString` | INPUT |  |
-| `i_sInstance` | `T_MaxString` | INPUT |  |
-| `i_sDescription` | `T_MaxString` | INPUT |  |
+| `i_eSeverity` | `E_LogSeverity` | INPUT | Severity |
+| `i_sPosition` | `T_MaxString` | INPUT | Position |
+| `i_sPouName` | `T_MaxString` | INPUT | POU name |
+| `i_sInstance` | `T_MaxString` | INPUT | Instance |
+| `i_sDescription` | `T_MaxString` | INPUT | Description |
 </details>
 <details>
 <summary><strong>m_Finish</strong></summary>
@@ -199,7 +199,7 @@ Method to write the log string containing the header and possible parameters. <b
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_eSeverity` | `E_LogSeverity` | INPUT |  |
+| `i_eSeverity` | `E_LogSeverity` | INPUT | Severity |
 </details>
 <details>
 <summary><strong>m_FinishDebug</strong></summary>
@@ -239,10 +239,10 @@ Method to add the header to the logger.<br>Takes as input the instance name, the
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sPosition` | `T_MaxString` | INPUT |  |
-| `i_sPouName` | `T_MaxString` | INPUT |  |
-| `i_sInstance` | `T_MaxString` | INPUT |  |
-| `i_sDescription` | `T_MaxString` | INPUT |  |
+| `i_sPosition` | `T_MaxString` | INPUT | Position |
+| `i_sPouName` | `T_MaxString` | INPUT | POU name |
+| `i_sInstance` | `T_MaxString` | INPUT | Instance |
+| `i_sDescription` | `T_MaxString` | INPUT | Description |
 </details>
 <details>
 <summary><strong>m_Main</strong></summary>

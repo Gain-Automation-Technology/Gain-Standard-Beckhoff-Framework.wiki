@@ -41,8 +41,8 @@ Auto-generated description for AddParam (returns BOOL).
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sParamName` | `T_MaxString` | INPUT |  |
-| `i_sValue` | `T_MaxString` | INPUT |  |
+| `i_sParamName` | `T_MaxString` | INPUT | Parameter name |
+| `i_sValue` | `T_MaxString` | INPUT | Value |
 
 #### Returns
 **BOOL** - s BOOL).
@@ -57,7 +57,7 @@ Auto-generated description for Finish (returns BOOL).
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_eSeverity` | [E_LogSeverity](E_LogSeverity-%28DUT%29-GSBF_Common) | INPUT |  |
+| `i_eSeverity` | [E_LogSeverity](E_LogSeverity-%28DUT%29-GSBF_Common) | INPUT | Severity |
 
 #### Returns
 **BOOL** - s BOOL).
@@ -72,10 +72,10 @@ Auto-generated description for InitLog.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sPosition` | `T_MaxString` | INPUT |  |
-| `i_sPouName` | `T_MaxString` | INPUT |  |
-| `i_sInstance` | `T_MaxString` | INPUT |  |
-| `i_sDescription` | `T_MaxString` | INPUT |  |
+| `i_sPosition` | `T_MaxString` | INPUT | Position |
+| `i_sPouName` | `T_MaxString` | INPUT | POU name |
+| `i_sInstance` | `T_MaxString` | INPUT | Instance |
+| `i_sDescription` | `T_MaxString` | INPUT | Description |
 
 </details>
 

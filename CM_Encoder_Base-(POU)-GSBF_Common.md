@@ -28,7 +28,6 @@ classDiagram
     class CM_Encoder_Base {
         +i_bReqEnable : BOOL [FB_CM_Base]
         +i_bReqReset : BOOL [FB_CM_Base]
-        +i_bAlwManualCtrl : BOOL [FB_CM_Base]
         +i_bReqSimulation : BOOL [FB_CM_Base]
         +i_itfAlarmCollector_Parent : ITF_AlarmCollector [FB_CM_Base]
         +p_anActiveCamTables : ARRAY [0..7] OF UINT
@@ -47,8 +46,8 @@ classDiagram
         +p_rstAxisRef : REFERENCE TO AXIS_REF
         +p_rstAxisStatus : REFERENCE TO ST_AxisStatus
         +p_stNcToPlc : NCTOPLC_AXIS_REF
-        +p_bAlwManualCtrl : bool [FB_CM_Base]
         +p_bStaEnable : BOOL [FB_CM_Base]
+        +p_bStaSimulation : BOOL [FB_CM_Base]
         +p_eAlarmState : E_Alarm_Severity [FB_CM_Base]
         +p_itfAlarmCollector : ITF_AlarmCollector [FB_CM_Base]
         +p_sInstancePath : T_MaxString [FB_Base]
@@ -65,7 +64,6 @@ classDiagram
         +m_setServoCommandError()
         +m_UpdateAxisState()
         +m_WritePositionBias()
-        +m_AddHmi() : ITF_Hmi_Base [FB_CM_Base]
     }
 
     class FB_CM_Base {
@@ -85,7 +83,6 @@ classDiagram
 | ---- | ---- | -------------- | ----------- |
 | `i_bReqEnable` | `BOOL` | FB_CM_Base | Request to enable the module. When not enabled then all actions and alarms are disabled. |
 | `i_bReqReset` | `BOOL` | FB_CM_Base | Request reset of all alarms. |
-| `i_bAlwManualCtrl` | `BOOL` | FB_CM_Base | Allow manual control from HMI block |
 | `i_bReqSimulation` | `BOOL` | FB_CM_Base | Request simulation, no hardware used/needed |
 | `i_itfAlarmCollector_Parent` | `ITF_AlarmCollector` | FB_CM_Base | Interface of the parent alarm collector |
 
@@ -111,16 +108,16 @@ classDiagram
 | `p_fStaModuloActPos` | `LREAL` |  | Get actual position modulo |
 | `p_nStaModuloActTurns` | `DINT` |  | Get turns modulo |
 | `p_nStaNCErrorCode` | `UDINT` |  | Get s_nNCError |
-| `p_pIQAxis` | `POINTER TO AXIS_REF` |  |  |
+| `p_pIQAxis` | `POINTER TO AXIS_REF` |  | Get pointer to IQ_Axis. |
 | `p_rstAxisParameterSet` | `REFERENCE TO ST_AxisParameterSet` |  | Get reference of s_stParameterSet |
 | `p_rstAxisRef` | `REFERENCE TO AXIS_REF` |  | Get reference of IQ_Axis |
 | `p_rstAxisStatus` | `REFERENCE TO ST_AxisStatus` |  | Get reference of IQ_Axis.Status |
 | `p_stNcToPlc` | `NCTOPLC_AXIS_REF` |  | Get values of NCTOPLC |
-| `p_bAlwManualCtrl` | `bool` | FB_CM_Base | Get 'Allow Manual Control'  status |
-| `p_bStaEnable` | `BOOL` | FB_CM_Base | Get 'Enabled'  status |
+| `p_bStaEnable` | `BOOL` | FB_CM_Base | Get 'Enabled' status. |
+| `p_bStaSimulation` | `BOOL` | FB_CM_Base | Simulation active status. |
 | `p_eAlarmState` | `E_Alarm_Severity` | FB_CM_Base | Highest active alarm state |
 | `p_itfAlarmCollector` | `ITF_AlarmCollector` | FB_CM_Base | Status of the Alarm Collector |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>
@@ -141,7 +138,7 @@ Calibrate the axis <br>Returns TRUE when calculation is ready.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `q_fStaBiasOffset` | `LREAL` | OUTPUT |  |
+| `q_fStaBiasOffset` | `LREAL` | OUTPUT | Status bias offset |
 </details>
 <details>
 <summary><strong>m_FastTask</strong></summary>
@@ -249,16 +246,4 @@ Write position bias. <br>Uses the Beckhoff library function MC_Home.<br>Write th
 |------|------|-----------|-------------|
 | `i_bCmdExecute` | `BOOL` | INPUT | Re-start sequencer, one cycle high |
 | `i_bForceReference` | `BOOL` | INPUT | Do allways a reference also when the axis is already referenced |
-</details>
-<details>
-<summary><strong>m_AddHmi <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong> → <a href="ITF_Hmi_Base-%28ITF%29-GSBF_Common">ITF_Hmi_Base</a></summary>
-
-Method to add HMI.<br>Returns TRUE if HMI is added.
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_itfHmi` | `ITF_Hmi_Base` | INPUT | Hmi interface |
-#### Returns
-**ITF_Hmi_Base**
 </details>

@@ -66,7 +66,7 @@ classDiagram
 | `p_itfDoStackLight_Red` | `ITF_DigitalOutput_Config` |  | Get/Set configuration |
 | `p_itfDoStackLight_White` | `ITF_DigitalOutput_Config` |  | Get/Set configuration |
 | `p_tmStackLight_FlashTime` | `TIME` |  | Get/Set configuration |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>

@@ -67,7 +67,7 @@ Auto-generated description for AddExtension (returns BOOL).
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_ItfExtension` | [ITF_AlarmHandlerExtension](ITF_AlarmHandlerExtension-%28ITF%29-GSBF_Common) | INPUT |  |
+| `i_ItfExtension` | [ITF_AlarmHandlerExtension](ITF_AlarmHandlerExtension-%28ITF%29-GSBF_Common) | INPUT | Extension interface |
 
 #### Returns
 **BOOL** - s BOOL).

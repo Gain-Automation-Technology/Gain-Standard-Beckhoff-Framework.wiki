@@ -32,10 +32,10 @@ classDiagram
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
-| `None` |``| `0` |  |
-| `Verbose` |``| `Param_Alarms.c_nVerboseStart` |  |
-| `Info` |``| `Param_Alarms.c_nInfoStart` |  |
-| `Warning` |``| `Param_Alarms.c_nWarningStart` |  |
-| `Error` |``| `Param_Alarms.c_nErrorStart` |  |
-| `Critical` |``| `Param_Alarms.c_nCriticalStart` |  |
+| `None` |``| `0` | None |
+| `Verbose` |``| `Param_Alarms.c_nVerboseStart` | Verbose |
+| `Info` |``| `Param_Alarms.c_nInfoStart` | Info |
+| `Warning` |``| `Param_Alarms.c_nWarningStart` | Warning |
+| `Error` |``| `Param_Alarms.c_nErrorStart` | Error |
+| `Critical` |``| `Param_Alarms.c_nCriticalStart` | Critical |
 

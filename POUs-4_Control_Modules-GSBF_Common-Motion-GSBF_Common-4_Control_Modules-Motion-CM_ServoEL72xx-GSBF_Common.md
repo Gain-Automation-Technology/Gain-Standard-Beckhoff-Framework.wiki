@@ -7,10 +7,6 @@
 
 
 ## 📁 Subfolders
-- [4_Control_Modules / Motion / CM_ServoEL72xx / _Alarms (GSBF_Common)](4_Control_Modules-Motion-CM_ServoEL72xx-_Alarms-GSBF_Common)
-
-- [4_Control_Modules / Motion / CM_ServoEL72xx / _Config (GSBF_Common)](4_Control_Modules-Motion-CM_ServoEL72xx-_Config-GSBF_Common)
-
 - [4_Control_Modules / Motion / CM_ServoEL72xx / _Hardware (GSBF_Common)](4_Control_Modules-Motion-CM_ServoEL72xx-_Hardware-GSBF_Common)
 
 ## Function Blocks

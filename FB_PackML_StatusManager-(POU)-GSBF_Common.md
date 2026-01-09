@@ -61,9 +61,9 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bStaEnabled` | `BOOL` |  |  |
-| `p_itfStatusManager` | `ITF_PackML_StatusManager` |  |  |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_bStaEnabled` | `BOOL` |  | PackML enabled status. |
+| `p_itfStatusManager` | `ITF_PackML_StatusManager` |  | PackML status manager interface. |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>
@@ -74,7 +74,7 @@ Auto-generated description for AddChild (returns BOOL).
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfChild` | `ITF_PackML_Child` | INPUT |  |
+| `i_itfChild` | `ITF_PackML_Child` | INPUT | Child interface |
 #### Returns
 **BOOL**
 </details>

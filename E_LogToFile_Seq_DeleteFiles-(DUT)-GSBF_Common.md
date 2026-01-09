@@ -17,11 +17,11 @@ classDiagram
         <<enumeration>>
         Idle = c_nSeqIdle
         Start = c_nSeqStart
-        GetFileInfo
-        CheckFileInfo
-        GetNextFile
-        DeleteFile
-        AbortFileSearch
+        GetFileInfo,
+        CheckFileInfo,
+        GetNextFile,
+        DeleteFile,
+        AbortFileSearch,
         Ready = c_nSeqReady
         Error = c_nSeqError
     }
@@ -35,13 +35,13 @@ classDiagram
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
-| `Idle` |``| `c_nSeqIdle` |  |
-| `Start` |``| `c_nSeqStart` |  |
-| `GetFileInfo` |``| `` |  |
-| `CheckFileInfo` |``| `` |  |
-| `GetNextFile` |``| `` |  |
-| `DeleteFile` |``| `` |  |
-| `AbortFileSearch` |``| `` |  |
-| `Ready` |``| `c_nSeqReady` |  |
-| `Error` |``| `c_nSeqError` |  |
+| `Idle` |``| `c_nSeqIdle` | Idle step, do nothing |
+| `Start` |``| `c_nSeqStart` | First step executed after a start osr of the sequence |
+| `GetFileInfo,` |``| `` | Read info for current file |
+| `CheckFileInfo,` |``| `` | Validate file info against delete criteria |
+| `GetNextFile,` |``| `` | Advance to the next file |
+| `DeleteFile,` |``| `` | Delete the current file |
+| `AbortFileSearch,` |``| `` | Stop search/delete early |
+| `Ready` |``| `c_nSeqReady` | Sequence is ready. |
+| `Error` |``| `c_nSeqError` | Sequence is in error step. |
 

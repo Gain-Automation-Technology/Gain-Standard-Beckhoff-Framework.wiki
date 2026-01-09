@@ -17,11 +17,11 @@ classDiagram
         <<enumeration>>
         Idle = c_nSeqIdle
         Start = c_nSeqStart
-        SetPosition
-        SetHomeFlag
-        StartHoming
-        Stop
-        Abort
+        SetPosition,
+        SetHomeFlag,
+        StartHoming,
+        Stop,
+        Abort,
         Ready = c_nSeqReady
         Error = c_nSeqError
     }
@@ -37,11 +37,11 @@ classDiagram
 | ---- | ---- | ---- | ----------- |
 | `Idle` |``| `c_nSeqIdle` | Idle step, do nothing |
 | `Start` |``| `c_nSeqStart` | First step executed after a reset of the sequence |
-| `SetPosition` |``| `` |  |
-| `SetHomeFlag` |``| `` |  |
-| `StartHoming` |``| `` |  |
-| `Stop` |``| `` |  |
-| `Abort` |``| `` |  |
+| `SetPosition,` |``| `` | set position, only used when no fysical axis is configured |
+| `SetHomeFlag,` |``| `` | Set home flag to homed |
+| `StartHoming,` |``| `` | Start beckhoff MC_Home sequence |
+| `Stop,` |``| `` | Stop homing, after homing error |
+| `Abort,` |``| `` | Abort homing, after homing abort command |
 | `Ready` |``| `c_nSeqReady` | Module is ready, ready step is only executed once |
 | `Error` |``| `c_nSeqError` | Module has an error, error step is only executed once |
 

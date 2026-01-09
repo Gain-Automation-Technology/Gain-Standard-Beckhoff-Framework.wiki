@@ -7,7 +7,7 @@
 
 
 ## 📁 Subfolders
-- [1_Management_Layer / MachineControlsManagement / _Config (GSBF_Common)](1_Management_Layer-MachineControlsManagement-_Config-GSBF_Common)
+- [1_Management_Layer / MachineControlsManagement / PushButtonControl (GSBF_Common)](1_Management_Layer-MachineControlsManagement-PushButtonControl-GSBF_Common)
 
 ## Function Blocks
 - [FB_MachineControlsManager](FB_MachineControlsManager-(POU)-GSBF_Common)

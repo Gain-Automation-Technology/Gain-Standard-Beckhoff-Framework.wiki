@@ -7,15 +7,13 @@
 
 
 ## 📁 Subfolders
-- [5_Auxiliary / Ethercat / EtherCat_Diagnostics (GSBF_Common)](5_Auxiliary-Ethercat-EtherCat_Diagnostics-GSBF_Common)
+- [5_Auxiliary / Ethercat / _Alarms (GSBF_Common)](5_Auxiliary-Ethercat-_Alarms-GSBF_Common)
 
-- [5_Auxiliary / Ethercat / EtherCat_DisableSlaveAlarm (GSBF_Common)](5_Auxiliary-Ethercat-EtherCat_DisableSlaveAlarm-GSBF_Common)
+- [5_Auxiliary / Ethercat / _Config (GSBF_Common)](5_Auxiliary-Ethercat-_Config-GSBF_Common)
 
-- [5_Auxiliary / Ethercat / EtherCat_FrameDiag (GSBF_Common)](5_Auxiliary-Ethercat-EtherCat_FrameDiag-GSBF_Common)
+- [5_Auxiliary / Ethercat / _Statistics (GSBF_Common)](5_Auxiliary-Ethercat-_Statistics-GSBF_Common)
 
-- [5_Auxiliary / Ethercat / EtherCat_Master (GSBF_Common)](5_Auxiliary-Ethercat-EtherCat_Master-GSBF_Common)
-
-- [5_Auxiliary / Ethercat / EtherCat_MasterInfo (GSBF_Common)](5_Auxiliary-Ethercat-EtherCat_MasterInfo-GSBF_Common)
-
-- [5_Auxiliary / Ethercat / EtherCat_NetworkStatus (GSBF_Common)](5_Auxiliary-Ethercat-EtherCat_NetworkStatus-GSBF_Common)
+## Function Blocks
+- [FB_EthercatDiagnositics](FB_EthercatDiagnositics-(POU)-GSBF_Common)
+- [FB_EtherCatMasterDiag](FB_EtherCatMasterDiag-(POU)-GSBF_Common)
 

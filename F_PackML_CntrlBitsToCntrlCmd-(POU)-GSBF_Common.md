@@ -31,8 +31,8 @@ classDiagram
 ## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
-| `i_stCntrlBits` | `ST_PackML_CntrlCmdBits` |  |  |
-| `i_eActState` | `E_PackML_State` |  |  |
+| `i_stCntrlBits` | `ST_PackML_CntrlCmdBits` |  | Cntrl bits |
+| `i_eActState` | `E_PackML_State` |  | Actual state |
 
 
 

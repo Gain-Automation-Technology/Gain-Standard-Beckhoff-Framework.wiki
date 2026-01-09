@@ -28,15 +28,13 @@ classDiagram
     class FB_CM_Base {
         +i_bReqEnable : BOOL
         +i_bReqReset : BOOL
-        +i_bAlwManualCtrl : BOOL
         +i_bReqSimulation : BOOL
         +i_itfAlarmCollector_Parent : ITF_AlarmCollector
-        +p_bAlwManualCtrl : bool
         +p_bStaEnable : BOOL
+        +p_bStaSimulation : BOOL
         +p_eAlarmState : E_Alarm_Severity
         +p_itfAlarmCollector : ITF_AlarmCollector
         +p_sInstancePath : T_MaxString [FB_Base]
-        +m_AddHmi()
         +m_Main()
     }
 
@@ -57,7 +55,6 @@ classDiagram
 | ---- | ---- | -------------- | ----------- |
 | `i_bReqEnable` | `BOOL` |  | Request to enable the module. When not enabled then all actions and alarms are disabled. |
 | `i_bReqReset` | `BOOL` |  | Request reset of all alarms. |
-| `i_bAlwManualCtrl` | `BOOL` |  | Allow manual control from HMI block |
 | `i_bReqSimulation` | `BOOL` |  | Request simulation, no hardware used/needed |
 | `i_itfAlarmCollector_Parent` | `ITF_AlarmCollector` |  | Interface of the parent alarm collector |
 
@@ -72,23 +69,13 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bAlwManualCtrl` | `bool` |  | Get 'Allow Manual Control'  status |
-| `p_bStaEnable` | `BOOL` |  | Get 'Enabled'  status |
+| `p_bStaEnable` | `BOOL` |  | Get 'Enabled' status. |
+| `p_bStaSimulation` | `BOOL` |  | Simulation active status. |
 | `p_eAlarmState` | `E_Alarm_Severity` |  | Highest active alarm state |
 | `p_itfAlarmCollector` | `ITF_AlarmCollector` |  | Status of the Alarm Collector |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
-<details>
-<summary><strong>m_AddHmi</strong></summary>
-
-Method to add HMI.<br>Returns TRUE if HMI is added.
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_itfHmi` | `ITF_Hmi_Base` | INPUT | Hmi interface |
-</details>
 <details>
 <summary><strong>m_Main</strong></summary>
 

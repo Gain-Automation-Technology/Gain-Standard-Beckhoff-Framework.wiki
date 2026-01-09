@@ -16,9 +16,9 @@ classDiagram
     class E_CreateDirectorySeq {
         <<enumeration>>
         Init = 0
-        Start
-        CreatePath
-        CreatePathBusy
+        Start,
+        CreatePath,
+        CreatePathBusy,
         Ready = 10000
         Error = 20000
     }
@@ -32,10 +32,10 @@ classDiagram
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
-| `Init` |``| `0` |  |
-| `Start` |``| `` |  |
-| `CreatePath` |``| `` |  |
-| `CreatePathBusy` |``| `` |  |
-| `Ready` |``| `10000` |  |
-| `Error` |``| `20000` |  |
+| `Init` |``| `0` | Reset sequence state |
+| `Start,` |``| `` | Start request received |
+| `CreatePath,` |``| `` | Trigger directory creation |
+| `CreatePathBusy,` |``| `` | Wait until create operation completes |
+| `Ready` |``| `10000` | Sequence completed successfully |
+| `Error` |``| `20000` | Sequence completed with error |
 

@@ -34,13 +34,12 @@ classDiagram
         +i_bDisableAxis : BOOL [CM_Servo_Base]
         +i_bReqEnable : BOOL [FB_CM_Base]
         +i_bReqReset : BOOL [FB_CM_Base]
-        +i_bAlwManualCtrl : BOOL [FB_CM_Base]
         +i_bReqSimulation : BOOL [FB_CM_Base]
         +i_itfAlarmCollector_Parent : ITF_AlarmCollector [FB_CM_Base]
         +p_bStaBrakeUnlocked : BOOL
         +p_fStaActTorque : LREAL
-        +p_itfAlarms : ITF_CM_ServoEL72xx_Alarms
-        +p_itfConfig : ITF_CM_ServoEL72XX_Config
+        +p_itfAlarms : ITF_CM_ServoDrive_Alarms
+        +p_itfConfig : ITF_CM_ServoDrive_Config
         +p_itfHardware : ITF_CM_ServoEL72xx_Hardware
         +p_itfStaReferenceSensor : ITF_DigitalInput
         +p_itfStatistics : ITF_CM_Base_Statistics
@@ -73,8 +72,8 @@ classDiagram
         +p_rstAxisRef : REFERENCE TO AXIS_REF [CM_Encoder_Base]
         +p_rstAxisStatus : REFERENCE TO ST_AxisStatus [CM_Encoder_Base]
         +p_stNcToPlc : NCTOPLC_AXIS_REF [CM_Encoder_Base]
-        +p_bAlwManualCtrl : bool [FB_CM_Base]
         +p_bStaEnable : BOOL [FB_CM_Base]
+        +p_bStaSimulation : BOOL [FB_CM_Base]
         +p_eAlarmState : E_Alarm_Severity [FB_CM_Base]
         +p_itfAlarmCollector : ITF_AlarmCollector [FB_CM_Base]
         +p_sInstancePath : T_MaxString [FB_Base]
@@ -109,7 +108,6 @@ classDiagram
         +m_SetPosition() : BOOL [CM_Encoder_Base]
         +m_setServoCommandError() [CM_Encoder_Base]
         +m_WritePositionBias() : BOOL [CM_Encoder_Base]
-        +m_AddHmi() : ITF_Hmi_Base [FB_CM_Base]
     }
 
     class CM_Servo_Base {
@@ -117,11 +115,11 @@ classDiagram
 
     CM_ServoEL72XX --|> CM_Servo_Base : extends
 
-    class ITF_CM_ServoEL72XX {
+    class ITF_CM_ServoDrive {
         <<interface>>
     }
 
-    CM_ServoEL72XX ..|> ITF_CM_ServoEL72XX : implements
+    CM_ServoEL72XX ..|> ITF_CM_ServoDrive : implements
 ```
 
 ## Inputs
@@ -135,7 +133,6 @@ classDiagram
 | `i_bDisableAxis` | `BOOL` | CM_Servo_Base | Used for external disableling of axis |
 | `i_bReqEnable` | `BOOL` | FB_CM_Base | Request to enable the module. When not enabled then all actions and alarms are disabled. |
 | `i_bReqReset` | `BOOL` | FB_CM_Base | Request reset of all alarms. |
-| `i_bAlwManualCtrl` | `BOOL` | FB_CM_Base | Allow manual control from HMI block |
 | `i_bReqSimulation` | `BOOL` | FB_CM_Base | Request simulation, no hardware used/needed |
 | `i_itfAlarmCollector_Parent` | `ITF_AlarmCollector` | FB_CM_Base | Interface of the parent alarm collector |
 
@@ -152,8 +149,8 @@ classDiagram
 | ---- | ---- | ---------- | ----------- |
 | `p_bStaBrakeUnlocked` | `BOOL` |  | Get the status of the brake. TRUE = unlocked, FALSE = locked. |
 | `p_fStaActTorque` | `LREAL` |  | Get fActualTorque |
-| `p_itfAlarms` | `ITF_CM_ServoEL72xx_Alarms` |  | Gets the interface to the alarms |
-| `p_itfConfig` | `ITF_CM_ServoEL72XX_Config` |  | Gets the interface to the configuration |
+| `p_itfAlarms` | `ITF_CM_ServoDrive_Alarms` |  | Gets the interface to the alarms |
+| `p_itfConfig` | `ITF_CM_ServoDrive_Config` |  | Gets the interface to the configuration |
 | `p_itfHardware` | `ITF_CM_ServoEL72xx_Hardware` |  | Gets the interface to the hardware |
 | `p_itfStaReferenceSensor` | `ITF_DigitalInput` |  | Get the interface of the reference sensor. |
 | `p_itfStatistics` | `ITF_CM_Base_Statistics` |  | Gets the interface to the Statistics |
@@ -181,16 +178,16 @@ classDiagram
 | `p_fStaModuloActPos` | `LREAL` | CM_Encoder_Base | Get actual position modulo |
 | `p_nStaModuloActTurns` | `DINT` | CM_Encoder_Base | Get turns modulo |
 | `p_nStaNCErrorCode` | `UDINT` | CM_Encoder_Base | Get s_nNCError |
-| `p_pIQAxis` | `POINTER TO AXIS_REF` | CM_Encoder_Base |  |
+| `p_pIQAxis` | `POINTER TO AXIS_REF` | CM_Encoder_Base | Get pointer to IQ_Axis. |
 | `p_rstAxisParameterSet` | `REFERENCE TO ST_AxisParameterSet` | CM_Encoder_Base | Get reference of s_stParameterSet |
 | `p_rstAxisRef` | `REFERENCE TO AXIS_REF` | CM_Encoder_Base | Get reference of IQ_Axis |
 | `p_rstAxisStatus` | `REFERENCE TO ST_AxisStatus` | CM_Encoder_Base | Get reference of IQ_Axis.Status |
 | `p_stNcToPlc` | `NCTOPLC_AXIS_REF` | CM_Encoder_Base | Get values of NCTOPLC |
-| `p_bAlwManualCtrl` | `bool` | FB_CM_Base | Get 'Allow Manual Control'  status |
-| `p_bStaEnable` | `BOOL` | FB_CM_Base | Get 'Enabled'  status |
+| `p_bStaEnable` | `BOOL` | FB_CM_Base | Get 'Enabled' status. |
+| `p_bStaSimulation` | `BOOL` | FB_CM_Base | Simulation active status. |
 | `p_eAlarmState` | `E_Alarm_Severity` | FB_CM_Base | Highest active alarm state |
 | `p_itfAlarmCollector` | `ITF_AlarmCollector` | FB_CM_Base | Status of the Alarm Collector |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>
@@ -422,7 +419,7 @@ Starts a relative superimposed movement while the axis is already moving. <br>Us
 | `i_fVelocityProcess` | `LREAL` | INPUT | Mean process speed in the axis (>0).If the basic velocity during superposition is constant, the set axis velocity can be specified |
 | `i_fDistance` | `LREAL` | INPUT | Relative distance to catch up, may be positive and negative |
 | `i_fLength` | `LREAL` | INPUT | Distance over which the superimposed movement is available. |
-| `i_eAbortOption` | `E_SuperpositionAbortOption` | INPUT |  |
+| `i_eAbortOption` | `E_SuperpositionAbortOption` | INPUT | Abort option |
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 #### Returns
 **BOOL**
@@ -498,7 +495,7 @@ Calibrate the axis <br>Returns TRUE when calculation is ready.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `q_fStaBiasOffset` | `LREAL` | OUTPUT |  |
+| `q_fStaBiasOffset` | `LREAL` | OUTPUT | Status bias offset |
 #### Returns
 **LREAL**
 </details>
@@ -607,16 +604,4 @@ Write position bias. <br>Uses the Beckhoff library function MC_Home.<br>Write th
 | `i_bForceReference` | `BOOL` | INPUT | Do allways a reference also when the axis is already referenced |
 #### Returns
 **BOOL**
-</details>
-<details>
-<summary><strong>m_AddHmi <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong> → <a href="ITF_Hmi_Base-%28ITF%29-GSBF_Common">ITF_Hmi_Base</a></summary>
-
-Method to add HMI.<br>Returns TRUE if HMI is added.
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_itfHmi` | `ITF_Hmi_Base` | INPUT | Hmi interface |
-#### Returns
-**ITF_Hmi_Base**
 </details>

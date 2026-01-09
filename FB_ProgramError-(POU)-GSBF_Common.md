@@ -72,7 +72,7 @@ classDiagram
 | ---- | ---- | ---------- | ----------- |
 | `p_bStaError` | `BOOL` |  | If true, the alarm is active. |
 | `p_stLastErrorData` | `ST_ProgramError` |  | Data of the last program error |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>
@@ -88,7 +88,7 @@ Methode to set a program error and write to the logs
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sInstancePath` | `T_MaxString` | INPUT |  |
+| `i_sInstancePath` | `T_MaxString` | INPUT | Instance path |
 | `i_sMsgVar1` | `T_MaxString` | INPUT | 1th aditional alarm variable/text |
 | `i_sMsgVar2` | `T_MaxString` | INPUT | 2nd aditional alarm variable/text |
 | `i_sMsgVar3` | `T_MaxString` | INPUT | 3rd aditional alarm variable/text |

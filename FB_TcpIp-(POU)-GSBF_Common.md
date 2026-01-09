@@ -85,7 +85,7 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>
@@ -106,8 +106,8 @@ This method is used to send a message.<br>When it returns true the sending of th
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sDataToSend` | `STRING(255)` | INPUT |  |
-| `i_bRequireAcknowledgement` | `BOOL` | INPUT |  |
+| `i_sDataToSend` | `STRING(255)` | INPUT | Data to send |
+| `i_bRequireAcknowledgement` | `BOOL` | INPUT | Require acknowledgement |
 </details>
 <details>
 <summary><strong>m_SendAcknowledgeReceived</strong></summary>

@@ -27,6 +27,6 @@ classDiagram
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
-| `sInstanceName` |`T_MaxString`| `` |  |
-| `iftChild` |`ITF_PackML_Child`| `` |  |
+| `sInstanceName` |`T_MaxString`| `` | Instance name of the child |
+| `iftChild` |`ITF_PackML_Child`| `` | Child interface reference |
 

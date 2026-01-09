@@ -64,7 +64,7 @@ classDiagram
 | `p_itfReverse` | `ITF_DigitalOutput` |  | Get/Set hardware interface |
 | `p_itfStart` | `ITF_DigitalOutput` |  | Get/Set hardware interface |
 | `p_itfThThermOk` | `ITF_DigitalInput` |  | Get/Set hardware interface |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>

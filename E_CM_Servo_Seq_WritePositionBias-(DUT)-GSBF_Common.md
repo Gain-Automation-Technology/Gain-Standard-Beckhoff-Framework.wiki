@@ -17,13 +17,10 @@ classDiagram
         <<enumeration>>
         Idle = c_nSeqIdle
         Start = c_nSeqStart
-        WriteBiasReInitEncoder
-        WriteBiasWrite
-        SetPosition
-        SetReferenceFlag
-        StartReference
-        Stop
-        Abort
+        WriteBiasReInitEncoder,
+        WriteBiasWrite,
+        SetPosition,
+        SetReferenceFlag,
         Ready = c_nSeqReady
         Error = c_nSeqError
     }
@@ -39,13 +36,10 @@ classDiagram
 | ---- | ---- | ---- | ----------- |
 | `Idle` |``| `c_nSeqIdle` | Idle step, do nothing |
 | `Start` |``| `c_nSeqStart` | First step executed after a reset of the sequence |
-| `WriteBiasReInitEncoder` |``| `` |  |
-| `WriteBiasWrite` |``| `` |  |
-| `SetPosition` |``| `` |  |
-| `SetReferenceFlag` |``| `` |  |
-| `StartReference` |``| `` |  |
-| `Stop` |``| `` |  |
-| `Abort` |``| `` |  |
+| `WriteBiasReInitEncoder,` |``| `` | Reinit encoder parameters, this is nessesary before writing parameter. |
+| `WriteBiasWrite,` |``| `` | Write bias |
+| `SetPosition,` |``| `` | Simulation active, set postion directly instead of writing bias |
+| `SetReferenceFlag,` |``| `` | Simulation active, set home flag directly |
 | `Ready` |``| `c_nSeqReady` | Module is ready, ready step is only executed once |
 | `Error` |``| `c_nSeqError` | Module has an error, error step is only executed once |
 

@@ -32,8 +32,8 @@ classDiagram
 ## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
-| `i_fActualPosition` | `LREAL` |  |  |
-| `i_fMod` | `LREAL` |  |  |
+| `i_fActualPosition` | `LREAL` |  | Actual position |
+| `i_fMod` | `LREAL` |  | Modulo |
 
 
 

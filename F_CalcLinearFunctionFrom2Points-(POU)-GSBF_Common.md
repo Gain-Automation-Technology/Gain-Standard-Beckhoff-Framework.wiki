@@ -37,10 +37,10 @@ classDiagram
 ## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
-| `i_fx1` | `LREAL` |  |  |
-| `i_fy1` | `LREAL` |  |  |
-| `i_fx2` | `LREAL` |  |  |
-| `i_fy2` | `LREAL` |  |  |
+| `i_fx1` | `LREAL` |  | X1 |
+| `i_fy1` | `LREAL` |  | Y1 |
+| `i_fx2` | `LREAL` |  | X2 |
+| `i_fy2` | `LREAL` |  | Y2 |
 
 
 
@@ -48,8 +48,8 @@ classDiagram
 ## Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
-| `q_fa` | `LREAL` |  |  |
-| `q_fb` | `LREAL` |  |  |
+| `q_fa` | `LREAL` |  | Parameter a |
+| `q_fb` | `LREAL` |  | Parameter b |
 
 
 

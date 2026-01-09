@@ -7,10 +7,6 @@
 
 ---
 
-## 🔷 Data Types (DUTs)
-
-- [🔷 E_CM_Encoder_SeqWriteEncoderSettings](E_CM_Encoder_SeqWriteEncoderSettings-(DUT)-GSBF_Common)
-
 ## 🔌 Interfaces
 
 - [🔌 ITF_CM_Encoder](ITF_CM_Encoder-(ITF)-GSBF_Common)

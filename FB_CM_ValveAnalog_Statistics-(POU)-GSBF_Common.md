@@ -63,12 +63,12 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_tmMoving` | `TIME` |  |  |
-| `p_nCntOff` | `ULINT` | FB_CM_Valve_Base_Statistics |  |
-| `p_nCntOn` | `ULINT` | FB_CM_Valve_Base_Statistics |  |
-| `p_nCntRelease` | `ULINT` | FB_CM_Valve_Base_Statistics |  |
+| `p_tmMoving` | `TIME` |  | Valve moving time. |
+| `p_nCntOff` | `ULINT` | FB_CM_Valve_Base_Statistics | Number of off commands. |
+| `p_nCntOn` | `ULINT` | FB_CM_Valve_Base_Statistics | Number of on commands. |
+| `p_nCntRelease` | `ULINT` | FB_CM_Valve_Base_Statistics | Number of releases. |
 | `p_nCntFaults` | `ULINT` | FB_CM_Base_Statistics | Get/Set configuration |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>
@@ -84,7 +84,7 @@ Auto-generated description for SetMovingTime.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_tmTime` | `TIME` | INPUT |  |
+| `i_tmTime` | `TIME` | INPUT | Time |
 </details>
 <details>
 <summary><strong>m_IncOff <em>(inherited from <a href="FB_CM_Valve_Base_Statistics-%28POU%29-GSBF_Common">FB_CM_Valve_Base_Statistics</a>)</em></strong></summary>

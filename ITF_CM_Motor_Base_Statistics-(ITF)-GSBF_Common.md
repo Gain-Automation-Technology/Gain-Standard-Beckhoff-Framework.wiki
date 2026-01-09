@@ -55,7 +55,7 @@ Auto-generated description for AddRunTimeFwd.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_tmTime` | `LTIME` | INPUT |  |
+| `i_tmTime` | `LTIME` | INPUT | Time |
 
 </details>
 
@@ -68,7 +68,7 @@ Auto-generated description for AddRunTimeRev.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_tmTime` | `LTIME` | INPUT |  |
+| `i_tmTime` | `LTIME` | INPUT | Time |
 
 </details>
 

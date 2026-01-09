@@ -37,7 +37,7 @@ Gain Standard Beckhoff Framework or GSBF in shorthand. Contains many generic bui
 - [GSBF_Common](GSBF_Common-library)
 
 ### [GSBF_Common](GSBF_Common-library)
-Gain Standard Beckhoff Framework or GSBF in shorthand. Contains generic building blocks for implementing control software for machine and process installations.
+Gain Standard Beckhoff Framework or GSBF in shorthand. © 2025 Gain Automation Technology B.V. – MIT License
 
 **Used By:**
 - [GSBF_HMI](GSBF_HMI-library)

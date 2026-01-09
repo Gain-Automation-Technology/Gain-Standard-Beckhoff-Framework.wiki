@@ -35,14 +35,14 @@ classDiagram
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
-| `bReset` |`BOOL`| `` |  |
-| `bStart` |`BOOL`| `` |  |
-| `bStop` |`BOOL`| `` |  |
-| `bHold` |`BOOL`| `` |  |
-| `bUnhold` |`BOOL`| `` |  |
-| `bSuspend` |`BOOL`| `` |  |
-| `bUnsuspend` |`BOOL`| `` |  |
-| `bAbort` |`BOOL`| `` |  |
-| `bClear` |`BOOL`| `` |  |
-| `bComplete` |`BOOL`| `` |  |
+| `bReset` |`BOOL`| `` | Reset request |
+| `bStart` |`BOOL`| `` | Start request |
+| `bStop` |`BOOL`| `` | Stop request |
+| `bHold` |`BOOL`| `` | Hold request |
+| `bUnhold` |`BOOL`| `` | Unhold request |
+| `bSuspend` |`BOOL`| `` | Suspend request |
+| `bUnsuspend` |`BOOL`| `` | Unsuspend request |
+| `bAbort` |`BOOL`| `` | Abort request |
+| `bClear` |`BOOL`| `` | Clear request |
+| `bComplete` |`BOOL`| `` | Complete request |
 

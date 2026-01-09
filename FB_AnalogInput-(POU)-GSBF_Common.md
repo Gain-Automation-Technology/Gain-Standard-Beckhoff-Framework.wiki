@@ -33,6 +33,7 @@ classDiagram
         +p_itfConfig : ITF_AnalogInput_Config
         +p_sInstancePath : T_MaxString [FB_Base]
         +m_Filter() : LREAL // Filtered value used at q_fStaValue and p_fStaValue
+        +m_Force()
         +m_Main()
         +m_Simulation() : BOOL
     }
@@ -67,7 +68,7 @@ classDiagram
 | `p_fStaValue` | `LREAL` |  | Scaled  value of analogue input in engineering units |
 | `p_fStaValueRaw` | `LREAL` |  | Raw value of analogue input |
 | `p_itfConfig` | `ITF_AnalogInput_Config` |  | Gets the interface to the configuration |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>
@@ -81,6 +82,17 @@ Filter the scaled value by as filtertime
 | `i_fValue` | `LREAL` | INPUT | Scaled value |
 #### Returns
 **LREAL // Filtered value used at q_fStaValue and p_fStaValue**
+</details>
+<details>
+<summary><strong>m_Force</strong></summary>
+
+Method to turn the forcing on and set force value with i_bValue, overrules simulation mode.<br>Returns TRUE if forcing is turned ON.
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_bForce` | `BOOL` | INPUT | Set in force mode |
+| `i_fValue` | `LREAL` | INPUT | force value |
 </details>
 <details>
 <summary><strong>m_Main</strong></summary>

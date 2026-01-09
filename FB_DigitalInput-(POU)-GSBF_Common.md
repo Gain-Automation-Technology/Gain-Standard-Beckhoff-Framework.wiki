@@ -34,6 +34,7 @@ classDiagram
         +p_itfConfig : ITF_DigitalInput_Config
         +p_sInstancePath : T_MaxString [FB_Base]
         +m_Filter()
+        +m_Force()
         +m_Main()
         +m_Simulation()
     }
@@ -69,7 +70,7 @@ classDiagram
 | `p_bStaValueRawOsf` | `BOOL` |  | Unfiltered value input (can be inverted) one shot falling edge raw value input |
 | `p_bStaValueRawOsr` | `BOOL` |  | Unfiltered value input (can be inverted) one shot rising edge raw value input |
 | `p_itfConfig` | `ITF_DigitalInput_Config` |  | Gets the interface to the configuration |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>
@@ -80,7 +81,18 @@ Filter the input value by shift, on-delay and off-delay times <br>Returns filter
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bValue` | `BOOL` | INPUT |  |
+| `i_bValue` | `BOOL` | INPUT | force value |
+</details>
+<details>
+<summary><strong>m_Force</strong></summary>
+
+Method to turn the forcing on and set force value with i_bValue, overrules simulation mode.<br>Returns TRUE if forcing is turned ON.
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_bForce` | `BOOL` | INPUT | Set in force mode |
+| `i_bValue` | `BOOL` | INPUT | force value |
 </details>
 <details>
 <summary><strong>m_Main</strong></summary>

@@ -16,12 +16,12 @@ classDiagram
     class E_XML_Seq {
         <<enumeration>>
         Init = 0
-        Idle
-        Read
-        ReadDone
-        Write
-        WriteDone
-        Ready
+        Idle,
+        Read,
+        ReadDone,
+        Write,
+        WriteDone,
+        Ready,
         Error
     }
 
@@ -34,12 +34,12 @@ classDiagram
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
-| `Init` |``| `0` |  |
-| `Idle` |``| `` |  |
-| `Read` |``| `` |  |
-| `ReadDone` |``| `` |  |
-| `Write` |``| `` |  |
-| `WriteDone` |``| `` |  |
-| `Ready` |``| `` |  |
-| `Error` |``| `` |  |
+| `Init` |``| `0` | Initialize sequence state |
+| `Idle,` |``| `` | Idle, waiting for request |
+| `Read,` |``| `` | Start/read XML |
+| `ReadDone,` |``| `` | Read completed |
+| `Write,` |``| `` | Start/write XML |
+| `WriteDone,` |``| `` | Write completed |
+| `Ready,` |``| `` | Sequence completed successfully |
+| `Error` |``| `` | Sequence completed with error |
 

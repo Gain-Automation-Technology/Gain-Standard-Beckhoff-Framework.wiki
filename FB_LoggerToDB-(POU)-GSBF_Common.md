@@ -62,7 +62,7 @@ classDiagram
 | `p_eSeverityLevel` | `E_LogSeverity` |  | minimum Severity level to log |
 | `p_nCfgMaxBufferFlushIntervalMs` | `UINT` |  | Maximum time data stays in buffers in ms |
 | `p_sCfgSeparationChars` | `STRING(5)` |  | Separation chars between variables. Example ', ' |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>
@@ -73,8 +73,8 @@ Method to add parameters to logger.<br>Takes parameters name and value as input.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sParamName` | `T_MaxString` | INPUT |  |
-| `i_sValue` | `T_MaxString` | INPUT |  |
+| `i_sParamName` | `T_MaxString` | INPUT | Parameter name |
+| `i_sValue` | `T_MaxString` | INPUT | Value |
 </details>
 <details>
 <summary><strong>m_Finish</strong></summary>
@@ -84,7 +84,7 @@ Method to write the log string containing the header and possible parameters. <b
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_eSeverity` | `E_LogSeverity` | INPUT |  |
+| `i_eSeverity` | `E_LogSeverity` | INPUT | Severity |
 </details>
 <details>
 <summary><strong>m_InitLog</strong></summary>
@@ -94,10 +94,10 @@ Method to add the header to the logger.<br>Takes as input the instance name, the
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sPosition` | `T_MaxString` | INPUT |  |
-| `i_sPouName` | `T_MaxString` | INPUT |  |
-| `i_sInstance` | `T_MaxString` | INPUT |  |
-| `i_sDescription` | `T_MaxString` | INPUT |  |
+| `i_sPosition` | `T_MaxString` | INPUT | Position |
+| `i_sPouName` | `T_MaxString` | INPUT | POU name |
+| `i_sInstance` | `T_MaxString` | INPUT | Instance |
+| `i_sDescription` | `T_MaxString` | INPUT | Description |
 </details>
 <details>
 <summary><strong>m_Main</strong></summary>

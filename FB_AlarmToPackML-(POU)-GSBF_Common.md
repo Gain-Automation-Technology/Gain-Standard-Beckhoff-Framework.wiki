@@ -38,7 +38,7 @@ classDiagram
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_eAlarmState` | `E_Alarm_Severity` |  | Severity statusses of all connected alarm handlers |
-| `i_itfPackML_Command` | `ITF_PackML_Command` |  |  |
+| `i_itfPackML_Command` | `ITF_PackML_Command` |  | PackML command interface |
 
 
 

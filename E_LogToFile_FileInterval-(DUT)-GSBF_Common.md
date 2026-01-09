@@ -15,8 +15,8 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Logging/_DUTs/E_LogToFile_FileInterval.TcD
 classDiagram
     class E_LogToFile_FileInterval {
         <<enumeration>>
-        Day
-        Week
+        Day,
+        Week,
         Month
     }
 
@@ -29,7 +29,7 @@ classDiagram
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
-| `Day` |``| `` |  |
-| `Week` |``| `` |  |
-| `Month` |``| `` |  |
+| `Day,` |``| `` | Create a new log file every day |
+| `Week,` |``| `` | Create a new log file every week |
+| `Month` |``| `` | Create a new log file every month |
 

@@ -105,7 +105,7 @@ classDiagram
 ## Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
-| `q_stStatus` | `ST_PackML_Status` |  |  |
+| `q_stStatus` | `ST_PackML_Status` |  | Status |
 
 
 
@@ -114,23 +114,23 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bAlwStateChange` | `BOOL` |  |  |
-| `p_bCfgEnable` | `BOOL` |  |  |
-| `p_bStaEnabled` | `BOOL` |  |  |
-| `p_bStateComplete` | `BOOL` |  |  |
-| `p_bStateEntry` | `BOOL` |  |  |
-| `p_bSubStateEntry` | `BOOL` |  |  |
-| `p_eActCntrlCmd` | `E_PackML_CntrlCmd` |  |  |
-| `p_eActMode` | `E_PackML_Mode` |  |  |
-| `p_eActReqMode` | `E_PackML_Mode` |  |  |
-| `p_eActReqState` | `E_PackML_State` |  |  |
-| `p_eActState` | `E_PackML_State` |  |  |
-| `p_eReqMode` | `E_PackML_Mode` |  |  |
-| `p_itfStatusManager` | `ITF_PackML_StatusManager` |  |  |
-| `p_nActReqSubState` | `INT` |  |  |
-| `p_nActSubState` | `INT` |  |  |
-| `p_tmStateTime` | `TIME` |  |  |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_bAlwStateChange` | `BOOL` |  | State change allowed. |
+| `p_bCfgEnable` | `BOOL` |  | PackML enabled configuration. |
+| `p_bStaEnabled` | `BOOL` |  | PackML enabled status. |
+| `p_bStateComplete` | `BOOL` |  | State complete flag. |
+| `p_bStateEntry` | `BOOL` |  | State entry pulse. |
+| `p_bSubStateEntry` | `BOOL` |  | Sub-state entry pulse. |
+| `p_eActCntrlCmd` | `E_PackML_CntrlCmd` |  | Actual PackML control command. |
+| `p_eActMode` | `E_PackML_Mode` |  | Actual PackML mode. |
+| `p_eActReqMode` | `E_PackML_Mode` |  | Requested PackML mode. |
+| `p_eActReqState` | `E_PackML_State` |  | Requested PackML state. |
+| `p_eActState` | `E_PackML_State` |  | Actual PackML state. |
+| `p_eReqMode` | `E_PackML_Mode` |  | Requested PackML mode. |
+| `p_itfStatusManager` | `ITF_PackML_StatusManager` |  | PackML status manager interface. |
+| `p_nActReqSubState` | `INT` |  | Requested sub-state number. |
+| `p_nActSubState` | `INT` |  | Actual sub-state number. |
+| `p_tmStateTime` | `TIME` |  | Time in current state. |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>
@@ -141,7 +141,7 @@ Auto-generated description for AddChild (returns BOOL).
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfChild` | `ITF_PackML_Child` | INPUT |  |
+| `i_itfChild` | `ITF_PackML_Child` | INPUT | Child interface |
 #### Returns
 **BOOL**
 </details>
@@ -178,7 +178,7 @@ Method to request a PackML mode.<br>Returns TRUE if actual mode is equal to requ
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_eReqMode` | `E_PackML_Mode` | INPUT |  |
+| `i_eReqMode` | `E_PackML_Mode` | INPUT | Request mode |
 </details>
 <details>
 <summary><strong>m_ReqReset</strong></summary>
@@ -218,9 +218,9 @@ Auto-generated description for SetChildCommand (returns BOOL).
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_eReqMode` | `E_PackML_Mode` | INPUT |  |
-| `i_stCntrlCmdBits` | `ST_PackML_CntrlCmdBits` | INPUT |  |
-| `i_bAlwStateChange` | `BOOL` | INPUT |  |
+| `i_eReqMode` | `E_PackML_Mode` | INPUT | Request mode |
+| `i_stCntrlCmdBits` | `ST_PackML_CntrlCmdBits` | INPUT | Cntrl command bits |
+| `i_bAlwStateChange` | `BOOL` | INPUT | Alw state change |
 #### Returns
 **BOOL**
 </details>

@@ -56,8 +56,8 @@ Auto-generated description for AddBoolParam (returns ITF_FB_Logger).
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sParamName` | `T_MaxString` | INPUT |  |
-| `i_bValue` | `BOOL` | INPUT |  |
+| `i_sParamName` | `T_MaxString` | INPUT | Parameter name |
+| `i_bValue` | `BOOL` | INPUT | force value |
 
 #### Returns
 **[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GSBF_Common)** - s ITF_FB_Logger).
@@ -72,8 +72,8 @@ Auto-generated description for AddIntParam (returns ITF_FB_Logger).
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sParamName` | `T_MaxString` | INPUT |  |
-| `i_nValue` | `LINT` | INPUT |  |
+| `i_sParamName` | `T_MaxString` | INPUT | Parameter name |
+| `i_nValue` | `LINT` | INPUT | Value |
 
 #### Returns
 **[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GSBF_Common)** - s ITF_FB_Logger).
@@ -88,7 +88,7 @@ Auto-generated description for AddLogger (returns BOOL).
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfLogger` | [ITF_FB_LogWriter](ITF_FB_LogWriter-%28ITF%29-GSBF_Common) | INPUT |  |
+| `i_itfLogger` | [ITF_FB_LogWriter](ITF_FB_LogWriter-%28ITF%29-GSBF_Common) | INPUT | Logger interface |
 
 #### Returns
 **BOOL** - s BOOL).
@@ -103,8 +103,8 @@ Auto-generated description for AddParam (returns ITF_FB_Logger).
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sParamName` | `T_MaxString` | INPUT |  |
-| `i_Value` | `ANY` | INPUT |  |
+| `i_sParamName` | `T_MaxString` | INPUT | Parameter name |
+| `i_Value` | `ANY` | INPUT | Value |
 
 #### Returns
 **[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GSBF_Common)** - s ITF_FB_Logger).
@@ -119,8 +119,8 @@ Auto-generated description for AddRealParam (returns ITF_FB_Logger).
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sParamName` | `T_MaxString` | INPUT |  |
-| `i_fValue` | `LREAL` | INPUT |  |
+| `i_sParamName` | `T_MaxString` | INPUT | Parameter name |
+| `i_fValue` | `LREAL` | INPUT | force value |
 
 #### Returns
 **[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GSBF_Common)** - s ITF_FB_Logger).
@@ -135,9 +135,9 @@ Auto-generated description for AddRealParamRound (returns ITF_FB_Logger).
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sParamName` | `T_MaxString` | INPUT |  |
-| `i_fValue` | `LREAL` | INPUT |  |
-| `i_nNumerOfDecimals` | `INT` | INPUT |  |
+| `i_sParamName` | `T_MaxString` | INPUT | Parameter name |
+| `i_fValue` | `LREAL` | INPUT | force value |
+| `i_nNumerOfDecimals` | `INT` | INPUT | Numer of decimals |
 
 #### Returns
 **[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GSBF_Common)** - s ITF_FB_Logger).
@@ -152,8 +152,8 @@ Auto-generated description for AddStringParam (returns ITF_FB_Logger).
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sParamName` | `T_MaxString` | INPUT |  |
-| `i_sValue` | `T_MaxString` | INPUT |  |
+| `i_sParamName` | `T_MaxString` | INPUT | Parameter name |
+| `i_sValue` | `T_MaxString` | INPUT | Value |
 
 #### Returns
 **[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GSBF_Common)** - s ITF_FB_Logger).
@@ -168,8 +168,8 @@ Auto-generated description for AddUIntParam (returns ITF_FB_Logger).
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sParamName` | `T_MaxString` | INPUT |  |
-| `i_nValue` | `ULINT` | INPUT |  |
+| `i_sParamName` | `T_MaxString` | INPUT | Parameter name |
+| `i_nValue` | `ULINT` | INPUT | Value |
 
 #### Returns
 **[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GSBF_Common)** - s ITF_FB_Logger).
@@ -184,8 +184,8 @@ Auto-generated description for AddWordParam (returns ITF_FB_Logger).
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sParamName` | `T_MaxString` | INPUT |  |
-| `i_nValue` | `LWORD` | INPUT |  |
+| `i_sParamName` | `T_MaxString` | INPUT | Parameter name |
+| `i_nValue` | `LWORD` | INPUT | Value |
 
 #### Returns
 **[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GSBF_Common)** - s ITF_FB_Logger).
@@ -200,11 +200,11 @@ Auto-generated description for Direct.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_eSeverity` | [E_LogSeverity](E_LogSeverity-%28DUT%29-GSBF_Common) | INPUT |  |
-| `i_sPosition` | `T_MaxString` | INPUT |  |
-| `i_sPouName` | `T_MaxString` | INPUT |  |
-| `i_sInstance` | `T_MaxString` | INPUT |  |
-| `i_sDescription` | `T_MaxString` | INPUT |  |
+| `i_eSeverity` | [E_LogSeverity](E_LogSeverity-%28DUT%29-GSBF_Common) | INPUT | Severity |
+| `i_sPosition` | `T_MaxString` | INPUT | Position |
+| `i_sPouName` | `T_MaxString` | INPUT | POU name |
+| `i_sInstance` | `T_MaxString` | INPUT | Instance |
+| `i_sDescription` | `T_MaxString` | INPUT | Description |
 
 </details>
 
@@ -217,7 +217,7 @@ Auto-generated description for Finish.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_eSeverity` | [E_LogSeverity](E_LogSeverity-%28DUT%29-GSBF_Common) | INPUT |  |
+| `i_eSeverity` | [E_LogSeverity](E_LogSeverity-%28DUT%29-GSBF_Common) | INPUT | Severity |
 
 </details>
 
@@ -272,10 +272,10 @@ Auto-generated description for InitLog (returns ITF_FB_Logger).
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_sPosition` | `T_MaxString` | INPUT |  |
-| `i_sPouName` | `T_MaxString` | INPUT |  |
-| `i_sInstance` | `T_MaxString` | INPUT |  |
-| `i_sDescription` | `T_MaxString` | INPUT |  |
+| `i_sPosition` | `T_MaxString` | INPUT | Position |
+| `i_sPouName` | `T_MaxString` | INPUT | POU name |
+| `i_sInstance` | `T_MaxString` | INPUT | Instance |
+| `i_sDescription` | `T_MaxString` | INPUT | Description |
 
 #### Returns
 **[ITF_FB_Logger](ITF_FB_Logger-%28ITF%29-GSBF_Common)** - s ITF_FB_Logger).

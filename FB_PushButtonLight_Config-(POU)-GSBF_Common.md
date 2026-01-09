@@ -56,7 +56,7 @@ classDiagram
 | ---- | ---- | ---------- | ----------- |
 | `p_itfLight` | `ITF_Light_Config` |  | Get/Set configuration |
 | `p_itfPushButton` | `ITF_DigitalInput_Config` |  | Get/Set configuration |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>

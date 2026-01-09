@@ -36,9 +36,9 @@ classDiagram
 ## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
-| `i_fa` | `LREAL` |  |  |
-| `i_fb` | `LREAL` |  |  |
-| `i_fc` | `LREAL` |  |  |
+| `i_fa` | `LREAL` |  | Parameter a |
+| `i_fb` | `LREAL` |  | Parameter b |
+| `i_fc` | `LREAL` |  | Parameter c |
 
 
 
@@ -46,8 +46,8 @@ classDiagram
 ## Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
-| `q_stx` | `ST_ComplexValue` |  |  |
-| `q_stx2` | `ST_ComplexValue` |  |  |
+| `q_stx` | `ST_ComplexValue` |  | X |
+| `q_stx2` | `ST_ComplexValue` |  | X2 |
 
 
 

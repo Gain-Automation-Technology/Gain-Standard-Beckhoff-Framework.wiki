@@ -9,6 +9,7 @@
 ## 🌐 Global Variable Lists (GVLs)
 
 - [🌐 Param_Alarms](Param_Alarms-(GVL)-GSBF_Common)
+- [🌐 Param_EtherCatDiagnostics](Param_EtherCatDiagnostics-(GVL)-GSBF_Common)
 - [🌐 Param_Machine](Param_Machine-(GVL)-GSBF_Common)
 - [🌐 Param_PackML](Param_PackML-(GVL)-GSBF_Common)
 - [🌐 Param_SequenceControl](Param_SequenceControl-(GVL)-GSBF_Common)

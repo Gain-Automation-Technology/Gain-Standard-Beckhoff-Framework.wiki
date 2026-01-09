@@ -39,9 +39,9 @@ Auto-generated description for SetChildCommand (returns BOOL).
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_eReqMode` | [E_PackML_Mode](E_PackML_Mode-%28DUT%29-GSBF_Common) | INPUT |  |
-| `i_stCntrlCmdBits` | [ST_PackML_CntrlCmdBits](ST_PackML_CntrlCmdBits-%28DUT%29-GSBF_Common) | INPUT |  |
-| `i_bAlwStateChange` | `BOOL` | INPUT |  |
+| `i_eReqMode` | [E_PackML_Mode](E_PackML_Mode-%28DUT%29-GSBF_Common) | INPUT | Request mode |
+| `i_stCntrlCmdBits` | [ST_PackML_CntrlCmdBits](ST_PackML_CntrlCmdBits-%28DUT%29-GSBF_Common) | INPUT | Cntrl command bits |
+| `i_bAlwStateChange` | `BOOL` | INPUT | Alw state change |
 
 #### Returns
 **BOOL** - s BOOL).

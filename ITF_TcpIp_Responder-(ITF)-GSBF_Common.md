@@ -40,7 +40,7 @@ Method for processing a message of type AC1, reconstruct the message and writes 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_bEnableLogging` | `BOOL` | INPUT | Write some debug information to output window |
-| `iq_asMessageSegments` | `ARRAY[1..GVL_TcpIpResponder.c_nMaxMessageSeqments] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)` | INOUT |  |
+| `iq_asMessageSegments` | `ARRAY[1..GVL_TcpIpResponder.c_nMaxMessageSeqments] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)` | INOUT | Iq as message segments |
 
 #### Returns
 **BOOL**

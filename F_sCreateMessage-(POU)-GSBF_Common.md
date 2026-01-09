@@ -36,10 +36,10 @@ classDiagram
 ## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
-| `i_sMessageType` | `STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)` |  |  |
-| `i_sStartCharacters` | `STRING` |  |  |
-| `i_sStopCharacters` | `STRING` |  |  |
-| `i_sSeparationCharacters` | `STRING` |  |  |
+| `i_sMessageType` | `STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)` |  | Message type |
+| `i_sStartCharacters` | `STRING` |  | Start characters |
+| `i_sStopCharacters` | `STRING` |  | Stop characters |
+| `i_sSeparationCharacters` | `STRING` |  | Separation characters |
 
 
 
@@ -51,6 +51,6 @@ classDiagram
 ## InOuts
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
-| `iq_asMessageSegments` | `ARRAY[1..GVL_TcpIpResponder.c_nMaxMessageSeqments-2] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)` |  |  |
+| `iq_asMessageSegments` | `ARRAY[1..GVL_TcpIpResponder.c_nMaxMessageSeqments-2] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)` |  | Iq as message segments |
 
 

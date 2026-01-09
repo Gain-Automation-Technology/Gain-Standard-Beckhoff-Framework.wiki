@@ -9,9 +9,7 @@
 
 ## 🔷 Data Types (DUTs)
 
-- [🔷 E_MachineControlsManager_Seq_CtrlByStartStop](E_MachineControlsManager_Seq_CtrlByStartStop-(DUT)-GSBF_Common)
-- [🔷 E_MachineControlsManager_Seq_CtrlByStartStopMode](E_MachineControlsManager_Seq_CtrlByStartStopMode-(DUT)-GSBF_Common)
-- [🔷 E_MachineControlsManager_Type](E_MachineControlsManager_Type-(DUT)-GSBF_Common)
+- [🔷 E_MachineControlsManager_Seq_Logic](E_MachineControlsManager_Seq_Logic-(DUT)-GSBF_Common)
 
 ## 🔌 Interfaces
 

@@ -7,10 +7,6 @@
 
 
 ## 📁 Subfolders
-- [4_Control_Modules / Motion / CM_ServoStepper / _Alarms (GSBF_Common)](4_Control_Modules-Motion-CM_ServoStepper-_Alarms-GSBF_Common)
-
-- [4_Control_Modules / Motion / CM_ServoStepper / _Config (GSBF_Common)](4_Control_Modules-Motion-CM_ServoStepper-_Config-GSBF_Common)
-
 - [4_Control_Modules / Motion / CM_ServoStepper / _Hardware (GSBF_Common)](4_Control_Modules-Motion-CM_ServoStepper-_Hardware-GSBF_Common)
 
 ## Function Blocks

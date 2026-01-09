@@ -17,13 +17,7 @@ classDiagram
         <<enumeration>>
         Idle = c_nSeqIdle
         Start = c_nSeqStart
-        EnableReset
-        Enable
-        Busy
-        Disable
-        Reset
-        Ready = c_nSeqReady
-        Error = c_nSeqError
+        EnableReset,
     }
 
     %% Styling
@@ -37,11 +31,5 @@ classDiagram
 | ---- | ---- | ---- | ----------- |
 | `Idle` |``| `c_nSeqIdle` | Idle step, do nothing |
 | `Start` |``| `c_nSeqStart` | First step executed after a reset of the sequence |
-| `EnableReset` |``| `` |  |
-| `Enable` |``| `` |  |
-| `Busy` |``| `` |  |
-| `Disable` |``| `` |  |
-| `Reset` |``| `` |  |
-| `Ready` |``| `c_nSeqReady` | Module is ready, ready step is only executed once |
-| `Error` |``| `c_nSeqError` | Module has an error, error step is only executed once |
+| `EnableReset,` |``| `` | Reset the drive and NC task (MC_Reset |
 

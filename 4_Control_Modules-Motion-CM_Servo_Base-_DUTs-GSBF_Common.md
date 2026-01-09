@@ -11,4 +11,3 @@
 
 - [🔌 ITF_CM_Servo_Base](ITF_CM_Servo_Base-(ITF)-GSBF_Common)
 - [🔌 ITF_CM_ServoAddOn](ITF_CM_ServoAddOn-(ITF)-GSBF_Common)
-- [🔌 ITF_CM_ServoDrive](ITF_CM_ServoDrive-(ITF)-GSBF_Common)

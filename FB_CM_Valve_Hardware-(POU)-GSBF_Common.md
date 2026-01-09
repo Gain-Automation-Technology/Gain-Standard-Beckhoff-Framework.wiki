@@ -60,7 +60,7 @@ classDiagram
 | `p_ItfFbOn` | `ITF_DigitalInput` |  | Get/Set hardware interface |
 | `p_itfVvOff` | `ITF_DigitalOutput` |  | Get/Set hardware interface |
 | `p_itfVvOn` | `ITF_DigitalOutput` |  | Get/Set hardware interface |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>

@@ -17,33 +17,25 @@ Source: [GSBF_Common/POUs/1_Management_Layer/MachineControlsManagement/FB_Machin
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
-- [Outputs](#outputs)
 - [Properties](#properties)
 - [Methods](#methods)
 
-Machine controls manager with buttons, light and sound <br>Available buttons<br>- Start<br>- Stop<br>Available lights:<br>- Start button light<br>- Stop button light<br>- stack-light red<br>- stack-light orange<br>- stack-light blue<br>- stack-light green<br>- stack-light white<br>Available sounds:<br>- Horn<br>The functionality of the buttons is depending on the chossen Control Type.
+Machine controls manager with methods for start, stop and reset
 
 ## Class Diagram
 ```mermaid
 classDiagram
     class FB_MachineControlsManager {
-        +i_eCfgCtrlType : E_MachineControlsManager_Type
-        +i_astPackML_Status : ARRAY[1..Param_Machine.c_nMaxNrOfUnits] OF ST_PackML_Status
-        +i_nCfgNrOfUsedUnits : INT
-        +i_stStackLightPackML_Status : ST_PackML_Status
-        +i_bStaDownStream_NotRunning : BOOL
-        +i_bStaUpStream_NotRunning : BOOL
-        +i_bStaLowOnMaterials : BOOL
-        +q_stPackML_Command : ST_PackML_Command
-        +p_bReqStart : BOOL
-        +p_bReqStop : BOOL
+        +i_itfModule : ITF_Module_PackML
+        +p_bReset : BOOL
         +p_eActMode : E_PackML_Mode
         +p_eActState : E_PackML_State
-        +p_eReqMode : E_PackML_Mode
-        +p_itfConfig : ITF_MachineControlsManager_Config
         +p_sInstancePath : T_MaxString [FB_Base]
-        +m_AddHmi() : BOOL
         +m_Main()
+        +m_ReqReset()
+        +m_ReqStart() : BOOL
+        +m_ReqStop() : BOOL
+        +m_SetReqMode() : BOOL
     }
 
     class FB_BaseExt {
@@ -61,21 +53,11 @@ classDiagram
 ## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
-| `i_eCfgCtrlType` | `E_MachineControlsManager_Type` |  | Mode manage type, selection by enum E_ModeManager_Type |
-| `i_astPackML_Status` | `ARRAY[1..Param_Machine.c_nMaxNrOfUnits] OF ST_PackML_Status` |  |  |
-| `i_nCfgNrOfUsedUnits` | `INT` |  |  |
-| `i_stStackLightPackML_Status` | `ST_PackML_Status` |  | PackML status to control the stack-light |
-| `i_bStaDownStream_NotRunning` | `BOOL` |  | Status needed to control the stack-light |
-| `i_bStaUpStream_NotRunning` | `BOOL` |  | Status needed to control the stack-light |
-| `i_bStaLowOnMaterials` | `BOOL` |  | Status needed to control the stack-light |
+| `i_itfModule` | `ITF_Module_PackML` |  | Module interface |
 
 
 
 
-## Outputs
-| Name | Type | Inherited From | Description |
-| ---- | ---- | -------------- | ----------- |
-| `q_stPackML_Command` | `ST_PackML_Command` |  |  |
 
 
 
@@ -84,29 +66,45 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bReqStart` | `BOOL` |  |  |
-| `p_bReqStop` | `BOOL` |  |  |
-| `p_eActMode` | `E_PackML_Mode` |  |  |
-| `p_eActState` | `E_PackML_State` |  |  |
-| `p_eReqMode` | `E_PackML_Mode` |  |  |
-| `p_itfConfig` | `ITF_MachineControlsManager_Config` |  | Gets the interface to the configuration |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_bReset` | `BOOL` |  | Reset pulse (1 s). |
+| `p_eActMode` | `E_PackML_Mode` |  | Actual PackML mode. |
+| `p_eActState` | `E_PackML_State` |  | Actual PackML state. |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
-<details>
-<summary><strong>m_AddHmi</strong> → BOOL</summary>
-
-Method to add HMI
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_itfHmi` | `ITF_Hmi_Base` | INPUT | Hmi interface |
-#### Returns
-**BOOL**
-</details>
 <details>
 <summary><strong>m_Main</strong></summary>
 
 Main method of the Manager.
+</details>
+<details>
+<summary><strong>m_ReqReset</strong></summary>
+
+Auto-generated description for ReqReset.
+</details>
+<details>
+<summary><strong>m_ReqStart</strong> → BOOL</summary>
+
+Auto-generated description for ReqStart (returns BOOL).
+#### Returns
+**BOOL**
+</details>
+<details>
+<summary><strong>m_ReqStop</strong> → BOOL</summary>
+
+Auto-generated description for ReqStop (returns BOOL).
+#### Returns
+**BOOL**
+</details>
+<details>
+<summary><strong>m_SetReqMode</strong> → BOOL</summary>
+
+Auto-generated description for SetReqMode (returns BOOL).
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_eReqMode` | `E_PackML_Mode` | INPUT | Request mode |
+#### Returns
+**BOOL**
 </details>

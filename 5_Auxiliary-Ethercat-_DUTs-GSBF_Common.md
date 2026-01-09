@@ -9,5 +9,9 @@
 
 ## 🔷 Data Types (DUTs)
 
-- [🔷 ST_ECAT_ExcludeSlaveAlarm](ST_ECAT_ExcludeSlaveAlarm-(DUT)-GSBF_Common)
-- [🔷 ST_ECAT_PortAddr](ST_ECAT_PortAddr-(DUT)-GSBF_Common)
+- [🔷 E_EtherCATDiagManager](E_EtherCATDiagManager-(DUT)-GSBF_Common)
+- [🔷 E_EtherCATMasterDiag](E_EtherCATMasterDiag-(DUT)-GSBF_Common)
+- [🔷 E_FB_GetDevices](E_FB_GetDevices-(DUT)-GSBF_Common)
+- [🔷 ST_DeviceInfo](ST_DeviceInfo-(DUT)-GSBF_Common)
+- [🔷 ST_EtherCATMasterInfo](ST_EtherCATMasterInfo-(DUT)-GSBF_Common)
+- [🔷 ST_EtherCATMasterSlaveInfo](ST_EtherCATMasterSlaveInfo-(DUT)-GSBF_Common)

@@ -63,7 +63,7 @@ classDiagram
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
 | `i_bReqStart` | `BOOL` |  | Request go to start step at rising edge |
-| `i_rnActSeqStep` | `REFERENCE TO INT` |  |  |
+| `i_rnActSeqStep` | `REFERENCE TO INT` |  | N actual seq step |
 | `i_sActSeqStep` | `STRING` |  | String value of requested step, only used for stephistory. Use {attribute 'to_string'} by ENUM of sequencesteps |
 
 
@@ -85,7 +85,7 @@ classDiagram
 | `p_rstaHistory` | `REFERENCE TO ARRAY[1..10] OF T_MaxString` |  | History information of the last 10 steps |
 | `p_sActStep` | `T_MaxString` |  | Active step name |
 | `p_tmStepTime` | `TIME` |  | Active step time |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>
@@ -114,7 +114,7 @@ Method for changing actual step to requested step.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_nStep` | `INT` | INPUT |  |
+| `i_nStep` | `INT` | INPUT | Step |
 </details>
 <details>
 <summary><strong>m_SubSeq</strong></summary>
@@ -124,11 +124,11 @@ Method for calling another method with a sequencer. Methode has to give back ITF
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfSubSequencer` | `ITF_FB_SeqControl` | INPUT |  |
-| `i_nOnReady` | `INT` | INPUT |  |
-| `i_nOnError` | `INT` | INPUT |  |
-| `i_nOnTimeOut` | `INT` | INPUT |  |
-| `i_tmTimeOut` | `TIME` | INPUT |  |
+| `i_itfSubSequencer` | `ITF_FB_SeqControl` | INPUT | Sub sequencer interface |
+| `i_nOnReady` | `INT` | INPUT | On ready |
+| `i_nOnError` | `INT` | INPUT | On error |
+| `i_nOnTimeOut` | `INT` | INPUT | On time output |
+| `i_tmTimeOut` | `TIME` | INPUT | Time output |
 </details>
 <details>
 <summary><strong>m_SubSeqOnError</strong></summary>
@@ -138,8 +138,8 @@ Method for calling another method with a sequencer. Methode has to give back ITF
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfSubSequencer` | `ITF_FB_SeqControl` | INPUT |  |
-| `i_nOnError` | `INT` | INPUT |  |
+| `i_itfSubSequencer` | `ITF_FB_SeqControl` | INPUT | Sub sequencer interface |
+| `i_nOnError` | `INT` | INPUT | On error |
 </details>
 <details>
 <summary><strong>m_SubSeqOnReady</strong></summary>
@@ -149,8 +149,8 @@ Method for calling another method with a sequencer. Methode has to give back ITF
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfSubSequencer` | `ITF_FB_SeqControl` | INPUT |  |
-| `i_nOnReady` | `INT` | INPUT |  |
+| `i_itfSubSequencer` | `ITF_FB_SeqControl` | INPUT | Sub sequencer interface |
+| `i_nOnReady` | `INT` | INPUT | On ready |
 </details>
 <details>
 <summary><strong>m_Update</strong></summary>

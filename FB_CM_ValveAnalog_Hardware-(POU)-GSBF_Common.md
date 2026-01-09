@@ -56,7 +56,7 @@ classDiagram
 | ---- | ---- | ---------- | ----------- |
 | `p_itfActPosition` | `ITF_AnalogInput` |  | Get/Set hardware interface |
 | `p_itfReqPosition` | `ITF_AnalogOutput` |  | Get/Set hardware interface |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>

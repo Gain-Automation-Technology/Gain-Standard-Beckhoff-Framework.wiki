@@ -57,7 +57,7 @@ Auto-generated description for SetMoveOffTime.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_tmTime` | `TIME` | INPUT |  |
+| `i_tmTime` | `TIME` | INPUT | Time |
 
 </details>
 
@@ -70,7 +70,7 @@ Auto-generated description for SetMoveOnTime.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_tmTime` | `TIME` | INPUT |  |
+| `i_tmTime` | `TIME` | INPUT | Time |
 
 </details>
 

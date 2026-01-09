@@ -60,7 +60,7 @@ classDiagram
 | `p_nActTorque` | `INT` |  | Get the actual torque the hardware |
 | `p_nDriveDiagCode` | `UDINT` |  | Get the drive diagnose from the hardware |
 | `p_nSetTorque` | `INT` |  | Get the actual torque the hardware |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>

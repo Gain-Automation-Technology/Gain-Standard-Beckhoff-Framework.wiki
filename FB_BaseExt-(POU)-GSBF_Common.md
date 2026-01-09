@@ -26,7 +26,7 @@ This FB is the Base for other FB's.
 classDiagram
     class FB_BaseExt {
         +p_sInstancePath : T_MaxString [FB_Base]
-        +m_Main() [FB_Base]
+        +m_Main()
     }
 
     class FB_Base {
@@ -53,11 +53,11 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>
-<summary><strong>m_Main <em>(inherited from <a href="FB_Base-%28POU%29-GSBF_Common">FB_Base</a>)</em></strong></summary>
+<summary><strong>m_Main</strong></summary>
 
 Main method of the FB
 </details>

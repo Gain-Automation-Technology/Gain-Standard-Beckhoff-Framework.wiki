@@ -28,7 +28,7 @@ classDiagram
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
-| `fX` |`LREAL`| `` |  |
-| `fY` |`LREAL`| `` |  |
-| `fZ` |`LREAL`| `` |  |
+| `fX` |`LREAL`| `` | Point x |
+| `fY` |`LREAL`| `` | Point y |
+| `fZ` |`LREAL`| `` | Point z |
 

@@ -21,7 +21,6 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Encoder_Base/_DUTs/ITF_CM_
 classDiagram
     class ITF_CM_Encoder_Base {
         <<interface>>
-        +p_bAlwManualCtrl : BOOL
         +p_bStaHomed : BOOL
         +p_bStaReady : BOOL
         +p_fStaActAcc : LREAL
@@ -58,7 +57,6 @@ classDiagram
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| `p_bAlwManualCtrl` | `BOOL` | Get i_bAlwManualCtrl |
 | `p_bStaHomed` | `BOOL` | Get the status of the axis reference. TRUE = Axis is referenced, FALSE = Axis is not referenced. |
 | `p_bStaReady` | `BOOL` | Get status servo is ready to move |
 | `p_fStaActAcc` | `LREAL` | Get actual acceleration |
@@ -97,7 +95,7 @@ Calibrate the axis
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `q_fStaBiasOffset` | `LREAL` | OUTPUT |  |
+| `q_fStaBiasOffset` | `LREAL` | OUTPUT | Status bias offset |
 
 #### Returns
 **BOOL**

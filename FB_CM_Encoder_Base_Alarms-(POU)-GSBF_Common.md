@@ -58,7 +58,7 @@ classDiagram
 | `p_itfAlmAxis` | `ITF_AlarmHandler` |  | Get/Set alarm interface |
 | `p_itfAlmServoCommand` | `ITF_AlarmHandler` |  | Get/Set alarm interface |
 | `p_itfAlmWriteEncoderOffset` | `ITF_AlarmHandler` |  | Get/Set alarm interface |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>

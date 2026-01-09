@@ -21,13 +21,12 @@ Source: [GSBF_Common/POUs/1_Management_Layer/MachineControlsManagement/_DUTs/ITF
 classDiagram
     class ITF_MachineControlsManager {
         <<interface>>
-        +p_bReqStart : BOOL
-        +p_bReqStop : BOOL
         +p_eActMode : E_PackML_Mode
         +p_eActState : E_PackML_State
-        +p_eReqMode : E_PackML_Mode
-        +p_itfConfig : ITF_MachineControlsManager_Config
-        +m_AddHmi() BOOL
+        +m_ReqReset()
+        +m_ReqStart() BOOL
+        +m_ReqStop() BOOL
+        +m_SetReqMode() BOOL
     }
 
     %% Styling
@@ -39,27 +38,47 @@ classDiagram
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| `p_bReqStart` | `BOOL` |  |
-| `p_bReqStop` | `BOOL` |  |
 | `p_eActMode` | [E_PackML_Mode](E_PackML_Mode-%28DUT%29-GSBF_Common) |  |
 | `p_eActState` | [E_PackML_State](E_PackML_State-%28DUT%29-GSBF_Common) |  |
-| `p_eReqMode` | [E_PackML_Mode](E_PackML_Mode-%28DUT%29-GSBF_Common) |  |
-| `p_itfConfig` | [ITF_MachineControlsManager_Config](ITF_MachineControlsManager_Config-%28ITF%29-GSBF_Common) | Gets the interface to the configuration |
 ## Methods
 
 <details>
-<summary><strong>m_AddHmi</strong> → BOOL</summary>
+<summary><strong>m_ReqReset</strong></summary>
 
-Method to add HMI
-Hmi interface
+Auto-generated description for ReqReset.
+
+</details>
+
+<details>
+<summary><strong>m_ReqStart</strong> → BOOL</summary>
+
+Auto-generated description for ReqStart (returns BOOL).
+
+#### Returns
+**BOOL** - s BOOL).
+</details>
+
+<details>
+<summary><strong>m_ReqStop</strong> → BOOL</summary>
+
+Auto-generated description for ReqStop (returns BOOL).
+
+#### Returns
+**BOOL** - s BOOL).
+</details>
+
+<details>
+<summary><strong>m_SetReqMode</strong> → BOOL</summary>
+
+Auto-generated description for SetReqMode (returns BOOL).
 
 #### Parameters
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfHmi` | [ITF_Hmi_Base](ITF_Hmi_Base-%28ITF%29-GSBF_Common) | INPUT | Hmi interface |
+| `i_eReqMode` | [E_PackML_Mode](E_PackML_Mode-%28DUT%29-GSBF_Common) | INPUT | Request mode |
 
 #### Returns
-**BOOL**
+**BOOL** - s BOOL).
 </details>
 

@@ -47,7 +47,7 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>
@@ -58,9 +58,9 @@ Auto-generated description for CreateDirectory (returns BOOL).
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_bCmdExecute` | `BOOL` | INPUT |  |
-| `i_sPath` | `STRING` | INPUT |  |
-| `i_tAmsNetId` | `T_AmsNetID` | INPUT |  |
+| `i_bCmdExecute` | `BOOL` | INPUT | Re-start sequencer, one cycle high |
+| `i_sPath` | `STRING` | INPUT | Path |
+| `i_tAmsNetId` | `T_AmsNetID` | INPUT | Ams net id |
 #### Returns
 **BOOL**
 </details>

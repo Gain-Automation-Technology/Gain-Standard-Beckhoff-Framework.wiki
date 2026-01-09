@@ -61,16 +61,16 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_itfActCurrent` | `ITF_AnalogInput` |  |  |
-| `p_itfActSpeed` | `ITF_AnalogInput` |  |  |
+| `p_itfActCurrent` | `ITF_AnalogInput` |  | Actual current input interface. |
+| `p_itfActSpeed` | `ITF_AnalogInput` |  | Actual speed input interface. |
 | `p_itfDirection` | `ITF_DigitalOutput` |  | Get/Set hardware interface |
-| `p_itfDriveOverload` | `ITF_DigitalInput` |  |  |
-| `p_itfReady` | `ITF_DigitalInput` |  |  |
-| `p_itfReset` | `ITF_DigitalOutput` |  |  |
+| `p_itfDriveOverload` | `ITF_DigitalInput` |  | Drive overload input interface. |
+| `p_itfReady` | `ITF_DigitalInput` |  | Drive ready input interface. |
+| `p_itfReset` | `ITF_DigitalOutput` |  | Drive reset output interface. |
 | `p_itfRun` | `ITF_DigitalOutput` |  | Get/Set hardware interface |
-| `p_itfSetSpeed` | `ITF_AnalogOutput` |  |  |
+| `p_itfSetSpeed` | `ITF_AnalogOutput` |  | Speed setpoint output interface. |
 | `p_itfThThermOk` | `ITF_DigitalInput` |  | Get/Set hardware interface |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>

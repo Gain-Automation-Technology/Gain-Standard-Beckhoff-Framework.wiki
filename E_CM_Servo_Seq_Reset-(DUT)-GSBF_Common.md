@@ -17,10 +17,10 @@ classDiagram
         <<enumeration>>
         Idle = c_nSeqIdle
         Start = c_nSeqStart
-        Drive
-        DriveBusy
-        ResetNC
-        Wait
+        Drive,
+        DriveBusy,
+        ResetNC,
+        Wait,
         Ready = c_nSeqReady
         Error = c_nSeqError
     }
@@ -36,10 +36,10 @@ classDiagram
 | ---- | ---- | ---- | ----------- |
 | `Idle` |``| `c_nSeqIdle` | Idle step, do nothing |
 | `Start` |``| `c_nSeqStart` | First step executed after a reset of the sequence |
-| `Drive` |``| `` |  |
-| `DriveBusy` |``| `` |  |
-| `ResetNC` |``| `` |  |
-| `Wait` |``| `` |  |
+| `Drive,` |``| `` | Start resetting drive |
+| `DriveBusy,` |``| `` | Reset drive busy |
+| `ResetNC,` |``| `` | Start resettting NC |
+| `Wait,` |``| `` | Reset NC busy |
 | `Ready` |``| `c_nSeqReady` | Module is ready, ready step is only executed once |
 | `Error` |``| `c_nSeqError` | Module has an error, error step is only executed once |
 

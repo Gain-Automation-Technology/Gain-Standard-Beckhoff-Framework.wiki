@@ -61,11 +61,11 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_nCntOff` | `ULINT` |  |  |
-| `p_nCntOn` | `ULINT` |  |  |
-| `p_nCntRelease` | `ULINT` |  |  |
+| `p_nCntOff` | `ULINT` |  | Number of off commands. |
+| `p_nCntOn` | `ULINT` |  | Number of on commands. |
+| `p_nCntRelease` | `ULINT` |  | Number of releases. |
 | `p_nCntFaults` | `ULINT` | FB_CM_Base_Statistics | Get/Set configuration |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>

@@ -19,6 +19,8 @@
 
 - [4_Control_Modules / Motion / CM_ServoAX8000 (GSBF_Common)](4_Control_Modules-Motion-CM_ServoAX8000-GSBF_Common)
 
+- [4_Control_Modules / Motion / CM_ServoDrive (GSBF_Common)](4_Control_Modules-Motion-CM_ServoDrive-GSBF_Common)
+
 - [4_Control_Modules / Motion / CM_ServoEL72xx (GSBF_Common)](4_Control_Modules-Motion-CM_ServoEL72xx-GSBF_Common)
 
 - [4_Control_Modules / Motion / CM_ServoStepper (GSBF_Common)](4_Control_Modules-Motion-CM_ServoStepper-GSBF_Common)

@@ -34,8 +34,8 @@ classDiagram
 ## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
-| `i_fa` | `LREAL` |  |  |
-| `i_fb` | `LREAL` |  |  |
+| `i_fa` | `LREAL` |  | Parameter a |
+| `i_fb` | `LREAL` |  | Parameter b |
 
 
 
@@ -43,7 +43,7 @@ classDiagram
 ## Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
-| `q_stx` | `ST_ComplexValue` |  |  |
+| `q_stx` | `ST_ComplexValue` |  | X |
 
 
 

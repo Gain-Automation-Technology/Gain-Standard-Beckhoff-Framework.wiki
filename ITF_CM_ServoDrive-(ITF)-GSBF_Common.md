@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GSBF_Common](GSBF_Common-library)
 
-Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Servo_Base/_DUTs/ITF_CM_ServoDrive.TcIO](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/4_Control_Modules/Motion/CM_Servo_Base/_DUTs/ITF_CM_ServoDrive.TcIO)
+Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_ServoDrive/_DUTs/ITF_CM_ServoDrive.TcIO](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/4_Control_Modules/Motion/CM_ServoDrive/_DUTs/ITF_CM_ServoDrive.TcIO)
 
 ## Contents
 
@@ -21,10 +21,8 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Servo_Base/_DUTs/ITF_CM_Se
 classDiagram
     class ITF_CM_ServoDrive {
         <<interface>>
-        +p_bStaBrakeUnlocked : BOOL
-        +p_fStaActTorque : LREAL
-        +p_itfStaReferenceSensor : ITF_DigitalInput
-        +p_nStaDriveErrorCode : UDINT
+        +p_itfConfig : ITF_CM_ServoDrive_Config
+        +p_itfStatistics : ITF_CM_Base_Statistics
         +m_BrakeLock()
         +m_BrakeUnLock()
     }
@@ -38,10 +36,8 @@ classDiagram
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| `p_bStaBrakeUnlocked` | `BOOL` | Get the status of the brake. TRUE = unlocked, FALSE = locked. |
-| `p_fStaActTorque` | `LREAL` | Get fActualTorque |
-| `p_itfStaReferenceSensor` | [ITF_DigitalInput](ITF_DigitalInput-%28ITF%29-GSBF_Common) | Get the interface of the reference sensor. |
-| `p_nStaDriveErrorCode` | `UDINT` | Get s_nDriveError |
+| `p_itfConfig` | [ITF_CM_ServoDrive_Config](ITF_CM_ServoDrive_Config-%28ITF%29-GSBF_Common) | Gets the interface to the configuration |
+| `p_itfStatistics` | [ITF_CM_Base_Statistics](ITF_CM_Base_Statistics-%28ITF%29-GSBF_Common) | Gets the interface to the Statistics |
 ## Methods
 
 <details>

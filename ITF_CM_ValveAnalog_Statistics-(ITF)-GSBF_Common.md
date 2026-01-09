@@ -54,7 +54,7 @@ Auto-generated description for SetMovingTime.
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_tmTime` | `TIME` | INPUT |  |
+| `i_tmTime` | `TIME` | INPUT | Time |
 
 </details>
 

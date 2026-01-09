@@ -73,9 +73,9 @@ classDiagram
 ## Outputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
-| `q_bReqReset` | `BOOL` |  |  |
-| `q_bOsrReset` | `BOOL` |  |  |
-| `q_bOsfReset` | `BOOL` |  |  |
+| `q_bReqReset` | `BOOL` |  | Request reset |
+| `q_bOsrReset` | `BOOL` |  | Rising edge reset |
+| `q_bOsfReset` | `BOOL` |  | Falling edge reset |
 
 
 
@@ -90,7 +90,7 @@ classDiagram
 | `p_nStaNrOfAlarmHandlers` | `UINT` |  | Actual number of assigned alarm handlers to the list of alarm handlers |
 | `p_raitfAlarmHandlers` | `REFERENCE TO ARRAY[1..Param_Alarms.c_nMaxHandlersPerCollector] OF ITF_AlarmHandler` |  | Reference to list of interfaces of alarm handlers |
 | `p_stCfgEventEntry` | `TcEventEntry` |  | Optional. Event entry |
-| `p_sInstancePath` | `T_MaxString` | FB_Base |  |
+| `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>
@@ -101,7 +101,7 @@ Method to assign a child alarm collector to the list of child alarm collectors a
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfAlarmCollector` | `ITF_AlarmCollector` | INPUT |  |
+| `i_itfAlarmCollector` | `ITF_AlarmCollector` | INPUT | Interface with alarm collector |
 #### Returns
 **BOOL**
 </details>
@@ -113,7 +113,7 @@ Method to assign an alarm handler to the list of alarm handlers at the alarm col
 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| `i_itfAlarmHandler` | `ITF_AlarmHandler` | INPUT |  |
+| `i_itfAlarmHandler` | `ITF_AlarmHandler` | INPUT | Hmi interface |
 #### Returns
 **BOOL**
 </details>
