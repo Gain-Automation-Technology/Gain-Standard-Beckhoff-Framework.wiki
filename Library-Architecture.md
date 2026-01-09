@@ -31,7 +31,7 @@ graph TD
 ## Library Descriptions
 
 ### [GSBF_Camming](GSBF_Camming-library)
-Gain Standard Beckhoff Framework or GSBF in shorthand. Contains many generic building blocks for implementing control software for machine and process installations.
+Gain Standard Beckhoff Framework or GSBF in shorthand. © 2025 Gain Automation Technology B.V. – MIT License
 
 **Dependencies:**
 - [GSBF_Common](GSBF_Common-library)
