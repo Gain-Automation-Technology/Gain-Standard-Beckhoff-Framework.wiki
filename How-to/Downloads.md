@@ -1,17 +1,6 @@
 <div style="margin-bottom: 12px;">
-  <a href="How-to" style="text-decoration:none;">⬅️ Back to How-to Guides</a>
-</div>
-<div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 20px; border-radius: 8px; margin-bottom: 24px; color: white;">
-  <h1 style="margin: 0; color: white; font-size: 28px;">📚 Downloads</h1>
-  <p style="margin: 8px 0 0 0; opacity: 0.9; font-size: 16px;">Gain Standard Beckhoff Framework - How-to Guide</p>
-</div>
+  <a href="Home" style="text-decoration:none;">⬅️ Back to Home
 
-<div style="background: #f8f9fa; border-left: 4px solid #28a745; padding: 16px; margin-bottom: 24px;">
-  <strong>💡 Quick Navigation</strong><br>
-  Use your browser's table of contents (Ctrl+F to search) or the section headers below to quickly jump to specific parts of this guide.
-</div>
-
-<div style="max-width: 900px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;">
 
 # Downloads
 
