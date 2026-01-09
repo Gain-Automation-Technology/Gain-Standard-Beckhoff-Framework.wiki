@@ -10,7 +10,6 @@ Gain Automation Technology is a leading provider of advanced automation solution
 - **Email:** GSBF@gain.nl
 - **Phone:** T. 0183 820 300
 
-**Version Availability:** This framework is built for TwinCAT 4026. On request, we can also provide a TwinCAT 4024 version. Please contact us.
 
 ---
 
@@ -29,6 +28,9 @@ The Gain Standard Beckhoff Framework can be used to build:
 
 For a practical example of how GSBF is used in real projects, see the [ExampleProject](https://github.com/Gain-Automation-Technology/ExampleProject).
 
+**Version Availability:** This framework is built for TwinCAT 4026. On request, we can also provide a TwinCAT 4024 version. Please contact us.
+
+
 ---
 
 ## 🧭 How to Navigate This Wiki
@@ -36,8 +38,7 @@ For a practical example of how GSBF is used in real projects, see the [ExamplePr
 This documentation is organized hierarchically using the **sidebar on the left**. You can explore the framework in several ways:
 
 - **Use the sidebar** to browse libraries, POUs, data types, and guides — click on any section to expand it and view subsections
-- **Click through pages** to drill down into specific components and documentation
-- **Use the search function** (top of sidebar) to quickly find what you're looking for
+- **Click through pages** to drill down into specific components and Documentation
 - **Follow links within pages** to jump to related documentation
 
 Start by exploring the **Documentation** or **Libraries** section in the sidebar, or use the quick reference buttons below to jump to specific areas.

@@ -8,7 +8,6 @@
 - [📝 Release Notes](ReleaseNotes)
 - [💡 Example Project](Example-Project)
 - [📋 Gain PLC Standard](Gain-PLC-Standard)
-- [📖 PLC Library Documentation](PLC-Library-documentation)
 - [🏗️ Library Architecture](Library-Architecture)
 - [📚 How to Guides](How-to)
 
@@ -1743,4 +1742,4 @@
 
 
 ---
-*Generated: 09-01-2026 15:25 UTC+02:00*
+*Generated: 09-01-2026 15:38 UTC+02:00*
