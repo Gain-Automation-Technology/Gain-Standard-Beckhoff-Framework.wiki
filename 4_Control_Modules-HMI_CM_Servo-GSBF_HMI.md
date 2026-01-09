@@ -13,4 +13,4 @@
 
 ## 📄 Program Organization Units (POUs)
 
-- [📄 HMI_CM_ServoAX8000](HMI_CM_ServoAX8000-(POU)-GSBF_HMI)
+- [📄 HMI_CM_Servo](HMI_CM_Servo-(POU)-GSBF_HMI)

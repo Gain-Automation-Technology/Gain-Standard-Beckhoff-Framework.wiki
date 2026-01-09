@@ -45,19 +45,19 @@ Gain Standard Beckhoff Framework or GSBF in shorthand. © 2025 Gain Automation T
 - [GSBF_Camming](GSBF_Camming-library)
 
 ### [GSBF_FlyingSaw](GSBF_FlyingSaw-library)
-Gain Standard Beckhoff Framwork or GSBF in shorthand. Contains generic building blocks for implementing control software for machine and process installations.
+Gain Standard Beckhoff Framwork or GSBF in shorthand. © 2025 Gain Automation Technology B.V. – MIT License
 
 **Dependencies:**
 - [GSBF_Common](GSBF_Common-library)
 
 ### [GSBF_HMI](GSBF_HMI-library)
-Gain Standard Beckhoff Framework or GSBF in shorthand. Contains generic building blocks for implementing control software for machine and process installations.
+Gain Standard Beckhoff Framework or GSBF in shorthand. © 2025 Gain Automation Technology B.V. – MIT License
 
 **Dependencies:**
 - [GSBF_Common](GSBF_Common-library)
 
 ### [GSBF_License](GSBF_License-library)
-Gain Standard Beckhoff Framwork or GSBF in shorthand. Contains generic building blocks for implementing control software for machine and process installations.
+Gain Standard Beckhoff Framwork or GSBF in shorthand. © 2025 Gain Automation Technology B.V. – MIT License
 
 ## External Dependencies
 

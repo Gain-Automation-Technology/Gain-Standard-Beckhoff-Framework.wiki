@@ -159,9 +159,10 @@
 - [FB_HMI_MachineControlsManager_StartStopMode](FB_HMI_MachineControlsManager_StartStopMode-(POU)-GSBF_HMI)
 - [FB_HmiButton](FB_HmiButton-(POU)-GSBF_HMI)
 - [FB_HmiLed](FB_HmiLed-(POU)-GSBF_HMI)
+- [HMI_CM_Base](HMI_CM_Base-(POU)-GSBF_HMI)
 - [HMI_CM_MotorDol](HMI_CM_MotorDol-(POU)-GSBF_HMI)
 - [HMI_CM_MotorDol_AF](HMI_CM_MotorDol_AF-(POU)-GSBF_HMI)
-- [HMI_CM_ServoAX8000](HMI_CM_ServoAX8000-(POU)-GSBF_HMI)
+- [HMI_CM_Servo](HMI_CM_Servo-(POU)-GSBF_HMI)
 - [HMI_CM_Valve](HMI_CM_Valve-(POU)-GSBF_HMI)
 
 ## GSBF_FlyingSaw

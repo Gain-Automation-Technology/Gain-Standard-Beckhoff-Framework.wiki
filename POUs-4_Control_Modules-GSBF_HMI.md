@@ -7,6 +7,8 @@
 
 
 ## 📁 Subfolders
+- [4_Control_Modules / HMI_CM_Base (GSBF_HMI)](4_Control_Modules-HMI_CM_Base-GSBF_HMI)
+
 - [4_Control_Modules / HMI_CM_MotorDol (GSBF_HMI)](4_Control_Modules-HMI_CM_MotorDol-GSBF_HMI)
 
 - [4_Control_Modules / HMI_CM_MotorDol_AF (GSBF_HMI)](4_Control_Modules-HMI_CM_MotorDol_AF-GSBF_HMI)

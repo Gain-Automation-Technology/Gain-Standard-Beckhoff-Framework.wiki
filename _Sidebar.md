@@ -1533,6 +1533,14 @@
 
 
 <details>
+<summary>      📁 <a href="4_Control_Modules-HMI_CM_Base-GSBF_HMI">HMI_CM_Base</a></summary>
+
+- [📄 HMI_CM_Base](HMI_CM_Base-(POU)-GSBF_HMI)
+
+
+</details>
+
+<details>
 <summary>      📁 <a href="4_Control_Modules-HMI_CM_MotorDol-GSBF_HMI">HMI_CM_MotorDol</a></summary>
 
 - [📄 HMI_CM_MotorDol](HMI_CM_MotorDol-(POU)-GSBF_HMI)
@@ -1560,7 +1568,7 @@
 <details>
 <summary>      📁 <a href="4_Control_Modules-HMI_CM_Servo-GSBF_HMI">HMI_CM_Servo</a></summary>
 
-- [📄 HMI_CM_ServoAX8000](HMI_CM_ServoAX8000-(POU)-GSBF_HMI)
+- [📄 HMI_CM_Servo](HMI_CM_Servo-(POU)-GSBF_HMI)
 
 <details>
 <summary>        📁 <a href="4_Control_Modules-HMI_CM_Servo-DUT-GSBF_HMI">DUT</a></summary>
@@ -1738,4 +1746,4 @@
 
 
 ---
-*Generated: 09-01-2026 12:54 UTC+02:00*
+*Generated: 09-01-2026 12:56 UTC+02:00*

@@ -1,0 +1,11 @@
+
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_HMI-library" style="text-decoration:none;">⬅️ Back to GSBF_HMI Library</a>
+</div>
+
+# 4_Control_Modules / HMI_CM_Base (GSBF_HMI)
+
+
+## Function Blocks
+- [HMI_CM_Base](HMI_CM_Base-(POU)-GSBF_HMI)
+

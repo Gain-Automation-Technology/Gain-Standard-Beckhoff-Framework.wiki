@@ -15,7 +15,6 @@ Source: [GSBF_HMI/POUs/4_Control_Modules/HMI_CM_Servo/DUT/ST_HMI_CM_Servo_Parame
 classDiagram
     class ST_HMI_CM_Servo_Parameters {
         LREAL fReqPosition
-        LREAL fReqOffset
     }
 
     %% Styling
@@ -28,5 +27,4 @@ classDiagram
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `fReqPosition` |`LREAL`| `` | Parameters from HMI; Position for position move (bit 6,7) |
-| `fReqOffset` |`LREAL`| `` | Offset for offset moves (bit 0,1,2,3) negative for negative moves !! |
 

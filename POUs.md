@@ -381,6 +381,9 @@
     - Function Blocks
       - [FB_HMI_MachineControlsManager_StartStopMode](FB_HMI_MachineControlsManager_StartStopMode-%28POU%29-GSBF_HMI)
 - 4. Control Modules
+  - HMI CM Base
+    - Function Blocks
+      - [HMI_CM_Base](HMI_CM_Base-%28POU%29-GSBF_HMI)
   - HMI CM Motor Dol
     - Function Blocks
       - [HMI_CM_MotorDol](HMI_CM_MotorDol-%28POU%29-GSBF_HMI)
@@ -389,7 +392,7 @@
       - [HMI_CM_MotorDol_AF](HMI_CM_MotorDol_AF-%28POU%29-GSBF_HMI)
   - HMI CM Servo
     - Function Blocks
-      - [HMI_CM_ServoAX8000](HMI_CM_ServoAX8000-%28POU%29-GSBF_HMI)
+      - [HMI_CM_Servo](HMI_CM_Servo-%28POU%29-GSBF_HMI)
   - HMI CM Valve
     - Function Blocks
       - [HMI_CM_Valve](HMI_CM_Valve-%28POU%29-GSBF_HMI)

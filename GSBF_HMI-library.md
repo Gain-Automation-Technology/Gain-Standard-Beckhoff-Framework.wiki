@@ -2,9 +2,9 @@
 
 # GSBF_HMI Library
 
-**Version:** 1.0.0.0
+**Version:** 1.0.5.0
 
-Gain Standard Beckhoff Framework or GSBF in shorthand. Contains generic building blocks for implementing control software for machine and process installations.
+Gain Standard Beckhoff Framework or GSBF in shorthand. © 2025 Gain Automation Technology B.V. – MIT License
 
 ---
 
@@ -84,6 +84,11 @@ _No libraries depend on this library._
 </details></li>
 <li><details><summary>4_Control_Modules</summary>
 <ul>
+<li><details><summary>HMI_CM_Base</summary>
+<ul>
+<li>HMI_CM_Base.TcPOU</li>
+</ul>
+</details></li>
 <li><details><summary>HMI_CM_MotorDol</summary>
 <ul>
 <li>HMI_CM_MotorDol.TcPOU</li>
@@ -104,7 +109,7 @@ _No libraries depend on this library._
 </details></li>
 <li><details><summary>HMI_CM_Servo</summary>
 <ul>
-<li>HMI_CM_ServoAX8000.TcPOU</li>
+<li>HMI_CM_Servo.TcPOU</li>
 </ul>
 <ul>
 <li><details><summary>DUT</summary>
@@ -176,15 +181,16 @@ _No libraries depend on this library._
 
 ---
 
-<details><summary><strong>🔧 POUs</strong> (7)</summary>
+<details><summary><strong>🔧 POUs</strong> (8)</summary>
 
 ### Function Blocks (FB)
 - [FB_HMI_MachineControlsManager_StartStopMode](FB_HMI_MachineControlsManager_StartStopMode-(POU)-GSBF_HMI)
 - [FB_HmiButton](FB_HmiButton-(POU)-GSBF_HMI)
 - [FB_HmiLed](FB_HmiLed-(POU)-GSBF_HMI)
+- [HMI_CM_Base](HMI_CM_Base-(POU)-GSBF_HMI)
 - [HMI_CM_MotorDol](HMI_CM_MotorDol-(POU)-GSBF_HMI)
 - [HMI_CM_MotorDol_AF](HMI_CM_MotorDol_AF-(POU)-GSBF_HMI)
-- [HMI_CM_ServoAX8000](HMI_CM_ServoAX8000-(POU)-GSBF_HMI)
+- [HMI_CM_Servo](HMI_CM_Servo-(POU)-GSBF_HMI)
 - [HMI_CM_Valve](HMI_CM_Valve-(POU)-GSBF_HMI)
 
 ### Functions (FUN)

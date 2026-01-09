@@ -15,6 +15,9 @@ Source: [GSBF_HMI/POUs/4_Control_Modules/HMI_CM_Servo/DUT/ST_HMI_CM_Servo_Values
 classDiagram
     class ST_HMI_CM_Servo_Values {
         LREAL fActualPos
+        LREAL fActualSpeed
+        LREAL fActualFollowingError
+        LREAL fActualTorque
     }
 
     %% Styling
@@ -27,4 +30,7 @@ classDiagram
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `fActualPos` |`LREAL`| `` | Values to HMI; Actual servo position |
+| `fActualSpeed` |`LREAL`| `` | Actual servo speed |
+| `fActualFollowingError` |`LREAL`| `` | Actual servo following error |
+| `fActualTorque` |`LREAL`| `` | Actual servo torque |
 

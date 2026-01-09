@@ -16,6 +16,8 @@ Source: [GSBF_HMI/POUs/4_Control_Modules/HMI_CM_MotorDol_AF/HMI_CM_MotorDol_AF.T
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Inputs](#inputs)
+- [Properties](#properties)
 - [Methods](#methods)
 
 
@@ -23,8 +25,12 @@ Source: [GSBF_HMI/POUs/4_Control_Modules/HMI_CM_MotorDol_AF/HMI_CM_MotorDol_AF.T
 ```mermaid
 classDiagram
     class HMI_CM_MotorDol_AF {
+        +i_itfCM_MotorDol : ITF_CM_MotorDol [HMI_CM_MotorDol]
+        +i_bReqEnableHmiControls : BOOL [HMI_CM_Base]
+        +p_bEnableHmiControls : BOOL [HMI_CM_Base]
         +m_HmiControl()
         +m_HmiUpdateStates()
+        +m_Main() [HMI_CM_Base]
     }
 
     class HMI_CM_MotorDol {
@@ -33,6 +39,11 @@ classDiagram
     HMI_CM_MotorDol_AF --|> HMI_CM_MotorDol : extends
 ```
 
+## Inputs
+| Name | Type | Inherited From | Description |
+| ---- | ---- | -------------- | ----------- |
+| `i_itfCM_MotorDol` | `ITF_CM_MotorDol` | HMI_CM_MotorDol | Upgraded Interface from Control module |
+| `i_bReqEnableHmiControls` | `BOOL` | HMI_CM_Base | Enable control by Hmi (Manual mode active) |
 
 
 
@@ -42,6 +53,10 @@ classDiagram
 
 
 
+## Properties
+| Name | Type | Inherited From | Description |
+| ---- | ---- | ---------- | ----------- |
+| `p_bEnableHmiControls` | `BOOL` | HMI_CM_Base | Manual control by hmi is enabled |
 
 ## Methods
 <details>
@@ -58,4 +73,9 @@ Auto-generated description for HmiControl.
 <summary><strong>m_HmiUpdateStates</strong></summary>
 
 Auto-generated description for HmiUpdateStates.
+</details>
+<details>
+<summary><strong>m_Main <em>(inherited from <a href="HMI_CM_Base-%28POU%29-GSBF_HMI">HMI_CM_Base</a>)</em></strong></summary>
+
+Main method of the FB
 </details>
