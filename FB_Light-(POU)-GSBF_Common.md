@@ -21,9 +21,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/Light/FB_Light.TcPOU](https://github.co
 - [Properties](#properties)
 - [Methods](#methods)
 
-This functionblock controls a light.
-The Function enables the user to turn a light on or off. It also enables to flash the light with the help of ST_Light_Config. 
-The time the light is on and/or off can be set for each.
+This functionblock controls a light.<br>The Function enables the user to turn a light on or off. It also enables to flash the light with the help of ST_Light_Config. <br>The time the light is on and/or off can be set for each.
 
 ## Class Diagram
 ```mermaid

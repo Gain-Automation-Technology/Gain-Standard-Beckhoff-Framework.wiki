@@ -21,8 +21,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Sequence/FB_SeqLogger.TcPOU](https://githu
 - [Properties](#properties)
 - [Methods](#methods)
 
-/  Funtion to be called to print a message as an event of Windows
-/  Only prints a message when sequencer is changing it's case
+/  Funtion to be called to print a message as an event of Windows<br>/  Only prints a message when sequencer is changing it's case
 
 ## Class Diagram
 ```mermaid

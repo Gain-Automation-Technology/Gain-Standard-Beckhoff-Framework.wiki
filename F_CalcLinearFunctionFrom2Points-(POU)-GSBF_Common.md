@@ -19,8 +19,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Calc%20Math/F_CalcLinearFunctionFrom2Point
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 
-Solves a and b from formula y = ax + b. 
-Inputs x1,y1 and x2,y2.
+Solves a and b from formula y = ax + b. <br>Inputs x1,y1 and x2,y2.
 
 ## Class Diagram
 ```mermaid

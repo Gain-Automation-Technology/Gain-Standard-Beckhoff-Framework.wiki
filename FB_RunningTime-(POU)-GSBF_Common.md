@@ -21,9 +21,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Statistics/FB_RunningTime.TcPOU](https://g
 - [Properties](#properties)
 - [Methods](#methods)
 
-Counts the total number of seconds, minuts and hours that an object has been running.
-Accuracy in seconds.
-The total number of running hours, minuts and seconds can be reset.
+Counts the total number of seconds, minuts and hours that an object has been running.<br>Accuracy in seconds.<br>The total number of running hours, minuts and seconds can be reset.
 
 ## Class Diagram
 ```mermaid

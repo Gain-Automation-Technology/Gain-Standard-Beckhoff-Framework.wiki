@@ -19,8 +19,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Calc%20Math/F_CalcQuadraticEquation.TcPOU]
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 
-Solves x from formula ax2 + bx + c = 0. 
-See https://en.wikipedia.org/wiki/Quadratic_equation
+Solves x from formula ax2 + bx + c = 0. <br>See https://en.wikipedia.org/wiki/Quadratic_equation
 
 ## Class Diagram
 ```mermaid

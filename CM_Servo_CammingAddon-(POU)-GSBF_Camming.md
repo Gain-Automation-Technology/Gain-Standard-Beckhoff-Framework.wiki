@@ -20,8 +20,7 @@ Source: [GSBF_Camming/POUs/4_Control_Modules/CM_Servo_Camming/CM_Servo_CammingAd
 - [Properties](#properties)
 - [Methods](#methods)
 
-This CM is an AddOn. This CM must be used together with a CM_ServoX.
-This CM adds the functionality to a CM_ServoX to use camming functions.
+This CM is an AddOn. This CM must be used together with a CM_ServoX.<br>This CM adds the functionality to a CM_ServoX to use camming functions.
 
 ## Class Diagram
 ```mermaid
@@ -83,9 +82,7 @@ Module initialization, set initial data, set interface connection to base CM.
 <details>
 <summary><strong>m_CamIn</strong></summary>
 
-Activates a master-slave coupling (by a cam-table coupling).
-Uses the Beckhoff library function MC_CamIn_V2 
-Returns TRUE if cam-coupling was succesful
+Activates a master-slave coupling (by a cam-table coupling).<br>Uses the Beckhoff library function MC_CamIn_V2 <br>Returns TRUE if cam-coupling was succesful
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -110,9 +107,7 @@ Returns TRUE if cam-coupling was succesful
 <details>
 <summary><strong>m_CamScale</strong></summary>
 
-Set new scale and/or offset for an active coupling by cam-table.
-Uses the Beckhoff library function MC_CamScaling_V2 
-Returns TRUE if scale adjustment was succesful
+Set new scale and/or offset for an active coupling by cam-table.<br>Uses the Beckhoff library function MC_CamScaling_V2 <br>Returns TRUE if scale adjustment was succesful
 #### Parameters
 
 | Name | Type | Direction | Description |

@@ -21,9 +21,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Sequence/FB_SeqTimer.TcPOU](https://github
 - [Properties](#properties)
 - [Methods](#methods)
 
-The FunctionBlock FB_SeqTimer is used as a timer that keeps track of the time a step is active.
-As an input the FB receives the current sequencer state.
-As an output the FB gives the active step time and a boolean whether the step is active for the first time.
+The FunctionBlock FB_SeqTimer is used as a timer that keeps track of the time a step is active.<br>As an input the FB receives the current sequencer state.<br>As an output the FB gives the active step time and a boolean whether the step is active for the first time.
 
 ## Class Diagram
 ```mermaid

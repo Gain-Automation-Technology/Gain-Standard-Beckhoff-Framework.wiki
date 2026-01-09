@@ -18,8 +18,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/F_sAnyToString.TcPOU](https://github.com/G
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 
-/ Converts value of input data to string, where the input type can be any of
-/ the standard data types.
+/ Converts value of input data to string, where the input type can be any of<br>/ the standard data types.
 
 ## Class Diagram
 ```mermaid

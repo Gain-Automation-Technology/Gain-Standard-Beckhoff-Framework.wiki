@@ -19,8 +19,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/TcpIp/FB_TcpIp_UsageExample.TcPOU](https:/
 - [Properties](#properties)
 - [Methods](#methods)
 
-This FunctionBlock is used as an usage example for the FunctionBlock FB_TcpIp.
-In this example an connection with a remote server is made and data can be received and/or sent.
+This FunctionBlock is used as an usage example for the FunctionBlock FB_TcpIp.<br>In this example an connection with a remote server is made and data can be received and/or sent.
 
 ## Class Diagram
 ```mermaid
@@ -61,8 +60,7 @@ classDiagram
 <details>
 <summary><strong>m_TcpIp_Responder</strong></summary>
 
-Method for processing a message of type AC1, reconstruct the message and writes it a local variable of the responding function block.
-Method returns TRUE when method is called and FALSE when the message type is not 'AC1'.
+Method for processing a message of type AC1, reconstruct the message and writes it a local variable of the responding function block.<br>Method returns TRUE when method is called and FALSE when the message type is not 'AC1'.
 #### Parameters
 
 | Name | Type | Direction | Description |

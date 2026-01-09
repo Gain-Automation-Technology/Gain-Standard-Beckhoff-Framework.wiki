@@ -21,9 +21,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/PushButtonLight/FB_PushButtonLight.TcPO
 - [Properties](#properties)
 - [Methods](#methods)
 
-This functionblock reads a pushbutton containing a light.
-The Function reads the input of the pushbutton. It can also invert and/or add time delays to the digital input.
-Additionally, it can turn the light on/off or flash the light (ST_PushButtonLight_Config).
+This functionblock reads a pushbutton containing a light.<br>The Function reads the input of the pushbutton. It can also invert and/or add time delays to the digital input.<br>Additionally, it can turn the light on/off or flash the light (ST_PushButtonLight_Config).
 
 ## Class Diagram
 ```mermaid

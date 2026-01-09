@@ -18,8 +18,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Calc%20Math%20Matrix/F_stMulMatrix13_33.Tc
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 
-This function multiplies an 1x3 matrix with an 3x3 matrix.
-Returns the multiplied 1x3 matrix.
+This function multiplies an 1x3 matrix with an 3x3 matrix.<br>Returns the multiplied 1x3 matrix.
 
 ## Class Diagram
 ```mermaid

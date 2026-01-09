@@ -18,8 +18,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Ethercat/EtherCat_MasterInfo/FB_EthercatMa
 - [Class Diagram](#class-diagram)
 - [Outputs](#outputs)
 
-FB to get information/Diagnostics about an Ethercat master device
-Link the EtherCAT Master Diagnosis inputs to the infodata at the hardware device
+FB to get information/Diagnostics about an Ethercat master device<br>Link the EtherCAT Master Diagnosis inputs to the infodata at the hardware device
 
 ## Class Diagram
 ```mermaid

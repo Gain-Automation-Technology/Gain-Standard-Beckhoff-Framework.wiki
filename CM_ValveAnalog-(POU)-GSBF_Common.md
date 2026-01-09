@@ -20,11 +20,7 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Valve/CM_ValveAnalog/CM_ValveAnalog.
 - [Properties](#properties)
 - [Methods](#methods)
 
-CM_ValveAnalog is used for controlling a position Valve. This can be a valve with or without position readout.
-Several config bits are used to configure the valve and the position feedback signal.
-If the feedbacksignal is configured as FALSE, feedbacksignal is simulated as the requested position.
-1 corresponding input and 1 corresponding output is defined in the code.
-This 1 input and 1 output has to be linked to be able to use them.
+CM_ValveAnalog is used for controlling a position Valve. This can be a valve with or without position readout.<br>Several config bits are used to configure the valve and the position feedback signal.<br>If the feedbacksignal is configured as FALSE, feedbacksignal is simulated as the requested position.<br>1 corresponding input and 1 corresponding output is defined in the code.<br>This 1 input and 1 output has to be linked to be able to use them.
 
 ## Class Diagram
 ```mermaid
@@ -109,26 +105,22 @@ classDiagram
 <details>
 <summary><strong>m_Off <em>(inherited from <a href="CM_Valve_Base-%28POU%29-GSBF_Common">CM_Valve_Base</a>)</em></strong></summary>
 
-Switch the valve off. 
-Returns TRUE if Valvue is in OFF position
+Switch the valve off. <br>Returns TRUE if Valvue is in OFF position
 </details>
 <details>
 <summary><strong>m_On <em>(inherited from <a href="CM_Valve_Base-%28POU%29-GSBF_Common">CM_Valve_Base</a>)</em></strong></summary>
 
-Switch the valve on. 
-Returns TRUE IF Valvue is in ON position.
+Switch the valve on. <br>Returns TRUE IF Valvue is in ON position.
 </details>
 <details>
 <summary><strong>m_Release <em>(inherited from <a href="CM_Valve_Base-%28POU%29-GSBF_Common">CM_Valve_Base</a>)</em></strong></summary>
 
-Release the valve, the commands s_bCmdOn and s_bCmdOff will both be set to FALSE. 
- Returns TRUE if valve is in released or unknown position
+Release the valve, the commands s_bCmdOn and s_bCmdOff will both be set to FALSE. <br> Returns TRUE if valve is in released or unknown position
 </details>
 <details>
 <summary><strong>m_AddHmi <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong> → <a href="ITF_Hmi_Base-%28ITF%29-GSBF_Common">ITF_Hmi_Base</a></summary>
 
-Method to add HMI.
-Returns TRUE if HMI is added.
+Method to add HMI.<br>Returns TRUE if HMI is added.
 #### Parameters
 
 | Name | Type | Direction | Description |

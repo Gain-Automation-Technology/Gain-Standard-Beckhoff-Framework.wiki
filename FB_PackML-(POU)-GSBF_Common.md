@@ -148,43 +148,32 @@ Auto-generated description for AddChild (returns BOOL).
 <details>
 <summary><strong>m_Main</strong></summary>
 
-PackML control and handling.
-Handles
-- External commands
-- mode requests, 
-- state control, 
-- alarm actions to PackML commands
-- and PackML commands of the child EMs
+PackML control and handling.<br>Handles<br>- External commands<br>- mode requests, <br>- state control, <br>- alarm actions to PackML commands<br>- and PackML commands of the child EMs
 </details>
 <details>
 <summary><strong>m_ReqAbort</strong></summary>
 
-Method to request abort state.
-Returns TRUE if actual state is Aborting or Aborted.
+Method to request abort state.<br>Returns TRUE if actual state is Aborting or Aborted.
 </details>
 <details>
 <summary><strong>m_ReqClear</strong></summary>
 
-Method to request clear state.
-Returns TRUE if actual state is NOT Aborting and NOT Aborted.
+Method to request clear state.<br>Returns TRUE if actual state is NOT Aborting and NOT Aborted.
 </details>
 <details>
 <summary><strong>m_ReqComplete</strong></summary>
 
-Method to request complete state.
-Returns TRUE if actual state is Completing or Completed.
+Method to request complete state.<br>Returns TRUE if actual state is Completing or Completed.
 </details>
 <details>
 <summary><strong>m_ReqHold</strong></summary>
 
-Method to request hold state.
-Returns TRUE if actual state is Holding or Held.
+Method to request hold state.<br>Returns TRUE if actual state is Holding or Held.
 </details>
 <details>
 <summary><strong>m_ReqMode</strong></summary>
 
-Method to request a PackML mode.
-Returns TRUE if actual mode is equal to requested mode.
+Method to request a PackML mode.<br>Returns TRUE if actual mode is equal to requested mode.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -194,38 +183,32 @@ Returns TRUE if actual mode is equal to requested mode.
 <details>
 <summary><strong>m_ReqReset</strong></summary>
 
-Method to request reset state.
-Returns TRUE if actual state is Resetting or IDLE.
+Method to request reset state.<br>Returns TRUE if actual state is Resetting or IDLE.
 </details>
 <details>
 <summary><strong>m_ReqStart</strong></summary>
 
-Method to request execute state.
-Returns TRUE if actual state is Starting or Execute.
+Method to request execute state.<br>Returns TRUE if actual state is Starting or Execute.
 </details>
 <details>
 <summary><strong>m_ReqStop</strong></summary>
 
-Method to request stop state from the modules logic.
-Returns TRUE if actual state is Stopping or Stopped.
+Method to request stop state from the modules logic.<br>Returns TRUE if actual state is Stopping or Stopped.
 </details>
 <details>
 <summary><strong>m_ReqSuspend</strong></summary>
 
-Method to request suspend state.
-Returns TRUE if actual state is Suspending or Suspended.
+Method to request suspend state.<br>Returns TRUE if actual state is Suspending or Suspended.
 </details>
 <details>
 <summary><strong>m_ReqUnhold</strong></summary>
 
-Method to request unhold state.
-Returns TRUE if actual state is NOT Holding and NOT Held.
+Method to request unhold state.<br>Returns TRUE if actual state is NOT Holding and NOT Held.
 </details>
 <details>
 <summary><strong>m_ReqUnsuspend</strong></summary>
 
-Method to request unsuspend state.
-Returns TRUE if actual state is NOT Suspending and NOT Suspended.
+Method to request unsuspend state.<br>Returns TRUE if actual state is NOT Suspending and NOT Suspended.
 </details>
 <details>
 <summary><strong>m_SetChildCommand</strong> → BOOL</summary>
@@ -244,6 +227,5 @@ Auto-generated description for SetChildCommand (returns BOOL).
 <details>
 <summary><strong>m_UpdateStatus</strong></summary>
 
-PackML status for an EM or unit. 
-Gets the PackML status of the child EMs
+PackML status for an EM or unit. <br>Gets the PackML status of the child EMs
 </details>

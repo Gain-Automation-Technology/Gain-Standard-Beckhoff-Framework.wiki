@@ -19,8 +19,7 @@ Source: [GSBF_FlyingSaw/POUs/4_Control_Modules/CM_Servo_FlyingSaw/CM_Servo_Flyin
 - [Properties](#properties)
 - [Methods](#methods)
 
-This CM is an AddOn. This CM must be used together with a CM_ServoX.
-This CM adds the functionality to a CM_ServoX to use flying saw functions.
+This CM is an AddOn. This CM must be used together with a CM_ServoX.<br>This CM adds the functionality to a CM_ServoX to use flying saw functions.
 
 ## Class Diagram
 ```mermaid
@@ -77,9 +76,7 @@ Module initialization, set initial data, set interface connection to base CM.
 <details>
 <summary><strong>m_GearInPos</strong></summary>
 
-Couples the slave (at a set position) to the master (at a set position).
-Uses the Beckhoff library function MC_GearInPos 
-Returns TRUE if coupling was succesful
+Couples the slave (at a set position) to the master (at a set position).<br>Uses the Beckhoff library function MC_GearInPos <br>Returns TRUE if coupling was succesful
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -99,9 +96,7 @@ Returns TRUE if coupling was succesful
 <details>
 <summary><strong>m_GearInSpeed</strong></summary>
 
-Couples the slave (at a set speed) to the master (at a set speed).
-Uses the Beckhoff library function MC_GearInVelo 
-Returns TRUE if coupling was succesful
+Couples the slave (at a set speed) to the master (at a set speed).<br>Uses the Beckhoff library function MC_GearInVelo <br>Returns TRUE if coupling was succesful
 #### Parameters
 
 | Name | Type | Direction | Description |

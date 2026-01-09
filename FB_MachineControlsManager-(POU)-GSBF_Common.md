@@ -21,21 +21,7 @@ Source: [GSBF_Common/POUs/1_Management_Layer/MachineControlsManagement/FB_Machin
 - [Properties](#properties)
 - [Methods](#methods)
 
-Machine controls manager with buttons, light and sound 
-Available buttons
-- Start
-- Stop
-Available lights:
-- Start button light
-- Stop button light
-- stack-light red
-- stack-light orange
-- stack-light blue
-- stack-light green
-- stack-light white
-Available sounds:
-- Horn
-The functionality of the buttons is depending on the chossen Control Type.
+Machine controls manager with buttons, light and sound <br>Available buttons<br>- Start<br>- Stop<br>Available lights:<br>- Start button light<br>- Stop button light<br>- stack-light red<br>- stack-light orange<br>- stack-light blue<br>- stack-light green<br>- stack-light white<br>Available sounds:<br>- Horn<br>The functionality of the buttons is depending on the chossen Control Type.
 
 ## Class Diagram
 ```mermaid

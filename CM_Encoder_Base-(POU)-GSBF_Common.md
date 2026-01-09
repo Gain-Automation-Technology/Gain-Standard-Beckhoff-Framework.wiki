@@ -20,11 +20,7 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Encoder_Base/CM_Encoder_Ba
 - [Properties](#properties)
 - [Methods](#methods)
 
-This control module can be used for encoders.
- The control module takes i_stConfig (REFERENCE TO ST_CM_Servo_Config) as input.
-Here the configuration of the encoder can be set (Reference, alarms, axis type, whether the motor has a broke or not, etc)
-As output it gives the status of the servo (ready or not ready), the actual position, actual speed, actual acceleration, etc.
-This control module also gives the possibility to Read/Write certain parameters, to set or reset the reference, to calibrate the axis, etc.
+This control module can be used for encoders.<br> The control module takes i_stConfig (REFERENCE TO ST_CM_Servo_Config) as input.<br>Here the configuration of the encoder can be set (Reference, alarms, axis type, whether the motor has a broke or not, etc)<br>As output it gives the status of the servo (ready or not ready), the actual position, actual speed, actual acceleration, etc.<br>This control module also gives the possibility to Read/Write certain parameters, to set or reset the reference, to calibrate the axis, etc.
 
 ## Class Diagram
 ```mermaid
@@ -140,8 +136,7 @@ Add AddOn (I_CM_ServoAddOn)
 <details>
 <summary><strong>m_CalculateBiasOffset</strong></summary>
 
-Calibrate the axis 
-Returns TRUE when calculation is ready.
+Calibrate the axis <br>Returns TRUE when calculation is ready.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -151,8 +146,7 @@ Returns TRUE when calculation is ready.
 <details>
 <summary><strong>m_FastTask</strong></summary>
 
-Call all the fast task function blocks inside this method. 
-Returns TRUE when method is called
+Call all the fast task function blocks inside this method. <br>Returns TRUE when method is called
 </details>
 <details>
 <summary><strong>m_Main</strong></summary>
@@ -162,9 +156,7 @@ Main method of the Control Module
 <details>
 <summary><strong>m_NCReadParam</strong></summary>
 
-Reads the parameter indicated by the parameter number.
-Uses the Beckhoff library function MC_ReadParameter
-Returns TRUE when parameter is read.
+Reads the parameter indicated by the parameter number.<br>Uses the Beckhoff library function MC_ReadParameter<br>Returns TRUE when parameter is read.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -177,9 +169,7 @@ Returns TRUE when parameter is read.
 <details>
 <summary><strong>m_NCWriteBoolParam</strong></summary>
 
-Writes the value given as input to the BOOL-parameter indicated by the parameter number.
-Uses the Beckhoff library function MC_WriteBoolParameter
-Returns TRUE when BOOL parameter is written.
+Writes the value given as input to the BOOL-parameter indicated by the parameter number.<br>Uses the Beckhoff library function MC_WriteBoolParameter<br>Returns TRUE when BOOL parameter is written.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -192,9 +182,7 @@ Returns TRUE when BOOL parameter is written.
 <details>
 <summary><strong>m_NCWriteParam</strong></summary>
 
-Writes the value given as input to the parameter indicated by the parameter number.
-Uses the Beckhoff library function MC_WriteParameter
-Returns TRUE when parameter is written.
+Writes the value given as input to the parameter indicated by the parameter number.<br>Uses the Beckhoff library function MC_WriteParameter<br>Returns TRUE when parameter is written.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -207,9 +195,7 @@ Returns TRUE when parameter is written.
 <details>
 <summary><strong>m_ResetCalibration</strong></summary>
 
-Reset the reference without performing any motion or changing the position.
-Uses the Beckhoff library function MC_Home
-Returns TRUE when calibration/reference is reset.
+Reset the reference without performing any motion or changing the position.<br>Uses the Beckhoff library function MC_Home<br>Returns TRUE when calibration/reference is reset.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -219,9 +205,7 @@ Returns TRUE when calibration/reference is reset.
 <details>
 <summary><strong>m_SetHomed</strong></summary>
 
-Set the reference without performing any motion or changing position.
-Uses the Beckhoff library function MC_Home
- Returns TRUE if reference is set.
+Set the reference without performing any motion or changing position.<br>Uses the Beckhoff library function MC_Home<br> Returns TRUE if reference is set.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -231,9 +215,7 @@ Uses the Beckhoff library function MC_Home
 <details>
 <summary><strong>m_SetPosition</strong></summary>
 
-Set the actual Position with i_fPosition.
-Uses the Beckhoff library function MC_SetPosition
-Returns TRUE if actual position is set with i_fPosition
+Set the actual Position with i_fPosition.<br>Uses the Beckhoff library function MC_SetPosition<br>Returns TRUE if actual position is set with i_fPosition
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -260,11 +242,7 @@ Update the axis state.
 <details>
 <summary><strong>m_WritePositionBias</strong></summary>
 
-Write position bias. 
-Uses the Beckhoff library function MC_Home.
-Write the bias ('AxisEncoderOffset') from 'i_stConfig.fSetReferencePos)' to the axis.
-
-Returns TRUE if servo is referenced AND ready to move.
+Write position bias. <br>Uses the Beckhoff library function MC_Home.<br>Write the bias ('AxisEncoderOffset') from 'i_stConfig.fSetReferencePos)' to the axis.<br><br>Returns TRUE if servo is referenced AND ready to move.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -275,8 +253,7 @@ Returns TRUE if servo is referenced AND ready to move.
 <details>
 <summary><strong>m_AddHmi <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong> → <a href="ITF_Hmi_Base-%28ITF%29-GSBF_Common">ITF_Hmi_Base</a></summary>
 
-Method to add HMI.
-Returns TRUE if HMI is added.
+Method to add HMI.<br>Returns TRUE if HMI is added.
 #### Parameters
 
 | Name | Type | Direction | Description |

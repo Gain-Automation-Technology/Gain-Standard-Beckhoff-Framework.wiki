@@ -19,14 +19,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Calc%20Motion%20Functions/F_bCalcDistanceA
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 
-This function calculates the distance and time needed to change speed.
-Parameters are correct when:
-- V1 <> V2
-- V1 AND V2 >= 0
-- Acceleration, deceleration and jerk > 0
-Return value:
-- FALSE => Incorect input parameters
-- TRUE => Correct input parametes
+This function calculates the distance and time needed to change speed.<br>Parameters are correct when:<br>- V1 <> V2<br>- V1 AND V2 >= 0<br>- Acceleration, deceleration and jerk > 0<br>Return value:<br>- FALSE => Incorect input parameters<br>- TRUE => Correct input parametes
 
 ## Class Diagram
 ```mermaid

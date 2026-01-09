@@ -19,8 +19,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Calc%20Math/F_CalcLinearEquation.TcPOU](ht
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 
-Solve x from formula ax + b = 0.
-See https://www.easycalculation.com/maths-dictionary/linear_equation.html
+Solve x from formula ax + b = 0.<br>See https://www.easycalculation.com/maths-dictionary/linear_equation.html
 
 ## Class Diagram
 ```mermaid

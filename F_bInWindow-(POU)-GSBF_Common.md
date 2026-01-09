@@ -18,10 +18,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/F_bInWindow.TcPOU](https://github.com/Gain
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 
-Function that checks whether actual value (=i_fActValue) is 
-at commanded value (= i_fCmdValue) within the window marging (= i_fWindowSize).
-Formula: i_fActValue <= i_fCmdValue + (i_fWindowSize / 2.0) AND i_fActValue >= i_fCmdValue - (i_fWindowSize / 2.0)
-Returns TRUE if in range, FALSE if not.
+Function that checks whether actual value (=i_fActValue) is <br>at commanded value (= i_fCmdValue) within the window marging (= i_fWindowSize).<br>Formula: i_fActValue <= i_fCmdValue + (i_fWindowSize / 2.0) AND i_fActValue >= i_fCmdValue - (i_fWindowSize / 2.0)<br>Returns TRUE if in range, FALSE if not.
 
 ## Class Diagram
 ```mermaid

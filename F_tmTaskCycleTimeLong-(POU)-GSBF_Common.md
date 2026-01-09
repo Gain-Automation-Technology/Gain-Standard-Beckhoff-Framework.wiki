@@ -17,8 +17,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/F_tmTaskCycleTimeLong.TcPOU](https://githu
 
 - [Class Diagram](#class-diagram)
 
-Reads the task cycle time from TwinCat system info and scales and converts it to time type. 
-Returns the actual cycle time of the current task.
+Reads the task cycle time from TwinCat system info and scales and converts it to time type. <br>Returns the actual cycle time of the current task.
 
 ## Class Diagram
 ```mermaid

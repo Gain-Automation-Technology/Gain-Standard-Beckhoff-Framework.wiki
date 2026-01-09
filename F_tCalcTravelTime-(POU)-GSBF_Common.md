@@ -18,10 +18,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Calc%20Motion%20Functions/F_tCalcTravelTim
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 
-Calculate the travel time for a certain distance.
-solve t for a certain distance s .
-Solve formula s = v.t + 1/2at^2 + 1/6jt^3.
-Return value is the calculated travel time.
+Calculate the travel time for a certain distance.<br>solve t for a certain distance s .<br>Solve formula s = v.t + 1/2at^2 + 1/6jt^3.<br>Return value is the calculated travel time.
 
 ## Class Diagram
 ```mermaid

@@ -22,8 +22,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/TcpIp/FB_TcpIp.TcPOU](https://github.com/G
 - [Properties](#properties)
 - [Methods](#methods)
 
-This FunctionBlock can be used to establisch to manage (establish or remove) a client connection.
-FB_TcpIp also gives the possibility to receive or send data from/to a remote client/server.
+This FunctionBlock can be used to establisch to manage (establish or remove) a client connection.<br>FB_TcpIp also gives the possibility to receive or send data from/to a remote client/server.
 
 ## Class Diagram
 ```mermaid
@@ -92,10 +91,7 @@ classDiagram
 <details>
 <summary><strong>m_AcknowledgeNewDataInBuffer</strong></summary>
 
-This method resets the 'new data in buffer' flag.
-The method should be called each time the buffer is evaluated since then the
-the 'new data in buffer' flag can be used to know when the buffer should again be re-evaluated.
-Returns TRUE when acknowledged that the method completed succesfully.
+This method resets the 'new data in buffer' flag.<br>The method should be called each time the buffer is evaluated since then the<br>the 'new data in buffer' flag can be used to know when the buffer should again be re-evaluated.<br>Returns TRUE when acknowledged that the method completed succesfully.
 </details>
 <details>
 <summary><strong>m_Main</strong></summary>
@@ -105,16 +101,7 @@ Main method of the FB
 <details>
 <summary><strong>m_Send</strong></summary>
 
-This method is used to send a message.
-When it returns true the sending of the message is initiated. Actual sending and
-delivering can take longer. If a delivery acknowledgment is required, set input
-'i_bRequireAcknowledgement' to TRUE and query the acknowledgement using method
-'m_SendAcknowledgeReceived'. The acknowledgment must be queried until detected
-or else the acknowledgement flag will not be reset.
-	
-If the method returns false, another sending request is in progress. This method
-must must be called until it returns true. Then the sending of this message is
-initiated.
+This method is used to send a message.<br>When it returns true the sending of the message is initiated. Actual sending and<br>delivering can take longer. If a delivery acknowledgment is required, set input<br>'i_bRequireAcknowledgement' to TRUE and query the acknowledgement using method<br>'m_SendAcknowledgeReceived'. The acknowledgment must be queried until detected<br>or else the acknowledgement flag will not be reset.<br>	<br>If the method returns false, another sending request is in progress. This method<br>must must be called until it returns true. Then the sending of this message is<br>initiated.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -125,15 +112,10 @@ initiated.
 <details>
 <summary><strong>m_SendAcknowledgeReceived</strong></summary>
 
-This method queries if an acknowledgement of the send message is already received.
-If so, this acknowledgement flag is automatically reset and this method returns TRUE.
-Note, for the acknowledgement flag to be set, the send command must be initiated with
-the parameter 'i_bRequireAcknowledgement' set to TRUE.
+This method queries if an acknowledgement of the send message is already received.<br>If so, this acknowledgement flag is automatically reset and this method returns TRUE.<br>Note, for the acknowledgement flag to be set, the send command must be initiated with<br>the parameter 'i_bRequireAcknowledgement' set to TRUE.
 </details>
 <details>
 <summary><strong>m_SendReset</strong></summary>
 
-This method resets the send sequencer.
-Typically call THIS METHOD in e.g. 'starting_auto' TO ensure a clean start.
-Method returns TRUE when the send sequencer is reset.
+This method resets the send sequencer.<br>Typically call THIS METHOD in e.g. 'starting_auto' TO ensure a clean start.<br>Method returns TRUE when the send sequencer is reset.
 </details>

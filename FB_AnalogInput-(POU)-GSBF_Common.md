@@ -19,11 +19,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/AnalogInput/FB_AnalogInput.TcPOU](https
 - [Properties](#properties)
 - [Methods](#methods)
 
-This functionblock reads in the analog input from the hardware
-The Function scales the raw input value to a engineering value according to the input configuration (ST_AnalogInput_Config). 
-It can also apply a preconfigured filter time to the output value of the function.
-Also, a over and underrange detection is sent to the output. 
-Locally, simulation value can be set to overwrite the hardware value
+This functionblock reads in the analog input from the hardware<br>The Function scales the raw input value to a engineering value according to the input configuration (ST_AnalogInput_Config). <br>It can also apply a preconfigured filter time to the output value of the function.<br>Also, a over and underrange detection is sent to the output. <br>Locally, simulation value can be set to overwrite the hardware value
 
 ## Class Diagram
 ```mermaid

@@ -19,13 +19,7 @@ Source: [GSBF_HMI/POUs/1_Management_Layer/MachineControlsManagement/FB_HMI_Machi
 - [Outputs](#outputs)
 - [Methods](#methods)
 
-HMI project base. 
-With the following base functionality:
-	- Start button
-	- Stop button
-	- Reset button
-	- Mode production button
-	- Mode manual button
+HMI project base. <br>With the following base functionality:<br>	- Start button<br>	- Stop button<br>	- Reset button<br>	- Mode production button<br>	- Mode manual button
 
 ## Class Diagram
 ```mermaid

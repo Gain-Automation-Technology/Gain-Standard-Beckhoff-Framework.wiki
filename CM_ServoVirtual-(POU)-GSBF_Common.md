@@ -20,8 +20,7 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_ServoVirtual/CM_ServoVirtu
 - [Properties](#properties)
 - [Methods](#methods)
 
-CM_ServoVirtual is used as an virtual servo.
-This control module extends the CM_Servo_Base and therefore inherits the properties and functionalities of CM_Servo_Base.
+CM_ServoVirtual is used as an virtual servo.<br>This control module extends the CM_Servo_Base and therefore inherits the properties and functionalities of CM_Servo_Base.
 
 ## Class Diagram
 ```mermaid
@@ -187,9 +186,7 @@ classDiagram
 <details>
 <summary><strong>m_EmrStop <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GSBF_Common">CM_Servo_Base</a>)</em></strong> → BOOL</summary>
 
-Emergency Stop, stop the axis.
-Uses the Beckhoff library function MC_Stop
-Returns TRUE if axis is stopped.
+Emergency Stop, stop the axis.<br>Uses the Beckhoff library function MC_Stop<br>Returns TRUE if axis is stopped.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -202,17 +199,14 @@ Returns TRUE if axis is stopped.
 <details>
 <summary><strong>m_FastTask <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GSBF_Common">CM_Servo_Base</a>)</em></strong> → BOOL</summary>
 
-Call all the fast task function blocks inside this method.
-Returns TRUE when METHOD is called
+Call all the fast task function blocks inside this method.<br>Returns TRUE when METHOD is called
 #### Returns
 **BOOL**
 </details>
 <details>
 <summary><strong>m_GearIn <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GSBF_Common">CM_Servo_Base</a>)</em></strong> → BOOL</summary>
 
-Activates a linear master-slave coupling (gear coupling). The gear ratio is fixed. 
-Uses the Beckhoff library function MC_GearIn 
-Returns TRUE if coupling was succesful
+Activates a linear master-slave coupling (gear coupling). The gear ratio is fixed. <br>Uses the Beckhoff library function MC_GearIn <br>Returns TRUE if coupling was succesful
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -231,9 +225,7 @@ Returns TRUE if coupling was succesful
 <details>
 <summary><strong>m_GearInDyn <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GSBF_Common">CM_Servo_Base</a>)</em></strong> → BOOL</summary>
 
-Activates a linear master-slave coupling (gear coupling). The gear ratio can be adjusted dynamically.
-Uses the Beckhoff library function MC_GearInDyn 
-Returns TRUE if coupling was succesful
+Activates a linear master-slave coupling (gear coupling). The gear ratio can be adjusted dynamically.<br>Uses the Beckhoff library function MC_GearInDyn <br>Returns TRUE if coupling was succesful
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -251,9 +243,7 @@ Returns TRUE if coupling was succesful
 <details>
 <summary><strong>m_GearInDynGearRatio <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GSBF_Common">CM_Servo_Base</a>)</em></strong> → LREAL</summary>
 
-Set new gear ratio. 
-Uses the Beckhoff library function MC_GearInDyn 
-Returns TRUE if gear ratio was set successfully
+Set new gear ratio. <br>Uses the Beckhoff library function MC_GearInDyn <br>Returns TRUE if gear ratio was set successfully
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -266,9 +256,7 @@ Returns TRUE if gear ratio was set successfully
 <details>
 <summary><strong>m_GearInMultiMaster <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GSBF_Common">CM_Servo_Base</a>)</em></strong> → BOOL</summary>
 
-Activates a linear master-slave coupling (gear coupling) for up to four different master axes. The gear ratio can be adjusted dynamically. 
-Uses the Beckhoff library function MC_GearInMultiMaster 
-Returns TRUE if coupling was succesful
+Activates a linear master-slave coupling (gear coupling) for up to four different master axes. The gear ratio can be adjusted dynamically. <br>Uses the Beckhoff library function MC_GearInMultiMaster <br>Returns TRUE if coupling was succesful
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -292,9 +280,7 @@ Returns TRUE if coupling was succesful
 <details>
 <summary><strong>m_GearOut <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GSBF_Common">CM_Servo_Base</a>)</em></strong> → BOOL</summary>
 
-Deactivates a master-slave coupling. 
-Uses the Beckhoff library function MC_GearOut 
-Returns TRUE if axis was successfully uncoupled.
+Deactivates a master-slave coupling. <br>Uses the Beckhoff library function MC_GearOut <br>Returns TRUE if axis was successfully uncoupled.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -307,9 +293,7 @@ Returns TRUE if axis was successfully uncoupled.
 <details>
 <summary><strong>m_Halt <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GSBF_Common">CM_Servo_Base</a>)</em></strong> → BOOL</summary>
 
-Stops an axis with a defined braking ramp. 
-Uses the Beckhoff library function MC_Halt 
-Returns TRUE if axis is stopped.
+Stops an axis with a defined braking ramp. <br>Uses the Beckhoff library function MC_Halt <br>Returns TRUE if axis is stopped.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -325,11 +309,7 @@ Returns TRUE if axis is stopped.
 <details>
 <summary><strong>m_Home <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GSBF_Common">CM_Servo_Base</a>)</em></strong> → BOOL</summary>
 
-Move/Home to the reference position. 
-Uses the Beckhoff library function MC_Home.
-Do a reference run by using the Beckhoff library function MC_Home.
-
-Returns TRUE if servo is referenced AND ready to move.
+Move/Home to the reference position. <br>Uses the Beckhoff library function MC_Home.<br>Do a reference run by using the Beckhoff library function MC_Home.<br><br>Returns TRUE if servo is referenced AND ready to move.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -347,11 +327,7 @@ Returns TRUE if servo is referenced AND ready to move.
 <details>
 <summary><strong>m_Jog <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GSBF_Common">CM_Servo_Base</a>)</em></strong> → BOOL</summary>
 
-The command is executed with rising edge, and the axis is moved in positive direction of travel. 
-Depending on the operation mode (see mode), the axis moves as long as the signal remains TRUE, 
-or it stops automatically after a specified distance. During the motion no further signal edges are accepted 
-(this includes the JogBackwards input). If signal edges occur simultaneously at the JogForward and JogBackwards inputs, 
-JogForward has priority.
+The command is executed with rising edge, and the axis is moved in positive direction of travel. <br>Depending on the operation mode (see mode), the axis moves as long as the signal remains TRUE, <br>or it stops automatically after a specified distance. During the motion no further signal edges are accepted <br>(this includes the JogBackwards input). If signal edges occur simultaneously at the JogForward and JogBackwards inputs, <br>JogForward has priority.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -378,9 +354,7 @@ Main method of the Control Module
 <details>
 <summary><strong>m_MoveAbsolute <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GSBF_Common">CM_Servo_Base</a>)</em></strong> → BOOL</summary>
 
-Start absolute movement. Give acceleration, deceleration, jerk, speed and position as input.
-Uses the Beckhoff library function MC_MoveAbsolute  
-Returns TRUE when movement is started
+Start absolute movement. Give acceleration, deceleration, jerk, speed and position as input.<br>Uses the Beckhoff library function MC_MoveAbsolute  <br>Returns TRUE when movement is started
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -399,9 +373,7 @@ Returns TRUE when movement is started
 <details>
 <summary><strong>m_MoveRelative <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GSBF_Common">CM_Servo_Base</a>)</em></strong> → BOOL</summary>
 
-Start relative movement. Give acceleration, deceleration, jerk, speed and position as input.
-Uses the Beckhoff library function MC_MoveRelative   
-Returns TRUE when movement is started
+Start relative movement. Give acceleration, deceleration, jerk, speed and position as input.<br>Uses the Beckhoff library function MC_MoveRelative   <br>Returns TRUE when movement is started
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -420,9 +392,7 @@ Returns TRUE when movement is started
 <details>
 <summary><strong>m_MoveSuperImposed <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GSBF_Common">CM_Servo_Base</a>)</em></strong> → BOOL</summary>
 
-Starts a relative superimposed movement while the axis is already moving. 
-Uses the Beckhoff library function MC_MoveSuperImposed 
-Returns TRUE if superimposed movement was succesfully completed.
+Starts a relative superimposed movement while the axis is already moving. <br>Uses the Beckhoff library function MC_MoveSuperImposed <br>Returns TRUE if superimposed movement was succesfully completed.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -444,9 +414,7 @@ Returns TRUE if superimposed movement was succesfully completed.
 <details>
 <summary><strong>m_MoveVelocity <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GSBF_Common">CM_Servo_Base</a>)</em></strong> → BOOL</summary>
 
-Start forwards movement. Give acceleration, deceleration, jerk, and speed as input.
-Uses the Beckhoff library function MC_MoveVelocity  
-Returns TRUE when the action is started.
+Start forwards movement. Give acceleration, deceleration, jerk, and speed as input.<br>Uses the Beckhoff library function MC_MoveVelocity  <br>Returns TRUE when the action is started.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -465,23 +433,17 @@ Returns TRUE when the action is started.
 <details>
 <summary><strong>m_PowerOff <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GSBF_Common">CM_Servo_Base</a>)</em></strong></summary>
 
-Power off Axis. 
-Uses the Beckhoff library function MC_Power
-Returns TRUE if servo is disabled/not ready to move.
+Power off Axis. <br>Uses the Beckhoff library function MC_Power<br>Returns TRUE if servo is disabled/not ready to move.
 </details>
 <details>
 <summary><strong>m_PowerOn <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GSBF_Common">CM_Servo_Base</a>)</em></strong></summary>
 
-Power on Axis. 
-Uses the Beckhoff library function MC_Power
-Returns TRUE if servo is enabled/ready to move
+Power on Axis. <br>Uses the Beckhoff library function MC_Power<br>Returns TRUE if servo is enabled/ready to move
 </details>
 <details>
 <summary><strong>m_Stop <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GSBF_Common">CM_Servo_Base</a>)</em></strong> → BOOL</summary>
 
-Stops an axis with a defined braking ramp and locks it against other motion commands.
-Uses the Beckhoff library function MC_Stop   
-Returns TRUE if axis has stopped.
+Stops an axis with a defined braking ramp and locks it against other motion commands.<br>Uses the Beckhoff library function MC_Stop   <br>Returns TRUE if axis has stopped.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -515,8 +477,7 @@ Add AddOn (I_CM_ServoAddOn)
 <details>
 <summary><strong>m_CalculateBiasOffset <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GSBF_Common">CM_Encoder_Base</a>)</em></strong> → LREAL</summary>
 
-Calibrate the axis 
-Returns TRUE when calculation is ready.
+Calibrate the axis <br>Returns TRUE when calculation is ready.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -528,9 +489,7 @@ Returns TRUE when calculation is ready.
 <details>
 <summary><strong>m_NCReadParam <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GSBF_Common">CM_Encoder_Base</a>)</em></strong> → BOOL</summary>
 
-Reads the parameter indicated by the parameter number.
-Uses the Beckhoff library function MC_ReadParameter
-Returns TRUE when parameter is read.
+Reads the parameter indicated by the parameter number.<br>Uses the Beckhoff library function MC_ReadParameter<br>Returns TRUE when parameter is read.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -545,9 +504,7 @@ Returns TRUE when parameter is read.
 <details>
 <summary><strong>m_NCWriteBoolParam <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GSBF_Common">CM_Encoder_Base</a>)</em></strong> → BOOL</summary>
 
-Writes the value given as input to the BOOL-parameter indicated by the parameter number.
-Uses the Beckhoff library function MC_WriteBoolParameter
-Returns TRUE when BOOL parameter is written.
+Writes the value given as input to the BOOL-parameter indicated by the parameter number.<br>Uses the Beckhoff library function MC_WriteBoolParameter<br>Returns TRUE when BOOL parameter is written.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -562,9 +519,7 @@ Returns TRUE when BOOL parameter is written.
 <details>
 <summary><strong>m_NCWriteParam <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GSBF_Common">CM_Encoder_Base</a>)</em></strong> → BOOL</summary>
 
-Writes the value given as input to the parameter indicated by the parameter number.
-Uses the Beckhoff library function MC_WriteParameter
-Returns TRUE when parameter is written.
+Writes the value given as input to the parameter indicated by the parameter number.<br>Uses the Beckhoff library function MC_WriteParameter<br>Returns TRUE when parameter is written.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -579,9 +534,7 @@ Returns TRUE when parameter is written.
 <details>
 <summary><strong>m_ResetCalibration <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GSBF_Common">CM_Encoder_Base</a>)</em></strong> → BOOL</summary>
 
-Reset the reference without performing any motion or changing the position.
-Uses the Beckhoff library function MC_Home
-Returns TRUE when calibration/reference is reset.
+Reset the reference without performing any motion or changing the position.<br>Uses the Beckhoff library function MC_Home<br>Returns TRUE when calibration/reference is reset.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -593,9 +546,7 @@ Returns TRUE when calibration/reference is reset.
 <details>
 <summary><strong>m_SetHomed <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GSBF_Common">CM_Encoder_Base</a>)</em></strong> → BOOL</summary>
 
-Set the reference without performing any motion or changing position.
-Uses the Beckhoff library function MC_Home
- Returns TRUE if reference is set.
+Set the reference without performing any motion or changing position.<br>Uses the Beckhoff library function MC_Home<br> Returns TRUE if reference is set.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -607,9 +558,7 @@ Uses the Beckhoff library function MC_Home
 <details>
 <summary><strong>m_SetPosition <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GSBF_Common">CM_Encoder_Base</a>)</em></strong> → BOOL</summary>
 
-Set the actual Position with i_fPosition.
-Uses the Beckhoff library function MC_SetPosition
-Returns TRUE if actual position is set with i_fPosition
+Set the actual Position with i_fPosition.<br>Uses the Beckhoff library function MC_SetPosition<br>Returns TRUE if actual position is set with i_fPosition
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -633,11 +582,7 @@ Auto-generated description for setServoCommandError.
 <details>
 <summary><strong>m_WritePositionBias <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GSBF_Common">CM_Encoder_Base</a>)</em></strong> → BOOL</summary>
 
-Write position bias. 
-Uses the Beckhoff library function MC_Home.
-Write the bias ('AxisEncoderOffset') from 'i_stConfig.fSetReferencePos)' to the axis.
-
-Returns TRUE if servo is referenced AND ready to move.
+Write position bias. <br>Uses the Beckhoff library function MC_Home.<br>Write the bias ('AxisEncoderOffset') from 'i_stConfig.fSetReferencePos)' to the axis.<br><br>Returns TRUE if servo is referenced AND ready to move.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -650,8 +595,7 @@ Returns TRUE if servo is referenced AND ready to move.
 <details>
 <summary><strong>m_AddHmi <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong> → <a href="ITF_Hmi_Base-%28ITF%29-GSBF_Common">ITF_Hmi_Base</a></summary>
 
-Method to add HMI.
-Returns TRUE if HMI is added.
+Method to add HMI.<br>Returns TRUE if HMI is added.
 #### Parameters
 
 | Name | Type | Direction | Description |

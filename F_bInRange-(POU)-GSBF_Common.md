@@ -18,8 +18,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/F_bInRange.TcPOU](https://github.com/Gain-
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 
-Function that checks whether i_fVar is between (in range of) i_fMin and i_fMax.
-Returns TRUE if in range, FALSE if not or if range invalid.
+Function that checks whether i_fVar is between (in range of) i_fMin and i_fMax.<br>Returns TRUE if in range, FALSE if not or if range invalid.
 
 ## Class Diagram
 ```mermaid

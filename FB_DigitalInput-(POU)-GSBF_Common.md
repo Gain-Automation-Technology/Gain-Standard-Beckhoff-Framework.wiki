@@ -19,10 +19,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/DigitalInput/FB_DigitalInput.TcPOU](htt
 - [Properties](#properties)
 - [Methods](#methods)
 
-This functionblock reads in the digital input
-The Function can invert and filters (on- and off-delay times) to the digital input according to the configuration (ST_DigitalInput_Config). 
-It also gives One Shot Rising (OSR) and One Shot Falling (OSF) as output, filtered and unfiltered. 
-Locally, simulation value can be set to overwrite the hardware value
+This functionblock reads in the digital input<br>The Function can invert and filters (on- and off-delay times) to the digital input according to the configuration (ST_DigitalInput_Config). <br>It also gives One Shot Rising (OSR) and One Shot Falling (OSF) as output, filtered and unfiltered. <br>Locally, simulation value can be set to overwrite the hardware value
 
 ## Class Diagram
 ```mermaid
@@ -78,10 +75,7 @@ classDiagram
 <details>
 <summary><strong>m_Filter</strong></summary>
 
-Filter the input value by shift, on-delay and off-delay times 
-Returns filtered value 
-NOTE: When the Shift time is set to, for example, 60s, then only the first osr and osf signal during the shift time is used. 
-The other osr and osf signals during the 60s are ignored! Loss of signals is possible!
+Filter the input value by shift, on-delay and off-delay times <br>Returns filtered value <br>NOTE: When the Shift time is set to, for example, 60s, then only the first osr and osf signal during the shift time is used. <br>The other osr and osf signals during the 60s are ignored! Loss of signals is possible!
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -96,8 +90,7 @@ Main method of the FB
 <details>
 <summary><strong>m_Simulation</strong></summary>
 
-Method to turn the simulation on and set simulation value with i_bValue.
-Returns TRUE if simulation is turned ON.
+Method to turn the simulation on and set simulation value with i_bValue.<br>Returns TRUE if simulation is turned ON.
 #### Parameters
 
 | Name | Type | Direction | Description |

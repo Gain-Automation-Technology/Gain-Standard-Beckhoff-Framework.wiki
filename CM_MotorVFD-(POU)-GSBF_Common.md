@@ -20,11 +20,7 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorVFD/CM_MotorVFD.TcPOU]
 - [Properties](#properties)
 - [Methods](#methods)
 
-CM_MotorDol is used for controlling Direct On Line (DOL) motors.
-This control module needs as input the configuration (ST_CM_MotorDol_Config) of the motor.
-In this configuration the different configurations of the digital inputs and outputs can be set, as well as multiple delays and whether there are thermal contacts or feedback contacts available.
-The control module gives as output whether the motor is ready, moving in reverse, moving forward or is at standstill.
-This control module also gives the possibility to move the motor forwards, in reverse or stop the motor.
+CM_MotorDol is used for controlling Direct On Line (DOL) motors.<br>This control module needs as input the configuration (ST_CM_MotorDol_Config) of the motor.<br>In this configuration the different configurations of the digital inputs and outputs can be set, as well as multiple delays and whether there are thermal contacts or feedback contacts available.<br>The control module gives as output whether the motor is ready, moving in reverse, moving forward or is at standstill.<br>This control module also gives the possibility to move the motor forwards, in reverse or stop the motor.
 
 ## Class Diagram
 ```mermaid
@@ -115,26 +111,22 @@ classDiagram
 <details>
 <summary><strong>m_StartFwd <em>(inherited from <a href="CM_Motor_Base-%28POU%29-GSBF_Common">CM_Motor_Base</a>)</em></strong></summary>
 
-Start moving the motor forward.
-Returns TRUE when motor is running forward
+Start moving the motor forward.<br>Returns TRUE when motor is running forward
 </details>
 <details>
 <summary><strong>m_StartRev <em>(inherited from <a href="CM_Motor_Base-%28POU%29-GSBF_Common">CM_Motor_Base</a>)</em></strong></summary>
 
-Start moving the motor in reverse
-Returns TRUE if motor is running in reverse
+Start moving the motor in reverse<br>Returns TRUE if motor is running in reverse
 </details>
 <details>
 <summary><strong>m_Stop <em>(inherited from <a href="CM_Motor_Base-%28POU%29-GSBF_Common">CM_Motor_Base</a>)</em></strong></summary>
 
-Stop the motor. 
-Returns TRUE if motor has stopped.
+Stop the motor. <br>Returns TRUE if motor has stopped.
 </details>
 <details>
 <summary><strong>m_AddHmi <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong> → <a href="ITF_Hmi_Base-%28ITF%29-GSBF_Common">ITF_Hmi_Base</a></summary>
 
-Method to add HMI.
-Returns TRUE if HMI is added.
+Method to add HMI.<br>Returns TRUE if HMI is added.
 #### Parameters
 
 | Name | Type | Direction | Description |

@@ -20,9 +20,7 @@ Source: [GSBF_HMI/POUs/5_Auxiliary/HMI/Hmi_Button/FB_HmiButton.TcPOU](https://gi
 - [Outputs](#outputs)
 - [Methods](#methods)
 
-This FunctionBlock is used to control HMI Buttons.
-This FB allows to enable the Button, monitor the process state of the button, make the Button invisible and determine the button type. 
-As output, the FB gives the status of the button, as well as the rising and falling edge of the button state.
+This FunctionBlock is used to control HMI Buttons.<br>This FB allows to enable the Button, monitor the process state of the button, make the Button invisible and determine the button type. <br>As output, the FB gives the status of the button, as well as the rising and falling edge of the button state.
 
 ## Class Diagram
 ```mermaid

@@ -20,9 +20,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Sequence/FB_SeqControl.TcPOU](https://gith
 - [Properties](#properties)
 - [Methods](#methods)
 
-The FunctionBlock FB_SeqControl is used for controlling sequencers.
-As input the FB takes whether to (re)start the sequencer, the actual step and the name of the actual step.
-As output the FB gives a BOOL for when a sequencer is entering a step, exiting a step and a TIME with the time the step was active.
+The FunctionBlock FB_SeqControl is used for controlling sequencers.<br>As input the FB takes whether to (re)start the sequencer, the actual step and the name of the actual step.<br>As output the FB gives a BOOL for when a sequencer is entering a step, exiting a step and a TIME with the time the step was active.
 
 ## Class Diagram
 ```mermaid
@@ -93,9 +91,7 @@ classDiagram
 <details>
 <summary><strong>m_getResult</strong> → <a href="ITF_FB_SeqControl-%28ITF%29-GSBF_Common">ITF_FB_SeqControl</a></summary>
 
-Update the sequencer and get an interface to the sequencer
-Call this method after te CASE structure
-The interface can be uses as result of a procedure call
+Update the sequencer and get an interface to the sequencer<br>Call this method after te CASE structure<br>The interface can be uses as result of a procedure call
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -159,8 +155,7 @@ Method for calling another method with a sequencer. Methode has to give back ITF
 <details>
 <summary><strong>m_Update</strong></summary>
 
-Update the logger
-Call this method after te CASE structure
+Update the logger<br>Call this method after te CASE structure
 #### Parameters
 
 | Name | Type | Direction | Description |

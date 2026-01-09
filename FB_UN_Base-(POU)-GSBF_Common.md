@@ -91,8 +91,7 @@ classDiagram
 <details>
 <summary><strong>m_AddHmi</strong></summary>
 
-Method to add HMI.
-Returns TRUE if HMI is added.
+Method to add HMI.<br>Returns TRUE if HMI is added.
 #### Parameters
 
 | Name | Type | Direction | Description |

@@ -19,8 +19,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Calc%20Math/F_CalcCubicEquation.TcPOU](htt
 - [Inputs](#inputs)
 - [Outputs](#outputs)
 
-Solves x from formula ax3 + bx2 + cx + d = 0.
-See https://www.easycalculation.com/algebra/cubic-equation.php.
+Solves x from formula ax3 + bx2 + cx + d = 0.<br>See https://www.easycalculation.com/algebra/cubic-equation.php.
 
 ## Class Diagram
 ```mermaid

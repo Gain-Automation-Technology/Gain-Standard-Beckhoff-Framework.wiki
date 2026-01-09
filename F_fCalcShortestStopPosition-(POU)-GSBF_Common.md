@@ -18,9 +18,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Calc%20Motion%20Functions/F_fCalcShortestS
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 
-This function calculates the shortest position a servo axis can stop with the given deceleration and jerk.
-The axis must run at constant speed.
-Return value is the calculated closest stop position.
+This function calculates the shortest position a servo axis can stop with the given deceleration and jerk.<br>The axis must run at constant speed.<br>Return value is the calculated closest stop position.
 
 ## Class Diagram
 ```mermaid

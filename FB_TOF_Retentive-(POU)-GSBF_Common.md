@@ -21,8 +21,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Timers/FB_TOF_Retentive.TcPOU](https://git
 - [Properties](#properties)
 - [Methods](#methods)
 
-The FunctionBlock FB_TOF_Retentive works as an retentive OFF-delay timer. 
-This means if when i_bIN changes from true to false, the timer stops timing but elapsed time is not reset to zero, in contrast to a normal TOF-timer
+The FunctionBlock FB_TOF_Retentive works as an retentive OFF-delay timer. <br>This means if when i_bIN changes from true to false, the timer stops timing but elapsed time is not reset to zero, in contrast to a normal TOF-timer
 
 ## Class Diagram
 ```mermaid

@@ -83,8 +83,7 @@ Main method of the FB
 <details>
 <summary><strong>m_Read</strong></summary>
 
-Method to read data from a XML-file and initialise the PLC variable (identified by address and size) with this data. 
-Returns TRUE when XML is successfully read
+Method to read data from a XML-file and initialise the PLC variable (identified by address and size) with this data. <br>Returns TRUE when XML is successfully read
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -97,8 +96,7 @@ Returns TRUE when XML is successfully read
 <details>
 <summary><strong>m_ReadByName</strong></summary>
 
-Method to read data from an XML-file and initialise the PLC variable (identified by symbolic name) with this data. 
-Returns TRUE when XML is successfully read
+Method to read data from an XML-file and initialise the PLC variable (identified by symbolic name) with this data. <br>Returns TRUE when XML is successfully read
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -110,14 +108,12 @@ Returns TRUE when XML is successfully read
 <details>
 <summary><strong>m_ResetError</strong></summary>
 
-Method to reset the error status (error is also automaticly resetted on new read/write command). 
-Returns TRUE when an error is resetted
+Method to reset the error status (error is also automaticly resetted on new read/write command). <br>Returns TRUE when an error is resetted
 </details>
 <details>
 <summary><strong>m_Write</strong></summary>
 
-Method to write the value of a PLC variable (identified by address and size) to a XML-file. 
-Returns TRUE when XML is successfully written
+Method to write the value of a PLC variable (identified by address and size) to a XML-file. <br>Returns TRUE when XML is successfully written
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -130,8 +126,7 @@ Returns TRUE when XML is successfully written
 <details>
 <summary><strong>m_WriteByName</strong></summary>
 
-Method to write the value of a PLC variable (identified by symbolic name) to a XML-file. 
-Returns TRUE when XML is successfully written
+Method to write the value of a PLC variable (identified by symbolic name) to a XML-file. <br>Returns TRUE when XML is successfully written
 #### Parameters
 
 | Name | Type | Direction | Description |

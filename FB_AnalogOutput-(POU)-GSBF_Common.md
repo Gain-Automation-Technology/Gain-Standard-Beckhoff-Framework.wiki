@@ -19,9 +19,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/AnalogOutput/FB_AnalogOutput.TcPOU](htt
 - [Properties](#properties)
 - [Methods](#methods)
 
-This functionblock writes an analog output
-The Function scales engineering value to the raw output value according to the output configuration (ST_AnalogOutput_Config). 
-It also gives the possibility to locally force the analog output.
+This functionblock writes an analog output<br>The Function scales engineering value to the raw output value according to the output configuration (ST_AnalogOutput_Config). <br>It also gives the possibility to locally force the analog output.
 
 ## Class Diagram
 ```mermaid
@@ -69,14 +67,12 @@ classDiagram
 <details>
 <summary><strong>m_ForceOff</strong></summary>
 
-Turn force value off and reset the force value.
-Returns TRUE if forcing is not turned off.
+Turn force value off and reset the force value.<br>Returns TRUE if forcing is not turned off.
 </details>
 <details>
 <summary><strong>m_ForceOn</strong></summary>
 
-Turn force value on and set the value with i_fValue.
-Returns TRUE if forcing is turned on.
+Turn force value on and set the value with i_fValue.<br>Returns TRUE if forcing is turned on.
 #### Parameters
 
 | Name | Type | Direction | Description |

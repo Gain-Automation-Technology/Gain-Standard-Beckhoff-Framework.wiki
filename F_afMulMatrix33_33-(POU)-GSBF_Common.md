@@ -18,9 +18,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Calc%20Math%20Matrix/F_afMulMatrix33_33.Tc
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
 
-This function multiplies an 3x3 matrix with an 3x3 matrix.
-Used for positions in X,Y,Z axis.
-Return value is the multiplied matrix.
+This function multiplies an 3x3 matrix with an 3x3 matrix.<br>Used for positions in X,Y,Z axis.<br>Return value is the multiplied matrix.
 
 ## Class Diagram
 ```mermaid

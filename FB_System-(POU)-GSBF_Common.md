@@ -19,8 +19,7 @@ Source: [GSBF_Common/POUs/1_Management_Layer/System/FB_System.TcPOU](https://git
 - [Properties](#properties)
 - [Methods](#methods)
 
-System variables such as xHz pulses, system times and dates for easy use throughout the project
-No return value
+System variables such as xHz pulses, system times and dates for easy use throughout the project<br>No return value
 
 ## Class Diagram
 ```mermaid

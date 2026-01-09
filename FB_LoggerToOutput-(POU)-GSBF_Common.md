@@ -19,10 +19,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Logging/FB_LoggerToOutput.TcPOU](https://g
 - [Properties](#properties)
 - [Methods](#methods)
 
-The FunctionBlock FB_LoggerToOutput is used to log messages/segments to the systems output.
-The FB takes the separation characters as input.
-This FB gives the possibility to create a string containing: instance name, method name, multiple parameters with values etc.
-This string can then be written to the systems output.
+The FunctionBlock FB_LoggerToOutput is used to log messages/segments to the systems output.<br>The FB takes the separation characters as input.<br>This FB gives the possibility to create a string containing: instance name, method name, multiple parameters with values etc.<br>This string can then be written to the systems output.
 
 ## Class Diagram
 ```mermaid
@@ -69,9 +66,7 @@ classDiagram
 <details>
 <summary><strong>m_AddParam</strong></summary>
 
-Method to add parameters to logger.
-Takes parameters name and value as input.
-Returns TRUE when parameters is added.
+Method to add parameters to logger.<br>Takes parameters name and value as input.<br>Returns TRUE when parameters is added.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -82,9 +77,7 @@ Returns TRUE when parameters is added.
 <details>
 <summary><strong>m_Finish</strong></summary>
 
-Method to write the log string containing the header and possible parameters. 
-Takes the severity as input.
-Returns TRUE if string is written to systems output.
+Method to write the log string containing the header and possible parameters. <br>Takes the severity as input.<br>Returns TRUE if string is written to systems output.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -94,8 +87,7 @@ Returns TRUE if string is written to systems output.
 <details>
 <summary><strong>m_InitLog</strong></summary>
 
-Method to add the header to the logger.
-Takes as input the instance name, the method name, function name and a description.
+Method to add the header to the logger.<br>Takes as input the instance name, the method name, function name and a description.
 #### Parameters
 
 | Name | Type | Direction | Description |

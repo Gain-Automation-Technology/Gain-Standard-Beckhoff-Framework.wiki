@@ -20,11 +20,7 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Base/FB_CM_Base.TcPOU](https://githu
 - [Properties](#properties)
 - [Methods](#methods)
 
-This functionblock is the base for the Control Modules (CM). 
-With this functionblock, the modules and alarms can be enabled. 
-It also gives the possibility to reset the alarms and to allow manual control from a HMI Block. 
-Also, the requested mode of operation for the Control Module is taken as an input. 
-Finally, the function indicates whether the Module is enabled or disabled.
+This functionblock is the base for the Control Modules (CM). <br>With this functionblock, the modules and alarms can be enabled. <br>It also gives the possibility to reset the alarms and to allow manual control from a HMI Block. <br>Also, the requested mode of operation for the Control Module is taken as an input. <br>Finally, the function indicates whether the Module is enabled or disabled.
 
 ## Class Diagram
 ```mermaid
@@ -86,8 +82,7 @@ classDiagram
 <details>
 <summary><strong>m_AddHmi</strong></summary>
 
-Method to add HMI.
-Returns TRUE if HMI is added.
+Method to add HMI.<br>Returns TRUE if HMI is added.
 #### Parameters
 
 | Name | Type | Direction | Description |

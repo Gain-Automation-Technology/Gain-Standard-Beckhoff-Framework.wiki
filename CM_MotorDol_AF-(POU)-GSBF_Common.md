@@ -21,11 +21,7 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_Analog
 - [Properties](#properties)
 - [Methods](#methods)
 
-CM_MotorDol_AF is used for controlling Direct On Line (DOL) motors with analog position feedback.
-This control module needs as input the configuration (ST_CM_MotorDol_AF_Config) of the motor with analog feedback.
-In this configuration the configuration for the motor itself can be set (ST_CM_MotorDol_Config), analog input configuration, etc.
-The control module gives as output whether the motor is in position or not and the position itself.
-This control module also gives the possibility to move the motor to a specific position.
+CM_MotorDol_AF is used for controlling Direct On Line (DOL) motors with analog position feedback.<br>This control module needs as input the configuration (ST_CM_MotorDol_AF_Config) of the motor with analog feedback.<br>In this configuration the configuration for the motor itself can be set (ST_CM_MotorDol_Config), analog input configuration, etc.<br>The control module gives as output whether the motor is in position or not and the position itself.<br>This control module also gives the possibility to move the motor to a specific position.
 
 ## Class Diagram
 ```mermaid
@@ -128,8 +124,7 @@ Main method of the Control Module
 <details>
 <summary><strong>m_MoveToPosition</strong></summary>
 
-Move the motor to a specific position 
-Returns TRUE if motor is in requested position
+Move the motor to a specific position <br>Returns TRUE if motor is in requested position
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -139,9 +134,7 @@ Returns TRUE if motor is in requested position
 <details>
 <summary><strong>m_SetPosition</strong></summary>
 
-Set the actual position of the motor.
-Formula: fOffset = Actual hardware position - i_fActPosition 
-Returns TRUE if offset is written to the configuration struct.
+Set the actual position of the motor.<br>Formula: fOffset = Actual hardware position - i_fActPosition <br>Returns TRUE if offset is written to the configuration struct.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -151,26 +144,22 @@ Returns TRUE if offset is written to the configuration struct.
 <details>
 <summary><strong>m_Stop</strong></summary>
 
-Stop the motor.
-Returns TRUE if motor has stopped.
+Stop the motor.<br>Returns TRUE if motor has stopped.
 </details>
 <details>
 <summary><strong>m_StartFwd <em>(inherited from <a href="CM_Motor_Base-%28POU%29-GSBF_Common">CM_Motor_Base</a>)</em></strong></summary>
 
-Start moving the motor forward.
-Returns TRUE when motor is running forward
+Start moving the motor forward.<br>Returns TRUE when motor is running forward
 </details>
 <details>
 <summary><strong>m_StartRev <em>(inherited from <a href="CM_Motor_Base-%28POU%29-GSBF_Common">CM_Motor_Base</a>)</em></strong></summary>
 
-Start moving the motor in reverse
-Returns TRUE if motor is running in reverse
+Start moving the motor in reverse<br>Returns TRUE if motor is running in reverse
 </details>
 <details>
 <summary><strong>m_AddHmi <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong> → <a href="ITF_Hmi_Base-%28ITF%29-GSBF_Common">ITF_Hmi_Base</a></summary>
 
-Method to add HMI.
-Returns TRUE if HMI is added.
+Method to add HMI.<br>Returns TRUE if HMI is added.
 #### Parameters
 
 | Name | Type | Direction | Description |

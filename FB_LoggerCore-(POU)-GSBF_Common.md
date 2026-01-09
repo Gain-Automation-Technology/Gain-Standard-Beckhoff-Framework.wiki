@@ -19,12 +19,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Logging/FB_LoggerCore.TcPOU](https://githu
 - [Properties](#properties)
 - [Methods](#methods)
 
-The FunctionBlock FB_Logger is used to log messages/segments to Databases, files or the systems output.
-The FB takes the type the messages/segments has to be logged to, the severity level, filename, 
-file extension, directory, separation characters and the max buffer interval as input.
-As output this FB gives back the error code.
-This FB gives the possibility to create a string containing: instance name, method name, multiple parameters with values etc.
-This string can then be written to a DB, file or the systems output.
+The FunctionBlock FB_Logger is used to log messages/segments to Databases, files or the systems output.<br>The FB takes the type the messages/segments has to be logged to, the severity level, filename, <br>file extension, directory, separation characters and the max buffer interval as input.<br>As output this FB gives back the error code.<br>This FB gives the possibility to create a string containing: instance name, method name, multiple parameters with values etc.<br>This string can then be written to a DB, file or the systems output.
 
 ## Class Diagram
 ```mermaid
@@ -84,8 +79,7 @@ classDiagram
 <details>
 <summary><strong>m_AddBoolParam</strong></summary>
 
-Method to add BOOL parameter to logger.
-Takes parameter name and value as input.
+Method to add BOOL parameter to logger.<br>Takes parameter name and value as input.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -96,8 +90,7 @@ Takes parameter name and value as input.
 <details>
 <summary><strong>m_AddIntParam</strong></summary>
 
-Method to add INT parameter to logger.
-Takes parameter name and value as input.
+Method to add INT parameter to logger.<br>Takes parameter name and value as input.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -120,9 +113,7 @@ Auto-generated description for AddLogger (returns BOOL).
 <details>
 <summary><strong>m_AddParam</strong></summary>
 
-Method to add parameters to logger.
-Takes parameters name and value as input.
-Returns TRUE when parameters is added.
+Method to add parameters to logger.<br>Takes parameters name and value as input.<br>Returns TRUE when parameters is added.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -133,8 +124,7 @@ Returns TRUE when parameters is added.
 <details>
 <summary><strong>m_AddRealParam</strong></summary>
 
-Method to add REAL parameter to logger.
-Takes parameter name and value as input.
+Method to add REAL parameter to logger.<br>Takes parameter name and value as input.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -145,8 +135,7 @@ Takes parameter name and value as input.
 <details>
 <summary><strong>m_AddRealParamRound</strong></summary>
 
-Method to add rounded REAL parameter to logger.
-Takes parameter name, parameters value and number of decimals parameter has to be rounded to as input.
+Method to add rounded REAL parameter to logger.<br>Takes parameter name, parameters value and number of decimals parameter has to be rounded to as input.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -158,8 +147,7 @@ Takes parameter name, parameters value and number of decimals parameter has to b
 <details>
 <summary><strong>m_AddStringParam</strong></summary>
 
-Method to add STRING parameter to logger.
-Takes parameter name and value as input.
+Method to add STRING parameter to logger.<br>Takes parameter name and value as input.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -170,8 +158,7 @@ Takes parameter name and value as input.
 <details>
 <summary><strong>m_AddUIntParam</strong></summary>
 
-Method to add UINT parameter to logger.
-Takes parameter name and value as input.
+Method to add UINT parameter to logger.<br>Takes parameter name and value as input.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -182,8 +169,7 @@ Takes parameter name and value as input.
 <details>
 <summary><strong>m_AddWordParam</strong></summary>
 
-Method to add WORD parameter to logger.
-Takes parameter name and value as input.
+Method to add WORD parameter to logger.<br>Takes parameter name and value as input.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -194,8 +180,7 @@ Takes parameter name and value as input.
 <details>
 <summary><strong>m_Direct</strong></summary>
 
-Method that logs the message directly, it only writes the header of the logger without parameters.
-As input it takes the severity of the message, the instance name, the method name, function name and a description.
+Method that logs the message directly, it only writes the header of the logger without parameters.<br>As input it takes the severity of the message, the instance name, the method name, function name and a description.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -209,8 +194,7 @@ As input it takes the severity of the message, the instance name, the method nam
 <details>
 <summary><strong>m_Finish</strong></summary>
 
-Method to write the log string containing the header and possible parameters. 
-Takes the severity as input.
+Method to write the log string containing the header and possible parameters. <br>Takes the severity as input.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -250,8 +234,7 @@ Method to write the log string containing the header and possible parameters.
 <details>
 <summary><strong>m_InitLog</strong></summary>
 
-Method to add the header to the logger.
-Takes as input the instance name, the method name, function name and a description.
+Method to add the header to the logger.<br>Takes as input the instance name, the method name, function name and a description.
 #### Parameters
 
 | Name | Type | Direction | Description |

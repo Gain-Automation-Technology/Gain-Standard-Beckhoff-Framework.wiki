@@ -93,9 +93,7 @@ classDiagram
 <details>
 <summary><strong>m_AddExtension</strong> → BOOL</summary>
 
-Add a extension to the alarm handler
-Returns TRUE when extension is added or is already added
-Returns FALSE when extension buffer is full
+Add a extension to the alarm handler<br>Returns TRUE when extension is added or is already added<br>Returns FALSE when extension buffer is full
 #### Parameters
 
 | Name | Type | Direction | Description |

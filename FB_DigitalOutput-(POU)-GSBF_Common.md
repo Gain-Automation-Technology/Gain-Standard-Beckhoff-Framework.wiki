@@ -19,9 +19,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/DigitalOutput/FB_DigitalOutput.TcPOU](h
 - [Properties](#properties)
 - [Methods](#methods)
 
-This functionblock writes the digital output to the hardware
-The Function can invert the digital output according to the configuration (ST_DigitalOutput_Config). 
-It also gives the possibility to locally force the digital output.
+This functionblock writes the digital output to the hardware<br>The Function can invert the digital output according to the configuration (ST_DigitalOutput_Config). <br>It also gives the possibility to locally force the digital output.
 
 ## Class Diagram
 ```mermaid
@@ -67,14 +65,12 @@ classDiagram
 <details>
 <summary><strong>m_ForceOff</strong></summary>
 
-Turn force value off and reset the force value.
-Returns TRUE if forcing is not turned off.
+Turn force value off and reset the force value.<br>Returns TRUE if forcing is not turned off.
 </details>
 <details>
 <summary><strong>m_ForceOn</strong></summary>
 
-Turn force value on and set the value with i_bValue.
-Returns TRUE if forcing is turned on.
+Turn force value on and set the value with i_bValue.<br>Returns TRUE if forcing is turned on.
 #### Parameters
 
 | Name | Type | Direction | Description |

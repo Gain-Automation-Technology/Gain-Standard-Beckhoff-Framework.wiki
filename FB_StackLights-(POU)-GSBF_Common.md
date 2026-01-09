@@ -20,13 +20,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/StackLight/FB_StackLights.TcPOU](https://g
 - [Properties](#properties)
 - [Methods](#methods)
 
-This function controls a signal stack of lights with horn.
-Available stacklight colors are:
-- Red
-- Orange/Yellow/Amber
-- Blue
-- Green
-- White
+This function controls a signal stack of lights with horn.<br>Available stacklight colors are:<br>- Red<br>- Orange/Yellow/Amber<br>- Blue<br>- Green<br>- White
 
 ## Class Diagram
 ```mermaid

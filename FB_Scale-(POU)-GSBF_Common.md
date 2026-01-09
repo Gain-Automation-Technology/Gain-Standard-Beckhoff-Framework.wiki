@@ -21,9 +21,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Filters/FB_Scale.TcPOU](https://github.com
 - [Properties](#properties)
 - [Methods](#methods)
 
-The FunctionBlock FB_Scale is used to  linear scale a raw value to a scaled value.
-The min/max value of the raw and scaled value is used for calculating the scale factor.
-This scale factor is then used to calculate the output value.
+The FunctionBlock FB_Scale is used to  linear scale a raw value to a scaled value.<br>The min/max value of the raw and scaled value is used for calculating the scale factor.<br>This scale factor is then used to calculate the output value.
 
 ## Class Diagram
 ```mermaid
