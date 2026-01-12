@@ -18,13 +18,12 @@ Below are the latest releases for each GSBF library.
 * Moved workflow to GSBF_Automation by @dlkuiper in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/14
 
 ---
-## GSBF_License — GSBF_License v1.1.0.0
-- **Tag:** v1.1.0.0
+## GSBF_License — GSBF_License v1.2.0.0
+- **Tag:** v1.2.0.0
 - **Published:** 12-01-2026
-- **Release URL:** [View on GitHub](https://github.com/Gain-Automation-Technology/GSBF_License/releases/tag/v1.1.0.0)
+- **Release URL:** [View on GitHub](https://github.com/Gain-Automation-Technology/GSBF_License/releases/tag/v1.2.0.0)
 
-## What's Changed
-* Update License Main by @Gain-Automation-Technology in https://github.com/Gain-Automation-Technology/GSBF_License/pull/5
+**Full Changelog**: https://github.com/Gain-Automation-Technology/GSBF_License/compare/v1.1.0.0...v1.2.0.0
 
 ---
 ## GSBF_HMI — GSBF_HMI v1.0.0.0
