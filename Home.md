@@ -64,14 +64,14 @@ Start by exploring the **Documentation** or **Libraries** section in the sidebar
   <strong>PLC Library documentation</strong>
 </div>
 </a>
-<a href="How-to" style="flex:1 1 240px; text-decoration:none;">
-<div style="border:1px solid #ddd; border-radius:8px; padding:16px; text-align:center;">
-  <strong>How to Guides</strong>
-</div>
-</a>
 <a href="ReleaseNotes" style="flex:1 1 240px; text-decoration:none;">
 <div style="border:1px solid #ddd; border-radius:8px; padding:16px; text-align:center;">
   <strong>ReleaseNotes</strong>
+</div>
+</a>
+<a href="How-to" style="flex:1 1 240px; text-decoration:none;">
+<div style="border:1px solid #ddd; border-radius:8px; padding:16px; text-align:center;">
+  <strong>How To Guides</strong>
 </div>
 </a>
 </div>
