@@ -27,20 +27,16 @@ Below are the latest releases for each GSBF library.
 * Update License Main by @Gain-Automation-Technology in https://github.com/Gain-Automation-Technology/GSBF_License/pull/5
 
 ---
-## GSBF_HMI — GSBF_HMI v1.0.0.0
-- **Tag:** v1.0.0.0
-- **Published:** 04-12-2025
-- **Release URL:** [View on GitHub](https://github.com/Gain-Automation-Technology/GSBF_HMI/releases/tag/v1.0.0.0)
+## GSBF_HMI — GSBF_HMI v1.1.0.0
+- **Tag:** v1.1.0.0
+- **Published:** 12-01-2026
+- **Release URL:** [View on GitHub](https://github.com/Gain-Automation-Technology/GSBF_HMI/releases/tag/v1.1.0.0)
 
 ## What's Changed
-* Mco update by @Aidanvb5 in https://github.com/Gain-Automation-Technology/GSBF_HMI/pull/1
-* Add version check workflow for pull requests by @Gain-Automation-Technology in https://github.com/Gain-Automation-Technology/GSBF_HMI/pull/3
-* Fix project references by @dlkuiper in https://github.com/Gain-Automation-Technology/GSBF_HMI/pull/4
-* Add CODEOWNERS file for workflow approvals by @Gain-Automation-Technology in https://github.com/Gain-Automation-Technology/GSBF_HMI/pull/5
-* Update FB_Button with extra process state and button type to hmi. Ren… by @MarcoConradsGain in https://github.com/Gain-Automation-Technology/GSBF_HMI/pull/7
-* 8 fix some missing parameters for tc 4024 by @MarcoConradsGain in https://github.com/Gain-Automation-Technology/GSBF_HMI/pull/9
-* Fix missing parameter for TC_4024 by @MarcoConradsGain in https://github.com/Gain-Automation-Technology/GSBF_HMI/pull/10
-* Development by @Gain-Automation-Technology in https://github.com/Gain-Automation-Technology/GSBF_HMI/pull/11
+* Update HMI Main by @Gain-Automation-Technology in https://github.com/Gain-Automation-Technology/GSBF_HMI/pull/21
+
+
+**Full Changelog**: https://github.com/Gain-Automation-Technology/GSBF_HMI/compare/v1.0.5.0...v1.1.0.0
 
 ---
 ## GSBF_FlyingSaw — GSBF_FlyingSaw v1.0.0.0
