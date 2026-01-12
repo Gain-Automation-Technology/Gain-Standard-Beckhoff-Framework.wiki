@@ -41,7 +41,7 @@ Download the compiled libraries and documentation from the [main repository](htt
 
 ## 🧭 How to navigate this Wiki
 
-This documentation is organized hierarchically using the **sidebar on the left**. You can explore the framework in several ways:
+This documentation is organized hierarchically using the **sidebar on the Right**. You can explore the framework in several ways:
 
 - **Use the sidebar** to browse libraries, POUs, data types, and guides — click on any section to expand it and view subsections
 - **Click through pages** to drill down into specific components and Documentation
