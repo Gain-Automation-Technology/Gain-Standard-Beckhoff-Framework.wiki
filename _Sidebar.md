@@ -5,7 +5,7 @@
 
 # 📁 Documentation
 - [📝 Release Notes](ReleaseNotes)
-- [💡 Example Project](Example-Project)
+
 - [📋 Gain PLC Standard](Gain-PLC-Standard)
 - [🏗️ Library Architecture](Library-Architecture)
 - [📚 How to Guides](How-to)
@@ -1746,6 +1746,7 @@
 - [GSBF_HMI](https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework/blob/main/GSBF_HMI)
 - [GSBF_FlyingSaw](https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework/blob/main/GSBF_FlyingSaw)
 - [GSBF_Camming](https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework/blob/main/GSBF_Camming)
+- [💡 Example Project](https://github.com/Gain-Automation-Technology/ExampleProject)
 
 ---
-*Generated: 12-01-2026 13:29 UTC+02:00*
+*Generated: 12-01-2026 13:37 UTC+02:00*
