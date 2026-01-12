@@ -1741,12 +1741,12 @@
 
 
 # 📁 Download latest
-- [GSBF_Common](https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework/blob/main/GSBF_Common)
-- [GSBF_License](https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework/blob/main/GSBF_License)
-- [GSBF_HMI](https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework/blob/main/GSBF_HMI)
-- [GSBF_FlyingSaw](https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework/blob/main/GSBF_FlyingSaw)
-- [GSBF_Camming](https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework/blob/main/GSBF_Camming)
+- [GSBF_Common](https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework/tree/main/GSBF_Common)
+- [GSBF_License](https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework/tree/main/GSBF_License)
+- [GSBF_HMI](https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework/tree/main/GSBF_HMI)
+- [GSBF_FlyingSaw](https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework/tree/main/GSBF_FlyingSaw)
+- [GSBF_Camming](https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework/tree/main/GSBF_Camming)
 - [💡 Example Project](https://github.com/Gain-Automation-Technology/ExampleProject)
 
 ---
-*Generated: 12-01-2026 15:02 UTC+02:00*
+*Generated: 12-01-2026 15:27 UTC+02:00*
