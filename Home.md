@@ -30,12 +30,14 @@ For a practical example of how GSBF is used in real projects, see the [ExamplePr
 
 **Version Availability:** This framework is built for TwinCAT 4026. On request, we can also provide a TwinCAT 4024 version. Please contact us.
 
+Interested in accessing the source code? [Contact us](mailto:GSBF@gain.nl) for licensing and support options.
+
 ---
 
 ### 📥 Get Started
 
 Ready to use GSBF in your project? 
-Download the compiled libraries and documentation from the [main repository](https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework) or visit the [Downloads](Downloads) page for direct links to the libraries and example.
+Download the compiled libraries and documentation from the [main repository](https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework).
 
 ---
 
