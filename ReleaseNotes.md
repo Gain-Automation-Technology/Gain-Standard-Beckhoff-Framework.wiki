@@ -84,4 +84,10 @@ Below are the latest releases for each GSBF library.
 
 **Full Changelog**: https://github.com/Gain-Automation-Technology/GSBF_Camming/compare/v1.0.0.0...v1.1.0.0
 
+## What's Changed
+* Update main  by @Gain-Automation-Technology in https://github.com/Gain-Automation-Technology/GSBF_Camming/pull/8
+
+
+**Full Changelog**: https://github.com/Gain-Automation-Technology/GSBF_Camming/compare/v1.0.0.0...v1.1.0.0
+
 ---
