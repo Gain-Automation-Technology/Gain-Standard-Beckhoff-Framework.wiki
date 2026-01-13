@@ -2,7 +2,7 @@
 
 # GSBF_FlyingSaw Library
 
-**Version:** 1.0.1.0
+**Version:** 1.1.0.0
 
 Gain Standard Beckhoff Framwork or GSBF in shorthand. © 2025 Gain Automation Technology B.V. – MIT License
 
