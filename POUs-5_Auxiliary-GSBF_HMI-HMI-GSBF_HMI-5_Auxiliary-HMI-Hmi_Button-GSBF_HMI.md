@@ -12,3 +12,4 @@
 ## Related Data Types
 
 - [E_HmiButtonType](E_HmiButtonType-(DUT)-GSBF_HMI)
+- [ST_HmiButton](ST_HmiButton-(DUT)-GSBF_HMI)

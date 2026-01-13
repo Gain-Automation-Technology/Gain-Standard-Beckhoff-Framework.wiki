@@ -17,6 +17,7 @@ Source: [GSBF_HMI/POUs/4_Control_Modules/HMI_CM_MotorDol_AF/HMI_CM_MotorDol_AF.T
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
+- [Internal Variables](#internal-variables)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -52,6 +53,15 @@ classDiagram
 
 
 
+
+
+## HMI Connections
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `s_itfCM_MotorDol_AF` | `ITF_CM_MotorDol_AF` |  |
+| `s_fbBtnMoveToPos` | `FB_HmiButton` | HMI button move to position |
+| `s_stHmiParametersAF` | `ST_HMI_CM_MotorDol_AF_Parameters` | HMI parameters analog position feedback |
+| `s_stHmiValuesAF` | `ST_HMI_CM_motorDol_AF_Values` | HMI values analog position feedback |
 
 ## Properties
 | Name | Type | Inherited From | Description |

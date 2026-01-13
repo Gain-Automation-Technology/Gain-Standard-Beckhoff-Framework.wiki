@@ -43,6 +43,8 @@ classDiagram
 
 
 
+
+
 ## Methods
 <details>
 <summary><strong>m_CalcMasterPosition</strong> → BOOL</summary>

@@ -56,3 +56,5 @@ classDiagram
 | `iq_asMessageSegments` | `ARRAY[1..GVL_TcpIpResponder.c_nMaxMessageSeqments] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)` |  | Iq as message segments |
 
 
+
+

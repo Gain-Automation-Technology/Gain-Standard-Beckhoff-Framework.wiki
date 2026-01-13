@@ -17,6 +17,7 @@ Source: [GSBF_HMI/POUs/4_Control_Modules/HMI_CM_Valve/HMI_CM_Valve.TcPOU](https:
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
+- [Internal Variables](#internal-variables)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -50,6 +51,15 @@ classDiagram
 
 
 
+
+
+## HMI Connections
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `s_fbBtnOn` | `FB_HmiButton` | HMI button ON |
+| `s_fbBtnOff` | `FB_HmiButton` | HMI button OFF |
+| `s_fbLedOn` | `FB_HmiLed` | HMI Led ON |
+| `s_fbLedOff` | `FB_HmiLed` | HMI Led OFF |
 
 ## Properties
 | Name | Type | Inherited From | Description |

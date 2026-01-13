@@ -17,6 +17,7 @@ Source: [GSBF_HMI/POUs/4_Control_Modules/HMI_CM_Base/HMI_CM_Base.TcPOU](https://
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
+- [Internal Variables](#internal-variables)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -49,6 +50,12 @@ classDiagram
 
 
 
+
+
+## HMI Connections
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `s_bEnableHmiControls` | `BOOL` |  |
 
 ## Properties
 | Name | Type | Inherited From | Description |

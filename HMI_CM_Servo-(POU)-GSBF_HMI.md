@@ -17,6 +17,7 @@ Source: [GSBF_HMI/POUs/4_Control_Modules/HMI_CM_Servo/HMI_CM_Servo.TcPOU](https:
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
+- [Internal Variables](#internal-variables)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -56,6 +57,23 @@ classDiagram
 
 
 
+
+
+## HMI Connections
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `s_bBrakeOverrideState` | `BOOL` |  |
+| `s_bStaError` | `BOOL` |  |
+| `s_fbBtnForwardFast` | `FB_HmiButton` | (++) bit 0 move large offset forward |
+| `s_fbBtnForwardSlow` | `FB_HmiButton` | ( +) bit 1 move small offset forward |
+| `s_fbBtnReverseFast` | `FB_HmiButton` | (--) bit 2 move large offset reverse |
+| `s_fbBtnReverseSlow` | `FB_HmiButton` | ( -) bit 3 move small offset reverse |
+| `s_fbBtnStop` | `FB_HmiButton` | bit 6 Stop moving to requested position |
+| `s_fbBtnMoveToPos` | `FB_HmiButton` | bit 7 Start move to requested position |
+| `s_fbBtnBrakeToggle` | `FB_HmiButton` | bit 8 Brake control, toggle brake |
+| `s_fbBtnReferenceStart` | `FB_HmiButton` | bit 9 reference drive, start reference run |
+| `s_stHmiParameters` | `ST_HMI_CM_Servo_Parameters` | Hmi parameters |
+| `s_stHmiValues` | `ST_HMI_CM_Servo_Values` | Hmi values |
 
 ## Properties
 | Name | Type | Inherited From | Description |

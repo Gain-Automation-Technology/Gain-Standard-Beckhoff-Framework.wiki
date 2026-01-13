@@ -17,6 +17,7 @@ Source: [GSBF_HMI/POUs/1_Management_Layer/MachineControlsManagement/FB_HMI_Machi
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
+- [Internal Variables](#internal-variables)
 - [Methods](#methods)
 
 HMI project base. <br>With the following base functionality:<br>	- Start button<br>	- Stop button<br>	- Reset button<br>	- Mode production button<br>	- Mode manual button
@@ -47,6 +48,18 @@ classDiagram
 
 
 
+
+
+## HMI Connections
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `s_fbBtnReqStart` | `FB_HmiButton` |  |
+| `s_fbBtnReqStop` | `FB_HmiButton` |  |
+| `s_fbBtnReqReset` | `FB_HmiButton` |  |
+| `s_fbBtnReqManual` | `FB_HmiButton` |  |
+| `s_fbBtnReqProduction` | `FB_HmiButton` |  |
+| `s_eActMode` | `E_PackML_Mode` |  |
+| `s_eActState` | `E_PackML_State` |  |
 
 
 ## Methods

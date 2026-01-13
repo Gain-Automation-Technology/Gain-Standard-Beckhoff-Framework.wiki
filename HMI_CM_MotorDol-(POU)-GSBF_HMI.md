@@ -17,6 +17,7 @@ Source: [GSBF_HMI/POUs/4_Control_Modules/HMI_CM_MotorDol/HMI_CM_MotorDol.TcPOU](
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
+- [Internal Variables](#internal-variables)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -51,6 +52,16 @@ classDiagram
 
 
 
+
+
+## HMI Connections
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `s_fbBtnStartFwd` | `FB_HmiButton` | HMI button to start the motor in forward direction. |
+| `s_fbBtnStartRev` | `FB_HmiButton` | HMI button to start the motor in reverse direction. |
+| `s_fbBtnStop` | `FB_HmiButton` | HMI button to stop the motor |
+| `s_fbBtnStatisticsReset` | `FB_HmiButton` | HMI button to reset all statistic data |
+| `s_fbLedRun` | `FB_HmiLed` | HMI Led run |
 
 ## Properties
 | Name | Type | Inherited From | Description |

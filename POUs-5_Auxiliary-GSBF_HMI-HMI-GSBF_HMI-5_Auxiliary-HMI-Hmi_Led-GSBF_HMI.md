@@ -12,3 +12,4 @@
 ## Related Data Types
 
 - [E_Hmi_Color](E_Hmi_Color-(DUT)-GSBF_HMI)
+- [ST_HmiLed](ST_HmiLed-(DUT)-GSBF_HMI)

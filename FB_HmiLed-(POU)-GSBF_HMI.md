@@ -17,6 +17,7 @@ Source: [GSBF_HMI/POUs/5_Auxiliary/HMI/Hmi_Led/FB_HmiLed.TcPOU](https://github.c
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
+- [Internal Variables](#internal-variables)
 - [Methods](#methods)
 
 This FunctionBlock is used to control HMI LEDs.<br>This FB allows to enable the LED, make the LED invisible and determine the color of the LED.
@@ -51,6 +52,12 @@ classDiagram
 
 
 
+
+
+## HMI Connections
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `s_stHmi` | `ST_HmiLed` | With HMI |
 
 
 ## Methods
