@@ -2,6 +2,12 @@
 
 This page provides an overview of the Gain Standard Beckhoff Framework ecosystem, showing how different libraries depend on each other.
 
+## Framework Architecture
+
+Overall GSBF architecture with six POU layers:
+
+![GSBF Framework Architecture](.attachments/Images/framework-architecture.png)
+
 ## Dependency Graph
 
 The following diagram shows the relationships between libraries:
