@@ -17,6 +17,18 @@ Gain Automation Technology is a leading provider of advanced automation solution
 
 The **GSBF** is a comprehensive suite of reusable PLC components, HMI controls, and automation tools designed to streamline your engineering workflow. Built on industry best practices, it follows ISA-88 hierarchical equipment models and PackML state machine patterns for enterprise-grade industrial automation.
 
+### Framework Architecture
+
+<p align="center"><img src=".attachments/Images/framework-architecture.png" alt="GSBF Framework Architecture" width="800"/></p>
+
+The diagram above shows the six-layer GSBF architecture that accelerates delivery:
+
+- **Faster delivery** – Prebuilt PackML-ready units and equipment modules cut engineering time
+- **Lower risk** – Proven control modules and utilities reduce integration surprises
+- **Consistent quality** – Standardized ISA-88 layering keeps projects maintainable and scalable
+- **Reuse everywhere** – Shared services (math, motion, file handling) keep solutions lean
+- **Built-in governance** – Auxiliary utilities for communication, diagnostics, and metadata give traceability
+
 ### What can GSBF be used for?
 
 The GSBF can be used to build:
