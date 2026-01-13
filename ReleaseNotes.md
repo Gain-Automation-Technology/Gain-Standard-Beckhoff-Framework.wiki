@@ -2,20 +2,16 @@
 
 Below are the latest releases for each GSBF library.
 
-## GSBF_Common — GSBF_Common v1.0.0.0
-- **Tag:** v1.0.0.0
-- **Published:** 01-12-2025
-- **Release URL:** [View on GitHub](https://github.com/Gain-Automation-Technology/GSBF_Common/releases/tag/v1.0.0.0)
+## GSBF_Common — GSBF_Common v1.1.0.0
+- **Tag:** v1.1.0.0
+- **Published:** 13-01-2026
+- **Release URL:** [View on GitHub](https://github.com/Gain-Automation-Technology/GSBF_Common/releases/tag/v1.1.0.0)
 
 ## What's Changed
-* Mco cm analogvalve cm motorfreq by @Gain-Automation-Technology in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/1
-* Delete .merge_file_a08124 by @Gain-Automation-Technology in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/3
-* Fix project references by @dlkuiper in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/4
-* Add GSBF_TcAlarm_CM_ValveAnalog to External types. Add  *.log to git … by @MarcoConradsGain in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/5
-* Fix automatic reset by @Gain-Automation-Technology in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/7
-* Create trigger_workflow.yml by @dlkuiper in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/11
-* Add token parameter to trigger workflow job by @Gain-Automation-Technology in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/12
-* Moved workflow to GSBF_Automation by @dlkuiper in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/14
+* Update Common Main by @Gain-Automation-Technology in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/61
+
+
+**Full Changelog**: https://github.com/Gain-Automation-Technology/GSBF_Common/compare/v1.0.0.0...v1.1.0.0
 
 ---
 ## GSBF_License — GSBF_License v1.0.2.0
