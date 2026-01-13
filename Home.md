@@ -19,7 +19,7 @@ The **GSBF** is a comprehensive suite of reusable PLC components, HMI controls, 
 
 ### Framework Architecture
 
-<p align="center"><img src=".attachments/Images/framework-architecture.png" alt="GSBF Framework Architecture" width="800"/></p>
+<p align="center"><img src=".attachments/Images/framework-architecture.png" alt="GSBF Framework Architecture" width="1200"/></p>
 
 The diagram above shows the six-layer GSBF architecture that accelerates delivery:
 
