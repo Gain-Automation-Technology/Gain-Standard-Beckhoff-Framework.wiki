@@ -15,11 +15,20 @@ Gain Automation Technology is a leading provider of advanced automation solution
 
 ## 🎯 What is Gain Standard Beckhoff Framework (GSBF)?
 
-Here you can download the compiled GSBF libraries (TwinCAT 4026) and example projects.
-Interested in the source code? [Contact us](mailto:GSBF@gain.nl) for licensing and support.
-**Version availability:**Older TwinCAT builds are available on request—reach out if you need them.
+Here you can download the compiled GSBF libraries (TwinCAT 4026) and complete documentation, including example projects and how-to guides.
 
-The **GSBF** is a comprehensive set of reusable PLC components, HMI controls, and automation tooling built on ISA-88 equipment models and PackML state machines. It is designed to shorten engineering cycles, reduce risk, and keep projects consistent across teams.
+Interested in the source code? [Contact us](mailto:GSBF@gain.nl) for licensing and support. **Version availability:** Older TwinCAT builds are available on request, reach out if you need them.
+
+The **GSBF** is a comprehensive set of reusable PLC components, HMI controls, and automation tooling built on ISA-88 equipment models and PackML state machines. It provides:
+
+- **PLC architecture** – Hierarchical equipment models and standardized control layer design
+- **Naming & coding conventions** – Consistent patterns for maintainability across teams
+- **Reusable libraries** – Pre-built software components ready for your TwinCAT 4 projects
+- **Full documentation** – Every component, class, and interface fully documented
+- **Example projects** – Real-world demonstrations of GSBF in action
+- **How-to guides** – Step-by-step tutorials for common tasks
+
+It is designed to shorten engineering cycles, reduce integration risk, and keep projects consistent and maintainable.
 
 ### Why Use GSBF?
 
