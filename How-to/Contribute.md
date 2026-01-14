@@ -17,9 +17,8 @@ The Gain Standard Beckhoff Framework (GSBF) is a modular collection of TwinCAT l
     - [1. Report Bugs](#1-report-bugs)
     - [2. Request Features](#2-request-features)
     - [3. Submit Code (Pull Requests)](#3-submit-code-pull-requests)
-      - [3.1 Request Direct Access (optional)](#31-request-direct-access-optional)
-      - [3.2 Submit Code Contributions](#32-submit-code-contributions)
-      - [3.3 Improve Documentation](#33-improve-documentation)
+      - [3.1 Submit Code Contributions](#31-submit-code-contributions)
+      - [3.2 Improve Documentation](#32-improve-documentation)
   - [Coding Standards](#coding-standards)
     - [Naming Conventions](#naming-conventions)
     - [Documentation Requirements](#documentation-requirements)
@@ -54,13 +53,9 @@ Have an idea for a new feature or enhancement?
   - Any relevant examples or mockups
 
 ### 3. Submit Code (Pull Requests)
-Most contributors should fork the repo and open pull requests. If you need direct write access (e.g., as a partner or employee), request it via the [Gain website](https://www.gain.nl/).
+To contribute code, you'll need access to the source code repositories. Contact us at [GSBF@gain.nl](mailto:GSBF@gain.nl) to discuss gaining access to the relevant repositories (e.g., GSBF_Common, GSBF_HMI).
 
-#### 3.1 Request Direct Access (optional)
-- Use the Gain website contact form to request contributor access to the main repositories.
-- Mention your organization, project, and the scope of the changes you plan to contribute.
-
-#### 3.2 Submit Code Contributions
+#### 3.1 Submit Code Contributions
 We accept pull requests for bug fixes, new features, and improvements.
 
 **Before submitting:**
@@ -77,7 +72,7 @@ We accept pull requests for bug fixes, new features, and improvements.
 5. Push to your fork: `git push origin feature/your-feature-name`
 6. Open a Pull Request with a clear scope, linked issue/discussion, and test results
 
-#### 3.3 Improve Documentation
+#### 3.2 Improve Documentation
 Documentation contributions are highly valued:
 
 - Fix typos or unclear explanations
@@ -156,7 +151,7 @@ Need help with your contribution?
 
 - **Discussions**: Ask questions in [GitHub Discussions](https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework/discussions)
 - **Issues**: Report problems in [GitHub Issues](https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework/issues)
-- **Email**: Contact Gain Automation Technology through [gain.nl](https://www.gain.nl/)
+- **Email**: Contact Gain Automation Technology through [GSBF@gain.nl](mailto:GSBF@gain.nl)
 
 ---
 
