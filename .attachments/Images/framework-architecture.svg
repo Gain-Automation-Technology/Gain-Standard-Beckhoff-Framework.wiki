@@ -42,7 +42,7 @@
   <text x="606" y="145" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">State Orchestration</text>
   <rect x="727" y="97" width="179" height="61" fill="url(#mgmtGrad)" stroke="white" stroke-width="1" rx="4" />
   <text x="817" y="122" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">System</text>
-  <text x="817" y="145" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Init, Shutdown</text>
+  <text x="817" y="145" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Clock, Pulse</text>
 
   <!-- Units Layer -->
   <rect x="62" y="188" width="876" height="135" fill="url(#unitGrad)" rx="8" />
@@ -66,68 +66,61 @@
   <text x="700" y="444" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">Equipment Module Base</text>
   <text x="700" y="467" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Template Equipment Module</text>
   <!-- Control Modules Layer -->
-  <rect x="62" y="510" width="876" height="235" fill="url(#ctrlGrad)" rx="8" />
+  <rect x="62" y="510" width="876" height="155" fill="url(#ctrlGrad)" rx="8" />
   <text x="73" y="543" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="white">Control Modules</text>
   <text x="73" y="570" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white" opacity="0.9">Low-level device control and I/O</text>
   <!-- Row 1 - Motion, Motor, Valve -->
-  <rect x="81" y="590" width="260" height="70" fill="url(#ctrlGrad)" stroke="white" stroke-width="1" rx="4" />
-  <text x="211" y="619" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">Motion</text>
-  <text x="211" y="644" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Servo, Positioning</text>
-  <rect x="370" y="590" width="260" height="70" fill="url(#ctrlGrad)" stroke="white" stroke-width="1" rx="4" />
+  <rect x="81" y="590" width="275" height="70" fill="url(#ctrlGrad)" stroke="white" stroke-width="1" rx="4" />
+  <text x="217" y="619" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">Motion</text>
+  <text x="217" y="644" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Servo, Positioning, Camming, FlyingSaw</text>
+  <rect x="370" y="590" width="275" height="70" fill="url(#ctrlGrad)" stroke="white" stroke-width="1" rx="4" />
   <text x="500" y="619" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">Motor</text>
   <text x="500" y="644" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Speed, Direction</text>
-  <rect x="659" y="590" width="260" height="70" fill="url(#ctrlGrad)" stroke="white" stroke-width="1" rx="4" />
+  <rect x="659" y="590" width="275" height="70" fill="url(#ctrlGrad)" stroke="white" stroke-width="1" rx="4" />
   <text x="789" y="619" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">Valve</text>
   <text x="789" y="644" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Pneumatic, Hydraulic</text>
-  <!-- Row 2 - Camming, Flying Saw (centered) -->
-  <rect x="226" y="670" width="260" height="70" fill="url(#ctrlGrad)" stroke="white" stroke-width="1" rx="4" />
-  <text x="356" y="699" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">Camming</text>
-  <text x="356" y="724" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Electronic Camming</text>
-  <rect x="514" y="670" width="260" height="70" fill="url(#ctrlGrad)" stroke="white" stroke-width="1" rx="4" />
-  <text x="644" y="699" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">Flying Saw</text>
-  <text x="644" y="724" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Cutting Control</text>
-
+  
   <!-- Auxiliary Layer (POU Layer 5) - 6 groups in 2 rows -->
-  <rect x="62" y="771" width="876" height="235" fill="url(#auxGrad)" rx="8" />
-  <text x="73" y="804" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="white">Auxiliary</text>
-  <text x="73" y="831" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white" opacity="0.9">Cross-cutting utilities and governance</text>
+  <rect x="62" y="691" width="876" height="235" fill="url(#auxGrad)" rx="8" />
+  <text x="73" y="724" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="white">Auxiliary</text>
+  <text x="73" y="751" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white" opacity="0.9">Cross-cutting utilities and governance</text>
   <!-- Row 1 -->
   <!-- Communication -->
-  <rect x="81" y="846" width="260" height="70" fill="url(#auxGrad)" stroke="white" stroke-width="1" rx="4" />
-  <text x="211" y="875" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">Communication</text>
-  <text x="211" y="900" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">EtherCat, tcpIp, IO</text>
+  <rect x="81" y="766" width="260" height="70" fill="url(#auxGrad)" stroke="white" stroke-width="1" rx="4" />
+  <text x="211" y="795" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">Communication</text>
+  <text x="211" y="820" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">EtherCat, tcpIp, IO</text>
   <!-- Data Processing -->
-  <rect x="370" y="846" width="260" height="70" fill="url(#auxGrad)" stroke="white" stroke-width="1" rx="4" />
-  <text x="500" y="875" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">Data Processing</text>
-  <text x="500" y="900" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Convertors, Filters, XML</text>
+  <rect x="370" y="766" width="260" height="70" fill="url(#auxGrad)" stroke="white" stroke-width="1" rx="4" />
+  <text x="500" y="795" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">Data Processing</text>
+  <text x="500" y="820" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Convertors, Filters, XML</text>
   <!-- Sequencing -->
-  <rect x="659" y="846" width="260" height="70" fill="url(#auxGrad)" stroke="white" stroke-width="1" rx="4" />
-  <text x="789" y="875" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">Sequencing</text>
-  <text x="789" y="900" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Sequence, StackLight, Timers</text>
+  <rect x="659" y="766" width="260" height="70" fill="url(#auxGrad)" stroke="white" stroke-width="1" rx="4" />
+  <text x="789" y="795" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">Sequencing</text>
+  <text x="789" y="820" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Sequence, StackLight, Timers</text>
   <!-- Row 2 -->
   <!-- Control -->
-  <rect x="81" y="926" width="260" height="70" fill="url(#auxGrad)" stroke="white" stroke-width="1" rx="4" />
-  <text x="211" y="955" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">Control</text>
-  <text x="211" y="980" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">PID, PackML</text>
+  <rect x="81" y="846" width="260" height="70" fill="url(#auxGrad)" stroke="white" stroke-width="1" rx="4" />
+  <text x="211" y="875" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">Control</text>
+  <text x="211" y="900" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">PID</text>
   <!-- Diagnostics -->
-  <rect x="370" y="926" width="260" height="70" fill="url(#auxGrad)" stroke="white" stroke-width="1" rx="4" />
-  <text x="500" y="955" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">Diagnostics</text>
-  <text x="500" y="980" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Logging, Statistics</text>
+  <rect x="370" y="846" width="260" height="70" fill="url(#auxGrad)" stroke="white" stroke-width="1" rx="4" />
+  <text x="500" y="875" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">Diagnostics</text>
+  <text x="500" y="900" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Logging, Statistics</text>
   <!-- Metadata -->
-  <rect x="659" y="926" width="260" height="70" fill="url(#auxGrad)" stroke="white" stroke-width="1" rx="4" />
-  <text x="789" y="955" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">Metadata</text>
-  <text x="789" y="980" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">InstancePath</text>
+  <rect x="659" y="846" width="260" height="70" fill="url(#auxGrad)" stroke="white" stroke-width="1" rx="4" />
+  <text x="789" y="875" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">Metadata</text>
+  <text x="789" y="900" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">InstancePath</text>
   <!-- General Services Layer (extra) -->
-  <rect x="62" y="1036" width="876" height="168" fill="url(#genGrad)" rx="8" />
-  <text x="73" y="1072" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="white">General Services</text>
-  <text x="73" y="1099" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white" opacity="0.9">Shared utilities and tooling</text>
-  <rect x="81" y="1118" width="269" height="74" fill="url(#genGrad)" stroke="white" stroke-width="1" rx="4" />
-  <text x="216" y="1149" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">Calc Math</text>
-  <text x="216" y="1174" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Math Utils, Conversions</text>
-  <rect x="369" y="1118" width="269" height="74" fill="url(#genGrad)" stroke="white" stroke-width="1" rx="4" />
-  <text x="504" y="1149" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">Calc Motion</text>
-  <text x="504" y="1174" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Trajectory, Interpolation</text>
-  <rect x="657" y="1118" width="269" height="74" fill="url(#genGrad)" stroke="white" stroke-width="1" rx="4" />
-  <text x="791" y="1149" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">File Handling</text>
-  <text x="791" y="1174" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">I/O, Persistence</text>
+  <rect x="62" y="956" width="876" height="168" fill="url(#genGrad)" rx="8" />
+  <text x="73" y="992" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="white">General Services</text>
+  <text x="73" y="1019" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white" opacity="0.9">Shared utilities and tooling</text>
+  <rect x="75" y="1038" width="280" height="74" fill="url(#genGrad)" stroke="white" stroke-width="1" rx="4" />
+  <text x="214" y="1069" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">Calc Math</text>
+  <text x="214" y="1094" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Calc Math Matrix, Math Utils, Conversions</text>
+  <rect x="363" y="1038" width="280" height="74" fill="url(#genGrad)" stroke="white" stroke-width="1" rx="4" />
+  <text x="502" y="1069" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">Calc Motion</text>
+  <text x="502" y="1094" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Trajectory, Interpolation</text>
+  <rect x="651" y="1038" width="280" height="74" fill="url(#genGrad)" stroke="white" stroke-width="1" rx="4" />
+  <text x="789" y="1069" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">File Handling</text>
+  <text x="789" y="1094" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">XML, Read/Write Files, Create Directories</text>
 </svg>
