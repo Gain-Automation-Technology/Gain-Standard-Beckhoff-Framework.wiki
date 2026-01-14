@@ -15,7 +15,11 @@ Gain Automation Technology is a leading provider of advanced automation solution
 
 ## 🎯 What is Gain Standard Beckhoff Framework (GSBF)?
 
-The **GSBF** is a comprehensive suite of reusable PLC components, HMI controls, and automation tools designed to streamline your engineering workflow. Built on industry best practices, it follows ISA-88 hierarchical equipment models and PackML state machine patterns for enterprise-grade industrial automation.
+Here you can download the compiled GSBF libraries (TwinCAT 4026) and example projects.
+Interested in the source code? [Contact us](mailto:GSBF@gain.nl) for licensing and support.
+**Version availability:**Older TwinCAT builds are available on request—reach out if you need them.
+
+The **GSBF** is a comprehensive set of reusable PLC components, HMI controls, and automation tooling built on ISA-88 equipment models and PackML state machines. It is designed to shorten engineering cycles, reduce risk, and keep projects consistent across teams.
 
 ### Why Use GSBF?
 
@@ -23,17 +27,13 @@ The **GSBF** is a comprehensive suite of reusable PLC components, HMI controls, 
 
 The diagram above shows the GSBF architecture that accelerates delivery:
 
-- **Faster delivery** – Prebuilt PackML-ready units and equipment modules cut engineering time
-- **Lower risk** – Proven control modules and utilities reduce integration surprises
-- **Consistent quality** – Standardized ISA-88 layering keeps projects maintainable and scalable
-- **Reuse everywhere** – Shared services (math, motion, file handling) keep solutions lean
-- **Built-in governance** – Auxiliary utilities for communication, diagnostics, and metadata give traceability
+- **Faster delivery** – PackML-ready units and equipment modules shorten engineering time.
+- **Lower risk** – Proven control modules and utilities reduce integration surprises.
+- **Consistent quality** – Standardized ISA-88 layering keeps solutions maintainable and scalable.
+- **Reuse everywhere** – Shared services (math, motion, file handling) keep solutions lean.
+- **Built-in governance** – Auxiliary utilities for communication, diagnostics, and metadata add traceability.
 
 For a practical example of how GSBF is used in real projects, see the [ExampleProject](https://github.com/Gain-Automation-Technology/ExampleProject).
-
-**Version Availability:** This framework is built for TwinCAT 4026. On request, we can also provide a TwinCAT 4024 version. Please contact us.
-
-Interested in accessing the source code? [Contact us](mailto:GSBF@gain.nl) for licensing and support options.
 
 ---
 
@@ -82,7 +82,7 @@ Start by exploring the **Documentation** or **Libraries** section in the sidebar
 </div>
 
 ---
-### � Get Involved
+### 🤝 Get Involved
 
 Have questions, feedback, or want to contribute?
 
