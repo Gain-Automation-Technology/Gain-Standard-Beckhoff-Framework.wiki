@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1240">
-  <!-- Convert to PNG: https://cloudconvert.com/svg-to-png -->
+  <!-- Convert to PNG: https://svgtopng.com/ or https://cloudconvert.com/svg-to-png -->
   <defs>
     <linearGradient id="mgmtGrad" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" style="stop-color:#1E3A6F;stop-opacity:1" />
