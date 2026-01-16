@@ -31,18 +31,18 @@
   <rect x="62" y="37" width="876" height="128" fill="url(#mgmtGrad)" rx="8" />
   <text x="67" y="60" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="white">Management Layer</text>
   <text x="67" y="87" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white" opacity="0.9">High-level control and orchestration</text>
-  <rect x="94" y="97" width="179" height="61" fill="url(#mgmtGrad)" stroke="white" stroke-width="1" rx="4" />
-  <text x="184" y="122" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">Alarm Management</text>
-  <text x="184" y="145" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Events, HMI Alerts</text>
-  <rect x="305" y="97" width="179" height="61" fill="url(#mgmtGrad)" stroke="white" stroke-width="1" rx="4" />
-  <text x="394" y="122" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">Machine Controls</text>
-  <text x="394" y="145" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Motion, Sensors</text>
-  <rect x="516" y="97" width="179" height="61" fill="url(#mgmtGrad)" stroke="white" stroke-width="1" rx="4" />
-  <text x="606" y="122" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">PackML Management</text>
-  <text x="606" y="145" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">State Orchestration</text>
-  <rect x="727" y="97" width="179" height="61" fill="url(#mgmtGrad)" stroke="white" stroke-width="1" rx="4" />
-  <text x="817" y="122" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">System</text>
-  <text x="817" y="145" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Clock, Pulse</text>
+  <rect x="94" y="97" width="192" height="61" fill="url(#mgmtGrad)" stroke="white" stroke-width="1" rx="4" />
+  <text x="190" y="122" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">Alarm Management</text>
+  <text x="190" y="145" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Events, HMI Alerts</text>
+  <rect x="305" y="97" width="192" height="61" fill="url(#mgmtGrad)" stroke="white" stroke-width="1" rx="4" />
+  <text x="400" y="122" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">Machine Controls</text>
+  <text x="400" y="145" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Machinestatemangement</text>
+  <rect x="516" y="97" width="192" height="61" fill="url(#mgmtGrad)" stroke="white" stroke-width="1" rx="4" />
+  <text x="612" y="122" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">PackML Management</text>
+  <text x="612" y="145" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">State Orchestration</text>
+  <rect x="727" y="97" width="192" height="61" fill="url(#mgmtGrad)" stroke="white" stroke-width="1" rx="4" />
+  <text x="823" y="122" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="white">System</text>
+  <text x="823" y="145" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Clock, Pulse</text>
 
   <!-- Units Layer -->
   <rect x="62" y="188" width="876" height="135" fill="url(#unitGrad)" rx="8" />
