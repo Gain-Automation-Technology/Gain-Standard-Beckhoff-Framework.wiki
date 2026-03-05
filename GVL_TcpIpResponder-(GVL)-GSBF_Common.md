@@ -14,6 +14,6 @@ Source: [GSBF_Common/POUs/5_Auxiliary/TcpIp/TcpIpResponder/GVL_TcpIpResponder.Tc
 
 | Name | Type | Init | Description | Used By |
 | ---- | ---- | ---- | ----------- | ------- |
-| `c_nMaxMessageSeqments` |`USINT`| `15` |  |FB_TcpIp_UsageExample, F_sCreateMessage, F_sParseBuffer, F_sParseMessage|
-| `c_nMaxMessageSegmentSize` |`USINT`| `25` |  |FB_TcpIp_UsageExample, F_sCreateMessage, F_sParseBuffer, F_sParseMessage|
+| `c_nMaxMessageSeqments` |`USINT`| `15` |  |FB_TcpIp_UsageExample, F_sCreateMessage, F_sParseMessage, F_sParseBuffer|
+| `c_nMaxMessageSegmentSize` |`USINT`| `25` |  |FB_TcpIp_UsageExample, F_sCreateMessage, F_sParseMessage, F_sParseBuffer|
 
