@@ -26,6 +26,7 @@ classDiagram
         +p_eAlarmState : E_Alarm_Severity
         +p_nStaNrOfAlarmHandlers : UINT
         +p_raitfAlarmHandlers : REFERENCE TO ARRAY[1..Param_Alarms.c_nMaxHandlersPerCollector] OF ITF_AlarmHandler
+        +p_stCfgEventEntry : TcEventEntry
         +m_AddAlarmCollector() BOOL
         +m_AddAlarmHandler() BOOL
         +m_CmdClear()
@@ -47,6 +48,7 @@ classDiagram
 | `p_eAlarmState` | [E_Alarm_Severity](E_Alarm_Severity-%28DUT%29-GSBF_Common) | Highest active alarm state |
 | `p_nStaNrOfAlarmHandlers` | `UINT` | Actual number of assigned alarm handlers to the list of alarm handlers |
 | `p_raitfAlarmHandlers` | [REFERENCE TO ARRAY[1..Param_Alarms.c_nMaxHandlersPerCollector] OF ITF_AlarmHandler](ITF_AlarmHandler-%28ITF%29-GSBF_Common) | Reference to list of interfaces of alarm handlers |
+| `p_stCfgEventEntry` | `TcEventEntry` | Optional. Event entry |
 ## Methods
 
 <details>

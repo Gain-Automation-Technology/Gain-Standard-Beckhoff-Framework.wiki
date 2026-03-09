@@ -5,7 +5,7 @@
 
 [Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
 
-Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_ServoVirtual/CM_ServoVirtual.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/4_Control_Modules/Motion/CM_ServoVirtual/CM_ServoVirtual.TcPOU)
+Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Servo_Virtual/CM_ServoVirtual.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/4_Control_Modules/Motion/CM_Servo_Virtual/CM_ServoVirtual.TcPOU)
 
 
 # CM_ServoVirtual (FUNCTION_BLOCK)
@@ -68,10 +68,12 @@ classDiagram
         +p_rstAxisRef : REFERENCE TO AXIS_REF [CM_Encoder_Base]
         +p_rstAxisStatus : REFERENCE TO ST_AxisStatus [CM_Encoder_Base]
         +p_stNcToPlc : NCTOPLC_AXIS_REF [CM_Encoder_Base]
-        +p_bStaEnable : BOOL [FB_CM_Base]
-        +p_bStaSimulation : BOOL [FB_CM_Base]
+        +p_bReqEnable : BOOL [FB_CM_Base]
+        +p_bReqReset : BOOL [FB_CM_Base]
+        +p_bReqSimulation : BOOL [FB_CM_Base]
         +p_eAlarmState : E_Alarm_Severity [FB_CM_Base]
         +p_itfAlarmCollector : ITF_AlarmCollector [FB_CM_Base]
+        +p_itfAlarmCollector_Parent : ITF_AlarmCollector [FB_CM_Base]
         +p_sInstancePath : T_MaxString [FB_Base]
         +m_EmrStop() : BOOL [CM_Servo_Base]
         +m_FastTask() : BOOL [CM_Servo_Base]
@@ -175,10 +177,12 @@ classDiagram
 | `p_rstAxisRef` | `REFERENCE TO AXIS_REF` | CM_Encoder_Base | Get reference of IQ_Axis |
 | `p_rstAxisStatus` | `REFERENCE TO ST_AxisStatus` | CM_Encoder_Base | Get reference of IQ_Axis.Status |
 | `p_stNcToPlc` | `NCTOPLC_AXIS_REF` | CM_Encoder_Base | Get values of NCTOPLC |
-| `p_bStaEnable` | `BOOL` | FB_CM_Base | Get 'Enabled' status. |
-| `p_bStaSimulation` | `BOOL` | FB_CM_Base | Simulation active status. |
+| `p_bReqEnable` | `BOOL` | FB_CM_Base | Get 'Enabled' status. |
+| `p_bReqReset` | `BOOL` | FB_CM_Base | Request reset of all alarms. |
+| `p_bReqSimulation` | `BOOL` | FB_CM_Base | Simulation active status. |
 | `p_eAlarmState` | `E_Alarm_Severity` | FB_CM_Base | Highest active alarm state |
 | `p_itfAlarmCollector` | `ITF_AlarmCollector` | FB_CM_Base | Status of the Alarm Collector |
+| `p_itfAlarmCollector_Parent` | `ITF_AlarmCollector` | FB_CM_Base | Status of the Alarm Collector |
 | `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods

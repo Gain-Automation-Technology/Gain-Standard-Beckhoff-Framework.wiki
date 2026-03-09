@@ -253,7 +253,7 @@
       - Function Blocks
         - [FB_EtherCatMasterDiag_Statistics](FB_EtherCatMasterDiag_Statistics-%28POU%29-GSBF_Common)
     - Function Blocks
-      - [FB_EthercatDiagnositics](FB_EthercatDiagnositics-%28POU%29-GSBF_Common)
+      - [FB_EthercatDiagnostics](FB_EthercatDiagnostics-%28POU%29-GSBF_Common)
       - [FB_EtherCatMasterDiag](FB_EtherCatMasterDiag-%28POU%29-GSBF_Common)
   - File Handling
     - FB Create Directory
@@ -353,6 +353,7 @@
   - Timers
     - Function Blocks
       - [FB_FlashPulse](FB_FlashPulse-%28POU%29-GSBF_Common)
+      - [FB_TimeDifference](FB_TimeDifference-%28POU%29-GSBF_Common)
       - [FB_TOF_Retentive](FB_TOF_Retentive-%28POU%29-GSBF_Common)
       - [FB_TON_Retentive](FB_TON_Retentive-%28POU%29-GSBF_Common)
   - XML

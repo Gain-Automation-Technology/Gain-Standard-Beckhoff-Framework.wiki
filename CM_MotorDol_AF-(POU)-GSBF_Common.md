@@ -45,10 +45,12 @@ classDiagram
         +p_bStaRunningFwd : BOOL [CM_Motor_Base]
         +p_bStaRunningRev : BOOL [CM_Motor_Base]
         +p_bStaStandstill : BOOL [CM_Motor_Base]
-        +p_bStaEnable : BOOL [FB_CM_Base]
-        +p_bStaSimulation : BOOL [FB_CM_Base]
+        +p_bReqEnable : BOOL [FB_CM_Base]
+        +p_bReqReset : BOOL [FB_CM_Base]
+        +p_bReqSimulation : BOOL [FB_CM_Base]
         +p_eAlarmState : E_Alarm_Severity [FB_CM_Base]
         +p_itfAlarmCollector : ITF_AlarmCollector [FB_CM_Base]
+        +p_itfAlarmCollector_Parent : ITF_AlarmCollector [FB_CM_Base]
         +p_sInstancePath : T_MaxString [FB_Base]
         +m_Main()
         +m_MoveToPosition()
@@ -108,10 +110,12 @@ classDiagram
 | `p_bStaRunningFwd` | `BOOL` | CM_Motor_Base | Get a BOOLEAN indicating whether the motor is moving forward or not |
 | `p_bStaRunningRev` | `BOOL` | CM_Motor_Base | Get a BOOLEAN indicating whether the motor is moving in reverse or not |
 | `p_bStaStandstill` | `BOOL` | CM_Motor_Base | Get a BOOLEAN indicating whether the motor is in standstill or not |
-| `p_bStaEnable` | `BOOL` | FB_CM_Base | Get 'Enabled' status. |
-| `p_bStaSimulation` | `BOOL` | FB_CM_Base | Simulation active status. |
+| `p_bReqEnable` | `BOOL` | FB_CM_Base | Get 'Enabled' status. |
+| `p_bReqReset` | `BOOL` | FB_CM_Base | Request reset of all alarms. |
+| `p_bReqSimulation` | `BOOL` | FB_CM_Base | Simulation active status. |
 | `p_eAlarmState` | `E_Alarm_Severity` | FB_CM_Base | Highest active alarm state |
 | `p_itfAlarmCollector` | `ITF_AlarmCollector` | FB_CM_Base | Status of the Alarm Collector |
+| `p_itfAlarmCollector_Parent` | `ITF_AlarmCollector` | FB_CM_Base | Status of the Alarm Collector |
 | `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods

@@ -2,7 +2,7 @@
 
 # GSBF_Common Library
 
-**Version:** 1.1.0.0
+**Version:** 1.2.0.0
 
 Gain Standard Beckhoff Framework or GSBF in shorthand. © 2025 Gain Automation Technology B.V. – MIT License
 
@@ -748,7 +748,7 @@ The following libraries depend on this library:
 </details></li>
 <li><details><summary>Ethercat</summary>
 <ul>
-<li>FB_EthercatDiagnositics.TcPOU</li>
+<li>FB_EthercatDiagnostics.TcPOU</li>
 <li>FB_EtherCatMasterDiag.TcPOU</li>
 </ul>
 <ul>
@@ -769,6 +769,8 @@ The following libraries depend on this library:
 <li>E_EtherCATDiagManager.TcDUT</li>
 <li>E_EtherCATMasterDiag.TcDUT</li>
 <li>E_FB_GetDevices.TcDUT</li>
+<li>ITF_FB_EthercatDiagnostics.TcIO</li>
+<li>ITF_FB_EtherCatMasterDiag.TcIO</li>
 <li>ST_DeviceInfo.TcDUT</li>
 <li>ST_EtherCATMasterInfo.TcDUT</li>
 <li>ST_EtherCATMasterSlaveInfo.TcDUT</li>
@@ -1050,6 +1052,7 @@ The following libraries depend on this library:
 <li><details><summary>Timers</summary>
 <ul>
 <li>FB_FlashPulse.TcPOU</li>
+<li>FB_TimeDifference.TcPOU</li>
 <li>FB_TOF_Retentive.TcPOU</li>
 <li>FB_TON_Retentive.TcPOU</li>
 </ul>
@@ -1070,7 +1073,7 @@ The following libraries depend on this library:
 
 ---
 
-<details><summary><strong>🔧 POUs</strong> (142)</summary>
+<details><summary><strong>🔧 POUs</strong> (143)</summary>
 
 ### Function Blocks (FB)
 - [CM_Encoder](CM_Encoder-(POU)-GSBF_Common)
@@ -1146,7 +1149,7 @@ The following libraries depend on this library:
 - [FB_DigitalOutput_Config](FB_DigitalOutput_Config-(POU)-GSBF_Common)
 - [FB_EM_Base](FB_EM_Base-(POU)-GSBF_Common)
 - [FB_EM_PackML_Base](FB_EM_PackML_Base-(POU)-GSBF_Common)
-- [FB_EthercatDiagnositics](FB_EthercatDiagnositics-(POU)-GSBF_Common)
+- [FB_EthercatDiagnostics](FB_EthercatDiagnostics-(POU)-GSBF_Common)
 - [FB_EtherCatMasterDiag](FB_EtherCatMasterDiag-(POU)-GSBF_Common)
 - [FB_EtherCatMasterDiag_Alarms](FB_EtherCatMasterDiag_Alarms-(POU)-GSBF_Common)
 - [FB_EtherCatMasterDiag_Config](FB_EtherCatMasterDiag_Config-(POU)-GSBF_Common)
@@ -1186,6 +1189,7 @@ The following libraries depend on this library:
 - [FB_System](FB_System-(POU)-GSBF_Common)
 - [FB_TcpIp](FB_TcpIp-(POU)-GSBF_Common)
 - [FB_TcpIp_UsageExample](FB_TcpIp_UsageExample-(POU)-GSBF_Common)
+- [FB_TimeDifference](FB_TimeDifference-(POU)-GSBF_Common)
 - [FB_TOF_Retentive](FB_TOF_Retentive-(POU)-GSBF_Common)
 - [FB_TON_Retentive](FB_TON_Retentive-(POU)-GSBF_Common)
 - [FB_UN_Base](FB_UN_Base-(POU)-GSBF_Common)

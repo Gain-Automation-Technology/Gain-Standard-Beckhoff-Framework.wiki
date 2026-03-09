@@ -12,6 +12,7 @@ Source: [GSBF_Common/POUs/3_Equipment_Modules/Base/_DUTs/ITF_EM_PackML_Base.TcIO
 ## Contents
 
 - [Class Diagram](#class-diagram)
+- [Properties](#properties)
 
 ## Class Diagram
 
@@ -19,6 +20,7 @@ Source: [GSBF_Common/POUs/3_Equipment_Modules/Base/_DUTs/ITF_EM_PackML_Base.TcIO
 classDiagram
     class ITF_EM_PackML_Base {
         <<interface>>
+        +p_itfPackML_Parent : ITF_PackML_Parent
     }
 
     %% Styling
@@ -26,3 +28,8 @@ classDiagram
     class ITF_EM_PackML_Base:::interfaceClass
 ```
 
+## Properties
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `p_itfPackML_Parent` | [ITF_PackML_Parent](ITF_PackML_Parent-%28ITF%29-GSBF_Common) | Interface to the parent Omac PackML |

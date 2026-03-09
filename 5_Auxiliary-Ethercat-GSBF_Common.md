@@ -16,5 +16,5 @@
 
 ## 📄 Program Organization Units (POUs)
 
-- [📄 FB_EthercatDiagnositics](FB_EthercatDiagnositics-(POU)-GSBF_Common)
+- [📄 FB_EthercatDiagnostics](FB_EthercatDiagnostics-(POU)-GSBF_Common)
 - [📄 FB_EtherCatMasterDiag](FB_EtherCatMasterDiag-(POU)-GSBF_Common)

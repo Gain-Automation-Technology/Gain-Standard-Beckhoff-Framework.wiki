@@ -29,13 +29,16 @@ classDiagram
     class FB_UN_PackML_Base {
         +i_bReqEnable : BOOL
         +i_bReqReset : BOOL
-        +i_bReqSimulationOn : BOOL
-        +i_itfAlarmManager : ITF_AlarmCollector
-        +i_itfPackML_StatusManager : ITF_PackML_StatusManager
+        +i_bReqSimulation : BOOL
+        +i_itfAlarmCollector_Parent : ITF_AlarmCollector
+        +i_itfPackML_Parent : ITF_PackML_StatusManager
         +q_stStaPackML : ST_PackML_Status
-        +p_bStaEnable : BOOL
-        +p_bStaSimulation : BOOL
+        +p_bReqEnable : BOOL
+        +p_bReqReset : BOOL
+        +p_bReqSimulation : BOOL
         +p_itfAlarmCollector : ITF_AlarmCollector
+        +p_itfAlarmCollector_Parent : ITF_AlarmCollector
+        +p_itfPackML_Parent : ITF_PackML_StatusManager
         +p_rstCommand : Reference to ST_PackML_Command
         +p_rstStaPackML : REFERENCE TO ST_PackML_Status
         +p_sInstancePath : T_MaxString [FB_Base]
@@ -65,9 +68,9 @@ classDiagram
 | ---- | ---- | -------------- | ----------- |
 | `i_bReqEnable` | `BOOL` |  | Request to enable the module |
 | `i_bReqReset` | `BOOL` |  | Reset command, for example, from the FB_AlarmManager |
-| `i_bReqSimulationOn` | `BOOL` |  | Request simulation, no hardware used/needed |
-| `i_itfAlarmManager` | `ITF_AlarmCollector` |  | Interface of the alarm list manager |
-| `i_itfPackML_StatusManager` | `ITF_PackML_StatusManager` |  | PackML status manager interface |
+| `i_bReqSimulation` | `BOOL` |  | Request simulation, no hardware used/needed |
+| `i_itfAlarmCollector_Parent` | `ITF_AlarmCollector` |  | Interface of the parent alarm collector |
+| `i_itfPackML_Parent` | `ITF_PackML_StatusManager` |  | PackML parent status manager interface |
 
 
 
@@ -86,9 +89,12 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bStaEnable` | `BOOL` |  | Get 'Enabled' status. |
-| `p_bStaSimulation` | `BOOL` |  | Simulation active status. |
+| `p_bReqEnable` | `BOOL` |  | Get 'Enabled' status. |
+| `p_bReqReset` | `BOOL` |  | Request reset of all alarms. |
+| `p_bReqSimulation` | `BOOL` |  | Simulation active status. |
 | `p_itfAlarmCollector` | `ITF_AlarmCollector` |  | Property to get Alarm Collector status |
+| `p_itfAlarmCollector_Parent` | `ITF_AlarmCollector` |  | Status of the Alarm Collector |
+| `p_itfPackML_Parent` | `ITF_PackML_StatusManager` |  | Interface to the packML parent status manager |
 | `p_rstCommand` | `Reference to ST_PackML_Command` |  | PackML command structure reference. |
 | `p_rstStaPackML` | `REFERENCE TO ST_PackML_Status` |  | PackML status structure reference. |
 | `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |

@@ -14,6 +14,9 @@
 - [5_Auxiliary / Ethercat / _Statistics (GSBF_Common)](5_Auxiliary-Ethercat-_Statistics-GSBF_Common)
 
 ## Function Blocks
-- [FB_EthercatDiagnositics](FB_EthercatDiagnositics-(POU)-GSBF_Common)
+- [FB_EthercatDiagnostics](FB_EthercatDiagnostics-(POU)-GSBF_Common)
 - [FB_EtherCatMasterDiag](FB_EtherCatMasterDiag-(POU)-GSBF_Common)
 
+## Related Data Types
+
+- [ST_EtherCATMasterInfo](ST_EtherCATMasterInfo-(DUT)-GSBF_Common)

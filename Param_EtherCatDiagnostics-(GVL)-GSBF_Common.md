@@ -15,8 +15,8 @@ Source: [GSBF_Common/PARAMs/Param_EtherCatDiagnostics.TcGVL](https://github.com/
 classDiagram
     class Param_EtherCatDiagnostics {
         <<GVL Parameters>>
-        UINT c_nMaxNumberOfEtherCatSlave = 10
-        UINT c_nMaxNumberOfEtherCatMasters = 100
+        UINT c_nMaxNumberOfEtherCatMasters = 10
+        UINT c_nMaxNumberOfEtherCatSlaves = 100
     }
 
     %% Styling
@@ -29,6 +29,6 @@ classDiagram
 
 | Name | Type | Init | Description | Used By |
 | ---- | ---- | ---- | ----------- | ------- |
-| `c_nMaxNumberOfEtherCatSlave` |`UINT`| `10` | Maximum number of etherCAT masters in hardware configuration |FB_EtherCatMasterDiag, ST_EtherCATMasterInfo|
-| `c_nMaxNumberOfEtherCatMasters` |`UINT`| `100` | Maximum number of slaves for each EtherCat master |FB_EtherCatMasterDiag, FB_EthercatDiagnositics|
+| `c_nMaxNumberOfEtherCatMasters` |`UINT`| `10` | Maximum number of etherCAT masters in hardware configuration |FB_EtherCatMasterDiag, FB_EthercatDiagnostics|
+| `c_nMaxNumberOfEtherCatSlaves` |`UINT`| `100` | Maximum number of slaves for each EtherCat master |FB_EtherCatMasterDiag, ST_EtherCATMasterInfo|
 

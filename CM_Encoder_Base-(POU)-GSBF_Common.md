@@ -46,10 +46,12 @@ classDiagram
         +p_rstAxisRef : REFERENCE TO AXIS_REF
         +p_rstAxisStatus : REFERENCE TO ST_AxisStatus
         +p_stNcToPlc : NCTOPLC_AXIS_REF
-        +p_bStaEnable : BOOL [FB_CM_Base]
-        +p_bStaSimulation : BOOL [FB_CM_Base]
+        +p_bReqEnable : BOOL [FB_CM_Base]
+        +p_bReqReset : BOOL [FB_CM_Base]
+        +p_bReqSimulation : BOOL [FB_CM_Base]
         +p_eAlarmState : E_Alarm_Severity [FB_CM_Base]
         +p_itfAlarmCollector : ITF_AlarmCollector [FB_CM_Base]
+        +p_itfAlarmCollector_Parent : ITF_AlarmCollector [FB_CM_Base]
         +p_sInstancePath : T_MaxString [FB_Base]
         +m_AddAddOn()
         +m_CalculateBiasOffset()
@@ -115,10 +117,12 @@ classDiagram
 | `p_rstAxisRef` | `REFERENCE TO AXIS_REF` |  | Get reference of IQ_Axis |
 | `p_rstAxisStatus` | `REFERENCE TO ST_AxisStatus` |  | Get reference of IQ_Axis.Status |
 | `p_stNcToPlc` | `NCTOPLC_AXIS_REF` |  | Get values of NCTOPLC |
-| `p_bStaEnable` | `BOOL` | FB_CM_Base | Get 'Enabled' status. |
-| `p_bStaSimulation` | `BOOL` | FB_CM_Base | Simulation active status. |
+| `p_bReqEnable` | `BOOL` | FB_CM_Base | Get 'Enabled' status. |
+| `p_bReqReset` | `BOOL` | FB_CM_Base | Request reset of all alarms. |
+| `p_bReqSimulation` | `BOOL` | FB_CM_Base | Simulation active status. |
 | `p_eAlarmState` | `E_Alarm_Severity` | FB_CM_Base | Highest active alarm state |
 | `p_itfAlarmCollector` | `ITF_AlarmCollector` | FB_CM_Base | Status of the Alarm Collector |
+| `p_itfAlarmCollector_Parent` | `ITF_AlarmCollector` | FB_CM_Base | Status of the Alarm Collector |
 | `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods

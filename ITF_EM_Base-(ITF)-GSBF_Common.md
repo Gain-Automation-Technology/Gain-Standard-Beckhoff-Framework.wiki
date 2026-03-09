@@ -20,9 +20,12 @@ Source: [GSBF_Common/POUs/3_Equipment_Modules/Base/_DUTs/ITF_EM_Base.TcIO](https
 classDiagram
     class ITF_EM_Base {
         <<interface>>
-        +p_bStaEnable : BOOL
-        +p_bStaSimulation : BOOL
+        +p_bReqEnable : BOOL
+        +p_bReqReset : BOOL
+        +p_bReqSimulation : BOOL
+        +p_bStaSafetyOk : BOOL
         +p_itfAlarmCollector : ITF_AlarmCollector
+        +p_itfAlarmCollector_Parent : ITF_AlarmCollector
     }
 
     %% Styling
@@ -34,6 +37,9 @@ classDiagram
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| `p_bStaEnable` | `BOOL` | Get 'Enabled'  status |
-| `p_bStaSimulation` | `BOOL` |  |
+| `p_bReqEnable` | `BOOL` | Get 'Enabled'  status |
+| `p_bReqReset` | `BOOL` | Request reset of all alarms. |
+| `p_bReqSimulation` | `BOOL` | Simulation active status. |
+| `p_bStaSafetyOk` | `BOOL` | Emergencystops are Ok |
 | `p_itfAlarmCollector` | [ITF_AlarmCollector](ITF_AlarmCollector-%28ITF%29-GSBF_Common) | Property to get Alarm Collector status |
+| `p_itfAlarmCollector_Parent` | [ITF_AlarmCollector](ITF_AlarmCollector-%28ITF%29-GSBF_Common) | Status of the Alarm Collector |

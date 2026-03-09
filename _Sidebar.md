@@ -989,7 +989,7 @@
 <details>
 <summary>      📁 <a href="5_Auxiliary-Ethercat-GSBF_Common">Ethercat</a></summary>
 
-- [📄 FB_EthercatDiagnositics](FB_EthercatDiagnositics-(POU)-GSBF_Common)
+- [📄 FB_EthercatDiagnostics](FB_EthercatDiagnostics-(POU)-GSBF_Common)
 - [📄 FB_EtherCatMasterDiag](FB_EtherCatMasterDiag-(POU)-GSBF_Common)
 
 <details>
@@ -1019,6 +1019,8 @@
 - [🔷 ST_DeviceInfo](ST_DeviceInfo-(DUT)-GSBF_Common)
 - [🔷 ST_EtherCATMasterInfo](ST_EtherCATMasterInfo-(DUT)-GSBF_Common)
 - [🔷 ST_EtherCATMasterSlaveInfo](ST_EtherCATMasterSlaveInfo-(DUT)-GSBF_Common)
+- [🔌 ITF_FB_EthercatDiagnostics](ITF_FB_EthercatDiagnostics-(ITF)-GSBF_Common)
+- [🔌 ITF_FB_EtherCatMasterDiag](ITF_FB_EtherCatMasterDiag-(ITF)-GSBF_Common)
 
 
 </details>
@@ -1396,6 +1398,7 @@
 <summary>      📁 <a href="5_Auxiliary-Timers-GSBF_Common">Timers</a></summary>
 
 - [📄 FB_FlashPulse](FB_FlashPulse-(POU)-GSBF_Common)
+- [📄 FB_TimeDifference](FB_TimeDifference-(POU)-GSBF_Common)
 - [📄 FB_TOF_Retentive](FB_TOF_Retentive-(POU)-GSBF_Common)
 - [📄 FB_TON_Retentive](FB_TON_Retentive-(POU)-GSBF_Common)
 
@@ -1749,4 +1752,4 @@
 - [💡 Example Project](https://github.com/Gain-Automation-Technology/ExampleProject)
 
 ---
-*Generated: 05-03-2026 18:03 UTC+02:00*
+*Generated: 09-03-2026 12:18 UTC+02:00*

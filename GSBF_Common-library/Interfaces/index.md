@@ -78,6 +78,8 @@
 - [ITF_DigitalOutput_Config](ITF_DigitalOutput_Config-GSBF_Common)
 - [ITF_EM_Base](ITF_EM_Base-GSBF_Common)
 - [ITF_EM_PackML_Base](ITF_EM_PackML_Base-GSBF_Common)
+- [ITF_FB_EthercatDiagnostics](ITF_FB_EthercatDiagnostics-GSBF_Common)
+- [ITF_FB_EtherCatMasterDiag](ITF_FB_EtherCatMasterDiag-GSBF_Common)
 - [ITF_FB_EtherCatMasterDiag_Alarms](ITF_FB_EtherCatMasterDiag_Alarms-GSBF_Common)
 - [ITF_FB_EtherCatMasterDiag_Config](ITF_FB_EtherCatMasterDiag_Config-GSBF_Common)
 - [ITF_FB_EtherCatMasterDiag_Statistics](ITF_FB_EtherCatMasterDiag_Statistics-GSBF_Common)

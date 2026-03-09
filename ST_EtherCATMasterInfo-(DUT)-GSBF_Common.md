@@ -15,7 +15,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Ethercat/_DUTs/ST_EtherCATMasterInfo.TcDUT
 classDiagram
     class ST_EtherCATMasterInfo {
         BOOL AllOk
-        ARRAY[0..Param_EtherCatDiagnostics.c_nMaxNumberOfEtherCatSlave] OF ST_EtherCATMasterSlaveInfo Slave
+        ARRAY[0..Param_EtherCatDiagnostics.c_nMaxNumberOfEtherCatSlaves] OF ST_EtherCATMasterSlaveInfo Slave
         ST_EtherCATMasterSlaveInfo Master
     }
 
@@ -29,6 +29,6 @@ classDiagram
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `AllOk` |`BOOL`| `` | All slave and master ok |
-| `Slave` |[ARRAY[0..Param_EtherCatDiagnostics.c_nMaxNumberOfEtherCatSlave] OF ST_EtherCATMasterSlaveInfo](ST_EtherCATMasterSlaveInfo-%28DUT%29-GSBF_Common)| `` | Slave information |
+| `Slave` |[ARRAY[0..Param_EtherCatDiagnostics.c_nMaxNumberOfEtherCatSlaves] OF ST_EtherCATMasterSlaveInfo](ST_EtherCATMasterSlaveInfo-%28DUT%29-GSBF_Common)| `` | Slave information |
 | `Master` |[ST_EtherCATMasterSlaveInfo](ST_EtherCATMasterSlaveInfo-%28DUT%29-GSBF_Common)| `` | Master info |
 

@@ -15,3 +15,8 @@
 - [🔷 ST_DeviceInfo](ST_DeviceInfo-(DUT)-GSBF_Common)
 - [🔷 ST_EtherCATMasterInfo](ST_EtherCATMasterInfo-(DUT)-GSBF_Common)
 - [🔷 ST_EtherCATMasterSlaveInfo](ST_EtherCATMasterSlaveInfo-(DUT)-GSBF_Common)
+
+## 🔌 Interfaces
+
+- [🔌 ITF_FB_EthercatDiagnostics](ITF_FB_EthercatDiagnostics-(ITF)-GSBF_Common)
+- [🔌 ITF_FB_EtherCatMasterDiag](ITF_FB_EtherCatMasterDiag-(ITF)-GSBF_Common)
