@@ -36,22 +36,17 @@ Below are the latest releases for each GSBF library.
 * Update License Main by @Gain-Automation-Technology in https://github.com/Gain-Automation-Technology/GSBF_License/pull/5
 
 ---
-## GSBF_HMI — GSBF_HMI v1.1.0.0
-- **Tag:** v1.1.0.0
-- **Published:** 12-01-2026
-- **Release URL:** [View on GitHub](https://github.com/Gain-Automation-Technology/GSBF_HMI/releases/tag/v1.1.0.0)
+## GSBF_HMI — GSBF_HMI v1.2.0.0
+- **Tag:** v1.2.0.0
+- **Published:** 09-03-2026
+- **Release URL:** [View on GitHub](https://github.com/Gain-Automation-Technology/GSBF_HMI/releases/tag/v1.2.0.0)
 
 ## What's Changed
-* Enable mode change buttons when machine is in abort state by @GertvLagen in https://github.com/Gain-Automation-Technology/GSBF_HMI/pull/14
-* Simplify the HMI couping by @GertvLagen in https://github.com/Gain-Automation-Technology/GSBF_HMI/pull/15
-* 32 cleanup machinecontrol by @GertvLagen in https://github.com/Gain-Automation-Technology/GSBF_HMI/pull/16
-* Add license information by @MarcoConradsGain in https://github.com/Gain-Automation-Technology/GSBF_HMI/pull/19
-* 12 resolve warning hmi cm servoax8000 by @MarcoConradsGain in https://github.com/Gain-Automation-Technology/GSBF_HMI/pull/20
-* 41 add state and mode to machinecontrol by @GertvLagen in https://github.com/Gain-Automation-Technology/GSBF_HMI/pull/17
-* Update HMI Main by @Gain-Automation-Technology in https://github.com/Gain-Automation-Technology/GSBF_HMI/pull/21
+* Rename property p_bStaEnable -> p_bReqEnable after common lib has cha… by @GertvLagen in https://github.com/Gain-Automation-Technology/GSBF_HMI/pull/23
+* Public release by @dlkuiper in https://github.com/Gain-Automation-Technology/GSBF_HMI/pull/26
 
 
-**Full Changelog**: https://github.com/Gain-Automation-Technology/GSBF_HMI/compare/v1.0.0.0...v1.1.0.0
+**Full Changelog**: https://github.com/Gain-Automation-Technology/GSBF_HMI/compare/v1.1.0.0...v1.2.0.0
 
 ---
 ## GSBF_FlyingSaw — GSBF_FlyingSaw v1.1.0.0
