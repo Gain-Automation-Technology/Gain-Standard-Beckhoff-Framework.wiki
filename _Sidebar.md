@@ -1,7 +1,8 @@
 
 # 📁 Home
 - [🏠 Home](Home)
-- [How to Contribute](Contribute)
+- [🤝 How to Contribute](Contribute)
+- [⤵️ How to Download](Downloads)
 
 # 📁 Documentation
 - [📝 Release Notes](ReleaseNotes)
