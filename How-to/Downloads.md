@@ -34,7 +34,7 @@ The GSBF libraries are also available for the [TwinCAT Package Manager](https://
   - Enter a description, set expiration date, select “read:packages” and press “Generate token” button at the bottum of the page. 
   - Copy the token to a temporarily notepad (needed in later steps) or store the token in a safe place (password manager)
 
-  <img src=".attachments/Images/setup-gain-package-feed-edit-token.png" style="width:50%; height:auto;">
+  <img src=".attachments/Images/setup-gain-package-feed-edit-token.png" width="500">
 
   </details><details><summary><b>2. Add the GSBF package feed</b></summary>
 
@@ -48,7 +48,7 @@ The GSBF libraries are also available for the [TwinCAT Package Manager](https://
     ```
     tcpkg config unset -n verifySignatures
     ```
-  ![image.png](.attachments/Images/setup-gain-package-feed-add-gain-feed.png)
+  <img src=".attachments/Images/setup-gain-package-feed-add-gain-feed.png" width="500">
 
   </details><details><summary><b>3. Install GSBF packages</b></summary>
 
