@@ -11,7 +11,6 @@ The GSBF libraries can be installed and used in the following ways:
 - **GSBF_HMI** - Human-Machine Interface components
 - **GSBF_Camming** - Electronic camming features
 - **GSBF_FlyingSaw** - Flying saw functionality
-- **GSBF_XTS** - Beckhoff XTS (eXtended Transport System) integration
 
 ---
 
