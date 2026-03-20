@@ -15,7 +15,8 @@
 
 # How to build an equipment module
 
-This guide uses the **Example Project** in this repository instead of a generic template. The two reference equipment modules are:
+This guide uses the [**Example Project**](https://github.com/Gain-Automation-Technology/ExampleProject)
+in this repository instead of a generic template. The two reference equipment modules are:
 
 - `EM_InfeedConveyor`
 - `EM_Lift`
