@@ -1,8 +1,7 @@
 
 # 📁 Home
 - [🏠 Home](Home)
-- [🤝 How to Contribute](Contribute)
-- [⤵️ How to Download](Downloads)
+- [How to Contribute](Contribute)
 
 # 📁 Documentation
 - [📝 Release Notes](ReleaseNotes)
@@ -1753,4 +1752,4 @@
 - [💡 Example Project](https://github.com/Gain-Automation-Technology/ExampleProject)
 
 ---
-*Generated: 09-03-2026 15:55 UTC+02:00*
+*Generated: 20-03-2026 12:52 UTC+02:00*
