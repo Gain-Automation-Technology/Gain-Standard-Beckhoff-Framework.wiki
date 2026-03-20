@@ -13,350 +13,476 @@
 
 <div style="max-width: 900px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;">
 
-## Table Of Contents
+# How to build an equipment module
 
-- [Introduction](#introduction)
-- [How to ](#how-to)
-  - [Start](#start)
-  - [EM_xxx declaration table](#emxxx-declaration-table)
-  - [DUTs](#duts)
-    - [ITF_EM_xxx](#itfemxxx)
-    - [ST_EM_xxx_Config](#stemxxxconfig)
-    - [Allow manual control](#allow-manual-control)
-  - [Enable of the EM](#enable-of-the-em)
-  - [Disable all alarms at once](#disable-all-alarms-at-once)
-  - [Simulation](#simulation)
-  - [Usage of (basic) methods of EM_xxx](#usage-of-basic-methods-of-emxxx)
-    - [&#95;m_Alarms](#95malarms)
-    - [&#95;m_Init](#95minit)
-    - [&#95;m_Inputs](#95minputs)
-      - [Module inputs](#module-inputs)
-      - [Hardware inputs](#hardware-inputs)
-    - [&#95;m_Outputs](#95moutputs)
-      - [Module outputs](#module-outputs)
-      - [Hardware outputs](#hardware-outputs)
-    - [&#95;m_Modules](#95mmodules)
-    - [&#95;m_Statistics](#95mstatistics)
-    - [&#95;m_Logic](#95mlogic)
-  - [Usage of (PackML) methods of EM_xxx](#usage-of-packml-methods-of-emxxx)
+This guide uses the **Example Project** in this repository instead of a generic template. The two reference equipment modules are:
 
-# Introduction
-This wiki describes how to build an Equipment Module(EM) based on the EM_Template. The Gain HMI is being used for this 'how to'.
-# How to 
-## Start
-Duplicate the EM_Template folder (including files) and rename 'Template' of the folder and files to an useful and unique name. In this wiki; the EM is called 'xxx'.
-Declare this new EM in a GVL with the Area name. For example: `GVL_Area100 ` has the declaration of `g_emXxx : EM_XXX`. The EM (same as units and managers) should be declared globally to prevent 'online change' issues. 
+- `EM_InfeedConveyor`
+- `EM_Lift`
 
-## EM_xxx declaration table
-Declare all:
-- Configuration struct as `s_stConfig : ST_EM_xxx_Config;`
-- Control Modules (CMs) (these are of a type which starts with 'CM_'),
-- Sub Equipment Modules (sub-EMs) (these are of a type which starts with 'EM_'),
-- Digital inputs (these are of the type 'FB_DigitalInput'),
-- Analog inputs (these are of the type 'FB_AnalogInput'),
-- Digital outputs (these are of the type 'FB_DigitalOutput'),
-- Analog outputs (these are of the type 'FB_AnalogOutput'),
-- Alarms (these are of the type 'FB_AlarmHandler')
+Both are located under:
 
-These should be available from the design document.
-Example declaration:
+`Example Project/PLC1/POUs/3_Equipment_Modules`
+
+If you want to add a new equipment module to this project, use one of those modules as your starting point and follow the same wiring pattern through the GVL, unit layer, and `MAIN`.
+
+## Table of contents
+
+- [Project structure](#project-structure)
+- [1. Pick a reference module](#1-pick-a-reference-module)
+- [2. Create the module folder and POU](#2-create-the-module-folder-and-pou)
+- [3. Define module inputs outputs and local members](#3-define-module-inputs-outputs-and-local-members)
+- [4. Add DUTs for HMI and communication](#4-add-duts-for-hmi-and-communication)
+- [5. Declare the module globally](#5-declare-the-module-globally)
+- [6. Wire the module in the unit layer](#6-wire-the-module-in-the-unit-layer)
+- [7. Implement the basic methods](#7-implement-the-basic-methods)
+- [8. Implement PackML state methods](#8-implement-packml-state-methods)
+- [9. Add sequencers where state logic grows](#9-add-sequencers-where-state-logic-grows)
+- [10. Run it in simulation](#10-run-it-in-simulation)
+- [11. Checklist](#11-checklist)
+
+## Project structure
+
+The Example Project is built in layers:
+
+- `MAIN` calls the top-level managers and the machine unit.
+- `GVL_Modules` contains the global instances.
+- `UN_Machine` owns the equipment modules and connects them together.
+- `EM_InfeedConveyor` and `EM_Lift` contain the actual equipment logic.
+
+Use these files as references:
+
+- `Example Project/PLC1/GVLs/GVL_Modules.TcGVL`
+- `Example Project/PLC1/POUs/2_Units/UN_Machine/UN_Machine.TcPOU`
+- `Example Project/PLC1/POUs/3_Equipment_Modules/EM_InfeedConveyor/EM_InfeedConveyor.TcPOU`
+- `Example Project/PLC1/POUs/3_Equipment_Modules/EM_Lift/EM_Lift.TcPOU`
+- `Example Project/PLC1/POUs/MAIN.TcPOU`
+
+## 1. Pick a reference module
+
+Do not start from the old `EM_Template` description. In this repository there is no template module checked in. Start from the module that is closest to your use case:
+
+- Use `EM_InfeedConveyor` when your module is mostly discrete IO, interlocks, alarms, and handshake logic.
+- Use `EM_Lift` when your module is motion-heavy and needs startup, homing, and servo stop sequences.
+
+Duplicate the closest module folder, then rename:
+
+- the folder
+- the `.TcPOU` file
+- any `_DUTs` files that are module-specific
+- the function block name
+- the HMI struct name
+- any sequencer enum names that include the old module name
+
+## 2. Create the module folder and POU
+
+Place the new module under:
+
+`Example Project/PLC1/POUs/3_Equipment_Modules/<YourModule>`
+
+Your function block should extend `FB_EM_PackML_Base`, like the existing examples:
+
 ```pascal
-// Config Struct
-	s_stConfig		: ST_EM_LogicExample1_Config;
-	
-// Control modules
-	s_cmVirtualMaster	: CM_Servo_Virtual;
-	s_cmAxis1		: CM_Servo_Virtual;
-	s_cmAxis1Cam		: CM_Servo_CammingAddon(s_cmAxis1);
-	s_cmAxis1Fly		: CM_Servo_FlyingSawAddon(s_cmAxis1);
-	s_cmValve1		: CM_Valve;
-	s_cmMotorDol1		: CM_MotorDol;
-	
-// Inputs
-	s_fbDiSensorPos1	: FB_DigitalInput;
-	
-// Outputs
-	s_fbDoMachineX_Start	: FB_DigitalOutput;
-	
-// Alarms
-	s_AlmFailure1		: FB_AlarmHandler;
-	s_AlmFailure2		: FB_AlarmHandler;
+FUNCTION_BLOCK EM_MyModule EXTENDS FB_EM_PackML_Base
+VAR_INPUT
+END_VAR
+VAR_OUTPUT
+END_VAR
+VAR
+    s_stHmi : ST_EM_MyModule_Hmi;
+END_VAR
 ```
 
-## DUTs
-### ITF_EM_xxx
-Add properties to the EM-interface needed at the HMI_EM_xxx_Gain block, so it can be showed at the HMI. This usually includes the interfaces of all CMs.
+At the implementation level, keep the main body minimal and call the base:
+
+```pascal
+SUPER^();
+```
+
+The module-specific behavior belongs in the methods under:
+
+- `Basic`
+- `PackML States`
+- `Sequencers`
+
+## 3. Define module inputs outputs and local members
+
+Use the declarations in `EM_InfeedConveyor` and `EM_Lift` as the pattern.
+
+Typical members are:
+
+- module handshake inputs and outputs
+- HMI structures
+- control modules such as `CM_MotorDol`, `CM_Door`, or `CM_ServoAX8000`
+- digital or analog IO function blocks
+- alarm handlers
+
+Example based on `EM_InfeedConveyor`:
+
+```pascal
+VAR_INPUT
+    i_stFromLift : ST_CommLiftToInfeed;
+END_VAR
+VAR_OUTPUT
+    q_stToLift : ST_CommInfeedToLift;
+END_VAR
+VAR
+    s_stHmi : ST_EM_InfeedConveyor_Hmi;
+
+    s_cmBelt : CM_MotorDol;
+    s_cmHmiBelt : HMI_CM_MotorDol;
+    s_cmDoor : CM_Door;
+
+    s_diStartConveyor : FB_DigitalInput;
+    s_diEndConveyor : FB_DigitalInput;
+
+    s_fbAlmDoorOpenWithoutPermission : FB_AlarmHandler;
+    s_fbAlmUnexpectProductEndConveyor : FB_AlarmHandler;
+END_VAR
+```
+
+Only declare what the module owns. Shared coordination between equipment modules should stay in explicit communication structs instead of hidden global variables.
+
+## 4. Add DUTs for HMI and communication
+
+The Example Project uses lightweight DUTs to keep the module interface explicit.
+
+### HMI struct
+
+Each module has its own HMI struct in `_DUTs`.
+
+`EM_InfeedConveyor`:
+
+```pascal
+TYPE ST_EM_InfeedConveyor_Hmi :
+STRUCT
+    fbBelt : HMI_CM_MotorDol;
+END_STRUCT
+END_TYPE
+```
+
+`EM_Lift`:
+
+```pascal
+TYPE ST_EM_Lift_Hmi :
+STRUCT
+    fbMotorLift : HMI_CM_Servo;
+END_STRUCT
+END_TYPE
+```
+
+If your module needs manual controls or status on the visualization, add them here.
+
+### Communication structs
+
+The infeed and lift communicate through two DUTs:
+
+- `ST_CommInfeedToLift`
+- `ST_CommLiftToInfeed`
+
 Example:
-![image.png](.attachments/Images/image-8d40dc56-4d65-49fa-84e5-99de70e28d07.png)
 
-### ST_EM_xxx_Config
-Add configuration variables and structs which:
-- must be editable during runtime by operator,
-- structs from lower level functions (like CM's, IO functions and alarms) which may have the incorrect default values.
-
-### Allow manual control
-Write 's_bAlwManualControl', so manual control from HMI is allowed. Preferred location is at the method _m_Logic.
-For example:
 ```pascal
-// Allow manual control from HMI when the actual mode is 'Manual' and actual state is 'Execute'
-s_bAlwManualControl := s_fbPackML.p_eActMode = E_PackML_Mode.Manual AND s_fbPackML.p_eActState = E_PackML_State.Execute;
+TYPE ST_CommInfeedToLift :
+STRUCT
+    bReqExportProduct : BOOL;
+    bBusyWithLift : BOOL;
+END_STRUCT
+END_TYPE
 ```
 
-## Enable of the EM
-An EM can be enabled/disabled by _s_bStaEnable_, which is set by _i_bReqEnable_. This input does nothing by default, but can be used to:
-- Disable the alarm collector, so alarms are not changing PackML state and alarms can not be activated.
-- Disable the PackML, so the PackML methods like __m_Execute_ and __m_Starting_ are never called even when those states are active.
-
-For example at __m_Logic_:
 ```pascal
-// Allow alarming when module is enabled
-s_bReqAlarmCollector_Enable := s_bStaEnable;
-
-// Allow PackML when module is enabled. 
-s_fbPackML.p_bCfgEnabled := s_bStaEnable;
+TYPE ST_CommLiftToInfeed :
+STRUCT
+    bAtInfeedPos : BOOL;
+    bReadyForReceiving : BOOL;
+    bProductReceived : BOOL;
+END_STRUCT
+END_TYPE
 ```
 
-## Disable all alarms at once
-Write 's_bReqAlarmCollector_Enable', so the alarm collector can disable all alarm handlers when this variable is inactive. Preferred location is at the method _m_Logic. Default value of 's_bReqAlarmCollector_Enable' is TRUE;
-For example:
+If your new equipment module interacts with another module, define a dedicated communication struct pair like this instead of passing many loose booleans around.
+
+## 5. Declare the module globally
+
+In this project, equipment modules are declared in:
+
+`Example Project/PLC1/GVLs/GVL_Modules.TcGVL`
+
+Current pattern:
+
 ```pascal
-// Disable all alarm handlers when the EM is disabled.
-s_bReqAlarmCollector_Enable:= s_bStaEnable;
+VAR_GLOBAL
+    g_unMachine         : UN_Machine;
+
+    g_emInfeedConveyor  : EM_InfeedConveyor;
+    g_emLift            : EM_Lift;
+END_VAR
 ```
 
-## Simulation
-To implement simulation use the following variables:
-- `s_bStaSimulationOn : BOOL; // Simulation is active`; When the EMs input i_bReqSimulationOn is active, then this variable is active.
-- `s_bOsrSimulationOff : BOOL; // One cycle active after simulation has turned off`; When the EMs input i_bReqSimulationOn is turns inactive, then this variable is one cycle active. This can be used to turn off simulation.
+Add your module here as a global instance. This matches the existing project structure and keeps the unit responsible for calling and connecting modules.
 
-To set a CM in simulation use `s_bStaSimulationOn`, so when the EMs input
-To set a 
+## 6. Wire the module in the unit layer
 
-## Usage of (basic) methods of EM_xxx
-Place the following methods in the folder 'Basic' of the EM, if applicable.
+The real integration point is not `MAIN`. It is `UN_Machine._m_Modules`.
 
-### &#95;m_Alarms
-The declared alarms should be called in the method _m_Alarms.
-For example:
+That method:
+
+- calls `SUPER^._m_Modules();`
+- calls each equipment module instance from `GVL_Modules`
+- passes enable, reset, simulation, PackML parent, and alarm collector parent
+- wires the handshake structs between modules
+
+Reference pattern from the Example Project:
+
 ```pascal
-// Failure 1 - Alarm is set by variables at i_bCmdSet.
-s_stConfig.stAlmFailure1.eAction := E_Alarm_Actions.Abort;
-s_stConfig.stAlmFailure1.tmDelay := T#1S;
-s_AlmFailure1(
-	i_bCmdSet	:= q_bStaEnabled 
-				AND s_fbDiSensorPos1.q_bStaInput 
-				AND s_bStaStateOfSomething,
-	i_rstConfig	:= s_stConfig.stAlmFailure1,
-	i_itfAlarmCollector := s_fbAlarmCollector);
-```
-or for example:
-```pascal
-// Failure 1 - Alarm is set at a sequencer by m_CmdSet.
-s_AlmFailure1(
-	i_rstConfig	:= s_stConfig.stAlmFailure1,
-	i_itfAlarmCollector := s_fbAlarmCollector);
-``` 
-**NOTE:** This method must call the base _m_Alarms, otherwise the alarmcollecting is not working. So add at the first line: `SUPER^._m_Alarms();`
-**NOTE:** All alarms should be disabled when the module is disabled: `i_rstConfig.stAlmThermal.bEnable := i_bReqEnable;`
+GVL_Modules.g_emInfeedConveyor(
+    i_bReqEnable               := TRUE,
+    i_bReqReset                := s_fbAlarmCollector.q_bReqReset,
+    i_bStaSafetyOk             := TRUE,
+    i_bReqSimulation           := p_bStaSimulation,
+    i_itfPackML_Parent         := s_fbPackML,
+    i_itfAlarmCollector_Parent := s_fbAlarmCollector,
+    i_stFromLift               := GVL_Modules.g_emLift.q_stFromLift);
 
-### &#95;m_Init
-If the module has some variables which must be initialized when the PLC get in to run mode, then add _m_Init to the EM_xxx and place the initializations here.
-For example:
-```pascal
-// Alarms
-	//Failure 1
-	s_stConfig.stAlmFailure1.bAutoReset := TRUE;
-
-// Control modules
-	// Motor DOL 1
-	s_stConfig.stCmMotorDol1.stAlarmCollector.eSubstituteActionForPackML_Abort := E_Alarm_Actions.Stop;
-
-	// Sensor at position 1
-	s_stConfig.stDiSensorPos1.bCfgInvert	:= TRUE; // This setting is not accessible from HMI
-	s_stConfig.stDiSensorPos1.tmOnDelay	:= T#50MS; // This setting is not accessible from HMI
-```
-**NOTE:** This method must call the base _m_Init. So add at the first line: `SUPER^._m_Init();`
-
-### &#95;m_Inputs
-If the module has hardware digital or analog inputs or the module has module inputs which needs specific actions, then add the method _m_Inputs to the EM_xxx.
-
-#### Module inputs
-A specific action of a module inputs is copying it to a local variable. For example:
-```pascal
-// Status Next door is locked
-s_bStaNextDoor_Locked := i_stComm_FromEmNextDoor.Status.bStaLocked;
+GVL_Modules.g_emLift(
+    i_bReqEnable               := TRUE,
+    i_bReqReset                := s_fbAlarmCollector.q_bReqReset,
+    i_bStaSafetyOk             := TRUE,
+    i_bReqSimulation           := p_bStaSimulation,
+    i_itfPackML_Parent         := s_fbPackML,
+    i_itfAlarmCollector_Parent := s_fbAlarmCollector,
+    i_stToLift                 := GVL_Modules.g_emInfeedConveyor.q_stToLift);
 ```
 
-#### Hardware inputs
-All calls of digital and analog inputs are executed at this method, including simulation.
-For example:
+When you add a new equipment module, update `UN_Machine._m_Modules` first. That is where the project composes the machine from individual modules.
+
+## 7. Implement the basic methods
+
+The Example Project uses the standard base-method split. Keep that pattern.
+
+### `_m_Init`
+
+Use this for one-time configuration of alarms and defaults. Always call:
+
 ```pascal
-// Simulation
-IF s_bStaSimulationOn THEN
-	s_fbDiSensorPos1.m_SimulationOn(i_bValue := TRUE);
-ELSIF s_bOsrSimulationOff THEN
-	s_fbDiSensorPos1.m_SimulationOff();
+SUPER^._m_Init();
+```
+
+`EM_InfeedConveyor` uses `_m_Init` to configure alarm severity, delay, auto reset, and event entries.
+
+### `_m_Inputs`
+
+Use this for:
+
+- physical IO calls
+- mapping communication inputs to local state
+- simulation-related input handling if needed
+
+Always call:
+
+```pascal
+SUPER^._m_Inputs();
+```
+
+In the example, the infeed module executes:
+
+```pascal
+s_diStartConveyor();
+s_diEndConveyor();
+```
+
+### `_m_Modules`
+
+Use this to call all owned control modules and child modules. Always call:
+
+```pascal
+SUPER^._m_Modules();
+```
+
+In the example:
+
+- `EM_InfeedConveyor` calls `s_cmBelt` and `s_cmDoor`
+- `EM_Lift` calls `s_cmMotorLift`
+
+Pass through the common flags consistently:
+
+- enable
+- reset
+- simulation
+- alarm collector parent
+- HMI/manual control enable when relevant
+
+### `_m_Alarms`
+
+Use this to evaluate alarm conditions and connect all alarm handlers to the module alarm collector. Always call:
+
+```pascal
+SUPER^._m_Alarms();
+```
+
+`EM_InfeedConveyor` is the best reference here because it contains real alarm logic:
+
+- door open while the lift is not in position
+- unexpected product at end conveyor
+
+### `_m_Hmi`
+
+Use this to expose module controls to the HMI structure.
+
+Example:
+
+```pascal
+s_stHmi.fbBelt(
+    i_bReqEnableHmiControls:= s_fbPackML.p_eActMode = E_PackML_Mode.Manual,
+    i_itfCM_MotorDol:= s_cmBelt);
+```
+
+and:
+
+```pascal
+s_stHmi.fbMotorLift(
+    i_bReqEnableHmiControls:= s_fbPackML.p_eActMode = E_PackML_Mode.Manual,
+    i_itfCM_Servo:= s_cmMotorLift,
+    i_eCfgMoveAbs:= E_HMI_CM_SERVO_MoveAbsMode_Direction.MoveToModuloPosShortestWay);
+```
+
+Use Manual mode as the normal gate for operator commands.
+
+### `_m_Logic`
+
+Add this method when you need calculations or coordination that should run every cycle independent of PackML state details. Keep base logic intact:
+
+```pascal
+SUPER^._m_Logic();
+```
+
+In this project, most module-specific flow is pushed into sequencers, so `_m_Logic` can stay small.
+
+## 8. Implement PackML state methods
+
+The example modules show the intended state pattern clearly.
+
+### `_m_Starting`
+
+Use this to run startup logic for the current mode.
+
+Both example modules only run their production-start sequencer in `Production` mode:
+
+```pascal
+IF i_eActMode = E_PackML_Mode.Production THEN
+    _m_Starting := _m_ProductionStarting(i_bCmdRestart := i_bCmdRestart).p_bStaReady;
+ELSE
+    _m_Starting := TRUE;
 END_IF
-
-// Sensor at position 1
-s_stConfig.stDiSensorPos1.bCfgInvert	:= TRUE; // This setting is not accessible from HMI
-s_stConfig.stDiSensorPos1.tmOnDelay	:= T#50MS; // This setting is not accessible from HMI
-s_fbDiSensorPos1(i_rstConfig := s_stConfig.stDiSensorPos1);
-```
-**NOTE:** This method must call the base _m_Inputs. So add at the first line: `SUPER^._m_Inputs();`
-
-### &#95;m_Outputs
-If the module has hardware digital or analog outputs or the module has module outputs which needs specific actions, then add the method _m_Outputs to the EM_xxx.
-
-#### Module outputs
-A specific action of a module outputs is copying it from a local variable. For example:
-```pascal
-// Status Door is locked
-q_stComm_ToEmPreviousDoor.Status.bStaLocked := s_bStaDoor_Locked;
 ```
 
-#### Hardware outputs
-All calls of digital and analog outputs are executed at this method.
-For example:
+### `_m_Execute`
+
+Use this for the main process logic in the active mode.
+
+Again, both examples only run a dedicated production sequencer in `Production` mode.
+
+### `_m_Stopping` and `_m_Aborting`
+
+Use these to drive the module to a safe passive state.
+
+- `EM_InfeedConveyor` stops the door module.
+- `EM_Lift` reuses a dedicated stop-servo sequence.
+
+If your module contains motion, follow the `EM_Lift` approach and create an explicit stop sequence instead of scattering stop logic in multiple states.
+
+## 9. Add sequencers where state logic grows
+
+The Example Project places real process logic in methods under `Sequencers`.
+
+Use a sequencer when a state has more than one or two transitions. That is the pattern used by:
+
+- `EM_InfeedConveyor._m_ProductionStarting`
+- `EM_InfeedConveyor._m_ProductionExecute`
+- `EM_Lift._m_ProductionStarting`
+- `EM_Lift._m_ProductionExecute`
+- `EM_Lift._m_SeqStopServos`
+
+All of them use `FB_SeqControl` with:
+
+- a step enum
+- `i_bCmdRestart` as the start trigger
+- `m_ReqStep(...)` for transitions
+- `m_getResult(...)` as the return value to PackML
+
+This is the core pattern:
+
 ```pascal
-// Simulation
-IF s_bStaSimulationOn THEN
-	s_fbDoMachineX_Start.m_SimulationOn();
-ELSIF s_bOsrSimulationOff THEN
-	s_fbDoMachineX_Start.m_SimulationOff();
-END_IF
-
-// Machine X: Start signal
-s_stConfig.stDoMachineX_Start.bCfgInvert := FALSE;
-s_fbDoMachineX_Start(
-	//i_bReqOutput	:= , // Set at sequencers 
-	i_rstConfig	:= s_stConfig.stDoMachineX_Start);
-```
-**NOTE:** This method must call the base _m_Outputs. So add at the first line: `SUPER^._m_Outputs();`
-
-### &#95;m_Modules
-If the module has sub-EMs or CMs, then add the method _m_Modules to the EM_xxx.
-All calls of sub-EMs and CMs are executed at this method.
-For example:
-```pascal
-// Valve 1
-s_stConfig.stCmValve1.stAlarmCollector.eSubstituteActionForPackML_Abort := E_Alarm_Actions.NoAction;
-s_stConfig.stCmValve1.stHardware.nCfgFeedbackOff := 0;
-s_stConfig.stCmValve1.stAlmBothOn.tmDelay	:= T#100MS;
-s_cmValve1(
-	i_bReqEnable		:= s_bStaEnable, 
-	i_bReqReset		:= i_bReqReset,
-	i_bAlwManualCtrl	:= s_bAlwManualControl,
-	i_bReqSimulationOn	:= s_bStaSimulationOn,
-	i_rstConfig		:= s_stConfig.stCmValve1);
-
-// Motor DOL 1
-s_cmMotorDol1(
-	i_bReqEnable		:= s_bStaEnable, 
-	i_bReqReset		:= i_bReqReset, 
-	i_bAlwManualCtrl	:= s_bAlwManualControl,  
-	i_bReqSimulationOn	:= s_bStaSimulationOn,
-	i_rstConfig		:= s_stConfig.stCmMotorDol1);
-	
-// Motor DOL with analog position feedback 1
-s_cmMotorDolAF1(
-	i_bReqEnable		:= s_bStaEnable, 
-	i_bReqReset		:= i_bReqReset, 
-	i_bAlwManualCtrl	:= s_bAlwManualControl, 
-	i_bReqSimulationOn	:= s_bStaSimulationOn,
-	i_rstConfig		:= s_stConfig.stCmMotorDolAF1.stCmMotorDol,
-	i_rstConfig_AF		:= s_stConfig.stCmMotorDolAF1);	
-```
-**NOTE:** This method must call the base _m_Modules. So add at the first line: `SUPER^._m_Modules();`
-
-### &#95;m_Statistics
-If the module has statistics like counters, then add the method _m_Statistics to the EM_xxx.
-All statistics are calculated / counted are executed at this method.
-For example:
-```pascal
-// Running times
-// Motor Dol 1
-s_fbRunningTime_MotorDol1(
-	i_bCmdReset	:= s_bCmdResetStatistics,
-	i_bStaRunning	:= NOT s_cmMotorDol1.q_bStaStandstill);
-```
-**NOTE:** This method must call the base _m_Statistics . So add at the first line: `SUPER^._m_Statistics ();`
-
-### &#95;m_Logic
-If the module has calculations or logic which needs to be executed independent of state and/or mode (and is not part of any above methods), then add the method _m_Logic to the EM_xxx.
-All calculations or logic which needs to be executed independent of state and mode are executed at this method.
-For example:
-```pascal
-// Allow manual control from HMI when the actual mode is 'Manual' and actual state is 'Execute'
-s_bAlwManualControl	:= s_fbPackML.p_eActMode = E_PackML_Mode.Manual 
-			AND s_fbPackML.p_eActState = E_PackML_State.Execute;
-
-// Status updated in every mode and every state
-s_bStaStateOfSomething := s_cmValve1.q_bStaOff AND s_cmAxis1.q_bStaInPos;
-s_osrStateOfSomething(CLK := s_bStaStateOfSomething);
-```
-**NOTE:** This method must call the base _m_Logic, otherwise the PackML states are not working. So add at the first line: `SUPER^._m_Logic ();`
-
-## Usage of (PackML) methods of EM_xxx
-Place (a selection of) the following methods in the folder 'OMAC PackML' of the EM (only when statements needs to be added):
-_m_Aborted
-_m_Aborting
-_m_Clearing
-_m_Completed
-_m_Completing
-_m_Execute
-_m_Held
-_m_Holding
-_m_Idle
-_m_Resetting
-_m_Starting
-_m_Stopped 
-_m_Stopping
-_m_Suspended
-_m_Suspending 
-_m_Unholding
-_m_Unsuspending
-These methods should contain only statements which needs to be executed in a specific state (and mode). 
-Some best practices:
-- These methods should NOT call their base method.
-- Often a sequencer is best practice. More info on how to build a sequence? Check [this](/5_Auxiliary-Sequence-GBL). 
-Example call of the sequencer in PackML methods:
-```pascal
-// Sequence controler
 s_fbSeqControl(
-	i_bReqStart	:= s_fbPackML.p_bStateEntry, 
-	i_rnActSeqStep	:= s_eSeqAutoExecute,
-	i_sActSeqStep	:= TO_STRING(s_eSeqAutoExecute));
+    i_bReqStart:= i_bCmdRestart,
+    i_rnActSeqStep:= s_eSeq,
+    i_sActSeqStep:= TO_STRING(s_eSeq));
 
-// Place sequencer here
-CASE s_eSeqAutoExecute OF
-...
+CASE s_eSeq OF
+    E_EM_MyModule_Seq_ProductionExecute.Idle:
+        ;
+    E_EM_MyModule_Seq_ProductionExecute.Start:
+        ;
+    E_EM_MyModule_Seq_ProductionExecute.Ready:
+        ;
+    E_EM_MyModule_Seq_ProductionExecute.Error:
+        ;
 END_CASE
 
-// Convert Sequence state to PackML commands
-F_SeqControl_PackMLCommands(
-	i_rnActSeqStep	:= s_eSeqAutoExecute,
-	q_bStaFinished	=> s_fbPackML.p_bStateComplete,
-	q_bStaIdle	=> ,
-	q_bStaError	=> );
+_m_MySequence := s_fbSeqControl.m_getResult(TO_STRING(s_eSeq));
 ```
-- If there are sequences for multiple modes in a single state needed, then create for each mode (per state) a method, for example _m_Execute_Production and _m_Execute_Maintenance. These methods are called from the method _m_Execute like this:
+
+For handshake-driven modules, `EM_InfeedConveyor` is the better example. For motion startup and controlled stop, use `EM_Lift`.
+
+## 10. Run it in simulation
+
+The Example Project is already configured to run in simulation from `MAIN`:
+
 ```pascal
-// Execute only when in a specific mode
-CASE s_fbPackML.p_eActMode OF
-	E_PackML_Mode.Production:
-		// Execute only when in PRODUCTION mode
-		s_fbPackML.p_bStateComplete := _m_Execute_Production();
-	E_PackML_Mode.Maintenance:
-		// Execute only when in MAINTENANCE mode
-		s_fbPackML.p_bStateComplete := _m_Execute_Maintenance();
-ELSE
-	s_fbPackML.p_bStateComplete:= TRUE;
-END_IF
+GVL_Modules.g_unMachine(
+    i_bReqEnable := TRUE,
+    i_bReqReset := GVL_Modules.g_fbMachCtrlsManager.p_bReset,
+    i_bReqSimulationOn := TRUE,
+    i_itfPackML_StatusManager := GVL_Modules.g_fbPackMLstatusManager,
+    i_itfAlarmManager := );
 ```
-- Make sure that _s_fbPackML.p_bStateComplete_ is written at every mode.
 
+That means you can usually validate a new module without hardware if:
 
+- the unit calls the module
+- the module handles simulation correctly for its IO and control modules
+- startup and execute sequences do not depend on missing physical feedback
+
+If your new module needs simulated sensors or axis feedback, implement that behavior inside the module methods using the same project pattern.
+
+## 11. Checklist
+
+Before considering the module complete, verify all of the following:
+
+- A new folder exists under `3_Equipment_Modules`.
+- The FB extends `FB_EM_PackML_Base`.
+- The FB body only calls `SUPER^();`.
+- All required DUTs exist under `_DUTs`.
+- The module is declared in `GVL_Modules`.
+- The module is called from `UN_Machine._m_Modules`.
+- Parent PackML and parent alarm collector are connected.
+- Handshake structs are wired explicitly if the module talks to other modules.
+- `_m_Init`, `_m_Inputs`, `_m_Modules`, and `_m_Alarms` call their base methods.
+- PackML state methods return a valid completion result.
+- Complex state logic is in sequencers, not buried in one long method.
+- The module can start in simulation mode from `MAIN`.
+
+## Practical recommendation
+
+If you are building a new module in this repository, the fastest path is usually:
+
+1. Copy `EM_InfeedConveyor` if the module is mostly sensors, doors, motors, and handshakes.
+2. Copy `EM_Lift` if the module is mostly servo motion and startup/stop sequences.
+3. Rename the DUTs, enums, and FB.
+4. Add the instance to `GVL_Modules`.
+5. Wire it in `UN_Machine._m_Modules`.
+6. Adjust alarms, HMI, and sequencers to the real machine behavior.
 
 </div>
 
