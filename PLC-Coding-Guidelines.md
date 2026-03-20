@@ -32,7 +32,7 @@ This page defines the PLC coding guidelines for Gain Automation Technology.It is
 
 All objects and variables must include a prefix that defines type and scope.
 No object or variable may be declared without a prefix.
-Refer to the PLC naming convention page ([Naming conventions](https://github.com/Gain-Automation-Technology/GSBF_Automation/wiki/Naming-conventions)).
+Refer to the PLC naming convention page ([Naming conventions](https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework/wiki/Naming-Conventions)).
 
 # Commenting Rules
 
