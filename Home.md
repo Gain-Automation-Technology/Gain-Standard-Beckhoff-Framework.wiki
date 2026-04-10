@@ -49,7 +49,7 @@ For a practical example of how GSBF is used in real projects, see the [ExamplePr
 ### 📥 Get Started
 
 Ready to use GSBF in your project? 
-Download the compiled libraries and documentation from the [main repository](https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework).
+Check out our [How to Download](Downloads) guide to get started!
 
 ---
 
