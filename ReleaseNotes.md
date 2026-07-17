@@ -68,15 +68,17 @@ Below are the latest releases for each GSBF library.
 **Full Changelog**: https://github.com/Gain-Automation-Technology/GSBF_FlyingSaw/compare/v1.0.0.0...v1.1.0.0
 
 ---
-## GSBF_Camming — GSBF_Camming v1.1.0.0
-- **Tag:** v1.1.0.0
-- **Published:** 06-03-2026
-- **Release URL:** [View on GitHub](https://github.com/Gain-Automation-Technology/GSBF_Camming/releases/tag/v1.1.0.0)
+## GSBF_Camming — GSBF_Camming v1.3.0.0
+- **Tag:** v1.3.0.0
+- **Published:** 17-07-2026
+- **Release URL:** [View on GitHub](https://github.com/Gain-Automation-Technology/GSBF_Camming/releases/tag/v1.3.0.0)
+
+<!-- Release notes generated using configuration in .github/release.yml at 20f0645eca9a197856988e752a5020032df66852 -->
 
 ## What's Changed
-* Update main  by @Gain-Automation-Technology in https://github.com/Gain-Automation-Technology/GSBF_Camming/pull/8
-
-
-**Full Changelog**: https://github.com/Gain-Automation-Technology/GSBF_Camming/compare/v1.0.0.0...v1.1.0.0
+### Other Changes
+* Add license information by @MarcoConradsGain in https://github.com/Gain-Automation-Technology/GSBF_Camming/pull/7
+* Added external resource file for events and translations by @dlkuiper in https://github.com/Gain-Automation-Technology/GSBF_Camming/pull/11
+* Merge development into main by @MarcoConradsGain in https://github.com/Gain-Automation-Technology/GSBF_Camming/pull/12
 
 ---
