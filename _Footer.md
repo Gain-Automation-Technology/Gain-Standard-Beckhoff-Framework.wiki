@@ -1,6 +1,6 @@
 ---
 Libraries in this wiki:
-- GSBF_Camming v1.1.0.0
+- GSBF_Camming v1.3.0.0
 - GSBF_Common v1.3.0.0
 - GSBF_FlyingSaw v1.1.0.0
 - GSBF_HMI v1.3.0.0
