@@ -14,8 +14,10 @@ Source: [GSBF_HMI/POUs/5_Auxiliary/HMI/Hmi_Led/DUTs/ST_HmiLed.TcDUT](https://git
 ```mermaid
 classDiagram
     class ST_HmiLed {
+        BOOL bEnable
+        BOOL bInvisible
+        BOOL bActive
         BYTE nColor
-        ST_HmiLedtoHmi stStatus
     }
 
     %% Styling
@@ -27,6 +29,8 @@ classDiagram
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
-| `nColor` |`BYTE`| `` |  |
-| `stStatus` |[ST_HmiLedtoHmi](ST_HmiLedtoHmi-%28DUT%29-GSBF_HMI)| `` |  |
+| `bEnable` |`BOOL`| `` | Status indicators |
+| `bInvisible` |`BOOL`| `` |  |
+| `bActive` |`BOOL`| `` |  |
+| `nColor` |`BYTE`| `` | Active color (dynamic) |
 

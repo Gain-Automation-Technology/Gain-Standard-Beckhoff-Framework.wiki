@@ -1588,6 +1588,14 @@
 
 - [📄 HMI_CM_Valve](HMI_CM_Valve-(POU)-GSBF_HMI)
 
+<details>
+<summary>        📁 <a href="4_Control_Modules-HMI_CM_Valve-DUT-GSBF_HMI">DUT</a></summary>
+
+- [🔷 ST_HMI_CM_Valve_Values](ST_HMI_CM_Valve_Values-(DUT)-GSBF_HMI)
+
+
+</details>
+
 
 </details>
 
@@ -1631,7 +1639,6 @@
 <summary>          📁 <a href="5_Auxiliary-HMI-Hmi_Led-GSBF_HMI">DUTs</a></summary>
 
 - [🔷 ST_HmiLed](ST_HmiLed-(DUT)-GSBF_HMI)
-- [🔷 ST_HmiLedtoHmi](ST_HmiLedtoHmi-(DUT)-GSBF_HMI)
 
 
 </details>
@@ -1753,4 +1760,4 @@
 - [💡 Example Project](https://github.com/Gain-Automation-Technology/ExampleProject)
 
 ---
-*Generated: 17-07-2026 12:41 UTC+02:00*
+*Generated: 17-07-2026 14:03 UTC+02:00*

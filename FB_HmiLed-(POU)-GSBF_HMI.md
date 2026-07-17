@@ -28,6 +28,7 @@ classDiagram
     class FB_HmiLed {
         +i_bEnable : BOOL
         +i_bInvisible : BOOL
+        +i_bActive : BOOL
         +i_eLedColor : E_Hmi_Color
         +m_Main()
     }
@@ -43,6 +44,7 @@ classDiagram
 | ---- | ---- | -------------- | ----------- |
 | `i_bEnable` | `BOOL` |  | enable the state of the LED	(grayed-out) |
 | `i_bInvisible` | `BOOL` |  | make the led invisible on the HMI |
+| `i_bActive` | `BOOL` |  | indicator whether the LED is considered active (true) or non-active (false) |
 | `i_eLedColor` | `E_Hmi_Color` |  | Color to be displayed on the HMI |
 
 

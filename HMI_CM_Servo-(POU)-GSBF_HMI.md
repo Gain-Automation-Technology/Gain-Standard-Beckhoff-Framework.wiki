@@ -64,6 +64,8 @@ classDiagram
 | ---- | ---- | ----------- |
 | `s_bBrakeOverrideState` | `BOOL` |  |
 | `s_bStaError` | `BOOL` |  |
+| `s_fbBtnEnable` | `FB_HmiButton` | (++) bit 0 move large offset forward |
+| `s_fbBtnDisable` | `FB_HmiButton` | ( +) bit 1 move small offset forward |
 | `s_fbBtnForwardFast` | `FB_HmiButton` | (++) bit 0 move large offset forward |
 | `s_fbBtnForwardSlow` | `FB_HmiButton` | ( +) bit 1 move small offset forward |
 | `s_fbBtnReverseFast` | `FB_HmiButton` | (--) bit 2 move large offset reverse |

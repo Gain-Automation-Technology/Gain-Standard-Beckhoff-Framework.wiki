@@ -92,10 +92,10 @@ Main method of the FB
 <details>
 <summary><strong>m_Reset</strong></summary>
 
-Auto-generated description for Reset.
+Allow the PLC to reset the push button (set state to false).
 </details>
 <details>
 <summary><strong>m_Set</strong></summary>
 
-Method to set the state of the button to TRUE, out from the software.
+Allow the PLC to set the push button (set state to true).
 </details>

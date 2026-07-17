@@ -56,6 +56,7 @@ classDiagram
 ## HMI Connections
 | Name | Type | Description |
 | ---- | ---- | ----------- |
+| `s_stHmiValues` | `ST_HMI_CM_Valve_Values` | Hmi objects |
 | `s_fbBtnOn` | `FB_HmiButton` | HMI button ON |
 | `s_fbBtnOff` | `FB_HmiButton` | HMI button OFF |
 | `s_fbLedOn` | `FB_HmiLed` | HMI Led ON |

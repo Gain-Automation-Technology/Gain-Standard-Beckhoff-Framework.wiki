@@ -9,3 +9,6 @@
 ## Function Blocks
 - [HMI_CM_Valve](HMI_CM_Valve-(POU)-GSBF_HMI)
 
+## Related Data Types
+
+- [ST_HMI_CM_Valve_Values](ST_HMI_CM_Valve_Values-(DUT)-GSBF_HMI)

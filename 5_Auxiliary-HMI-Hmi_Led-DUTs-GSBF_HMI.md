@@ -10,4 +10,3 @@
 ## 🔷 Data Types (DUTs)
 
 - [🔷 ST_HmiLed](ST_HmiLed-(DUT)-GSBF_HMI)
-- [🔷 ST_HmiLedtoHmi](ST_HmiLedtoHmi-(DUT)-GSBF_HMI)

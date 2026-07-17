@@ -18,6 +18,8 @@ classDiagram
         Idle = c_nSeqIdle
         Start = c_nSeqStart
         Busy
+        EnableDrive
+        DisableDrive
         JogToPos
         JogToPosBusy
         JogForward
@@ -46,6 +48,8 @@ classDiagram
 | `Idle` |``| `c_nSeqIdle` | Idle step, do nothing |
 | `Start` |``| `c_nSeqStart` | First step executed after a reset of the sequence |
 | `Busy` |``| `` |  |
+| `EnableDrive` |``| `` |  |
+| `DisableDrive` |``| `` |  |
 | `JogToPos` |``| `` |  |
 | `JogToPosBusy` |``| `` |  |
 | `JogForward` |``| `` |  |

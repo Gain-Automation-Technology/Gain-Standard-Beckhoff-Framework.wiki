@@ -18,6 +18,17 @@ classDiagram
         LREAL fActualSpeed
         LREAL fActualFollowingError
         LREAL fActualTorque
+        LREAL fMinPos
+        LREAL fMaxPos
+        BOOL bIsEnabled
+        BOOL bIsMinPosLimited
+        BOOL bIsMaxPosLimited
+        BOOL bIsMoving
+        BOOL bHasErrorActive
+        BOOL bIsReferenced
+        BOOL bIsPositioned
+        BOOL bHasBrake
+        DINT nErrorCode
     }
 
     %% Styling
@@ -33,4 +44,15 @@ classDiagram
 | `fActualSpeed` |`LREAL`| `` | Actual servo speed |
 | `fActualFollowingError` |`LREAL`| `` | Actual servo following error |
 | `fActualTorque` |`LREAL`| `` | Actual servo torque |
+| `fMinPos` |`LREAL`| `` |  |
+| `fMaxPos` |`LREAL`| `` |  |
+| `bIsEnabled` |`BOOL`| `` |  |
+| `bIsMinPosLimited` |`BOOL`| `` |  |
+| `bIsMaxPosLimited` |`BOOL`| `` |  |
+| `bIsMoving` |`BOOL`| `` |  |
+| `bHasErrorActive` |`BOOL`| `` |  |
+| `bIsReferenced` |`BOOL`| `` |  |
+| `bIsPositioned` |`BOOL`| `` | Actual position is near/on the target position. |
+| `nErrorCode` |`DINT`| `` |  |
+| `bHasBrake` |`BOOL`| `` |  |
 
