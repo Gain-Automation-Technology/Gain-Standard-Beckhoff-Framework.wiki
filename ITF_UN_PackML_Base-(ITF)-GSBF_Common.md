@@ -21,8 +21,6 @@ classDiagram
     class ITF_UN_PackML_Base {
         <<interface>>
         +p_itfPackML_Parent : ITF_PackML_StatusManager
-        +p_rstCommand : Reference to ST_PackML_Command
-        +p_rstStaPackML : REFERENCE TO ST_PackML_Status
     }
 
     %% Styling
@@ -35,5 +33,3 @@ classDiagram
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | `p_itfPackML_Parent` | [ITF_PackML_StatusManager](ITF_PackML_StatusManager-%28ITF%29-GSBF_Common) | Interface to the packML parent status manager |
-| `p_rstCommand` | [Reference to ST_PackML_Command](ST_PackML_Command-%28DUT%29-GSBF_Common) | PackML command structure reference. |
-| `p_rstStaPackML` | [REFERENCE TO ST_PackML_Status](ST_PackML_Status-%28DUT%29-GSBF_Common) | PackML status structure reference. |

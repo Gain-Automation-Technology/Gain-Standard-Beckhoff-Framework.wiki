@@ -42,6 +42,8 @@ classDiagram
         +p_anActiveCamTables : ARRAY [0..7] OF UINT [CM_Servo_Base]
         +p_astCamtableState : ARRAY[0..7] OF NCTOPLC_AXIS_REF_CAMCOUPLINGSTATE [CM_Servo_Base]
         +p_bStaAxisPowerOn : BOOL [CM_Servo_Base]
+        +p_bStaDirectionForwardEnabled : BOOL [CM_Servo_Base]
+        +p_bStaDirectionReverseEnabled : BOOL [CM_Servo_Base]
         +p_bStaInPos : BOOL [CM_Servo_Base]
         +p_bStaInPositionTolerance : BOOL [CM_Servo_Base]
         +p_bStaInSynchronizedMotion : BOOL [CM_Servo_Base]
@@ -151,6 +153,8 @@ classDiagram
 | `p_anActiveCamTables` | `ARRAY [0..7] OF UINT` | CM_Servo_Base | // Active cam tables |
 | `p_astCamtableState` | `ARRAY[0..7] OF NCTOPLC_AXIS_REF_CAMCOUPLINGSTATE` | CM_Servo_Base | Couple state of each active cam table |
 | `p_bStaAxisPowerOn` | `BOOL` | CM_Servo_Base | Get the status of the Axis. TRUE = enabled, FALSE = disabled. |
+| `p_bStaDirectionForwardEnabled` | `BOOL` | CM_Servo_Base |  |
+| `p_bStaDirectionReverseEnabled` | `BOOL` | CM_Servo_Base |  |
 | `p_bStaInPos` | `BOOL` | CM_Servo_Base | Get the status of the position of the axis. TRUE = in position, FALSE = not in position. |
 | `p_bStaInPositionTolerance` | `BOOL` | CM_Servo_Base | Get the status of the position of the axis with tolerance. TRUE = in position, FALSE = not in position. |
 | `p_bStaInSynchronizedMotion` | `BOOL` | CM_Servo_Base | Get the status of servo is synchronised and moves synchronously |

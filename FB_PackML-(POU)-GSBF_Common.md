@@ -50,6 +50,7 @@ classDiagram
         +m_Main()
         +m_ReqAbort()
         +m_ReqClear()
+        +m_ReqCommand() : BOOL
         +m_ReqComplete()
         +m_ReqHold()
         +m_ReqMode()
@@ -161,6 +162,18 @@ Method to request abort state.<br>Returns TRUE if actual state is Aborting or Ab
 <summary><strong>m_ReqClear</strong></summary>
 
 Method to request clear state.<br>Returns TRUE if actual state is NOT Aborting and NOT Aborted.
+</details>
+<details>
+<summary><strong>m_ReqCommand</strong> → BOOL</summary>
+
+Auto-generated description for ReqCommand (returns BOOL).
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_eCntrlCmd` | `E_PackML_CntrlCmd` | INPUT |  |
+#### Returns
+**BOOL**
 </details>
 <details>
 <summary><strong>m_ReqComplete</strong></summary>

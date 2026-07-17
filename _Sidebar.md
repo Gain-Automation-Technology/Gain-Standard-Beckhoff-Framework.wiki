@@ -1277,6 +1277,7 @@
 <details>
 <summary>      📁 <a href="5_Auxiliary-PackML-GSBF_Common">PackML</a></summary>
 
+- [📄 F_PackML_AlarmSeverityToCntrlCmd](F_PackML_AlarmSeverityToCntrlCmd-(POU)-GSBF_Common)
 - [📄 F_PackML_CntrlBitsToCntrlCmd](F_PackML_CntrlBitsToCntrlCmd-(POU)-GSBF_Common)
 - [📄 F_PackML_GetNrOfSubStates](F_PackML_GetNrOfSubStates-(POU)-GSBF_Common)
 - [📄 FB_AlarmToPackML](FB_AlarmToPackML-(POU)-GSBF_Common)
@@ -1752,4 +1753,4 @@
 - [💡 Example Project](https://github.com/Gain-Automation-Technology/ExampleProject)
 
 ---
-*Generated: 17-07-2026 11:16 UTC+02:00*
+*Generated: 17-07-2026 12:36 UTC+02:00*

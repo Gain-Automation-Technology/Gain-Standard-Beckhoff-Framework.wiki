@@ -25,9 +25,11 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorVFD/_Config/FB_CM_Moto
 classDiagram
     class FB_CM_MotorVFD_Config {
         +p_bCfgEnableActSpeedFeedBack : BOOL
+        +p_fCfgMaxSpeedDifference : LREAL
         +p_itfActCurrent : ITF_AnalogInput_Config
         +p_itfActSpeed : ITF_AnalogInput_Config
         +p_itfAlmDriveOverload : ITF_AlarmHandler_Config
+        +p_itfAlmSpeed : ITF_AlarmHandler_Config
         +p_itfAlmThermal : ITF_AlarmHandler_Config
         +p_itfDirection : itf_DigitalOutput_Config
         +p_itfDriveOverload : ITF_DigitalInput_Config
@@ -72,9 +74,11 @@ classDiagram
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
 | `p_bCfgEnableActSpeedFeedBack` | `BOOL` |  | Get/Set configuration |
+| `p_fCfgMaxSpeedDifference` | `LREAL` |  | Get/Set configuration |
 | `p_itfActCurrent` | `ITF_AnalogInput_Config` |  | Get/Set configuration |
 | `p_itfActSpeed` | `ITF_AnalogInput_Config` |  | Get/Set configuration |
 | `p_itfAlmDriveOverload` | `ITF_AlarmHandler_Config` |  | Get/Set configuration |
+| `p_itfAlmSpeed` | `ITF_AlarmHandler_Config` |  | Get/Set configuration |
 | `p_itfAlmThermal` | `ITF_AlarmHandler_Config` |  | Get/Set configuration |
 | `p_itfDirection` | `itf_DigitalOutput_Config` |  | Get/Set configuration |
 | `p_itfDriveOverload` | `ITF_DigitalInput_Config` |  | Get/Set configuration |

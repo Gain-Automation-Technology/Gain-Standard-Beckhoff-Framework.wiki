@@ -322,6 +322,7 @@
       - [FB_AlarmToPackML](FB_AlarmToPackML-%28POU%29-GSBF_Common)
       - [FB_PackML](FB_PackML-%28POU%29-GSBF_Common)
     - Functions
+      - [F_PackML_AlarmSeverityToCntrlCmd](F_PackML_AlarmSeverityToCntrlCmd-%28POU%29-GSBF_Common)
       - [F_PackML_CntrlBitsToCntrlCmd](F_PackML_CntrlBitsToCntrlCmd-%28POU%29-GSBF_Common)
       - [F_PackML_GetNrOfSubStates](F_PackML_GetNrOfSubStates-%28POU%29-GSBF_Common)
   - PID

@@ -21,6 +21,7 @@ classDiagram
     class ITF_CM_MotorVFD_Alarms {
         <<interface>>
         +p_itfAlmDriveOverload : ITF_AlarmHandler
+        +p_itfAlmSpeed : ITF_AlarmHandler
         +p_itfAlmThermal : ITF_AlarmHandler
     }
 
@@ -34,4 +35,5 @@ classDiagram
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | `p_itfAlmDriveOverload` | [ITF_AlarmHandler](ITF_AlarmHandler-%28ITF%29-GSBF_Common) | Get/Set alarm interface |
+| `p_itfAlmSpeed` | [ITF_AlarmHandler](ITF_AlarmHandler-%28ITF%29-GSBF_Common) | Get/Set alarm interface |
 | `p_itfAlmThermal` | [ITF_AlarmHandler](ITF_AlarmHandler-%28ITF%29-GSBF_Common) | Get/Set alarm interface |

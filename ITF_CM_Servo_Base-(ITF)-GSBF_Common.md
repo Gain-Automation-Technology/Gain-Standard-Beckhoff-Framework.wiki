@@ -22,6 +22,8 @@ classDiagram
     class ITF_CM_Servo_Base {
         <<interface>>
         +p_bStaAxisPowerOn : BOOL
+        +p_bStaDirectionForwardEnabled : BOOL
+        +p_bStaDirectionReverseEnabled : BOOL
         +p_bStaInPos : BOOL
         +p_bStaInPositionTolerance : BOOL
         +p_bStaInSynchronizedMotion : BOOL
@@ -62,6 +64,8 @@ classDiagram
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | `p_bStaAxisPowerOn` | `BOOL` | Get the status of the Axis. TRUE = enabled, FALSE = disabled. |
+| `p_bStaDirectionForwardEnabled` | `BOOL` |  |
+| `p_bStaDirectionReverseEnabled` | `BOOL` |  |
 | `p_bStaInPos` | `BOOL` | Get the status of the position of the axis. TRUE = in position, FALSE = not in position. |
 | `p_bStaInPositionTolerance` | `BOOL` | Get the status of the position of the axis with tolerance. TRUE = in position, FALSE = not in position. |
 | `p_bStaInSynchronizedMotion` | `BOOL` | Get the status of servo is synchronised and moves synchronously |

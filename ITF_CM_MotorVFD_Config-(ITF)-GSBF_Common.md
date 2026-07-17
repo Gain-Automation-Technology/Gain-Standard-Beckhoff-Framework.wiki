@@ -21,9 +21,11 @@ classDiagram
     class ITF_CM_MotorVFD_Config {
         <<interface>>
         +p_bCfgEnableActSpeedFeedBack : BOOL
+        +p_fCfgMaxSpeedDifference : LREAL
         +p_itfActCurrent : ITF_AnalogInput_Config
         +p_itfActSpeed : ITF_AnalogInput_Config
         +p_itfAlmDriveOverload : ITF_AlarmHandler_Config
+        +p_itfAlmSpeed : ITF_AlarmHandler_Config
         +p_itfAlmThermal : ITF_AlarmHandler_Config
         +p_itfDirection : itf_DigitalOutput_Config
         +p_itfDriveOverload : ITF_DigitalInput_Config
@@ -43,9 +45,11 @@ classDiagram
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | `p_bCfgEnableActSpeedFeedBack` | `BOOL` | Get/Set configuration |
+| `p_fCfgMaxSpeedDifference` | `LREAL` | Get/Set configuration |
 | `p_itfActCurrent` | [ITF_AnalogInput_Config](ITF_AnalogInput_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |
 | `p_itfActSpeed` | [ITF_AnalogInput_Config](ITF_AnalogInput_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |
 | `p_itfAlmDriveOverload` | [ITF_AlarmHandler_Config](ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |
+| `p_itfAlmSpeed` | [ITF_AlarmHandler_Config](ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |
 | `p_itfAlmThermal` | [ITF_AlarmHandler_Config](ITF_AlarmHandler_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |
 | `p_itfDirection` | `itf_DigitalOutput_Config` | Get/Set configuration |
 | `p_itfDriveOverload` | [ITF_DigitalInput_Config](ITF_DigitalInput_Config-%28ITF%29-GSBF_Common) | Get/Set configuration |

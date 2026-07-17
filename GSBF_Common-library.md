@@ -26,6 +26,7 @@ Gain Standard Beckhoff Framework or GSBF in shorthand. © 2025 Gain Automation T
 - **Tc2_Utilities** (`Tc2_Utilities`)
 - **Tc2_XmlDataSrv** (`Tc2_XmlDataSrv`)
 - **Tc3_EventLogger** (`Tc3_EventLogger`)
+- **Tc3_JsonXml** (`Tc3_JsonXml`)
 - **Tc3_Module** (`Tc3_Module`)
 
 
@@ -959,6 +960,7 @@ The following libraries depend on this library:
 </details></li>
 <li><details><summary>PackML</summary>
 <ul>
+<li>F_PackML_AlarmSeverityToCntrlCmd.TcPOU</li>
 <li>F_PackML_CntrlBitsToCntrlCmd.TcPOU</li>
 <li>F_PackML_GetNrOfSubStates.TcPOU</li>
 <li>FB_AlarmToPackML.TcPOU</li>
@@ -1073,7 +1075,7 @@ The following libraries depend on this library:
 
 ---
 
-<details><summary><strong>🔧 POUs</strong> (143)</summary>
+<details><summary><strong>🔧 POUs</strong> (144)</summary>
 
 ### Function Blocks (FB)
 - [CM_Encoder](CM_Encoder-(POU)-GSBF_Common)
@@ -1209,6 +1211,7 @@ The following libraries depend on this library:
 - [F_fCalcFloorModuloPosition](F_fCalcFloorModuloPosition-(POU)-GSBF_Common)
 - [F_fCalcShortestModuloStopPosition](F_fCalcShortestModuloStopPosition-(POU)-GSBF_Common)
 - [F_fCalcShortestStopPosition](F_fCalcShortestStopPosition-(POU)-GSBF_Common)
+- [F_PackML_AlarmSeverityToCntrlCmd](F_PackML_AlarmSeverityToCntrlCmd-(POU)-GSBF_Common)
 - [F_PackML_CntrlBitsToCntrlCmd](F_PackML_CntrlBitsToCntrlCmd-(POU)-GSBF_Common)
 - [F_PackML_GetNrOfSubStates](F_PackML_GetNrOfSubStates-(POU)-GSBF_Common)
 - [F_ProgramError_Reset](F_ProgramError_Reset-(POU)-GSBF_Common)

@@ -27,50 +27,44 @@ Base module for a unit implementation. This module als has an implementation for
 ```mermaid
 classDiagram
     class FB_UN_PackML_Base {
-        +i_bReqEnable : BOOL
-        +i_bReqReset : BOOL
-        +i_bReqSimulation : BOOL
-        +i_itfAlarmCollector_Parent : ITF_AlarmCollector
         +i_itfPackML_Parent : ITF_PackML_StatusManager
+        +i_bReqEnable : BOOL [FB_UN_Base]
+        +i_bReqReset : BOOL [FB_UN_Base]
+        +i_bReqSimulation : BOOL [FB_UN_Base]
+        +i_itfAlarmCollector_Parent : ITF_AlarmCollector [FB_UN_Base]
         +q_stStaPackML : ST_PackML_Status
-        +p_bReqEnable : BOOL
-        +p_bReqReset : BOOL
-        +p_bReqSimulation : BOOL
-        +p_itfAlarmCollector : ITF_AlarmCollector
-        +p_itfAlarmCollector_Parent : ITF_AlarmCollector
         +p_itfPackML_Parent : ITF_PackML_StatusManager
         +p_rstCommand : Reference to ST_PackML_Command
         +p_rstStaPackML : REFERENCE TO ST_PackML_Status
+        +p_bReqEnable : BOOL [FB_UN_Base]
+        +p_bReqReset : BOOL [FB_UN_Base]
+        +p_bReqSimulation : BOOL [FB_UN_Base]
+        +p_itfAlarmCollector : ITF_AlarmCollector [FB_UN_Base]
+        +p_itfAlarmCollector_Parent : ITF_AlarmCollector [FB_UN_Base]
         +p_sInstancePath : T_MaxString [FB_Base]
-        +m_Main()
+        +m_Main() [FB_UN_Base]
     }
 
-    class FB_BaseExt {
+    class FB_UN_Base {
     }
 
-    FB_UN_PackML_Base --|> FB_BaseExt : extends
+    FB_UN_PackML_Base --|> FB_UN_Base : extends
 
     class ITF_UN_PackML_Base {
         <<interface>>
     }
 
     FB_UN_PackML_Base ..|> ITF_UN_PackML_Base : implements
-
-    class ITF_Module_PackML {
-        <<interface>>
-    }
-
-    FB_UN_PackML_Base ..|> ITF_Module_PackML : implements
 ```
 
 ## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
-| `i_bReqEnable` | `BOOL` |  | Request to enable the module |
-| `i_bReqReset` | `BOOL` |  | Reset command, for example, from the FB_AlarmManager |
-| `i_bReqSimulation` | `BOOL` |  | Request simulation, no hardware used/needed |
-| `i_itfAlarmCollector_Parent` | `ITF_AlarmCollector` |  | Interface of the parent alarm collector |
 | `i_itfPackML_Parent` | `ITF_PackML_StatusManager` |  | PackML parent status manager interface |
+| `i_bReqEnable` | `BOOL` | FB_UN_Base | Request to enable the module |
+| `i_bReqReset` | `BOOL` | FB_UN_Base | Reset command, for example, from the FB_AlarmManager |
+| `i_bReqSimulation` | `BOOL` | FB_UN_Base | Request simulation, no hardware used/needed |
+| `i_itfAlarmCollector_Parent` | `ITF_AlarmCollector` | FB_UN_Base | Interface of the parent alarm collector |
 
 
 
@@ -89,19 +83,19 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bReqEnable` | `BOOL` |  | Get 'Enabled' status. |
-| `p_bReqReset` | `BOOL` |  | Request reset of all alarms. |
-| `p_bReqSimulation` | `BOOL` |  | Simulation active status. |
-| `p_itfAlarmCollector` | `ITF_AlarmCollector` |  | Property to get Alarm Collector status |
-| `p_itfAlarmCollector_Parent` | `ITF_AlarmCollector` |  | Status of the Alarm Collector |
 | `p_itfPackML_Parent` | `ITF_PackML_StatusManager` |  | Interface to the packML parent status manager |
 | `p_rstCommand` | `Reference to ST_PackML_Command` |  | PackML command structure reference. |
 | `p_rstStaPackML` | `REFERENCE TO ST_PackML_Status` |  | PackML status structure reference. |
+| `p_bReqEnable` | `BOOL` | FB_UN_Base | Get 'Enabled' status. |
+| `p_bReqReset` | `BOOL` | FB_UN_Base | Request reset of all alarms. |
+| `p_bReqSimulation` | `BOOL` | FB_UN_Base | Simulation active status. |
+| `p_itfAlarmCollector` | `ITF_AlarmCollector` | FB_UN_Base | Property to get Alarm Collector status |
+| `p_itfAlarmCollector_Parent` | `ITF_AlarmCollector` | FB_UN_Base | Status of the Alarm Collector |
 | `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>
-<summary><strong>m_Main</strong></summary>
+<summary><strong>m_Main <em>(inherited from <a href="FB_UN_Base-%28POU%29-GSBF_Common">FB_UN_Base</a>)</em></strong></summary>
 
 Main method of the FB
 </details>

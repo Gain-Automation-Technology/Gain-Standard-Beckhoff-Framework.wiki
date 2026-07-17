@@ -20,6 +20,8 @@ classDiagram
         UINT c_nMaxNrOfListEntries = 100
         UINT c_nMaxNumberHandlerExtentions = 5
         UINT c_nMaxMessageLength = 30
+        UINT c_nMaxParentStackTrace = 10
+        UINT c_nMaxSizeJsonAttribute = 1023
         UINT c_nVerboseStart = 10
         UINT c_nVerboseEnd = 19
         UINT c_nInfoStart = 20
@@ -50,6 +52,8 @@ classDiagram
 | `c_nMaxNrOfListEntries` |`UINT`| `100` | Alarm list manager: Max number of active alarms for the list(array) length |FB_AlarmCollector|
 | `c_nMaxNumberHandlerExtentions` |`UINT`| `5` | Maximum number of extentions that can be added to an alarmhandler |FB_AlarmHandler|
 | `c_nMaxMessageLength` |`UINT`| `30` | Maximum length of a message text at a alarm handler |FB_AlarmHandler|
+| `c_nMaxParentStackTrace` |`UINT`| `10` |  |FB_AlarmHandler|
+| `c_nMaxSizeJsonAttribute` |`UINT`| `1023` |  |FB_AlarmHandler|
 | `c_nVerboseStart` |`UINT`| `10` | Start number verbrose alarms |FB_AlarmHandler, E_Alarm_Severity|
 | `c_nVerboseEnd` |`UINT`| `19` | End number verbrose alarms |FB_AlarmHandler|
 | `c_nInfoStart` |`UINT`| `20` | Start number Info alarms |FB_AlarmHandler, E_Alarm_Severity|

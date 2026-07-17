@@ -24,6 +24,7 @@ classDiagram
         +p_bStaDisabled : bool
         +p_bStaRaised : BOOL
         +p_eAlarmState : E_Alarm_Severity
+        +p_itfParentCollector : ITF_AlarmCollector
         +p_nStaNrOfAlarmHandlers : UINT
         +p_raitfAlarmHandlers : REFERENCE TO ARRAY[1..Param_Alarms.c_nMaxHandlersPerCollector] OF ITF_AlarmHandler
         +p_stCfgEventEntry : TcEventEntry
@@ -31,7 +32,6 @@ classDiagram
         +m_AddAlarmHandler() BOOL
         +m_CmdClear()
         +m_GetActiveAlarms() UINT
-        +m_GetCfgEventEntries() ARRAY[1..10] OF TcEventEntry
     }
 
     %% Styling
@@ -46,6 +46,7 @@ classDiagram
 | `p_bStaDisabled` | `bool` | If true, the alarmcollector is disabled. |
 | `p_bStaRaised` | `BOOL` | An alarm is raised |
 | `p_eAlarmState` | [E_Alarm_Severity](E_Alarm_Severity-%28DUT%29-GSBF_Common) | Highest active alarm state |
+| `p_itfParentCollector` | [ITF_AlarmCollector](ITF_AlarmCollector-%28ITF%29-GSBF_Common) | Get the parent of this collector |
 | `p_nStaNrOfAlarmHandlers` | `UINT` | Actual number of assigned alarm handlers to the list of alarm handlers |
 | `p_raitfAlarmHandlers` | [REFERENCE TO ARRAY[1..Param_Alarms.c_nMaxHandlersPerCollector] OF ITF_AlarmHandler](ITF_AlarmHandler-%28ITF%29-GSBF_Common) | Reference to list of interfaces of alarm handlers |
 | `p_stCfgEventEntry` | `TcEventEntry` | Optional. Event entry |
@@ -103,14 +104,5 @@ Get all alarms with a higher or same severity level as i_eMinSeverity
 
 #### Returns
 **UINT**
-</details>
-
-<details>
-<summary><strong>m_GetCfgEventEntries</strong> → ARRAY[1..10] OF TcEventEntry</summary>
-
-Auto-generated description for GetCfgEventEntries (returns ARRAY[1..10] OF TcEventEntry).
-
-#### Returns
-**ARRAY[1..10] OF TcEventEntry** - s ARRAY[1..10] OF TcEventEntry).
 </details>
 

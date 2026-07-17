@@ -27,28 +27,28 @@ Base module for a equipment module implementation. This module als has an implem
 ```mermaid
 classDiagram
     class FB_EM_PackML_Base {
-        +i_bReqEnable : BOOL
-        +i_bReqReset : BOOL
-        +i_bStaSafetyOk : BOOL
-        +i_bReqSimulation : BOOL
         +i_itfPackML_Parent : ITF_PackML_Parent
-        +i_itfAlarmCollector_Parent : ITF_AlarmCollector
+        +i_bReqEnable : BOOL [FB_EM_Base]
+        +i_bReqReset : BOOL [FB_EM_Base]
+        +i_bStaSafetyOk : BOOL [FB_EM_Base]
+        +i_bReqSimulation : BOOL [FB_EM_Base]
+        +i_itfAlarmCollector_Parent : ITF_AlarmCollector [FB_EM_Base]
         +q_stStaPackML : ST_PackML_Status
-        +p_bReqEnable : BOOL
-        +p_bReqReset : BOOL
-        +p_bReqSimulation : BOOL
-        +p_bStaSafetyOk : BOOL
-        +p_itfAlarmCollector : ITF_AlarmCollector
-        +p_itfAlarmCollector_Parent : ITF_AlarmCollector
         +p_itfPackML_Parent : ITF_PackML_Parent
+        +p_bReqEnable : BOOL [FB_EM_Base]
+        +p_bReqReset : BOOL [FB_EM_Base]
+        +p_bReqSimulation : BOOL [FB_EM_Base]
+        +p_bStaSafetyOk : BOOL [FB_EM_Base]
+        +p_itfAlarmCollector : ITF_AlarmCollector [FB_EM_Base]
+        +p_itfAlarmCollector_Parent : ITF_AlarmCollector [FB_EM_Base]
         +p_sInstancePath : T_MaxString [FB_Base]
-        +m_Main()
+        +m_Main() [FB_EM_Base]
     }
 
-    class FB_BaseExt {
+    class FB_EM_Base {
     }
 
-    FB_EM_PackML_Base --|> FB_BaseExt : extends
+    FB_EM_PackML_Base --|> FB_EM_Base : extends
 
     class ITF_EM_PackML_Base {
         <<interface>>
@@ -60,12 +60,12 @@ classDiagram
 ## Inputs
 | Name | Type | Inherited From | Description |
 | ---- | ---- | -------------- | ----------- |
-| `i_bReqEnable` | `BOOL` |  | Request to enable the module |
-| `i_bReqReset` | `BOOL` |  | Request reset of all alarms etc.. |
-| `i_bStaSafetyOk` | `BOOL` |  | Emergencystops are Ok |
-| `i_bReqSimulation` | `BOOL` |  | Request simulation, no hardware used/needed |
 | `i_itfPackML_Parent` | `ITF_PackML_Parent` |  | Interface to the parent Omac PackML |
-| `i_itfAlarmCollector_Parent` | `ITF_AlarmCollector` |  | Interface of the parent alarm collector |
+| `i_bReqEnable` | `BOOL` | FB_EM_Base | Request to enable the module |
+| `i_bReqReset` | `BOOL` | FB_EM_Base | Request reset of all alarms etc.. |
+| `i_bStaSafetyOk` | `BOOL` | FB_EM_Base | Emergencystops are Ok |
+| `i_bReqSimulation` | `BOOL` | FB_EM_Base | Request simulation, no hardware used/needed |
+| `i_itfAlarmCollector_Parent` | `ITF_AlarmCollector` | FB_EM_Base | Interface of the parent alarm collector |
 
 
 
@@ -84,18 +84,18 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
-| `p_bReqEnable` | `BOOL` |  | Get 'Enabled' status. |
-| `p_bReqReset` | `BOOL` |  | Request reset of all alarms. |
-| `p_bReqSimulation` | `BOOL` |  | Simulation active status. |
-| `p_bStaSafetyOk` | `BOOL` |  | Emergencystops are Ok |
-| `p_itfAlarmCollector` | `ITF_AlarmCollector` |  | Property to get Alarm Collector status |
-| `p_itfAlarmCollector_Parent` | `ITF_AlarmCollector` |  | Status of the Alarm Collector |
 | `p_itfPackML_Parent` | `ITF_PackML_Parent` |  | Interface to the parent Omac PackML |
+| `p_bReqEnable` | `BOOL` | FB_EM_Base | Get 'Enabled' status. |
+| `p_bReqReset` | `BOOL` | FB_EM_Base | Request reset of all alarms. |
+| `p_bReqSimulation` | `BOOL` | FB_EM_Base | Simulation active status. |
+| `p_bStaSafetyOk` | `BOOL` | FB_EM_Base | Emergencystops are Ok |
+| `p_itfAlarmCollector` | `ITF_AlarmCollector` | FB_EM_Base | Property to get Alarm Collector status |
+| `p_itfAlarmCollector_Parent` | `ITF_AlarmCollector` | FB_EM_Base | Status of the Alarm Collector |
 | `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
 <details>
-<summary><strong>m_Main</strong></summary>
+<summary><strong>m_Main <em>(inherited from <a href="FB_EM_Base-%28POU%29-GSBF_Common">FB_EM_Base</a>)</em></strong></summary>
 
 Main method of the FB
 </details>

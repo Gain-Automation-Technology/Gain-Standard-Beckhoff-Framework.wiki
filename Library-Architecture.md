@@ -89,4 +89,5 @@ The following external libraries (primarily from Beckhoff) are used across the G
 - **Tc2_Utilities** (`Tc2_Utilities`) - Beckhoff Automation GmbH
 - **Tc2_XmlDataSrv** (`Tc2_XmlDataSrv`) - Beckhoff Automation GmbH
 - **Tc3_EventLogger** (`Tc3_EventLogger`) - Beckhoff Automation GmbH
+- **Tc3_JsonXml** (`Tc3_JsonXml`) - Beckhoff Automation GmbH
 - **Tc3_Module** (`Tc3_Module`) - Beckhoff Automation GmbH
