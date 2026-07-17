@@ -33,7 +33,6 @@ classDiagram
         +p_bStaValueRawOsr : BOOL
         +p_itfConfig : ITF_DigitalInput_Config
         +p_sInstancePath : T_MaxString [FB_Base]
-        +m_Filter()
         +m_Force()
         +m_Main()
         +m_Simulation()
@@ -75,16 +74,6 @@ classDiagram
 | `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
-<details>
-<summary><strong>m_Filter</strong></summary>
-
-Filter the input value by shift, on-delay and off-delay times <br>Returns filtered value <br>NOTE: When the Shift time is set to, for example, 60s, then only the first osr and osf signal during the shift time is used. <br>The other osr and osf signals during the 60s are ignored! Loss of signals is possible!
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_bValue` | `BOOL` | INPUT | force value |
-</details>
 <details>
 <summary><strong>m_Force</strong></summary>
 
