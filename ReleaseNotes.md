@@ -35,16 +35,24 @@ Below are the latest releases for each GSBF library.
 * Update License Main by @Gain-Automation-Technology in https://github.com/Gain-Automation-Technology/GSBF_License/pull/5
 
 ---
-## GSBF_HMI — GSBF_HMI v1.2.0.0
-- **Tag:** v1.2.0.0
-- **Published:** 09-03-2026
-- **Release URL:** [View on GitHub](https://github.com/Gain-Automation-Technology/GSBF_HMI/releases/tag/v1.2.0.0)
+## GSBF_HMI — GSBF_HMI v1.3.0.0
+- **Tag:** v1.3.0.0
+- **Published:** 17-07-2026
+- **Release URL:** [View on GitHub](https://github.com/Gain-Automation-Technology/GSBF_HMI/releases/tag/v1.3.0.0)
+
+<!-- Release notes generated using configuration in .github/release.yml at 39833d515b3145c2cb9f7a0aca377ae0bae72c2d -->
 
 ## What's Changed
-* Renamed property p_bStaEnable to p_bReqEnable by @GertvLagen in https://github.com/Gain-Automation-Technology/GSBF_HMI/pull/23
+### Bug Fixes 🪲
+* Fix pagefault when virual axis is coupled to HMI servo functionblock by @GertvLagen in https://github.com/Gain-Automation-Technology/GSBF_HMI/pull/41
+### Other Changes
+* Disabled servo buttons when direction is blocked by @GertvLagen in https://github.com/Gain-Automation-Technology/GSBF_HMI/pull/39
+* Add position limits being active or not to the values reported by a servo to HMI by @rudischilder in https://github.com/Gain-Automation-Technology/GSBF_HMI/pull/40
+* Added external resource file for events and translations by @dlkuiper in https://github.com/Gain-Automation-Technology/GSBF_HMI/pull/29
+* Merge development into main by @MarcoConradsGain in https://github.com/Gain-Automation-Technology/GSBF_HMI/pull/42
 
 
-**Full Changelog**: https://github.com/Gain-Automation-Technology/GSBF_HMI/compare/v1.1.0.0...v1.2.0.0
+**Full Changelog**: https://github.com/Gain-Automation-Technology/GSBF_HMI/compare/v1.2.2.0...v1.3.0.0
 
 ---
 ## GSBF_FlyingSaw — GSBF_FlyingSaw v1.1.0.0
