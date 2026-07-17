@@ -55,17 +55,20 @@ Below are the latest releases for each GSBF library.
 **Full Changelog**: https://github.com/Gain-Automation-Technology/GSBF_HMI/compare/v1.2.2.0...v1.3.0.0
 
 ---
-## GSBF_FlyingSaw — GSBF_FlyingSaw v1.1.0.0
-- **Tag:** v1.1.0.0
-- **Published:** 13-01-2026
-- **Release URL:** [View on GitHub](https://github.com/Gain-Automation-Technology/GSBF_FlyingSaw/releases/tag/v1.1.0.0)
+## GSBF_FlyingSaw — GSBF_FlyingSaw v1.3.0.0
+- **Tag:** v1.3.0.0
+- **Published:** 17-07-2026
+- **Release URL:** [View on GitHub](https://github.com/Gain-Automation-Technology/GSBF_FlyingSaw/releases/tag/v1.3.0.0)
+
+<!-- Release notes generated using configuration in .github/release.yml at 261f1e7b203098fb4975d3d23a5ac42901d06ea4 -->
 
 ## What's Changed
-* Add license text by @MarcoConradsGain in https://github.com/Gain-Automation-Technology/GSBF_FlyingSaw/pull/7
-* Update FlyingSaw Main by @Gain-Automation-Technology in https://github.com/Gain-Automation-Technology/GSBF_FlyingSaw/pull/8
+### Other Changes
+* Added external resource file for events and translations by @dlkuiper in https://github.com/Gain-Automation-Technology/GSBF_FlyingSaw/pull/10
+* Merge development into main by @MarcoConradsGain in https://github.com/Gain-Automation-Technology/GSBF_FlyingSaw/pull/11
 
 
-**Full Changelog**: https://github.com/Gain-Automation-Technology/GSBF_FlyingSaw/compare/v1.0.0.0...v1.1.0.0
+**Full Changelog**: https://github.com/Gain-Automation-Technology/GSBF_FlyingSaw/compare/v1.1.0.0...v1.3.0.0
 
 ---
 ## GSBF_Camming — GSBF_Camming v1.3.0.0
