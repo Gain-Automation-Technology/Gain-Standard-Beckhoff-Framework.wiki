@@ -2,7 +2,7 @@
 
 # GSBF_Common Library
 
-**Version:** 1.3.0.0
+**Version:** 1.3.1.0
 
 Gain Standard Beckhoff Framework or GSBF in shorthand. © 2025 Gain Automation Technology B.V. – MIT License
 

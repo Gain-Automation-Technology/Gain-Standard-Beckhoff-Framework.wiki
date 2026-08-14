@@ -29,6 +29,6 @@ classDiagram
 
 | Name | Type | Init | Description | Used By |
 | ---- | ---- | ---- | ----------- | ------- |
-| `c_nMaxNumberOfEtherCatMasters` |`UINT`| `10` | Maximum number of etherCAT masters in hardware configuration |FB_EtherCatMasterDiag, FB_EthercatDiagnostics|
+| `c_nMaxNumberOfEtherCatMasters` |`UINT`| `10` | Maximum number of etherCAT masters in hardware configuration |FB_EthercatDiagnostics, FB_EtherCatMasterDiag|
 | `c_nMaxNumberOfEtherCatSlaves` |`UINT`| `100` | Maximum number of slaves for each EtherCat master |FB_EtherCatMasterDiag, ST_EtherCATMasterInfo|
 
