@@ -2,27 +2,19 @@
 
 Below are the latest releases for each GSBF library.
 
-## GSBF_Common — GSBF_Common v1.3.0.0
-- **Tag:** v1.3.0.0
-- **Published:** 17-07-2026
-- **Release URL:** [View on GitHub](https://github.com/Gain-Automation-Technology/GSBF_Common/releases/tag/v1.3.0.0)
+## GSBF_Common — GSBF_Common v1.3.1.0
+- **Tag:** v1.3.1.0
+- **Published:** 14-08-2026
+- **Release URL:** [View on GitHub](https://github.com/Gain-Automation-Technology/GSBF_Common/releases/tag/v1.3.1.0)
 
-<!-- Release notes generated using configuration in .github/release.yml at e4338610e0a4dbb643930f3e0a4f85df2b1497bd -->
+<!-- Release notes generated using configuration in .github/release.yml at d306344e24ac6a01ab83d9162a532b3c6d391fd8 -->
 
 ## What's Changed
-### Breaking Changes 🛠
-* Configurable PackML alarm action by @dlkuiper in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/132
-### Exciting New Features 🎉
-* Implement JSON attribute of TwinCAT eventlogger by @rudischilder in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/122
-* Added properties to servo base "direction enabled" by @GertvLagen in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/123
-* Updated inheritance FB_UN_PackML_Base and FB_EM_PackML_Base by @dlkuiper in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/118
-* Moved events and translations to external tmc file by @dlkuiper in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/114
-### Bug Fixes 🪲
-* Fixed PackML execution order by @dlkuiper in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/131
 ### Other Changes
-* Refactoring and minor fixes CM_MotorVFD by @MarcoConradsGain in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/109
-* Add parents to alarm json attribute by @rudischilder in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/126
-* Refactored AlarmHandler and AlarmCollector by @dlkuiper in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/128
+* add exit state to sequencer by @MarcoConradsGain in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/137
+* Add option to enable pop-ups at program errors by @MarcoConradsGain in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/140
+* Added additional property for the alarm collector by @jpott-vbr in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/143
+* Update main version by @MarcoConradsGain in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/141
 
 ---
 ## GSBF_License — GSBF_License v1.1.0.0
