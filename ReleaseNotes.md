@@ -2,19 +2,22 @@
 
 Below are the latest releases for each GSBF library.
 
-## GSBF_Common — GSBF_Common v1.3.1.0
-- **Tag:** v1.3.1.0
-- **Published:** 14-08-2026
-- **Release URL:** [View on GitHub](https://github.com/Gain-Automation-Technology/GSBF_Common/releases/tag/v1.3.1.0)
+## GSBF_Common — GSBF_Common v1.4.0.0
+- **Tag:** v1.4.0.0
+- **Published:** 21-08-2026
+- **Release URL:** [View on GitHub](https://github.com/Gain-Automation-Technology/GSBF_Common/releases/tag/v1.4.0.0)
 
-<!-- Release notes generated using configuration in .github/release.yml at d306344e24ac6a01ab83d9162a532b3c6d391fd8 -->
+<!-- Release notes generated using configuration in .github/release.yml at 02d45c7d97fd3afc7cb5e8ba222f392c7c91704b -->
 
 ## What's Changed
 ### Other Changes
-* add exit state to sequencer by @MarcoConradsGain in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/137
-* Add option to enable pop-ups at program errors by @MarcoConradsGain in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/140
-* Added additional property for the alarm collector by @jpott-vbr in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/143
-* Update main version by @MarcoConradsGain in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/141
+* 139 add an option to add an add on to a control module by @MarcoConradsGain in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/145
+* Move addon option from CM_Encoder to CM_Base by @MarcoConradsGain in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/146
+* Cherry pick missing updates by @MarcoConradsGain in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/148
+* Fix missing updates by @MarcoConradsGain in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/149
+
+
+**Full Changelog**: https://github.com/Gain-Automation-Technology/GSBF_Common/compare/v1.3.1.0...v1.4.0.0
 
 ---
 ## GSBF_License — GSBF_License v1.1.0.0
