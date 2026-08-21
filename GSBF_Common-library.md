@@ -2,7 +2,7 @@
 
 # GSBF_Common Library
 
-**Version:** 1.3.1.0
+**Version:** 1.3.1.1
 
 Gain Standard Beckhoff Framework or GSBF in shorthand. © 2025 Gain Automation Technology B.V. – MIT License
 
@@ -225,6 +225,18 @@ The following libraries depend on this library:
 </details></li>
 <li><details><summary>4_Control_Modules</summary>
 <ul>
+<li><details><summary>AddOn</summary>
+<ul>
+<li>CM_AddOnBase.TcPOU</li>
+</ul>
+<ul>
+<li><details><summary>_DUTs</summary>
+<ul>
+<li>ITF_CM_AddOn.TcIO</li>
+</ul>
+</details></li>
+</ul>
+</details></li>
 <li><details><summary>Base</summary>
 <ul>
 <li>FB_CM_Base.TcPOU</li>
@@ -338,7 +350,6 @@ The following libraries depend on this library:
 <li><details><summary>_DUTs</summary>
 <ul>
 <li>ITF_CM_Servo_Base.TcIO</li>
-<li>ITF_CM_ServoAddOn.TcIO</li>
 </ul>
 </details></li>
 </ul>
@@ -1075,9 +1086,10 @@ The following libraries depend on this library:
 
 ---
 
-<details><summary><strong>🔧 POUs</strong> (144)</summary>
+<details><summary><strong>🔧 POUs</strong> (145)</summary>
 
 ### Function Blocks (FB)
+- [CM_AddOnBase](CM_AddOnBase-(POU)-GSBF_Common)
 - [CM_Encoder](CM_Encoder-(POU)-GSBF_Common)
 - [CM_Encoder_Base](CM_Encoder_Base-(POU)-GSBF_Common)
 - [CM_Motor_Base](CM_Motor_Base-(POU)-GSBF_Common)

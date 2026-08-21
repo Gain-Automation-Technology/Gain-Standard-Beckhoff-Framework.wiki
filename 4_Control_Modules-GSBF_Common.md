@@ -8,6 +8,7 @@
 
 ## 📁 Subfolders
 
+- [4_Control_Modules / AddOn](4_Control_Modules-AddOn-GSBF_Common)
 - [4_Control_Modules / Base](4_Control_Modules-Base-GSBF_Common)
 - [4_Control_Modules / Motion](4_Control_Modules-Motion-GSBF_Common)
 - [4_Control_Modules / Motor](4_Control_Modules-Motor-GSBF_Common)

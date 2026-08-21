@@ -40,6 +40,7 @@ classDiagram
         +p_bStaPosOff : BOOL [CM_Valve_Base]
         +p_bStaPosOn : BOOL [CM_Valve_Base]
         +p_bStaPosReleased : BOOL [CM_Valve_Base]
+        +p_aitfAddOns : ARRAY[1..10] OF ITF_CM_AddOn [FB_CM_Base]
         +p_bReqEnable : BOOL [FB_CM_Base]
         +p_bReqReset : BOOL [FB_CM_Base]
         +p_bReqSimulation : BOOL [FB_CM_Base]
@@ -50,7 +51,8 @@ classDiagram
         +m_Off() [CM_Valve_Base]
         +m_On() [CM_Valve_Base]
         +m_Release() [CM_Valve_Base]
-        +m_Main() [FB_CM_Base]
+        +m_AddAddOn() : ITF_CM_AddOn [FB_CM_Base]
+        +m_Main() : INT [FB_CM_Base]
     }
 
     class CM_Valve_Base {
@@ -96,6 +98,7 @@ classDiagram
 | `p_bStaPosOff` | `BOOL` | CM_Valve_Base | Get the status of the valve when in OFF position. Returns TRUE when valve in OFF position, return FALSE when valve is not in OFF Position |
 | `p_bStaPosOn` | `BOOL` | CM_Valve_Base | Get the status of the valve when in ON position. Returns TRUE when valve in ON position, return FALSE when valve is not in ON Position |
 | `p_bStaPosReleased` | `BOOL` | CM_Valve_Base | Get the status of the valve when released. Returns TRUE when valve is released, return FALSE when valve is not released |
+| `p_aitfAddOns` | `ARRAY[1..10] OF ITF_CM_AddOn` | FB_CM_Base | Get all addons |
 | `p_bReqEnable` | `BOOL` | FB_CM_Base | Get 'Enabled' status. |
 | `p_bReqReset` | `BOOL` | FB_CM_Base | Request reset of all alarms. |
 | `p_bReqSimulation` | `BOOL` | FB_CM_Base | Simulation active status. |
@@ -121,7 +124,21 @@ Switch the valve on. <br>Returns TRUE IF Valvue is in ON position.
 Release the valve, the commands s_bCmdOn and s_bCmdOff will both be set to FALSE. <br> Returns TRUE if valve is in released or unknown position
 </details>
 <details>
-<summary><strong>m_Main <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong></summary>
+<summary><strong>m_AddAddOn <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong> → <a href="ITF_CM_AddOn-%28ITF%29-GSBF_Common">ITF_CM_AddOn</a></summary>
+
+Add AddOn (I_CM_ServoAddOn)
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_itfAddOn` | `ITF_CM_AddOn` | INPUT | Interface I_CM_AddOn |
+#### Returns
+**ITF_CM_AddOn**
+</details>
+<details>
+<summary><strong>m_Main <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong> → INT</summary>
 
 Main method of the FB
+#### Returns
+**INT**
 </details>

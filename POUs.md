@@ -47,6 +47,9 @@
       - [FB_EM_Base](FB_EM_Base-%28POU%29-GSBF_Common)
       - [FB_EM_PackML_Base](FB_EM_PackML_Base-%28POU%29-GSBF_Common)
 - 4. Control Modules
+  - Add On
+    - Function Blocks
+      - [CM_AddOnBase](CM_AddOnBase-%28POU%29-GSBF_Common)
   - Base
     - Config
       - Function Blocks

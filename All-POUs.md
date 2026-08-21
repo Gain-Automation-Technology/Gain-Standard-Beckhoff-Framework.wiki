@@ -3,6 +3,7 @@
 ## GSBF_Common
 
 ### Function Blocks
+- [CM_AddOnBase](CM_AddOnBase-(POU)-GSBF_Common)
 - [CM_Encoder](CM_Encoder-(POU)-GSBF_Common)
 - [CM_Encoder_Base](CM_Encoder_Base-(POU)-GSBF_Common)
 - [CM_MotorDol](CM_MotorDol-(POU)-GSBF_Common)

@@ -30,6 +30,7 @@ classDiagram
         +i_bReqReset : BOOL
         +i_bReqSimulation : BOOL
         +i_itfAlarmCollector_Parent : ITF_AlarmCollector
+        +p_aitfAddOns : ARRAY[1..10] OF ITF_CM_AddOn
         +p_bReqEnable : BOOL
         +p_bReqReset : BOOL
         +p_bReqSimulation : BOOL
@@ -37,6 +38,7 @@ classDiagram
         +p_itfAlarmCollector : ITF_AlarmCollector
         +p_itfAlarmCollector_Parent : ITF_AlarmCollector
         +p_sInstancePath : T_MaxString [FB_Base]
+        +m_AddAddOn()
         +m_Main()
     }
 
@@ -73,6 +75,7 @@ classDiagram
 ## Properties
 | Name | Type | Inherited From | Description |
 | ---- | ---- | ---------- | ----------- |
+| `p_aitfAddOns` | `ARRAY[1..10] OF ITF_CM_AddOn` |  | Get all addons |
 | `p_bReqEnable` | `BOOL` |  | Get 'Enabled' status. |
 | `p_bReqReset` | `BOOL` |  | Request reset of all alarms. |
 | `p_bReqSimulation` | `BOOL` |  | Simulation active status. |
@@ -82,6 +85,16 @@ classDiagram
 | `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
+<details>
+<summary><strong>m_AddAddOn</strong></summary>
+
+Add AddOn (I_CM_ServoAddOn)
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_itfAddOn` | `ITF_CM_AddOn` | INPUT | Interface I_CM_AddOn |
+</details>
 <details>
 <summary><strong>m_Main</strong></summary>
 

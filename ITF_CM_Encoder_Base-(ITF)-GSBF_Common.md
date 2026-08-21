@@ -35,7 +35,6 @@ classDiagram
         +p_rstAxisRef : REFERENCE TO AXIS_REF
         +p_rstAxisStatus : REFERENCE TO ST_AxisStatus
         +p_stNcToPlc : NCTOPLC_AXIS_REF
-        +m_AddAddOn()
         +m_CalculateBiasOffset() BOOL
         +m_NCReadParam() BOOL
         +m_NCWriteBoolParam() BOOL
@@ -72,19 +71,6 @@ classDiagram
 | `p_rstAxisStatus` | `REFERENCE TO ST_AxisStatus` | Get reference of IQ_Axis.Status |
 | `p_stNcToPlc` | `NCTOPLC_AXIS_REF` | Get values of NCTOPLC |
 ## Methods
-
-<details>
-<summary><strong>m_AddAddOn</strong></summary>
-
-Add AddOn (I_CM_ServoAddOn)
-
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_itfAddOn` | [ITF_CM_ServoAddOn](ITF_CM_ServoAddOn-%28ITF%29-GSBF_Common) | INPUT | Interface I_CM_ServoAddOn |
-
-</details>
 
 <details>
 <summary><strong>m_CalculateBiasOffset</strong> → BOOL</summary>

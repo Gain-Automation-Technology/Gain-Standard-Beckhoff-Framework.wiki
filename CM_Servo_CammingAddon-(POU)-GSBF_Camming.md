@@ -17,7 +17,6 @@ Source: [GSBF_Camming/POUs/4_Control_Modules/CM_Servo_Camming/CM_Servo_CammingAd
 
 - [Class Diagram](#class-diagram)
 - [Outputs](#outputs)
-- [Properties](#properties)
 - [Methods](#methods)
 
 This CM is an AddOn. This CM must be used together with a CM_ServoX.<br>This CM adds the functionality to a CM_ServoX to use camming functions.
@@ -27,23 +26,15 @@ This CM is an AddOn. This CM must be used together with a CM_ServoX.<br>This CM 
 classDiagram
     class CM_Servo_CammingAddon {
         +q_bCamInSync : BOOL
-        +p_itfAxis : ITF_CM_Encoder_Base
-        +FB_init() : BOOL
         +m_CamIn()
         +m_CamScale()
         +m_Main()
     }
 
-    class FB_Base {
+    class CM_AddOnBase {
     }
 
-    CM_Servo_CammingAddon --|> FB_Base : extends
-
-    class ITF_CM_ServoAddOn {
-        <<interface>>
-    }
-
-    CM_Servo_CammingAddon ..|> ITF_CM_ServoAddOn : implements
+    CM_Servo_CammingAddon --|> CM_AddOnBase : extends
 ```
 
 
@@ -61,26 +52,8 @@ classDiagram
 
 
 
-## Properties
-| Name | Type | Inherited From | Description |
-| ---- | ---- | ---------- | ----------- |
-| `p_itfAxis` | `ITF_CM_Encoder_Base` |  |  |
 
 ## Methods
-<details>
-<summary><strong>FB_init</strong> → BOOL</summary>
-
-Module initialization, set initial data, set interface connection to base CM.
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `bInitRetains` | `BOOL` | INPUT | if TRUE, the retain variables are initialized (warm start / cold start) |
-| `bInCopyCode` | `BOOL` | INPUT | if TRUE, the instance afterwards gets moved into the copy code (online change) |
-| `i_itfCM_Encoder` | `ITF_CM_Encoder_Base` | INPUT | Interface to Axis |
-#### Returns
-**BOOL**
-</details>
 <details>
 <summary><strong>m_CamIn</strong></summary>
 

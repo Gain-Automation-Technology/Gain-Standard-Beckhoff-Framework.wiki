@@ -255,6 +255,22 @@
 
 
 <details>
+<summary>      📁 <a href="4_Control_Modules-AddOn-GSBF_Common">AddOn</a></summary>
+
+- [📄 CM_AddOnBase](CM_AddOnBase-(POU)-GSBF_Common)
+
+<details>
+<summary>        📁 <a href="4_Control_Modules-AddOn-_DUTs-GSBF_Common">_DUTs</a></summary>
+
+- [🔌 ITF_CM_AddOn](ITF_CM_AddOn-(ITF)-GSBF_Common)
+
+
+</details>
+
+
+</details>
+
+<details>
 <summary>      📁 <a href="4_Control_Modules-Base-GSBF_Common">Base</a></summary>
 
 - [📄 FB_CM_Base](FB_CM_Base-(POU)-GSBF_Common)
@@ -412,7 +428,6 @@
 <summary>          📁 <a href="4_Control_Modules-Motion-CM_Servo_Base-_DUTs-GSBF_Common">_DUTs</a></summary>
 
 - [🔌 ITF_CM_Servo_Base](ITF_CM_Servo_Base-(ITF)-GSBF_Common)
-- [🔌 ITF_CM_ServoAddOn](ITF_CM_ServoAddOn-(ITF)-GSBF_Common)
 
 
 </details>
@@ -1760,4 +1775,4 @@
 - [💡 Example Project](https://github.com/Gain-Automation-Technology/ExampleProject)
 
 ---
-*Generated: 14-08-2026 09:25 UTC+02:00*
+*Generated: 21-08-2026 16:08 UTC+02:00*

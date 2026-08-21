@@ -49,6 +49,7 @@ classDiagram
         +p_rstAxisRef : REFERENCE TO AXIS_REF [CM_Encoder_Base]
         +p_rstAxisStatus : REFERENCE TO ST_AxisStatus [CM_Encoder_Base]
         +p_stNcToPlc : NCTOPLC_AXIS_REF [CM_Encoder_Base]
+        +p_aitfAddOns : ARRAY[1..10] OF ITF_CM_AddOn [FB_CM_Base]
         +p_bReqEnable : BOOL [FB_CM_Base]
         +p_bReqReset : BOOL [FB_CM_Base]
         +p_bReqSimulation : BOOL [FB_CM_Base]
@@ -56,10 +57,9 @@ classDiagram
         +p_itfAlarmCollector : ITF_AlarmCollector [FB_CM_Base]
         +p_itfAlarmCollector_Parent : ITF_AlarmCollector [FB_CM_Base]
         +p_sInstancePath : T_MaxString [FB_Base]
-        +m_AddAddOn() : ITF_CM_ServoAddOn [CM_Encoder_Base]
         +m_CalculateBiasOffset() : LREAL [CM_Encoder_Base]
         +m_FastTask() : BOOL [CM_Encoder_Base]
-        +m_Main() : INT [CM_Encoder_Base]
+        +m_Main() : BOOL [CM_Encoder_Base]
         +m_NCReadParam() : BOOL [CM_Encoder_Base]
         +m_NCWriteBoolParam() : BOOL [CM_Encoder_Base]
         +m_NCWriteParam() : BOOL [CM_Encoder_Base]
@@ -69,6 +69,7 @@ classDiagram
         +m_setServoCommandError() [CM_Encoder_Base]
         +m_UpdateAxisState() [CM_Encoder_Base]
         +m_WritePositionBias() : BOOL [CM_Encoder_Base]
+        +m_AddAddOn() : ITF_CM_AddOn [FB_CM_Base]
     }
 
     class CM_Encoder_Base {
@@ -124,6 +125,7 @@ classDiagram
 | `p_rstAxisRef` | `REFERENCE TO AXIS_REF` | CM_Encoder_Base | Get reference of IQ_Axis |
 | `p_rstAxisStatus` | `REFERENCE TO ST_AxisStatus` | CM_Encoder_Base | Get reference of IQ_Axis.Status |
 | `p_stNcToPlc` | `NCTOPLC_AXIS_REF` | CM_Encoder_Base | Get values of NCTOPLC |
+| `p_aitfAddOns` | `ARRAY[1..10] OF ITF_CM_AddOn` | FB_CM_Base | Get all addons |
 | `p_bReqEnable` | `BOOL` | FB_CM_Base | Get 'Enabled' status. |
 | `p_bReqReset` | `BOOL` | FB_CM_Base | Request reset of all alarms. |
 | `p_bReqSimulation` | `BOOL` | FB_CM_Base | Simulation active status. |
@@ -133,18 +135,6 @@ classDiagram
 | `p_sInstancePath` | `T_MaxString` | FB_Base | Instance path of this FB. |
 
 ## Methods
-<details>
-<summary><strong>m_AddAddOn <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GSBF_Common">CM_Encoder_Base</a>)</em></strong> → <a href="ITF_CM_ServoAddOn-%28ITF%29-GSBF_Common">ITF_CM_ServoAddOn</a></summary>
-
-Add AddOn (I_CM_ServoAddOn)
-#### Parameters
-
-| Name | Type | Direction | Description |
-|------|------|-----------|-------------|
-| `i_itfAddOn` | `ITF_CM_ServoAddOn` | INPUT | Interface I_CM_ServoAddOn |
-#### Returns
-**ITF_CM_ServoAddOn**
-</details>
 <details>
 <summary><strong>m_CalculateBiasOffset <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GSBF_Common">CM_Encoder_Base</a>)</em></strong> → LREAL</summary>
 
@@ -165,11 +155,11 @@ Call all the fast task function blocks inside this method. <br>Returns TRUE when
 **BOOL**
 </details>
 <details>
-<summary><strong>m_Main <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GSBF_Common">CM_Encoder_Base</a>)</em></strong> → INT</summary>
+<summary><strong>m_Main <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GSBF_Common">CM_Encoder_Base</a>)</em></strong> → BOOL</summary>
 
 Main method of the Control Module
 #### Returns
-**INT**
+**BOOL**
 </details>
 <details>
 <summary><strong>m_NCReadParam <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GSBF_Common">CM_Encoder_Base</a>)</em></strong> → BOOL</summary>
@@ -281,4 +271,16 @@ Write position bias. <br>Uses the Beckhoff library function MC_Home.<br>Write th
 | `i_bForceReference` | `BOOL` | INPUT | Do allways a reference also when the axis is already referenced |
 #### Returns
 **BOOL**
+</details>
+<details>
+<summary><strong>m_AddAddOn <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong> → <a href="ITF_CM_AddOn-%28ITF%29-GSBF_Common">ITF_CM_AddOn</a></summary>
+
+Add AddOn (I_CM_ServoAddOn)
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_itfAddOn` | `ITF_CM_AddOn` | INPUT | Interface I_CM_AddOn |
+#### Returns
+**ITF_CM_AddOn**
 </details>

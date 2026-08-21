@@ -43,6 +43,7 @@ classDiagram
         +p_bStaRunningFwd : BOOL [CM_Motor_Base]
         +p_bStaRunningRev : BOOL [CM_Motor_Base]
         +p_bStaStandstill : BOOL [CM_Motor_Base]
+        +p_aitfAddOns : ARRAY[1..10] OF ITF_CM_AddOn [FB_CM_Base]
         +p_bReqEnable : BOOL [FB_CM_Base]
         +p_bReqReset : BOOL [FB_CM_Base]
         +p_bReqSimulation : BOOL [FB_CM_Base]
@@ -53,7 +54,8 @@ classDiagram
         +m_StartFwd() [CM_Motor_Base]
         +m_StartRev() [CM_Motor_Base]
         +m_Stop() [CM_Motor_Base]
-        +m_Main() [FB_CM_Base]
+        +m_AddAddOn() : ITF_CM_AddOn [FB_CM_Base]
+        +m_Main() : INT [FB_CM_Base]
     }
 
     class CM_Motor_Base {
@@ -102,6 +104,7 @@ classDiagram
 | `p_bStaRunningFwd` | `BOOL` | CM_Motor_Base | Get a BOOLEAN indicating whether the motor is moving forward or not |
 | `p_bStaRunningRev` | `BOOL` | CM_Motor_Base | Get a BOOLEAN indicating whether the motor is moving in reverse or not |
 | `p_bStaStandstill` | `BOOL` | CM_Motor_Base | Get a BOOLEAN indicating whether the motor is in standstill or not |
+| `p_aitfAddOns` | `ARRAY[1..10] OF ITF_CM_AddOn` | FB_CM_Base | Get all addons |
 | `p_bReqEnable` | `BOOL` | FB_CM_Base | Get 'Enabled' status. |
 | `p_bReqReset` | `BOOL` | FB_CM_Base | Request reset of all alarms. |
 | `p_bReqSimulation` | `BOOL` | FB_CM_Base | Simulation active status. |
@@ -127,7 +130,21 @@ Start moving the motor in reverse<br>Returns TRUE if motor is running in reverse
 Stop the motor. <br>Returns TRUE if motor has stopped.
 </details>
 <details>
-<summary><strong>m_Main <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong></summary>
+<summary><strong>m_AddAddOn <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong> → <a href="ITF_CM_AddOn-%28ITF%29-GSBF_Common">ITF_CM_AddOn</a></summary>
+
+Add AddOn (I_CM_ServoAddOn)
+#### Parameters
+
+| Name | Type | Direction | Description |
+|------|------|-----------|-------------|
+| `i_itfAddOn` | `ITF_CM_AddOn` | INPUT | Interface I_CM_AddOn |
+#### Returns
+**ITF_CM_AddOn**
+</details>
+<details>
+<summary><strong>m_Main <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong> → INT</summary>
 
 Main method of the FB
+#### Returns
+**INT**
 </details>
