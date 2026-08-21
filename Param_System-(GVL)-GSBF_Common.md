@@ -17,6 +17,8 @@ classDiagram
         <<GVL Parameters>>
         UINT c_nMaxNrOfProgramErrors = 10
         UINT c_nMaxNrOfChilds = 100
+        BOOL c_bEnableLinkChecks = FALSE
+        BOOL c_bEnablePopupAtProgrammError = FALSE
     }
 
     %% Styling
@@ -31,4 +33,6 @@ classDiagram
 | ---- | ---- | ---- | ----------- | ------- |
 | `c_nMaxNrOfProgramErrors` |`UINT`| `10` | Maximum number of program errors written to the log-file |FB_ProgramError|
 | `c_nMaxNrOfChilds` |`UINT`| `100` | Maximum number of child each function block can have |-|
+| `c_bEnableLinkChecks` |`BOOL`| `FALSE` | Enable programm errors at missing hardware links |FB_CM_ServoAX5000_Hardware, FB_CM_ServoStepper_Hardware, FB_CM_ServoEL72xx_Hardware, FB_CM_ServoAX8000_Hardware|
+| `c_bEnablePopupAtProgrammError` |`BOOL`| `FALSE` | Show a Twincat popup at a programm error |FB_ProgramError|
 

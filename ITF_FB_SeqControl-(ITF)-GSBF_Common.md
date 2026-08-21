@@ -22,6 +22,7 @@ classDiagram
         <<interface>>
         +p_bStaEntry : BOOL
         +p_bStaError : BOOL
+        +p_bStaExit : BOOL
         +p_bStaIdle : BOOL
         +p_bStaReady : BOOL
         +p_nActStep : INT
@@ -41,6 +42,7 @@ classDiagram
 | ---- | ---- | ----------- |
 | `p_bStaEntry` | `BOOL` | Entry of step is active, First pc scan a sequencer step is called |
 | `p_bStaError` | `BOOL` | Entry of step is active, First pc scan a sequencer step is called |
+| `p_bStaExit` | `BOOL` | Exit of a step is active |
 | `p_bStaIdle` | `BOOL` | Idle step is active |
 | `p_bStaReady` | `BOOL` | Entry of step is active, First pc scan a sequencer step is called |
 | `p_nActStep` | `INT` | Active step number |

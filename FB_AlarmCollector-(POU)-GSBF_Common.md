@@ -36,6 +36,7 @@ classDiagram
         +p_bStaDisabled : BOOL
         +p_bStaRaised : BOOL
         +p_eAlarmState : E_Alarm_Severity
+        +p_eHandlersAlarmState : E_Alarm_Severity
         +p_itfParentCollector : ITF_AlarmCollector
         +p_nStaNrOfAlarmHandlers : UINT
         +p_raitfAlarmHandlers : REFERENCE TO ARRAY[1..Param_Alarms.c_nMaxHandlersPerCollector] OF ITF_AlarmHandler
@@ -89,6 +90,7 @@ classDiagram
 | `p_bStaDisabled` | `BOOL` |  | If true, the alarmcollector is disabled. |
 | `p_bStaRaised` | `BOOL` |  | An alarm is raised |
 | `p_eAlarmState` | `E_Alarm_Severity` |  | Highest active alarm state |
+| `p_eHandlersAlarmState` | `E_Alarm_Severity` |  | Highest active alarm state for the handlers attached to the collector |
 | `p_itfParentCollector` | `ITF_AlarmCollector` |  | Get the parent of this collector |
 | `p_nStaNrOfAlarmHandlers` | `UINT` |  | Actual number of assigned alarm handlers to the list of alarm handlers |
 | `p_raitfAlarmHandlers` | `REFERENCE TO ARRAY[1..Param_Alarms.c_nMaxHandlersPerCollector] OF ITF_AlarmHandler` |  | Reference to list of interfaces of alarm handlers |

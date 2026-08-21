@@ -7,7 +7,7 @@
 
 [Home](Home) · [Interfaces](Interfaces) · [GSBF_Common](GSBF_Common-library)
 
-Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_ServoVirtual/_DUTs/ITF_CM_ServoVirtual.TcIO](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/4_Control_Modules/Motion/CM_ServoVirtual/_DUTs/ITF_CM_ServoVirtual.TcIO)
+Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Servo_Virtual/_DUTs/ITF_CM_ServoVirtual.TcIO](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/4_Control_Modules/Motion/CM_Servo_Virtual/_DUTs/ITF_CM_ServoVirtual.TcIO)
 
 ## Contents
 
