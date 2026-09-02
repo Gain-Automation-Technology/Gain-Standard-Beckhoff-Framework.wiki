@@ -28,5 +28,5 @@ classDiagram
 
 | Name | Type | Init | Description | Used By |
 | ---- | ---- | ---- | ----------- | ------- |
-| `c_bIOLoggerEnable` |`BOOL`| `FALSE` | Write data of digital and analoge IO to the logger |FB_DigitalInput, FB_DigitalOutput, FB_AnalogOutput, FB_AnalogInput|
+| `c_bIOLoggerEnable` |`BOOL`| `FALSE` | Write data of digital and analoge IO to the logger |FB_AnalogInput, FB_AnalogOutput, FB_DigitalInput, FB_DigitalOutput|
 
