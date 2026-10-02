@@ -2,22 +2,23 @@
 
 Below are the latest releases for each GSBF library.
 
-## GSBF_Common — GSBF_Common v1.4.0.0
-- **Tag:** v1.4.0.0
-- **Published:** 21-08-2026
-- **Release URL:** [View on GitHub](https://github.com/Gain-Automation-Technology/GSBF_Common/releases/tag/v1.4.0.0)
+## GSBF_Common — GSBF_Common v1.5.0.0
+- **Tag:** v1.5.0.0
+- **Published:** 02-10-2026
+- **Release URL:** [View on GitHub](https://github.com/Gain-Automation-Technology/GSBF_Common/releases/tag/v1.5.0.0)
 
-<!-- Release notes generated using configuration in .github/release.yml at 02d45c7d97fd3afc7cb5e8ba222f392c7c91704b -->
+<!-- Release notes generated using configuration in .github/release.yml at 585a01ca5bb53d78111032b89e49cd527423c2a7 -->
 
 ## What's Changed
+### Breaking Changes 🛠
+* Removed output q_stStaPackML from PackML by @MarcoConradsGain in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/152
+### Bug Fixes 🪲
+* Only show drive alarms when the NC gives a specific error (18000) by @MarcoConradsGain in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/151
 ### Other Changes
-* 139 add an option to add an add on to a control module by @MarcoConradsGain in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/145
-* Move addon option from CM_Encoder to CM_Base by @MarcoConradsGain in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/146
-* Cherry pick missing updates by @MarcoConradsGain in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/148
-* Fix missing updates by @MarcoConradsGain in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/149
+* Release v1.5.0 by @dlkuiper in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/153
 
 
-**Full Changelog**: https://github.com/Gain-Automation-Technology/GSBF_Common/compare/v1.3.1.0...v1.4.0.0
+**Full Changelog**: https://github.com/Gain-Automation-Technology/GSBF_Common/compare/v1.4.0.0...v1.5.0.0
 
 ---
 ## GSBF_License — GSBF_License v1.1.0.0
