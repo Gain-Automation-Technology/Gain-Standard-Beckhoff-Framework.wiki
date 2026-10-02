@@ -17,7 +17,6 @@ Source: [GSBF_Common/POUs/3_Equipment_Modules/Base/FB_EM_PackML_Base.TcPOU](http
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
-- [Outputs](#outputs)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -33,7 +32,6 @@ classDiagram
         +i_bStaSafetyOk : BOOL [FB_EM_Base]
         +i_bReqSimulation : BOOL [FB_EM_Base]
         +i_itfAlarmCollector_Parent : ITF_AlarmCollector [FB_EM_Base]
-        +q_stStaPackML : ST_PackML_Status
         +p_itfPackML_Parent : ITF_PackML_Parent
         +p_bReqEnable : BOOL [FB_EM_Base]
         +p_bReqReset : BOOL [FB_EM_Base]
@@ -70,10 +68,6 @@ classDiagram
 
 
 
-## Outputs
-| Name | Type | Inherited From | Description |
-| ---- | ---- | -------------- | ----------- |
-| `q_stStaPackML` | `ST_PackML_Status` |  | PackML status |
 
 
 

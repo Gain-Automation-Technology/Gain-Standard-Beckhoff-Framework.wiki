@@ -17,7 +17,6 @@ Source: [GSBF_Common/POUs/2_Units/Base/FB_UN_PackML_Base.TcPOU](https://github.c
 
 - [Class Diagram](#class-diagram)
 - [Inputs](#inputs)
-- [Outputs](#outputs)
 - [Properties](#properties)
 - [Methods](#methods)
 
@@ -32,7 +31,6 @@ classDiagram
         +i_bReqReset : BOOL [FB_UN_Base]
         +i_bReqSimulation : BOOL [FB_UN_Base]
         +i_itfAlarmCollector_Parent : ITF_AlarmCollector [FB_UN_Base]
-        +q_stStaPackML : ST_PackML_Status
         +p_itfPackML_Parent : ITF_PackML_StatusManager
         +p_rstCommand : Reference to ST_PackML_Command
         +p_rstStaPackML : REFERENCE TO ST_PackML_Status
@@ -69,10 +67,6 @@ classDiagram
 
 
 
-## Outputs
-| Name | Type | Inherited From | Description |
-| ---- | ---- | -------------- | ----------- |
-| `q_stStaPackML` | `ST_PackML_Status` |  | PackML status |
 
 
 
