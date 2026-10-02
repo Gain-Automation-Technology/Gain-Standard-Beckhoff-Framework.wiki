@@ -1,15 +1,9 @@
+[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-<div style="margin-bottom: 12px;">
-	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
-</div>
-
-[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
-
-Source: [GSBF_Common/POUs/5_Auxiliary/IO/DigitalInput/FB_DigitalInput.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/IO/DigitalInput/FB_DigitalInput.TcPOU)
+Source: [GSBF_Common/POUs/5_Auxiliary/IO/DigitalInput/FB_DigitalInput.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/5_Auxiliary/IO/DigitalInput/FB_DigitalInput.TcPOU)
 
 
 # FB_DigitalInput (FUNCTION_BLOCK)
-
 
 
 
@@ -19,7 +13,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/DigitalInput/FB_DigitalInput.TcPOU](htt
 - [Properties](#properties)
 - [Methods](#methods)
 
-This functionblock reads in the digital input<br>The Function can invert and filters (on- and off-delay times) to the digital input according to the configuration (ST_DigitalInput_Config). <br>It also gives One Shot Rising (OSR) and One Shot Falling (OSF) as output, filtered and unfiltered. <br>Locally, simulation value can be set to overwrite the hardware value
+This functionblock reads in the digital input<br><br>The Function can invert and filters (on- and off-delay times) to the digital input according to the configuration (ST_DigitalInput_Config). <br>It also gives One Shot Rising (OSR) and One Shot Falling (OSF) as output, filtered and unfiltered. <br>Locally, simulation value can be set to overwrite the hardware value
 
 ## Class Diagram
 ```mermaid
@@ -33,9 +27,9 @@ classDiagram
         +p_bStaValueRawOsr : BOOL
         +p_itfConfig : ITF_DigitalInput_Config
         +p_sInstancePath : T_MaxString [FB_Base]
-        +m_Force()
+        +m_Force() : BOOL
         +m_Main()
-        +m_Simulation()
+        +m_Simulation() : BOOL
     }
 
     class FB_BaseExt {
@@ -75,7 +69,7 @@ classDiagram
 
 ## Methods
 <details>
-<summary><strong>m_Force</strong></summary>
+<summary><strong>m_Force</strong> → BOOL</summary>
 
 Method to turn the forcing on and set force value with i_bValue, overrules simulation mode.<br>Returns TRUE if forcing is turned ON.
 #### Parameters
@@ -84,6 +78,8 @@ Method to turn the forcing on and set force value with i_bValue, overrules simul
 |------|------|-----------|-------------|
 | `i_bForce` | `BOOL` | INPUT | Set in force mode |
 | `i_bValue` | `BOOL` | INPUT | force value |
+#### Returns
+**BOOL**
 </details>
 <details>
 <summary><strong>m_Main</strong></summary>
@@ -91,7 +87,7 @@ Method to turn the forcing on and set force value with i_bValue, overrules simul
 Main method of the FB
 </details>
 <details>
-<summary><strong>m_Simulation</strong></summary>
+<summary><strong>m_Simulation</strong> → BOOL</summary>
 
 Method to turn the simulation on and set simulation value with i_bValue.<br>Returns TRUE if simulation is turned ON.
 #### Parameters
@@ -100,4 +96,6 @@ Method to turn the simulation on and set simulation value with i_bValue.<br>Retu
 |------|------|-----------|-------------|
 | `i_bSimulate` | `BOOL` | INPUT | Set in simulation mode |
 | `i_bValue` | `BOOL` | INPUT | Simulation value |
+#### Returns
+**BOOL**
 </details>

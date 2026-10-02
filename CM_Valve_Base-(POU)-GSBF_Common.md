@@ -1,15 +1,9 @@
+[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-<div style="margin-bottom: 12px;">
-	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
-</div>
-
-[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
-
-Source: [GSBF_Common/POUs/4_Control_Modules/Valve/CM_Valve_Base/CM_Valve_Base.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/4_Control_Modules/Valve/CM_Valve_Base/CM_Valve_Base.TcPOU)
+Source: [GSBF_Common/POUs/4_Control_Modules/Valve/CM_Valve_Base/CM_Valve_Base.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/4_Control_Modules/Valve/CM_Valve_Base/CM_Valve_Base.TcPOU)
 
 
 # CM_Valve_Base (FUNCTION_BLOCK)
-
 
 
 
@@ -20,7 +14,7 @@ Source: [GSBF_Common/POUs/4_Control_Modules/Valve/CM_Valve_Base/CM_Valve_Base.Tc
 - [Properties](#properties)
 - [Methods](#methods)
 
-CM_Valve is used for controlling a Valve. This can be a single valve as wel as bistable valve.<br>Several config bits are used to configure the valve and the 2 feedbacksignals.<br>If the feedbacksignals are configured as FALSE, feedbacksignals are simulated trough a timer.<br>2 corresponding inputs and 2 corresponding outputs are defined in the code.<br>These 2 inputs and 2 outputs has to be linked to be able to use them.
+CM_Valve is used for controlling a Valve. This can be a single valve as wel as bistable valve.<br>Several config bits are used to configure the valve and the 2 feedbacksignals.<br>If the feedbacksignals are configured as FALSE, feedbacksignals are simulated trough a timer.<br><br>2 corresponding inputs and 2 corresponding outputs are defined in the code.<br>These 2 inputs and 2 outputs has to be linked to be able to use them.
 
 ## Class Diagram
 ```mermaid
@@ -41,11 +35,11 @@ classDiagram
         +p_itfAlarmCollector : ITF_AlarmCollector [FB_CM_Base]
         +p_itfAlarmCollector_Parent : ITF_AlarmCollector [FB_CM_Base]
         +p_sInstancePath : T_MaxString [FB_Base]
-        +m_Off()
-        +m_On()
-        +m_Release()
-        +m_AddAddOn() : ITF_CM_AddOn [FB_CM_Base]
-        +m_Main() : INT [FB_CM_Base]
+        +m_Off() : BOOL
+        +m_On() : BOOL
+        +m_Release() : BOOL
+        +m_AddAddOn() [FB_CM_Base]
+        +m_Main() [FB_CM_Base]
     }
 
     class FB_CM_Base {
@@ -95,22 +89,28 @@ classDiagram
 
 ## Methods
 <details>
-<summary><strong>m_Off</strong></summary>
+<summary><strong>m_Off</strong> → BOOL</summary>
 
 Switch the valve off. <br>Returns TRUE if Valvue is in OFF position
+#### Returns
+**BOOL**
 </details>
 <details>
-<summary><strong>m_On</strong></summary>
+<summary><strong>m_On</strong> → BOOL</summary>
 
 Switch the valve on. <br>Returns TRUE IF Valvue is in ON position.
+#### Returns
+**BOOL**
 </details>
 <details>
-<summary><strong>m_Release</strong></summary>
+<summary><strong>m_Release</strong> → BOOL</summary>
 
 Release the valve, the commands s_bCmdOn and s_bCmdOff will both be set to FALSE. <br> Returns TRUE if valve is in released or unknown position
+#### Returns
+**BOOL**
 </details>
 <details>
-<summary><strong>m_AddAddOn <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong> → <a href="ITF_CM_AddOn-%28ITF%29-GSBF_Common">ITF_CM_AddOn</a></summary>
+<summary><strong>m_AddAddOn <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong></summary>
 
 Add AddOn (I_CM_ServoAddOn)
 #### Parameters
@@ -118,13 +118,9 @@ Add AddOn (I_CM_ServoAddOn)
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_itfAddOn` | `ITF_CM_AddOn` | INPUT | Interface I_CM_AddOn |
-#### Returns
-**ITF_CM_AddOn**
 </details>
 <details>
-<summary><strong>m_Main <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong> → INT</summary>
+<summary><strong>m_Main <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong></summary>
 
 Main method of the FB
-#### Returns
-**INT**
 </details>

@@ -1,13 +1,9 @@
+[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-<div style="margin-bottom: 12px;">
-	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
-</div>
+Source: [GSBF_Common/POUs/5_Auxiliary/IO/DigitalInput/_DUTs/ITF_DigitalInput.TcIO](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/5_Auxiliary/IO/DigitalInput/_DUTs/ITF_DigitalInput.TcIO)
 
-# ITF_DigitalInput (INTERFACE)
 
-[Home](Home) · [Interfaces](Interfaces) · [GSBF_Common](GSBF_Common-library)
-
-Source: [GSBF_Common/POUs/5_Auxiliary/IO/DigitalInput/_DUTs/ITF_DigitalInput.TcIO](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/IO/DigitalInput/_DUTs/ITF_DigitalInput.TcIO)
+# ITF_DigitalInput (ITF)
 
 ## Contents
 
@@ -53,7 +49,8 @@ classDiagram
 <details>
 <summary><strong>m_Force</strong> → BOOL</summary>
 
-Auto-generated description for Force (returns BOOL).
+Method to turn the forcing on and set force value with i_bValue, overrules simulation mode.
+Returns TRUE if forcing is turned ON.
 
 #### Parameters
 
@@ -63,13 +60,15 @@ Auto-generated description for Force (returns BOOL).
 | `i_bValue` | `BOOL` | INPUT | force value |
 
 #### Returns
-**BOOL** - s BOOL).
+**BOOL** - Method to turn the forcing on and set force value with i_bValue, overrules simulation mode.
+Returns TRUE if forcing is turned ON.
 </details>
 
 <details>
 <summary><strong>m_Simulation</strong> → BOOL</summary>
 
-Auto-generated description for Simulation (returns BOOL).
+Method to turn the simulation on and set simulation value with i_bValue.
+Returns TRUE if simulation is turned ON.
 
 #### Parameters
 
@@ -79,6 +78,7 @@ Auto-generated description for Simulation (returns BOOL).
 | `i_bValue` | `BOOL` | INPUT | Simulation value |
 
 #### Returns
-**BOOL** - s BOOL).
+**BOOL** - Method to turn the simulation on and set simulation value with i_bValue.
+Returns TRUE if simulation is turned ON.
 </details>
 

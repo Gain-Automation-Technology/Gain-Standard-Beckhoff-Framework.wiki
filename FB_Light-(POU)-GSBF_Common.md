@@ -1,15 +1,9 @@
+[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-<div style="margin-bottom: 12px;">
-	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
-</div>
-
-[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
-
-Source: [GSBF_Common/POUs/5_Auxiliary/IO/Light/FB_Light.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/IO/Light/FB_Light.TcPOU)
+Source: [GSBF_Common/POUs/5_Auxiliary/IO/Light/FB_Light.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/5_Auxiliary/IO/Light/FB_Light.TcPOU)
 
 
 # FB_Light (FUNCTION_BLOCK)
-
 
 
 
@@ -21,7 +15,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/Light/FB_Light.TcPOU](https://github.co
 - [Properties](#properties)
 - [Methods](#methods)
 
-This functionblock controls a light.<br>The Function enables the user to turn a light on or off. It also enables to flash the light with the help of ST_Light_Config. <br>The time the light is on and/or off can be set for each.
+This functionblock controls a light.<br><br>The Function enables the user to turn a light on or off. It also enables to flash the light with the help of ST_Light_Config. <br>The time the light is on and/or off can be set for each.
 
 ## Class Diagram
 ```mermaid

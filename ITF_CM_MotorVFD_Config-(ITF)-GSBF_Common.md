@@ -1,13 +1,9 @@
+[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-<div style="margin-bottom: 12px;">
-	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
-</div>
+Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorVFD/_Config/ITF_CM_MotorVFD_Config.TcIO](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorVFD/_Config/ITF_CM_MotorVFD_Config.TcIO)
 
-# ITF_CM_MotorVFD_Config (INTERFACE)
 
-[Home](Home) · [Interfaces](Interfaces) · [GSBF_Common](GSBF_Common-library)
-
-Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorVFD/_Config/ITF_CM_MotorVFD_Config.TcIO](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorVFD/_Config/ITF_CM_MotorVFD_Config.TcIO)
+# ITF_CM_MotorVFD_Config (ITF)
 
 ## Contents
 

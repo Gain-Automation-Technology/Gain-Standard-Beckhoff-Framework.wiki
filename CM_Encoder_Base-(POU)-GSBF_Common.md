@@ -1,15 +1,9 @@
+[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-<div style="margin-bottom: 12px;">
-	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
-</div>
-
-[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
-
-Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Encoder_Base/CM_Encoder_Base.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/4_Control_Modules/Motion/CM_Encoder_Base/CM_Encoder_Base.TcPOU)
+Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Encoder_Base/CM_Encoder_Base.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/4_Control_Modules/Motion/CM_Encoder_Base/CM_Encoder_Base.TcPOU)
 
 
 # CM_Encoder_Base (FUNCTION_BLOCK)
-
 
 
 
@@ -54,19 +48,19 @@ classDiagram
         +p_itfAlarmCollector : ITF_AlarmCollector [FB_CM_Base]
         +p_itfAlarmCollector_Parent : ITF_AlarmCollector [FB_CM_Base]
         +p_sInstancePath : T_MaxString [FB_Base]
-        +m_CalculateBiasOffset()
-        +m_FastTask()
+        +m_CalculateBiasOffset() : BOOL
+        +m_FastTask() : BOOL
         +m_Main()
-        +m_NCReadParam()
-        +m_NCWriteBoolParam()
-        +m_NCWriteParam()
-        +m_ResetCalibration()
-        +m_SetHomed()
-        +m_SetPosition()
-        +m_setServoCommandError()
+        +m_NCReadParam() : BOOL
+        +m_NCWriteBoolParam() : BOOL
+        +m_NCWriteParam() : BOOL
+        +m_ResetCalibration() : BOOL
+        +m_SetHomed() : BOOL
+        +m_SetPosition() : BOOL
+        +m_SetServoCommandError()
         +m_UpdateAxisState()
-        +m_WritePositionBias()
-        +m_AddAddOn() : ITF_CM_AddOn [FB_CM_Base]
+        +m_WritePositionBias() : BOOL
+        +m_AddAddOn() [FB_CM_Base]
     }
 
     class FB_CM_Base {
@@ -129,7 +123,7 @@ classDiagram
 
 ## Methods
 <details>
-<summary><strong>m_CalculateBiasOffset</strong></summary>
+<summary><strong>m_CalculateBiasOffset</strong> → BOOL</summary>
 
 Calibrate the axis <br>Returns TRUE when calculation is ready.
 #### Parameters
@@ -137,11 +131,15 @@ Calibrate the axis <br>Returns TRUE when calculation is ready.
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `q_fStaBiasOffset` | `LREAL` | OUTPUT | Status bias offset |
+#### Returns
+**BOOL**
 </details>
 <details>
-<summary><strong>m_FastTask</strong></summary>
+<summary><strong>m_FastTask</strong> → BOOL</summary>
 
 Call all the fast task function blocks inside this method. <br>Returns TRUE when method is called
+#### Returns
+**BOOL**
 </details>
 <details>
 <summary><strong>m_Main</strong></summary>
@@ -149,7 +147,7 @@ Call all the fast task function blocks inside this method. <br>Returns TRUE when
 Main method of the Control Module
 </details>
 <details>
-<summary><strong>m_NCReadParam</strong></summary>
+<summary><strong>m_NCReadParam</strong> → BOOL</summary>
 
 Reads the parameter indicated by the parameter number.<br>Uses the Beckhoff library function MC_ReadParameter<br>Returns TRUE when parameter is read.
 #### Parameters
@@ -160,9 +158,11 @@ Reads the parameter indicated by the parameter number.<br>Uses the Beckhoff libr
 | `i_nParameterNumber` | `INT` | INPUT | Parameter number to read |
 | `q_fValue` | `LREAL` | OUTPUT | Readed parameter value |
 | `q_bError` | `BOOL` | OUTPUT | Reading error |
+#### Returns
+**BOOL**
 </details>
 <details>
-<summary><strong>m_NCWriteBoolParam</strong></summary>
+<summary><strong>m_NCWriteBoolParam</strong> → BOOL</summary>
 
 Writes the value given as input to the BOOL-parameter indicated by the parameter number.<br>Uses the Beckhoff library function MC_WriteBoolParameter<br>Returns TRUE when BOOL parameter is written.
 #### Parameters
@@ -173,9 +173,11 @@ Writes the value given as input to the BOOL-parameter indicated by the parameter
 | `i_nParameterNumber` | `INT` | INPUT | Parameter number to write |
 | `i_bParaBoolValue` | `BOOL` | INPUT | Value to write |
 | `q_bError` | `BOOL` | OUTPUT | Writing error |
+#### Returns
+**BOOL**
 </details>
 <details>
-<summary><strong>m_NCWriteParam</strong></summary>
+<summary><strong>m_NCWriteParam</strong> → BOOL</summary>
 
 Writes the value given as input to the parameter indicated by the parameter number.<br>Uses the Beckhoff library function MC_WriteParameter<br>Returns TRUE when parameter is written.
 #### Parameters
@@ -186,9 +188,11 @@ Writes the value given as input to the parameter indicated by the parameter numb
 | `i_nParameterNumber` | `INT` | INPUT | Parameter number to write |
 | `i_nParaLRealValue` | `LREAL` | INPUT | Value to write |
 | `q_bError` | `BOOL` | OUTPUT | Writing error |
+#### Returns
+**BOOL**
 </details>
 <details>
-<summary><strong>m_ResetCalibration</strong></summary>
+<summary><strong>m_ResetCalibration</strong> → BOOL</summary>
 
 Reset the reference without performing any motion or changing the position.<br>Uses the Beckhoff library function MC_Home<br>Returns TRUE when calibration/reference is reset.
 #### Parameters
@@ -196,9 +200,11 @@ Reset the reference without performing any motion or changing the position.<br>U
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_bCmdExecute` | `BOOL` | INPUT | Re-start sequencer, one cycle high |
+#### Returns
+**BOOL**
 </details>
 <details>
-<summary><strong>m_SetHomed</strong></summary>
+<summary><strong>m_SetHomed</strong> → BOOL</summary>
 
 Set the reference without performing any motion or changing position.<br>Uses the Beckhoff library function MC_Home<br> Returns TRUE if reference is set.
 #### Parameters
@@ -206,9 +212,11 @@ Set the reference without performing any motion or changing position.<br>Uses th
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_bCmdExecute` | `BOOL` | INPUT | Re-start sequencer, one cycle high |
+#### Returns
+**BOOL**
 </details>
 <details>
-<summary><strong>m_SetPosition</strong></summary>
+<summary><strong>m_SetPosition</strong> → BOOL</summary>
 
 Set the actual Position with i_fPosition.<br>Uses the Beckhoff library function MC_SetPosition<br>Returns TRUE if actual position is set with i_fPosition
 #### Parameters
@@ -218,11 +226,13 @@ Set the actual Position with i_fPosition.<br>Uses the Beckhoff library function 
 | `i_bCmdExecute` | `BOOL` | INPUT | Re-start sequencer, one cycle high |
 | `i_fPosition` | `LREAL` | INPUT | New actual position |
 | `i_bMode` | `BOOL` | INPUT | Relative =True, Absolute = False(Default) |
+#### Returns
+**BOOL**
 </details>
 <details>
-<summary><strong>m_setServoCommandError</strong></summary>
+<summary><strong>m_SetServoCommandError</strong></summary>
 
-Auto-generated description for setServoCommandError.
+Auto-generated description for SetServoCommandError.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -235,7 +245,7 @@ Auto-generated description for setServoCommandError.
 Update the axis state.
 </details>
 <details>
-<summary><strong>m_WritePositionBias</strong></summary>
+<summary><strong>m_WritePositionBias</strong> → BOOL</summary>
 
 Write position bias. <br>Uses the Beckhoff library function MC_Home.<br>Write the bias ('AxisEncoderOffset') from 'i_stConfig.fSetReferencePos)' to the axis.<br><br>Returns TRUE if servo is referenced AND ready to move.
 #### Parameters
@@ -244,9 +254,11 @@ Write position bias. <br>Uses the Beckhoff library function MC_Home.<br>Write th
 |------|------|-----------|-------------|
 | `i_bCmdExecute` | `BOOL` | INPUT | Re-start sequencer, one cycle high |
 | `i_bForceReference` | `BOOL` | INPUT | Do allways a reference also when the axis is already referenced |
+#### Returns
+**BOOL**
 </details>
 <details>
-<summary><strong>m_AddAddOn <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong> → <a href="ITF_CM_AddOn-%28ITF%29-GSBF_Common">ITF_CM_AddOn</a></summary>
+<summary><strong>m_AddAddOn <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong></summary>
 
 Add AddOn (I_CM_ServoAddOn)
 #### Parameters
@@ -254,6 +266,4 @@ Add AddOn (I_CM_ServoAddOn)
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_itfAddOn` | `ITF_CM_AddOn` | INPUT | Interface I_CM_AddOn |
-#### Returns
-**ITF_CM_AddOn**
 </details>

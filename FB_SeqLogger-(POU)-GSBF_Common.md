@@ -1,15 +1,9 @@
+[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-<div style="margin-bottom: 12px;">
-	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
-</div>
-
-[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
-
-Source: [GSBF_Common/POUs/5_Auxiliary/Sequence/FB_SeqLogger.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/Sequence/FB_SeqLogger.TcPOU)
+Source: [GSBF_Common/POUs/5_Auxiliary/Sequence/FB_SeqLogger.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/5_Auxiliary/Sequence/FB_SeqLogger.TcPOU)
 
 
 # FB_SeqLogger (FUNCTION_BLOCK)
-
 
 
 
@@ -21,7 +15,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Sequence/FB_SeqLogger.TcPOU](https://githu
 - [Properties](#properties)
 - [Methods](#methods)
 
-/  Funtion to be called to print a message as an event of Windows<br>/  Only prints a message when sequencer is changing it's case
+Funtion to be called to print a message as an event of Windows<br>Only prints a message when sequencer is changing it's case
 
 ## Class Diagram
 ```mermaid

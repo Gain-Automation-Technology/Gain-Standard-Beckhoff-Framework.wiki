@@ -1,15 +1,9 @@
+[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-<div style="margin-bottom: 12px;">
-	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
-</div>
-
-[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
-
-Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_ServoAX8000/CM_ServoAX8000.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/4_Control_Modules/Motion/CM_ServoAX8000/CM_ServoAX8000.TcPOU)
+Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_ServoAX8000/CM_ServoAX8000.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/4_Control_Modules/Motion/CM_ServoAX8000/CM_ServoAX8000.TcPOU)
 
 
 # CM_ServoAX8000 (FUNCTION_BLOCK)
-
 
 
 
@@ -84,13 +78,13 @@ classDiagram
         +p_sInstancePath : T_MaxString [FB_Base]
         +m_BrakeLock()
         +m_BrakeUnLock()
-        +m_Home()
+        +m_Home() : BOOL
         +m_Main()
         +m_EmrStop() : BOOL [CM_Servo_Base]
         +m_FastTask() : BOOL [CM_Servo_Base]
         +m_GearIn() : BOOL [CM_Servo_Base]
         +m_GearInDyn() : BOOL [CM_Servo_Base]
-        +m_GearInDynGearRatio() : LREAL [CM_Servo_Base]
+        +m_GearInDynGearRatio() : BOOL [CM_Servo_Base]
         +m_GearInMultiMaster() : BOOL [CM_Servo_Base]
         +m_GearOut() : BOOL [CM_Servo_Base]
         +m_Halt() : BOOL [CM_Servo_Base]
@@ -99,20 +93,20 @@ classDiagram
         +m_MoveRelative() : BOOL [CM_Servo_Base]
         +m_MoveSuperImposed() : BOOL [CM_Servo_Base]
         +m_MoveVelocity() : BOOL [CM_Servo_Base]
-        +m_PowerOff() [CM_Servo_Base]
-        +m_PowerOn() [CM_Servo_Base]
+        +m_PowerOff() : BOOL [CM_Servo_Base]
+        +m_PowerOn() : BOOL [CM_Servo_Base]
         +m_Stop() : BOOL [CM_Servo_Base]
-        +m_UpdateAxisState() : TON [CM_Servo_Base]
-        +m_CalculateBiasOffset() : LREAL [CM_Encoder_Base]
+        +m_UpdateAxisState() [CM_Servo_Base]
+        +m_CalculateBiasOffset() : BOOL [CM_Encoder_Base]
         +m_NCReadParam() : BOOL [CM_Encoder_Base]
         +m_NCWriteBoolParam() : BOOL [CM_Encoder_Base]
         +m_NCWriteParam() : BOOL [CM_Encoder_Base]
         +m_ResetCalibration() : BOOL [CM_Encoder_Base]
         +m_SetHomed() : BOOL [CM_Encoder_Base]
         +m_SetPosition() : BOOL [CM_Encoder_Base]
-        +m_setServoCommandError() [CM_Encoder_Base]
+        +m_SetServoCommandError() [CM_Encoder_Base]
         +m_WritePositionBias() : BOOL [CM_Encoder_Base]
-        +m_AddAddOn() : ITF_CM_AddOn [FB_CM_Base]
+        +m_AddAddOn() [FB_CM_Base]
     }
 
     class CM_Servo_Base {
@@ -213,7 +207,7 @@ Locks the brake of the servo.
 Unlocks the brake of the servo.
 </details>
 <details>
-<summary><strong>m_Home</strong></summary>
+<summary><strong>m_Home</strong> → BOOL</summary>
 
 Move/Home to the reference position. <br>Uses the Beckhoff library function MC_Home.<br>Do a reference run by using the Beckhoff library function MC_Home.<br><br>Returns TRUE if servo is referenced AND ready to move.
 #### Parameters
@@ -227,6 +221,8 @@ Move/Home to the reference position. <br>Uses the Beckhoff library function MC_H
 | `i_fPosition` | `LREAL` | INPUT | New position |
 | `i_stOptions` | `ST_HomingOptions` | INPUT | Data structure containing additional, rarely used parameters. The input can normally remain open. |
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
+#### Returns
+**BOOL**
 </details>
 <details>
 <summary><strong>m_Main</strong></summary>
@@ -291,7 +287,7 @@ Activates a linear master-slave coupling (gear coupling). The gear ratio can be 
 **BOOL**
 </details>
 <details>
-<summary><strong>m_GearInDynGearRatio <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GSBF_Common">CM_Servo_Base</a>)</em></strong> → LREAL</summary>
+<summary><strong>m_GearInDynGearRatio <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GSBF_Common">CM_Servo_Base</a>)</em></strong> → BOOL</summary>
 
 Set new gear ratio. <br>Uses the Beckhoff library function MC_GearInDyn <br>Returns TRUE if gear ratio was set successfully
 #### Parameters
@@ -301,7 +297,7 @@ Set new gear ratio. <br>Uses the Beckhoff library function MC_GearInDyn <br>Retu
 | `i_fGearRatio` | `LREAL` | INPUT | New gear ratio |
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 #### Returns
-**LREAL**
+**BOOL**
 </details>
 <details>
 <summary><strong>m_GearInMultiMaster <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GSBF_Common">CM_Servo_Base</a>)</em></strong> → BOOL</summary>
@@ -456,14 +452,18 @@ Start forwards movement. Give acceleration, deceleration, jerk, and speed as inp
 **BOOL**
 </details>
 <details>
-<summary><strong>m_PowerOff <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GSBF_Common">CM_Servo_Base</a>)</em></strong></summary>
+<summary><strong>m_PowerOff <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GSBF_Common">CM_Servo_Base</a>)</em></strong> → BOOL</summary>
 
 Power off Axis. <br>Uses the Beckhoff library function MC_Power<br>Returns TRUE if servo is disabled/not ready to move.
+#### Returns
+**BOOL**
 </details>
 <details>
-<summary><strong>m_PowerOn <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GSBF_Common">CM_Servo_Base</a>)</em></strong></summary>
+<summary><strong>m_PowerOn <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GSBF_Common">CM_Servo_Base</a>)</em></strong> → BOOL</summary>
 
 Power on Axis. <br>Uses the Beckhoff library function MC_Power<br>Returns TRUE if servo is enabled/ready to move
+#### Returns
+**BOOL**
 </details>
 <details>
 <summary><strong>m_Stop <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GSBF_Common">CM_Servo_Base</a>)</em></strong> → BOOL</summary>
@@ -481,14 +481,12 @@ Stops an axis with a defined braking ramp and locks it against other motion comm
 **BOOL**
 </details>
 <details>
-<summary><strong>m_UpdateAxisState <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GSBF_Common">CM_Servo_Base</a>)</em></strong> → TON</summary>
+<summary><strong>m_UpdateAxisState <em>(inherited from <a href="CM_Servo_Base-%28POU%29-GSBF_Common">CM_Servo_Base</a>)</em></strong></summary>
 
 Update the axis state.
-#### Returns
-**TON**
 </details>
 <details>
-<summary><strong>m_CalculateBiasOffset <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GSBF_Common">CM_Encoder_Base</a>)</em></strong> → LREAL</summary>
+<summary><strong>m_CalculateBiasOffset <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GSBF_Common">CM_Encoder_Base</a>)</em></strong> → BOOL</summary>
 
 Calibrate the axis <br>Returns TRUE when calculation is ready.
 #### Parameters
@@ -497,7 +495,7 @@ Calibrate the axis <br>Returns TRUE when calculation is ready.
 |------|------|-----------|-------------|
 | `q_fStaBiasOffset` | `LREAL` | OUTPUT | Status bias offset |
 #### Returns
-**LREAL**
+**BOOL**
 </details>
 <details>
 <summary><strong>m_NCReadParam <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GSBF_Common">CM_Encoder_Base</a>)</em></strong> → BOOL</summary>
@@ -583,9 +581,9 @@ Set the actual Position with i_fPosition.<br>Uses the Beckhoff library function 
 **BOOL**
 </details>
 <details>
-<summary><strong>m_setServoCommandError <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GSBF_Common">CM_Encoder_Base</a>)</em></strong></summary>
+<summary><strong>m_SetServoCommandError <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GSBF_Common">CM_Encoder_Base</a>)</em></strong></summary>
 
-Auto-generated description for setServoCommandError.
+Auto-generated description for SetServoCommandError.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -606,7 +604,7 @@ Write position bias. <br>Uses the Beckhoff library function MC_Home.<br>Write th
 **BOOL**
 </details>
 <details>
-<summary><strong>m_AddAddOn <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong> → <a href="ITF_CM_AddOn-%28ITF%29-GSBF_Common">ITF_CM_AddOn</a></summary>
+<summary><strong>m_AddAddOn <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong></summary>
 
 Add AddOn (I_CM_ServoAddOn)
 #### Parameters
@@ -614,6 +612,4 @@ Add AddOn (I_CM_ServoAddOn)
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_itfAddOn` | `ITF_CM_AddOn` | INPUT | Interface I_CM_AddOn |
-#### Returns
-**ITF_CM_AddOn**
 </details>

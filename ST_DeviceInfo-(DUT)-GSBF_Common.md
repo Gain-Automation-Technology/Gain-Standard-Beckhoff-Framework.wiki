@@ -1,13 +1,10 @@
+[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-<div style="margin-bottom: 12px;">
-	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
-</div>
+Source: [GSBF_Common/POUs/5_Auxiliary/Ethercat/_DUTs/ST_DeviceInfo.TcDUT](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/5_Auxiliary/Ethercat/_DUTs/ST_DeviceInfo.TcDUT)
 
-[Home](Home) · [Data Types](Data-Types) · [GSBF_Common](GSBF_Common-library)
-
-Source: [GSBF_Common/POUs/5_Auxiliary/Ethercat/_DUTs/ST_DeviceInfo.TcDUT](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/Ethercat/_DUTs/ST_DeviceInfo.TcDUT)
 
 # ST_DeviceInfo (STRUCT)
+
 
 ## Class Diagram
 
@@ -29,8 +26,8 @@ classDiagram
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
-| `nDeviceId` |`UDINT`| `` |  |
-| `stNetId` |`T_AmsNetID`| `` |  |
-| `sName` |`T_MaxString`| `` |  |
-| `eDeviceType` |`IODEVICETYPES`| `` |  |
+| `nDeviceId` |`UDINT`| `` | Twincat device Id of the EtherCat master |
+| `stNetId` |`T_AmsNetID`| `` | NetId of the EtherCat master |
+| `sName` |`T_MaxString`| `` | Name OF the EtherCat master |
+| `eDeviceType` |`IODEVICETYPES`| `` | EtherCat master type |
 

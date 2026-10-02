@@ -1,13 +1,9 @@
+[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-<div style="margin-bottom: 12px;">
-	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
-</div>
+Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_Motor_Base/_DUTs/ITF_CM_Motor_Base.TcIO](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/4_Control_Modules/Motor/CM_Motor_Base/_DUTs/ITF_CM_Motor_Base.TcIO)
 
-# ITF_CM_Motor_Base (INTERFACE)
 
-[Home](Home) · [Interfaces](Interfaces) · [GSBF_Common](GSBF_Common-library)
-
-Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_Motor_Base/_DUTs/ITF_CM_Motor_Base.TcIO](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/4_Control_Modules/Motor/CM_Motor_Base/_DUTs/ITF_CM_Motor_Base.TcIO)
+# ITF_CM_Motor_Base (ITF)
 
 ## Contents
 
@@ -48,27 +44,33 @@ classDiagram
 <details>
 <summary><strong>m_StartFwd</strong> → BOOL</summary>
 
-Auto-generated description for StartFwd (returns BOOL).
+Start moving the motor forward.
+Returns TRUE when motor is running forward
 
 #### Returns
-**BOOL** - s BOOL).
+**BOOL** - Start moving the motor forward.
+Returns TRUE when motor is running forward
 </details>
 
 <details>
 <summary><strong>m_StartRev</strong> → BOOL</summary>
 
-Auto-generated description for StartRev (returns BOOL).
+Start moving the motor in reverse
+Returns TRUE if motor is running in reverse
 
 #### Returns
-**BOOL** - s BOOL).
+**BOOL** - Start moving the motor in reverse
+Returns TRUE if motor is running in reverse
 </details>
 
 <details>
 <summary><strong>m_Stop</strong> → BOOL</summary>
 
-Auto-generated description for Stop (returns BOOL).
+Stop the motor. 
+Returns TRUE if motor has stopped.
 
 #### Returns
-**BOOL** - s BOOL).
+**BOOL** - Stop the motor. 
+Returns TRUE if motor has stopped.
 </details>
 

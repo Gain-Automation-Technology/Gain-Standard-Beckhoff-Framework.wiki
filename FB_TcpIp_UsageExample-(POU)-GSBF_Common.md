@@ -1,15 +1,9 @@
+[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-<div style="margin-bottom: 12px;">
-	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
-</div>
-
-[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
-
-Source: [GSBF_Common/POUs/5_Auxiliary/TcpIp/FB_TcpIp_UsageExample.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/TcpIp/FB_TcpIp_UsageExample.TcPOU)
+Source: [GSBF_Common/POUs/5_Auxiliary/TcpIp/FB_TcpIp_UsageExample.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/5_Auxiliary/TcpIp/FB_TcpIp_UsageExample.TcPOU)
 
 
 # FB_TcpIp_UsageExample (FUNCTION_BLOCK)
-
 
 
 
@@ -26,7 +20,7 @@ This FunctionBlock is used as an usage example for the FunctionBlock FB_TcpIp.<b
 classDiagram
     class FB_TcpIp_UsageExample {
         +p_sInstancePath : T_MaxString [FB_Base]
-        +m_TcpIp_Responder()
+        +m_TcpIp_Responder() : BOOL
         +m_Main() [FB_Base]
     }
 
@@ -60,7 +54,7 @@ classDiagram
 
 ## Methods
 <details>
-<summary><strong>m_TcpIp_Responder</strong></summary>
+<summary><strong>m_TcpIp_Responder</strong> → BOOL</summary>
 
 Method for processing a message of type AC1, reconstruct the message and writes it a local variable of the responding function block.<br>Method returns TRUE when method is called and FALSE when the message type is not 'AC1'.
 #### Parameters
@@ -69,6 +63,8 @@ Method for processing a message of type AC1, reconstruct the message and writes 
 |------|------|-----------|-------------|
 | `i_bEnableLogging` | `BOOL` | INPUT | Write some debug information to output window |
 | `iq_asMessageSegments` | `ARRAY [1..GVL_TcpIpResponder.c_nMaxMessageSeqments] OF STRING(GVL_TcpIpResponder.c_nMaxMessageSegmentSize)` | INOUT | Iq as message segments |
+#### Returns
+**BOOL**
 </details>
 <details>
 <summary><strong>m_Main <em>(inherited from <a href="FB_Base-%28POU%29-GSBF_Common">FB_Base</a>)</em></strong></summary>

@@ -1,15 +1,9 @@
+[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-<div style="margin-bottom: 12px;">
-	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
-</div>
-
-[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
-
-Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_Motor_Base/CM_Motor_Base.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/4_Control_Modules/Motor/CM_Motor_Base/CM_Motor_Base.TcPOU)
+Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_Motor_Base/CM_Motor_Base.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/4_Control_Modules/Motor/CM_Motor_Base/CM_Motor_Base.TcPOU)
 
 
 # CM_Motor_Base (FUNCTION_BLOCK)
-
 
 
 
@@ -42,11 +36,11 @@ classDiagram
         +p_itfAlarmCollector : ITF_AlarmCollector [FB_CM_Base]
         +p_itfAlarmCollector_Parent : ITF_AlarmCollector [FB_CM_Base]
         +p_sInstancePath : T_MaxString [FB_Base]
-        +m_StartFwd()
-        +m_StartRev()
-        +m_Stop()
-        +m_AddAddOn() : ITF_CM_AddOn [FB_CM_Base]
-        +m_Main() : INT [FB_CM_Base]
+        +m_StartFwd() : BOOL
+        +m_StartRev() : BOOL
+        +m_Stop() : BOOL
+        +m_AddAddOn() [FB_CM_Base]
+        +m_Main() [FB_CM_Base]
     }
 
     class FB_CM_Base {
@@ -97,22 +91,28 @@ classDiagram
 
 ## Methods
 <details>
-<summary><strong>m_StartFwd</strong></summary>
+<summary><strong>m_StartFwd</strong> → BOOL</summary>
 
 Start moving the motor forward.<br>Returns TRUE when motor is running forward
+#### Returns
+**BOOL**
 </details>
 <details>
-<summary><strong>m_StartRev</strong></summary>
+<summary><strong>m_StartRev</strong> → BOOL</summary>
 
 Start moving the motor in reverse<br>Returns TRUE if motor is running in reverse
+#### Returns
+**BOOL**
 </details>
 <details>
-<summary><strong>m_Stop</strong></summary>
+<summary><strong>m_Stop</strong> → BOOL</summary>
 
 Stop the motor. <br>Returns TRUE if motor has stopped.
+#### Returns
+**BOOL**
 </details>
 <details>
-<summary><strong>m_AddAddOn <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong> → <a href="ITF_CM_AddOn-%28ITF%29-GSBF_Common">ITF_CM_AddOn</a></summary>
+<summary><strong>m_AddAddOn <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong></summary>
 
 Add AddOn (I_CM_ServoAddOn)
 #### Parameters
@@ -120,13 +120,9 @@ Add AddOn (I_CM_ServoAddOn)
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_itfAddOn` | `ITF_CM_AddOn` | INPUT | Interface I_CM_AddOn |
-#### Returns
-**ITF_CM_AddOn**
 </details>
 <details>
-<summary><strong>m_Main <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong> → INT</summary>
+<summary><strong>m_Main <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong></summary>
 
 Main method of the FB
-#### Returns
-**INT**
 </details>

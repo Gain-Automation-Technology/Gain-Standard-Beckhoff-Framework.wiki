@@ -1,13 +1,9 @@
+[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-<div style="margin-bottom: 12px;">
-	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
-</div>
+Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Servo_Base/_DUTs/ITF_CM_Servo_Base.TcIO](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/4_Control_Modules/Motion/CM_Servo_Base/_DUTs/ITF_CM_Servo_Base.TcIO)
 
-# ITF_CM_Servo_Base (INTERFACE)
 
-[Home](Home) · [Interfaces](Interfaces) · [GSBF_Common](GSBF_Common-library)
-
-Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Servo_Base/_DUTs/ITF_CM_Servo_Base.TcIO](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/4_Control_Modules/Motion/CM_Servo_Base/_DUTs/ITF_CM_Servo_Base.TcIO)
+# ITF_CM_Servo_Base (ITF)
 
 ## Contents
 
@@ -83,7 +79,9 @@ classDiagram
 <details>
 <summary><strong>m_EmrStop</strong> → BOOL</summary>
 
-Auto-generated description for EmrStop (returns BOOL).
+Emergency Stop, stop the axis.
+Uses the Beckhoff library function MC_Stop
+Returns TRUE if axis is stopped.
 
 #### Parameters
 
@@ -93,13 +91,17 @@ Auto-generated description for EmrStop (returns BOOL).
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 
 #### Returns
-**BOOL** - s BOOL).
+**BOOL** - Emergency Stop, stop the axis.
+Uses the Beckhoff library function MC_Stop
+Returns TRUE if axis is stopped.
 </details>
 
 <details>
 <summary><strong>m_GearIn</strong> → BOOL</summary>
 
-Auto-generated description for GearIn (returns BOOL).
+Activates a linear master-slave coupling (gear coupling). The gear ratio is fixed. 
+Uses the Beckhoff library function MC_GearIn 
+Returns TRUE if coupling was succesful
 
 #### Parameters
 
@@ -115,13 +117,17 @@ Auto-generated description for GearIn (returns BOOL).
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 
 #### Returns
-**BOOL** - s BOOL).
+**BOOL** - Activates a linear master-slave coupling (gear coupling). The gear ratio is fixed. 
+Uses the Beckhoff library function MC_GearIn 
+Returns TRUE if coupling was succesful
 </details>
 
 <details>
 <summary><strong>m_GearInDyn</strong> → BOOL</summary>
 
-Auto-generated description for GearInDyn (returns BOOL).
+Activates a linear master-slave coupling (gear coupling). The gear ratio can be adjusted dynamically.
+Uses the Beckhoff library function MC_GearInDyn 
+Returns TRUE if coupling was succesful
 
 #### Parameters
 
@@ -136,13 +142,17 @@ Auto-generated description for GearInDyn (returns BOOL).
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 
 #### Returns
-**BOOL** - s BOOL).
+**BOOL** - Activates a linear master-slave coupling (gear coupling). The gear ratio can be adjusted dynamically.
+Uses the Beckhoff library function MC_GearInDyn 
+Returns TRUE if coupling was succesful
 </details>
 
 <details>
 <summary><strong>m_GearInDynGearRatio</strong> → BOOL</summary>
 
-Auto-generated description for GearInDynGearRatio (returns BOOL).
+Set new gear ratio. 
+Uses the Beckhoff library function MC_GearInDyn 
+Returns TRUE if gear ratio was set successfully
 
 #### Parameters
 
@@ -152,13 +162,17 @@ Auto-generated description for GearInDynGearRatio (returns BOOL).
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 
 #### Returns
-**BOOL** - s BOOL).
+**BOOL** - Set new gear ratio. 
+Uses the Beckhoff library function MC_GearInDyn 
+Returns TRUE if gear ratio was set successfully
 </details>
 
 <details>
 <summary><strong>m_GearInMultiMaster</strong> → BOOL</summary>
 
-Auto-generated description for GearInMultiMaster (returns BOOL).
+Activates a linear master-slave coupling (gear coupling) for up to four different master axes. The gear ratio can be adjusted dynamically. 
+Uses the Beckhoff library function MC_GearInMultiMaster 
+Returns TRUE if coupling was succesful
 
 #### Parameters
 
@@ -179,13 +193,17 @@ Auto-generated description for GearInMultiMaster (returns BOOL).
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 
 #### Returns
-**BOOL** - s BOOL).
+**BOOL** - Activates a linear master-slave coupling (gear coupling) for up to four different master axes. The gear ratio can be adjusted dynamically. 
+Uses the Beckhoff library function MC_GearInMultiMaster 
+Returns TRUE if coupling was succesful
 </details>
 
 <details>
 <summary><strong>m_GearOut</strong> → BOOL</summary>
 
-Auto-generated description for GearOut (returns BOOL).
+Deactivates a master-slave coupling. 
+Uses the Beckhoff library function MC_GearOut 
+Returns TRUE if axis was successfully uncoupled.
 
 #### Parameters
 
@@ -195,13 +213,17 @@ Auto-generated description for GearOut (returns BOOL).
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 
 #### Returns
-**BOOL** - s BOOL).
+**BOOL** - Deactivates a master-slave coupling. 
+Uses the Beckhoff library function MC_GearOut 
+Returns TRUE if axis was successfully uncoupled.
 </details>
 
 <details>
 <summary><strong>m_Halt</strong> → BOOL</summary>
 
-Auto-generated description for Halt (returns BOOL).
+Stops an axis with a defined braking ramp. 
+Uses the Beckhoff library function MC_Halt 
+Returns TRUE if axis is stopped.
 
 #### Parameters
 
@@ -214,13 +236,19 @@ Auto-generated description for Halt (returns BOOL).
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 
 #### Returns
-**BOOL** - s BOOL).
+**BOOL** - Stops an axis with a defined braking ramp. 
+Uses the Beckhoff library function MC_Halt 
+Returns TRUE if axis is stopped.
 </details>
 
 <details>
 <summary><strong>m_Home</strong> → BOOL</summary>
 
-Auto-generated description for Home (returns BOOL).
+Move/Home to the reference position. 
+Uses the Beckhoff library function MC_Home.
+Do a reference run by using the Beckhoff library function MC_Home.
+
+Returns TRUE if servo is referenced AND ready to move.
 
 #### Parameters
 
@@ -235,13 +263,21 @@ Auto-generated description for Home (returns BOOL).
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 
 #### Returns
-**BOOL** - s BOOL).
+**BOOL** - Move/Home to the reference position. 
+Uses the Beckhoff library function MC_Home.
+Do a reference run by using the Beckhoff library function MC_Home.
+
+Returns TRUE if servo is referenced AND ready to move.
 </details>
 
 <details>
 <summary><strong>m_Jog</strong> → BOOL</summary>
 
-Auto-generated description for Jog (returns BOOL).
+The command is executed with rising edge, and the axis is moved in positive direction of travel. 
+Depending on the operation mode (see mode), the axis moves as long as the signal remains TRUE, 
+or it stops automatically after a specified distance. During the motion no further signal edges are accepted 
+(this includes the JogBackwards input). If signal edges occur simultaneously at the JogForward and JogBackwards inputs, 
+JogForward has priority.
 
 #### Parameters
 
@@ -258,13 +294,15 @@ Auto-generated description for Jog (returns BOOL).
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 
 #### Returns
-**BOOL** - s BOOL).
+**BOOL**
 </details>
 
 <details>
 <summary><strong>m_MoveAbsolute</strong> → BOOL</summary>
 
-Auto-generated description for MoveAbsolute (returns BOOL).
+Start absolute movement. Give acceleration, deceleration, jerk, speed and position as input.
+Uses the Beckhoff library function MC_MoveAbsolute  
+Returns TRUE when movement is started
 
 #### Parameters
 
@@ -280,13 +318,17 @@ Auto-generated description for MoveAbsolute (returns BOOL).
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 
 #### Returns
-**BOOL** - s BOOL).
+**BOOL** - Start absolute movement. Give acceleration, deceleration, jerk, speed and position as input.
+Uses the Beckhoff library function MC_MoveAbsolute  
+Returns TRUE when movement is started
 </details>
 
 <details>
 <summary><strong>m_MoveRelative</strong> → BOOL</summary>
 
-Auto-generated description for MoveRelative (returns BOOL).
+Start relative movement. Give acceleration, deceleration, jerk, speed and position as input.
+Uses the Beckhoff library function MC_MoveRelative   
+Returns TRUE when movement is started
 
 #### Parameters
 
@@ -302,13 +344,17 @@ Auto-generated description for MoveRelative (returns BOOL).
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 
 #### Returns
-**BOOL** - s BOOL).
+**BOOL** - Start relative movement. Give acceleration, deceleration, jerk, speed and position as input.
+Uses the Beckhoff library function MC_MoveRelative   
+Returns TRUE when movement is started
 </details>
 
 <details>
 <summary><strong>m_MoveSuperImposed</strong> → BOOL</summary>
 
-Auto-generated description for MoveSuperImposed (returns BOOL).
+Starts a relative superimposed movement while the axis is already moving. 
+Uses the Beckhoff library function MC_MoveSuperImposed 
+Returns TRUE if superimposed movement was succesfully completed.
 
 #### Parameters
 
@@ -327,13 +373,17 @@ Auto-generated description for MoveSuperImposed (returns BOOL).
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 
 #### Returns
-**BOOL** - s BOOL).
+**BOOL** - Starts a relative superimposed movement while the axis is already moving. 
+Uses the Beckhoff library function MC_MoveSuperImposed 
+Returns TRUE if superimposed movement was succesfully completed.
 </details>
 
 <details>
 <summary><strong>m_MoveVelocity</strong> → BOOL</summary>
 
-Auto-generated description for MoveVelocity (returns BOOL).
+Start forwards movement. Give acceleration, deceleration, jerk, and speed as input.
+Uses the Beckhoff library function MC_MoveVelocity  
+Returns TRUE when the action is started.
 
 #### Parameters
 
@@ -349,31 +399,43 @@ Auto-generated description for MoveVelocity (returns BOOL).
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 
 #### Returns
-**BOOL** - s BOOL).
+**BOOL** - Start forwards movement. Give acceleration, deceleration, jerk, and speed as input.
+Uses the Beckhoff library function MC_MoveVelocity  
+Returns TRUE when the action is started.
 </details>
 
 <details>
 <summary><strong>m_PowerOff</strong> → BOOL</summary>
 
-Auto-generated description for PowerOff (returns BOOL).
+Power off Axis. 
+Uses the Beckhoff library function MC_Power
+Returns TRUE if servo is disabled/not ready to move.
 
 #### Returns
-**BOOL** - s BOOL).
+**BOOL** - Power off Axis. 
+Uses the Beckhoff library function MC_Power
+Returns TRUE if servo is disabled/not ready to move.
 </details>
 
 <details>
 <summary><strong>m_PowerOn</strong> → BOOL</summary>
 
-Auto-generated description for PowerOn (returns BOOL).
+Power on Axis. 
+Uses the Beckhoff library function MC_Power
+Returns TRUE if servo is enabled/ready to move
 
 #### Returns
-**BOOL** - s BOOL).
+**BOOL** - Power on Axis. 
+Uses the Beckhoff library function MC_Power
+Returns TRUE if servo is enabled/ready to move
 </details>
 
 <details>
 <summary><strong>m_Stop</strong> → BOOL</summary>
 
-Auto-generated description for Stop (returns BOOL).
+Stops an axis with a defined braking ramp and locks it against other motion commands.
+Uses the Beckhoff library function MC_Stop   
+Returns TRUE if axis has stopped.
 
 #### Parameters
 
@@ -385,6 +447,8 @@ Auto-generated description for Stop (returns BOOL).
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
 
 #### Returns
-**BOOL** - s BOOL).
+**BOOL** - Stops an axis with a defined braking ramp and locks it against other motion commands.
+Uses the Beckhoff library function MC_Stop   
+Returns TRUE if axis has stopped.
 </details>
 

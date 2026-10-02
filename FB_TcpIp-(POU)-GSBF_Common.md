@@ -1,15 +1,9 @@
+[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-<div style="margin-bottom: 12px;">
-	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
-</div>
-
-[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
-
-Source: [GSBF_Common/POUs/5_Auxiliary/TcpIp/FB_TcpIp.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/TcpIp/FB_TcpIp.TcPOU)
+Source: [GSBF_Common/POUs/5_Auxiliary/TcpIp/FB_TcpIp.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/5_Auxiliary/TcpIp/FB_TcpIp.TcPOU)
 
 
 # FB_TcpIp (FUNCTION_BLOCK)
-
 
 
 
@@ -40,11 +34,11 @@ classDiagram
         +q_bNewDataInBuffer : BOOL
         +iq_sReceiveBuffer : STRING(255)
         +p_sInstancePath : T_MaxString [FB_Base]
-        +m_AcknowledgeNewDataInBuffer()
+        +m_AcknowledgeNewDataInBuffer() : BOOL
         +m_Main()
-        +m_Send()
-        +m_SendAcknowledgeReceived()
-        +m_SendReset()
+        +m_Send() : BOOL
+        +m_SendAcknowledgeReceived() : BOOL
+        +m_SendReset() : BOOL
     }
 
     class FB_Base {
@@ -91,9 +85,11 @@ classDiagram
 
 ## Methods
 <details>
-<summary><strong>m_AcknowledgeNewDataInBuffer</strong></summary>
+<summary><strong>m_AcknowledgeNewDataInBuffer</strong> → BOOL</summary>
 
 This method resets the 'new data in buffer' flag.<br>The method should be called each time the buffer is evaluated since then the<br>the 'new data in buffer' flag can be used to know when the buffer should again be re-evaluated.<br>Returns TRUE when acknowledged that the method completed succesfully.
+#### Returns
+**BOOL**
 </details>
 <details>
 <summary><strong>m_Main</strong></summary>
@@ -101,7 +97,7 @@ This method resets the 'new data in buffer' flag.<br>The method should be called
 Main method of the FB
 </details>
 <details>
-<summary><strong>m_Send</strong></summary>
+<summary><strong>m_Send</strong> → BOOL</summary>
 
 This method is used to send a message.<br>When it returns true the sending of the message is initiated. Actual sending and<br>delivering can take longer. If a delivery acknowledgment is required, set input<br>'i_bRequireAcknowledgement' to TRUE and query the acknowledgement using method<br>'m_SendAcknowledgeReceived'. The acknowledgment must be queried until detected<br>or else the acknowledgement flag will not be reset.<br>	<br>If the method returns false, another sending request is in progress. This method<br>must must be called until it returns true. Then the sending of this message is<br>initiated.
 #### Parameters
@@ -110,14 +106,20 @@ This method is used to send a message.<br>When it returns true the sending of th
 |------|------|-----------|-------------|
 | `i_sDataToSend` | `STRING(255)` | INPUT | Data to send |
 | `i_bRequireAcknowledgement` | `BOOL` | INPUT | Require acknowledgement |
+#### Returns
+**BOOL**
 </details>
 <details>
-<summary><strong>m_SendAcknowledgeReceived</strong></summary>
+<summary><strong>m_SendAcknowledgeReceived</strong> → BOOL</summary>
 
 This method queries if an acknowledgement of the send message is already received.<br>If so, this acknowledgement flag is automatically reset and this method returns TRUE.<br>Note, for the acknowledgement flag to be set, the send command must be initiated with<br>the parameter 'i_bRequireAcknowledgement' set to TRUE.
+#### Returns
+**BOOL**
 </details>
 <details>
-<summary><strong>m_SendReset</strong></summary>
+<summary><strong>m_SendReset</strong> → BOOL</summary>
 
 This method resets the send sequencer.<br>Typically call THIS METHOD in e.g. 'starting_auto' TO ensure a clean start.<br>Method returns TRUE when the send sequencer is reset.
+#### Returns
+**BOOL**
 </details>

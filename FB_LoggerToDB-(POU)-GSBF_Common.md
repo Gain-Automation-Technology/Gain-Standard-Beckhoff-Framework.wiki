@@ -1,15 +1,9 @@
+[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-<div style="margin-bottom: 12px;">
-	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
-</div>
-
-[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
-
-Source: [GSBF_Common/POUs/5_Auxiliary/Logging/FB_LoggerToDB.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/Logging/FB_LoggerToDB.TcPOU)
+Source: [GSBF_Common/POUs/5_Auxiliary/Logging/FB_LoggerToDB.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/5_Auxiliary/Logging/FB_LoggerToDB.TcPOU)
 
 
 # FB_LoggerToDB (FUNCTION_BLOCK)
-
 
 
 
@@ -29,8 +23,8 @@ classDiagram
         +p_nCfgMaxBufferFlushIntervalMs : UINT
         +p_sCfgSeparationChars : STRING(5)
         +p_sInstancePath : T_MaxString [FB_Base]
-        +m_AddParam()
-        +m_Finish()
+        +m_AddParam() : BOOL
+        +m_Finish() : BOOL
         +m_InitLog()
         +m_Main()
     }
@@ -68,7 +62,7 @@ classDiagram
 
 ## Methods
 <details>
-<summary><strong>m_AddParam</strong></summary>
+<summary><strong>m_AddParam</strong> → BOOL</summary>
 
 Method to add parameters to logger.<br>Takes parameters name and value as input.<br>Returns TRUE when parameters is added.
 #### Parameters
@@ -77,9 +71,11 @@ Method to add parameters to logger.<br>Takes parameters name and value as input.
 |------|------|-----------|-------------|
 | `i_sParamName` | `T_MaxString` | INPUT | Parameter name |
 | `i_sValue` | `T_MaxString` | INPUT | Value |
+#### Returns
+**BOOL**
 </details>
 <details>
-<summary><strong>m_Finish</strong></summary>
+<summary><strong>m_Finish</strong> → BOOL</summary>
 
 Method to write the log string containing the header and possible parameters. <br>Takes the severity as input.<br>Returns TRUE if string is written to DB.
 #### Parameters
@@ -87,6 +83,8 @@ Method to write the log string containing the header and possible parameters. <b
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_eSeverity` | `E_LogSeverity` | INPUT | Severity |
+#### Returns
+**BOOL**
 </details>
 <details>
 <summary><strong>m_InitLog</strong></summary>

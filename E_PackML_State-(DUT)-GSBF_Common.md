@@ -1,13 +1,10 @@
+[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-<div style="margin-bottom: 12px;">
-	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
-</div>
+Source: [GSBF_Common/POUs/5_Auxiliary/PackML/_DUTs/E_PackML_State.TcDUT](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/5_Auxiliary/PackML/_DUTs/E_PackML_State.TcDUT)
 
-[Home](Home) · [Data Types](Data-Types) · [GSBF_Common](GSBF_Common-library)
-
-Source: [GSBF_Common/POUs/5_Auxiliary/PackML/_DUTs/E_PackML_State.TcDUT](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/PackML/_DUTs/E_PackML_State.TcDUT)
 
 # E_PackML_State (ENUM)
+
 
 ## Class Diagram
 
@@ -27,6 +24,12 @@ classDiagram
         Aborted = 9
         Holding = 10
         Held = 11
+        Unholding = 12
+        Suspending = 13
+        Unsuspending = 14
+        Resetting = 15
+        Completing = 16
+        Completed = 17
     }
 
     %% Styling
@@ -49,5 +52,11 @@ classDiagram
 | `Aborting` |``| `8` | Transition to Aborted |
 | `Aborted` |``| `9` | Aborted state |
 | `Holding` |``| `10` | Transition to Held |
-| `Held` |``| `11` | Held (paused |
+| `Held` |``| `11` | Held (paused) state |
+| `Unholding` |``| `12` | Transition from Held to Execute |
+| `Suspending` |``| `13` | Transition to Suspended |
+| `Unsuspending` |``| `14` | Transition from Suspended to Execute |
+| `Resetting` |``| `15` | Transition to Idle |
+| `Completing` |``| `16` | Transition to Completed |
+| `Completed` |``| `17` | Completed state |
 

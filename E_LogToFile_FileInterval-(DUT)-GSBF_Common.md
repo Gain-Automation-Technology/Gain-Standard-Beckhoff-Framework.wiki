@@ -1,13 +1,10 @@
+[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-<div style="margin-bottom: 12px;">
-	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
-</div>
+Source: [GSBF_Common/POUs/5_Auxiliary/Logging/_DUTs/E_LogToFile_FileInterval.TcDUT](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/5_Auxiliary/Logging/_DUTs/E_LogToFile_FileInterval.TcDUT)
 
-[Home](Home) · [Data Types](Data-Types) · [GSBF_Common](GSBF_Common-library)
-
-Source: [GSBF_Common/POUs/5_Auxiliary/Logging/_DUTs/E_LogToFile_FileInterval.TcDUT](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/Logging/_DUTs/E_LogToFile_FileInterval.TcDUT)
 
 # E_LogToFile_FileInterval (ENUM)
+
 
 ## Class Diagram
 
@@ -15,8 +12,8 @@ Source: [GSBF_Common/POUs/5_Auxiliary/Logging/_DUTs/E_LogToFile_FileInterval.TcD
 classDiagram
     class E_LogToFile_FileInterval {
         <<enumeration>>
-        Day,
-        Week,
+        Day
+        Week
         Month
     }
 
@@ -29,7 +26,7 @@ classDiagram
 
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
-| `Day,` |``| `` | Create a new log file every day |
-| `Week,` |``| `` | Create a new log file every week |
+| `Day` |``| `` | Create a new log file every day |
+| `Week` |``| `` | Create a new log file every week |
 | `Month` |``| `` | Create a new log file every month |
 
