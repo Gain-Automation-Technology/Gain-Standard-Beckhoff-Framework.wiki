@@ -1,9 +1,13 @@
-[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-Source: [GSBF_Common/POUs/5_Auxiliary/Logging/_DUTs/ITF_FB_LogWriter.TcIO](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/5_Auxiliary/Logging/_DUTs/ITF_FB_LogWriter.TcIO)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
 
+# ITF_FB_LogWriter (INTERFACE)
 
-# ITF_FB_LogWriter (ITF)
+[Home](Home) · [Interfaces](Interfaces) · [GSBF_Common](GSBF_Common-library)
+
+Source: [GSBF_Common/POUs/5_Auxiliary/Logging/_DUTs/ITF_FB_LogWriter.TcIO](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/Logging/_DUTs/ITF_FB_LogWriter.TcIO)
 
 ## Contents
 
@@ -31,9 +35,7 @@ classDiagram
 <details>
 <summary><strong>m_AddParam</strong> → BOOL</summary>
 
-Method to add parameters to logger.
-Takes parameters name and value as input.
-Returns TRUE when parameters is added.
+Auto-generated description for AddParam (returns BOOL).
 
 #### Parameters
 
@@ -43,17 +45,13 @@ Returns TRUE when parameters is added.
 | `i_sValue` | `T_MaxString` | INPUT | Value |
 
 #### Returns
-**BOOL** - Method to add parameters to logger.
-Takes parameters name and value as input.
-Returns TRUE when parameters is added.
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_Finish</strong> → BOOL</summary>
 
-Method to write the log string containing the header and possible parameters. 
-Takes the severity as input.
-Returns TRUE if string is written to DB.
+Auto-generated description for Finish (returns BOOL).
 
 #### Parameters
 
@@ -62,16 +60,13 @@ Returns TRUE if string is written to DB.
 | `i_eSeverity` | [E_LogSeverity](E_LogSeverity-%28DUT%29-GSBF_Common) | INPUT | Severity |
 
 #### Returns
-**BOOL** - Method to write the log string containing the header and possible parameters. 
-Takes the severity as input.
-Returns TRUE if string is written to DB.
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_InitLog</strong></summary>
 
-Method to add the header to the logger.
-Takes as input the instance name, the method name, function name and a description.
+Auto-generated description for InitLog.
 
 #### Parameters
 

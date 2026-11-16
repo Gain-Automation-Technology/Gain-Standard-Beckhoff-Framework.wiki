@@ -1,9 +1,13 @@
-[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-Source: [GSBF_Common/POUs/5_Auxiliary/PackML/_DUTs/ITF_PackML_Command.TcIO](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/5_Auxiliary/PackML/_DUTs/ITF_PackML_Command.TcIO)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
 
+# ITF_PackML_Command (INTERFACE)
 
-# ITF_PackML_Command (ITF)
+[Home](Home) · [Interfaces](Interfaces) · [GSBF_Common](GSBF_Common-library)
+
+Source: [GSBF_Common/POUs/5_Auxiliary/PackML/_DUTs/ITF_PackML_Command.TcIO](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/PackML/_DUTs/ITF_PackML_Command.TcIO)
 
 ## Contents
 
@@ -39,52 +43,43 @@ classDiagram
 <details>
 <summary><strong>m_ReqAbort</strong> → BOOL</summary>
 
-Method to request abort state.
-Returns TRUE if actual state is Aborting or Aborted.
+Auto-generated description for ReqAbort (returns BOOL).
 
 #### Returns
-**BOOL** - Method to request abort state.
-Returns TRUE if actual state is Aborting or Aborted.
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_ReqClear</strong> → BOOL</summary>
 
-Method to request clear state.
-Returns TRUE if actual state is NOT Aborting and NOT Aborted.
+Auto-generated description for ReqClear (returns BOOL).
 
 #### Returns
-**BOOL** - Method to request clear state.
-Returns TRUE if actual state is NOT Aborting and NOT Aborted.
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_ReqComplete</strong> → BOOL</summary>
 
-Method to request complete state.
-Returns TRUE if actual state is Completing or Completed.
+Auto-generated description for ReqComplete (returns BOOL).
 
 #### Returns
-**BOOL** - Method to request complete state.
-Returns TRUE if actual state is Completing or Completed.
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_ReqHold</strong> → BOOL</summary>
 
-Method to request hold state.
-Returns TRUE if actual state is Holding or Held.
+Auto-generated description for ReqHold (returns BOOL).
 
 #### Returns
-**BOOL** - Method to request hold state.
-Returns TRUE if actual state is Holding or Held.
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_ReqMode</strong> → BOOL</summary>
 
-Method to request a PackML mode.
-Returns TRUE if actual mode is equal to requested mode.
+Auto-generated description for ReqMode (returns BOOL).
 
 #### Parameters
 
@@ -93,73 +88,60 @@ Returns TRUE if actual mode is equal to requested mode.
 | `i_eReqMode` | [E_PackML_Mode](E_PackML_Mode-%28DUT%29-GSBF_Common) | INPUT | Request mode |
 
 #### Returns
-**BOOL** - Method to request a PackML mode.
-Returns TRUE if actual mode is equal to requested mode.
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_ReqReset</strong> → BOOL</summary>
 
-Method to request reset state.
-Returns TRUE if actual state is Resetting or IDLE.
+Auto-generated description for ReqReset (returns BOOL).
 
 #### Returns
-**BOOL** - Method to request reset state.
-Returns TRUE if actual state is Resetting or IDLE.
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_ReqStart</strong> → BOOL</summary>
 
-Method to request execute state.
-Returns TRUE if actual state is Starting or Execute.
+Auto-generated description for ReqStart (returns BOOL).
 
 #### Returns
-**BOOL** - Method to request execute state.
-Returns TRUE if actual state is Starting or Execute.
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_ReqStop</strong> → BOOL</summary>
 
-Method to request stop state.
-Returns TRUE if actual state is Stopping or Stopped.
+Auto-generated description for ReqStop (returns BOOL).
 
 #### Returns
-**BOOL** - Method to request stop state.
-Returns TRUE if actual state is Stopping or Stopped.
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_ReqSuspend</strong> → BOOL</summary>
 
-Method to request suspend state.
-Returns TRUE if actual state is Suspending or Suspended.
+Auto-generated description for ReqSuspend (returns BOOL).
 
 #### Returns
-**BOOL** - Method to request suspend state.
-Returns TRUE if actual state is Suspending or Suspended.
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_ReqUnhold</strong> → BOOL</summary>
 
-Method to request unhold state.
-Returns TRUE if actual state is NOT Holding and NOT Held.
+Auto-generated description for ReqUnhold (returns BOOL).
 
 #### Returns
-**BOOL** - Method to request unhold state.
-Returns TRUE if actual state is NOT Holding and NOT Held.
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_ReqUnsuspend</strong> → BOOL</summary>
 
-Method to request unsuspend state.
-Returns TRUE if actual state is NOT Suspending and NOT Suspended.
+Auto-generated description for ReqUnsuspend (returns BOOL).
 
 #### Returns
-**BOOL** - Method to request unsuspend state.
-Returns TRUE if actual state is NOT Suspending and NOT Suspended.
+**BOOL** - s BOOL).
 </details>
 

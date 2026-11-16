@@ -1,9 +1,13 @@
-[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_AnalogPositionFeedback/_DUTs/ITF_CM_MotorDol_AF.TcIO](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_AnalogPositionFeedback/_DUTs/ITF_CM_MotorDol_AF.TcIO)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
 
+# ITF_CM_MotorDol_AF (INTERFACE)
 
-# ITF_CM_MotorDol_AF (ITF)
+[Home](Home) · [Interfaces](Interfaces) · [GSBF_Common](GSBF_Common-library)
+
+Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_AnalogPositionFeedback/_DUTs/ITF_CM_MotorDol_AF.TcIO](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_AnalogPositionFeedback/_DUTs/ITF_CM_MotorDol_AF.TcIO)
 
 ## Contents
 
@@ -56,9 +60,7 @@ Move the motor to a specific position
 <details>
 <summary><strong>m_SetPosition</strong> → BOOL</summary>
 
-Set the actual position of the motor.
-Formula: fOffset = Actual hardware position - i_fActPosition 
-Returns TRUE if offset is written to the configuration struct.
+Auto-generated description for SetPosition (returns BOOL).
 
 #### Parameters
 
@@ -67,8 +69,6 @@ Returns TRUE if offset is written to the configuration struct.
 | `i_fActPosition` | `LREAL` | INPUT | Wanted actual position |
 
 #### Returns
-**BOOL** - Set the actual position of the motor.
-Formula: fOffset = Actual hardware position - i_fActPosition 
-Returns TRUE if offset is written to the configuration struct.
+**BOOL** - s BOOL).
 </details>
 

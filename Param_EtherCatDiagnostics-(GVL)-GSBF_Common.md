@@ -1,9 +1,13 @@
-[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-Source: [GSBF_Common/PARAMs/Param_EtherCatDiagnostics.TcGVL](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/PARAMs/Param_EtherCatDiagnostics.TcGVL)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
 
+[Home](Home) · [GVLs](GVLs) · [GSBF_Common](GSBF_Common-library)
 
-# Param_EtherCatDiagnostics (PARAM)
+Source: [GSBF_Common/PARAMs/Param_EtherCatDiagnostics.TcGVL](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/PARAMs/Param_EtherCatDiagnostics.TcGVL)
+
+# Param_EtherCatDiagnostics (GVL)
 
 ## Class Diagram
 
@@ -22,8 +26,9 @@ classDiagram
 
 ## Variables
 
+
 | Name | Type | Init | Description | Used By |
 | ---- | ---- | ---- | ----------- | ------- |
-| `c_nMaxNumberOfEtherCatMasters` |`UINT`| `10` | Maximum number of etherCAT masters in hardware configuration |-|
-| `c_nMaxNumberOfEtherCatSlaves` |`UINT`| `100` | Maximum number of slaves for each EtherCat master |-|
+| `c_nMaxNumberOfEtherCatMasters` |`UINT`| `10` | Maximum number of etherCAT masters in hardware configuration |FB_EthercatDiagnostics, FB_EtherCatMasterDiag|
+| `c_nMaxNumberOfEtherCatSlaves` |`UINT`| `100` | Maximum number of slaves for each EtherCat master |FB_EtherCatMasterDiag, ST_EtherCATMasterInfo|
 

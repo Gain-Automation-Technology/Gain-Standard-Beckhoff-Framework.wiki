@@ -1,9 +1,15 @@
-[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Encoder/CM_Encoder.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/4_Control_Modules/Motion/CM_Encoder/CM_Encoder.TcPOU)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
+
+[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
+
+Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Encoder/CM_Encoder.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/4_Control_Modules/Motion/CM_Encoder/CM_Encoder.TcPOU)
 
 
 # CM_Encoder (FUNCTION_BLOCK)
+
 
 
 
@@ -51,19 +57,19 @@ classDiagram
         +p_itfAlarmCollector : ITF_AlarmCollector [FB_CM_Base]
         +p_itfAlarmCollector_Parent : ITF_AlarmCollector [FB_CM_Base]
         +p_sInstancePath : T_MaxString [FB_Base]
-        +m_CalculateBiasOffset() : BOOL [CM_Encoder_Base]
+        +m_CalculateBiasOffset() : LREAL [CM_Encoder_Base]
         +m_FastTask() : BOOL [CM_Encoder_Base]
-        +m_Main() [CM_Encoder_Base]
+        +m_Main() : BOOL [CM_Encoder_Base]
         +m_NCReadParam() : BOOL [CM_Encoder_Base]
         +m_NCWriteBoolParam() : BOOL [CM_Encoder_Base]
         +m_NCWriteParam() : BOOL [CM_Encoder_Base]
         +m_ResetCalibration() : BOOL [CM_Encoder_Base]
         +m_SetHomed() : BOOL [CM_Encoder_Base]
         +m_SetPosition() : BOOL [CM_Encoder_Base]
-        +m_SetServoCommandError() [CM_Encoder_Base]
+        +m_setServoCommandError() [CM_Encoder_Base]
         +m_UpdateAxisState() [CM_Encoder_Base]
         +m_WritePositionBias() : BOOL [CM_Encoder_Base]
-        +m_AddAddOn() [FB_CM_Base]
+        +m_AddAddOn() : ITF_CM_AddOn [FB_CM_Base]
     }
 
     class CM_Encoder_Base {
@@ -130,7 +136,7 @@ classDiagram
 
 ## Methods
 <details>
-<summary><strong>m_CalculateBiasOffset <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GSBF_Common">CM_Encoder_Base</a>)</em></strong> → BOOL</summary>
+<summary><strong>m_CalculateBiasOffset <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GSBF_Common">CM_Encoder_Base</a>)</em></strong> → LREAL</summary>
 
 Calibrate the axis <br>Returns TRUE when calculation is ready.
 #### Parameters
@@ -139,7 +145,7 @@ Calibrate the axis <br>Returns TRUE when calculation is ready.
 |------|------|-----------|-------------|
 | `q_fStaBiasOffset` | `LREAL` | OUTPUT | Status bias offset |
 #### Returns
-**BOOL**
+**LREAL**
 </details>
 <details>
 <summary><strong>m_FastTask <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GSBF_Common">CM_Encoder_Base</a>)</em></strong> → BOOL</summary>
@@ -149,9 +155,11 @@ Call all the fast task function blocks inside this method. <br>Returns TRUE when
 **BOOL**
 </details>
 <details>
-<summary><strong>m_Main <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GSBF_Common">CM_Encoder_Base</a>)</em></strong></summary>
+<summary><strong>m_Main <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GSBF_Common">CM_Encoder_Base</a>)</em></strong> → BOOL</summary>
 
 Main method of the Control Module
+#### Returns
+**BOOL**
 </details>
 <details>
 <summary><strong>m_NCReadParam <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GSBF_Common">CM_Encoder_Base</a>)</em></strong> → BOOL</summary>
@@ -237,9 +245,9 @@ Set the actual Position with i_fPosition.<br>Uses the Beckhoff library function 
 **BOOL**
 </details>
 <details>
-<summary><strong>m_SetServoCommandError <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GSBF_Common">CM_Encoder_Base</a>)</em></strong></summary>
+<summary><strong>m_setServoCommandError <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GSBF_Common">CM_Encoder_Base</a>)</em></strong></summary>
 
-Auto-generated description for SetServoCommandError.
+Auto-generated description for setServoCommandError.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -265,7 +273,7 @@ Write position bias. <br>Uses the Beckhoff library function MC_Home.<br>Write th
 **BOOL**
 </details>
 <details>
-<summary><strong>m_AddAddOn <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong></summary>
+<summary><strong>m_AddAddOn <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong> → <a href="ITF_CM_AddOn-%28ITF%29-GSBF_Common">ITF_CM_AddOn</a></summary>
 
 Add AddOn (I_CM_ServoAddOn)
 #### Parameters
@@ -273,4 +281,6 @@ Add AddOn (I_CM_ServoAddOn)
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_itfAddOn` | `ITF_CM_AddOn` | INPUT | Interface I_CM_AddOn |
+#### Returns
+**ITF_CM_AddOn**
 </details>

@@ -17,25 +17,25 @@ ___
 ## Table Of Contents
 
 - [Introduction](#introduction)
-	- [Best practices](#best-practices)
-	- [Example](#example)
+  - [Best practices](#best-practices)
+  - [Example](#example)
 - [Declarations needed](#declarations-needed)
 - [Calls explained](#calls-explained)
 - [Example pseudo code](#example-pseudo-code)
-	- [Declarations](#declarations)
-	- [Step enum](#step-enum)
-	- [Example of sequence exceptions](#example-of-sequence-exceptions)
-	- [Example of a call of the Sequence control (in a none PackML method)](#example-of-a-call-of-the-sequence-control-in-a-none-packml-method)
-	- [Example of a call of the Sequence control (in a PackML method)](#example-of-a-call-of-the-sequence-control-in-a-packml-method)
-	- [Example of a sequence](#example-of-a-sequence)
-	- [Example of sequence state to local state](#example-of-sequence-state-to-local-state)
-	- [Example of sequence state to PackML state complete](#example-of-sequence-state-to-packml-state-complete)
+  - [Declarations](#declarations)
+  - [Step enum](#step-enum)
+  - [Example of sequence exceptions](#example-of-sequence-exceptions)
+  - [Example of a call of the Sequence control (in a none PackML method)](#example-of-a-call-of-the-sequence-control-in-a-none-packml-method)
+  - [Example of a call of the Sequence control (in a PackML method)](#example-of-a-call-of-the-sequence-control-in-a-packml-method)
+  - [Example of a sequence](#example-of-a-sequence)
+  - [Example of sequence state to local state](#example-of-sequence-state-to-local-state)
+  - [Example of sequence state to PackML state complete](#example-of-sequence-state-to-packml-state-complete)
 - [Calling a method with a subsequencer](#calling-a-method-with-a-subsequencer)
-	- [Example](#example-1)
-		- [Sub sequencer](#sub-sequencer)
-		- [Main sequencer](#main-sequencer)
+  - [Example](#example-1)
+    - [Sub sequencer](#sub-sequencer)
+    - [Main sequencer](#main-sequencer)
 - [Notes](#notes)
-	- [Debugging](#debugging)
+  - [Debugging](#debugging)
 ___
 # Introduction
 To create a standardized sequence, the following blocks are needed:
@@ -368,5 +368,5 @@ The first line is the youngest step. The information is as follow:
 
 
 </div>
-
+---
 ---

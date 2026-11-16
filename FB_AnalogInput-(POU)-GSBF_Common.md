@@ -1,9 +1,15 @@
-[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-Source: [GSBF_Common/POUs/5_Auxiliary/IO/AnalogInput/FB_AnalogInput.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/5_Auxiliary/IO/AnalogInput/FB_AnalogInput.TcPOU)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
+
+[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
+
+Source: [GSBF_Common/POUs/5_Auxiliary/IO/AnalogInput/FB_AnalogInput.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/IO/AnalogInput/FB_AnalogInput.TcPOU)
 
 
 # FB_AnalogInput (FUNCTION_BLOCK)
+
 
 
 
@@ -13,7 +19,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/AnalogInput/FB_AnalogInput.TcPOU](https
 - [Properties](#properties)
 - [Methods](#methods)
 
-This functionblock reads in the analog input from the hardware<br><br>The Function scales the raw input value to a engineering value according to the input configuration (ST_AnalogInput_Config). <br>It can also apply a preconfigured filter time to the output value of the function.<br>Also, a over and underrange detection is sent to the output. <br>Locally, simulation value can be set to overwrite the hardware value
+This functionblock reads in the analog input from the hardware<br>The Function scales the raw input value to a engineering value according to the input configuration (ST_AnalogInput_Config). <br>It can also apply a preconfigured filter time to the output value of the function.<br>Also, a over and underrange detection is sent to the output. <br>Locally, simulation value can be set to overwrite the hardware value
 
 ## Class Diagram
 ```mermaid
@@ -27,7 +33,7 @@ classDiagram
         +p_itfConfig : ITF_AnalogInput_Config
         +p_sInstancePath : T_MaxString [FB_Base]
         +m_Filter() : LREAL // Filtered value used at q_fStaValue and p_fStaValue
-        +m_Force() : BOOL
+        +m_Force()
         +m_Main()
         +m_Simulation() : BOOL
     }
@@ -80,7 +86,7 @@ Filter the scaled value by as filtertime
 **LREAL // Filtered value used at q_fStaValue and p_fStaValue**
 </details>
 <details>
-<summary><strong>m_Force</strong> → BOOL</summary>
+<summary><strong>m_Force</strong></summary>
 
 Method to turn the forcing on and set force value with i_bValue, overrules simulation mode.<br>Returns TRUE if forcing is turned ON.
 #### Parameters
@@ -89,8 +95,6 @@ Method to turn the forcing on and set force value with i_bValue, overrules simul
 |------|------|-----------|-------------|
 | `i_bForce` | `BOOL` | INPUT | Set in force mode |
 | `i_fValue` | `LREAL` | INPUT | force value |
-#### Returns
-**BOOL**
 </details>
 <details>
 <summary><strong>m_Main</strong></summary>

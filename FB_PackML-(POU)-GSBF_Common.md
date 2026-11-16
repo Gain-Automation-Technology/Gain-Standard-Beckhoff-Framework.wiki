@@ -1,9 +1,15 @@
-[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-Source: [GSBF_Common/POUs/5_Auxiliary/PackML/FB_PackML.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/5_Auxiliary/PackML/FB_PackML.TcPOU)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
+
+[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
+
+Source: [GSBF_Common/POUs/5_Auxiliary/PackML/FB_PackML.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/PackML/FB_PackML.TcPOU)
 
 
 # FB_PackML (FUNCTION_BLOCK)
+
 
 
 
@@ -42,18 +48,18 @@ classDiagram
         +p_sInstancePath : T_MaxString [FB_Base]
         +m_AddChild() : BOOL
         +m_Main()
-        +m_ReqAbort() : BOOL
-        +m_ReqClear() : BOOL
+        +m_ReqAbort()
+        +m_ReqClear()
         +m_ReqCommand() : BOOL
-        +m_ReqComplete() : BOOL
-        +m_ReqHold() : BOOL
-        +m_ReqMode() : BOOL
-        +m_ReqReset() : BOOL
-        +m_ReqStart() : BOOL
-        +m_ReqStop() : BOOL
-        +m_ReqSuspend() : BOOL
-        +m_ReqUnhold() : BOOL
-        +m_ReqUnsuspend() : BOOL
+        +m_ReqComplete()
+        +m_ReqHold()
+        +m_ReqMode()
+        +m_ReqReset()
+        +m_ReqStart()
+        +m_ReqStop()
+        +m_ReqSuspend()
+        +m_ReqUnhold()
+        +m_ReqUnsuspend()
         +m_SetChildCommand() : BOOL
         +m_UpdateStatus()
     }
@@ -148,18 +154,14 @@ Auto-generated description for AddChild (returns BOOL).
 PackML control and handling.<br>Handles<br>- External commands<br>- mode requests, <br>- state control, <br>- alarm actions to PackML commands<br>- and PackML commands of the child EMs
 </details>
 <details>
-<summary><strong>m_ReqAbort</strong> → BOOL</summary>
+<summary><strong>m_ReqAbort</strong></summary>
 
 Method to request abort state.<br>Returns TRUE if actual state is Aborting or Aborted.
-#### Returns
-**BOOL**
 </details>
 <details>
-<summary><strong>m_ReqClear</strong> → BOOL</summary>
+<summary><strong>m_ReqClear</strong></summary>
 
 Method to request clear state.<br>Returns TRUE if actual state is NOT Aborting and NOT Aborted.
-#### Returns
-**BOOL**
 </details>
 <details>
 <summary><strong>m_ReqCommand</strong> → BOOL</summary>
@@ -174,21 +176,17 @@ Auto-generated description for ReqCommand (returns BOOL).
 **BOOL**
 </details>
 <details>
-<summary><strong>m_ReqComplete</strong> → BOOL</summary>
+<summary><strong>m_ReqComplete</strong></summary>
 
 Method to request complete state.<br>Returns TRUE if actual state is Completing or Completed.
-#### Returns
-**BOOL**
 </details>
 <details>
-<summary><strong>m_ReqHold</strong> → BOOL</summary>
+<summary><strong>m_ReqHold</strong></summary>
 
 Method to request hold state.<br>Returns TRUE if actual state is Holding or Held.
-#### Returns
-**BOOL**
 </details>
 <details>
-<summary><strong>m_ReqMode</strong> → BOOL</summary>
+<summary><strong>m_ReqMode</strong></summary>
 
 Method to request a PackML mode.<br>Returns TRUE if actual mode is equal to requested mode.
 #### Parameters
@@ -196,50 +194,36 @@ Method to request a PackML mode.<br>Returns TRUE if actual mode is equal to requ
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_eReqMode` | `E_PackML_Mode` | INPUT | Request mode |
-#### Returns
-**BOOL**
 </details>
 <details>
-<summary><strong>m_ReqReset</strong> → BOOL</summary>
+<summary><strong>m_ReqReset</strong></summary>
 
 Method to request reset state.<br>Returns TRUE if actual state is Resetting or IDLE.
-#### Returns
-**BOOL**
 </details>
 <details>
-<summary><strong>m_ReqStart</strong> → BOOL</summary>
+<summary><strong>m_ReqStart</strong></summary>
 
 Method to request execute state.<br>Returns TRUE if actual state is Starting or Execute.
-#### Returns
-**BOOL**
 </details>
 <details>
-<summary><strong>m_ReqStop</strong> → BOOL</summary>
+<summary><strong>m_ReqStop</strong></summary>
 
 Method to request stop state from the modules logic.<br>Returns TRUE if actual state is Stopping or Stopped.
-#### Returns
-**BOOL**
 </details>
 <details>
-<summary><strong>m_ReqSuspend</strong> → BOOL</summary>
+<summary><strong>m_ReqSuspend</strong></summary>
 
 Method to request suspend state.<br>Returns TRUE if actual state is Suspending or Suspended.
-#### Returns
-**BOOL**
 </details>
 <details>
-<summary><strong>m_ReqUnhold</strong> → BOOL</summary>
+<summary><strong>m_ReqUnhold</strong></summary>
 
 Method to request unhold state.<br>Returns TRUE if actual state is NOT Holding and NOT Held.
-#### Returns
-**BOOL**
 </details>
 <details>
-<summary><strong>m_ReqUnsuspend</strong> → BOOL</summary>
+<summary><strong>m_ReqUnsuspend</strong></summary>
 
 Method to request unsuspend state.<br>Returns TRUE if actual state is NOT Suspending and NOT Suspended.
-#### Returns
-**BOOL**
 </details>
 <details>
 <summary><strong>m_SetChildCommand</strong> → BOOL</summary>

@@ -1,9 +1,15 @@
-[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-Source: [GSBF_Common/POUs/5_Auxiliary/Sequence/FB_SeqControl.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/5_Auxiliary/Sequence/FB_SeqControl.TcPOU)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
+
+[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
+
+Source: [GSBF_Common/POUs/5_Auxiliary/Sequence/FB_SeqControl.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/Sequence/FB_SeqControl.TcPOU)
 
 
 # FB_SeqControl (FUNCTION_BLOCK)
+
 
 
 
@@ -117,7 +123,7 @@ Method for changing actual step to requested step.
 <details>
 <summary><strong>m_SubSeq</strong></summary>
 
-Method for calling another method with a sequencer. Methode has to give back ITF_FB_SeqControl<br>At Ready goto state i_nOnReady<br>At Error goto state i_nOnError<br>At Timeout goto state i_nOnTimeOut when i_tmTimeOut>t#0s
+Method for calling another method with a sequencer. Methode has to give back ITF_FB_SeqControl
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -131,7 +137,7 @@ Method for calling another method with a sequencer. Methode has to give back ITF
 <details>
 <summary><strong>m_SubSeqOnError</strong></summary>
 
-Method for calling another method with a sequencer. Methode has to give back ITF_FB_SeqControl<br>At Error goto state Error
+Method for calling another method with a sequencer. Methode has to give back ITF_FB_SeqControl
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -142,7 +148,7 @@ Method for calling another method with a sequencer. Methode has to give back ITF
 <details>
 <summary><strong>m_SubSeqOnReady</strong></summary>
 
-Method for calling another method with a sequencer. Methode has to give back ITF_FB_SeqControl<br>At Ready goto state Ready
+Method for calling another method with a sequencer. Methode has to give back ITF_FB_SeqControl
 #### Parameters
 
 | Name | Type | Direction | Description |

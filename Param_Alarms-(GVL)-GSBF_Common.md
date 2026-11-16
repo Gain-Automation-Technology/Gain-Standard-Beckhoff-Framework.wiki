@@ -1,9 +1,13 @@
-[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-Source: [GSBF_Common/PARAMs/Param_Alarms.TcGVL](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/PARAMs/Param_Alarms.TcGVL)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
 
+[Home](Home) · [GVLs](GVLs) · [GSBF_Common](GSBF_Common-library)
 
-# Param_Alarms (PARAM)
+Source: [GSBF_Common/PARAMs/Param_Alarms.TcGVL](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/PARAMs/Param_Alarms.TcGVL)
+
+# Param_Alarms (GVL)
 
 ## Class Diagram
 
@@ -40,26 +44,27 @@ classDiagram
 
 ## Variables
 
+
 | Name | Type | Init | Description | Used By |
 | ---- | ---- | ---- | ----------- | ------- |
-| `c_nMaxHandlersPerCollector` |`UINT`| `50` | Maximum number of alarm handlers allowed to connect to a alarm collector. |-|
-| `c_nMaxChildCollectorsPerCollector` |`UINT`| `50` | Maximum number of child alarm collectors allowed to connect to a parent alarm collector |-|
-| `c_nMaxNrOfListEntries` |`UINT`| `100` | Alarm list manager: Max number of active alarms for the list(array) length |-|
-| `c_nMaxNumberHandlerExtentions` |`UINT`| `5` | Maximum number of extentions that can be added to an alarmhandler |-|
-| `c_nMaxMessageLength` |`UINT`| `30` | Maximum length of a message text at a alarm handler |-|
-| `c_nMaxParentStackTrace` |`UINT`| `10` |  |-|
-| `c_nMaxSizeJsonAttribute` |`UINT`| `1023` |  |-|
-| `c_nVerboseStart` |`UINT`| `10` | Start number verbrose alarms |-|
-| `c_nVerboseEnd` |`UINT`| `19` | End number verbrose alarms |-|
-| `c_nInfoStart` |`UINT`| `20` | Start number Info alarms |-|
-| `c_nInfoEnd` |`UINT`| `29` | End number Info alarms |-|
-| `c_nWarningStart` |`UINT`| `30` | Start number Warning alarms |-|
-| `c_nWarningEnd` |`UINT`| `39` | End number Warning alarms |-|
-| `c_nErrorStart` |`UINT`| `40` | Start number Error alarms |-|
-| `c_nErrorEnd` |`UINT`| `49` | End number Error alarms |-|
-| `c_nCriticalStart` |`UINT`| `50` | Start number Critical alarms |-|
-| `c_nCriticalEnd` |`UINT`| `59` | End number Critical alarms |-|
+| `c_nMaxHandlersPerCollector` |`UINT`| `50` | Maximum number of alarm handlers allowed to connect to a alarm collector. |FB_AlarmCollector|
+| `c_nMaxChildCollectorsPerCollector` |`UINT`| `50` | Maximum number of child alarm collectors allowed to connect to a parent alarm collector |FB_AlarmCollector|
+| `c_nMaxNrOfListEntries` |`UINT`| `100` | Alarm list manager: Max number of active alarms for the list(array) length |FB_AlarmCollector|
+| `c_nMaxNumberHandlerExtentions` |`UINT`| `5` | Maximum number of extentions that can be added to an alarmhandler |FB_AlarmHandler|
+| `c_nMaxMessageLength` |`UINT`| `30` | Maximum length of a message text at a alarm handler |FB_AlarmHandler|
+| `c_nMaxParentStackTrace` |`UINT`| `10` |  |FB_AlarmHandler|
+| `c_nMaxSizeJsonAttribute` |`UINT`| `1023` |  |FB_LoggerToTcEvent, FB_AlarmHandler|
+| `c_nVerboseStart` |`UINT`| `10` | Start number verbrose alarms |FB_AlarmHandler, E_Alarm_Severity|
+| `c_nVerboseEnd` |`UINT`| `19` | End number verbrose alarms |FB_AlarmHandler|
+| `c_nInfoStart` |`UINT`| `20` | Start number Info alarms |FB_AlarmHandler, E_Alarm_Severity|
+| `c_nInfoEnd` |`UINT`| `29` | End number Info alarms |FB_AlarmHandler|
+| `c_nWarningStart` |`UINT`| `30` | Start number Warning alarms |FB_AlarmHandler, E_Alarm_Severity|
+| `c_nWarningEnd` |`UINT`| `39` | End number Warning alarms |FB_AlarmHandler|
+| `c_nErrorStart` |`UINT`| `40` | Start number Error alarms |FB_AlarmHandler, E_Alarm_Severity|
+| `c_nErrorEnd` |`UINT`| `49` | End number Error alarms |FB_AlarmHandler|
+| `c_nCriticalStart` |`UINT`| `50` | Start number Critical alarms |FB_AlarmHandler, E_Alarm_Severity|
+| `c_nCriticalEnd` |`UINT`| `59` | End number Critical alarms |FB_AlarmHandler|
 | `c_nMaxValueOfSeverity` |`UINT`| `c_nCriticalEnd` |  |-|
-| `c_saCharBetweenEventEntryArguments` |`ARRAY[1..10] OF STRING[10]`| `[' ',' ',' ',' ',' ',' ',' ',' ',' ',' ']` | Character placed between event entry arguments |-|
-| `c_bForwardResetToChildCollectors` |`BOOL`| `TRUE` | Reset also all child collectors when i_bReqReset is set |-|
+| `c_saCharBetweenEventEntryArguments` |`ARRAY[1..10] OF STRING[10]`| `[' ',' ',' ',' ',' ',' ',' ',' ',' ',' ']` | Character placed between event entry arguments |FB_AlarmHandler|
+| `c_bForwardResetToChildCollectors` |`BOOL`| `TRUE` | Reset also all child collectors when i_bReqReset is set |FB_AlarmCollector|
 

@@ -1,77 +1,33 @@
-# How to Download
-The GSBF libraries can be installed and used in the following ways:
-1. [Download compiled library files](#arrow_heading_down-compiled-libraries)
-2. [Installation with TwinCAT Package Manager](#package-twincat-package-manager)
-3. [Add source code as referenced project](#link-source-code)
+<div style="margin-bottom: 12px;">
+  <a href="How-to" style="text-decoration:none;">⬅️ Back to How-to Guides</a>
+</div>
+<div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 20px; border-radius: 8px; margin-bottom: 24px; color: white;">
+  <h1 style="margin: 0; color: white; font-size: 28px;">📚 Downloads</h1>
+  <p style="margin: 8px 0 0 0; opacity: 0.9; font-size: 16px;">Gain Standard Beckhoff Framework - How-to Guide</p>
+</div>
 
+<div style="background: #f8f9fa; border-left: 4px solid #28a745; padding: 16px; margin-bottom: 24px;">
+  <strong>💡 Quick Navigation</strong><br>
+  Use your browser's table of contents (Ctrl+F to search) or the section headers below to quickly jump to specific parts of this guide.
+</div>
 
-### Available GSBF Libraries
+<div style="max-width: 900px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;">
+
+# Downloads
+
+## 📦 Compiled Libraries
+
+The compiled GSBF libraries are available for download from the public Gain Standard Beckhoff Framework repository:
+
+**[Download Compiled Libraries](https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework)**
+
+This repository contains the pre-built `.library` files for all GSBF components, ready to use in your TwinCAT projects:
 - **GSBF_Common** - Core framework with base classes and utilities
 - **GSBF_License** - License management components
 - **GSBF_HMI** - Human-Machine Interface components
 - **GSBF_Camming** - Electronic camming features
 - **GSBF_FlyingSaw** - Flying saw functionality
-
----
-
-## ⤵️ Compiled Libraries
-
-The compiled GSBF libraries are available for download from the public Gain Standard Beckhoff Framework repository. Once downloaded, these libraries can be installed to your system and added to your project via the [Library Repository](https://infosys.beckhoff.com/english.php?content=../content/1033/tc3_plc_intro/4218300427.html).
-
-**[Download Compiled Libraries](https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework)**
-
----
-
-## 📦 TwinCAT Package Manager
-The GSBF libraries are also available for the [TwinCAT Package Manager](https://infosys.beckhoff.com/english.php?content=../content/1033/tc3_installation/15698623755.html). Follow the steps below to configure the TwinCAT Package Manager to use the GSBF packages.
-
-
-  <details><summary><b>1. Create a GitHub token</b></summary>
-
-  - Go to https://github.com/settings/tokens
-  - Click "Generate new token (classic)"
-  - Enter a description, set expiration date, select “read:packages” and press “Generate token” button at the bottum of the page. 
-  - Copy the token to a temporarily notepad (needed in later steps) or store the token in a safe place (password manager)
-
-  <img src=".attachments/Images/setup-gain-package-feed-edit-token.png" width="500">
-
-  </details><details><summary><b>2. Add the GSBF package feed</b></summary>
-
-  - Close TwinCAT Package manager UI
-  - Start an elevated command prompt (run as administrator)
-  - Add the package feed (replace username and use the github token as password)
-    ```
-    tcpkg source add -n "Gain" -s "https://nuget.pkg.github.com/Gain-Automation-Technology/index.json" -u "GITHUB_USERNAME" --take 100 --pre
-    ```
-  - Disable package signatures
-    ```
-    tcpkg config unset -n verifySignatures
-    ```
-  <img src=".attachments/Images/setup-gain-package-feed-add-gain-feed.png" width="500">
-
-  </details><details><summary><b>3. Install GSBF packages</b></summary>
-
-  See [Beckhoff Information System](https://infosys.beckhoff.com/english.php?content=../content/1033/tc3_installation/15698623755.html) for more information on how to install, update and uninstall packages.
-
-  </details>
-
-<b>Minimal requirements:</b>
-  - TwinCAT Package Manager (GUI) version 2.0.40
-  - TwinCAT Package Manager (CLI) version 2.4.18
-  - TwinCAT Build 4026.20
-
----
-
-## :link: Source Code
-
-:unlock: If you want to work with the source code or contribute to GSBF, please [contact us](mailto:GSBF@gain.nl) for licensing and support.
-
-
-The following GSBF library projects can cloned and added as [referenced projects](https://infosys.beckhoff.com/english.php?content=../content/1033/tc3_plc_intro/12051858443.html) to your TwinCAT project:
-- **[GSBF_Common](https://github.com/Gain-Automation-Technology/GSBF_Common)** 
-- **[GSBF_HMI](https://github.com/Gain-Automation-Technology/GSBF_HMI)**
-- **[GSBF_Camming](https://github.com/Gain-Automation-Technology/GSBF_Camming)**
-- **[GSBF_FlyingSaw](https://github.com/Gain-Automation-Technology/GSBF_FlyingSaw)**
+- **GSBF_XTS** - Beckhoff XTS (eXtended Transport System) integration
 
 ---
 
@@ -87,4 +43,35 @@ The Example Project includes:
 - Integration examples with GSBF libraries
 - HMI demonstrations
 
+---
+
+## 📚 Documentation
+
+Full documentation is available in this wiki and can be accessed:
+- **Online** - Browse directly in this GitHub Wiki
+
+---
+
+## 🔗 Source Code
+
+If you want to work with the source code or contribute to GSBF:
+
+**[GSBF_Automation Repository](https://github.com/Gain-Automation-Technology/GSBF_Automation)**
+
+This repository contains:
+- All source code for GSBF libraries (as git submodules)
+- Automation and documentation generation scripts
+- Build and deployment tooling
+
+---
+
+## 📋 Version Information
+
+For details on versioning and release history, see the [Release Notes](Release-Notes) in the wiki documentation.
+
+If you need TwinCAT version 4024, please contact us at GSBF@gain.nl.
+
+
+</div>
+---
 ---

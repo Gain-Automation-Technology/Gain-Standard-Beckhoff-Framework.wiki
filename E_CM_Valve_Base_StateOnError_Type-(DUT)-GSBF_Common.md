@@ -1,10 +1,13 @@
-[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-Source: [GSBF_Common/POUs/4_Control_Modules/Valve/CM_Valve_Base/_DUTs/E_CM_Valve_Base_StateOnError_Type.TcDUT](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/4_Control_Modules/Valve/CM_Valve_Base/_DUTs/E_CM_Valve_Base_StateOnError_Type.TcDUT)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
 
+[Home](Home) · [Data Types](Data-Types) · [GSBF_Common](GSBF_Common-library)
+
+Source: [GSBF_Common/POUs/4_Control_Modules/Valve/CM_Valve_Base/_DUTs/E_CM_Valve_Base_StateOnError_Type.TcDUT](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/4_Control_Modules/Valve/CM_Valve_Base/_DUTs/E_CM_Valve_Base_StateOnError_Type.TcDUT)
 
 # E_CM_Valve_Base_StateOnError_Type (ENUM)
-
 
 ## Class Diagram
 

@@ -1,9 +1,15 @@
-[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-Source: [GSBF_Common/POUs/5_Auxiliary/Logging/FB_LoggerCore.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/5_Auxiliary/Logging/FB_LoggerCore.TcPOU)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
+
+[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
+
+Source: [GSBF_Common/POUs/5_Auxiliary/Logging/FB_LoggerCore.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/Logging/FB_LoggerCore.TcPOU)
 
 
 # FB_LoggerCore (FUNCTION_BLOCK)
+
 
 
 
@@ -21,15 +27,15 @@ classDiagram
     class FB_LoggerCore {
         +p_eSeverityLevel : E_LogSeverity
         +p_sInstancePath : T_MaxString [FB_Base]
-        +m_AddBoolParam() : ITF_FB_Logger
-        +m_AddIntParam() : ITF_FB_Logger
+        +m_AddBoolParam()
+        +m_AddIntParam()
         +m_AddLogger() : BOOL
-        +m_AddParam() : ITF_FB_Logger
-        +m_AddRealParam() : ITF_FB_Logger
-        +m_AddRealParamRound() : ITF_FB_Logger
-        +m_AddStringParam() : ITF_FB_Logger
-        +m_AddUIntParam() : ITF_FB_Logger
-        +m_AddWordParam() : ITF_FB_Logger
+        +m_AddParam()
+        +m_AddRealParam()
+        +m_AddRealParamRound()
+        +m_AddStringParam()
+        +m_AddUIntParam()
+        +m_AddWordParam()
         +m_Direct()
         +m_Finish()
         +m_FinishDebug()
@@ -38,7 +44,7 @@ classDiagram
         +m_FinishInfo()
         +m_FinishTrace()
         +m_FinishWarn()
-        +m_InitLog() : ITF_FB_Logger
+        +m_InitLog()
         +m_Main()
     }
 
@@ -73,7 +79,7 @@ classDiagram
 
 ## Methods
 <details>
-<summary><strong>m_AddBoolParam</strong> → <a href="ITF_FB_Logger-%28ITF%29-GSBF_Common">ITF_FB_Logger</a></summary>
+<summary><strong>m_AddBoolParam</strong></summary>
 
 Method to add BOOL parameter to logger.<br>Takes parameter name and value as input.
 #### Parameters
@@ -82,11 +88,9 @@ Method to add BOOL parameter to logger.<br>Takes parameter name and value as inp
 |------|------|-----------|-------------|
 | `i_sParamName` | `T_MaxString` | INPUT | Parameter name |
 | `i_bValue` | `BOOL` | INPUT | force value |
-#### Returns
-**ITF_FB_Logger**
 </details>
 <details>
-<summary><strong>m_AddIntParam</strong> → <a href="ITF_FB_Logger-%28ITF%29-GSBF_Common">ITF_FB_Logger</a></summary>
+<summary><strong>m_AddIntParam</strong></summary>
 
 Method to add INT parameter to logger.<br>Takes parameter name and value as input.
 #### Parameters
@@ -95,8 +99,6 @@ Method to add INT parameter to logger.<br>Takes parameter name and value as inpu
 |------|------|-----------|-------------|
 | `i_sParamName` | `T_MaxString` | INPUT | Parameter name |
 | `i_nValue` | `LINT` | INPUT | Value |
-#### Returns
-**ITF_FB_Logger**
 </details>
 <details>
 <summary><strong>m_AddLogger</strong> → BOOL</summary>
@@ -111,7 +113,7 @@ Auto-generated description for AddLogger (returns BOOL).
 **BOOL**
 </details>
 <details>
-<summary><strong>m_AddParam</strong> → <a href="ITF_FB_Logger-%28ITF%29-GSBF_Common">ITF_FB_Logger</a></summary>
+<summary><strong>m_AddParam</strong></summary>
 
 Method to add parameters to logger.<br>Takes parameters name and value as input.<br>Returns TRUE when parameters is added.
 #### Parameters
@@ -120,11 +122,9 @@ Method to add parameters to logger.<br>Takes parameters name and value as input.
 |------|------|-----------|-------------|
 | `i_sParamName` | `T_MaxString` | INPUT | Parameter name |
 | `i_Value` | `ANY` | INPUT | Value |
-#### Returns
-**ITF_FB_Logger**
 </details>
 <details>
-<summary><strong>m_AddRealParam</strong> → <a href="ITF_FB_Logger-%28ITF%29-GSBF_Common">ITF_FB_Logger</a></summary>
+<summary><strong>m_AddRealParam</strong></summary>
 
 Method to add REAL parameter to logger.<br>Takes parameter name and value as input.
 #### Parameters
@@ -133,11 +133,9 @@ Method to add REAL parameter to logger.<br>Takes parameter name and value as inp
 |------|------|-----------|-------------|
 | `i_sParamName` | `T_MaxString` | INPUT | Parameter name |
 | `i_fValue` | `LREAL` | INPUT | force value |
-#### Returns
-**ITF_FB_Logger**
 </details>
 <details>
-<summary><strong>m_AddRealParamRound</strong> → <a href="ITF_FB_Logger-%28ITF%29-GSBF_Common">ITF_FB_Logger</a></summary>
+<summary><strong>m_AddRealParamRound</strong></summary>
 
 Method to add rounded REAL parameter to logger.<br>Takes parameter name, parameters value and number of decimals parameter has to be rounded to as input.
 #### Parameters
@@ -147,11 +145,9 @@ Method to add rounded REAL parameter to logger.<br>Takes parameter name, paramet
 | `i_sParamName` | `T_MaxString` | INPUT | Parameter name |
 | `i_fValue` | `LREAL` | INPUT | force value |
 | `i_nNumerOfDecimals` | `INT` | INPUT | Numer of decimals |
-#### Returns
-**ITF_FB_Logger**
 </details>
 <details>
-<summary><strong>m_AddStringParam</strong> → <a href="ITF_FB_Logger-%28ITF%29-GSBF_Common">ITF_FB_Logger</a></summary>
+<summary><strong>m_AddStringParam</strong></summary>
 
 Method to add STRING parameter to logger.<br>Takes parameter name and value as input.
 #### Parameters
@@ -160,11 +156,9 @@ Method to add STRING parameter to logger.<br>Takes parameter name and value as i
 |------|------|-----------|-------------|
 | `i_sParamName` | `T_MaxString` | INPUT | Parameter name |
 | `i_sValue` | `T_MaxString` | INPUT | Value |
-#### Returns
-**ITF_FB_Logger**
 </details>
 <details>
-<summary><strong>m_AddUIntParam</strong> → <a href="ITF_FB_Logger-%28ITF%29-GSBF_Common">ITF_FB_Logger</a></summary>
+<summary><strong>m_AddUIntParam</strong></summary>
 
 Method to add UINT parameter to logger.<br>Takes parameter name and value as input.
 #### Parameters
@@ -173,11 +167,9 @@ Method to add UINT parameter to logger.<br>Takes parameter name and value as inp
 |------|------|-----------|-------------|
 | `i_sParamName` | `T_MaxString` | INPUT | Parameter name |
 | `i_nValue` | `ULINT` | INPUT | Value |
-#### Returns
-**ITF_FB_Logger**
 </details>
 <details>
-<summary><strong>m_AddWordParam</strong> → <a href="ITF_FB_Logger-%28ITF%29-GSBF_Common">ITF_FB_Logger</a></summary>
+<summary><strong>m_AddWordParam</strong></summary>
 
 Method to add WORD parameter to logger.<br>Takes parameter name and value as input.
 #### Parameters
@@ -186,8 +178,6 @@ Method to add WORD parameter to logger.<br>Takes parameter name and value as inp
 |------|------|-----------|-------------|
 | `i_sParamName` | `T_MaxString` | INPUT | Parameter name |
 | `i_nValue` | `LWORD` | INPUT | Value |
-#### Returns
-**ITF_FB_Logger**
 </details>
 <details>
 <summary><strong>m_Direct</strong></summary>
@@ -244,7 +234,7 @@ Method to write the log string containing the header and possible parameters.
 Method to write the log string containing the header and possible parameters.
 </details>
 <details>
-<summary><strong>m_InitLog</strong> → <a href="ITF_FB_Logger-%28ITF%29-GSBF_Common">ITF_FB_Logger</a></summary>
+<summary><strong>m_InitLog</strong></summary>
 
 Method to add the header to the logger.<br>Takes as input the instance name, the method name, function name and a description.
 #### Parameters
@@ -255,8 +245,6 @@ Method to add the header to the logger.<br>Takes as input the instance name, the
 | `i_sPouName` | `T_MaxString` | INPUT | POU name |
 | `i_sInstance` | `T_MaxString` | INPUT | Instance |
 | `i_sDescription` | `T_MaxString` | INPUT | Description |
-#### Returns
-**ITF_FB_Logger**
 </details>
 <details>
 <summary><strong>m_Main</strong></summary>

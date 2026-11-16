@@ -1,9 +1,13 @@
-[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-Source: [GSBF_Common/POUs/5_Auxiliary/StackLight/_Config/ITF_StackLight_Config.TcIO](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/5_Auxiliary/StackLight/_Config/ITF_StackLight_Config.TcIO)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
 
+# ITF_StackLight_Config (INTERFACE)
 
-# ITF_StackLight_Config (ITF)
+[Home](Home) · [Interfaces](Interfaces) · [GSBF_Common](GSBF_Common-library)
+
+Source: [GSBF_Common/POUs/5_Auxiliary/StackLight/_Config/ITF_StackLight_Config.TcIO](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/StackLight/_Config/ITF_StackLight_Config.TcIO)
 
 ## Contents
 

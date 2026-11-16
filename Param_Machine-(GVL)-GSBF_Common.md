@@ -1,9 +1,13 @@
-[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-Source: [GSBF_Common/PARAMs/Param_Machine.TcGVL](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/PARAMs/Param_Machine.TcGVL)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
 
+[Home](Home) · [GVLs](GVLs) · [GSBF_Common](GSBF_Common-library)
 
-# Param_Machine (PARAM)
+Source: [GSBF_Common/PARAMs/Param_Machine.TcGVL](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/PARAMs/Param_Machine.TcGVL)
+
+# Param_Machine (GVL)
 
 ## Class Diagram
 
@@ -21,7 +25,8 @@ classDiagram
 
 ## Variables
 
+
 | Name | Type | Init | Description | Used By |
 | ---- | ---- | ---- | ----------- | ------- |
-| `c_bIOLoggerEnable` |`BOOL`| `FALSE` | Write data of digital and analoge IO to the logger |-|
+| `c_bIOLoggerEnable` |`BOOL`| `FALSE` | Write data of digital and analoge IO to the logger |FB_AnalogInput, FB_AnalogOutput, FB_DigitalInput, FB_DigitalOutput|
 

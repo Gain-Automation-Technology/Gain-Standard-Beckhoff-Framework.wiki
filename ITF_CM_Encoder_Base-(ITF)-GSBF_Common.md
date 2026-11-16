@@ -1,9 +1,13 @@
-[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Encoder_Base/_DUTs/ITF_CM_Encoder_Base.TcIO](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/4_Control_Modules/Motion/CM_Encoder_Base/_DUTs/ITF_CM_Encoder_Base.TcIO)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
 
+# ITF_CM_Encoder_Base (INTERFACE)
 
-# ITF_CM_Encoder_Base (ITF)
+[Home](Home) · [Interfaces](Interfaces) · [GSBF_Common](GSBF_Common-library)
+
+Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Encoder_Base/_DUTs/ITF_CM_Encoder_Base.TcIO](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/4_Control_Modules/Motion/CM_Encoder_Base/_DUTs/ITF_CM_Encoder_Base.TcIO)
 
 ## Contents
 
@@ -207,11 +211,7 @@ Update the axis state.
 <details>
 <summary><strong>m_WritePositionBias</strong> → BOOL</summary>
 
-Write position bias. 
-Uses the Beckhoff library function MC_Home.
-Write the bias ('AxisEncoderOffset') from 'i_stConfig.fSetReferencePos)' to the axis.
-
-Returns TRUE if servo is referenced AND ready to move.
+Auto-generated description for WritePositionBias (returns BOOL).
 
 #### Parameters
 
@@ -221,10 +221,6 @@ Returns TRUE if servo is referenced AND ready to move.
 | `i_bForceReference` | `BOOL` | INPUT | Do allways a reference also when the axis is already referenced |
 
 #### Returns
-**BOOL** - Write position bias. 
-Uses the Beckhoff library function MC_Home.
-Write the bias ('AxisEncoderOffset') from 'i_stConfig.fSetReferencePos)' to the axis.
-
-Returns TRUE if servo is referenced AND ready to move.
+**BOOL** - s BOOL).
 </details>
 

@@ -1,9 +1,15 @@
-[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-Source: [GSBF_Common/POUs/5_Auxiliary/IO/PushButtonLight/FB_PushButtonLight.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/5_Auxiliary/IO/PushButtonLight/FB_PushButtonLight.TcPOU)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
+
+[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
+
+Source: [GSBF_Common/POUs/5_Auxiliary/IO/PushButtonLight/FB_PushButtonLight.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/IO/PushButtonLight/FB_PushButtonLight.TcPOU)
 
 
 # FB_PushButtonLight (FUNCTION_BLOCK)
+
 
 
 
@@ -15,7 +21,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/PushButtonLight/FB_PushButtonLight.TcPO
 - [Properties](#properties)
 - [Methods](#methods)
 
-This functionblock reads a pushbutton containing a light.<br><br>The Function reads the input of the pushbutton. It can also invert and/or add time delays to the digital input.<br>Additionally, it can turn the light on/off or flash the light (ST_PushButtonLight_Config).
+This functionblock reads a pushbutton containing a light.<br>The Function reads the input of the pushbutton. It can also invert and/or add time delays to the digital input.<br>Additionally, it can turn the light on/off or flash the light (ST_PushButtonLight_Config).
 
 ## Class Diagram
 ```mermaid

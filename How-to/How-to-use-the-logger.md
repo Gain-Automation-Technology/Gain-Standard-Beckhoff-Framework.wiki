@@ -23,11 +23,11 @@ ___
   - [File logger](#file-logger)
     - [Example](#example)
   - [Output logger](#output-logger)
-    - [Example](#example)
+    - [Example](#example-1)
   - [Event logger](#event-logger)
-    - [Example](#example)
+    - [Example](#example-2)
 - [Severity](#severity)
-  - [Example](#example)
+  - [Example](#example-3)
 ___
 # Introduction
 For debugging and logging the functions in the library uses a default logger. Not only exceptions are logged but also start, stopping of motors, sending servo commands etc. The logger has various severity levels. The levels are:

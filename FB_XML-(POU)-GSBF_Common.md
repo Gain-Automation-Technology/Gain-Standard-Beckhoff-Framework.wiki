@@ -1,9 +1,15 @@
-[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-Source: [GSBF_Common/POUs/5_Auxiliary/XML/FB_XML.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/5_Auxiliary/XML/FB_XML.TcPOU)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
+
+[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
+
+Source: [GSBF_Common/POUs/5_Auxiliary/XML/FB_XML.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/XML/FB_XML.TcPOU)
 
 
 # FB_XML (FUNCTION_BLOCK)
+
 
 
 
@@ -29,11 +35,11 @@ classDiagram
         +q_nErrorCode : UDINT
         +p_sInstancePath : T_MaxString [FB_Base]
         +m_Main()
-        +m_Read() : BOOL
-        +m_ReadByName() : BOOL
-        +m_ResetError() : BOOL
-        +m_Write() : BOOL
-        +m_WriteByName() : BOOL
+        +m_Read()
+        +m_ReadByName()
+        +m_ResetError()
+        +m_Write()
+        +m_WriteByName()
     }
 
     class FB_Base {
@@ -77,7 +83,7 @@ classDiagram
 Main method of the FB
 </details>
 <details>
-<summary><strong>m_Read</strong> → BOOL</summary>
+<summary><strong>m_Read</strong></summary>
 
 Method to read data from a XML-file and initialise the PLC variable (identified by address and size) with this data. <br>Returns TRUE when XML is successfully read
 #### Parameters
@@ -88,11 +94,9 @@ Method to read data from a XML-file and initialise the PLC variable (identified 
 | `i_nSizeOfDest` | `UDINT` | INPUT | Size of destination |
 | `i_sFileName` | `T_MaxString` | INPUT | Source file name |
 | `i_sXPath` | `T_MaxString` | INPUT | Source XML node |
-#### Returns
-**BOOL**
 </details>
 <details>
-<summary><strong>m_ReadByName</strong> → BOOL</summary>
+<summary><strong>m_ReadByName</strong></summary>
 
 Method to read data from an XML-file and initialise the PLC variable (identified by symbolic name) with this data. <br>Returns TRUE when XML is successfully read
 #### Parameters
@@ -102,18 +106,14 @@ Method to read data from an XML-file and initialise the PLC variable (identified
 | `i_sDestination` | `T_MaxString` | INPUT | InstancePath of destination variable |
 | `i_sFileName` | `T_MaxString` | INPUT | Source file to be read |
 | `i_sXPath` | `T_MaxString` | INPUT | Source XML node(s) to be read |
-#### Returns
-**BOOL**
 </details>
 <details>
-<summary><strong>m_ResetError</strong> → BOOL</summary>
+<summary><strong>m_ResetError</strong></summary>
 
 Method to reset the error status (error is also automaticly resetted on new read/write command). <br>Returns TRUE when an error is resetted
-#### Returns
-**BOOL**
 </details>
 <details>
-<summary><strong>m_Write</strong> → BOOL</summary>
+<summary><strong>m_Write</strong></summary>
 
 Method to write the value of a PLC variable (identified by address and size) to a XML-file. <br>Returns TRUE when XML is successfully written
 #### Parameters
@@ -124,11 +124,9 @@ Method to write the value of a PLC variable (identified by address and size) to 
 | `i_nSizeOfSource` | `UDINT` | INPUT | Size of source |
 | `i_sFileName` | `T_MaxString` | INPUT | Destination file name |
 | `i_sXPath` | `T_MaxString` | INPUT | Destination XML node |
-#### Returns
-**BOOL**
 </details>
 <details>
-<summary><strong>m_WriteByName</strong> → BOOL</summary>
+<summary><strong>m_WriteByName</strong></summary>
 
 Method to write the value of a PLC variable (identified by symbolic name) to a XML-file. <br>Returns TRUE when XML is successfully written
 #### Parameters
@@ -138,6 +136,4 @@ Method to write the value of a PLC variable (identified by symbolic name) to a X
 | `i_sSource` | `T_MaxString` | INPUT | InstancePath of the source variable |
 | `i_sFileName` | `T_MaxString` | INPUT | Destination File to be written |
 | `i_sXPath` | `T_MaxString` | INPUT | Destination XML node(s) |
-#### Returns
-**BOOL**
 </details>

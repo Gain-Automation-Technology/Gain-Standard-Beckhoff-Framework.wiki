@@ -1,9 +1,13 @@
-[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-Source: [GSBF_Common/POUs/4_Control_Modules/Valve/CM_Valve_Base/_DUTs/ITF_CM_Valve_Base.TcIO](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/4_Control_Modules/Valve/CM_Valve_Base/_DUTs/ITF_CM_Valve_Base.TcIO)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
 
+# ITF_CM_Valve_Base (INTERFACE)
 
-# ITF_CM_Valve_Base (ITF)
+[Home](Home) · [Interfaces](Interfaces) · [GSBF_Common](GSBF_Common-library)
+
+Source: [GSBF_Common/POUs/4_Control_Modules/Valve/CM_Valve_Base/_DUTs/ITF_CM_Valve_Base.TcIO](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/4_Control_Modules/Valve/CM_Valve_Base/_DUTs/ITF_CM_Valve_Base.TcIO)
 
 ## Contents
 
@@ -42,33 +46,27 @@ classDiagram
 <details>
 <summary><strong>m_Off</strong> → BOOL</summary>
 
-Switch the valve off. 
-Returns TRUE if Valvue is in OFF position
+Auto-generated description for Off (returns BOOL).
 
 #### Returns
-**BOOL** - Switch the valve off. 
-Returns TRUE if Valvue is in OFF position
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_On</strong> → BOOL</summary>
 
-Switch the valve on. 
-Returns TRUE if Valvue is in ON position
+Auto-generated description for On (returns BOOL).
 
 #### Returns
-**BOOL** - Switch the valve on. 
-Returns TRUE if Valvue is in ON position
+**BOOL** - s BOOL).
 </details>
 
 <details>
 <summary><strong>m_Release</strong> → BOOL</summary>
 
-Release the valve, the commands s_bCmdOn and s_bCmdOff will both be set to FALSE. 
-Returns TRUE if valve is in released or unknown position
+Auto-generated description for Release (returns BOOL).
 
 #### Returns
-**BOOL** - Release the valve, the commands s_bCmdOn and s_bCmdOff will both be set to FALSE. 
-Returns TRUE if valve is in released or unknown position
+**BOOL** - s BOOL).
 </details>
 

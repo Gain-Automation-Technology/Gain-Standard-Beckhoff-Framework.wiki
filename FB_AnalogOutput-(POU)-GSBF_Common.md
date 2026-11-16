@@ -1,9 +1,15 @@
-[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-Source: [GSBF_Common/POUs/5_Auxiliary/IO/AnalogOutput/FB_AnalogOutput.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/5_Auxiliary/IO/AnalogOutput/FB_AnalogOutput.TcPOU)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
+
+[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
+
+Source: [GSBF_Common/POUs/5_Auxiliary/IO/AnalogOutput/FB_AnalogOutput.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/IO/AnalogOutput/FB_AnalogOutput.TcPOU)
 
 
 # FB_AnalogOutput (FUNCTION_BLOCK)
+
 
 
 
@@ -13,7 +19,7 @@ Source: [GSBF_Common/POUs/5_Auxiliary/IO/AnalogOutput/FB_AnalogOutput.TcPOU](htt
 - [Properties](#properties)
 - [Methods](#methods)
 
-This functionblock writes an analog output<br><br>The Function scales engineering value to the raw output value according to the output configuration (ST_AnalogOutput_Config). <br>It also gives the possibility to locally force the analog output.
+This functionblock writes an analog output<br>The Function scales engineering value to the raw output value according to the output configuration (ST_AnalogOutput_Config). <br>It also gives the possibility to locally force the analog output.
 
 ## Class Diagram
 ```mermaid
@@ -23,7 +29,7 @@ classDiagram
         +p_fValue : LREAL
         +p_itfConfig : ITF_AnalogOutput_Config
         +p_sInstancePath : T_MaxString [FB_Base]
-        +m_Force() : BOOL
+        +m_Force()
         +m_Main()
     }
 
@@ -60,7 +66,7 @@ classDiagram
 
 ## Methods
 <details>
-<summary><strong>m_Force</strong> → BOOL</summary>
+<summary><strong>m_Force</strong></summary>
 
 Method to turn the forcing on and set force value with i_bValue, overrules simulation mode.<br>Returns TRUE if forcing is turned ON.
 #### Parameters
@@ -69,8 +75,6 @@ Method to turn the forcing on and set force value with i_bValue, overrules simul
 |------|------|-----------|-------------|
 | `i_bForce` | `BOOL` | INPUT | Set in force mode |
 | `i_fValue` | `LREAL` | INPUT | force value |
-#### Returns
-**BOOL**
 </details>
 <details>
 <summary><strong>m_Main</strong></summary>

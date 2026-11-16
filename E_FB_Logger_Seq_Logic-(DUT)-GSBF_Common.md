@@ -1,10 +1,13 @@
-[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-Source: [GSBF_Common/POUs/5_Auxiliary/Logging/_DUTs/E_FB_Logger_Seq_Logic.TcDUT](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/5_Auxiliary/Logging/_DUTs/E_FB_Logger_Seq_Logic.TcDUT)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
 
+[Home](Home) · [Data Types](Data-Types) · [GSBF_Common](GSBF_Common-library)
+
+Source: [GSBF_Common/POUs/5_Auxiliary/Logging/_DUTs/E_FB_Logger_Seq_Logic.TcDUT](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/Logging/_DUTs/E_FB_Logger_Seq_Logic.TcDUT)
 
 # E_FB_Logger_Seq_Logic (ENUM)
-
 
 ## Class Diagram
 
@@ -14,16 +17,9 @@ classDiagram
         <<enumeration>>
         Idle = c_nSeqIdle
         Start = c_nSeqStart
-        Init
-        OpenFile
-        WriteToFile
-        WriteHeader
-        WaitWriteHeader
-        WriteData
-        WaitWriteData
-        ClosingFile
-        Ready = c_nSeqReady
-        Error = c_nSeqError
+        Init,
+        OpenFile,
+        WriteToFile,
     }
 
     %% Styling
@@ -37,14 +33,7 @@ classDiagram
 | ---- | ---- | ---- | ----------- |
 | `Idle` |``| `c_nSeqIdle` | Idle step, do nothing |
 | `Start` |``| `c_nSeqStart` | First step executed after a start osr of the sequence |
-| `Init` |``| `` | Initialize logger state and buffers |
-| `OpenFile` |``| `` | Open the log file for writing |
-| `WriteToFile` |``| `` | Decide what to write (header/data) |
-| `WriteHeader` |``| `` | Write header line(s) to file |
-| `WaitWriteHeader` |``| `` | Wait until header write completes |
-| `WriteData` |``| `` | Write log data to file |
-| `WaitWriteData` |``| `` | Wait until data write completes |
-| `ClosingFile` |``| `` | Close the log file |
-| `Ready` |``| `c_nSeqReady` | Sequence is ready. |
-| `Error` |``| `c_nSeqError` | Sequence is in error step. |
+| `Init,` |``| `` | Initialize logger state and buffers |
+| `OpenFile,` |``| `` | Open the log file for writing |
+| `WriteToFile,` |``| `` | Decide what to write (header/data |
 

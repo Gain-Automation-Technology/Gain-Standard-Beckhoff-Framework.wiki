@@ -1,9 +1,15 @@
-[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Servo_Base/CM_Servo_Base.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/4_Control_Modules/Motion/CM_Servo_Base/CM_Servo_Base.TcPOU)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
+
+[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
+
+Source: [GSBF_Common/POUs/4_Control_Modules/Motion/CM_Servo_Base/CM_Servo_Base.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/4_Control_Modules/Motion/CM_Servo_Base/CM_Servo_Base.TcPOU)
 
 
 # CM_Servo_Base (FUNCTION_BLOCK)
+
 
 
 
@@ -68,35 +74,35 @@ classDiagram
         +p_itfAlarmCollector : ITF_AlarmCollector [FB_CM_Base]
         +p_itfAlarmCollector_Parent : ITF_AlarmCollector [FB_CM_Base]
         +p_sInstancePath : T_MaxString [FB_Base]
-        +m_EmrStop() : BOOL
-        +m_FastTask() : BOOL
-        +m_GearIn() : BOOL
-        +m_GearInDyn() : BOOL
-        +m_GearInDynGearRatio() : BOOL
-        +m_GearInMultiMaster() : BOOL
-        +m_GearOut() : BOOL
-        +m_Halt() : BOOL
-        +m_Home() : BOOL
-        +m_Jog() : BOOL
+        +m_EmrStop()
+        +m_FastTask()
+        +m_GearIn()
+        +m_GearInDyn()
+        +m_GearInDynGearRatio()
+        +m_GearInMultiMaster()
+        +m_GearOut()
+        +m_Halt()
+        +m_Home()
+        +m_Jog()
         +m_Main()
-        +m_MoveAbsolute() : BOOL
-        +m_MoveRelative() : BOOL
-        +m_MoveSuperImposed() : BOOL
-        +m_MoveVelocity() : BOOL
-        +m_PowerOff() : BOOL
-        +m_PowerOn() : BOOL
-        +m_Stop() : BOOL
+        +m_MoveAbsolute()
+        +m_MoveRelative()
+        +m_MoveSuperImposed()
+        +m_MoveVelocity()
+        +m_PowerOff()
+        +m_PowerOn()
+        +m_Stop()
         +m_UpdateAxisState()
-        +m_CalculateBiasOffset() : BOOL [CM_Encoder_Base]
+        +m_CalculateBiasOffset() : LREAL [CM_Encoder_Base]
         +m_NCReadParam() : BOOL [CM_Encoder_Base]
         +m_NCWriteBoolParam() : BOOL [CM_Encoder_Base]
         +m_NCWriteParam() : BOOL [CM_Encoder_Base]
         +m_ResetCalibration() : BOOL [CM_Encoder_Base]
         +m_SetHomed() : BOOL [CM_Encoder_Base]
         +m_SetPosition() : BOOL [CM_Encoder_Base]
-        +m_SetServoCommandError() [CM_Encoder_Base]
+        +m_setServoCommandError() [CM_Encoder_Base]
         +m_WritePositionBias() : BOOL [CM_Encoder_Base]
-        +m_AddAddOn() [FB_CM_Base]
+        +m_AddAddOn() : ITF_CM_AddOn [FB_CM_Base]
     }
 
     class CM_Encoder_Base {
@@ -179,7 +185,7 @@ classDiagram
 
 ## Methods
 <details>
-<summary><strong>m_EmrStop</strong> → BOOL</summary>
+<summary><strong>m_EmrStop</strong></summary>
 
 Emergency Stop, stop the axis.<br>Uses the Beckhoff library function MC_Stop<br>Returns TRUE if axis is stopped.
 #### Parameters
@@ -188,18 +194,14 @@ Emergency Stop, stop the axis.<br>Uses the Beckhoff library function MC_Stop<br>
 |------|------|-----------|-------------|
 | `i_bCmdExecute` | `BOOL` | INPUT | Re-start sequencer, one cycle high |
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
-#### Returns
-**BOOL**
 </details>
 <details>
-<summary><strong>m_FastTask</strong> → BOOL</summary>
+<summary><strong>m_FastTask</strong></summary>
 
 Call all the fast task function blocks inside this method.<br>Returns TRUE when METHOD is called
-#### Returns
-**BOOL**
 </details>
 <details>
-<summary><strong>m_GearIn</strong> → BOOL</summary>
+<summary><strong>m_GearIn</strong></summary>
 
 Activates a linear master-slave coupling (gear coupling). The gear ratio is fixed. <br>Uses the Beckhoff library function MC_GearIn <br>Returns TRUE if coupling was succesful
 #### Parameters
@@ -214,11 +216,9 @@ Activates a linear master-slave coupling (gear coupling). The gear ratio is fixe
 | `i_fMasterScale` | `LREAL` | INPUT | Scale master axis |
 | `i_itfMaster` | `ITF_CM_Encoder_Base` | INPUT | Interface ITF_CM_Encoder |
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
-#### Returns
-**BOOL**
 </details>
 <details>
-<summary><strong>m_GearInDyn</strong> → BOOL</summary>
+<summary><strong>m_GearInDyn</strong></summary>
 
 Activates a linear master-slave coupling (gear coupling). The gear ratio can be adjusted dynamically.<br>Uses the Beckhoff library function MC_GearInDyn <br>Returns TRUE if coupling was succesful
 #### Parameters
@@ -232,11 +232,9 @@ Activates a linear master-slave coupling (gear coupling). The gear ratio can be 
 | `i_fGearRatio` | `LREAL` | INPUT | Gear ratio action GearInDyn |
 | `i_itfMaster` | `ITF_CM_Encoder_Base` | INPUT | Interface ITF_CM_Encoder |
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
-#### Returns
-**BOOL**
 </details>
 <details>
-<summary><strong>m_GearInDynGearRatio</strong> → BOOL</summary>
+<summary><strong>m_GearInDynGearRatio</strong></summary>
 
 Set new gear ratio. <br>Uses the Beckhoff library function MC_GearInDyn <br>Returns TRUE if gear ratio was set successfully
 #### Parameters
@@ -245,11 +243,9 @@ Set new gear ratio. <br>Uses the Beckhoff library function MC_GearInDyn <br>Retu
 |------|------|-----------|-------------|
 | `i_fGearRatio` | `LREAL` | INPUT | New gear ratio |
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
-#### Returns
-**BOOL**
 </details>
 <details>
-<summary><strong>m_GearInMultiMaster</strong> → BOOL</summary>
+<summary><strong>m_GearInMultiMaster</strong></summary>
 
 Activates a linear master-slave coupling (gear coupling) for up to four different master axes. The gear ratio can be adjusted dynamically. <br>Uses the Beckhoff library function MC_GearInMultiMaster <br>Returns TRUE if coupling was succesful
 #### Parameters
@@ -269,11 +265,9 @@ Activates a linear master-slave coupling (gear coupling) for up to four differen
 | `i_itfMaster3` | `ITF_CM_Encoder_Base` | INPUT | Interface ITF_CM_Encoder 3 |
 | `i_itfMaster4` | `ITF_CM_Encoder_Base` | INPUT | Interface ITF_CM_Encoder 4 |
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
-#### Returns
-**BOOL**
 </details>
 <details>
-<summary><strong>m_GearOut</strong> → BOOL</summary>
+<summary><strong>m_GearOut</strong></summary>
 
 Deactivates a master-slave coupling. <br>Uses the Beckhoff library function MC_GearOut <br>Returns TRUE if axis was successfully uncoupled.
 #### Parameters
@@ -282,11 +276,9 @@ Deactivates a master-slave coupling. <br>Uses the Beckhoff library function MC_G
 |------|------|-----------|-------------|
 | `i_bCmdExecute` | `BOOL` | INPUT | Re-start sequencer, one cycle high |
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
-#### Returns
-**BOOL**
 </details>
 <details>
-<summary><strong>m_Halt</strong> → BOOL</summary>
+<summary><strong>m_Halt</strong></summary>
 
 Stops an axis with a defined braking ramp. <br>Uses the Beckhoff library function MC_Halt <br>Returns TRUE if axis is stopped.
 #### Parameters
@@ -298,11 +290,9 @@ Stops an axis with a defined braking ramp. <br>Uses the Beckhoff library functio
 | `i_fJerk` | `LREAL` | INPUT | New Jerk |
 | `i_eBufferMode` | `MC_BufferMode` | INPUT | Buffer Mode |
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
-#### Returns
-**BOOL**
 </details>
 <details>
-<summary><strong>m_Home</strong> → BOOL</summary>
+<summary><strong>m_Home</strong></summary>
 
 Move/Home to the reference position. <br>Uses the Beckhoff library function MC_Home.<br>Do a reference run by using the Beckhoff library function MC_Home.<br><br>Returns TRUE if servo is referenced AND ready to move.
 #### Parameters
@@ -316,11 +306,9 @@ Move/Home to the reference position. <br>Uses the Beckhoff library function MC_H
 | `i_fPosition` | `LREAL` | INPUT | New position |
 | `i_stOptions` | `ST_HomingOptions` | INPUT | Data structure containing additional, rarely used parameters. The input can normally remain open. |
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
-#### Returns
-**BOOL**
 </details>
 <details>
-<summary><strong>m_Jog</strong> → BOOL</summary>
+<summary><strong>m_Jog</strong></summary>
 
 The command is executed with rising edge, and the axis is moved in positive direction of travel. <br>Depending on the operation mode (see mode), the axis moves as long as the signal remains TRUE, <br>or it stops automatically after a specified distance. During the motion no further signal edges are accepted <br>(this includes the JogBackwards input). If signal edges occur simultaneously at the JogForward and JogBackwards inputs, <br>JogForward has priority.
 #### Parameters
@@ -336,8 +324,6 @@ The command is executed with rising edge, and the axis is moved in positive dire
 | `i_fPosition` | `LREAL` | INPUT | New end position |
 | `i_eMode` | `E_JogMode` | INPUT | Jog mode |
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
-#### Returns
-**BOOL**
 </details>
 <details>
 <summary><strong>m_Main</strong></summary>
@@ -345,7 +331,7 @@ The command is executed with rising edge, and the axis is moved in positive dire
 Main method of the Control Module
 </details>
 <details>
-<summary><strong>m_MoveAbsolute</strong> → BOOL</summary>
+<summary><strong>m_MoveAbsolute</strong></summary>
 
 Start absolute movement. Give acceleration, deceleration, jerk, speed and position as input.<br>Uses the Beckhoff library function MC_MoveAbsolute  <br>Returns TRUE when movement is started
 #### Parameters
@@ -360,11 +346,9 @@ Start absolute movement. Give acceleration, deceleration, jerk, speed and positi
 | `i_fPosition` | `LREAL` | INPUT | New end position |
 | `i_eBufferMode` | `MC_BufferMode` | INPUT | Buffer Mode |
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
-#### Returns
-**BOOL**
 </details>
 <details>
-<summary><strong>m_MoveRelative</strong> → BOOL</summary>
+<summary><strong>m_MoveRelative</strong></summary>
 
 Start relative movement. Give acceleration, deceleration, jerk, speed and position as input.<br>Uses the Beckhoff library function MC_MoveRelative   <br>Returns TRUE when movement is started
 #### Parameters
@@ -379,11 +363,9 @@ Start relative movement. Give acceleration, deceleration, jerk, speed and positi
 | `i_fPosition` | `LREAL` | INPUT | New end position |
 | `i_eBufferMode` | `MC_BufferMode` | INPUT | Buffer Mode |
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
-#### Returns
-**BOOL**
 </details>
 <details>
-<summary><strong>m_MoveSuperImposed</strong> → BOOL</summary>
+<summary><strong>m_MoveSuperImposed</strong></summary>
 
 Starts a relative superimposed movement while the axis is already moving. <br>Uses the Beckhoff library function MC_MoveSuperImposed <br>Returns TRUE if superimposed movement was succesfully completed.
 #### Parameters
@@ -401,11 +383,9 @@ Starts a relative superimposed movement while the axis is already moving. <br>Us
 | `i_fLength` | `LREAL` | INPUT | Distance over which the superimposed movement is available. |
 | `i_eAbortOption` | `E_SuperpositionAbortOption` | INPUT | Abort option |
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
-#### Returns
-**BOOL**
 </details>
 <details>
-<summary><strong>m_MoveVelocity</strong> → BOOL</summary>
+<summary><strong>m_MoveVelocity</strong></summary>
 
 Start forwards movement. Give acceleration, deceleration, jerk, and speed as input.<br>Uses the Beckhoff library function MC_MoveVelocity  <br>Returns TRUE when the action is started.
 #### Parameters
@@ -420,25 +400,19 @@ Start forwards movement. Give acceleration, deceleration, jerk, and speed as inp
 | `i_eDirection` | `MC_Direction` | INPUT | Direction |
 | `i_eBufferMode` | `MC_BufferMode` | INPUT | Buffer Mode |
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
-#### Returns
-**BOOL**
 </details>
 <details>
-<summary><strong>m_PowerOff</strong> → BOOL</summary>
+<summary><strong>m_PowerOff</strong></summary>
 
 Power off Axis. <br>Uses the Beckhoff library function MC_Power<br>Returns TRUE if servo is disabled/not ready to move.
-#### Returns
-**BOOL**
 </details>
 <details>
-<summary><strong>m_PowerOn</strong> → BOOL</summary>
+<summary><strong>m_PowerOn</strong></summary>
 
 Power on Axis. <br>Uses the Beckhoff library function MC_Power<br>Returns TRUE if servo is enabled/ready to move
-#### Returns
-**BOOL**
 </details>
 <details>
-<summary><strong>m_Stop</strong> → BOOL</summary>
+<summary><strong>m_Stop</strong></summary>
 
 Stops an axis with a defined braking ramp and locks it against other motion commands.<br>Uses the Beckhoff library function MC_Stop   <br>Returns TRUE if axis has stopped.
 #### Parameters
@@ -449,8 +423,6 @@ Stops an axis with a defined braking ramp and locks it against other motion comm
 | `i_fDeceleration` | `LREAL` | INPUT | New deceleration |
 | `i_fJerk` | `LREAL` | INPUT | New Jerk |
 | `i_sLogHint` | `STRING` | INPUT | Extra hint to write to log file |
-#### Returns
-**BOOL**
 </details>
 <details>
 <summary><strong>m_UpdateAxisState</strong></summary>
@@ -458,7 +430,7 @@ Stops an axis with a defined braking ramp and locks it against other motion comm
 Update the axis state.
 </details>
 <details>
-<summary><strong>m_CalculateBiasOffset <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GSBF_Common">CM_Encoder_Base</a>)</em></strong> → BOOL</summary>
+<summary><strong>m_CalculateBiasOffset <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GSBF_Common">CM_Encoder_Base</a>)</em></strong> → LREAL</summary>
 
 Calibrate the axis <br>Returns TRUE when calculation is ready.
 #### Parameters
@@ -467,7 +439,7 @@ Calibrate the axis <br>Returns TRUE when calculation is ready.
 |------|------|-----------|-------------|
 | `q_fStaBiasOffset` | `LREAL` | OUTPUT | Status bias offset |
 #### Returns
-**BOOL**
+**LREAL**
 </details>
 <details>
 <summary><strong>m_NCReadParam <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GSBF_Common">CM_Encoder_Base</a>)</em></strong> → BOOL</summary>
@@ -553,9 +525,9 @@ Set the actual Position with i_fPosition.<br>Uses the Beckhoff library function 
 **BOOL**
 </details>
 <details>
-<summary><strong>m_SetServoCommandError <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GSBF_Common">CM_Encoder_Base</a>)</em></strong></summary>
+<summary><strong>m_setServoCommandError <em>(inherited from <a href="CM_Encoder_Base-%28POU%29-GSBF_Common">CM_Encoder_Base</a>)</em></strong></summary>
 
-Auto-generated description for SetServoCommandError.
+Auto-generated description for setServoCommandError.
 #### Parameters
 
 | Name | Type | Direction | Description |
@@ -576,7 +548,7 @@ Write position bias. <br>Uses the Beckhoff library function MC_Home.<br>Write th
 **BOOL**
 </details>
 <details>
-<summary><strong>m_AddAddOn <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong></summary>
+<summary><strong>m_AddAddOn <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong> → <a href="ITF_CM_AddOn-%28ITF%29-GSBF_Common">ITF_CM_AddOn</a></summary>
 
 Add AddOn (I_CM_ServoAddOn)
 #### Parameters
@@ -584,4 +556,6 @@ Add AddOn (I_CM_ServoAddOn)
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_itfAddOn` | `ITF_CM_AddOn` | INPUT | Interface I_CM_AddOn |
+#### Returns
+**ITF_CM_AddOn**
 </details>

@@ -1,10 +1,13 @@
-[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-Source: [GSBF_Common/POUs/5_Auxiliary/FileHandling/FB_CreateDirectory/DUTs/E_CreateDirectorySeq.TcDUT](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/5_Auxiliary/FileHandling/FB_CreateDirectory/DUTs/E_CreateDirectorySeq.TcDUT)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
 
+[Home](Home) · [Data Types](Data-Types) · [GSBF_Common](GSBF_Common-library)
+
+Source: [GSBF_Common/POUs/5_Auxiliary/FileHandling/FB_CreateDirectory/DUTs/E_CreateDirectorySeq.TcDUT](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/5_Auxiliary/FileHandling/FB_CreateDirectory/DUTs/E_CreateDirectorySeq.TcDUT)
 
 # E_CreateDirectorySeq (ENUM)
-
 
 ## Class Diagram
 
@@ -13,9 +16,9 @@ classDiagram
     class E_CreateDirectorySeq {
         <<enumeration>>
         Init = 0
-        Start
-        CreatePath
-        CreatePathBusy
+        Start,
+        CreatePath,
+        CreatePathBusy,
         Ready = 10000
         Error = 20000
     }
@@ -30,9 +33,9 @@ classDiagram
 | Name | Type | Init | 			Description			 |
 | ---- | ---- | ---- | ----------- |
 | `Init` |``| `0` | Reset sequence state |
-| `Start` |``| `` | Start request received |
-| `CreatePath` |``| `` | Trigger directory creation |
-| `CreatePathBusy` |``| `` | Wait until create operation completes |
+| `Start,` |``| `` | Start request received |
+| `CreatePath,` |``| `` | Trigger directory creation |
+| `CreatePathBusy,` |``| `` | Wait until create operation completes |
 | `Ready` |``| `10000` | Sequence completed successfully |
 | `Error` |``| `20000` | Sequence completed with error |
 

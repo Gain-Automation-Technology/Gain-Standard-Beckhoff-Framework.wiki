@@ -1,9 +1,15 @@
-[Home](Home) · [GSBF_Common](GSBF_Common-library)
 
-Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_AnalogPositionFeedback/CM_MotorDol_AF.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/v1.5.0.0/GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_AnalogPositionFeedback/CM_MotorDol_AF.TcPOU)
+<div style="margin-bottom: 12px;">
+	<a href="GSBF_Common-library" style="text-decoration:none;">⬅️ Back to GSBF_Common Library</a>
+</div>
+
+[Home](Home) · [POUs](POUs) · [GSBF_Common](GSBF_Common-library)
+
+Source: [GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_AnalogPositionFeedback/CM_MotorDol_AF.TcPOU](https://github.com/Gain-Automation-Technology/GSBF_Common/blob/main/GSBF_Common/POUs/4_Control_Modules/Motor/CM_MotorDol/CM_MotorDol_AnalogPositionFeedback/CM_MotorDol_AF.TcPOU)
 
 
 # CM_MotorDol_AF (FUNCTION_BLOCK)
+
 
 
 
@@ -48,12 +54,12 @@ classDiagram
         +p_itfAlarmCollector_Parent : ITF_AlarmCollector [FB_CM_Base]
         +p_sInstancePath : T_MaxString [FB_Base]
         +m_Main()
-        +m_MoveToPosition() : BOOL
-        +m_SetPosition() : BOOL
-        +m_Stop() : BOOL
-        +m_StartFwd() : BOOL [CM_Motor_Base]
-        +m_StartRev() : BOOL [CM_Motor_Base]
-        +m_AddAddOn() [FB_CM_Base]
+        +m_MoveToPosition()
+        +m_SetPosition()
+        +m_Stop()
+        +m_StartFwd() [CM_Motor_Base]
+        +m_StartRev() [CM_Motor_Base]
+        +m_AddAddOn() : ITF_CM_AddOn [FB_CM_Base]
     }
 
     class CM_MotorDol {
@@ -122,7 +128,7 @@ classDiagram
 Main method of the Control Module
 </details>
 <details>
-<summary><strong>m_MoveToPosition</strong> → BOOL</summary>
+<summary><strong>m_MoveToPosition</strong></summary>
 
 Move the motor to a specific position <br>Returns TRUE if motor is in requested position
 #### Parameters
@@ -130,11 +136,9 @@ Move the motor to a specific position <br>Returns TRUE if motor is in requested 
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_fPosition` | `LREAL` | INPUT | New end position |
-#### Returns
-**BOOL**
 </details>
 <details>
-<summary><strong>m_SetPosition</strong> → BOOL</summary>
+<summary><strong>m_SetPosition</strong></summary>
 
 Set the actual position of the motor.<br>Formula: fOffset = Actual hardware position - i_fActPosition <br>Returns TRUE if offset is written to the configuration struct.
 #### Parameters
@@ -142,32 +146,24 @@ Set the actual position of the motor.<br>Formula: fOffset = Actual hardware posi
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_fActPosition` | `LREAL` | INPUT | Wanted actual position |
-#### Returns
-**BOOL**
 </details>
 <details>
-<summary><strong>m_Stop</strong> → BOOL</summary>
+<summary><strong>m_Stop</strong></summary>
 
 Stop the motor.<br>Returns TRUE if motor has stopped.
-#### Returns
-**BOOL**
 </details>
 <details>
-<summary><strong>m_StartFwd <em>(inherited from <a href="CM_Motor_Base-%28POU%29-GSBF_Common">CM_Motor_Base</a>)</em></strong> → BOOL</summary>
+<summary><strong>m_StartFwd <em>(inherited from <a href="CM_Motor_Base-%28POU%29-GSBF_Common">CM_Motor_Base</a>)</em></strong></summary>
 
 Start moving the motor forward.<br>Returns TRUE when motor is running forward
-#### Returns
-**BOOL**
 </details>
 <details>
-<summary><strong>m_StartRev <em>(inherited from <a href="CM_Motor_Base-%28POU%29-GSBF_Common">CM_Motor_Base</a>)</em></strong> → BOOL</summary>
+<summary><strong>m_StartRev <em>(inherited from <a href="CM_Motor_Base-%28POU%29-GSBF_Common">CM_Motor_Base</a>)</em></strong></summary>
 
 Start moving the motor in reverse<br>Returns TRUE if motor is running in reverse
-#### Returns
-**BOOL**
 </details>
 <details>
-<summary><strong>m_AddAddOn <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong></summary>
+<summary><strong>m_AddAddOn <em>(inherited from <a href="FB_CM_Base-%28POU%29-GSBF_Common">FB_CM_Base</a>)</em></strong> → <a href="ITF_CM_AddOn-%28ITF%29-GSBF_Common">ITF_CM_AddOn</a></summary>
 
 Add AddOn (I_CM_ServoAddOn)
 #### Parameters
@@ -175,4 +171,6 @@ Add AddOn (I_CM_ServoAddOn)
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | `i_itfAddOn` | `ITF_CM_AddOn` | INPUT | Interface I_CM_AddOn |
+#### Returns
+**ITF_CM_AddOn**
 </details>

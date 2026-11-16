@@ -16,7 +16,7 @@
 ## Table Of Contents
 
 - [Introduction](#introduction)
-- [Add the following code to FB_Main:](#add-the-following-code-to-fbmain)
+- [Add the following code to FB_Main:](#add-the-following-code-to-fb_main)
 - [Copy the Library template files to the twincat folder](#copy-the-library-template-files-to-the-twincat-folder)
 - [Configure the license](#configure-the-license)
 - [Create a license request file](#create-a-license-request-file)
@@ -69,5 +69,5 @@ Ask a license response file from the responsible person. After receiving this fi
 
 
 </div>
-
+---
 ---

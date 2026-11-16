@@ -19,111 +19,58 @@
 
 ### [How to build a standard sequencer](How-to-build-a-standard-sequencer)
 
-Build a consistent PLC sequencer using `FB_SeqControl`, with patterns for exceptions, CASE layout, and update calls. Includes full pseudo-code and a sub-sequencer example for complex flows.
-
-- Best practices for sequence structure
-- Complete pseudo-code with declarations
-- Subsequencer pattern (main vs sub)
-- Debugging notes
-
-Read the full guide → [How to build a standard sequencer](How-to-build-a-standard-sequencer)
-
 ---
 
 ### [How to use the logger](How-to-use-the-logger)
 
-Add structured logging with severity levels and route messages to files, TwinCAT output, or event logger via addons. Covers initialization, message building, and practical usage.
+---
 
-- Severity levels and routing
-- File/Output/Event logger addons
-- Message builder API (`m_InitLog`, `m_Add*Param`, `m_Finish`)
-
-Read the full guide → [How to use the logger](How-to-use-the-logger)
+### [How to design good unit tests](How-to-design-good-unit-tests)
 
 ---
 
-### [Alarm management](alarm-management)
-
-Implement alarms using `FB_AlarmHandler` and aggregate states with `FB_AlarmCollector`. Configure severity, delays, and event classes; includes examples for declaration and update.
-
-- Alarm handler setup and configuration
-- Alarm collector usage and diagram
-- Alarm text and severity handling
-
-Read the full guide → [Alarm management](Alarm-management)
+### [How to set up TcUnit](How-to-set-up-TcUnit)
 
 ---
 
 ### [How to use and configure PackML](How-to-use-and-configure-PackML)
 
-Configure PackML states and modes for modules with synchronization via sub-states. Shows how states invoke unit/EM methods and how to tune constants in `Param_PackML`.
+---
 
-- States and lifecycle methods
-- Modes and transitions
-- Config options: sub-states and children limits
+### [How to write unit tests](How-to-write-unit-tests)
 
-Read the full guide → [How to use and configure PackML](How-to-use-and-configure-PackML)
+---
+
+### [How to write unit tests by example](How-to-write-unit-tests-by-example)
 
 ---
 
 ### [How to change the value of constants in a library (parameter list)](How-to-change-the-value-of-constants-in-a-library-(parameter-list))
 
-Override library constants via the parameter list without modifying library sources. Walkthrough of locating parameters in TwinCAT references and updating values.
-
-- Where to find parameter lists in references
-- Editing values under Library parameters
-
-Read the full guide → [Change library constants](How-to-change-the-value-of-constants-in-a-library-(parameter-list))
-
 ---
 
-### [How to make the TC EVENT CLASSES compilable in the FB AlarmHandler](How-to-make-the-TC_EVENT_CLASSES-compilable-in-the-FB_AlarmHandler)
-
-Minimal steps to add a required event class (`ecLocation`) in TwinCAT so `FB_AlarmHandler` compiles across projects.
-
-- Create Event Class in Type System
-- Name and save workflow
-
-Read the full guide → [TC Event Classes compilable](How-to-make-the-TC_EVENT_CLASSES-compilable-in-the-FB_AlarmHandler)
+### [Downloads](Downloads)
 
 ---
 
 ### [How to build an Equipment Module](How-to-build-an-Equipment-Module)
 
-Step-by-step from template to a working EM: declarations, inputs/outputs, modules, alarms, plus PackML and logic method structure.
-
-- Getting started from `EM_Template`
-- Declaration table pattern
-- Methods: `_m_Alarms`, `_m_Inputs`, `_m_Outputs`, `_m_Modules`, `_m_Logic`
-
-Read the full guide → [Build an Equipment Module](How-to-build-an-Equipment-Module)
-
 ---
 
 ### [How to debug a PLC project with GSBF libraries](How-to-debug-a-PLC-project-with-GSBF-libraries)
-
-Practical tips to inspect alarms, PackML states, and sequencer history directly in TwinCAT while online; includes where to expand managers and collectors.
-
-- Alarm manager and module-level checks
-- PackML status manager inspection
-- Sequencer step history
-
-Read the full guide → [Debug PLC with GSBF](How-to-debug-a-PLC-project-with-GSBF-libraries)
 
 ---
 
 ### [How to use CM Servo with examples](How-to-use-CM_Servo-with-examples)
 
-Hands-on servo control examples with AX8000 integration, HMI hookup, and a sequencer coordinating enable/move/reset flows.
+---
 
-- AX8000 servo setup
-- HMI integration and move modes
-- Sequencer-driven motion
-
-Read the full guide → [Use CM Servo (examples)](How-to-use-CM_Servo-with-examples)
+### [How to license with a Gain license](How-to-license-with-a-Gain-license)
 
 ---
 
-<p align="center">
-  <a href="https://github.com/Gain-Automation-Technology/Gain-Standard-Beckhoff-Framework-Internal">View Repository</a>
-</p>
+### [How to use Gain TwinCAT package feed](How-to-use-Gain-TwinCAT-package-feed)
+
+---
+
+
