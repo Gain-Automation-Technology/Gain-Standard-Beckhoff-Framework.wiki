@@ -53,7 +53,7 @@ classDiagram
 | `c_nMaxNumberHandlerExtentions` |`UINT`| `5` | Maximum number of extentions that can be added to an alarmhandler |FB_AlarmHandler|
 | `c_nMaxMessageLength` |`UINT`| `30` | Maximum length of a message text at a alarm handler |FB_AlarmHandler|
 | `c_nMaxParentStackTrace` |`UINT`| `10` |  |FB_AlarmHandler|
-| `c_nMaxSizeJsonAttribute` |`UINT`| `1023` |  |FB_AlarmHandler, FB_LoggerToTcEvent|
+| `c_nMaxSizeJsonAttribute` |`UINT`| `1023` |  |FB_LoggerToTcEvent, FB_AlarmHandler|
 | `c_nVerboseStart` |`UINT`| `10` | Start number verbrose alarms |FB_AlarmHandler, E_Alarm_Severity|
 | `c_nVerboseEnd` |`UINT`| `19` | End number verbrose alarms |FB_AlarmHandler|
 | `c_nInfoStart` |`UINT`| `20` | Start number Info alarms |FB_AlarmHandler, E_Alarm_Severity|

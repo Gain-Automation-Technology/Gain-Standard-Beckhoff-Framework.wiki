@@ -53,6 +53,10 @@
 
 ---
 
+### [How to alarm management](How-to-alarm-management)
+
+---
+
 ### [How to build an Equipment Module](How-to-build-an-Equipment-Module)
 
 ---
@@ -62,10 +66,6 @@
 ---
 
 ### [How to use CM Servo with examples](How-to-use-CM_Servo-with-examples)
-
----
-
-### [how to alarm management](how-to-alarm-management)
 
 ---
 
