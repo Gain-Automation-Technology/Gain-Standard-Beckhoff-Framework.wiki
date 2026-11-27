@@ -16,6 +16,9 @@
   <p style="margin: 0; color: #495057;">Click on any guide below to open it with professional styling and easy navigation. Each guide includes step-by-step instructions, code examples, and helpful tips.</p>
 </div>
 
+### [Alarm management](Alarm-management)
+
+---
 
 ### [How to build a standard sequencer](How-to-build-a-standard-sequencer)
 
