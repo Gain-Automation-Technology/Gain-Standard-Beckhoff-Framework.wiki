@@ -121,24 +121,29 @@ The alarm collector, collects the status of multiple alarms and other collectors
 ```mermaid
 flowchart LR
 
-    subgraph em1
-    subgraph s_cmMotor1
-        A1[s_fbAlmThermal<br>FB_AlarmHandler] --> C1[s_fbCollector<br>FB_AlarmCollector]
-        A2[s_fbAlmTimeOut<br>FB_Alarmhandler] --> C1
+    subgraph EM1["em1"]
+        subgraph CM1["s_cmMotor1"]
+            A1["s_fbAlmThermal<br/>FB_AlarmHandler"] --> C1
+            A2["s_fbAlmTimeOut<br/>FB_AlarmHandler"] --> C1
+            C1["s_fbCollector<br/>FB_AlarmCollector"]
+        end
+
+        subgraph CM2["s_cmMotor2"]
+            A3["s_fbAlmThermal<br/>FB_AlarmHandler"] --> C2
+            A4["s_fbAlmTimeOut<br/>FB_AlarmHandler"] --> C2
+            C2["s_fbCollector<br/>FB_AlarmCollector"]
+        end
+
+        C1 --> C3
+        C2 --> C3
+
+        A5["s_fbAlmNoProduct<br/>FB_AlarmHandler"] --> C3
+        A6["s_fbAlmWrongPos<br/>FB_AlarmHandler"] --> C3
+
+        C3["s_fbCollector<br/>FB_AlarmCollector"]
     end
 
-    subgraph s_cmMotor2
-        A3[s_fbAlmThermal<br>FB_AlarmHandler] --> C2[s_fbCollector<br>FB_AlarmCollector]
-        A4[s_fbAlmTimeOut<br>FB_Alarmhandler] --> C2
-    end
-
-    C1 --> C3[s_fbCollector<br>FB_AlarmCollector]
-    C2 --> C3
-    A5[s_fbAlmNoProduct<br>FB_AlarmHandler] --> C3
-    A6[s_fbAlmWrongPos<br>FB_AlarmHandler] --> C3
-    end
-
-    C3 --> C4[s_fbCollector<br>FB_AlarmCollector]
+    C3 --> C4["s_fbCollector<br/>FB_AlarmCollector"]
     C4 --> MM["Mode Management"]
 ```
 
