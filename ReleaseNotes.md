@@ -7,13 +7,11 @@ Below are the latest releases for each GSBF library.
 - **Published:** 16-11-2026
 - **Release URL:** [View on GitHub](https://github.com/Gain-Automation-Technology/GSBF_Common/releases/tag/v1.5.1.0)
 
-<!-- Release notes generated using configuration in .github/release.yml at 4c4bc18b69a7d6c3a1bdb9cee7e8d956bcf18bdf -->
+<!-- Release notes generated using configuration in .github/release.yml at v1.5.1.0 -->
 
 ## What's Changed
 ### Exciting New Features 🎉
 * FB_LoggerToTcEvent: attach JsonAttribute to sent TwinCAT messages by @rudischilder in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/159
-### Other Changes
-* Update Alarm handler with some extra JSON information by @MarcoConradsGain in https://github.com/Gain-Automation-Technology/GSBF_Common/pull/160
 
 
 **Full Changelog**: https://github.com/Gain-Automation-Technology/GSBF_Common/compare/v1.5.0.0...v1.5.1.0
